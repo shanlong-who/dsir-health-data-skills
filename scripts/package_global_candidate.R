@@ -1,8 +1,14 @@
 source("scripts/global_release_common.R")
 suppressPackageStartupMessages({library(zip);library(yaml);library(curl)})
-phase <- as.integer(commandArgs(TRUE)[1])
+args <- commandArgs(TRUE)
+phase <- as.integer(args[1])
 stopifnot(phase %in% 9:12)
 version <- global_version(phase)
+package.version <- version
+if (length(args)>1L) {
+  stopifnot(length(args)==2L, phase==12L, identical(args[2],"0.12.1"))
+  package.version <- args[2]
+}
 record <- read_json(global_record(phase))
 root <- global_folder(phase)
 catalog <- read_json(file.path(root,"catalog.json"))
@@ -13,7 +19,7 @@ id <- "dsir-global-series-release-pilot"
 source.root <- "plugins/dsir-global-health-series-pilot"
 meta <- read_json(file.path(source.root,"plugin.json"))
 meta$name <- id
-meta$version <- version
+meta$version <- package.version
 meta$extensions$com.openai$interface$displayName <- paste("DSIR Global Snapshot Pilot Phase",phase)
 meta$extensions$com.openai$interface$developerName <- meta$author$name
 meta$extensions$com.openai$interface$defaultPrompt <- "For Viet Nam, compare the latest neonatal and under-five mortality rates. Include units, years, bounds and the source CSV links."
@@ -63,6 +69,16 @@ if (phase==12L) {
     "",
     "For a directory question report source, backend, official name, exact code and status, with a link to the search shard. For logged attempts, read the index's `attempts` file before describing the evidence. Never offer a CSV for an entry without verified observations."
   ),after=discovery+2L)
+  if (package.version=="0.12.1") {
+    lines <- append(lines,c(
+      "",
+      "### Verify each requested catalogue entry",
+      "",
+      "1. If the requested official code is known or identified during a topic search, run the exact-code lookup before answering. Compare the lowercase code with the inclusive `first` and `last` columns in the route CSV; open every matching `path`, including boundary matches. Search within those files for the exact key and retain all rows matching the requested source and code.",
+      "2. For multiple backends, read the raw row for each requested backend. Use its `name` and `status` verbatim, and cite the shard that contains the row. A route file only locates a shard. A dataset manifest can confirm observations on its own backend; it cannot confirm another backend's directory entry.",
+      "3. If a raw shard is unreadable or only a partial excerpt is available, try its GitHub file view at the same commit and relative path. Use that view only if it shows the relevant row. If the evidence is still unreadable, report a file retrieval failure for that part and link the attempted file. Use `pending_verification` only when that status was actually read on the matched catalogue row."
+    ),after=discovery+2L)
+  }
   rules <- c(rules,
     "- `pcv3` uses GHO xMart `PCV3`; use the xMart definition and manifest when returning observations. The legacy `PCV3` entry is a separate backend record.",
     "- UN SDG 3.3.3 `SH_STA_MALR` reports malaria cases per 1,000 population at risk. UN SDG 3.7.2 `SP_DYN_ADKL` reports births per 1,000 women in the stated adolescent age group; select the exact age and retain other published breakdowns.",
@@ -73,7 +89,7 @@ stopifnot(length(header)==1L)
 lines <- append(lines,c("",rules),after=header)
 lines <- c(lines,"","Use a standard Markdown table for numeric results. Leave a blank line before the table and include the header separator row. When the client displays tables as plain text, summarize the essential values in a short list. Link each source file with descriptive text.")
 out <- file.path(normalizePath(dirname(global_record(phase)),winslash="/",mustWork=TRUE),
-                 paste0(id,"-",version,".zip"))
+                 paste0(id,"-",package.version,".zip"))
 temp <- tempfile("global-plugin-")
 dir.create(temp)
 skill <- paste0("skills/",id,"/SKILL.md")
@@ -86,7 +102,7 @@ stopifnot(front$name==meta$name,nchar(meta$extensions$com.openai$interface$short
 files <- c("plugin.json",skill)
 if(phase>=11L) {
   legacy.path <- ".codex-plugin/plugin.json"
-  legacy <- list(interface=meta$extensions$com.openai$interface,name=meta$name,version=version,
+  legacy <- list(interface=meta$extensions$com.openai$interface,name=meta$name,version=package.version,
                  description=meta$description,author=meta$author,keywords=list(),skills="./skills")
   legacy$interface$longDescription <- meta$description
   dir.create(file.path(temp,dirname(legacy.path)))
