@@ -1,6 +1,6 @@
 source("scripts/global_release_common.R")
 phase <- as.integer(commandArgs(TRUE)[1])
-stopifnot(phase %in% c(9L,10L))
+stopifnot(phase %in% 9:11)
 parent <- global_folder(phase-1L)
 out <- global_folder(phase)
 if(dir.exists(out)) stop("Snapshot already exists.")
@@ -13,6 +13,12 @@ catalog$release <- version
 catalog$snapshot_date <- format(Sys.time(),"%Y-%m-%d",tz="UTC")
 catalog$baseline <- list(release="0.8.0",data_commit=baseline.commit,parent_release=original$release,
                          carried_datasets=as.list(names(original$datasets)))
+if (phase>9L) {
+  preceding <- read_json(global_record(phase-1L))
+  stopifnot(preceding$catalog_sha256==checksum(file.path(parent,"catalog.json")))
+  catalog$baseline$parent_catalog_url <- preceding$catalog_url
+  catalog$baseline$parent_catalog_sha256 <- preceding$catalog_sha256
+}
 catalog$workflow_run <- Sys.getenv("GITHUB_RUN_ID",unset=NA_character_)
 copy <- function(path) {
   target <- file.path(stage,path)
@@ -21,6 +27,18 @@ copy <- function(path) {
 }
 copy(catalog$geography$path)
 roster <- read_text(file.path(stage,catalog$geography$path))
+if (phase==11L) {
+  tb.geography <- readRDS(global_file("sdg_tb"))$geography
+  historical <- data.frame(source_geo_code=c("530","891"),
+    name=c("Netherlands Antilles", "Serbia and Montenegro"))
+  labels <- tb.geography$geoAreaName[match(as.integer(historical$source_geo_code),tb.geography$geoAreaCode)]
+  stopifnot(identical(trimws(sub(" *\\[former\\]$","",labels)),historical$name))
+  historical$area_code <- paste0("SDG-",historical$source_geo_code)
+  historical$roster_source <- "UN SDG 3.3.2 GeoAreas (historical entity)"
+  roster <- bind_rows(roster,historical)
+  write_csv(roster,file.path(stage,catalog$geography$path),na="",eol="\n")
+  catalog$geography <- descriptor(stage,catalog$geography$path)
+}
 stopifnot(!anyDuplicated(roster$area_code))
 for(id in names(original$datasets)) {
   d <- original$datasets[[id]]

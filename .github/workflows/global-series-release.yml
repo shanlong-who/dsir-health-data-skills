@@ -1,15 +1,16 @@
-name: DSIR global series release
+name: DSIR Phase 11 global series release
 on:
   push:
-    branches: [pilot/global-phase9]
+    branches: [pilot/global-phase11]
     paths:
       - '.github/workflows/global-series-release.yml'
       - 'config/global-release-series.csv'
       - 'scripts/*global_release*.R'
+      - 'scripts/compare_phase11_tb.R'
 permissions:
   contents: write
 concurrency:
-  group: dsir-global-series-release
+  group: dsir-global-series-release-phase11
   cancel-in-progress: false
 jobs:
   release:
@@ -37,12 +38,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           DSIR_GLOBAL_CACHE: ${{ runner.temp }}/dsir-global
+          DSIR_RELEASE_PHASES: '11'
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           gh auth setup-git
-          for phase in 9 10; do
+          for phase in $DSIR_RELEASE_PHASES; do
             if test -f "releases/phase${phase}/release.json"; then
               Rscript --vanilla scripts/verify_global_release.R "$phase"
               continue
@@ -60,11 +62,11 @@ jobs:
             test "$failed" -eq 0
             Rscript --vanilla scripts/build_global_release.R "$phase"
             Rscript --vanilla scripts/verify_global_release.R "$phase"
-            git add -- "snapshots/phase${phase}" "releases/phase${phase}/validation-summary.csv"
+            git add -- "snapshots/phase${phase}" "releases/phase${phase}/validation-summary.csv" "releases/phase${phase}/tb-source-overlap.csv"
             git -c core.whitespace=cr-at-eol diff --cached --check
             git commit -m "Publish verified Phase ${phase} global health snapshots"
             Rscript --vanilla scripts/record_global_release.R "$phase" "$(git rev-parse HEAD)"
             git add -- "releases/phase${phase}/release.json"
             git commit -m "Record Phase ${phase} catalog and validation run"
-            git push origin HEAD:refs/heads/pilot/global-phase9
+            git push origin "HEAD:$GITHUB_REF"
           done

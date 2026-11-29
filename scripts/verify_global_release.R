@@ -5,6 +5,12 @@ version <- global_version(phase)
 catalog <- read_json(file.path(root,"catalog.json"))
 parent <- read_json(file.path(global_folder(phase-1L),"catalog.json"))
 baseline <- read_json("snapshots/phase8/catalog.json")
+if(phase==11L) {
+  preceding <- read_json(global_record(10L))
+  stopifnot(identical(catalog$baseline$parent_catalog_url,preceding$catalog_url),
+            identical(catalog$baseline$parent_catalog_sha256,preceding$catalog_sha256),
+            checksum("snapshots/phase10/catalog.json")==preceding$catalog_sha256)
+}
 stopifnot(catalog$release==version,catalog$baseline$data_commit==baseline.commit,
           all(names(parent$datasets) %in% names(catalog$datasets)))
 verify <- function(f) {
@@ -42,7 +48,7 @@ for(id in names(catalog$datasets)) {
     stopifnot(nrow(rows)==m$areas[[area]]$rows,all(rows$area_code==area),!anyDuplicated(rows[keys]),
               all(as.numeric(rows$low)<=as.numeric(rows$estimate),na.rm=TRUE),
               all(as.numeric(rows$estimate)<=as.numeric(rows$high),na.rm=TRUE))
-    if(id=="ghe_ihd") stopifnot(all(rows$cause_code=="1130"),all(rows$age=="TOTAL"),
+    if(id %in% c("ghe_ihd","ghe_diabetes")) stopifnot(all(rows$cause_code==d$indicator),all(rows$age=="TOTAL"),
       setequal(rows$sex,c("FEMALE","MALE","TOTAL")),all(is.na(rows$low[rows$series_code=="death_rate"])),
       all(is.na(rows$high[rows$series_code=="death_rate"])))
   }
@@ -64,5 +70,9 @@ out <- dirname(global_record(phase))
 dir.create(out,recursive=TRUE,showWarnings=FALSE)
 report <- bind_rows(agendas)
 write_csv(report,file.path(out,"validation-summary.csv"),eol="\n")
+if(phase==11L) {
+  source("scripts/compare_phase11_tb.R")
+  compare_tb(root,out)
+}
 print(report)
 cat("PASS:",version,sum(report$rows),"rows,",sum(report$files),"independently hashed CSV files, Phase 8 regression.\n")

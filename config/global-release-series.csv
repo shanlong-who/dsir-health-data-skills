@@ -7,3 +7,7 @@ phase,dataset,product,backend,indicator,series,name,unit,source_unit,denominator
 10,life_expectancy,WHO Global Health Observatory,xmart,WHOSIS_000001,WHOSIS_000001,Life expectancy at birth,Years,AMOUNT_N,,,
 10,maternal,United Nations Global SDG Indicators Database,unsdg,3.1.1,SH_STA_MORT,Maternal mortality ratio,Deaths per 100000 live births,PER_100000_LIVE_BIRTHS,Live births,,
 10,ghe_daly,WHO Global Health Estimates,xmart,1140,daly,Stroke disability-adjusted life years,Years of healthy life lost,years,,TOTAL,1140
+11,hale,WHO Global Health Observatory,xmart,WHOSIS_000002,WHOSIS_000002,Healthy life expectancy at birth,Years,AMOUNT_N,,,
+11,sdg_tb,United Nations Global SDG Indicators Database,unsdg,3.3.2,SH_TBS_INCD,Tuberculosis incidence,Cases per 100000 population,PER_100000_POP,Population,,
+11,ghe_diabetes,WHO Global Health Estimates,xmart,800,deaths,Diabetes mellitus deaths,Deaths,deaths,,TOTAL,800
+11,ghe_diabetes,WHO Global Health Estimates,xmart,800,death_rate,Diabetes mellitus crude death rate,Deaths per 100000 population,"per 100,000 population",Population,TOTAL,800

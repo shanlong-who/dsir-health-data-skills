@@ -1,7 +1,7 @@
 source("scripts/global_release_common.R")
 suppressPackageStartupMessages({library(zip);library(yaml);library(curl)})
 phase <- as.integer(commandArgs(TRUE)[1])
-stopifnot(phase %in% c(9L,10L))
+stopifnot(phase %in% 9:11)
 version <- global_version(phase)
 record <- read_json(global_record(phase))
 root <- global_folder(phase)
@@ -30,10 +30,15 @@ rules <- c(
   "- `mcv2` is GHO xMart `MCV2`, coverage of the second measles-containing vaccine dose at the nationally recommended age. Use the observed year and published country unit.",
   "- `neonatal` is UN SDG 3.2.2. `SH_DYN_NMRT` is deaths per 1,000 live births, and `SH_DYN_NMRTN` is the published count. The source uses `<1M` for the neonatal stratum. Consult the manifest for available sex codes and use published `BOTHSEX` for unstratified requests.",
   "- `ghe_ihd` is GHE ischaemic heart disease (cause `1130`), all ages (`TOTAL`), by sex. Select `deaths` or the crude `death_rate` as requested. Keep each measure's reported bounds.")
-if(phase==10L) rules <- c(rules,
+if(phase>=10L) rules <- c(rules,
   "- `life_expectancy` is GHO xMart `WHOSIS_000001`, life expectancy at birth in years. Consult and label the published sex stratum.",
   "- `maternal` is SDG 3.1.1, `SH_STA_MORT`, maternal deaths per 100,000 live births. `sba` is skilled birth attendance, as a percentage of live births. Use each separate unit and intersect observed years only if asked.",
   "- `ghe_daly` is GHE stroke (cause `1140`), all ages, `daly` by sex. Its unit is years of healthy life lost. Retrieve stroke deaths or death rates separately from `ghe_extended`.")
+if(phase==11L) rules <- c(rules,
+  "- `hale` is WHO GHO xMart `WHOSIS_000002`, healthy life expectancy at birth in years, by sex. `life_expectancy` uses `WHOSIS_000001` for overall life expectancy. For these GHO files, `SEX_FMLE` is female, `SEX_MLE` male and `SEX_BTSX` both sexes.",
+  "- Both `sdg_tb` (UN SDG 3.3.2, `SH_TBS_INCD`, reporting type G) and `tb` (WHO GHO `MDG_0000000020`) publish TB incidence per 100,000 population. Follow an explicit source request. For a comparison, read both country files, give each source's years, values, bounds and link, and use their observed-year intersection if asked. For a general query identify the selected source. Keep each published observation and its provenance separate.",
+  "- The UN SDG roster preserves two historical entities as `SDG-530` (Netherlands Antilles) and `SDG-891` (Serbia and Montenegro). Match historical rows by that source key and describe them as historical entities.",
+  "- `ghe_diabetes` is WHO GHE diabetes mellitus (cause `800`), all ages, by sex. Select the published count or crude death rate, and give the rate per 100,000 population. Preserve blank bounds and state when a requested age or rate definition is outside the manifest.")
 header <- which(lines=="## Series and dimensions")
 stopifnot(length(header)==1L)
 lines <- append(lines,c("",rules),after=header)
