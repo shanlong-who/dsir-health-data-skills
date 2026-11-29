@@ -1,0 +1,32 @@
+{
+  "version": "0.12.0",
+  "run_id": "46223168017",
+  "baseline": {
+    "release": "0.8.0",
+    "data_commit": "b1c61e8901e9bb1d2bd4e20136b1804fc63b5ca0",
+    "parent_release": "0.11.0",
+    "carried_datasets": [
+      "tb",
+      "dtp3",
+      "sba",
+      "ghe",
+      "road",
+      "uhc",
+      "child",
+      "ghe_extended",
+      "mcv2",
+      "neonatal",
+      "ghe_ihd",
+      "life_expectancy",
+      "maternal",
+      "ghe_daly",
+      "hale",
+      "sdg_tb",
+      "ghe_diabetes"
+    ],
+    "parent_catalog_url": "https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/357b774fb3f73c812623de716c5251aaea296ee4/snapshots/phase11/catalog.json",
+    "parent_catalog_sha256": "8ba063c1b6fad48b77456a224b0b25086e654ac38493094ce18567ad9201c677"
+  },
+  "catalog_url": "https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/catalog.json",
+  "catalog_sha256": "8f8b85666e63aecf4c59e0ff2b06426d5dfac2edbb60023a7b63adb6bcf6732d"
+}
