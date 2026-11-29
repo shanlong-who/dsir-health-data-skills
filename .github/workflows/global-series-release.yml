@@ -1,0 +1,70 @@
+name: DSIR global series release
+on:
+  push:
+    branches: [pilot/global-phase9]
+    paths:
+      - '.github/workflows/global-series-release.yml'
+      - 'config/global-release-series.csv'
+      - 'scripts/*global_release*.R'
+permissions:
+  contents: write
+concurrency:
+  group: dsir-global-series-release
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.repository == 'shanlong-who/dsir-health-data-skills' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05
+        with:
+          r-version: 'release'
+          use-public-rspm: true
+      - name: Install the verified DSIR revision and export dependencies
+        shell: Rscript {0}
+        run: |
+          packages <- c("cli","ggplot2","httr2","rlang","tibble","vctrs","jsonlite","digest","openssl","curl","readr","dplyr")
+          install.packages(setdiff(packages,rownames(installed.packages())),Ncpus=2L)
+          archive <- tempfile(fileext=".tar.gz")
+          download.file("https://codeload.github.com/shanlong-who/DSIR/tar.gz/812127a997aa347647101f89c8eb43cc07e27255",archive,mode="wb")
+          install.packages(archive,repos=NULL,type="source")
+      - name: Publish each phase only after all checks pass
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DSIR_GLOBAL_CACHE: ${{ runner.temp }}/dsir-global
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh auth setup-git
+          for phase in 9 10; do
+            if test -f "releases/phase${phase}/release.json"; then
+              Rscript --vanilla scripts/verify_global_release.R "$phase"
+              continue
+            fi
+            datasets="$(Rscript --vanilla -e 'source("scripts/global_release_common.R"); cat(unique(registry$dataset[registry$phase==commandArgs(TRUE)[1]]))' "$phase")"
+            test -n "$datasets"
+            pids=()
+            for dataset in $datasets; do
+              Rscript --vanilla scripts/fetch_global_release.R "$dataset" > "${RUNNER_TEMP}/${dataset}.log" 2>&1 &
+              pids+=("$!")
+            done
+            failed=0
+            for process in "${pids[@]}"; do wait "$process" || failed=1; done
+            for dataset in $datasets; do tail -n 30 "${RUNNER_TEMP}/${dataset}.log"; done
+            test "$failed" -eq 0
+            Rscript --vanilla scripts/build_global_release.R "$phase"
+            Rscript --vanilla scripts/verify_global_release.R "$phase"
+            git add -- "snapshots/phase${phase}" "releases/phase${phase}/validation-summary.csv"
+            git -c core.whitespace=cr-at-eol diff --cached --check
+            git commit -m "Publish verified Phase ${phase} global health snapshots"
+            Rscript --vanilla scripts/record_global_release.R "$phase" "$(git rev-parse HEAD)"
+            git add -- "releases/phase${phase}/release.json"
+            git commit -m "Record Phase ${phase} catalog and validation run"
+            git push origin HEAD:refs/heads/pilot/global-phase9
+          done

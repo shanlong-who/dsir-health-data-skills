@@ -1,0 +1,9 @@
+phase,dataset,product,backend,indicator,series,name,unit,source_unit,denominator,age,cause
+9,mcv2,WHO Global Health Observatory,xmart,MCV2,MCV2,Second-dose measles vaccine coverage,Percent,RATE_PER_100_N,Children at nationally recommended age,,
+9,neonatal,United Nations Global SDG Indicators Database,unsdg,3.2.2,SH_DYN_NMRT,Neonatal mortality rate,Deaths per 1000 live births,PER_1000_LIVE_BIRTHS,Live births,,
+9,neonatal,United Nations Global SDG Indicators Database,unsdg,3.2.2,SH_DYN_NMRTN,Neonatal deaths,Deaths,NUMBER,,,
+9,ghe_ihd,WHO Global Health Estimates,xmart,1130,deaths,Ischaemic heart disease deaths,Deaths,deaths,,TOTAL,1130
+9,ghe_ihd,WHO Global Health Estimates,xmart,1130,death_rate,Ischaemic heart disease crude death rate,Deaths per 100000 population,"per 100,000 population",Population,TOTAL,1130
+10,life_expectancy,WHO Global Health Observatory,xmart,WHOSIS_000001,WHOSIS_000001,Life expectancy at birth,Years,AMOUNT_N,,,
+10,maternal,United Nations Global SDG Indicators Database,unsdg,3.1.1,SH_STA_MORT,Maternal mortality ratio,Deaths per 100000 live births,PER_100000_LIVE_BIRTHS,Live births,,
+10,ghe_daly,WHO Global Health Estimates,xmart,1140,daly,Stroke disability-adjusted life years,Years of healthy life lost,years,,TOTAL,1140
