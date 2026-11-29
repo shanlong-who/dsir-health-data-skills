@@ -4,6 +4,7 @@ args <- commandArgs(TRUE)
 dataset <- args[1]
 r <- filter(registry,dataset==.env$dataset)
 stopifnot(nrow(r)>0L, length(unique(r$indicator))==1L,length(unique(r$backend))==1L)
+phase12 <- r$phase[1] == "12"
 backend <- r$backend[1]
 indicator <- r$indicator[1]
 check <- function(x,multiplier=1L) {
@@ -87,14 +88,38 @@ if(backend=="unsdg") {
   same(out$rows,ref$rows,c("iso3","year","sex","age","cause_code","measure"),c("value","low","high","unit"))
 } else {
   options(DSIR.who_page_size=800L)
-  fetch <- function(area=NULL) check(gho_data(indicator,area=area,backend=backend,keep_dimensions=TRUE,keep_metadata=TRUE))
+  fetch <- function(area=NULL) {
+    x <- gho_data(indicator,area=area,backend=backend,keep_dimensions=TRUE,keep_metadata=TRUE,
+                  spatial_type=if (phase12) "country" else NULL)
+    s <- dsir_metadata(x)$sources
+    if (phase12 && nrow(x)==0L && nrow(s)==1L && isTRUE(s$complete) &&
+        s$backend==backend && s$status=="empty" && s$retrieval_status=="live" &&
+        !s$cache_hit && s$record_count==0L) {
+      return(list(rows=as.data.frame(x),sources=s))
+    }
+    check(x)
+  }
   out <- retry(fetch,dataset)
-  ref <- retry(function() fetch("VNM"),"Viet Nam GHO")
-  key <- c("location","year","dim1","dim2","dim3")
-  same(out$rows,ref$rows,key,c("value_num","low","high","measure_field"))
+  sample.area <- "VNM"
+  if (phase12 && nrow(out$rows)>0L) {
+    common <- intersect(c("VNM","PHL",who_countries$iso3),out$rows$location)
+    stopifnot(length(common)>0L)
+    sample.area <- common[1]
+  }
+  ref <- retry(function() fetch(sample.area),paste(sample.area,"GHO"))
+  if (phase12 && nrow(out$rows)==0L) {
+    stopifnot(nrow(ref$rows)==0L)
+    out$status <- "no_observations"
+  } else {
+    stopifnot(nrow(ref$rows)>0L)
+    key <- c("location","year","dim1","dim2","dim3")
+    same(out$rows,ref$rows,key,c("value_num","low","high","measure_field"))
+  }
 }
 out$verification <- list(rows=nrow(ref$rows),sources=ref$sources)
+if (phase12 && exists("sample.area",inherits=FALSE)) out$verification$area <- sample.area
 partial <- tempfile(dataset,tmpdir=global.cache)
 saveRDS(out,partial)
 stopifnot(file.rename(partial,global_file(dataset)))
-cat(dataset,nrow(out$rows),"source rows;",nrow(ref$rows),"independently rechecked in Viet Nam\n")
+cat(dataset,nrow(out$rows),"source rows;",nrow(ref$rows),"independently rechecked in",
+    if (phase12 && exists("sample.area",inherits=FALSE)) sample.area else "Viet Nam","\n")

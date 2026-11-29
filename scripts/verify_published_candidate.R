@@ -25,10 +25,26 @@ catalog <- parse_json(verify("catalog.json",record$catalog_sha256))
 stopifnot(catalog$release==record$version,catalog$workflow_run==record$run_id)
 invisible(linked(catalog$geography))
 invisible(linked(catalog$index$published))
+if (phase==12L) {
+  search <- parse_json(linked(catalog$search))
+  invisible(linked(search$attempts))
+  stopifnot(search$release==record$version)
+  for (query in c("pcv3","whs4_117","3.3.3","3.7.2","diabetes")) {
+    route <- read_csv(I(linked(search$routes[[substr(query,1,1)]])), show_col_types=FALSE,
+                      col_types=cols(first=col_character(),last=col_character(),.default=col_guess()))
+    target <- vapply(seq_len(nrow(route)),function(i) {
+      order(c(route$first[i],query,route$last[i]),method="radix")[2L]==2L
+    },logical(1))
+    matches <- bind_rows(lapply(which(target),function(i) {
+      read_csv(I(linked(as.list(route[i,]))), show_col_types=FALSE, col_types=cols(.default=col_character()))
+    }))
+    stopifnot(any(matches$key==query))
+  }
+}
 for(id in names(catalog$datasets)) {
   manifest <- parse_json(linked(catalog$datasets[[id]]$manifest))
   invisible(linked(manifest$provenance))
-  area <- if(id=="road") "NIU" else "VNM"
+  area <- if(id=="road") "NIU" else if("VNM" %in% names(manifest$areas)) "VNM" else names(manifest$areas)[1]
   result <- read_csv(I(linked(manifest$areas[[area]])),show_col_types=FALSE)
   stopifnot(nrow(result)==manifest$areas[[area]]$rows,all(result$area_code==area))
 }

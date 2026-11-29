@@ -11,3 +11,7 @@ phase,dataset,product,backend,indicator,series,name,unit,source_unit,denominator
 11,sdg_tb,United Nations Global SDG Indicators Database,unsdg,3.3.2,SH_TBS_INCD,Tuberculosis incidence,Cases per 100000 population,PER_100000_POP,Population,,
 11,ghe_diabetes,WHO Global Health Estimates,xmart,800,deaths,Diabetes mellitus deaths,Deaths,deaths,,TOTAL,800
 11,ghe_diabetes,WHO Global Health Estimates,xmart,800,death_rate,Diabetes mellitus crude death rate,Deaths per 100000 population,"per 100,000 population",Population,TOTAL,800
+12,pcv3,WHO Global Health Observatory,xmart,PCV3,PCV3,Third-dose pneumococcal conjugate vaccine coverage,Percent,RATE_PER_100_N,One-year-old children,,
+12,hepb3,WHO Global Health Observatory,xmart,WHS4_117,WHS4_117,Third-dose hepatitis B vaccine coverage,Percent,RATE_PER_100_N,One-year-old children,,
+12,sdg_malaria,United Nations Global SDG Indicators Database,unsdg,3.3.3,SH_STA_MALR,Malaria incidence,Cases per 1000 population at risk,PER_1000_POP,Population at risk,,
+12,sdg_adolescent_births,United Nations Global SDG Indicators Database,unsdg,3.7.2,SP_DYN_ADKL,Adolescent birth rate,Births per 1000 women,PER_1000_POP,Women in the same age group,,

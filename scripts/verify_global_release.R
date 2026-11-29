@@ -5,11 +5,11 @@ version <- global_version(phase)
 catalog <- read_json(file.path(root,"catalog.json"))
 parent <- read_json(file.path(global_folder(phase-1L),"catalog.json"))
 baseline <- read_json("snapshots/phase8/catalog.json")
-if(phase==11L) {
-  preceding <- read_json(global_record(10L))
+if(phase %in% c(11L,12L)) {
+  preceding <- read_json(global_record(phase-1L))
   stopifnot(identical(catalog$baseline$parent_catalog_url,preceding$catalog_url),
             identical(catalog$baseline$parent_catalog_sha256,preceding$catalog_sha256),
-            checksum("snapshots/phase10/catalog.json")==preceding$catalog_sha256)
+            checksum(file.path(global_folder(phase-1L),"catalog.json"))==preceding$catalog_sha256)
 }
 stopifnot(catalog$release==version,catalog$baseline$data_commit==baseline.commit,
           all(names(parent$datasets) %in% names(catalog$datasets)))
@@ -23,6 +23,10 @@ verify <- function(f) {
 }
 verify(catalog$geography)
 for(id in setdiff(names(catalog$index),"discovery")) verify(catalog$index[[id]])
+if (phase==12L) {
+  source("scripts/verify_phase12_search.R")
+  verify_phase12_search(root,catalog,verify)
+}
 published <- read_text(file.path(root,catalog$index$published$path))
 stopifnot(nrow(published)==sum(vapply(catalog$datasets,function(x) length(x$series),integer(1))),
           all(published$status=="snapshot_available"))
@@ -46,6 +50,7 @@ for(id in names(catalog$datasets)) {
     keys <- c("area_code","year","series_code",intersect(c("age","sex","cause_code","dim_reporting_type"),names(rows)))
     if(!is.null(m$key_dimensions)) keys <- unique(c(keys,unlist(m$key_dimensions)))
     stopifnot(nrow(rows)==m$areas[[area]]$rows,all(rows$area_code==area),!anyDuplicated(rows[keys]),
+              all(as.numeric(rows$low)<=as.numeric(rows$high),na.rm=TRUE),
               all(as.numeric(rows$low)<=as.numeric(rows$estimate),na.rm=TRUE),
               all(as.numeric(rows$estimate)<=as.numeric(rows$high),na.rm=TRUE))
     if(id %in% c("ghe_ihd","ghe_diabetes")) stopifnot(all(rows$cause_code==d$indicator),all(rows$age=="TOTAL"),

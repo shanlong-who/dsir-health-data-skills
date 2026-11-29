@@ -1,0 +1,74 @@
+name: DSIR Phase 12 global directory and first batch
+on:
+  workflow_dispatch:
+  push:
+    branches: [pilot/global-phase12]
+    paths:
+      - '.github/workflows/global-directory-phase12.yml'
+      - 'config/global-release-series.csv'
+      - 'scripts/*phase12*.R'
+      - 'scripts/*global_release*.R'
+permissions:
+  contents: write
+concurrency:
+  group: dsir-global-directory-phase12
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.repository == 'shanlong-who/dsir-health-data-skills' && github.event.repository.private == false && github.ref == 'refs/heads/pilot/global-phase12'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05
+        with:
+          r-version: 'release'
+          use-public-rspm: true
+      - name: Install the verified DSIR revision and export dependencies
+        shell: Rscript {0}
+        run: |
+          packages <- c("cli", "ggplot2", "httr2", "rlang", "tibble", "vctrs", "jsonlite", "digest", "openssl", "curl", "readr", "dplyr")
+          install.packages(setdiff(packages, rownames(installed.packages())), Ncpus = 2L)
+          archive <- tempfile(fileext = ".tar.gz")
+          download.file("https://codeload.github.com/shanlong-who/DSIR/tar.gz/812127a997aa347647101f89c8eb43cc07e27255", archive, mode = "wb")
+          install.packages(archive, repos = NULL, type = "source")
+      - name: Fetch directory and first batch, then verify and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DSIR_GLOBAL_CACHE: ${{ runner.temp }}/dsir-global-phase12
+        shell: bash
+        run: |
+          if test -f releases/phase12/release.json; then
+            Rscript --vanilla scripts/verify_global_release.R 12
+            exit 0
+          fi
+          mkdir -p "$DSIR_GLOBAL_CACHE"
+          datasets="$(Rscript --vanilla -e 'source("scripts/global_release_common.R"); cat(unique(registry$dataset[registry$phase == "12"]))')"
+          test -n "$datasets"
+          Rscript --vanilla scripts/fetch_phase12_directory.R > "$DSIR_GLOBAL_CACHE/directory.log" 2>&1 &
+          pids=("$!")
+          for dataset in $datasets; do
+            Rscript --vanilla scripts/fetch_phase12_candidate.R "$dataset" > "$DSIR_GLOBAL_CACHE/$dataset-job.log" 2>&1 &
+            pids+=("$!")
+          done
+          failed=0
+          for process in "${pids[@]}"; do wait "$process" || failed=1; done
+          tail -n 25 "$DSIR_GLOBAL_CACHE/directory.log"
+          for dataset in $datasets; do tail -n 25 "$DSIR_GLOBAL_CACHE/$dataset-job.log"; done
+          test "$failed" -eq 0
+          Rscript --vanilla scripts/build_global_release.R 12
+          Rscript --vanilla scripts/verify_global_release.R 12
+          git diff --exit-code a697eb9a0bcd831e23180a8ba3c644c4fc4c8f46 -- snapshots/phase11 releases/phase11
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh auth setup-git
+          git add -- snapshots/phase12 releases/phase12/validation-summary.csv
+          git -c core.whitespace=cr-at-eol diff --cached --check
+          git commit -m "Publish verified Phase 12 global directory and first health batch"
+          Rscript --vanilla scripts/record_global_release.R 12 "$(git rev-parse HEAD)"
+          git add -- releases/phase12/release.json
+          git commit -m "Record Phase 12 fixed catalog and validation run"
+          git push origin "HEAD:$GITHUB_REF"

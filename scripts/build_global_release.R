@@ -1,6 +1,6 @@
 source("scripts/global_release_common.R")
 phase <- as.integer(commandArgs(TRUE)[1])
-stopifnot(phase %in% 9:11)
+stopifnot(phase %in% 9:12)
 parent <- global_folder(phase-1L)
 out <- global_folder(phase)
 if(dir.exists(out)) stop("Snapshot already exists.")
@@ -38,6 +38,17 @@ if (phase==11L) {
   roster <- bind_rows(roster,historical)
   write_csv(roster,file.path(stage,catalog$geography$path),na="",eol="\n")
   catalog$geography <- descriptor(stage,catalog$geography$path)
+}
+if (phase==12L && file.exists(global_file("sdg_adolescent_births"))) {
+  geo <- readRDS(global_file("sdg_adolescent_births"))$geography
+  extra <- geo[geo$geoAreaCode==158L,]
+  if (nrow(extra)>0L) {
+    stopifnot(nrow(extra)==1L,extra$geoAreaName=="Other non-specified areas in Eastern Asia")
+    roster <- bind_rows(roster,data.frame(area_code="SDG-158",name=extra$geoAreaName,
+      source_geo_code="158",roster_source="UN SDG 3.7.2 GeoAreas (source-defined statistical area)"))
+    write_csv(roster,file.path(stage,catalog$geography$path),na="",eol="\n")
+    catalog$geography <- descriptor(stage,catalog$geography$path)
+  }
 }
 stopifnot(!anyDuplicated(roster$area_code))
 for(id in names(original$datasets)) {
@@ -95,9 +106,28 @@ normalize <- function(input,r) {
 }
 coverage <- function(x) list(first_year=min(x$year),last_year=max(x$year),areas=n_distinct(x$area_code),rows=nrow(x),
   value_missing=sum(is.na(x$estimate)),lower_missing=sum(is.na(x$low)),upper_missing=sum(is.na(x$high)))
+phase12.evidence <- list()
 for(id in unique(registry$dataset[registry$phase==as.character(phase)])) {
   r <- filter(registry,dataset==id)
+  if (phase==12L) {
+    result.path <- file.path(global.cache,paste0(id,"-attempt.json"))
+    result <- read_json(result.path)
+    stopifnot(identical(result$dataset,id))
+    if (identical(result$status,"retrieval_failed")) {
+      phase12.evidence[[id]] <- result
+      next
+    }
+    stopifnot(identical(result$status,"fetched"))
+  }
   input <- readRDS(global_file(id))
+  if (phase==12L && identical(input$status,"no_observations")) {
+    stopifnot(nrow(input$rows)==0L,input$verification$rows==0L,
+              isTRUE(input$sources$complete),input$sources$status=="empty")
+    result$status <- "no_observations"
+    result$sources <- list(global=input$sources,independent_sample=input$verification)
+    phase12.evidence[[id]] <- result
+    next
+  }
   p <- normalize(input,r)
   x <- p$rows
   dimensions <- setdiff(names(x),c("area_code","year","series_code","source_unit","estimate","low","high"))
@@ -107,7 +137,7 @@ for(id in unique(registry$dataset[registry$phase==as.character(phase)])) {
   stopifnot(setequal(x$series_code,r$series),all(x$source_unit==r$source_unit[idx]),!anyDuplicated(x[keys]),
             !anyNA(x[c("area_code","year","series_code")]),all(x$estimate>=0,na.rm=TRUE),
             all(x$low<=x$high,na.rm=TRUE),all(x$low<=x$estimate,na.rm=TRUE),all(x$estimate<=x$high,na.rm=TRUE))
-  if(id=="mcv2") stopifnot(all(x$estimate<=100,na.rm=TRUE))
+  if(all(r$unit=="Percent")) stopifnot(all(x$estimate<=100,na.rm=TRUE))
   x$audit_unit <- r$unit[idx]
   x <- x[do.call(order,x[keys]),c("area_code","year","series_code","audit_unit","estimate","low","high",dimensions)]
   places <- split(x,x$area_code)
@@ -138,9 +168,19 @@ for(id in unique(registry$dataset[registry$phase==as.character(phase)])) {
                  area_count=length(places),row_count=nrow(x),key_dimensions=as.list(dimensions),
                  coverage_by_stratum=strata,series=series,areas=files,provenance=descriptor(stage,prov)),file.path(stage,manifest))
   catalog$datasets[[id]] <- list(indicator=r$indicator[1],product=r$product[1],series=series,manifest=descriptor(stage,manifest))
+  if (phase==12L) {
+    result$status <- "published"
+    result$manifest <- manifest
+    result$rows <- nrow(x)
+    phase12.evidence[[id]] <- result
+  }
   cat(id,length(places),"areas and",nrow(x),"rows\n")
 }
 source("scripts/global_release_index.R")
 catalog$index <- rebuild_index(original$index,parent,stage,catalog)
+if (phase==12L) {
+  source("scripts/phase12_search_index.R")
+  catalog$search <- build_phase12_search(stage,catalog,phase12.evidence)
+}
 save_json(catalog,file.path(stage,"catalog.json"))
 stopifnot(file.rename(stage,out))
