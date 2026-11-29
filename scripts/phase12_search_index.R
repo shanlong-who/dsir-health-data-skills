@@ -1,7 +1,12 @@
 search_key <- function(x) tolower(trimws(x))
 search_bucket <- function(key) ifelse(grepl("^[a-z0-9]", key), substr(key, 1L, 1L), "other")
 search_words <- function(x) {
-  x <- iconv(search_key(x), to = "ASCII//TRANSLIT", sub = " ")
+  x <- search_key(x)
+  # Preserve scientific unit tokens on Windows and Linux.
+  x <- chartr("\u2080\u2081\u2082\u2083\u2084\u2085\u2086\u2087\u2088\u2089",
+              "0123456789", x)
+  x <- gsub("\u00b5", "u", x, fixed = TRUE)
+  x <- iconv(x, to = "ASCII//TRANSLIT", sub = " ")
   words <- strsplit(x, "[^a-z0-9]+")
   lapply(words, function(w) {
     unique(w[nchar(w) >= 2L & !w %in% c("of", "in", "the", "and", "to", "for", "by", "per", "or", "with", "at", "from")])
