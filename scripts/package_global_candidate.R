@@ -15,6 +15,7 @@ meta <- read_json(file.path(source.root,"plugin.json"))
 meta$name <- id
 meta$version <- version
 meta$extensions$com.openai$interface$displayName <- paste("DSIR Global Snapshot Pilot Phase",phase)
+meta$extensions$com.openai$interface$developerName <- meta$author$name
 meta$extensions$com.openai$interface$defaultPrompt <- "For Viet Nam, compare the latest neonatal and under-five mortality rates. Include units, years, bounds and the source CSV links."
 lines <- readLines(file.path(source.root,"skills/dsir-global-health-series-pilot/SKILL.md"),encoding="UTF-8")
 lines[lines=="name: dsir-global-health-series-pilot"] <- paste0("name: ",id)
@@ -55,6 +56,15 @@ front <- yaml.load(paste(lines[2:3],collapse="\n"))
 stopifnot(front$name==meta$name,nchar(meta$extensions$com.openai$interface$shortDescription)<=30L,
           sum(grepl(record$catalog_url,lines,fixed=TRUE))==1L)
 files <- c("plugin.json",skill)
+if(phase==11L) {
+  legacy.path <- ".codex-plugin/plugin.json"
+  legacy <- list(interface=meta$extensions$com.openai$interface,name=meta$name,version=version,
+                 description=meta$description,author=meta$author,keywords=list(),skills="./skills")
+  legacy$interface$longDescription <- meta$description
+  dir.create(file.path(temp,dirname(legacy.path)))
+  save_json(legacy,file.path(temp,legacy.path))
+  files <- c(files,legacy.path)
+}
 zipr(out,files,root=temp,include_directories=FALSE,mode="mirror")
 stopifnot(setequal(zip_list(out)$filename,files))
 cat(normalizePath(out,winslash="/"),"\n")
