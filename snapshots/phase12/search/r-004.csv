@@ -1,0 +1,75 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+rate,gho,indicator,legacy,AIR_5,AIR_5,Ambient air pollution attributable death rate (per 100 000 population),,,pending_verification
+rate,gho,indicator,legacy,AIR_51,AIR_51,Household air pollution attributable death rate (per 100 000 population),,,pending_verification
+rate,gho,indicator,xmart,AIR_52,AIR_52,"Household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+rate,gho,indicator,legacy,AIR_52,AIR_52,"Household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+rate,gho,indicator,xmart,BD_NOBC,BD_NOBC,Crude birth rate (births per 1000 population),,,pending_verification
+rate,gho,indicator,xmart,BD_NODC,BD_NODC,Crude death rate (deaths per 1000 population),,,pending_verification
+rate,gho,indicator,xmart,BD_TFFMLE,BD_TFFMLE,Total fertility rate (live births per woman),,,pending_verification
+rate,gho,indicator,legacy,CCO_WHS9_85,CCO_WHS9_85,Literacy rate among adults aged >= 15 years (%),,,pending_verification
+rate,gho,indicator,xmart,CC_LR,CC_LR,"Youth literacy rate, population 15-24 years (%)",,,pending_verification
+rate,gho,indicator,legacy,CHILDMORT10TO19,CHILDMORT10TO19,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+rate,gho,indicator,xmart,CHILDMORT5TO14,CHILDMORT5TO14,Mortality rate among children ages 5 to 14 years of age,,,pending_verification
+rate,gho,indicator,legacy,CHILDMORT5TO14,CHILDMORT5TO14,Mortality rate for 5-14 year-olds (probability of dying per 1000 children aged 5-14 years),,,pending_verification
+rate,gho,indicator,legacy,CHILDMORT_MORTALITY_10TO14,CHILDMORT_MORTALITY_10TO14,Mortality rate among children ages 10 to 14 years (per 1000 children aged 10),,,pending_verification
+rate,gho,indicator,legacy,CHOLERA_0000000003,CHOLERA_0000000003,Cholera case fatality rate,,,pending_verification
+rate,gho,indicator,xmart,COVID_SC2_TPR,COVID_SC2_TPR,SARS-CoV-2 test positivity rate,,,pending_verification
+rate,gho,indicator,xmart,COVID_TPR_LAST_UPDATE,COVID_TPR_LAST_UPDATE,Date of last update of SARS-CoV-2 test positivity rate,,,pending_verification
+rate,gho,indicator,xmart,DEATH_RATE_HOSP_PER1000,DEATH_RATE_HOSP_PER1000,Rate of deaths due to SARS-CoV-2 (per 1000),,,pending_verification
+rate,gho,indicator,legacy,EMFSAR,EMFSAR,Specific absorption rate (SAR) (W/kg),,,pending_verification
+rate,gho,indicator,legacy,GDO_q7x1_AVAIL,GDO_q7x1_AVAIL,Availability of dementia diagnostic rate,,,pending_verification
+rate,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of diagnosed (%),,,pending_verification
+rate,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of total infected (%),,,pending_verification
+rate,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) cumulative treatment rate as percentage of total infected, including cured  (%)",,,pending_verification
+rate,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100,HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100,Chronic hepatitis C (HCV) treatment rate as percentage of diagnosed (%),,,pending_verification
+rate,gho,indicator,legacy,HIV_NSP_COVERAGE_RATE,HIV_NSP_COVERAGE_RATE,NSP coverage among PWID per year (rate),,,pending_verification
+rate,gho,indicator,xmart,ICU_RATE_HOSP_PER1000,ICU_RATE_HOSP_PER1000,Rate of ICU admissions due to SARS-CoV-2 (per 1000),,,pending_verification
+rate,gho,indicator,legacy,LIFE_0000000029,LIFE_0000000029,nMx - age-specific death rate between ages x and x+n,,,pending_verification
+rate,gho,indicator,xmart,MALARIA_EST_MORTALITY,MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),,,pending_verification
+rate,gho,indicator,legacy,MALARIA_EST_MORTALITY,MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),,,pending_verification
+rate,gho,indicator,xmart,MDG_0000000001,MDG_0000000001,Infant mortality rate (per 1000 live births),,,pending_verification
+rate,gho,indicator,legacy,MDG_0000000001,MDG_0000000001,Infant mortality rate (probability of dying between birth and age 1 per 1000 live births),,,pending_verification
+rate,gho,indicator,xmart,MDG_0000000003,MDG_0000000003,Adolescent birth rate (per 1000 women),,,pending_verification
+rate,gho,indicator,legacy,MDG_0000000003,MDG_0000000003,Adolescent birth rate (per 1000 women),,,pending_verification
+rate,gho,indicator,xmart,MDG_0000000007,MDG_0000000007,Under-five mortality rate (per 1000 live births),,,pending_verification
+rate,gho,indicator,legacy,MDG_0000000007,MDG_0000000007,Under-five mortality rate (probability of dying by age 5 per 1000 live births),,,pending_verification
+rate,gho,indicator,legacy,MDG_0000000022,MDG_0000000022,Tuberculosis detection rate under DOTS (%),,,pending_verification
+rate,gho,indicator,legacy,MDG_0000000030,MDG_0000000030,Smear-positive tuberculosis case-detection rate (%),,,pending_verification
+rate,gho,indicator,legacy,MDG_0000000031,MDG_0000000031,Smear-positive tuberculosis treatment-success rate (%),,,pending_verification
+rate,gho,indicator,xmart,MERS_CFR,MERS_CFR,MERS Case Fatality Rate,,,pending_verification
+rate,gho,indicator,xmart,MERS_CFR_COM,MERS_CFR_COM,MERS Case Fatality Rate (Comorbidities),,,pending_verification
+rate,gho,indicator,xmart,MERS_CFR_ICU,MERS_CFR_ICU,MERS Case Fatality Rate (ICU),,,pending_verification
+rate,gho,indicator,xmart,MORTADO,MORTADO,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+rate,gho,indicator,legacy,MORTADO,MORTADO,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+rate,gho,indicator,xmart,M_Est_smk_curr_std,M_Est_smk_curr_std,Estimate of current tobacco smoking prevalence (%) (age-standardized rate),,,pending_verification
+rate,gho,indicator,legacy,M_def_1_prev_adult,M_def_1_prev_adult,Adult indicator 1 rate,,,pending_verification
+rate,gho,indicator,legacy,M_def_1_prev_youth,M_def_1_prev_youth,Youth indicator 1 rate,,,pending_verification
+rate,gho,indicator,legacy,M_def_2_prev_adult,M_def_2_prev_adult,Adult indicator 2 rate,,,pending_verification
+rate,gho,indicator,legacy,M_def_2_prev_youth,M_def_2_prev_youth,Youth indicator 2 rate,,,pending_verification
+rate,gho,indicator,legacy,M_smkless_prev_adult,M_smkless_prev_adult,Adult smokeless tobacco use indicator rate,,,pending_verification
+rate,gho,indicator,legacy,M_smkless_prev_youth,M_smkless_prev_youth,Youth smokeless tobacco use indicator rate,,,pending_verification
+rate,gho,indicator,legacy,NTD_LEPR13,NTD_LEPR13,New leprosy child case detection rate (less than 15 years of age) per 1 000 000 child population,,,pending_verification
+rate,gho,indicator,legacy,NTD_LEPR2,NTD_LEPR2,New leprosy case detection rate per 1 000 000 population,,,pending_verification
+rate,gho,indicator,legacy,NTD_LEPR4,NTD_LEPR4,Leprosy registered prevalence rate per 1 000 000 population,,,pending_verification
+rate,gho,indicator,legacy,NTD_LEPR7,NTD_LEPR7,Leprosy - New leprosy cases with G2D rate per 1 000 000 population,,,pending_verification
+rate,gho,indicator,legacy,ORAL_HEALTH_CANCER_LIPORALCAVITY_100K,ORAL_HEALTH_CANCER_LIPORALCAVITY_100K,Incidence rate of lip and oral cavity cancer (per 100 000 population),,,pending_verification
+rate,gho,indicator,legacy,PRETERMBIRTH_RATE,PRETERMBIRTH_RATE,Preterm birth rate (per 100 live births),,,pending_verification
+rate,gho,indicator,legacy,PRISON_D3_DEATHS_COVID_MRATE,PRISON_D3_DEATHS_COVID_MRATE,In-prison COVID-19 mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+rate,gho,indicator,legacy,PRISON_D3_DEATHS_DRUG_MRATE,PRISON_D3_DEATHS_DRUG_MRATE,In-prison drug overdose mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+rate,gho,indicator,legacy,PRISON_D3_DEATHS_SUICIDE_MRATE,PRISON_D3_DEATHS_SUICIDE_MRATE,In-prison suicide mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+rate,gho,indicator,xmart,RS_198,RS_198,Road traffic mortality rate (per 100 000 population),,,pending_verification
+rate,gho,indicator,legacy,RS_198,RS_198,Estimated road traffic death rate (per 100 000 population),,,pending_verification
+rate,gho,indicator,legacy,RS_212,RS_212,Seat-belt wearing rate (%),,,pending_verification
+rate,gho,indicator,legacy,R_afford_trend_growth_rate,R_afford_trend_growth_rate,Affordability - trend growth rate,,,pending_verification
+rate,gho,indicator,legacy,RateCS,RateCS,"Congenital syphilis rate per 100 000 live births, reported",,,pending_verification
+rate,gho,indicator,legacy,SA_0000001432,SA_0000001432,"Age-standardized DALYs, prematurity and low birth rate, per 100,000",,,pending_verification
+rate,gho,indicator,legacy,SA_0000001451,SA_0000001451,"Age-standardized death rates, prematurity and low birth rate, per 100,000",,,pending_verification
+rate,gho,indicator,legacy,SDGAIRBOD,SDGAIRBOD,Ambient and household air pollution attributable death rate (per 100 000 population),,,pending_verification
+rate,gho,indicator,xmart,SDGAIRBODA,SDGAIRBODA,Age-standardized mortality rate attributed to household and ambient air pollution (per 100 000 population),,,pending_verification
+rate,gho,indicator,legacy,SDGAIRBODA,SDGAIRBODA,"Ambient and household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+rate,gho,indicator,legacy,SDGDISASTER,SDGDISASTER,Average death rate due to natural disasters (per 100 000 population),,,pending_verification
+rate,gho,indicator,xmart,SDGPOISON,SDGPOISON,Mortality rate from unintentional poisoning (per 100 000 population),,,pending_verification
+rate,gho,indicator,legacy,SDGPOISON,SDGPOISON,Mortality rate attributed to unintentional poisoning (per 100 000 population),,,pending_verification
+rate,gho,indicator,xmart,SDGSUICIDE,SDGSUICIDE,Suicide mortality rate (per 100 000 population),,,pending_verification
+rate,gho,indicator,xmart,SDGWSHBOD,SDGWSHBOD,Mortality rate attributed to exposure to unsafe WASH services (per 100 000 population),,,pending_verification
+rate,gho,indicator,legacy,SDGWSHBOD,SDGWSHBOD,Mortality rate attributed to exposure to unsafe WASH services (per 100 000 population) (SDG 3.9.2),,,pending_verification

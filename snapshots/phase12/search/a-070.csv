@@ -1,0 +1,49 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+average,sdg,indicator,unsdg,17.10.1,17.10.1,Worldwide weighted tariff-average,,,pending_verification
+average,sdg,indicator,unsdg,17.12.1,17.12.1,"Weighted average tariffs faced by developing countries, least developed countries and small island developing States",,,pending_verification
+average,sdg,indicator,unsdg,2.3.2,2.3.2,"Average income of small-scale food producers, by sex and indigenous status",,,pending_verification
+average,sdg,indicator,unsdg,8.5.1,8.5.1,"Average hourly earnings of employees, by sex, age, occupation and persons with disabilities",,,pending_verification
+average,sdg,series,unsdg,EN_ACS_URB_OPENSP,11.7.1,Average share of urban population with convenient access to open public spaces (%),,,pending_verification
+average,sdg,series,unsdg,EN_URB_OPENSP,11.7.1,Average share of the built-up area of cities that is open space for public use for all (%),,,pending_verification
+average,sdg,series,unsdg,ER_MRN_MPA,14.5.1,Average proportion of Marine Key Biodiversity Areas (KBAs) covered by protected areas (%),,,pending_verification
+average,sdg,series,unsdg,ER_OAW_MNACD,14.3.1,Average marine acidity (pH) measured at agreed suite of representative sampling stations,,,pending_verification
+average,sdg,series,unsdg,ER_PTD_FRHWTR,15.1.2,Average proportion of Freshwater Key Biodiversity Areas (KBAs) covered by protected areas (%),,,pending_verification
+average,sdg,series,unsdg,ER_PTD_MTN,15.4.1,Average proportion of Mountain Key Biodiversity Areas (KBAs) covered by protected areas (%),,,pending_verification
+average,sdg,series,unsdg,ER_PTD_TERR,15.1.2,Average proportion of Terrestrial Key Biodiversity Areas (KBAs) covered by protected areas (%),,,pending_verification
+average,sdg,series,unsdg,SD_MDP_ANDI,1.2.2,Average proportion of deprivations for people multidimensionally poor (%),,,pending_verification
+average,sdg,series,unsdg,SD_MDP_ANDIHH,1.2.2,Average share of weighted deprivations of total households (intensity) (%),,,pending_verification
+average,sdg,series,unsdg,SI_AGR_LSFP,2.3.2,"Average income of large-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+average,sdg,series,unsdg,SI_AGR_SSFP,2.3.2,"Average income of small-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+average,sdg,series,unsdg,SI_RMT_COST,10.c.1,Average remittance costs of sending $200 to a receiving country as a proportion of the amount remitted (%),,,pending_verification
+average,sdg,series,unsdg,SI_RMT_COST_BC,10.c.1,Average remittance costs of sending $200 in a corridor as a proportion of the amount remitted (%),,,pending_verification
+average,sdg,series,unsdg,SI_RMT_COST_SC,10.c.1,SmaRT average remittance costs of sending $200 in a corridor as a proportion of the amount remitted (%),,,pending_verification
+average,sdg,series,unsdg,SI_RMT_COST_SND,10.c.1,Average remittance costs of sending $200 for a sending country as a proportion of the amount remitted (%),,,pending_verification
+average,sdg,series,unsdg,SL_EMP_EARN,8.5.1,Average hourly earnings of employees by sex and occupation (local currency),,,pending_verification
+average,sdg,series,unsdg,TM_TAX_DMFN,17.12.1,"Average tariff applied by developed countries, most-favored nation status, by type of product (%)",,,pending_verification
+average,sdg,series,unsdg,TM_TAX_DPRF,17.12.1,"Average tariff applied by developed countries, preferential status, by type of product (%)",,,pending_verification
+average,sdg,series,unsdg,TM_TAX_WMFN,17.10.1,"Worldwide weighted tariff-average, most-favoured-nation status, by type of product (%)",,,pending_verification
+average,sdg,series,unsdg,TM_TAX_WMPS,17.10.1,"Worldwide weighted tariff-average, preferential status, by type of product (%)",,,pending_verification
+avoid,gho,indicator,legacy,EQ_CONDOMUSE,EQ_CONDOMUSE,People who identify the use of condoms as a way to avoid AIDS (%),,,pending_verification
+aware,gho,indicator,xmart,2020_HH_9.1.1,2020_HH_9.1.1,Adoption of “AWaRe” classification of antibiotics in the National Essential Medicines List,,,pending_verification
+aware,gho,indicator,xmart,GLASSAMC_AWARE,GLASSAMC_AWARE,Pattern of antibiotic consumption at national level (relative consumption by AWaRe classification),,,pending_verification
+aware,gho,indicator,legacy,GLASSAMC_AWARE,GLASSAMC_AWARE,Pattern of antibiotic consumption at national level (relative use by AWaRe classification),,,pending_verification
+aware,gho,indicator,legacy,GLASSAMC_GPW13_T4B,GLASSAMC_GPW13_T4B,≥70% of total antibiotic use being from WHO AWaRe Access group antibiotics (70% Access target),,,pending_verification
+awareness,gho,indicator,xmart,2019_OH_6.1,2019_OH_6.1,Raising awareness and understanding of AMR risks and response,,,pending_verification
+awareness,gho,indicator,xmart,2022_OH_2.9.1a,2022_OH_2.9.1a,[Human Health] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+awareness,gho,indicator,xmart,2022_OH_2.9.1b,2022_OH_2.9.1b,[Terrestrial Animal Health]Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+awareness,gho,indicator,xmart,2022_OH_2.9.1c,2022_OH_2.9.1c,[Aquatic Animal Health]Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+awareness,gho,indicator,xmart,2022_OH_2.9.1d,2022_OH_2.9.1d,[Plant Health] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+awareness,gho,indicator,xmart,2022_OH_2.9.1e,2022_OH_2.9.1e,[Food Production] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+awareness,gho,indicator,xmart,2022_OH_2.9.1f,2022_OH_2.9.1f,[Food Safety] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+awareness,gho,indicator,xmart,2022_OH_2.9.1g,2022_OH_2.9.1g,[Environment] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+awareness,gho,indicator,legacy,GDO_q13x1,GDO_q13x1,Existence of at least one functioning dementia awareness campaign,,,pending_verification
+awareness,gho,indicator,legacy,GDO_q13x1x1,GDO_q13x1x1,Implementation level [national/subnational] of dementia awareness campaign,,,pending_verification
+awareness,gho,indicator,legacy,NCD_CCS_DIET_AWARE,NCD_CCS_DIET_AWARE,Implementation of a nutrition public awareness program,,,pending_verification
+awareness,gho,indicator,legacy,NCD_CCS_dietpaaware,NCD_CCS_dietpaaware,Implementation of diet and/or physical activity public awareness program,,,pending_verification
+awareness,gho,indicator,legacy,NCD_CCS_paaware,NCD_CCS_paaware,Implementation of physical activity public awareness program,,,pending_verification
+awareness,gho,indicator,legacy,SA_0000001647,SA_0000001647,Awareness activities,,,pending_verification
+awareness,gho,indicator,legacy,SA_0000001647_ARCHIVED,SA_0000001647_ARCHIVED,Awareness activities,,,pending_verification
+azithromycin,gho,indicator,xmart,GASPRSAZM,GASPRSAZM,Proportion of isolates with resistance to azithromycin reported to WHO-GASP,,,pending_verification
+azithromycin,gho,indicator,legacy,GASPRSAZM,GASPRSAZM,Proportion of isolates with resistance to azithromycin reported to WHO-GASP,,,pending_verification
+azithromycin,gho,indicator,xmart,GASPTIAZM,GASPTIAZM,Number of isolates tested for azithromycin,,,pending_verification
+azithromycin,gho,indicator,legacy,GASPTIAZM,GASPTIAZM,Number of isolates tested for azithromycin,,,pending_verification

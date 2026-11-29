@@ -1,0 +1,50 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+30,ghe,cause,xmart,30,30,Tuberculosis,,,pending_verification
+30,gho,indicator,legacy,NCDMORT3070,NCDMORT3070,"Probability (%) of dying between age 30 and exact age 70 from any of cardiovascular disease, cancer, diabetes, or chronic respiratory disease",,,pending_verification
+30,gho,indicator,legacy,NCD_BMI_30A,NCD_BMI_30A,"Obesity among adults, BMI ≥ 30 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+30,gho,indicator,legacy,NCD_BMI_30C,NCD_BMI_30C,"Obesity among adults, BMI ≥ 30 kg/m2 (crude estimate) (%)",,,pending_verification
+30,gho,indicator,legacy,NCD_CXCA_SCREENED_WITHIN_TIMEPERIOD,NCD_CXCA_SCREENED_WITHIN_TIMEPERIOD,Prevalence of cervical cancer screening among women aged 30-49 years (%),,,pending_verification
+30,gho,indicator,legacy,NCD_HYP_CONTROL_A,NCD_HYP_CONTROL_A,"Hypertension effective treatment coverage (controlled hypertension )among adults aged 30-79, age-standardized (%)",,,pending_verification
+30,gho,indicator,legacy,NCD_HYP_CONTROL_C,NCD_HYP_CONTROL_C,"Hypertension: effective treatment coverage (controlled hypertension) among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+30,gho,indicator,legacy,NCD_HYP_DIAGNOSIS_A,NCD_HYP_DIAGNOSIS_A,"Hypertension: diagnosis coverage among adults aged 30-79 with hypertension, age-standardized (%)",,,pending_verification
+30,gho,indicator,legacy,NCD_HYP_DIAGNOSIS_C,NCD_HYP_DIAGNOSIS_C,"Hypertension: diagnosis coverage among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+30,gho,indicator,xmart,NCD_HYP_PREVALENCE_A,NCD_HYP_PREVALENCE_A,Age-standardized prevalence of hypertension among adults aged 30 to 79 years (%),,,pending_verification
+30,gho,indicator,legacy,NCD_HYP_PREVALENCE_A,NCD_HYP_PREVALENCE_A,"Hypertension among adults aged 30-79 years, prevalence, age-standardized",,,pending_verification
+30,gho,indicator,legacy,NCD_HYP_PREVALENCE_C,NCD_HYP_PREVALENCE_C,"Hypertension among adults aged 30-79 years, prevalence, crude",,,pending_verification
+30,gho,indicator,legacy,NCD_HYP_TREATMENT_A,NCD_HYP_TREATMENT_A,"Hypertension treatment coverage among adults aged 30-79 with hypertension, age-standardized (%)",,,pending_verification
+30,gho,indicator,legacy,NCD_HYP_TREATMENT_C,NCD_HYP_TREATMENT_C,"Hypertension treatment coverage among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+30,gho,indicator,legacy,PRISON_F1_BMI30_TOT,PRISON_F1_BMI30_TOT,In-prison people who have BMI >= 30 (number of prisoners who are obese),,,pending_verification
+30,gho,indicator,legacy,SA_0000001415_ARCHIVED,SA_0000001415_ARCHIVED,"Alcohol, heavy episodic drinking (population) past 30 days (%)",,,pending_verification
+30,gho,indicator,legacy,SA_0000001416,SA_0000001416,"Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%), age-standardized",,,pending_verification
+30,gho,indicator,legacy,SA_0000001416_ARCHIVED,SA_0000001416_ARCHIVED,"Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%)",,,pending_verification
+30,gho,indicator,legacy,SA_0000001739,SA_0000001739,"Alcohol, heavy episodic drinking (15+) past 30 days (%), age-standardized",,,pending_verification
+30,gho,indicator,legacy,SA_0000001739_ARCHIVED,SA_0000001739_ARCHIVED,"Alcohol, heavy episodic drinking (15+) past 30 days (%), age-standardized with 95%CI",,,pending_verification
+30,gho,indicator,legacy,SA_0000001783,SA_0000001783,"15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+30,gho,indicator,legacy,SA_0000001783_ARCHIVED,SA_0000001783_ARCHIVED,"15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+30,gho,indicator,legacy,SA_0000001786,SA_0000001786,"13-15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+30,gho,indicator,legacy,SA_0000001786_ARCHIVED,SA_0000001786_ARCHIVED,"13-15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+30,gho,indicator,legacy,SA_0000001819,SA_0000001819,Heavy episodic drinking (youth 15 -19 years) past 30 days (%),,,pending_verification
+30,gho,indicator,legacy,SA_0000001820,SA_0000001820,"Heavy episodic drinking (youth 15 -19 years), drinkers only, past 30 days (%)",,,pending_verification
+30,gho,indicator,legacy,VIOLENCE_BULLIED,VIOLENCE_BULLIED,"Bullied, past 30 days (%)",,,pending_verification
+30,gho,indicator,xmart,WCAH_SBOMD30D,WCAH_SBOMD30D,Proportion of students who were bullied on one or more days during the past 30 days,,,pending_verification
+30,gho,indicator,legacy,obesewm,obesewm,"Obesity prevalence in non-pregnant women aged 15-49 years, BMI >= 30 (%)",,,pending_verification
+300,ghe,cause,xmart,300,300,Dengue,,,pending_verification
+310,ghe,cause,xmart,310,310,Trachoma,,,pending_verification
+315,ghe,cause,xmart,315,315,Yellow fever,,,pending_verification
+320,ghe,cause,xmart,320,320,Rabies,,,pending_verification
+330,ghe,cause,xmart,330,330,Intestinal nematode infections,,,pending_verification
+340,ghe,cause,xmart,340,340,Ascariasis,,,pending_verification
+350,ghe,cause,xmart,350,350,Trichuriasis,,,pending_verification
+36,gho,indicator,legacy,SE_DEV_ONTRK,SE_DEV_ONTRK,"Children aged 36-59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development and learning (%)",,,pending_verification
+36,sdg,series,unsdg,SE_DEV_ONTRK,4.2.1,"Proportion of children aged 36−59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development, and learning (% of children aged 36-59 months)",,,pending_verification
+360,ghe,cause,xmart,360,360,Hookworm disease,,,pending_verification
+362,ghe,cause,xmart,362,362,Food-bourne trematodes,,,pending_verification
+365,ghe,cause,xmart,365,365,Leprosy,,,pending_verification
+370,ghe,cause,xmart,370,370,Other infectious diseases,,,pending_verification
+380,ghe,cause,xmart,380,380,Respiratory infections,,,pending_verification
+390,ghe,cause,xmart,390,390,Lower respiratory infections,,,pending_verification
+395,ghe,cause,xmart,395,395,COVID-19,,,pending_verification
+3g,sdg,series,unsdg,IT_MOB_3GNTWK,9.c.1,Proportion of population covered by at least a 3G mobile network (%),,,pending_verification
+3rd,gho,indicator,xmart,PCV3,PCV3,Pneumococcal conjugate 3rd dose (PCV3) immunization coverage among 1 year olds (%),pcv3,pcv3,published
+3rd,sdg,series,unsdg,SH_ACS_PCV3,3.b.1,Proportion of the target population who received a 3rd dose of pneumococcal conjugate (PCV3) vaccine (%),,,pending_verification
+3rd,sdg,series,unsdg,SH_BLD_ECOLI,3.d.2,"Percentage of bloodstream infection due to Escherichia coli resistant to 3rd-generation cephalosporin (e.g., ESBL- E. coli) among patients seeking care and whose blood sample is taken and tested (%)",,,pending_verification

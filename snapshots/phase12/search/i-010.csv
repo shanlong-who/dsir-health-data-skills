@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+income,gho,indicator,legacy,FINPROTECTION_IMP_PREL_LEVEL_SH,FINPROTECTION_IMP_PREL_LEVEL_SH,"Total population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, regional, global)",,,pending_verification
+income,gho,indicator,legacy,RS_193,RS_193,Income level,,,pending_verification
+income,gho,indicator,legacy,RS_576,RS_576,Gross national income per capita (Atlas method),,,pending_verification
+income,gho,indicator,legacy,TB_cc_prct,TB_cc_prct,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB.,,,pending_verification
+income,gho,indicator,legacy,TB_cc_prct_DRTB,TB_cc_prct_DRTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DR-TB.,,,pending_verification
+income,gho,indicator,legacy,TB_cc_prct_DSTB,TB_cc_prct_DSTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DS-TB.,,,pending_verification
+income,gho,indicator,legacy,TB_cc_prct_Q1,TB_cc_prct_Q1,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q1 (lowest) income or expenditure quantile.,,,pending_verification
+income,gho,indicator,legacy,TB_cc_prct_Q2,TB_cc_prct_Q2,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q2 income or expenditure quantile.,,,pending_verification
+income,gho,indicator,legacy,TB_cc_prct_Q3,TB_cc_prct_Q3,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q3 income or expenditure quantile.,,,pending_verification
+income,gho,indicator,legacy,TB_cc_prct_Q4,TB_cc_prct_Q4,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q4 income or expenditure quantile.,,,pending_verification
+income,gho,indicator,legacy,TB_cc_prct_Q5,TB_cc_prct_Q5,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q5 (highest) income or expenditure quantile.,,,pending_verification
+income,gho,indicator,xmart,TB_pcs_cc_prct,TB_pcs_cc_prct,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB,,,pending_verification
+income,gho,indicator,xmart,TB_pcs_income_change_prct,TB_pcs_income_change_prct,Percent of change in self-reported household Income change before TB to during TB,,,pending_verification
+income,gho,indicator,xmart,TB_pcs_income_hh_mean,TB_pcs_income_hh_mean,Mean self-reported monthly household income before and during TB episode,,,pending_verification
+income,gho,indicator,xmart,TB_pcs_risk_factors_or,TB_pcs_risk_factors_or,Risk factors associated with facing costs >20% of household income or expenditure due to TB,,,pending_verification
+income,gho,indicator,legacy,WHS9_93,WHS9_93,Gross national income per capita (PPP int. $),,,pending_verification
+income,sdg,indicator,unsdg,1.a.1,1.a.1,Total official development assistance grants that focus on poverty reduction as a share of the recipient country’s gross national income,,,pending_verification
+income,sdg,indicator,unsdg,10.1.1,10.1.1,Growth rates of household expenditure or income per capita among the bottom 40 per cent of the population and the total population,,,pending_verification
+income,sdg,indicator,unsdg,10.2.1,10.2.1,"Proportion of people living below 50 per cent of median income, by sex, age and persons with disabilities",,,pending_verification
+income,sdg,indicator,unsdg,10.7.1,10.7.1,Recruitment cost borne by employee as a proportion of monthly income earned in country of destination,,,pending_verification
+income,sdg,indicator,unsdg,17.2.1,17.2.1,"Net official development assistance, total and to least developed countries, as a proportion of the Organization for Economic Cooperation and Development (OECD) Development Assistance Committee donors’ gross national income (GNI)",,,pending_verification
+income,sdg,indicator,unsdg,17.4.1,17.4.1,"Debt service as a proportion of exports of goods, services and primary income",,,pending_verification
+income,sdg,indicator,unsdg,2.3.2,2.3.2,"Average income of small-scale food producers, by sex and indigenous status",,,pending_verification
+income,sdg,series,unsdg,AG_LND_NFI,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of net farm income (%),,,pending_verification
+income,sdg,series,unsdg,DT_TDS_DECT,17.4.1,"Debt service as a proportion of exports of goods, services and primary income (%)",,,pending_verification
+income,sdg,series,unsdg,SI_AGR_LSFP,2.3.2,"Average income of large-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+income,sdg,series,unsdg,SI_AGR_SSFP,2.3.2,"Average income of small-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+income,sdg,series,unsdg,SI_HEI_TOTL,10.1.1,Growth rates of household expenditure or income per capita (%),,,pending_verification
+income,sdg,series,unsdg,SI_POV_50MI,10.2.1,Proportion of people living below 50 percent of median income (%),,,pending_verification
+increase,gho,indicator,legacy,FINPROTECTION_IMP_PG_190,FINPROTECTION_IMP_PG_190,"Increase in poverty gap due to household health expenditures at the $1.90 a day poverty line, in cents of international dollars",,,pending_verification
+increase,gho,indicator,legacy,FINPROTECTION_IMP_PG_190_STD,FINPROTECTION_IMP_PG_190_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $1.90 a-day poverty line (%)",,,pending_verification
+increase,gho,indicator,legacy,FINPROTECTION_IMP_PG_215_STD,FINPROTECTION_IMP_PG_215_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $2.15 a-day poverty line (%, national, rural, urban)",,,pending_verification
+increase,gho,indicator,legacy,FINPROTECTION_IMP_PG_310,FINPROTECTION_IMP_PG_310,"Increase in poverty gap due to household health expenditures at the $3.10a day poverty line, in cents of international dollars",,,pending_verification
+increase,gho,indicator,legacy,FINPROTECTION_IMP_PG_310_STD,FINPROTECTION_IMP_PG_310_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $3.20 a-day poverty line (%, national, rural, urban)",,,pending_verification
+increase,gho,indicator,legacy,FINPROTECTION_IMP_PG_365_STD,FINPROTECTION_IMP_PG_365_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $3.65 a-day poverty line (%, national, rural, urban)",,,pending_verification
+increase,gho,indicator,legacy,FINPROTECTION_IMP_PG_RELPL_STD,FINPROTECTION_IMP_PG_RELPL_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of a relative poverty line - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+increase,sdg,indicator,unsdg,11.a.1,11.a.1,Number of countries that have national urban policies or regional development plans that (a) respond to population dynamics; (b) ensure balanced territorial development; and (c) increase local fiscal space,,,pending_verification
+increase,sdg,series,unsdg,SD_CPA_UPRDP,11.a.1,Countries that have national urban policies or regional development plans that respond to population dynamics; ensure balanced territorial development; and increase local fiscal space (1 = YES; 0 = NO),,,pending_verification
+increased,gho,indicator,legacy,R_excise_incr,R_excise_incr,Tobacco excises increased over the survey period,,,pending_verification
+incurred,gho,indicator,xmart,TB_pcs_cat_total_mean,TB_pcs_cat_total_mean,Mean cost incurred by TB-affected households,,,pending_verification
+indentifying,gho,indicator,legacy,E_compl_e12,E_compl_e12,Compliance with ban on indentifying non-tobacco products with tobacco brand names (score),,,pending_verification
+independent,sdg,indicator,unsdg,16.a.1,16.a.1,Existence of independent national human rights institutions in compliance with the Paris Principles,,,pending_verification
+independent,sdg,series,unsdg,SG_NHR_IMPL,16.a.1,Proportion of countries with independent National Human Rights Institutions in compliance with the Paris Principles (%),,,pending_verification
+independently,sdg,series,unsdg,AG_LND_FRSTCERT,15.2.1,Forest area certified under an independently verified certification scheme (thousands of hectares),,,pending_verification
+index,gho,indicator,xmart,AGE_OBESITY,AGE_OBESITY,Mean Body Mass Index,,,pending_verification
+index,gho,indicator,legacy,CCO_2,CCO_2,Human development index rank,,,pending_verification
+index,gho,indicator,legacy,CCO_3,CCO_3,Gender inequality index rank,,,pending_verification
+index,gho,indicator,xmart,HEP_IDX,HEP_IDX,HEP index,,,pending_verification
+index,gho,indicator,xmart,HEP_IDX_CONTRIBUTION,HEP_IDX_CONTRIBUTION,HEP index,,,pending_verification
+index,gho,indicator,legacy,ITU_IDI,ITU_IDI,ICT Development Index (IDI),,,pending_verification
+index,gho,indicator,legacy,ITU_IDI_RANK,ITU_IDI_RANK,ICT Development Index (IDI) rank,,,pending_verification
+index,gho,indicator,legacy,SCORE_INDEX_IMPROVED_HIS,SCORE_INDEX_IMPROVED_HIS,"Countries that improved health information systems, measured by the SCORE Index",,,pending_verification
+index,gho,indicator,legacy,SUD_SERVICECAPACITYINDEX,SUD_SERVICECAPACITYINDEX,Service Capacity Index for Substance Use Disorders (SCI-SUD),,,pending_verification
+index,gho,indicator,xmart,TB_wb_gini_index,TB_wb_gini_index,GINI index,,,pending_verification
+index,gho,indicator,legacy,UHC_AVAILABILITY_SCORE,UHC_AVAILABILITY_SCORE,Primary data availability for UHC Service Coverage Index (SDG 3.8.1) (%),,,pending_verification
+index,gho,indicator,legacy,UHC_DATA_AVAIL_CODE,UHC_DATA_AVAIL_CODE,Data availability for UHC index of essential service coverage (ranking),,,pending_verification
+index,gho,indicator,legacy,UHC_INDEX_ACTUAL,UHC_INDEX_ACTUAL,Index of Essential Service Coverage (Actual),,,pending_verification
+index,gho,indicator,xmart,UHC_INDEX_REPORTED,UHC_INDEX_REPORTED,UHC service coverage index,uhc,,published
+index,gho,indicator,legacy,UHC_INDEX_REPORTED,UHC_INDEX_REPORTED,UHC Service Coverage Index (SDG 3.8.1),,,pending_verification
+index,gho,indicator,legacy,UHC_SCI_CAPACITY,UHC_SCI_CAPACITY,UHC Service Coverage sub-index on service capacity and access,,,pending_verification
+index,gho,indicator,legacy,UHC_SCI_INFECT,UHC_SCI_INFECT,UHC Service Coverage sub-index on infectious diseases,,,pending_verification
+index,gho,indicator,legacy,UHC_SCI_NCD,UHC_SCI_NCD,UHC Service Coverage sub-index on noncommunicable diseases,,,pending_verification
+index,gho,indicator,legacy,UHC_SCI_RMNCH,UHC_SCI_RMNCH,"UHC Service Coverage sub-index on reproductive, maternal, newborn and child health",,,pending_verification

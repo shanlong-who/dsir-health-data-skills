@@ -1,0 +1,78 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+ie,gho,indicator,legacy,W26_plain_packaging_C,W26_plain_packaging_C,Plain packaging of smokeless tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+if,gho,indicator,xmart,2022_OH_2.3.a,2022_OH_2.3.a,"If the national AMR plan has/or is about to expire, is the country in the process of revising the national AMR action plan or developing a new one?",,,pending_verification
+if,gho,indicator,legacy,GOE_Q176,GOE_Q176,Which allows individuals to demand that their own data be corrected when held in an EHR if it is known to be inaccurate,,,pending_verification
+if,gho,indicator,legacy,RADON_Q702,RADON_Q702,Mandatory mitigation measures if legal value is exceeded (existing buildings),,,pending_verification
+if,gho,indicator,legacy,R_admin_duty_free_allowance,R_admin_duty_free_allowance,"Tax administration: If duty free imports are limited, duty free allowance (number of cigarette sticks)",,,pending_verification
+if,gho,indicator,legacy,TAXBEV_ALCOHOLBASEDTIERED,TAXBEV_ALCOHOLBASEDTIERED,"If tiered on the beverage, the tiers are alcohol-based",,,pending_verification
+if,gho,indicator,legacy,TAXBEV_SUGARBASEDTIERED,TAXBEV_SUGARBASEDTIERED,"If tiered on the beverage, the tiers are sugar-content-based",,,pending_verification
+ifpa,sdg,series,unsdg,AG_FPA_CFPI,2.c.1,"Indicator of Food Price Anomalies (IFPA), by Consumer Food Price Index",,,pending_verification
+ifpa,sdg,series,unsdg,AG_FPA_COMM,2.c.1,"Indicator of Food Price Anomalies (IFPA), by type of product",,,pending_verification
+ihr,gho,indicator,legacy,FOODSAFETY_IHR_PERCENT,FOODSAFETY_IHR_PERCENT,Food safety IHR (%),,,pending_verification
+ihr,gho,indicator,legacy,IHRSPAR2_C01,IHRSPAR2_C01,"Policy, Legal and normative Instruments to implement IHR",,,pending_verification
+ihr,gho,indicator,legacy,IHRSPAR2_C02,IHRSPAR2_C02,"IHR Coordination, National IHR Focal Point functions and advocacy",,,pending_verification
+ihr,gho,indicator,legacy,IHRSPAR_CAPACITY02,IHRSPAR_CAPACITY02,IHR Coordination and National IHR Focal Point Functions,,,pending_verification
+ihr,sdg,indicator,unsdg,3.d.1,3.d.1,International Health Regulations (IHR) capacity and health emergency preparedness,,,pending_verification
+ihr,sdg,series,unsdg,SH_IHR_CAPS,3.d.1,"International Health Regulations (IHR) capacity, by type of IHR capacity (%)",,,pending_verification
+ihr01,gho,indicator,legacy,IHR01,IHR01,Legislation,,,pending_verification
+ihr02,gho,indicator,legacy,IHR02,IHR02,Coordination,,,pending_verification
+ihr03,gho,indicator,legacy,IHR03,IHR03,Surveillance,,,pending_verification
+ihr04,gho,indicator,legacy,IHR04,IHR04,Response,,,pending_verification
+ihr05,gho,indicator,legacy,IHR05,IHR05,Preparedness,,,pending_verification
+ihr06,gho,indicator,legacy,IHR06,IHR06,Risk communication,,,pending_verification
+ihr07,gho,indicator,legacy,IHR07,IHR07,Human resources,,,pending_verification
+ihr08,gho,indicator,legacy,IHR08,IHR08,Laboratory,,,pending_verification
+ihr09,gho,indicator,legacy,IHR09,IHR09,Points of entry,,,pending_verification
+ihr10,gho,indicator,legacy,IHR10,IHR10,Zoonosis,,,pending_verification
+ihr11,gho,indicator,legacy,IHR11,IHR11,Food safety,,,pending_verification
+ihr12,gho,indicator,legacy,IHR12,IHR12,Chemical,,,pending_verification
+ihr13,gho,indicator,legacy,IHR13,IHR13,Radionuclear,,,pending_verification
+ihrspar,gho,indicator,xmart,IHRSPAR,IHRSPAR,State Parties Self-Assessment Annual Reporting,,,pending_verification
+ihrspar2_c01,gho,indicator,legacy,IHRSPAR2_C01,IHRSPAR2_C01,"Policy, Legal and normative Instruments to implement IHR",,,pending_verification
+ihrspar2_c02,gho,indicator,legacy,IHRSPAR2_C02,IHRSPAR2_C02,"IHR Coordination, National IHR Focal Point functions and advocacy",,,pending_verification
+ihrspar2_c03,gho,indicator,legacy,IHRSPAR2_C03,IHRSPAR2_C03,Financing,,,pending_verification
+ihrspar2_c04,gho,indicator,legacy,IHRSPAR2_C04,IHRSPAR2_C04,Laboratory,,,pending_verification
+ihrspar2_c05,gho,indicator,legacy,IHRSPAR2_C05,IHRSPAR2_C05,Surveillance,,,pending_verification
+ihrspar2_c06,gho,indicator,legacy,IHRSPAR2_C06,IHRSPAR2_C06,Human resources,,,pending_verification
+ihrspar2_c07,gho,indicator,legacy,IHRSPAR2_C07,IHRSPAR2_C07,Health emergency management,,,pending_verification
+ihrspar2_c08,gho,indicator,legacy,IHRSPAR2_C08,IHRSPAR2_C08,Health services provision,,,pending_verification
+ihrspar2_c09,gho,indicator,legacy,IHRSPAR2_C09,IHRSPAR2_C09,Infection prevention and control (IPC),,,pending_verification
+ihrspar2_c10,gho,indicator,legacy,IHRSPAR2_C10,IHRSPAR2_C10,Risk communication and community engagement (RCCE),,,pending_verification
+ihrspar2_c11,gho,indicator,legacy,IHRSPAR2_C11,IHRSPAR2_C11,Points of entry (PoEs) and border health,,,pending_verification
+ihrspar2_c12,gho,indicator,legacy,IHRSPAR2_C12,IHRSPAR2_C12,Zoonotic diseases,,,pending_verification
+ihrspar2_c13,gho,indicator,legacy,IHRSPAR2_C13,IHRSPAR2_C13,Food safety,,,pending_verification
+ihrspar2_c14,gho,indicator,legacy,IHRSPAR2_C14,IHRSPAR2_C14,Chemical events,,,pending_verification
+ihrspar2_c15,gho,indicator,legacy,IHRSPAR2_C15,IHRSPAR2_C15,Radiation emergencies,,,pending_verification
+ihrspar_capacity01,gho,indicator,legacy,IHRSPAR_CAPACITY01,IHRSPAR_CAPACITY01,Legislation and Financing,,,pending_verification
+ihrspar_capacity02,gho,indicator,legacy,IHRSPAR_CAPACITY02,IHRSPAR_CAPACITY02,IHR Coordination and National IHR Focal Point Functions,,,pending_verification
+ihrspar_capacity03,gho,indicator,legacy,IHRSPAR_CAPACITY03,IHRSPAR_CAPACITY03,Zoonotic Events and the Human-animal Interface,,,pending_verification
+ihrspar_capacity04,gho,indicator,legacy,IHRSPAR_CAPACITY04,IHRSPAR_CAPACITY04,Food Safety (SPAR),,,pending_verification
+ihrspar_capacity05,gho,indicator,legacy,IHRSPAR_CAPACITY05,IHRSPAR_CAPACITY05,Laboratory (SPAR),,,pending_verification
+ihrspar_capacity06,gho,indicator,legacy,IHRSPAR_CAPACITY06,IHRSPAR_CAPACITY06,Surveillance (SPAR),,,pending_verification
+ihrspar_capacity07,gho,indicator,legacy,IHRSPAR_CAPACITY07,IHRSPAR_CAPACITY07,Human Resources (SPAR),,,pending_verification
+ihrspar_capacity08,gho,indicator,legacy,IHRSPAR_CAPACITY08,IHRSPAR_CAPACITY08,National Health Emergency Framework,,,pending_verification
+ihrspar_capacity09,gho,indicator,legacy,IHRSPAR_CAPACITY09,IHRSPAR_CAPACITY09,Health Service Provision,,,pending_verification
+ihrspar_capacity10,gho,indicator,legacy,IHRSPAR_CAPACITY10,IHRSPAR_CAPACITY10,Risk Communication (SPAR),,,pending_verification
+ihrspar_capacity11,gho,indicator,legacy,IHRSPAR_CAPACITY11,IHRSPAR_CAPACITY11,Points of Entry (SPAR),,,pending_verification
+ihrspar_capacity12,gho,indicator,legacy,IHRSPAR_CAPACITY12,IHRSPAR_CAPACITY12,Chemical Events,,,pending_verification
+ihrspar_capacity13,gho,indicator,legacy,IHRSPAR_CAPACITY13,IHRSPAR_CAPACITY13,Radiation Emergencies,,,pending_verification
+ii,gho,indicator,legacy,NCD_CCS_ARB,NCD_CCS_ARB,General availability of Angiotensin II receptor blockers (ARBs) in the public health sector,,,pending_verification
+ii,gho,indicator,legacy,NONNATIONAL_HEALTHCARE_ACCESS,NONNATIONAL_HEALTHCARE_ACCESS,Does the government provide non-national (including refugees and migrants) equal access to (i) essential and/or (ii) emergency health care,,,pending_verification
+ii,sdg,indicator,unsdg,12.8.1,12.8.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification
+ii,sdg,indicator,unsdg,13.3.1,13.3.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification
+ii,sdg,indicator,unsdg,4.1.1,4.1.1,"Proportion of children and young people (a) in grades 2/3; (b) at the end of primary; and (c) at the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex",,,pending_verification
+ii,sdg,indicator,unsdg,4.7.1,4.7.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification
+ileus,ghe,cause,xmart,1242,1242,Paralytic ileus and intestinal obstruction,,,pending_verification
+ill,gho,indicator,legacy,WHS10_9,WHS10_9,Ill-defined causes in cause-of-death registration (%),,,pending_verification
+ill,sdg,series,unsdg,VC_DSR_IJILN,1.5.1,Number of injured or ill people attributed to disasters (number),,,pending_verification
+ill,sdg,series,unsdg,VC_DSR_IJILN,11.5.1,Number of injured or ill people attributed to disasters (number),,,pending_verification
+ill,sdg,series,unsdg,VC_DSR_IJILN,13.1.1,Number of injured or ill people attributed to disasters (number),,,pending_verification
+illegal,gho,indicator,legacy,SA_0000001506,SA_0000001506,National legislation to prevent illegal alcohol,,,pending_verification
+illegal,gho,indicator,legacy,SA_0000001506_ARCHIVED,SA_0000001506_ARCHIVED,National legislation to prevent illegal alcohol,,,pending_verification
+illegal,gho,indicator,legacy,SA_0000001792,SA_0000001792,National legislation to prevent illegal alcohol sales,,,pending_verification
+illegal,sdg,indicator,unsdg,14.6.1,14.6.1,"Degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing",,,pending_verification
+illegal,sdg,series,unsdg,ER_REG_UNFCIM,14.6.1,"Progress by countries in the degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing (level of implementation: 1 lowest to 5 highest)",,,pending_verification
+illicit,sdg,indicator,unsdg,16.4.1,16.4.1,Total value of inward and outward illicit financial flows (in current United States dollars),,,pending_verification
+illicit,sdg,indicator,unsdg,16.4.2,16.4.2,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",,,pending_verification
+illicit,sdg,series,unsdg,DI_ILL_IN,16.4.1,Total value of inward illicit financial flows,,,pending_verification
+illicit,sdg,series,unsdg,DI_ILL_OUT,16.4.1,Total value of outward illicit financial flows,,,pending_verification

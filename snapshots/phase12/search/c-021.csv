@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+children,gho,indicator,xmart,NUTRITION_ANAEMIA_CHILDREN_PREV,NUTRITION_ANAEMIA_CHILDREN_PREV,Prevalence of anaemia among children under 5 years (%),,,pending_verification
+children,gho,indicator,legacy,NUTRITION_ANAEMIA_CHILDREN_PREV,NUTRITION_ANAEMIA_CHILDREN_PREV,Prevalence of anaemia in children aged 6-59 months (%),,,pending_verification
+children,gho,indicator,legacy,NUTRITION_ANT_HAZ_NE2,NUTRITION_ANT_HAZ_NE2,"Stunting prevalence among children under 5 years of age (% height-for-age <-2 SD), survey-based estimates",,,pending_verification
+children,gho,indicator,legacy,NUTRITION_ANT_WHZ_NE2,NUTRITION_ANT_WHZ_NE2,"Overweight prevalence among children under 5 years of age (% weight-for-height >+2 SD), survey-based estimates",,,pending_verification
+children,gho,indicator,legacy,NUTRITION_WASTING_TREATMENT,NUTRITION_WASTING_TREATMENT,Treatment of acutely malnourished children,,,pending_verification
+children,gho,indicator,xmart,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+children,gho,indicator,legacy,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+children,gho,indicator,xmart,NUTRITION_WH_2,NUTRITION_WH_2,Prevalence of wasting in children under 5 (%),,,pending_verification
+children,gho,indicator,legacy,NUTRITION_WH_2,NUTRITION_WH_2,"Wasting prevalence among children under 5 years of age (% weight-for-height <-2 SD), survey-based estimates",,,pending_verification
+children,gho,indicator,legacy,NUTRITION_WH_2_NUM,NUTRITION_WH_2_NUM,"Wasting among children under 5 years of age (weight-for-height <-2 SD), number (in thousands), survey-based estimates",,,pending_verification
+children,gho,indicator,legacy,NUTRITION_WH_3,NUTRITION_WH_3,"Severe wasted prevalence among children under 5 years of age (% weight-for-height <-3 SD), survey-based estimates",,,pending_verification
+children,gho,indicator,legacy,NUTSEVWASTINGNUM,NUTSEVWASTINGNUM,"Severe wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+children,gho,indicator,legacy,NUTSEVWASTINGPREV,NUTSEVWASTINGPREV,"Severe wasted prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+children,gho,indicator,legacy,NUTSTUNTINGNUM,NUTSTUNTINGNUM,"Stunting numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+children,gho,indicator,xmart,NUTSTUNTINGPREV,NUTSTUNTINGPREV,Prevalence of stunting in children under 5 (%),,,pending_verification
+children,gho,indicator,legacy,NUTSTUNTINGPREV,NUTSTUNTINGPREV,"Stunting prevalence among children under 5 years of age (% height-for-age <-2 SD), model-based estimates",,,pending_verification
+children,gho,indicator,legacy,NUTUNDERWEIGHTNUM,NUTUNDERWEIGHTNUM,"Underweight numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+children,gho,indicator,xmart,NUTUNDERWEIGHTPREV,NUTUNDERWEIGHTPREV,"Underweight prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+children,gho,indicator,legacy,NUTUNDERWEIGHTPREV,NUTUNDERWEIGHTPREV,"Underweight prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+children,gho,indicator,legacy,NUTWASTINGNUM,NUTWASTINGNUM,"Wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+children,gho,indicator,legacy,NUTWASTINGPREV,NUTWASTINGPREV,"Wasted prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+children,gho,indicator,legacy,NUT_BF_EIBF,NUT_BF_EIBF,"Early Initiation of Breastfeeding, Children born in the last 24 months",,,pending_verification
+children,gho,indicator,legacy,ORALHEALTH_UNTREATEDCARIESDECIDUOUS,ORALHEALTH_UNTREATEDCARIESDECIDUOUS,Prevalence of untreated caries of deciduous teeth in children 1-9 years (%),,,pending_verification
+children,gho,indicator,xmart,RC_BRU5,RC_BRU5,Proportion of children under 5 years of age whose births are registered (SDG 16.9.1),,,pending_verification
+children,gho,indicator,legacy,RSUD_10,RSUD_10,National survey on substance use among children and adolescents,,,pending_verification
+children,gho,indicator,legacy,RSUD_340,RSUD_340,Treatment programmes for children and adolescents with alcohol use disorders,,,pending_verification
+children,gho,indicator,legacy,RSUD_350,RSUD_350,Treatment programmes for children and adolescents with drug use disorders,,,pending_verification
+children,gho,indicator,legacy,RSUD_870,RSUD_870,Epidemiological data collection system for substance use among children and adolescents,,,pending_verification
+children,gho,indicator,legacy,RSUD_880,RSUD_880,Epidemiological data collection system for substance use among children and adolescents,,,pending_verification
+children,gho,indicator,legacy,RSUD_890,RSUD_890,Treatment programmes for children and adolescents with alcohol use disorders,,,pending_verification
+children,gho,indicator,legacy,RSUD_900,RSUD_900,Treatment programmes for children and adolescents with drug use disorders,,,pending_verification
+children,gho,indicator,legacy,SA_0000001715,SA_0000001715,Counselling to children in families with alcohol problems,,,pending_verification
+children,gho,indicator,xmart,SE_DEV_ONTRK,SE_DEV_ONTRK,"​Proportion of children aged 24 to 59 months who are developmentally on track in health, learning and psychosocial well-being, by sex. (SDG 4.2.1)",,,pending_verification
+children,gho,indicator,legacy,SE_DEV_ONTRK,SE_DEV_ONTRK,"Children aged 36-59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development and learning (%)",,,pending_verification
+children,gho,indicator,legacy,SE_G23_MATH,SE_G23_MATH,Proportion of children in grades 2/3 achieving at least a minimum proficiency level in mathematics (%),,,pending_verification
+children,gho,indicator,legacy,SE_G23_RDG,SE_G23_RDG,Proportion of children in grades 2/3 achieving at least a minimum proficiency level in reading (%),,,pending_verification
+children,gho,indicator,legacy,SE_LSC_MATH,SE_LSC_MATH,Proportion of children at the end of lower secondary achieving at least a minimum proficiency level in mathematics (%),,,pending_verification
+children,gho,indicator,legacy,SE_LSC_RDNG,SE_LSC_RDNG,Proportion of children at the end of lower secondary achieving at least a minimum proficiency level in reading (%),,,pending_verification
+children,gho,indicator,legacy,SE_PRM_MATH,SE_PRM_MATH,Proportion of children at the end of primary achieving at least a minimum proficiency level in mathematics (%),,,pending_verification
+children,gho,indicator,legacy,SE_PRM_RDNG,SE_PRM_RDNG,Proportion of children at the end of primary achieving at least a minimum proficiency level in reading (%),,,pending_verification
+children,gho,indicator,legacy,SG_REG_BRTH,SG_REG_BRTH,Proportion of children under 5 years of age whose births have been registered with a civil authority,,,pending_verification
+children,gho,indicator,legacy,SHS_1,SHS_1,Percentage of children under 15 years exposed to second-hand smoke,,,pending_verification
+children,gho,indicator,legacy,SHS_10,SHS_10,Second-hand smoke attributable DALYs ('000) in children under 5 years,,,pending_verification
+children,gho,indicator,legacy,SHS_11,SHS_11,Second-hand smoke attributable DALYs per 100'000 children under 5 years,,,pending_verification
+children,gho,indicator,legacy,SHS_8,SHS_8,Second-hand smoke attributable deaths ('000) in children under 5 years,,,pending_verification
+children,gho,indicator,legacy,SHS_9,SHS_9,Second-hand smoke attributable deaths per 100'000 children under 5 years,,,pending_verification
+children,gho,indicator,legacy,TB_e_inc_num_014,TB_e_inc_num_014,Number of incident tuberculosis cases in children aged 0 - 14,,,pending_verification
+children,gho,indicator,xmart,TB_sb_014_prct,TB_sb_014_prct,Percent of children among notified new and relapse TB cases,,,pending_verification
+children,gho,indicator,xmart,TECI_ORS,TECI_ORS,Proportion of children under five years old with diarrhoea receiving oral rehydration salts,,,pending_verification
+children,gho,indicator,xmart,TECI_ORSZINC,TECI_ORSZINC,Proportion of children under five years old with diarrhoea receiving oral rehydration salts and Zinc,,,pending_verification
+children,gho,indicator,legacy,TOTENV_10,TOTENV_10,Total environment attributable DALYs per 100'000 children under 5 years,,,pending_verification
+children,gho,indicator,legacy,TOTENV_11,TOTENV_11,Deaths attributable to the environment in children under 5 years (%),,,pending_verification
+children,gho,indicator,legacy,TOTENV_12,TOTENV_12,DALYs attributable to the environment in children under 5 years (%),,,pending_verification
+children,gho,indicator,legacy,TOTENV_7,TOTENV_7,Total environment attributable deaths ('000) in children under 5 years,,,pending_verification
+children,gho,indicator,legacy,TOTENV_70,TOTENV_70,Total environment attributable deaths in children under 5 years,,,pending_verification
+children,gho,indicator,legacy,TOTENV_8,TOTENV_8,Total environment attributable deaths per 100'000 children under 5 years,,,pending_verification
+children,gho,indicator,legacy,TOTENV_9,TOTENV_9,Total environment attributable DALYs ('000) in children under 5 years,,,pending_verification
+children,gho,indicator,legacy,TOTENV_90,TOTENV_90,Total environment attributable DALYs in children under 5 years,,,pending_verification
+children,gho,indicator,legacy,UNICEF_ORS,UNICEF_ORS,Children aged <5 years with diarrhoea receiving ORS (%),,,pending_verification
+children,gho,indicator,xmart,WCAH_ACT,WCAH_ACT,Proportion of children under five with fever receiving ACT (first-line antimalarial drug),,,pending_verification
+children,gho,indicator,xmart,WCAH_U5FHSM,WCAH_U5FHSM,Proportion of children under five years of age who had a fever and who had a finger or heel stick for malaria testing,,,pending_verification
+children,gho,indicator,xmart,WCAH_U5FSC,WCAH_U5FSC,Proportion of children under five years of age with fever for whom advice or treatment was sought,,,pending_verification
+children,gho,indicator,xmart,WCAH_U5ITMN,WCAH_U5ITMN,Proportion of children under five years of age who slept under an insecticide-treated mosquito net,,,pending_verification

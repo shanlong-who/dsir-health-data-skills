@@ -1,0 +1,74 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+birth,ghe,cause,xmart,510,510,Birth asphyxia and birth trauma,,,pending_verification
+birth,gho,indicator,xmart,BD_LE,BD_LE,Life expectancy at birth,,,pending_verification
+birth,gho,indicator,xmart,BD_NOBC,BD_NOBC,Crude birth rate (births per 1000 population),,,pending_verification
+birth,gho,indicator,xmart,CANUT_EIBF,CANUT_EIBF,Proportion of newborns put to the breast within one hour of birth,,,pending_verification
+birth,gho,indicator,xmart,CC_32,CC_32,National guideline/policy/law requires every birth to be registered,,,pending_verification
+birth,gho,indicator,xmart,CC_38,CC_38,Fee for birth registration,,,pending_verification
+birth,gho,indicator,xmart,CC_40,CC_40,National guideline/policy/law requires proof of a birth certificate as a precondition for access to health services,,,pending_verification
+birth,gho,indicator,xmart,CM_02,CM_02,Number of infant deaths (between birth and 11 months),,,pending_verification
+birth,gho,indicator,xmart,HEP_HBV_BIRTH_DOSE_COVERAGE,HEP_HBV_BIRTH_DOSE_COVERAGE,Hepatitis B birth dose vaccination coverage,,,pending_verification
+birth,gho,indicator,legacy,HRH_07,HRH_07,Number of traditional birth attendants,,,pending_verification
+birth,gho,indicator,legacy,LBW_NUMBER,LBW_NUMBER,Low birth weight number (in thousands),,,pending_verification
+birth,gho,indicator,legacy,LBW_PREVALENCE,LBW_PREVALENCE,Low birth weight prevalence (%),,,pending_verification
+birth,gho,indicator,legacy,MDG_0000000001,MDG_0000000001,Infant mortality rate (probability of dying between birth and age 1 per 1000 live births),,,pending_verification
+birth,gho,indicator,xmart,MDG_0000000003,MDG_0000000003,Adolescent birth rate (per 1000 women),,,pending_verification
+birth,gho,indicator,legacy,MDG_0000000003,MDG_0000000003,Adolescent birth rate (per 1000 women),,,pending_verification
+birth,gho,indicator,xmart,MN_42,MN_42,"National policy/guidelines that recommends Kangaroo Mother Care for clinically stable newborns weighing 2000 g or less at birth, in health facilities",,,pending_verification
+birth,gho,indicator,xmart,MN_51,MN_51,"National policy/guideline on education of midwifery care providers that includes competencies in pre-pregnancy and antenatal care, care during labour and birth, and ongoing care of women and newborns",,,pending_verification
+birth,gho,indicator,xmart,MN_HEPB_BD,MN_HEPB_BD,Hepatitis B first dose vaccine given within 24 hours after birth (%),,,pending_verification
+birth,gho,indicator,xmart,MN_IRTSYR,MN_IRTSYR,Proportion of women with a live birth who received iron tablets or syrup during antenatal care,,,pending_verification
+birth,gho,indicator,legacy,NLIS_NU_CA_003,NLIS_NU_CA_003,NLIS: Early initiation of breastfeeding within 1 hour of birth (%),,,pending_verification
+birth,gho,indicator,legacy,NUT_BF_EBF2D,NUT_BF_EBF2D,Exclusively breastfed for the first two days after birth,,,pending_verification
+birth,gho,indicator,xmart,POP_SRBM,POP_SRBM,Sex ratio at birth (male births per female births),,,pending_verification
+birth,gho,indicator,legacy,PRETERMBIRTH_NUMBER,PRETERMBIRTH_NUMBER,Preterm birth (number),,,pending_verification
+birth,gho,indicator,legacy,PRETERMBIRTH_RATE,PRETERMBIRTH_RATE,Preterm birth rate (per 100 live births),,,pending_verification
+birth,gho,indicator,xmart,RC_CBR,RC_CBR,Coverage of birth registration (%),,,pending_verification
+birth,gho,indicator,legacy,SA_0000001432,SA_0000001432,"Age-standardized DALYs, prematurity and low birth rate, per 100,000",,,pending_verification
+birth,gho,indicator,legacy,SA_0000001451,SA_0000001451,"Age-standardized death rates, prematurity and low birth rate, per 100,000",,,pending_verification
+birth,gho,indicator,xmart,SG_REG_CENSUS,SG_REG_CENSUS,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100% birth registration and 80% death registration (SDG 17.19.2),,,pending_verification
+birth,gho,indicator,legacy,UNICEF_PNCMOTHER,UNICEF_PNCMOTHER,Women age 15-49 years who received a health check within 2 days after delivery of their most recent live birth in the last 2 years (%),,,pending_verification
+birth,gho,indicator,xmart,WHOSIS_000001,WHOSIS_000001,Life expectancy at birth (years),life_expectancy,,published
+birth,gho,indicator,legacy,WHOSIS_000001,WHOSIS_000001,Life expectancy at birth (years),,,pending_verification
+birth,gho,indicator,xmart,WHOSIS_000002,WHOSIS_000002,Healthy life expectancy at birth (years),hale,,published
+birth,gho,indicator,legacy,WHOSIS_000002,WHOSIS_000002,Healthy life expectancy (HALE) at birth (years),,,pending_verification
+birth,gho,indicator,legacy,WHOSIS_000005,WHOSIS_000005,Low-birth-weight newborns (%),,,pending_verification
+birth,gho,indicator,legacy,WHS2_523,WHS2_523,Distribution of causes of death among children aged <5 years (%) - Birth asphyxia,,,pending_verification
+birth,gho,indicator,xmart,WHS4_128,WHS4_128,Neonates protected at birth against neonatal tetanus (%),,,pending_verification
+birth,gho,indicator,legacy,WHS4_128,WHS4_128,Neonates protected at birth against neonatal tetanus (PAB) (%),,,pending_verification
+birth,gho,indicator,legacy,WHS_PBR,WHS_PBR,Preterm birth rate (per 100 live births),,,pending_verification
+birth,gho,indicator,legacy,pncall,pncall,Postnatal care visit within two days of birth (in the x years preceding the survey) (%),,,pending_verification
+birth,gho,indicator,legacy,pncall3,pncall3,Postnatal care visit within two days of birth (in the three years preceding the survey) (%),,,pending_verification
+birth,gho,indicator,legacy,pncall5,pncall5,Postnatal care visit within two days of birth (in the five years preceding the survey) (%),,,pending_verification
+birth,gho,indicator,legacy,pnchome,pnchome,Postnatal care visit within two days of birth - born outside a health facility (in the x years preceding the survey) (%),,,pending_verification
+birth,gho,indicator,legacy,pnchome3,pnchome3,Postnatal care visit within two days of birth - born outside a health facility (in the three years preceding the survey) (%),,,pending_verification
+birth,gho,indicator,legacy,pnchome5,pnchome5,Postnatal care visit within two days of birth - born outside a health facility (in the five years preceding the survey) (%),,,pending_verification
+birth,sdg,indicator,unsdg,17.19.2,17.19.2,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100 per cent birth registration and 80 per cent death registration,,,pending_verification
+birth,sdg,indicator,unsdg,3.7.2,3.7.2,"Adolescent birth rate (aged 10-14 years; aged 15-19 years) per 1,000 women in that age group",,,pending_verification
+birth,sdg,series,unsdg,SG_REG_BRTH90,17.19.2,Proportion of countries with birth registration data that are at least 90 percent complete (%),,,pending_verification
+birth,sdg,series,unsdg,SG_REG_BRTH90N,17.19.2,Countries with birth registration data that are at least 90 percent complete (1 = YES; 0 = NO),,,pending_verification
+birth,sdg,series,unsdg,SP_DYN_ADKL,3.7.2,"Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)",sdg_adolescent_births,sdg_adolescent_births,published
+births,gho,indicator,xmart,BC_BHF,BC_BHF,Proportion of births delivered in a health facility,,,pending_verification
+births,gho,indicator,xmart,BD_NOB,BD_NOB,Number of births (thousands),,,pending_verification
+births,gho,indicator,xmart,BD_NOBC,BD_NOBC,Crude birth rate (births per 1000 population),,,pending_verification
+births,gho,indicator,xmart,BD_TFFMLE,BD_TFFMLE,Total fertility rate (live births per woman),,,pending_verification
+births,gho,indicator,xmart,MDG_0000000001,MDG_0000000001,Infant mortality rate (per 1000 live births),,,pending_verification
+births,gho,indicator,legacy,MDG_0000000001,MDG_0000000001,Infant mortality rate (probability of dying between birth and age 1 per 1000 live births),,,pending_verification
+births,gho,indicator,xmart,MDG_0000000007,MDG_0000000007,Under-five mortality rate (per 1000 live births),,,pending_verification
+births,gho,indicator,legacy,MDG_0000000007,MDG_0000000007,Under-five mortality rate (probability of dying by age 5 per 1000 live births),,,pending_verification
+births,gho,indicator,xmart,MDG_0000000025,MDG_0000000025,Proportion of births attended by skilled health personnel (%),,,pending_verification
+births,gho,indicator,legacy,MDG_0000000025,MDG_0000000025,Births attended by skilled health personnel (%),,,pending_verification
+births,gho,indicator,legacy,MDG_0000000025_AGE1519,MDG_0000000025_AGE1519,"Births attended by skilled health personnel, among girls aged 15-19 (%)",,,pending_verification
+births,gho,indicator,xmart,MDG_0000000026,MDG_0000000026,Maternal mortality ratio (per 100 000 live births),,,pending_verification
+births,gho,indicator,legacy,MDG_0000000026,MDG_0000000026,Maternal mortality ratio (per 100 000 live births),,,pending_verification
+births,gho,indicator,legacy,MDG_0000000032,MDG_0000000032,Maternal mortality ratio (per 100 000 live births) - Country reported estimates,,,pending_verification
+births,gho,indicator,legacy,MORT_200,MORT_200,Deaths per 1 000 live births,,,pending_verification
+births,gho,indicator,xmart,POP_SRBM,POP_SRBM,Sex ratio at birth (male births per female births),,,pending_verification
+births,gho,indicator,legacy,POP_TOTAL_BIRTHS_NUM,POP_TOTAL_BIRTHS_NUM,Total number of live births,,,pending_verification
+births,gho,indicator,legacy,PRETERMBIRTH_RATE,PRETERMBIRTH_RATE,Preterm birth rate (per 100 live births),,,pending_verification
+births,gho,indicator,xmart,RC_BRU5,RC_BRU5,Proportion of children under 5 years of age whose births are registered (SDG 16.9.1),,,pending_verification
+births,gho,indicator,legacy,RateCS,RateCS,"Congenital syphilis rate per 100 000 live births, reported",,,pending_verification
+births,gho,indicator,legacy,SG_REG_BRTH,SG_REG_BRTH,Proportion of children under 5 years of age whose births have been registered with a civil authority,,,pending_verification
+births,gho,indicator,legacy,SRHINSTITUTIONALBIRTH,SRHINSTITUTIONALBIRTH,Proportion of births delivered in a health facility (Facility births) (%),,,pending_verification
+births,gho,indicator,xmart,WHOSIS_000003,WHOSIS_000003,Neonatal mortality rate (per 1000 live births),,,pending_verification
+births,gho,indicator,legacy,WHOSIS_000003,WHOSIS_000003,Neonatal mortality rate (per 1000 live births),,,pending_verification

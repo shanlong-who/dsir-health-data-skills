@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+social,gho,indicator,legacy,GDO_q1x1x1,GDO_q1x1x1,"Inclusion of dementia in a branch of government [health, ageing, social services, mental health, noncommunicable disease]",,,pending_verification
+social,gho,indicator,legacy,GDO_q5x1x1_2,GDO_q5x1x1_2,Identification of different sectors in dementia care coordination (Social),,,pending_verification
+social,gho,indicator,legacy,GDO_q6x2_5,GDO_q6x2_5,Inclusion of basic dementia competencies in training of social workers,,,pending_verification
+social,gho,indicator,legacy,GDO_q8x1,GDO_q8x1,Existence of community-based health or social care services for dementia,,,pending_verification
+social,gho,indicator,legacy,GDO_q8x2_6,GDO_q8x2_6,Availability of social and financial protection for dementia,,,pending_verification
+social,gho,indicator,legacy,GDO_q8x3_6,GDO_q8x3_6,"Accessibility of social and financial protection for dementia [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+social,gho,indicator,legacy,GDO_q8x4_6,GDO_q8x4_6,"Majority provider of social and financial protection for dementia [public, private]",,,pending_verification
+social,gho,indicator,legacy,GDO_q8x5_6,GDO_q8x5_6,Estimated number of people with dementia receiving social and financial protection for dementia,,,pending_verification
+social,gho,indicator,legacy,GDO_q9_6,GDO_q9_6,Outpatient social centres,,,pending_verification
+social,gho,indicator,legacy,GDO_q9x6_1,GDO_q9x6_1,"Density of outpatient social centres (per 100,000 population)",,,pending_verification
+social,gho,indicator,legacy,GDO_q9x6_2,GDO_q9x6_2,Estimated number of people with dementia receiving services at outpatient social centre,,,pending_verification
+social,gho,indicator,legacy,GOE_Q181,GOE_Q181,Country has national policy or strategy on the use of social media by government organizations,,,pending_verification
+social,gho,indicator,legacy,GOE_Q182,GOE_Q182,Policy or strategy makes specific reference tothe use of social media in the health domain,,,pending_verification
+social,gho,indicator,legacy,MH_8,MH_8,"Social workers working in mental health sector (per 100,000)",,,pending_verification
+social,gho,indicator,legacy,POP_COVERED_SOCIAL_PROT_BENEFIT,POP_COVERED_SOCIAL_PROT_BENEFIT,Proportion of population covered by at least one social protection benefit,,,pending_verification
+social,gho,indicator,legacy,SA_0000001477,SA_0000001477,Social costs of alcohol use in millions US$,,,pending_verification
+social,gho,indicator,legacy,SA_0000001477_ARCHIVED,SA_0000001477_ARCHIVED,Social costs of alcohol use in millions US$,,,pending_verification
+social,gho,indicator,legacy,SA_0000001719,SA_0000001719,Advertising restrictions on social media,,,pending_verification
+social,gho,indicator,legacy,SA_0000001719_ARCHIVED,SA_0000001719_ARCHIVED,Advertising restrictions on social media,,,pending_verification
+social,gho,indicator,legacy,SE_DEV_ONTRK,SE_DEV_ONTRK,"Children aged 36-59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development and learning (%)",,,pending_verification
+social,gho,indicator,xmart,TB_ilo_socprotbenef_prct,TB_ilo_socprotbenef_prct,Population covered by at least one social protection benefit,,,pending_verification
+social,gho,indicator,xmart,TB_ilo_socprotectpoor_prct,TB_ilo_socprotectpoor_prct,Proportion of poor persons covered by social protection systms,,,pending_verification
+social,gho,indicator,xmart,TB_ilo_vulnsocassist_prct,TB_ilo_vulnsocassist_prct,Vulnerable persons covered by social assistance,,,pending_verification
+social,gho,indicator,xmart,TB_pcs_socialeffect_prct,TB_pcs_socialeffect_prct,"Percent of TB-affected households experiencing social and economic consequences including food insecurity, divorce, job loss, interrupted schooling, social exclusion and any of them.",,,pending_verification
+social,gho,indicator,legacy,VIOLENCE_EXTENTIMP_YOUTHLIFESKILLS,VIOLENCE_EXTENTIMP_YOUTHLIFESKILLS,Youth violence: Extent of implementation of life-skills and social development programmes,,,pending_verification
+social,gho,indicator,legacy,WHS7_134,WHS7_134,Social security expenditure on health as a percentage of general government expenditure on health,,,pending_verification
+social,sdg,indicator,unsdg,1.3.1,1.3.1,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",,,pending_verification
+social,sdg,indicator,unsdg,1.a.2,1.a.2,"Proportion of total government spending on essential services (education, health and social protection)",,,pending_verification
+social,sdg,indicator,unsdg,1.b.1,1.b.1,Pro-poor public social spending,,,pending_verification
+social,sdg,series,unsdg,SE_DEV_ONTRK,4.2.1,"Proportion of children aged 36−59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development, and learning (% of children aged 36-59 months)",,,pending_verification
+social,sdg,series,unsdg,SG_XPD_PROT,1.a.2,"Proportion of total government spending on essential services, social protection (%)",,,pending_verification
+social,sdg,series,unsdg,SG_XPD_PR_SOC,1.b.1,Proportion of government spending on social transfers which benefits the poorest 20 percent (%),,,pending_verification
+social,sdg,series,unsdg,SI_COV_BENFTS,1.3.1,"[ILO] Proportion of population covered by at least one social protection benefit, by sex (%)",,,pending_verification
+social,sdg,series,unsdg,SI_COV_POOR,1.3.1,"[ILO] Proportion of poor population receiving social assistance cash benefit, by sex (%)",,,pending_verification
+social,sdg,series,unsdg,SI_COV_SOCAST,1.3.1,[World Bank] Proportion of population covered by social assistance programs (%),,,pending_verification
+social,sdg,series,unsdg,SI_COV_SOCINS,1.3.1,[World Bank] Proportion of population covered by social insurance programs (%),,,pending_verification
+social,sdg,series,unsdg,SI_COV_VULN,1.3.1,"[ILO] Proportion of vulnerable population receiving social assistance cash benefit, by sex (%)",,,pending_verification
+societal,gho,indicator,legacy,SOCIETAL_DIALOGUE_HEALTH_AGENDA,SOCIETAL_DIALOGUE_HEALTH_AGENDA,Country uses societal dialogue as a mechanism for prioritizing and co-shaping the health agenda,,,pending_verification
+societal_dialogue_health_agenda,gho,indicator,legacy,SOCIETAL_DIALOGUE_HEALTH_AGENDA,SOCIETAL_DIALOGUE_HEALTH_AGENDA,Country uses societal dialogue as a mechanism for prioritizing and co-shaping the health agenda,,,pending_verification
+societies,gho,indicator,xmart,PHYSICALACTIVITY_ACTIVESOCIETIES,PHYSICALACTIVITY_ACTIVESOCIETIES,Physical activity active societies,,,pending_verification
+societies,gho,indicator,legacy,PHYSICALACTIVITY_ACTIVESOCIETIES,PHYSICALACTIVITY_ACTIVESOCIETIES,Physical activity policies for activie societies,,,pending_verification
+society,gho,indicator,legacy,GDO_q5x1x1_7,GDO_q5x1x1_7,Identification of different sectors in dementia care coordination (Civil society),,,pending_verification
+society,gho,indicator,legacy,SA_0000001713,SA_0000001713,Interventions/projects actively involving young people and civil society,,,pending_verification
+society,sdg,indicator,unsdg,11.3.2,11.3.2,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,,,pending_verification
+society,sdg,series,unsdg,SG_URB_CSPART,11.3.2,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,,,pending_verification
+socio,sdg,series,unsdg,SE_TOT_SESPI,4.5.1,Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+sociocultural,gho,indicator,legacy,POP_PERCEIVED_BARRIERS_CARE_DHS,POP_PERCEIVED_BARRIERS_CARE_DHS,"Percentage of population reporting perceived barriers to care (geographical, sociocultural, financial) [DHS]",,,pending_verification
+sociocultural,gho,indicator,legacy,POP_PERCEIVED_BARRIERS_CARE_EUROSTAT,POP_PERCEIVED_BARRIERS_CARE_EUROSTAT,"Percentage of population reporting perceived barriers to care (geographical, sociocultural, financial) [Eurostat]",,,pending_verification
+socprot,gho,indicator,xmart,TB_ilo_socprot_exp_gdp_prct,TB_ilo_socprot_exp_gdp_prct,TB_ilo_socprot_exp_gdp_prct,,,pending_verification
+sodium,gho,indicator,legacy,NCD_CCS_SALT_SVY,NCD_CCS_SALT_SVY,"Has conducted a recent, national adult risk factor survey covering salt/sodium intake",,,pending_verification
+soft,gho,indicator,legacy,NLIS_NU_CA_053,NLIS_NU_CA_053,"NLIS: Introduction to solid, semisolid or soft foods in infants 6-8 months (%)",,,pending_verification
+soft,gho,indicator,legacy,NUT_CF_ISSSF,NUT_CF_ISSSF,"Introduction of solid, semi-solid or soft foods 6-8 months",,,pending_verification
+software,gho,indicator,legacy,GOE_Q030_1,GOE_Q030_1,Regulating mobile devices and software,,,pending_verification
+soil,sdg,series,unsdg,AG_LND_SDGRD,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of soil degradation (%),,,pending_verification
+sold,gho,indicator,legacy,O_Bup_sold,O_Bup_sold,Bupropion - legally sold,,,pending_verification
+sold,gho,indicator,legacy,O_Cytisine_sold,O_Cytisine_sold,Cytisine - legally sold,,,pending_verification
+sold,gho,indicator,legacy,O_NRT_sold,O_NRT_sold,Nicotine replacement therapy - legally sold,,,pending_verification
+sold,gho,indicator,legacy,O_Varen_sold,O_Varen_sold,Varenicline - legally sold,,,pending_verification
+sold,gho,indicator,legacy,R_Ad_val_estimate,R_Ad_val_estimate,Most sold brand of cigarettes - taxes as a % of price - ad valorem excise,,,pending_verification
+sold,gho,indicator,legacy,R_Curr_mp,R_Curr_mp,Most sold brand of cigarettes - currency reported,,,pending_verification
+sold,gho,indicator,legacy,R_Other_estimate,R_Other_estimate,Most sold brand of cigarettes - taxes as a % of price - other taxes,,,pending_verification
+sold,gho,indicator,legacy,R_Price_mp_estimate,R_Price_mp_estimate,Most sold brand of cigarettes - price in currency reported,,,pending_verification
+sold,gho,indicator,legacy,R_Price_mp_estimate_ppp,R_Price_mp_estimate_ppp,Most sold brand of cigarettes - price in PPP$,,,pending_verification
+sold,gho,indicator,legacy,R_Price_mp_estimate_usd,R_Price_mp_estimate_usd,Most sold brand of cigarettes - price in US$ at official exchange rates,,,pending_verification

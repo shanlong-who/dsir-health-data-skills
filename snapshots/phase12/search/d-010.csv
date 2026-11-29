@@ -1,0 +1,80 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+deaths,gho,indicator,legacy,MALARIA001,MALARIA001,Malaria - number of reported deaths,,,pending_verification
+deaths,gho,indicator,legacy,MALARIA003,MALARIA003,Estimated number of malaria deaths,,,pending_verification
+deaths,gho,indicator,legacy,MALARIA004,MALARIA004,Number of under-five deaths from malaria,,,pending_verification
+deaths,gho,indicator,xmart,MALARIA_EST_DEATHS,MALARIA_EST_DEATHS,Estimated number of malaria deaths,,,pending_verification
+deaths,gho,indicator,legacy,MALARIA_EST_DEATHS,MALARIA_EST_DEATHS,Estimated number of malaria deaths,,,pending_verification
+deaths,gho,indicator,legacy,MDG_0000000016,MDG_0000000016,Deaths due to malaria (per 100 000 population),,,pending_verification
+deaths,gho,indicator,legacy,MDG_0000000017,MDG_0000000017,Deaths due to tuberculosis among HIV-negative people (per 100 000 population),,,pending_verification
+deaths,gho,indicator,legacy,MDG_0000000018,MDG_0000000018,Deaths due to tuberculosis among HIV-positive people (per 100 000 population),,,pending_verification
+deaths,gho,indicator,legacy,MENING_1,MENING_1,Number of suspected meningitis deaths reported,,,pending_verification
+deaths,gho,indicator,xmart,MERS_DEATHS_CUM,MERS_DEATHS_CUM,Cumulative MERS Deaths,,,pending_verification
+deaths,gho,indicator,xmart,MERS_DEATHS_CUM_AGE_SEX,MERS_DEATHS_CUM_AGE_SEX,MERS Deaths by age and gender (Cumulative),,,pending_verification
+deaths,gho,indicator,xmart,MERS_DEATHS_LAST_28DAYS,MERS_DEATHS_LAST_28DAYS,MERS Deaths in the Last 28 Days,,,pending_verification
+deaths,gho,indicator,xmart,MERS_DEATHS_LAST_7DAYS,MERS_DEATHS_LAST_7DAYS,MERS Deaths in the Last 7 Days,,,pending_verification
+deaths,gho,indicator,xmart,MORT_100,MORT_100,Number of under-five deaths - by cause,,,pending_verification
+deaths,gho,indicator,legacy,MORT_100,MORT_100,"Number of deaths in children aged <5 years, by cause",,,pending_verification
+deaths,gho,indicator,legacy,MORT_200,MORT_200,Deaths per 1 000 live births,,,pending_verification
+deaths,gho,indicator,legacy,MORT_400,MORT_400,Deaths per 100 000 population,,,pending_verification
+deaths,gho,indicator,legacy,MORT_500,MORT_500,Number of deaths,,,pending_verification
+deaths,gho,indicator,legacy,MORT_600,MORT_600,Projection of number of deaths,,,pending_verification
+deaths,gho,indicator,legacy,MORT_700,MORT_700,Projection of deaths per 100 000 population,,,pending_verification
+deaths,gho,indicator,xmart,MORT_MATERNALNUM,MORT_MATERNALNUM,Number of maternal deaths,,,pending_verification
+deaths,gho,indicator,legacy,MORT_MATERNALNUM,MORT_MATERNALNUM,Number of maternal deaths,,,pending_verification
+deaths,gho,indicator,xmart,NCDMORTPERCENT,NCDMORTPERCENT,Deaths due to NCDs due to seven main categories (%),,,pending_verification
+deaths,gho,indicator,legacy,NCDMORTPERCENT,NCDMORTPERCENT,Percentage of total deaths due to NCDs overall and percentage of total deaths due to 7 main categories (5 different NCD categories plus 2 non-NCD categories which together total all deaths),,,pending_verification
+deaths,gho,indicator,legacy,NCD_DTH_TOT,NCD_DTH_TOT,Total NCD Deaths,,,pending_verification
+deaths,gho,indicator,legacy,NCD_UNDER70,NCD_UNDER70,Premature deaths due to noncommunicable diseases (NCD) as a proportion of all NCD deaths,,,pending_verification
+deaths,gho,indicator,legacy,NTD_RAB2,NTD_RAB2,Reported number of human rabies deaths,,,pending_verification
+deaths,gho,indicator,legacy,OCC_1,OCC_1,Occupational risk factors attributable deaths,,,pending_verification
+deaths,gho,indicator,legacy,OCC_11,OCC_11,Occupational carcinogens attributable deaths per 100'000 capita,,,pending_verification
+deaths,gho,indicator,legacy,OCC_15,OCC_15,Occupational ergonomic stressors attributable deaths,,,pending_verification
+deaths,gho,indicator,legacy,OCC_17,OCC_17,Occupational ergonomic stressors attributable deaths per 100'000 capita,,,pending_verification
+deaths,gho,indicator,legacy,OCC_19,OCC_19,Occupational injuries attributable deaths,,,pending_verification
+deaths,gho,indicator,legacy,OCC_21,OCC_21,Occupational injuries attributable deaths per 100'000 capita,,,pending_verification
+deaths,gho,indicator,legacy,OCC_3,OCC_3,Occupational risk factors attributable deaths per 100'000 capita,,,pending_verification
+deaths,gho,indicator,legacy,OCC_5,OCC_5,Occupational airborne particulates attributable deaths,,,pending_verification
+deaths,gho,indicator,legacy,OCC_7,OCC_7,Occupational airborne particulates attributable deaths per 100'000 capita,,,pending_verification
+deaths,gho,indicator,legacy,OCC_9,OCC_9,Occupational carcinogens attributable deaths,,,pending_verification
+deaths,gho,indicator,legacy,PRISON_D3_DEATHS_TOT,PRISON_D3_DEATHS_TOT,In-prison total deaths,,,pending_verification
+deaths,gho,indicator,legacy,RS_196,RS_196,Estimated number of road traffic deaths,,,pending_verification
+deaths,gho,indicator,legacy,RS_208,RS_208,Attribution of road traffic deaths to alcohol (%),,,pending_verification
+deaths,gho,indicator,legacy,RS_246,RS_246,Distribution of road traffic deaths by type of road user (%),,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001459,SA_0000001459,"Road traffic crash deaths, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001459_AA,SA_0000001459_AA,"Road traffic crash deaths, alcohol-attributable, age-standardized death rates, per 100,000 population",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001459_ARCHIVED,SA_0000001459_ARCHIVED,"Road traffic crash deaths, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001741,SA_0000001741,"Alcohol-attributable fractions (15+), liver cirrhosis deaths (%)",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001741_ARCHIVED,SA_0000001741_ARCHIVED,"Alcohol-attributable fractions (15+), liver cirrhosis deaths (%)",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001742,SA_0000001742,"Alcohol-attributable fractions (15+), road traffic crash deaths (%)",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001742_ARCHIVED,SA_0000001742_ARCHIVED,"Alcohol-attributable fractions (15+), road traffic crash deaths (%)",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001743,SA_0000001743,"Alcohol-attributable fractions, all-cause deaths (%)",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001743_ARCHIVED,SA_0000001743_ARCHIVED,"Alcohol-attributable fractions, all-cause deaths (%)",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001808,SA_0000001808,"Alcohol-attributable fractions (15+), cancer deaths",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001825,SA_0000001825,"Regional prevalence, AAFs (15+), liver cirrhosis deaths (%)",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001826,SA_0000001826,"Regional prevalence, AAFs (15+), road traffic crash deaths (%)",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001828,SA_0000001828,"Regional prevalence, AAFs ,all-cause deaths (%)",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001832,SA_0000001832,"Alcohol-attributable all-cause deaths per 100,000, age standardized",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001835,SA_0000001835,"Alcohol-related road traffic deaths, per 100,000 population",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001836,SA_0000001836,Alcohol-related road traffic deaths (% of all road traffic deaths),,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001837,SA_0000001837,"Alcohol poisoning deaths, per 100,000 population",,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001838,SA_0000001838,Alcohol-related cardiomyopathy deaths (% of all cardiomyopathy deaths),,,pending_verification
+deaths,gho,indicator,legacy,SA_0000001844,SA_0000001844,"Alcohol-attributable all-cause deaths (all ages), (number)",,,pending_verification
+deaths,gho,indicator,legacy,SDGCONFLICT,SDGCONFLICT,Estimated direct deaths from major conflicts (per 100 000 population),,,pending_verification
+deaths,gho,indicator,legacy,SDG_SH_DTH_RNCOM,SDG_SH_DTH_RNCOM,"Number of deaths attributed to non-communicable diseases, by type of disease and sex",,,pending_verification
+deaths,gho,indicator,legacy,SDG_SH_STA_SCIDEN,SDG_SH_STA_SCIDEN,Number of suicide deaths,,,pending_verification
+deaths,gho,indicator,legacy,SHS_4,SHS_4,Second-hand smoke attributable deaths,,,pending_verification
+deaths,gho,indicator,legacy,SHS_6,SHS_6,Second-hand smoke attributable deaths per 100'000 capita,,,pending_verification
+deaths,gho,indicator,legacy,SHS_8,SHS_8,Second-hand smoke attributable deaths ('000) in children under 5 years,,,pending_verification
+deaths,gho,indicator,legacy,SHS_9,SHS_9,Second-hand smoke attributable deaths per 100'000 children under 5 years,,,pending_verification
+deaths,gho,indicator,xmart,TB_e_mort_agesex_num,TB_e_mort_agesex_num,Number of TB deaths by age and sex excluding TB/HIV deaths,,,pending_verification
+deaths,gho,indicator,xmart,TB_e_mort_change_1520_prct,TB_e_mort_change_1520_prct,change in number of TB deaths between 2015 and 2024,,,pending_verification
+deaths,gho,indicator,legacy,TB_e_mort_exc_tbhiv_num,TB_e_mort_exc_tbhiv_num,"Number of deaths due to tuberculosis, excluding HIV",,,pending_verification
+deaths,gho,indicator,legacy,TOTENV_1,TOTENV_1,Deaths attributable to the environment,,,pending_verification
+deaths,gho,indicator,legacy,TOTENV_11,TOTENV_11,Deaths attributable to the environment in children under 5 years (%),,,pending_verification
+deaths,gho,indicator,legacy,TOTENV_2,TOTENV_2,Age-standardized deaths attributable to the environment (per 100 000 population),,,pending_verification
+deaths,gho,indicator,legacy,TOTENV_5,TOTENV_5,Deaths attributable to the environment (%),,,pending_verification
+deaths,gho,indicator,legacy,TOTENV_7,TOTENV_7,Total environment attributable deaths ('000) in children under 5 years,,,pending_verification
+deaths,gho,indicator,legacy,TOTENV_70,TOTENV_70,Total environment attributable deaths in children under 5 years,,,pending_verification
+deaths,gho,indicator,legacy,TOTENV_8,TOTENV_8,Total environment attributable deaths per 100'000 children under 5 years,,,pending_verification
+deaths,gho,indicator,legacy,UV_2,UV_2,UV radiation attributable deaths,,,pending_verification
+deaths,gho,indicator,legacy,UV_4,UV_4,UV radiation attributable deaths per 100'000 capita,,,pending_verification

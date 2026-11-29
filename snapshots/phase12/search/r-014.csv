@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+regional,sdg,indicator,unsdg,11.a.1,11.a.1,Number of countries that have national urban policies or regional development plans that (a) respond to population dynamics; (b) ensure balanced territorial development; and (c) increase local fiscal space,,,pending_verification
+regional,sdg,series,unsdg,DC_FIN_CLIMB,13.a.1,"Climate-specific financial support provided via bilateral, regional and other channels, by type of support (Billions of current United States dollars)",,,pending_verification
+regional,sdg,series,unsdg,SD_CPA_UPRDP,11.a.1,Countries that have national urban policies or regional development plans that respond to population dynamics; ensure balanced territorial development; and increase local fiscal space (1 = YES; 0 = NO),,,pending_verification
+regions,gho,indicator,xmart,AD_DALY_TOP20,AD_DALY_TOP20,Adolescent DALYs - top 20 causes (global and regions),,,pending_verification
+regions,gho,indicator,xmart,AD_MORT_TOP20,AD_MORT_TOP20,Adolescent mortality rate - top 20 causes (global and regions),,,pending_verification
+regions,gho,indicator,xmart,AGE_MORT_TOP20,AGE_MORT_TOP20,Mortality rate in older people - top 20 causes (global and regions),,,pending_verification
+regions,gho,indicator,legacy,GDO_q2x3x1_1,GDO_q2x3x1_1,Percentage of sub-national regions covered by dementia plan,,,pending_verification
+register,gho,indicator,legacy,NCD_CCS_rheumreg,NCD_CCS_rheumreg,Existence of a register of patients who had rheumatic fever and rheumatic heart disease,,,pending_verification
+registered,gho,indicator,xmart,ASSISTIVETECH_Q05,ASSISTIVETECH_Q05,Availability of government/registered services for assistive technology,,,pending_verification
+registered,gho,indicator,legacy,ASSISTIVETECH_Q05,ASSISTIVETECH_Q05,Availability of government/registered services for assistive technology,,,pending_verification
+registered,gho,indicator,xmart,CC_32,CC_32,National guideline/policy/law requires every birth to be registered,,,pending_verification
+registered,gho,indicator,legacy,NTD_LEPR3,NTD_LEPR3,Leprosy - Number of cases registered for treatment,,,pending_verification
+registered,gho,indicator,legacy,NTD_LEPR4,NTD_LEPR4,Leprosy registered prevalence rate per 1 000 000 population,,,pending_verification
+registered,gho,indicator,xmart,RC_BRU5,RC_BRU5,Proportion of children under 5 years of age whose births are registered (SDG 16.9.1),,,pending_verification
+registered,gho,indicator,legacy,RS_194,RS_194,Number of registered vehicles,,,pending_verification
+registered,gho,indicator,legacy,SCSUD_MEDREG,SCSUD_MEDREG,"Substance use disorders service coverage, medicine registered in the country",,,pending_verification
+registered,gho,indicator,legacy,SG_REG_BRTH,SG_REG_BRTH,Proportion of children under 5 years of age whose births have been registered with a civil authority,,,pending_verification
+registered,gho,indicator,xmart,TB_adm1_enrol_tx_prct,TB_adm1_enrol_tx_prct,Percentage of people diagnosed with TB and registered as a TB case who started on TB treatment,,,pending_verification
+registered,gho,indicator,xmart,TB_reregistered_num,TB_reregistered_num,People re-registered with TB disease,,,pending_verification
+registered,gho,indicator,xmart,TB_reregistered_prct,TB_reregistered_prct,People re-registered with TB disease,,,pending_verification
+registered,sdg,indicator,unsdg,16.9.1,16.9.1,"Proportion of children under 5 years of age whose births have been registered with a civil authority, by age",,,pending_verification
+registered,sdg,series,unsdg,SG_REG_BRTH,16.9.1,Proportion of children under 5 years of age whose births have been registered with a civil authority (% of children under 5 years of age),,,pending_verification
+registration,gho,indicator,xmart,2022_OH_2.8.6,2022_OH_2.8.6,"Country has legislation on the registration and use of applicable pesticides with antimicrobial effects, such as bactericides and fungicides used in plant production.",,,pending_verification
+registration,gho,indicator,xmart,CC_38,CC_38,Fee for birth registration,,,pending_verification
+registration,gho,indicator,xmart,RC_CBR,RC_CBR,Coverage of birth registration (%),,,pending_verification
+registration,gho,indicator,xmart,RC_CDR,RC_CDR,Coverage of death registration (%),,,pending_verification
+registration,gho,indicator,legacy,RSUD_480,RSUD_480,Registration of medications for alcohol dependence and withdrawal,,,pending_verification
+registration,gho,indicator,legacy,RSUD_490,RSUD_490,Registration of medications for opioid dependence,,,pending_verification
+registration,gho,indicator,legacy,RSUD_500,RSUD_500,Registration of medications for opioid withdrawal,,,pending_verification
+registration,gho,indicator,legacy,RSUD_510,RSUD_510,Registration of naloxone for injection for opioid overdose,,,pending_verification
+registration,gho,indicator,xmart,SG_REG_CENSUS,SG_REG_CENSUS,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100% birth registration and 80% death registration (SDG 17.19.2),,,pending_verification
+registration,gho,indicator,xmart,TB_sb,TB_sb,Standards and benchmarks for TB and vital registration system surveillance,,,pending_verification
+registration,gho,indicator,legacy,TB_sb,TB_sb,Standards and benchmarks for TB and vital registration system surveillance,,,pending_verification
+registration,gho,indicator,xmart,TB_sb_vrs_prct,TB_sb_vrs_prct,Vital registration data (provided by) CRVS,,,pending_verification
+registration,gho,indicator,legacy,WHS10_2,WHS10_2,Number of cause-of-death registration years available,,,pending_verification
+registration,gho,indicator,legacy,WHS10_8,WHS10_8,Civil registration coverage of cause-of-death (%),,,pending_verification
+registration,gho,indicator,legacy,WHS10_9,WHS10_9,Ill-defined causes in cause-of-death registration (%),,,pending_verification
+registration,gho,indicator,legacy,WHS9_91,WHS9_91,Civil registration coverage of births (%),,,pending_verification
+registration,gho,indicator,legacy,WHS9_94,WHS9_94,Civil registration coverage of causes of deaths (%),,,pending_verification
+registration,sdg,indicator,unsdg,17.19.2,17.19.2,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100 per cent birth registration and 80 per cent death registration,,,pending_verification
+registration,sdg,series,unsdg,SG_REG_BRTH90,17.19.2,Proportion of countries with birth registration data that are at least 90 percent complete (%),,,pending_verification
+registration,sdg,series,unsdg,SG_REG_BRTH90N,17.19.2,Countries with birth registration data that are at least 90 percent complete (1 = YES; 0 = NO),,,pending_verification
+registration,sdg,series,unsdg,SG_REG_DETH75,17.19.2,Proportion of countries with death registration data that are at least 75 percent complete (%),,,pending_verification
+registration,sdg,series,unsdg,SG_REG_DETH75N,17.19.2,Countries with death registration data that are at least 75 percent complete (1 = YES; 0 = NO),,,pending_verification
+registry,gho,indicator,legacy,NCD_CCS_CancerRegNational,NCD_CCS_CancerRegNational,Existence of population-based cancer registry,,,pending_verification
+registry,gho,indicator,legacy,NCD_CCS_DiabetesReg,NCD_CCS_DiabetesReg,Existence of a diabetes registry,,,pending_verification
+registry,gho,indicator,legacy,NCD_CCS_PBCR,NCD_CCS_PBCR,Existence of population-based cancer registry,,,pending_verification
+regular,gho,indicator,xmart,2022_EV_6.3,2022_EV_6.3,Is there a system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or antimicrobial resistance genes (ARGs) in water quality,,,pending_verification
+regular,gho,indicator,xmart,2022_EV_6.3.a,2022_EV_6.3.a,[Water used in agriculture] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+regular,gho,indicator,xmart,2022_EV_6.3.b,2022_EV_6.3.b,[Water used in aquaculture ] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+regular,gho,indicator,xmart,2022_EV_6.3.c,2022_EV_6.3.c,[Drinking water] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+regular,gho,indicator,xmart,2022_EV_6.3.d,2022_EV_6.3.d,[Recreational waters] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+regular,gho,indicator,xmart,AD_16,AD_16,Regular government budget allocation to support the national adolescent health/well-being programme,,,pending_verification
+regular,gho,indicator,legacy,PRISON_B13_ASSESSMENTS,PRISON_B13_ASSESSMENTS,In-prison regular assessments of essential medicines,,,pending_verification
+regular,gho,indicator,xmart,RH_34,RH_34,Policies/laws/guidelines for mandatory Comprehensive Sexuality Education as part of the regular educational curriculum,,,pending_verification
+regular,gho,indicator,legacy,RSUD_840,RSUD_840,Regular reports on epidemiological and service delivery data for substance use,,,pending_verification
+regular,gho,indicator,legacy,SA_0000001703,SA_0000001703,Server training on a regular basis,,,pending_verification
+regular,gho,indicator,legacy,SA_0000001770,SA_0000001770,Regular reports from national monitoring systems,,,pending_verification
+regular,gho,indicator,legacy,SA_0000001770_ARCHIVED,SA_0000001770_ARCHIVED,Regular reports from national monitoring systems,,,pending_verification
+regular,gho,indicator,legacy,SA_0000001771,SA_0000001771,Comprehensive and regular reporting of alcohol situation,,,pending_verification
+regular,gho,indicator,legacy,SA_0000001771_ARCHIVED,SA_0000001771_ARCHIVED,Comprehensive and regular reporting of alcohol situation,,,pending_verification
+regular,sdg,indicator,unsdg,10.7.2,10.7.2,"Proportion of countries with migration policies that facilitate orderly, safe, regular and responsible migration and mobility of people",,,pending_verification
+regular,sdg,series,unsdg,SG_CPA_MIGRP,10.7.2,"Proportion of countries with migration policies to facilitate orderly, safe, regular and responsible migration and mobility of people, by policy domain (%)",,,pending_verification
+regular,sdg,series,unsdg,SG_CPA_MIGRS,10.7.2,"Countries with migration policies to facilitate orderly, safe, regular and responsible migration and mobility of people, by policy domain (1 = Requires further progress; 2 = Partially meets; 3 = Meets; 4 = Fully meets)",,,pending_verification

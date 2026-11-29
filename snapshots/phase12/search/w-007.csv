@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+water,sdg,series,unsdg,EN_RSRV_MXWAP,6.6.1,Reservoir maximum water area (% of total land area),,,pending_verification
+water,sdg,series,unsdg,ER_H2O_IWRMD,6.5.1,Degree of integrated water resources management implementation (%),,,pending_verification
+water,sdg,series,unsdg,ER_H2O_IWRMD_EE,6.5.1,"Degree of integrated water resources management implementation, enabling environment (%)",,,pending_verification
+water,sdg,series,unsdg,ER_H2O_IWRMD_FI,6.5.1,"Degree of integrated water resources management implementation, financing (%)",,,pending_verification
+water,sdg,series,unsdg,ER_H2O_IWRMD_IP,6.5.1,"Degree of integrated water resources management implementation, institutions and participation (%)",,,pending_verification
+water,sdg,series,unsdg,ER_H2O_IWRMD_MI,6.5.1,"Degree of integrated water resources management implementation, management instruments (%)",,,pending_verification
+water,sdg,series,unsdg,ER_H2O_PARTIC,6.b.1,Proportion of countries with high level of users/communities participating in planning programs in rural drinking-water supply (%),,,pending_verification
+water,sdg,series,unsdg,ER_H2O_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in rural drinking-water supply, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+water,sdg,series,unsdg,ER_H2O_PROCED,6.b.1,Proportion of countries with clearly defined procedures in law or policy for participation by service users/communities in planning program in rural drinking-water supply (%),,,pending_verification
+water,sdg,series,unsdg,ER_H2O_RURP,6.b.1,"Countries with users/communities participating in planning programs in rural drinking-water supply, by level of participation (3 = High; 2 = Moderate; 1 = Low; 0 = NA)",,,pending_verification
+water,sdg,series,unsdg,ER_H2O_STRESS,6.4.2,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources (%),,,pending_verification
+water,sdg,series,unsdg,ER_H2O_WUEYST,6.4.1,Water Use Efficiency (United States dollars per cubic meter),,,pending_verification
+water,sdg,series,unsdg,ER_WAT_PART,6.b.1,"Countries with users/communities participating in planning programs in water resources planning and management, by level of participation (3 = High; 2 = Moderate; 1 = Low; 0 = NA)",,,pending_verification
+water,sdg,series,unsdg,ER_WAT_PARTIC,6.b.1,Proportion of countries with high level of users/communities participating in planning programs in water resources planning and management (%),,,pending_verification
+water,sdg,series,unsdg,ER_WAT_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in water resources planning and management, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+water,sdg,series,unsdg,ER_WAT_PROCED,6.b.1,Proportion of countries with clearly defined procedures in law or policy for participation by service users/communities in planning program in water resources planning and management (%),,,pending_verification
+water,sdg,series,unsdg,SE_ACS_H2O,4.a.1,"Proportion of schools with access to basic drinking water, by education level (%)",,,pending_verification
+water,sdg,series,unsdg,SH_H2O_SAFE,6.1.1,"Proportion of population using safely managed drinking water services, by urban/rural (%)",,,pending_verification
+water,sdg,series,unsdg,SH_STA_WASHARI,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene from diarrhoea, intestinal nematode infections, malnutrition and acute respiratory infections (deaths per 100,000 population)",,,pending_verification
+water,sdg,series,unsdg,SP_ACS_BSRVH2O,1.4.1,"Proportion of population using basic drinking water services, by location (%)",,,pending_verification
+waters,gho,indicator,xmart,2022_EV_6.3.d,2022_EV_6.3.d,[Recreational waters] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+watts,sdg,indicator,unsdg,12.a.1,12.a.1,Installed renewable energy-generating capacity in developing and developed countries (in watts per capita),,,pending_verification
+watts,sdg,indicator,unsdg,7.b.1,7.b.1,Installed renewable energy-generating capacity in developing and developed countries (in watts per capita),,,pending_verification
+watts,sdg,series,unsdg,EG_EGY_RNEW,7.b.1,Installed renewable electricity-generating capacity (watts per capita),,,pending_verification
+watts,sdg,series,unsdg,EG_EGY_RNEW,12.a.1,Installed renewable electricity-generating capacity (watts per capita),,,pending_verification
+way,gho,indicator,xmart,2022_OH_2.4.b,2022_OH_2.4.b,Does the multisector coordination mechanism review current and previous year data from TrACSS as a way to monitor progress of AMR national action plan implementation?,,,pending_verification
+way,gho,indicator,legacy,EQ_CONDOMUSE,EQ_CONDOMUSE,People who identify the use of condoms as a way to avoid AIDS (%),,,pending_verification
+way,gho,indicator,legacy,W9_no_obscure_A,W9_no_obscure_A,Health warnings on cigarette packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+way,gho,indicator,legacy,W9_no_obscure_B,W9_no_obscure_B,Health warnings on other smoked tobacco packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+way,gho,indicator,legacy,W9_no_obscure_C,W9_no_obscure_C,Health warnings on smokeless tobacco packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+wb,gho,indicator,xmart,TB_wb_gdp_pc_constant_lcu,TB_wb_gdp_pc_constant_lcu,TB_wb_gdp_pc_constant_lcu,,,pending_verification
+wb,gho,indicator,xmart,TB_wb_gdp_pc_current_lcu,TB_wb_gdp_pc_current_lcu,TB_wb_gdp_pc_current_lcu,,,pending_verification
+wcah_act,gho,indicator,xmart,WCAH_ACT,WCAH_ACT,Proportion of children under five with fever receiving ACT (first-line antimalarial drug),,,pending_verification
+wcah_bwbm,gho,indicator,xmart,WCAH_BWBM,WCAH_BWBM,Proportion of males 15-49 years who consider a husband to be justified in hitting or beating his wife,,,pending_verification
+wcah_hivu14,gho,indicator,xmart,WCAH_HIVU14,WCAH_HIVU14,Number of new HIV infections among 0-14 year olds,,,pending_verification
+wcah_hivu14lvg,gho,indicator,xmart,WCAH_HIVU14LVG,WCAH_HIVU14LVG,Number of 0-14 year olds living with HIV,,,pending_verification
+wcah_nnihiv,gho,indicator,xmart,WCAH_NNIHIV,WCAH_NNIHIV,Number of new HIV infections among adolescents aged 10-19 years,,,pending_verification
+wcah_nophiv,gho,indicator,xmart,WCAH_NOPHIV,WCAH_NOPHIV,Number of adolescents aged 10-19 years living with HIV,,,pending_verification
+wcah_powmiu,gho,indicator,xmart,WCAH_POWMIU,WCAH_POWMIU,Percentage of women aged 20-24 who were married or in a union before age 15 and before age 18 (SDG 5.3.1),,,pending_verification
+wcah_powmiu_15,gho,indicator,xmart,WCAH_POWMIU_15,WCAH_POWMIU_15,Proportion of women aged 20-24 years who were married or in a union before age 15 (SDG 5.3.1),,,pending_verification
+wcah_powmiu_18,gho,indicator,xmart,WCAH_POWMIU_18,WCAH_POWMIU_18,Proportion of women aged 20-24 years who were married or in a union before age 18 (SDG 5.3.1),,,pending_verification
+wcah_sbomd30d,gho,indicator,xmart,WCAH_SBOMD30D,WCAH_SBOMD30D,Proportion of students who were bullied on one or more days during the past 30 days,,,pending_verification
+wcah_seum,gho,indicator,xmart,WCAH_SEUM,WCAH_SEUM,Proportion of students who ever used marijuana,,,pending_verification
+wcah_spfom12m,gho,indicator,xmart,WCAH_SPFOM12M,WCAH_SPFOM12M,Proportion of students who were in a physical fight one or more times during the past 12 months,,,pending_verification
+wcah_sutb,gho,indicator,xmart,WCAH_SUTB,WCAH_SUTB,Prevalence of current tobacco use among adolescents,,,pending_verification
+wcah_u5fhsm,gho,indicator,xmart,WCAH_U5FHSM,WCAH_U5FHSM,Proportion of children under five years of age who had a fever and who had a finger or heel stick for malaria testing,,,pending_verification
+wcah_u5fsc,gho,indicator,xmart,WCAH_U5FSC,WCAH_U5FSC,Proportion of children under five years of age with fever for whom advice or treatment was sought,,,pending_verification
+wcah_u5itmn,gho,indicator,xmart,WCAH_U5ITMN,WCAH_U5ITMN,Proportion of children under five years of age who slept under an insecticide-treated mosquito net,,,pending_verification
+wcah_vd_papp,gho,indicator,xmart,WCAH_VD_PAPP,WCAH_VD_PAPP,Proportion of children 1-14 years old who experience any violent discipline (psychological aggression and/or physical punishment),,,pending_verification
+wcah_wbgw,gho,indicator,xmart,WCAH_WBGW,WCAH_WBGW,Proportion of females 15-49 years who consider a husband to be justified in hitting or beating his wife,,,pending_verification
+wcah_ynieet,gho,indicator,xmart,WCAH_YNIEET,WCAH_YNIEET,"Proportion of young people aged 15-24 years not in education, employment or training",,,pending_verification
+wco,gho,indicator,legacy,WCO_CORESTAFFCPCP_NUM,WCO_CORESTAFFCPCP_NUM,Number of WCO staff considered as core by the CPCP initiative,,,pending_verification
+wco,gho,indicator,legacy,WCO_CORESTAFFCPCP_PER100,WCO_CORESTAFFCPCP_PER100,Number of WCO staff considered as core by the CPCP initiative (%),,,pending_verification
+wco,gho,indicator,legacy,WCO_DISTRIBUTION_INTANDLOC_PER100,WCO_DISTRIBUTION_INTANDLOC_PER100,Gender distribution between international and local WCO staff,,,pending_verification
+wco,gho,indicator,legacy,WCO_STAFFING_GPW13_NUM,WCO_STAFFING_GPW13_NUM,WCO staffing under each GPW13 strategic priority,,,pending_verification
+wco,gho,indicator,legacy,WCO_TYPEOFSTAFF_CO_PER100,WCO_TYPEOFSTAFF_CO_PER100,"Type of staff in country office, according to WCO typology (%)",,,pending_verification
+wco_colinks,gho,indicator,legacy,WCO_COLINKS,WCO_COLINKS,Relevants Country Offices links,,,pending_verification
+wco_corestaffcpcp_num,gho,indicator,legacy,WCO_CORESTAFFCPCP_NUM,WCO_CORESTAFFCPCP_NUM,Number of WCO staff considered as core by the CPCP initiative,,,pending_verification
+wco_corestaffcpcp_per100,gho,indicator,legacy,WCO_CORESTAFFCPCP_PER100,WCO_CORESTAFFCPCP_PER100,Number of WCO staff considered as core by the CPCP initiative (%),,,pending_verification
+wco_csspriorities,gho,indicator,xmart,WCO_CSSPRIORITIES,WCO_CSSPRIORITIES,Priorities,,,pending_verification
+wco_csspriorities,gho,indicator,legacy,WCO_CSSPRIORITIES,WCO_CSSPRIORITIES,Country Cooperation Strategy Priorities,,,pending_verification

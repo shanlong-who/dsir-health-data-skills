@@ -1,0 +1,74 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+number,gho,indicator,legacy,MORT_100,MORT_100,"Number of deaths in children aged <5 years, by cause",,,pending_verification
+number,gho,indicator,legacy,MORT_500,MORT_500,Number of deaths,,,pending_verification
+number,gho,indicator,legacy,MORT_600,MORT_600,Projection of number of deaths,,,pending_verification
+number,gho,indicator,xmart,MORT_MATERNALNUM,MORT_MATERNALNUM,Number of maternal deaths,,,pending_verification
+number,gho,indicator,legacy,MORT_MATERNALNUM,MORT_MATERNALNUM,Number of maternal deaths,,,pending_verification
+number,gho,indicator,xmart,MSM_PSE_NUM,MSM_PSE_NUM,Men who have sex with men: Population size estimate (number),,,pending_verification
+number,gho,indicator,legacy,MSM_PSE_NUM,MSM_PSE_NUM,Men who have sex with men: Population size estimate (number),,,pending_verification
+number,gho,indicator,legacy,M_Est_cig_curr_users,M_Est_cig_curr_users,"Number of current cigarette smokers, estimate",,,pending_verification
+number,gho,indicator,legacy,M_Est_smk_curr_users,M_Est_smk_curr_users,"Number of current tobacco smokers, estimate",,,pending_verification
+number,gho,indicator,legacy,M_Est_tob_curr_users,M_Est_tob_curr_users,"Number of current of tobacco users, estimate",,,pending_verification
+number,gho,indicator,legacy,NTCP_FTE,NTCP_FTE,Number of full-time equivalent staff in national agency,,,pending_verification
+number,gho,indicator,legacy,NTD_1,NTD_1,Number of new reported cases of Buruli ulcer,,,pending_verification
+number,gho,indicator,legacy,NTD_4,NTD_4,Number of new reported cases of human African trypanosomiasis (T.b. gambiense),,,pending_verification
+number,gho,indicator,legacy,NTD_5,NTD_5,Number of new reported cases of human African trypanosomiasis (T.b. rhodesiense),,,pending_verification
+number,gho,indicator,legacy,NTD_8,NTD_8,Number of people who received treatment with antibiotics for trachoma,,,pending_verification
+number,gho,indicator,legacy,NTD_BU_CONF,NTD_BU_CONF,"Buruli ulcer: reported confirmed cases of Buruli ulcer, number",,,pending_verification
+number,gho,indicator,legacy,NTD_BU_SUSP,NTD_BU_SUSP,"Buruli ulcer: reported suspected cases of Buruli ulcer, number",,,pending_verification
+number,gho,indicator,legacy,NTD_LEISHCNUM,NTD_LEISHCNUM,Number of cases of cutaneous leishmaniasis reported,,,pending_verification
+number,gho,indicator,legacy,NTD_LEISHCNUM_IM,NTD_LEISHCNUM_IM,Number of imported cases of cutaneous leishmaniasis reported,,,pending_verification
+number,gho,indicator,legacy,NTD_LEISHVNUM,NTD_LEISHVNUM,Number of cases of visceral leishmaniasis reported,,,pending_verification
+number,gho,indicator,legacy,NTD_LEISHVNUM_IM,NTD_LEISHVNUM_IM,Number of imported cases of visceral leishmaniasis reported,,,pending_verification
+number,gho,indicator,legacy,NTD_LEPR11,NTD_LEPR11,Number of female leprosy new cases,,,pending_verification
+number,gho,indicator,legacy,NTD_LEPR14,NTD_LEPR14,Number of non-autochthonous leprosy cases,,,pending_verification
+number,gho,indicator,legacy,NTD_LEPR3,NTD_LEPR3,Leprosy - Number of cases registered for treatment,,,pending_verification
+number,gho,indicator,legacy,NTD_LEPR5,NTD_LEPR5,Number of new G2D leprosy cases,,,pending_verification
+number,gho,indicator,legacy,NTD_LEPR8,NTD_LEPR8,Leprosy - Number of new leprosy cases among children (less than 15 years of age),,,pending_verification
+number,gho,indicator,legacy,NTD_LEPR9,NTD_LEPR9,Number of new leprosy cases with G2D among children (less than 15 years of age),,,pending_verification
+number,gho,indicator,legacy,NTD_ONCHEMO,NTD_ONCHEMO,Number of individuals in the country requiring preventive chemotherapy for onchocerciasis,,,pending_verification
+number,gho,indicator,legacy,NTD_ONCTREAT,NTD_ONCTREAT,Reported number of individuals treated for onchocerciasis,,,pending_verification
+number,gho,indicator,legacy,NTD_RAB2,NTD_RAB2,Reported number of human rabies deaths,,,pending_verification
+number,gho,indicator,legacy,NTD_TRA5,NTD_TRA5,Number of people operated for trachomatous trichiasis,,,pending_verification
+number,gho,indicator,legacy,NTD_TSOL3,NTD_TSOL3,Number of pigs in the country,,,pending_verification
+number,gho,indicator,legacy,NTD_YAWSNUM,NTD_YAWSNUM,Number of cases of yaws reported,,,pending_verification
+number,gho,indicator,legacy,NTD_YAWSNUM_CONF,NTD_YAWSNUM_CONF,Number of confirmed yaws cases reported,,,pending_verification
+number,gho,indicator,legacy,NTD_YAWSNUM_SUSP,NTD_YAWSNUM_SUSP,Number of suspected yaws cases reported,,,pending_verification
+number,gho,indicator,legacy,NUTRITION_ANAEMIA_CHILDREN_NUM,NUTRITION_ANAEMIA_CHILDREN_NUM,Number of children aged 6-59 months with anaemia (thousands),,,pending_verification
+number,gho,indicator,legacy,NUTRITION_ANAEMIA_NONPREGNANT_NUM,NUTRITION_ANAEMIA_NONPREGNANT_NUM,Number of non-pregnant women (aged 15-49 years) with anaemia (thousands),,,pending_verification
+number,gho,indicator,legacy,NUTRITION_ANAEMIA_PREGNANT_NUM,NUTRITION_ANAEMIA_PREGNANT_NUM,Number of pregnant women (aged 15-49 years) with anaemia (thousands),,,pending_verification
+number,gho,indicator,legacy,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_NUM,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_NUM,Number of women of reproductive age (aged 15-49 years) with anaemia (thousands),,,pending_verification
+number,gho,indicator,legacy,NUTRITION_WH_2_NUM,NUTRITION_WH_2_NUM,"Wasting among children under 5 years of age (weight-for-height <-2 SD), number (in thousands), survey-based estimates",,,pending_verification
+number,gho,indicator,legacy,ORALHEALTH_FLUORIDETOOTHPHASTE_LABOURDAYS,ORALHEALTH_FLUORIDETOOTHPHASTE_LABOURDAYS,Number of labour days needed to buy annual supply of fluoride toothpaste per person,,,pending_verification
+number,gho,indicator,legacy,ORAL_HEALTH_CANCER_LIPORALCAVITY_NEWCASE_NUMBER,ORAL_HEALTH_CANCER_LIPORALCAVITY_NEWCASE_NUMBER,Number of new cases of lip and oral cavity cancer,,,pending_verification
+number,gho,indicator,legacy,ORGANKIDNEYNUM,ORGANKIDNEYNUM,Kidney transplants (absolute number),,,pending_verification
+number,gho,indicator,legacy,ORGANLIVERNUM,ORGANLIVERNUM,Liver transplants (absolute number),,,pending_verification
+number,gho,indicator,legacy,ORGANTOTALDECNUM,ORGANTOTALDECNUM,Total actual deceased donors (absolute number),,,pending_verification
+number,gho,indicator,legacy,ORGANTOTALNUM,ORGANTOTALNUM,Total organs transplanted (absolute number),,,pending_verification
+number,gho,indicator,legacy,POP_TOTAL_BIRTHS_NUM,POP_TOTAL_BIRTHS_NUM,Total number of live births,,,pending_verification
+number,gho,indicator,legacy,PRETERMBIRTH_NUMBER,PRETERMBIRTH_NUMBER,Preterm birth (number),,,pending_verification
+number,gho,indicator,legacy,PRISON_A2_PRISIONERS_N,PRISON_A2_PRISIONERS_N,Number of prisoners,,,pending_verification
+number,gho,indicator,legacy,PRISON_A2_PRISIONERS_PER100KPOP,PRISON_A2_PRISIONERS_PER100KPOP,Number of prisoners (per 100 000 inhabitants),,,pending_verification
+number,gho,indicator,legacy,PRISON_A4_NEWPRISONERS_PER100KPOP,PRISON_A4_NEWPRISONERS_PER100KPOP,Number of people newly-admitted to prison (per 100 000 inhabitants),,,pending_verification
+number,gho,indicator,legacy,PRISON_D4_CANCER_DIAG_TOT,PRISON_D4_CANCER_DIAG_TOT,In-prison cancer diagnosis (number of diagnoses),,,pending_verification
+number,gho,indicator,legacy,PRISON_D4_CARDIOVASC_DIAG_TOT,PRISON_D4_CARDIOVASC_DIAG_TOT,In-prison cardiovascular disease diagnosis (number of diagnoses),,,pending_verification
+number,gho,indicator,legacy,PRISON_D4_COVID_TOT,PRISON_D4_COVID_TOT,In-prison COVID-19 diagnosis (number of diagnoses),,,pending_verification
+number,gho,indicator,legacy,PRISON_D4_DIABETES_DIAG_TOT,PRISON_D4_DIABETES_DIAG_TOT,In-prison diabetes mellitus diagnosis (number of diagnoses),,,pending_verification
+number,gho,indicator,legacy,PRISON_D4_HEPB_DIAG_TOT,PRISON_D4_HEPB_DIAG_TOT,In-prison Hepatitis B diagnosis (number of diagnoses),,,pending_verification
+number,gho,indicator,legacy,PRISON_D4_HEPC_DIAG_TOT,PRISON_D4_HEPC_DIAG_TOT,In-prison Hepatitis C diagnosis (number of diagnoses),,,pending_verification
+number,gho,indicator,legacy,PRISON_D4_HIV_DIAG_TOT,PRISON_D4_HIV_DIAG_TOT,In-prison HIV diagnosis (number of diagnoses),,,pending_verification
+number,gho,indicator,legacy,PRISON_D4_MDRTB_DIAG_TOT,PRISON_D4_MDRTB_DIAG_TOT,In-prison MDR-TB diagnosis (number of diagnoses),,,pending_verification
+number,gho,indicator,legacy,PRISON_D4_MH_DIAG_TOT,PRISON_D4_MH_DIAG_TOT,In-prison mental disorder diagnosis (number of diagnoses),,,pending_verification
+number,gho,indicator,legacy,PRISON_D4_STI_DIAG_TOT,PRISON_D4_STI_DIAG_TOT,In-prison STIs diagnosis (number of diagnoses),,,pending_verification
+number,gho,indicator,legacy,PRISON_D4_SUD_DIAG_TOT,PRISON_D4_SUD_DIAG_TOT,In-prison active drug use diagnosis (number of diagnoses),,,pending_verification
+number,gho,indicator,legacy,PRISON_D4_TB_DIAG_TOT,PRISON_D4_TB_DIAG_TOT,In-prison TB diagnosis (number of diagnoses),,,pending_verification
+number,gho,indicator,legacy,PRISON_F1_ALCOHOL_TOT,PRISON_F1_ALCOHOL_TOT,"In-prison people who drink/drank alcohol (number of prisoners, in the last 12 months)",,,pending_verification
+number,gho,indicator,legacy,PRISON_F1_BMI25_TOT,PRISON_F1_BMI25_TOT,In-prison people who have BMI >= 25 (number of prisoners who are overweight),,,pending_verification
+number,gho,indicator,legacy,PRISON_F1_BMI30_TOT,PRISON_F1_BMI30_TOT,In-prison people who have BMI >= 30 (number of prisoners who are obese),,,pending_verification
+number,gho,indicator,legacy,PRISON_F1_DRUGUSERS_TOT,PRISON_F1_DRUGUSERS_TOT,"In-prison people who use/have used drugs (number of prisoners, in the last 12 months)",,,pending_verification
+number,gho,indicator,legacy,PRISON_F1_EXERCISE_TOT,PRISON_F1_EXERCISE_TOT,In-prison people who regularly exercise for a minimum of 150 minutes/week (number of prisoners),,,pending_verification
+number,gho,indicator,legacy,PRISON_F1_INJECTDRUGUSERS_TOT,PRISON_F1_INJECTDRUGUSERS_TOT,"In-prison people who inject/have injected drugs (number of prisoners, over the last 12 months)",,,pending_verification
+number,gho,indicator,legacy,PRISON_F1_TOBACCO_TOT,PRISON_F1_TOBACCO_TOT,In-prison people who currently use tobacco (number of prisoners),,,pending_verification
+number,gho,indicator,legacy,PWID_PSE_NUM,PWID_PSE_NUM,People who inject drugs: Population size estimates (number),,,pending_verification
+number,gho,indicator,legacy,P_count_places_sf,P_count_places_sf,National smoking ban: NUMBER OF PLACES SMOKE-FREE,,,pending_verification
+number,gho,indicator,legacy,RS_194,RS_194,Number of registered vehicles,,,pending_verification

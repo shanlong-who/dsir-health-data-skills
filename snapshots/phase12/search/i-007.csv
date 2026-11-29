@@ -1,0 +1,72 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+inactivity,gho,indicator,legacy,NCD_CCS_PA_SVY,NCD_CCS_PA_SVY,"Has conducted a recent, national adult risk factor survey covering physical inactivity",,,pending_verification
+inactivity,gho,indicator,legacy,NCD_CCS_PA_TARGET,NCD_CCS_PA_TARGET,Existence of a national target on physical inactivity,,,pending_verification
+inadequate,gho,indicator,legacy,URBAN_POP_SLUM,URBAN_POP_SLUM,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+inadequate,gho,indicator,legacy,WSH_10,WSH_10,"Number of diarrhoea deaths from inadequate water, sanitation and hygiene",,,pending_verification
+inadequate,gho,indicator,legacy,WSH_10_HYG,WSH_10_HYG,Number of diarrhoea deaths from inadequate hygiene,,,pending_verification
+inadequate,gho,indicator,legacy,WSH_10_SAN,WSH_10_SAN,Number of diarrhoea deaths from inadequate sanitation,,,pending_verification
+inadequate,gho,indicator,legacy,WSH_10_WAT,WSH_10_WAT,Number of diarrhoea deaths from inadequate water,,,pending_verification
+inadequate,gho,indicator,legacy,WSH_20,WSH_20,"Attributable fraction of diarrhoea to inadequate water, sanitation and hygiene",,,pending_verification
+inadequate,gho,indicator,legacy,WSH_20_HYG,WSH_20_HYG,Attributable fraction of diarrhoea to inadequate hygiene,,,pending_verification
+inadequate,gho,indicator,legacy,WSH_20_SAN,WSH_20_SAN,Attributable fraction of diarrhoea to inadequate sanitation,,,pending_verification
+inadequate,gho,indicator,legacy,WSH_20_WAT,WSH_20_WAT,Attributable fraction of diarrhoea to inadequate water,,,pending_verification
+inadequate,gho,indicator,legacy,WSH_30,WSH_30,"Number of diarrhoea DALYs from inadequate water, sanitation and hygiene",,,pending_verification
+inadequate,gho,indicator,legacy,WSH_30_HYG,WSH_30_HYG,Number of diarrhoea DALYs from inadequate hygiene,,,pending_verification
+inadequate,gho,indicator,legacy,WSH_30_SAN,WSH_30_SAN,Number of diarrhoea DALYs from inadequate sanitation,,,pending_verification
+inadequate,gho,indicator,legacy,WSH_30_WAT,WSH_30_WAT,Number of diarrhoea DALYs from inadequate water,,,pending_verification
+inadequate,sdg,indicator,unsdg,11.1.1,11.1.1,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+inadequate,sdg,series,unsdg,EN_LND_INDQTHSNG,11.1.1,Proportion of urban population living in inadequate housing (%),,,pending_verification
+incarcerated,gho,indicator,legacy,PRISON_D3_DEATHS_COVID_MRATE,PRISON_D3_DEATHS_COVID_MRATE,In-prison COVID-19 mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+incarcerated,gho,indicator,legacy,PRISON_D3_DEATHS_DRUG_MRATE,PRISON_D3_DEATHS_DRUG_MRATE,In-prison drug overdose mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+incarcerated,gho,indicator,legacy,PRISON_D3_DEATHS_SUICIDE_MRATE,PRISON_D3_DEATHS_SUICIDE_MRATE,In-prison suicide mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+incentives,gho,indicator,legacy,GOE_Q032,GOE_Q032,Providing incentives and guidance for innovation research and evaluation of health,,,pending_verification
+incentives,gho,indicator,legacy,GOE_Q199,GOE_Q199,Insufficient incentives for data sharing,,,pending_verification
+incentives,gho,indicator,legacy,NCD_CCS_PA_TAX,NCD_CCS_PA_TAX,Existence of tax incentives to promote physical activity,,,pending_verification
+incentives,gho,indicator,legacy,SA_0000001816,SA_0000001816,Tax incentives for production low/no alcohol content beer,,,pending_verification
+incentives,gho,indicator,legacy,SA_0000001817,SA_0000001817,Tax incentives for production of other alcoholic beverages,,,pending_verification
+incidence,gho,indicator,xmart,AGE_FALL,AGE_FALL,Incidence rate of falls in older people (per 100 000 population),,,pending_verification
+incidence,gho,indicator,xmart,AGE_HEPB,AGE_HEPB,Incidence rate of acute hepatitis B in older people (per 100 000 population) (SDG 3.3.4),,,pending_verification
+incidence,gho,indicator,xmart,AGE_TB,AGE_TB,Incidence rate of tuberculosis in older people (per 100 000 population) (SDG 3.3.2),,,pending_verification
+incidence,gho,indicator,legacy,LEPTO_MORBIDITY,LEPTO_MORBIDITY,Estimated leptospirosis incidence (per 100 000 population),,,pending_verification
+incidence,gho,indicator,legacy,MALARIA005,MALARIA005,Malaria incidence per 100 000 population,,,pending_verification
+incidence,gho,indicator,xmart,MALARIA_EST_INCIDENCE,MALARIA_EST_INCIDENCE,Malaria incidence (per 1000 population at risk),,,pending_verification
+incidence,gho,indicator,legacy,MALARIA_EST_INCIDENCE,MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),,,pending_verification
+incidence,gho,indicator,xmart,MDG_0000000020,MDG_0000000020,Tuberculosis incidence (per 100 000 population),tb,,published
+incidence,gho,indicator,legacy,MDG_0000000020,MDG_0000000020,Incidence of tuberculosis (per 100 000 population per year),,,pending_verification
+incidence,gho,indicator,legacy,NTD_3,NTD_3,Annual incidence of dracunculiasis cases,,,pending_verification
+incidence,gho,indicator,legacy,ORAL_HEALTH_CANCER_LIPORALCAVITY_100K,ORAL_HEALTH_CANCER_LIPORALCAVITY_100K,Incidence rate of lip and oral cavity cancer (per 100 000 population),,,pending_verification
+incidence,gho,indicator,legacy,SA_0000001463,SA_0000001463,"Alcoholic psychosis, incidence, per 100,000",,,pending_verification
+incidence,gho,indicator,legacy,SA_0000001463_ARCHIVED,SA_0000001463_ARCHIVED,"Alcoholic psychosis, incidence, per 100,000",,,pending_verification
+incidence,gho,indicator,legacy,SDGMALARIA,SDGMALARIA,Malaria incidence (per 1 000 population at risk),,,pending_verification
+incidence,gho,indicator,xmart,TB_e_inc_agesex_100k,TB_e_inc_agesex_100k,TB incidence rate by age and sex per 100 000 population,,,pending_verification
+incidence,gho,indicator,xmart,TB_e_inc_agesex_num,TB_e_inc_agesex_num,TB incidence by age and sex,,,pending_verification
+incidence,gho,indicator,xmart,TB_e_inc_change_1520_prct,TB_e_inc_change_1520_prct,Percent of change in incidence rate between 2015 and 2024,,,pending_verification
+incidence,gho,indicator,legacy,TB_e_inc_rr_num,TB_e_inc_rr_num,"Tuberculosis: rifampicin-resistant TB incidence, number",,,pending_verification
+incidence,gho,indicator,xmart,TB_e_inc_tbhiv_100k,TB_e_inc_tbhiv_100k,HIV-positive TB incidence,,,pending_verification
+incidence,gho,indicator,legacy,TB_e_inc_tbhiv_100k,TB_e_inc_tbhiv_100k,Incidence of tuberculosis (per 100 000 population) (HIV-positive cases),,,pending_verification
+incidence,gho,indicator,xmart,TB_e_inc_tbhiv_num,TB_e_inc_tbhiv_num,HIV-positive TB incidence,,,pending_verification
+incidence,gho,indicator,xmart,TB_e_rr_100k,TB_e_rr_100k,Estimated rifampicin-resistant TB incidence rate per 100 000 population,,,pending_verification
+incidence,sdg,indicator,unsdg,3.3.2,3.3.2,"Tuberculosis incidence per 100,000 population",,,pending_verification
+incidence,sdg,indicator,unsdg,3.3.3,3.3.3,"Malaria incidence per 1,000 population",,,pending_verification
+incidence,sdg,indicator,unsdg,3.3.4,3.3.4,"Hepatitis B incidence per 100,000 population",,,pending_verification
+incidence,sdg,series,unsdg,IC_FRM_BRIB,16.5.2,Bribery incidence (% of firms experiencing at least one bribe payment request),,,pending_verification
+incidence,sdg,series,unsdg,SH_STA_MALR,3.3.3,"Malaria incidence per 1,000 population at risk (per 1,000 population)",sdg_malaria,sdg_malaria,published
+incidence,sdg,series,unsdg,SH_TBS_INCD,3.3.2,"Tuberculosis incidence (per 100,000 population)",sdg_tb,,published
+incident,gho,indicator,xmart,SDGMALARIA,SDGMALARIA,Malaria incident cases per 1000 persons per year (SDG 3.3.3),,,pending_verification
+incident,gho,indicator,legacy,STI_CHLAMYDIA_INCIDENCE_PER1000,STI_CHLAMYDIA_INCIDENCE_PER1000,Incident cases of chlamydia in individuals (per 1000),,,pending_verification
+incident,gho,indicator,legacy,STI_CHLAMYDIA_INCIDENTCASES,STI_CHLAMYDIA_INCIDENTCASES,Incident cases of chlamydia in individuals (in thousands),,,pending_verification
+incident,gho,indicator,legacy,STI_GONORRHOEA_INCIDENCE_PER1000,STI_GONORRHOEA_INCIDENCE_PER1000,Incident cases of gonorrhoea in individuals (per 1000),,,pending_verification
+incident,gho,indicator,legacy,STI_GONORRHOEA_INCIDENTCASES,STI_GONORRHOEA_INCIDENTCASES,Incident cases of gonorrhoea in individuals (in thousands),,,pending_verification
+incident,gho,indicator,legacy,STI_SYPHILIS_INCIDENCE_PER1000,STI_SYPHILIS_INCIDENCE_PER1000,Incident rate of active syphilis (per 1000),,,pending_verification
+incident,gho,indicator,legacy,STI_SYPHILIS_INCIDENTCASES,STI_SYPHILIS_INCIDENTCASES,Incident cases of active syphilis in 15-49 year olds (in thousands),,,pending_verification
+incident,gho,indicator,legacy,STI_TRICHOMONIASIS_INCIDENCE_PER1000,STI_TRICHOMONIASIS_INCIDENCE_PER1000,Incident cases of trichomoniasis in individuals (per 1000),,,pending_verification
+incident,gho,indicator,legacy,STI_TRICHOMONIASIS_INCIDENTCASES,STI_TRICHOMONIASIS_INCIDENTCASES,Incident cases of trichomoniasis in individuals (in thousands),,,pending_verification
+incident,gho,indicator,xmart,TB_e_inc_100k,TB_e_inc_100k,Estimated number of incident tuberculosis cases per 100 000 population,,,pending_verification
+incident,gho,indicator,xmart,TB_e_inc_num,TB_e_inc_num,Estimated number of incident tuberculosis cases,,,pending_verification
+incident,gho,indicator,legacy,TB_e_inc_num,TB_e_inc_num,Number of incident tuberculosis cases,,,pending_verification
+incident,gho,indicator,legacy,TB_e_inc_num_014,TB_e_inc_num_014,Number of incident tuberculosis cases in children aged 0 - 14,,,pending_verification
+incident,gho,indicator,legacy,TB_e_inc_tbhiv_num,TB_e_inc_tbhiv_num,"Number of incident tuberculosis cases, (HIV-positive cases)",,,pending_verification
+incident,gho,indicator,xmart,TB_e_rr_num,TB_e_rr_num,Estimated number of incident cases of rifampicin-resistant TB,,,pending_verification
+incident,gho,indicator,xmart,TB_is_e_dx_prct,TB_is_e_dx_prct,"Estimated proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP among estimated incident number of TB patients in the same period.Indicator name ​",,,pending_verification
+incident,gho,indicator,xmart,TB_newrel_est_rr,TB_newrel_est_rr,Rate ratio of estimated TB incident cases to notified,,,pending_verification
+incineration,gho,indicator,xmart,2022_EV_6.1.3,2022_EV_6.1.3,Have risk assessments been conducted? [Management of solid clinical waste from health facilities to be destroyed by incineration. ],,,pending_verification

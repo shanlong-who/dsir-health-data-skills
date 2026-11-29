@@ -1,0 +1,55 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+years,sdg,series,unsdg,SH_LGR_ACSRHES2,5.6.2,"(S.2) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Section 2: Contraceptive and Family Planning (%)",,,pending_verification
+years,sdg,series,unsdg,SH_LGR_ACSRHES3,5.6.2,"(S.3) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Section 3: Sexuality Education (%)",,,pending_verification
+years,sdg,series,unsdg,SH_LGR_ACSRHES4,5.6.2,"(S.4) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Section 4: HIV and HPV (%)",,,pending_verification
+years,sdg,series,unsdg,SH_MDD_WMN_NPRG,2.2.4,Prevalence of minimum dietary diversity among non-pregnant women aged 15-49 years (%),,,pending_verification
+years,sdg,series,unsdg,SH_PRV_SMOK,3.a.1,"Age-standardized prevalence of current tobacco use among persons aged 15 years and older, by sex (%)",,,pending_verification
+years,sdg,series,unsdg,SH_STA_ANEM,2.2.3,Proportion of women aged 15-49 years with anaemia (%),,,pending_verification
+years,sdg,series,unsdg,SH_STA_ANEM_NPRG,2.2.3,"Proportion of women aged 15-49 years with anaemia, non-pregnant (%)",,,pending_verification
+years,sdg,series,unsdg,SH_STA_ANEM_PREG,2.2.3,"Proportion of women aged 15-49 years with anaemia, pregnant (%)",,,pending_verification
+years,sdg,series,unsdg,SH_STA_FGMS,5.3.2,"Proportion of girls and women aged 15-49 years who have undergone female genital mutilation, by age (%)",,,pending_verification
+years,sdg,series,unsdg,SP_DISP_RESOL,16.3.3,Proportion of the population who have experienced a dispute in the past two years who accessed a formal or informal dispute resolution mechanism (%),,,pending_verification
+years,sdg,series,unsdg,SP_DYN_ADKL,3.7.2,"Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)",sdg_adolescent_births,sdg_adolescent_births,published
+years,sdg,series,unsdg,SP_DYN_MRBF15,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 15 (%),,,pending_verification
+years,sdg,series,unsdg,SP_DYN_MRBF18,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 18 (%),,,pending_verification
+years,sdg,series,unsdg,VC_VAW_NONMARR,5.2.2,Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months (%),,,pending_verification
+years,sdg,series,unsdg,VC_VAW_PHYPYV,16.2.1,Proportion of children aged 1-14 years who experienced physical punishment and/or psychological aggression by caregivers in last month (% of children aged 1-14 years),,,pending_verification
+years,sdg,series,unsdg,VC_VAW_SXVLN,16.2.3,"Proportion of population aged 18-29 years who experienced sexual violence by age 18, by sex (% of population aged 18-29)",,,pending_verification
+yellow,ghe,cause,xmart,315,315,Yellow fever,,,pending_verification
+yellow,gho,indicator,legacy,VACCINECOVERAGE_YFV,VACCINECOVERAGE_YFV,Yellow fever vaccine (YFV) immunization coverage among 1-year olds (%),,,pending_verification
+yellow,gho,indicator,legacy,WHS3_50,WHS3_50,Yellow fever - number of reported cases,,,pending_verification
+yes,gho,indicator,legacy,R_afford_cat,R_afford_cat,"Affordability of cigarettes: category of change in the last 10 years (Yes (less affordable), No (more affordable), No change)",,,pending_verification
+yes,sdg,series,unsdg,EN_SCP_ECSYBA,14.2.1,Number of countries using ecosystem-based approaches to managing marine areas (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,ER_BDY_ABT2NP,15.9.1,Countries that established national targets in accordance with Aichi Biodiversity Target 2 of the Strategic Plan for Biodiversity 2011-2020 in their National Biodiversity Strategy and Action Plans (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,ER_BDY_KMGBFT14,15.9.1,Countries that established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,ER_BDY_SEEA,15.9.1,"Countries with integrated biodiversity values into national accounting and reporting systems, defined as implementation of the System of Environmental-Economic Accounting (1 = YES; 0 = NO)",,,pending_verification
+yes,sdg,series,unsdg,ER_CBD_ABSCLRHS,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported to the Access and Benefit-Sharing Clearing-House (1 = YES; 0 = NO)",,,pending_verification
+yes,sdg,series,unsdg,ER_CBD_NAGOYA,15.6.1,Countries that are parties to the Nagoya Protocol (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,ER_CBD_ORSPGRFA,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported through the Online Reporting System on Compliance of the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO)",,,pending_verification
+yes,sdg,series,unsdg,ER_CBD_PTYPGRFA,15.6.1,Countries that are contracting Parties to the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,ER_IAS_GLOFUN,15.8.1,"Recipient countries of global funding with access to any funding from global financial mechanisms for projects related to invasive alien species  management (1 = YES, 0 = NO)",,,pending_verification
+yes,sdg,series,unsdg,ER_IAS_LEGIS,15.8.1,"Legislation, Regulation, Act related to the prevention of introduction and management of Invasive Alien Species (1 = YES, 0 = NO)",,,pending_verification
+yes,sdg,series,unsdg,ER_IAS_NATBUD,15.8.1,"Countries with an allocation from the national budget to manage the threat of invasive alien species (1 = YES, 0 = NO)",,,pending_verification
+yes,sdg,series,unsdg,ER_IAS_NBSAP,15.8.1,"National Biodiversity Strategy and Action Plan (NBSAP) targets alignment to Aichi Biodiversity target 9 set out in the Strategic Plan for Biodiversity 2011-2020 (1 = YES, 0 = NO)",,,pending_verification
+yes,sdg,series,unsdg,SD_CPA_UPRDP,11.a.1,Countries that have national urban policies or regional development plans that respond to population dynamics; ensure balanced territorial development; and increase local fiscal space (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,SG_CPA_OFDI,17.5.1,"Number of countries with an outward investment promotion scheme which can benefit developing countries, including LDCs (1 = YES, 0 = NO)",,,pending_verification
+yes,sdg,series,unsdg,SG_PLN_MSTKSDG_P,17.16.1,"Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals, Provider (1 = YES; 0 = NO)",,,pending_verification
+yes,sdg,series,unsdg,SG_PLN_MSTKSDG_R,17.16.1,"Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals, Recipient (1 = YES; 0 = NO)",,,pending_verification
+yes,sdg,series,unsdg,SG_REG_BRTH90N,17.19.2,Countries with birth registration data that are at least 90 percent complete (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,SG_REG_CENSUSN,17.19.2,Countries that have conducted at least one population and housing census in the last 10 years (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,SG_REG_DETH75N,17.19.2,Countries with death registration data that are at least 75 percent complete (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,SG_SCP_CNTRY,12.1.1,Countries with sustainable consumption and production (SCP) national action plans or SCP mainstreamed as a priority or target into national policies (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,SG_SCP_POLINS,12.1.1,Countries with policy instrument for sustainable consumption and production (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,SG_SCP_PROCN_HS,12.7.1,Number of countries implementing sustainable public procurement policies and action plans at higher subnational level by level of implementation (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,SG_SCP_PROCN_LS,12.7.1,Number of countries implementing sustainable public procurement policies and action plans at lower subnational level by level of implementation (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,SG_STT_FPOS,17.18.2,Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,SG_STT_NSDSFDDNR,17.18.3,Countries with national statistical plans with funding from donors (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,SG_STT_NSDSFDGVT,17.18.3,Countries with national statistical plans with funding from Government (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,SG_STT_NSDSFDOTHR,17.18.3,Countries with national statistical plans with funding from others (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,SG_STT_NSDSFND,17.18.3,Countries with national statistical plans that are fully funded (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,SG_STT_NSDSIMPL,17.18.3,Countries with national statistical plans that are under implementation (1 = YES; 0 = NO),,,pending_verification
+yes,sdg,series,unsdg,VC_VAW_MTUHRAN,16.10.1,"Countries with at least one verified case of killings of human rights defenders, journalists, and trade unionists (1 = YES, 0 = NO)",,,pending_verification
+yes,sdg,series,unsdg,VC_VOC_ENFDISN,16.10.1,"Countries with at least one verified case of enforced disappearance of human rights defenders, journalists, and trade unionists (1 = YES, 0 = NO)",,,pending_verification
+yet,gho,indicator,xmart,ANOTSUBTYPED,ANOTSUBTYPED,"Influenza A virus detected, but subtype not yet determined.",,,pending_verification
+yfv,gho,indicator,legacy,VACCINECOVERAGE_YFV,VACCINECOVERAGE_YFV,Yellow fever vaccine (YFV) immunization coverage among 1-year olds (%),,,pending_verification
+yields,gho,indicator,legacy,W21_emissions_A,W21_emissions_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification

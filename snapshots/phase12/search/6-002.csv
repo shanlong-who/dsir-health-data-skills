@@ -1,0 +1,47 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+60,gho,indicator,xmart,AGE_OVER60PCT,AGE_OVER60PCT,Percentage of total population aged 60 years or over,,,pending_verification
+60,gho,indicator,xmart,AGE_OVER60PCTRES,AGE_OVER60PCTRES,Percentage of older people aged 60 or over living in rural and urban areas,,,pending_verification
+60,gho,indicator,legacy,FINPROTECTION_IMP_NPRELPL_POP,FINPROTECTION_IMP_NPRELPL_POP,"Population pushed below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+60,gho,indicator,legacy,FINPROTECTION_IMP_NP_REL_LEVEL_MILLION,FINPROTECTION_IMP_NP_REL_LEVEL_MILLION,"Total population pushed below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (millions, regional, global)",,,pending_verification
+60,gho,indicator,legacy,FINPROTECTION_IMP_NP_REL_LEVEL_SH,FINPROTECTION_IMP_NP_REL_LEVEL_SH,"Total population pushed below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, regional, global)",,,pending_verification
+60,gho,indicator,legacy,FINPROTECTION_IMP_PG_RELPL_STD,FINPROTECTION_IMP_PG_RELPL_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of a relative poverty line - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+60,gho,indicator,legacy,FINPROTECTION_IMP_PRELPL_POP,FINPROTECTION_IMP_PRELPL_POP,"Population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+60,gho,indicator,legacy,FINPROTECTION_IMP_PREL_LEVEL_MILLION,FINPROTECTION_IMP_PREL_LEVEL_MILLION,"Total population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (millions, regional, global)",,,pending_verification
+60,gho,indicator,legacy,FINPROTECTION_IMP_PREL_LEVEL_SH,FINPROTECTION_IMP_PREL_LEVEL_SH,"Total population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, regional, global)",,,pending_verification
+60,gho,indicator,xmart,GLASSAMC_GPW13_t4b,GLASSAMC_GPW13_t4b,Antibacterial consumption: Target ≥60% of total antibiotic consumption being Access group antibiotics (GPW13 target 4b),,,pending_verification
+60,gho,indicator,legacy,WHOSIS_000004,WHOSIS_000004,Adult mortality rate (probability of dying between 15 and 60 years per 1000 population),,,pending_verification
+60,gho,indicator,xmart,WHOSIS_000007,WHOSIS_000007,Healthy life expectancy (HALE) at age 60 (years),,,pending_verification
+60,gho,indicator,legacy,WHOSIS_000007,WHOSIS_000007,Healthy life expectancy (HALE) at age 60 (years),,,pending_verification
+60,gho,indicator,xmart,WHOSIS_000015,WHOSIS_000015,Life expectancy at age 60 (years),,,pending_verification
+60,gho,indicator,legacy,WHOSIS_000015,WHOSIS_000015,Life expectancy at age 60 (years),,,pending_verification
+60,gho,indicator,legacy,WHS9_92,WHS9_92,Population proportion over 60 (%),,,pending_verification
+600,ghe,cause,xmart,600,600,Noncommunicable diseases,,,pending_verification
+610,ghe,cause,xmart,610,610,Malignant neoplasms,,,pending_verification
+620,ghe,cause,xmart,620,620,Mouth and oropharynx cancers,,,pending_verification
+621,ghe,cause,xmart,621,621,Lip and oral cavity,,,pending_verification
+622,ghe,cause,xmart,622,622,Nasopharynx,,,pending_verification
+623,ghe,cause,xmart,623,623,Other pharynx,,,pending_verification
+630,ghe,cause,xmart,630,630,Oesophagus cancer,,,pending_verification
+640,ghe,cause,xmart,640,640,Stomach cancer,,,pending_verification
+65,gho,indicator,xmart,AGE_LABOUR,AGE_LABOUR,Labour force participation rate by older people (65+ years) (SDG 8.5),,,pending_verification
+65,gho,indicator,xmart,AGE_LTCWORK,AGE_LTCWORK,Formal long-term care workers in institutions per 100 population aged 65 years old and over,,,pending_verification
+65,gho,indicator,xmart,AGE_LTCWORKHOME,AGE_LTCWORKHOME,Formal long-term care workers at home per 100 population aged 65 years old and over,,,pending_verification
+65,gho,indicator,legacy,FINPROTECTION_IMP_NP365_POP,FINPROTECTION_IMP_NP365_POP,"Population pushed below the $3.65 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+65,gho,indicator,legacy,FINPROTECTION_IMP_NP_365_LEVEL_MILLION,FINPROTECTION_IMP_NP_365_LEVEL_MILLION,"Total population pushed below the $3.65 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+65,gho,indicator,legacy,FINPROTECTION_IMP_NP_365_LEVEL_SH,FINPROTECTION_IMP_NP_365_LEVEL_SH,"Total population pushed below the $3.65 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+65,gho,indicator,legacy,FINPROTECTION_IMP_P365_POP,FINPROTECTION_IMP_P365_POP,"Population pushed further below the $3.65 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+65,gho,indicator,legacy,FINPROTECTION_IMP_PG_365_STD,FINPROTECTION_IMP_PG_365_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $3.65 a-day poverty line (%, national, rural, urban)",,,pending_verification
+65,gho,indicator,legacy,FINPROTECTION_IMP_P_365_LEVEL_MILLION,FINPROTECTION_IMP_P_365_LEVEL_MILLION,"Total population pushed further below the $3.65 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+65,gho,indicator,legacy,FINPROTECTION_IMP_P_365_LEVEL_SH,FINPROTECTION_IMP_P_365_LEVEL_SH,"Total population pushed further below the $3.65 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+650,ghe,cause,xmart,650,650,Colon and rectum cancers,,,pending_verification
+660,ghe,cause,xmart,660,660,Liver cancer,,,pending_verification
+661,ghe,cause,xmart,661,661,Liver cancer secondary to hepatitis B,,,pending_verification
+662,ghe,cause,xmart,662,662,Liver cancer secondary to hepatitis C,,,pending_verification
+663,ghe,cause,xmart,663,663,Liver cancer secondary to alcohol use,,,pending_verification
+664,ghe,cause,xmart,664,664,Other liver cancer,,,pending_verification
+670,ghe,cause,xmart,670,670,Pancreas cancer,,,pending_verification
+680,ghe,cause,xmart,680,680,"Trachea, bronchus, lung cancers",,,pending_verification
+69,gho,indicator,legacy,DEVICES23,DEVICES23,Total density per million females aged from 50 to 69 years old: Mammography units,,,pending_verification
+690,ghe,cause,xmart,690,690,Melanoma and other skin cancers,,,pending_verification
+691,ghe,cause,xmart,691,691,Malignant skin melanoma,,,pending_verification
+692,ghe,cause,xmart,692,692,Non-melanoma skin cancer,,,pending_verification

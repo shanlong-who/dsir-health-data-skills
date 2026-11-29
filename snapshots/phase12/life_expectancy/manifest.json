@@ -1,0 +1,1186 @@
+{
+  "release": "0.12.0",
+  "dataset": "life_expectancy",
+  "product": "WHO Global Health Observatory",
+  "indicator": "WHOSIS_000001",
+  "backend": "xmart",
+  "scope": "global_country_area",
+  "geography": "geography.csv",
+  "retrieved_from": "2026-11-29T03:35:01Z",
+  "retrieved_through": "2026-11-29T03:35:01Z",
+  "area_count": 185,
+  "row_count": 12210,
+  "key_dimensions": [
+    "sex"
+  ],
+  "coverage_by_stratum": [
+    {
+      "series_code": "WHOSIS_000001",
+      "sex": "SEX_BTSX",
+      "areas": 185,
+      "first_year": 2000,
+      "last_year": 2021,
+      "rows": 4070,
+      "valid_estimates": 4070
+    },
+    {
+      "series_code": "WHOSIS_000001",
+      "sex": "SEX_FMLE",
+      "areas": 185,
+      "first_year": 2000,
+      "last_year": 2021,
+      "rows": 4070,
+      "valid_estimates": 4070
+    },
+    {
+      "series_code": "WHOSIS_000001",
+      "sex": "SEX_MLE",
+      "areas": 185,
+      "first_year": 2000,
+      "last_year": 2021,
+      "rows": 4070,
+      "valid_estimates": 4070
+    }
+  ],
+  "series": [
+    {
+      "code": "WHOSIS_000001",
+      "name": "Life expectancy at birth",
+      "unit": "Years",
+      "source_unit": "AMOUNT_N",
+      "denominator": null,
+      "dimensions": {
+        "sex": [
+          "SEX_BTSX",
+          "SEX_FMLE",
+          "SEX_MLE"
+        ]
+      },
+      "first_year": 2000,
+      "last_year": 2021,
+      "areas": 185,
+      "rows": 12210,
+      "value_missing": 0,
+      "lower_missing": 20,
+      "upper_missing": 20
+    }
+  ],
+  "areas": {
+    "AFG": {
+      "path": "life_expectancy/areas/AFG.csv",
+      "sha256": "bfcfdf98e00d38593c9afa0f3647af39d161bb226c5c7e500a01aaff2c0ae485",
+      "bytes": 4918,
+      "rows": 66
+    },
+    "AGO": {
+      "path": "life_expectancy/areas/AGO.csv",
+      "sha256": "26488b3738683cf0fdd8d286740cf16c89eb9401a1262dd344743f355877f577",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "ALB": {
+      "path": "life_expectancy/areas/ALB.csv",
+      "sha256": "27b05841491876b018ad4c679005aef06057806bc117cb0fd2984ba0d52e2027",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "ARE": {
+      "path": "life_expectancy/areas/ARE.csv",
+      "sha256": "63e88c8f88a4591a6cafb2c71c36b68bdb1738ec21f812ca48ee2f786294a28b",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "ARG": {
+      "path": "life_expectancy/areas/ARG.csv",
+      "sha256": "4ea824d565a62cac985f7b1114db946a2d7f3e44a57193e4c85de048b33d6aca",
+      "bytes": 4907,
+      "rows": 66
+    },
+    "ARM": {
+      "path": "life_expectancy/areas/ARM.csv",
+      "sha256": "bd708db995ebfabb352e49c03c4e9e94bfdd8d7632b5023cf48a7e1429319bc2",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "ATG": {
+      "path": "life_expectancy/areas/ATG.csv",
+      "sha256": "b942ff2d6ab7deec643d67420374541daa618997ec6090640e63bbbcb8def371",
+      "bytes": 4761,
+      "rows": 66
+    },
+    "AUS": {
+      "path": "life_expectancy/areas/AUS.csv",
+      "sha256": "7b638054a85e8c4dffbc9ed4d7740e04cfc6b4ced81aab5ca7f464e61ae80c49",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "AUT": {
+      "path": "life_expectancy/areas/AUT.csv",
+      "sha256": "5f8fe9b7ae3954d48de566a21d6d0d6df4085d3e053d05a4330090a36917ee1c",
+      "bytes": 4918,
+      "rows": 66
+    },
+    "AZE": {
+      "path": "life_expectancy/areas/AZE.csv",
+      "sha256": "68b1ccd79c029feeb1db777dbeadeb5c4dc74219b3da89d2c6f5b6980c8f3fb6",
+      "bytes": 4908,
+      "rows": 66
+    },
+    "BDI": {
+      "path": "life_expectancy/areas/BDI.csv",
+      "sha256": "fee7c97e529944b89eb583238a7ce8481744c8676f5e8772080f557c358b9400",
+      "bytes": 4892,
+      "rows": 66
+    },
+    "BEL": {
+      "path": "life_expectancy/areas/BEL.csv",
+      "sha256": "f199ca366869b1607598743ee5a7cc94463a7536206e1fcd2105dae5f67c4cb1",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "BEN": {
+      "path": "life_expectancy/areas/BEN.csv",
+      "sha256": "4c88465759a0f6533795c270b42489a8165cb64ec6a9d2b62b0748f378e03015",
+      "bytes": 4908,
+      "rows": 66
+    },
+    "BFA": {
+      "path": "life_expectancy/areas/BFA.csv",
+      "sha256": "4748324cbf06c6002abdd7fd4410f0da4be386b0a5aac264050d51d7a8761f75",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "BGD": {
+      "path": "life_expectancy/areas/BGD.csv",
+      "sha256": "6e83afe055f05a1b4f5a9e5cfc5c3ecc492679d54dfbdba93ec317aad0e8dbfa",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "BGR": {
+      "path": "life_expectancy/areas/BGR.csv",
+      "sha256": "ecffd8aeefa6a5f1aa05704cc343e0ec84b43242a7becc42a9be87c08869cf20",
+      "bytes": 4906,
+      "rows": 66
+    },
+    "BHR": {
+      "path": "life_expectancy/areas/BHR.csv",
+      "sha256": "4b15f6577540ca0ad2706c168d269a0b7232cdc4e7be12c56894ccfb068f1846",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "BHS": {
+      "path": "life_expectancy/areas/BHS.csv",
+      "sha256": "de22f4e457723d0e16be20aaff9bc1da7441636748d2596eee9f273204608737",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "BIH": {
+      "path": "life_expectancy/areas/BIH.csv",
+      "sha256": "a63f14ce9451178d6d64cc45ed5d42e9e1e0c7ec87ea6b4951624da5f4240709",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "BLR": {
+      "path": "life_expectancy/areas/BLR.csv",
+      "sha256": "4c62fae8f23dacc6c563779a42a4c7906797c9c6fda6d0ac175d9f40c8c4f5dc",
+      "bytes": 4897,
+      "rows": 66
+    },
+    "BLZ": {
+      "path": "life_expectancy/areas/BLZ.csv",
+      "sha256": "6ce9f3399e796d2a7af3f9a42682681afb729569333ee9a08ec298bfcb5b7e33",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "BOL": {
+      "path": "life_expectancy/areas/BOL.csv",
+      "sha256": "10e29265dc375ed6ea2dbe67c19958d312cce69bf39373efa048d73b02a522d4",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "BRA": {
+      "path": "life_expectancy/areas/BRA.csv",
+      "sha256": "9601ba8055371934716161795de4695a01fa0c3f1e3066946a9ccaf67645b440",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "BRB": {
+      "path": "life_expectancy/areas/BRB.csv",
+      "sha256": "1bd0cfbb9803bf3377dab50989955673686df9fe63b712f564bb8558469dd882",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "BRN": {
+      "path": "life_expectancy/areas/BRN.csv",
+      "sha256": "4980972064f8476f12b96d1ce414fd7d5472d3a24d86ee0b7dfe792fffc566b4",
+      "bytes": 4895,
+      "rows": 66
+    },
+    "BTN": {
+      "path": "life_expectancy/areas/BTN.csv",
+      "sha256": "a0bd7bd38af2579b0042c3e2af9569eeaa315b950b99b5c3d9cd3f8f88fd95e6",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "BWA": {
+      "path": "life_expectancy/areas/BWA.csv",
+      "sha256": "b8384e2fc766ef3bbd4ecdd25f10d8339eb49147ddc00bb0491c6f25d7432510",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "CAF": {
+      "path": "life_expectancy/areas/CAF.csv",
+      "sha256": "e9f9597da73c345b8f9d331df30ee8ef718a5f9f1d09a1d34ff200d1adaa8036",
+      "bytes": 4907,
+      "rows": 66
+    },
+    "CAN": {
+      "path": "life_expectancy/areas/CAN.csv",
+      "sha256": "5e2ad7aca128fe7cd2d3232256edd8da6a3addb44fbd561dad79ab07395db00e",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "CHE": {
+      "path": "life_expectancy/areas/CHE.csv",
+      "sha256": "6bc3f9744fd004eabe8f21837df3f88ce59767bfa08cf3e04b65fb968bc94cdb",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "CHL": {
+      "path": "life_expectancy/areas/CHL.csv",
+      "sha256": "f66c31c294fa1a439c1488c07dcb5c589e2fcf43af74920045ac32f85c27d414",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "CHN": {
+      "path": "life_expectancy/areas/CHN.csv",
+      "sha256": "6d06e74cb9523c2eb63928321f6615b2b935bdc4ea32695efab924e48dc76ef2",
+      "bytes": 4911,
+      "rows": 66
+    },
+    "CIV": {
+      "path": "life_expectancy/areas/CIV.csv",
+      "sha256": "fb622a55c16d2b061727c097cf873b814087d22c553be6fc9b9c31b5c41e4dbb",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "CMR": {
+      "path": "life_expectancy/areas/CMR.csv",
+      "sha256": "ee78e48ce9cff01444df9a328d48da1a83a1ca0982e62735f9c64ede36c8075f",
+      "bytes": 4899,
+      "rows": 66
+    },
+    "COD": {
+      "path": "life_expectancy/areas/COD.csv",
+      "sha256": "8d394fc62af7dcad543ad315d28a3e45597f32ccc76e320985dd6c735c7e6f1d",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "COG": {
+      "path": "life_expectancy/areas/COG.csv",
+      "sha256": "b7fb82b32070df6b6dc86df180be12219660dd63fd4e48c7529f491d1f0d956c",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "COL": {
+      "path": "life_expectancy/areas/COL.csv",
+      "sha256": "6a35a34f928d00e2e51c32ad871f46fe1ab193236474c97d41203ebe4255846c",
+      "bytes": 4896,
+      "rows": 66
+    },
+    "COM": {
+      "path": "life_expectancy/areas/COM.csv",
+      "sha256": "0b6a815a06761cdf68ff6bbdb9f72ab135b204e6e10c547a9832725b1076a862",
+      "bytes": 4895,
+      "rows": 66
+    },
+    "CPV": {
+      "path": "life_expectancy/areas/CPV.csv",
+      "sha256": "44396e7c3207ecfb396bd5604875cde305f935edf081798378f76502161895cd",
+      "bytes": 4907,
+      "rows": 66
+    },
+    "CRI": {
+      "path": "life_expectancy/areas/CRI.csv",
+      "sha256": "7642a52ed8edf5f894ee52bc4ef341dcf7af7e99b2e9db9933f189a861889541",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "CUB": {
+      "path": "life_expectancy/areas/CUB.csv",
+      "sha256": "c0e390eb28ecaec5e8012b11a814264a5be1ddf581e2ee16457459e9057646da",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "CYP": {
+      "path": "life_expectancy/areas/CYP.csv",
+      "sha256": "4ca35b465171126b43385f8257f2bb5c892fcea1de5a0df4557c9cc529b67832",
+      "bytes": 4895,
+      "rows": 66
+    },
+    "CZE": {
+      "path": "life_expectancy/areas/CZE.csv",
+      "sha256": "1636a7e5ad76ae3c972187d3f0f3a34f0a879cafff54cd8d9401ad923d3e668c",
+      "bytes": 4898,
+      "rows": 66
+    },
+    "DEU": {
+      "path": "life_expectancy/areas/DEU.csv",
+      "sha256": "17efa63d389321d058c4f0c387ade68e56424b354ac731318ca19ef4c0b5da09",
+      "bytes": 4899,
+      "rows": 66
+    },
+    "DJI": {
+      "path": "life_expectancy/areas/DJI.csv",
+      "sha256": "c53384eed1b3d61c34dc9f5266182af4082dfb5f4e5f37bae26a4d0e8f9ef5db",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "DNK": {
+      "path": "life_expectancy/areas/DNK.csv",
+      "sha256": "a2a27bd543cfd9546041eb5ad9d5641b9d1e0129a32a976c969f861aef9a5dad",
+      "bytes": 4911,
+      "rows": 66
+    },
+    "DOM": {
+      "path": "life_expectancy/areas/DOM.csv",
+      "sha256": "31a3295fff4ee7e641bfdd76b499dce399a3a202f8fed5479578862bd3a73086",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "DZA": {
+      "path": "life_expectancy/areas/DZA.csv",
+      "sha256": "f94fafe0cc8c24748f1a29d6e8ddc6ce2e1ca4ed29b372023055122d7c58baea",
+      "bytes": 4914,
+      "rows": 66
+    },
+    "ECU": {
+      "path": "life_expectancy/areas/ECU.csv",
+      "sha256": "81fa4e021147ba917f48cf2a7d42649f310da1010012b161630e078296615ff4",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "EGY": {
+      "path": "life_expectancy/areas/EGY.csv",
+      "sha256": "1492725ff1689e000b822f737a842d9d2e4f31d51222471d3e2551c09feae937",
+      "bytes": 4897,
+      "rows": 66
+    },
+    "ERI": {
+      "path": "life_expectancy/areas/ERI.csv",
+      "sha256": "84200e44cebbcd64431007de13282c0d2fd06b28cc8a28f75dc1e4c7bb1d1418",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "ESP": {
+      "path": "life_expectancy/areas/ESP.csv",
+      "sha256": "1d3be87d7b9ae8d8d9e937893ca63962f222c018b83f833bf4fcda33a8372b9d",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "EST": {
+      "path": "life_expectancy/areas/EST.csv",
+      "sha256": "ddc77409422132d88480dee3de99a6693007b321bc560d884bb5710bc76b9ea5",
+      "bytes": 4899,
+      "rows": 66
+    },
+    "ETH": {
+      "path": "life_expectancy/areas/ETH.csv",
+      "sha256": "9dfe7296d3dcf23002ebb4bd065a73c691b451ddd081a6bcf25f9c0ad95be5dd",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "FIN": {
+      "path": "life_expectancy/areas/FIN.csv",
+      "sha256": "d5aefdd7c005ea0ac4234d886c720ed5f57b752f17b8a854f89d3505446ca596",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "FJI": {
+      "path": "life_expectancy/areas/FJI.csv",
+      "sha256": "f2c0c3323e6ffbd84ed0c55775d49fbd595098ebcb149ae7a6bb02f0d9dc4334",
+      "bytes": 4919,
+      "rows": 66
+    },
+    "FRA": {
+      "path": "life_expectancy/areas/FRA.csv",
+      "sha256": "0546552f4cd7b0db87c40c5ddfb48f46cb20284affc87cbf898d783c4582fe9f",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "FSM": {
+      "path": "life_expectancy/areas/FSM.csv",
+      "sha256": "0f61ad2805c2ef20e12d95c67d2917478644d72dd7c4447c5b70a9c8dfca9fee",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "GAB": {
+      "path": "life_expectancy/areas/GAB.csv",
+      "sha256": "baef11863c0ad7766665fa8014d9d8d9e59e7c774c0aa6ef722d2b64cc8ae039",
+      "bytes": 4907,
+      "rows": 66
+    },
+    "GBR": {
+      "path": "life_expectancy/areas/GBR.csv",
+      "sha256": "12f794098682f4199cf33c2c058d9726ca5a24ec6a46c82f77f367104ae1718c",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "GEO": {
+      "path": "life_expectancy/areas/GEO.csv",
+      "sha256": "23341962d9eb38abadb522623cb10f464561a939b4d7c39ad1f060ff11f006aa",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "GHA": {
+      "path": "life_expectancy/areas/GHA.csv",
+      "sha256": "8e3a6d65de530f9a1944fff9d5a3b1043c7590092cc6713c967cc56fa428811c",
+      "bytes": 4916,
+      "rows": 66
+    },
+    "GIN": {
+      "path": "life_expectancy/areas/GIN.csv",
+      "sha256": "bd57e68b22776d8923a5cc1dedd2de823c9280ebc6ec4d5ac552fa2f918d6114",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "GMB": {
+      "path": "life_expectancy/areas/GMB.csv",
+      "sha256": "75218231662a6efc25ce88dcc52be99007ffc6b7ee8b09750fe6f4fdc5ff0f27",
+      "bytes": 4906,
+      "rows": 66
+    },
+    "GNB": {
+      "path": "life_expectancy/areas/GNB.csv",
+      "sha256": "8049ddb1a0723b4414179cf43fa135ead4147ed55e3287f70f82bf9629ba1bf0",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "GNQ": {
+      "path": "life_expectancy/areas/GNQ.csv",
+      "sha256": "20bc137b5197de1d48b23603387bfcd7d5697f0f030d070bb9c4ad8d549d944c",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "GRC": {
+      "path": "life_expectancy/areas/GRC.csv",
+      "sha256": "894bb04d9785da0071fc1ff75469de71ef5be22b839ff05a745a50548c32cd78",
+      "bytes": 4899,
+      "rows": 66
+    },
+    "GRD": {
+      "path": "life_expectancy/areas/GRD.csv",
+      "sha256": "e2c1dd50995ee462563b46f42824541006709b1e0eabd2ae9d06bf1e938321a2",
+      "bytes": 4910,
+      "rows": 66
+    },
+    "GTM": {
+      "path": "life_expectancy/areas/GTM.csv",
+      "sha256": "c9be7fb17258c17656d808d5fff38129cdc094f457beff194ec4092dc7cc51da",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "GUY": {
+      "path": "life_expectancy/areas/GUY.csv",
+      "sha256": "92aa406bd29992eb2aa116802d0c37eca25c566b10e64caa423b20d5d8f5fda8",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "HND": {
+      "path": "life_expectancy/areas/HND.csv",
+      "sha256": "f05aa40af4f814c92f82cea4873678f26158b66a4277f32cb13807f981926385",
+      "bytes": 4895,
+      "rows": 66
+    },
+    "HRV": {
+      "path": "life_expectancy/areas/HRV.csv",
+      "sha256": "04b277902f84b869d66c6c4d7e706b160c47081a0302fa88ba54da8e54aee71c",
+      "bytes": 4931,
+      "rows": 66
+    },
+    "HTI": {
+      "path": "life_expectancy/areas/HTI.csv",
+      "sha256": "cb462cb55bca7b2b9fa5640621d0bd6946d696763d7277314ea2c2f15d1a859a",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "HUN": {
+      "path": "life_expectancy/areas/HUN.csv",
+      "sha256": "b8cda7cfeb438ab97a191fab59daeaa1d2c1fb4888bd04bee231dc4d8309731a",
+      "bytes": 4893,
+      "rows": 66
+    },
+    "IDN": {
+      "path": "life_expectancy/areas/IDN.csv",
+      "sha256": "d5a9cd8ee1f87b14751532c08076c54e80f7234657747f2b6ae3d94170287412",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "IND": {
+      "path": "life_expectancy/areas/IND.csv",
+      "sha256": "5fbc5211cbf5a8ae3bdbd90e6bbf4c3b7320a7973061e58c67e3b3bfe096df9c",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "IRL": {
+      "path": "life_expectancy/areas/IRL.csv",
+      "sha256": "1c0825cc562c75493ee8f5720e4fc3c132667cf9e80ced4e5cd0cc5ada37d093",
+      "bytes": 4894,
+      "rows": 66
+    },
+    "IRN": {
+      "path": "life_expectancy/areas/IRN.csv",
+      "sha256": "59c39e8d5a5e629cf2b270eb2c89fdf234d933167ebedee6ce767f12f904cd1a",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "IRQ": {
+      "path": "life_expectancy/areas/IRQ.csv",
+      "sha256": "44d266b82538325844060db20b22537e7d5980a32855a954320e31a5374ded78",
+      "bytes": 4898,
+      "rows": 66
+    },
+    "ISL": {
+      "path": "life_expectancy/areas/ISL.csv",
+      "sha256": "89e4c5833f596616a6c4eaf0ed00aa54c6797cd7451e7864977a14c47e2cf473",
+      "bytes": 4751,
+      "rows": 66
+    },
+    "ISR": {
+      "path": "life_expectancy/areas/ISR.csv",
+      "sha256": "ee40dfea04344cb641b1ea2d1edc8f64d096ebf8a57be40d7a06a10d68269849",
+      "bytes": 4913,
+      "rows": 66
+    },
+    "ITA": {
+      "path": "life_expectancy/areas/ITA.csv",
+      "sha256": "91fb14c0351f310c3c875dbe2e175afe026a57c964ce85fbababe65bf1a95e5c",
+      "bytes": 4899,
+      "rows": 66
+    },
+    "JAM": {
+      "path": "life_expectancy/areas/JAM.csv",
+      "sha256": "7925a7d8857c0e67b350f98687c7e82d93aad004b554e5a93033a97e581f2007",
+      "bytes": 4889,
+      "rows": 66
+    },
+    "JOR": {
+      "path": "life_expectancy/areas/JOR.csv",
+      "sha256": "f0e73c2ff9a778fd49373b20f2a7afab134a643c74bac7935e64656f3028e3fa",
+      "bytes": 4907,
+      "rows": 66
+    },
+    "JPN": {
+      "path": "life_expectancy/areas/JPN.csv",
+      "sha256": "14ae5f413975152f1c72b4a11de14479de5050fdbfb3270a2e8dffbafef5f41b",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "KAZ": {
+      "path": "life_expectancy/areas/KAZ.csv",
+      "sha256": "454ab97ae86ced03407fbc7e30bbd1112d6db82ba009cdb65d2a1705c624a3f9",
+      "bytes": 4907,
+      "rows": 66
+    },
+    "KEN": {
+      "path": "life_expectancy/areas/KEN.csv",
+      "sha256": "56338f26d10f8bd555f6a8e5ee3446789d9e4c4c508c56d75feae686dbd0f48d",
+      "bytes": 4899,
+      "rows": 66
+    },
+    "KGZ": {
+      "path": "life_expectancy/areas/KGZ.csv",
+      "sha256": "9d5127d62c7fdaf99d2dd8505182605ca0d6bc84f1b705a3d9e371bcd8f11bf8",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "KHM": {
+      "path": "life_expectancy/areas/KHM.csv",
+      "sha256": "3680543ca79c1d66a81e1ba1851d23694ef6b291e958d5b674b5c6178b6c287d",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "KIR": {
+      "path": "life_expectancy/areas/KIR.csv",
+      "sha256": "d54cd9de0d4d8753ee6f61ec6164c16a797723c5ed6469c79176d3f9eadc7137",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "KOR": {
+      "path": "life_expectancy/areas/KOR.csv",
+      "sha256": "b0ef855cf7e2e3fdfe8e00fbce377bea51466c3cab8a477fa80e8b36fd23743b",
+      "bytes": 4912,
+      "rows": 66
+    },
+    "KWT": {
+      "path": "life_expectancy/areas/KWT.csv",
+      "sha256": "964a3e4b9186af4379b4bb60d7ead62d3dc4288dd648d51ee3f96f33f25ccdd0",
+      "bytes": 4919,
+      "rows": 66
+    },
+    "LAO": {
+      "path": "life_expectancy/areas/LAO.csv",
+      "sha256": "9b1b35dae60ea6f1867b561b37e02c86eebad67e840a0187d56accbfd57d577d",
+      "bytes": 4911,
+      "rows": 66
+    },
+    "LBN": {
+      "path": "life_expectancy/areas/LBN.csv",
+      "sha256": "254a56d10649c62fabb5cc19ef1fb7e6e073a0d4f123a5104e9be8be92c70e8d",
+      "bytes": 4910,
+      "rows": 66
+    },
+    "LBR": {
+      "path": "life_expectancy/areas/LBR.csv",
+      "sha256": "2a0e39354a008f1d77041cf23b474459b812bc03bd69305af78f2e40655a4cd2",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "LBY": {
+      "path": "life_expectancy/areas/LBY.csv",
+      "sha256": "cc7784dc6d1514645cd6d6c191c2813a83852c5460f8fe4c7d1dd1d2e8f3aedd",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "LCA": {
+      "path": "life_expectancy/areas/LCA.csv",
+      "sha256": "f9fb8e45c4940e9486002f067f843cf20091f11997730cb0ec8cfdda4fba4ef0",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "LKA": {
+      "path": "life_expectancy/areas/LKA.csv",
+      "sha256": "b271616ac4ed9e8aa669a0561a8361c997314268dbd9b39720dddb391b214fb4",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "LSO": {
+      "path": "life_expectancy/areas/LSO.csv",
+      "sha256": "427373c947062e65fdf7800b6d53592fc1563a41957c51ce93397986bba0b2fa",
+      "bytes": 4907,
+      "rows": 66
+    },
+    "LTU": {
+      "path": "life_expectancy/areas/LTU.csv",
+      "sha256": "064ffa15a15fdfe0cac33b638bcc64765237194cc88e2b24ddf9032fc7f86e30",
+      "bytes": 4898,
+      "rows": 66
+    },
+    "LUX": {
+      "path": "life_expectancy/areas/LUX.csv",
+      "sha256": "33a1a47cae3aba271f1a6b464554fecc81af4d1a4c9f1cbb5f5bb6c41e7f02a8",
+      "bytes": 4768,
+      "rows": 66
+    },
+    "LVA": {
+      "path": "life_expectancy/areas/LVA.csv",
+      "sha256": "e9a2055803e4f49c1cd5f6b70860a256a121a09f40f676dab91523078438e04f",
+      "bytes": 4887,
+      "rows": 66
+    },
+    "MAR": {
+      "path": "life_expectancy/areas/MAR.csv",
+      "sha256": "a1a7b0af2c54c2f0e118666ee1c838c2a07003d2e03cb26742e07d89956c934d",
+      "bytes": 4895,
+      "rows": 66
+    },
+    "MDA": {
+      "path": "life_expectancy/areas/MDA.csv",
+      "sha256": "ce07e544a835b793ada8193caff8f2560377b8a7358ac80d92c0d0d10180f981",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "MDG": {
+      "path": "life_expectancy/areas/MDG.csv",
+      "sha256": "ca00a575341e99f102c942e0abff33dfbe28a8ab616515c8a59613c9974b7be9",
+      "bytes": 4912,
+      "rows": 66
+    },
+    "MDV": {
+      "path": "life_expectancy/areas/MDV.csv",
+      "sha256": "5eb5795842eb6f6064a1598903dbffa2069b9726804c1c596d0a9fea56c8520c",
+      "bytes": 4891,
+      "rows": 66
+    },
+    "MEX": {
+      "path": "life_expectancy/areas/MEX.csv",
+      "sha256": "b84a93322dbb5cc69666f33daf183906d9c96bb200b07400faef322660a9d298",
+      "bytes": 4895,
+      "rows": 66
+    },
+    "MKD": {
+      "path": "life_expectancy/areas/MKD.csv",
+      "sha256": "1c6408c940ee209a14c7e53e40054181a3d22812c036ffade27fefdc4e8cafd8",
+      "bytes": 4899,
+      "rows": 66
+    },
+    "MLI": {
+      "path": "life_expectancy/areas/MLI.csv",
+      "sha256": "91a1f99611df2f37c07b15fd484a90c6ae37c97486b6a64c666bdf873a2e4221",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "MLT": {
+      "path": "life_expectancy/areas/MLT.csv",
+      "sha256": "d0b0c14d50d0a1eb68137a374ea3363d62497a394ab709d9e9796011c24b4afb",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "MMR": {
+      "path": "life_expectancy/areas/MMR.csv",
+      "sha256": "1c6bac1410871ca6788f462396131b3c0f14a67795b922b9c8c35c82940cc215",
+      "bytes": 4906,
+      "rows": 66
+    },
+    "MNE": {
+      "path": "life_expectancy/areas/MNE.csv",
+      "sha256": "e0a0dc29fd7acd568fed358bc8fbeb8e779d0b6f3f1488aa8dcac8e860f32807",
+      "bytes": 4885,
+      "rows": 66
+    },
+    "MNG": {
+      "path": "life_expectancy/areas/MNG.csv",
+      "sha256": "8abf2e7a1fe67ade37e84f40fb036dad76f83953c5e3c0637b391c3d646d61c8",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "MOZ": {
+      "path": "life_expectancy/areas/MOZ.csv",
+      "sha256": "1c9882bb203856e05e7d9b45020f64fd82e031a67062aa3d0d017abfddb9183d",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "MRT": {
+      "path": "life_expectancy/areas/MRT.csv",
+      "sha256": "d2e2c97de384918505c1da17d7aa37f4a2c58d8ae65b40777670814ba7cff363",
+      "bytes": 4895,
+      "rows": 66
+    },
+    "MUS": {
+      "path": "life_expectancy/areas/MUS.csv",
+      "sha256": "4b75af8bdbf7685b628f64812f5a74f6ab7844306633f57ee86c6e7be5645322",
+      "bytes": 4921,
+      "rows": 66
+    },
+    "MWI": {
+      "path": "life_expectancy/areas/MWI.csv",
+      "sha256": "e100da5cdd7a19edc893354b332d3117f140110bd6d7534afc9db2ee3ccfe22a",
+      "bytes": 4908,
+      "rows": 66
+    },
+    "MYS": {
+      "path": "life_expectancy/areas/MYS.csv",
+      "sha256": "40d6f59175de57837a8d660cf7eb20248c8d732cb7a23cee005708b80d21dff7",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "NAM": {
+      "path": "life_expectancy/areas/NAM.csv",
+      "sha256": "1cbc6b1e32300d6a69bd1201183181794131b5d04956241f600caf1bd923d5bc",
+      "bytes": 4906,
+      "rows": 66
+    },
+    "NER": {
+      "path": "life_expectancy/areas/NER.csv",
+      "sha256": "867cdd113c2b42912fafc621137c425ff2c806eb7be08313b97268b5595452df",
+      "bytes": 4906,
+      "rows": 66
+    },
+    "NGA": {
+      "path": "life_expectancy/areas/NGA.csv",
+      "sha256": "d9e8f44e6023762cab7eededc1c442d8c3443bb1c51ead8d932ed49f03c4827f",
+      "bytes": 4912,
+      "rows": 66
+    },
+    "NIC": {
+      "path": "life_expectancy/areas/NIC.csv",
+      "sha256": "4f79cb5f56cd4bec3f0885ddfcb4405ae59a18835d8fc92b6b6bb86da5173bc7",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "NLD": {
+      "path": "life_expectancy/areas/NLD.csv",
+      "sha256": "e0189da84959e6e3a23b4d07477f1a6dd48ddde63116b7b370a4e78e512ece68",
+      "bytes": 4906,
+      "rows": 66
+    },
+    "NOR": {
+      "path": "life_expectancy/areas/NOR.csv",
+      "sha256": "75007f20364c6c43562cb04a2f8ef5e0c69b80449a2c54fafdec9859badfb501",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "NPL": {
+      "path": "life_expectancy/areas/NPL.csv",
+      "sha256": "56f7f93d5eea5277676ba5c26ac361fb154583473afbe79dbb18ae50e18e3e77",
+      "bytes": 4907,
+      "rows": 66
+    },
+    "NZL": {
+      "path": "life_expectancy/areas/NZL.csv",
+      "sha256": "51d8853478dc847721e09d0f72ef32dfd0ba4c2f4ce1e90ece88f2a374d549a7",
+      "bytes": 4912,
+      "rows": 66
+    },
+    "OMN": {
+      "path": "life_expectancy/areas/OMN.csv",
+      "sha256": "5f33ab86e332a7a9fccec954040c1ac7b85e4611ab3ed8844300abdd36f4633d",
+      "bytes": 4915,
+      "rows": 66
+    },
+    "PAK": {
+      "path": "life_expectancy/areas/PAK.csv",
+      "sha256": "f0b88fb5906983910ee352d34e10e4693f876a48eda515ca4a8f079d9557481d",
+      "bytes": 4918,
+      "rows": 66
+    },
+    "PAN": {
+      "path": "life_expectancy/areas/PAN.csv",
+      "sha256": "cb6fee695bff9efe152cf5c5ea3d84d4fd0b89bdb2a1b86831c119a58782ae05",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "PER": {
+      "path": "life_expectancy/areas/PER.csv",
+      "sha256": "bb890d2fa329e5fab9d8b2b2016812dbaedee9971f1abdbe810e44886a4f782b",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "PHL": {
+      "path": "life_expectancy/areas/PHL.csv",
+      "sha256": "a4aea2a7e679a346c0075fc8ae074972ef955ecf60f5dfd70e995a4fff528604",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "PNG": {
+      "path": "life_expectancy/areas/PNG.csv",
+      "sha256": "1be0dc014d4359fb50c738b97aad9dae392ef69b2dc25376888013ad75983203",
+      "bytes": 4912,
+      "rows": 66
+    },
+    "POL": {
+      "path": "life_expectancy/areas/POL.csv",
+      "sha256": "2b0ee445eac4a12fc117988478a68e8556553c4e6c218232fb873a17178f2611",
+      "bytes": 4897,
+      "rows": 66
+    },
+    "PRI": {
+      "path": "life_expectancy/areas/PRI.csv",
+      "sha256": "d6c891a4b30c369ce7383ef876b7b45229b51a30a27f8d05fd84544d225d5e61",
+      "bytes": 4913,
+      "rows": 66
+    },
+    "PRK": {
+      "path": "life_expectancy/areas/PRK.csv",
+      "sha256": "b2eac202d16c927b02c2b23c3463103a26408ecd6a5714e9574c5339970a1d54",
+      "bytes": 4911,
+      "rows": 66
+    },
+    "PRT": {
+      "path": "life_expectancy/areas/PRT.csv",
+      "sha256": "82535ac421cd6fa7477654094c10ca030c49d48511a49a1f81d1fc52299c0ce7",
+      "bytes": 4911,
+      "rows": 66
+    },
+    "PRY": {
+      "path": "life_expectancy/areas/PRY.csv",
+      "sha256": "91cc46e89d8b5b1c9416c3e4daf22dcf914b3cd5ebd4dcfcba34bc31a60c4f92",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "PSE": {
+      "path": "life_expectancy/areas/PSE.csv",
+      "sha256": "f1ac0dfff75adb3a4851340ef4c2992c0d19f9860b8e6bfb19991777d1296364",
+      "bytes": 4891,
+      "rows": 66
+    },
+    "QAT": {
+      "path": "life_expectancy/areas/QAT.csv",
+      "sha256": "9ddc1a99ad30241dc65daa7daf8bd8d616ea48bbf8823d6e429725ddf6d9859f",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "ROU": {
+      "path": "life_expectancy/areas/ROU.csv",
+      "sha256": "ac3db7007aa6a22b3ebfdea2aac67725a2fb45dc5c1cafc2f1d44720ebf9bc61",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "RUS": {
+      "path": "life_expectancy/areas/RUS.csv",
+      "sha256": "e3877126708140cddc82eceee70dc3eb3b721c3352bbf75362343fb38d2bcbd0",
+      "bytes": 4906,
+      "rows": 66
+    },
+    "RWA": {
+      "path": "life_expectancy/areas/RWA.csv",
+      "sha256": "e1ba0066e84b43b1f5a2c24ddf6c5afe7d8e248c7f54d0d26571f274c7ff5ff4",
+      "bytes": 4906,
+      "rows": 66
+    },
+    "SAU": {
+      "path": "life_expectancy/areas/SAU.csv",
+      "sha256": "7c615d376327e812d25615147b6b209893f99e851e84cfaf082791e84651e4ad",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "SDN": {
+      "path": "life_expectancy/areas/SDN.csv",
+      "sha256": "e8c6065590585af1cbc8f5595483aeab923fc4659f32958387bc4fae512e5545",
+      "bytes": 4895,
+      "rows": 66
+    },
+    "SEN": {
+      "path": "life_expectancy/areas/SEN.csv",
+      "sha256": "019433680349787ba10f9229797563a06f410f1ce7c1091248150df96540be78",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "SGP": {
+      "path": "life_expectancy/areas/SGP.csv",
+      "sha256": "53c17e535178f7f4f8c275faff8458375728555956820b610dc51ccd09218156",
+      "bytes": 4911,
+      "rows": 66
+    },
+    "SLB": {
+      "path": "life_expectancy/areas/SLB.csv",
+      "sha256": "14bce4838b1bac7f537b5f22f276cc0fff5c4c9c0ccbcd085dac2dff5243e989",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "SLE": {
+      "path": "life_expectancy/areas/SLE.csv",
+      "sha256": "a3a4ea12880bc36fe4facbb354c4b1ccdfd80f5025c9e35de59f7a7d3145d680",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "SLV": {
+      "path": "life_expectancy/areas/SLV.csv",
+      "sha256": "ffcce60db9a8403d1e008c00b13e99d9e319beb0da48f0d38c48575fac14da5a",
+      "bytes": 4896,
+      "rows": 66
+    },
+    "SOM": {
+      "path": "life_expectancy/areas/SOM.csv",
+      "sha256": "f0003ec5082ca73b44c16f812c84c1fdd3bea4239095fa07a8af63ed4721124f",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "SRB": {
+      "path": "life_expectancy/areas/SRB.csv",
+      "sha256": "7bedbf7c2318591b98fcb31fd1e9d2ea64d39d4e0d57582662bd8e0b233e1084",
+      "bytes": 4918,
+      "rows": 66
+    },
+    "SSD": {
+      "path": "life_expectancy/areas/SSD.csv",
+      "sha256": "c8096ac38756a01321d60b95dc1179da33995df436a5a7dcae1d8970be396dcd",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "STP": {
+      "path": "life_expectancy/areas/STP.csv",
+      "sha256": "42393e38666b7a137e0dd263efcebcf55c92a7643505e121a2b3135805338fab",
+      "bytes": 4894,
+      "rows": 66
+    },
+    "SUR": {
+      "path": "life_expectancy/areas/SUR.csv",
+      "sha256": "5fc92abd398e0eb78bf55cdc074f8f888400cedcd8fdfa52293b88889e62d5a9",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "SVK": {
+      "path": "life_expectancy/areas/SVK.csv",
+      "sha256": "00b74278686ccce73d2fe1483479906063329df93154b5834369dbbeb53870f2",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "SVN": {
+      "path": "life_expectancy/areas/SVN.csv",
+      "sha256": "4b3020f8173e572e5da7999f1c7b8a983b4bacf5e1abc71a066aef5464894e34",
+      "bytes": 4906,
+      "rows": 66
+    },
+    "SWE": {
+      "path": "life_expectancy/areas/SWE.csv",
+      "sha256": "c8586f402a5e993b130039f7309fbeef36fe6b00f35f9cebba583962fe0cbfa0",
+      "bytes": 4916,
+      "rows": 66
+    },
+    "SWZ": {
+      "path": "life_expectancy/areas/SWZ.csv",
+      "sha256": "c7d57e0015cf13c2e8f74887e7b2ee9249ae9a187d53489c34124388871b8618",
+      "bytes": 4906,
+      "rows": 66
+    },
+    "SYC": {
+      "path": "life_expectancy/areas/SYC.csv",
+      "sha256": "a6e800bc04bb83892c0b930b38d405650f7cf5af8f58db278bdae3bc3306b9c6",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "SYR": {
+      "path": "life_expectancy/areas/SYR.csv",
+      "sha256": "59fae0b74c99cf3287e9c2b0a039cbc2e6628f78cd2c7b5d08a7ef984cd04d8d",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "TCD": {
+      "path": "life_expectancy/areas/TCD.csv",
+      "sha256": "be4863e61b317cbedecee0aab526fbf500c594d0b1e247e3563419a6955ed1b9",
+      "bytes": 4908,
+      "rows": 66
+    },
+    "TGO": {
+      "path": "life_expectancy/areas/TGO.csv",
+      "sha256": "363982724fce24b5486c6c209a10aae20efc202fdcba31d8c2a81dc6ce62baa0",
+      "bytes": 4913,
+      "rows": 66
+    },
+    "THA": {
+      "path": "life_expectancy/areas/THA.csv",
+      "sha256": "d45b48d80346735531652e5bd557dd36dea090d4f387b73d7a89d45fab576a5f",
+      "bytes": 4891,
+      "rows": 66
+    },
+    "TJK": {
+      "path": "life_expectancy/areas/TJK.csv",
+      "sha256": "8970a41c39a7c0563b76b4b26376d62d16dbe5da61cdfb091be94ce0160d3bec",
+      "bytes": 4910,
+      "rows": 66
+    },
+    "TKM": {
+      "path": "life_expectancy/areas/TKM.csv",
+      "sha256": "2dbda0067d5900971b8fb3ee9ba0531501a254176d6d3763fad66e3d460cd535",
+      "bytes": 4918,
+      "rows": 66
+    },
+    "TLS": {
+      "path": "life_expectancy/areas/TLS.csv",
+      "sha256": "289bbbce07ace2809f193e9d5dbcd25ba06c8863a4539b2f16ee9486a8c62977",
+      "bytes": 4917,
+      "rows": 66
+    },
+    "TON": {
+      "path": "life_expectancy/areas/TON.csv",
+      "sha256": "26d6062940280f3b6b13f4b19fe82a1e75deefc6e30580b5930164f27378a5bc",
+      "bytes": 4897,
+      "rows": 66
+    },
+    "TTO": {
+      "path": "life_expectancy/areas/TTO.csv",
+      "sha256": "e40e69ce44333b7557c6e63c36537ad450f42c8bae3d3284b7f42f6a45891632",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "TUN": {
+      "path": "life_expectancy/areas/TUN.csv",
+      "sha256": "dafde657efa6fe54009f9040d48bc81d6cf85d1c5bcdc4f12992cb7ed7d1d89f",
+      "bytes": 4913,
+      "rows": 66
+    },
+    "TUR": {
+      "path": "life_expectancy/areas/TUR.csv",
+      "sha256": "9cbdaa1b716639a97025903f4d63f2ad039bfb76e6c7edeee1b1e89052fa5312",
+      "bytes": 4919,
+      "rows": 66
+    },
+    "TZA": {
+      "path": "life_expectancy/areas/TZA.csv",
+      "sha256": "28f48a46b482717637fc2897e8836507a462e3e1a28d5e7676922b18f2e64e65",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "UGA": {
+      "path": "life_expectancy/areas/UGA.csv",
+      "sha256": "beeb7c05b2ba83098d534fa51eda955f1456bbe058faeaf8aba9c5264c5093b4",
+      "bytes": 4915,
+      "rows": 66
+    },
+    "UKR": {
+      "path": "life_expectancy/areas/UKR.csv",
+      "sha256": "670dfbfa5b42d00fd84d7702c25b7f3f6457a0c9fbaf3b571cb81d4a4eadb878",
+      "bytes": 4913,
+      "rows": 66
+    },
+    "URY": {
+      "path": "life_expectancy/areas/URY.csv",
+      "sha256": "027e266d17031c5217bae97c30b0d15c7e5ee5ab0932738755fb2db022bfd04c",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "USA": {
+      "path": "life_expectancy/areas/USA.csv",
+      "sha256": "e43eaafdd9c591771ff94cbd4b35ddd2452706dcb539e613efe8d46e0609a89e",
+      "bytes": 4914,
+      "rows": 66
+    },
+    "UZB": {
+      "path": "life_expectancy/areas/UZB.csv",
+      "sha256": "735ba7bbdbcc1793adb51f2b6853df09c92d8bf41c47ea20df5eeb17ceeef0c7",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "VCT": {
+      "path": "life_expectancy/areas/VCT.csv",
+      "sha256": "c72416d99e831dbcd1a0310165891608d0cb7fee4fbad962550c69c3ac5286c7",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "VEN": {
+      "path": "life_expectancy/areas/VEN.csv",
+      "sha256": "e5d2e7ffdb8441d6d10699da5b368732487df59f374e6fddd73ddf29f487e30b",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "VNM": {
+      "path": "life_expectancy/areas/VNM.csv",
+      "sha256": "fde5c6977a3edd662fd6f624994a2f17c854b9f47c0adda52079ae26bdaf87d4",
+      "bytes": 4910,
+      "rows": 66
+    },
+    "VUT": {
+      "path": "life_expectancy/areas/VUT.csv",
+      "sha256": "831d3be90a190804d02039dddd33eea74557542bd9e8a2fe0de4c87223dab883",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "WSM": {
+      "path": "life_expectancy/areas/WSM.csv",
+      "sha256": "158cc790a58c303326a4338d1d2034d4c2ff0fd5e91ce89a1f1f63b2595ee881",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "YEM": {
+      "path": "life_expectancy/areas/YEM.csv",
+      "sha256": "d418f3e06e116ba8ac32f96ced4117eb9cbbd5cc2e9625f07a02eaa132d0fad2",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "ZAF": {
+      "path": "life_expectancy/areas/ZAF.csv",
+      "sha256": "6f622136a1eb243aaa5211f81990dbe419cb403f3c4488444e2c14395a6faf37",
+      "bytes": 4897,
+      "rows": 66
+    },
+    "ZMB": {
+      "path": "life_expectancy/areas/ZMB.csv",
+      "sha256": "3b58bd64ab55b82a9b3029d09d1b30f70b5e610d4d71c95794f8ec4135adaa06",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "ZWE": {
+      "path": "life_expectancy/areas/ZWE.csv",
+      "sha256": "7dafc80b2fc4729f2386361e342925daae0b6508193ef29c235d4374a143d9e3",
+      "bytes": 4908,
+      "rows": 66
+    }
+  },
+  "provenance": {
+    "path": "life_expectancy/provenance.json",
+    "sha256": "d4efccdf08722009df3819c8b382fa9d987abb772f11d6c81fa60d0d242a35d5",
+    "bytes": 1504
+  },
+  "origin_release": "0.10.0"
+}

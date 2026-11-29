@@ -1,0 +1,73 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+m1_adult_recent,gho,indicator,legacy,M1_adult_recent,M1_adult_recent,Most recent survey among adults was recent (in the past 5 years),,,pending_verification
+m2,gho,indicator,legacy,NCD_BMI_18A,NCD_BMI_18A,"Underweight among adults, BMI < 18.5 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+m2,gho,indicator,legacy,NCD_BMI_18C,NCD_BMI_18C,"Underweight among adults, BMI < 18.5 kg/m2 (crude estimate) (%)",,,pending_verification
+m2,gho,indicator,legacy,NCD_BMI_25A,NCD_BMI_25A,"Overweight among adults, BMI ≥ 25 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+m2,gho,indicator,legacy,NCD_BMI_25C,NCD_BMI_25C,"Overweight among adults, BMI ≥ 25 kg/m2 (crude estimate) (%)",,,pending_verification
+m2,gho,indicator,legacy,NCD_BMI_30A,NCD_BMI_30A,"Obesity among adults, BMI ≥ 30 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+m2,gho,indicator,legacy,NCD_BMI_30C,NCD_BMI_30C,"Obesity among adults, BMI ≥ 30 kg/m2 (crude estimate) (%)",,,pending_verification
+m2,gho,indicator,legacy,NCD_BMI_MEAN,NCD_BMI_MEAN,Mean BMI (kg/m²) (age-standardized estimate),,,pending_verification
+m2_adult_representative,gho,indicator,legacy,M2_adult_representative,M2_adult_representative,Most recent survey among adults was representative of the national population,,,pending_verification
+m3,gho,indicator,legacy,RADON_Q501_1,RADON_Q501_1,Reference level for dwellings (Bq/m3),,,pending_verification
+m3,gho,indicator,legacy,RADON_Q502_1,RADON_Q502_1,Reference level for buildings with high public occupancy (Bq/m3),,,pending_verification
+m3,gho,indicator,legacy,RADON_Q503_1,RADON_Q503_1,Reference level for workplaces (Bq/m3),,,pending_verification
+m3,gho,indicator,xmart,SDGPM25,SDGPM25,Annual mean concentrations of fine particulate matter (PM2.5) in urban areas (µg/m3),,,pending_verification
+m3,sdg,series,unsdg,EN_RVR_MNRVFLN,6.6.1,River flow minimum (m3/s),,,pending_verification
+m3,sdg,series,unsdg,EN_RVR_MXRVFLN,6.6.1,River flow maximum (m3/s),,,pending_verification
+m3,sdg,series,unsdg,EN_WWT_GEN,6.3.1,Total wastewater generated (million m3/year),,,pending_verification
+m3,sdg,series,unsdg,EN_WWT_TREAT,6.3.1,Total wastewater treated (million m3/year),,,pending_verification
+m3,sdg,series,unsdg,EN_WWT_TREAT_SF,6.3.1,Total wastewater safely treated (million m3/year),,,pending_verification
+m3_adult_periodic,gho,indicator,legacy,M3_adult_periodic,M3_adult_periodic,Survey previous to the most recent survey among adults was within the 5 years prior,,,pending_verification
+m4_youth_recent,gho,indicator,legacy,M4_youth_recent,M4_youth_recent,Most recent school-based survey among adolescents was recent (in the past 5 years),,,pending_verification
+m5_youth_representative,gho,indicator,legacy,M5_youth_representative,M5_youth_representative,Most recent school-based survey among adolescents was representative of the national population,,,pending_verification
+m6_youth_periodic,gho,indicator,legacy,M6_youth_periodic,M6_youth_periodic,Survey previous to the most recent school-based survey among adolescents was within the 5 years prior,,,pending_verification
+m_def_1_prev_adult,gho,indicator,legacy,M_def_1_prev_adult,M_def_1_prev_adult,Adult indicator 1 rate,,,pending_verification
+m_def_1_prev_youth,gho,indicator,legacy,M_def_1_prev_youth,M_def_1_prev_youth,Youth indicator 1 rate,,,pending_verification
+m_def_1_text_adult,gho,indicator,legacy,M_def_1_text_adult,M_def_1_text_adult,Adult indicator 1 definition,,,pending_verification
+m_def_1_text_youth,gho,indicator,legacy,M_def_1_text_youth,M_def_1_text_youth,Youth indicator 1 definition,,,pending_verification
+m_def_2_prev_adult,gho,indicator,legacy,M_def_2_prev_adult,M_def_2_prev_adult,Adult indicator 2 rate,,,pending_verification
+m_def_2_prev_youth,gho,indicator,legacy,M_def_2_prev_youth,M_def_2_prev_youth,Youth indicator 2 rate,,,pending_verification
+m_def_2_text_adult,gho,indicator,legacy,M_def_2_text_adult,M_def_2_text_adult,Adult indicator 2 definition,,,pending_verification
+m_def_2_text_youth,gho,indicator,legacy,M_def_2_text_youth,M_def_2_text_youth,Youth indicator 2 definition,,,pending_verification
+m_est_cig_curr,gho,indicator,legacy,M_Est_cig_curr,M_Est_cig_curr,Estimate of current cigarette smoking prevalence (%),,,pending_verification
+m_est_cig_curr_crude,gho,indicator,legacy,M_Est_cig_curr_crude,M_Est_cig_curr_crude,"Current cigarette smoking, crude adjusted",,,pending_verification
+m_est_cig_curr_std,gho,indicator,legacy,M_Est_cig_curr_std,M_Est_cig_curr_std,Estimate of current cigarette smoking prevalence (%) (age-standardized),,,pending_verification
+m_est_cig_curr_users,gho,indicator,legacy,M_Est_cig_curr_users,M_Est_cig_curr_users,"Number of current cigarette smokers, estimate",,,pending_verification
+m_est_cig_daily,gho,indicator,legacy,M_Est_cig_daily,M_Est_cig_daily,Estimate of daily cigarette smoking prevalence (%),,,pending_verification
+m_est_cig_daily_crude,gho,indicator,legacy,M_Est_cig_daily_crude,M_Est_cig_daily_crude,"Daily cigarette smoking, crude adjusted",,,pending_verification
+m_est_cig_daily_std,gho,indicator,legacy,M_Est_cig_daily_std,M_Est_cig_daily_std,Estimate of daily cigarette smoking prevalence (%) (age-standardized),,,pending_verification
+m_est_smk_curr,gho,indicator,xmart,M_Est_smk_curr,M_Est_smk_curr,Estimate of current tobacco smoking prevalence (%),,,pending_verification
+m_est_smk_curr,gho,indicator,legacy,M_Est_smk_curr,M_Est_smk_curr,Estimate of current tobacco smoking prevalence (%),,,pending_verification
+m_est_smk_curr_std,gho,indicator,xmart,M_Est_smk_curr_std,M_Est_smk_curr_std,Estimate of current tobacco smoking prevalence (%) (age-standardized rate),,,pending_verification
+m_est_smk_curr_std,gho,indicator,legacy,M_Est_smk_curr_std,M_Est_smk_curr_std,Estimate of current tobacco smoking prevalence (%) (age-standardized),,,pending_verification
+m_est_smk_curr_users,gho,indicator,legacy,M_Est_smk_curr_users,M_Est_smk_curr_users,"Number of current tobacco smokers, estimate",,,pending_verification
+m_est_smk_daily,gho,indicator,legacy,M_Est_smk_daily,M_Est_smk_daily,Estimate of daily tobacco smoking prevalence (%),,,pending_verification
+m_est_smk_daily_std,gho,indicator,legacy,M_Est_smk_daily_std,M_Est_smk_daily_std,Estimate of daily tobacco smoking prevalence (%) (age-standardized),,,pending_verification
+m_est_tob_curr,gho,indicator,legacy,M_Est_tob_curr,M_Est_tob_curr,Estimate of current tobacco use prevalence (%),,,pending_verification
+m_est_tob_curr_std,gho,indicator,xmart,M_Est_tob_curr_std,M_Est_tob_curr_std,Age-standardized prevalence of tobacco use among persons 15 years and older (%),,,pending_verification
+m_est_tob_curr_std,gho,indicator,legacy,M_Est_tob_curr_std,M_Est_tob_curr_std,Estimate of current tobacco use prevalence (%) (age-standardized),,,pending_verification
+m_est_tob_curr_users,gho,indicator,legacy,M_Est_tob_curr_users,M_Est_tob_curr_users,"Number of current of tobacco users, estimate",,,pending_verification
+m_est_tob_daily,gho,indicator,legacy,M_Est_tob_daily,M_Est_tob_daily,Estimate of daily tobacco use prevalence (%),,,pending_verification
+m_est_tob_daily_crude,gho,indicator,legacy,M_Est_tob_daily_crude,M_Est_tob_daily_crude,"Daily tobacco smoking, crude adjusted",,,pending_verification
+m_est_tob_daily_std,gho,indicator,legacy,M_Est_tob_daily_std,M_Est_tob_daily_std,Estimate of daily tobacco use prevalence (%) (age-standardized),,,pending_verification
+m_group,gho,indicator,legacy,M_Group,M_Group,Monitoring tobacco use and prevention policies,,,pending_verification
+m_smkless_age_range_adult,gho,indicator,legacy,M_smkless_age_range_adult,M_smkless_age_range_adult,Adult survey age range - smokeless,,,pending_verification
+m_smkless_age_range_youth,gho,indicator,legacy,M_smkless_age_range_youth,M_smkless_age_range_youth,Youth survey age range - smokeless,,,pending_verification
+m_smkless_def_text_adult,gho,indicator,legacy,M_smkless_def_text_adult,M_smkless_def_text_adult,Adult smokeless tobacco use indicator definition,,,pending_verification
+m_smkless_def_text_youth,gho,indicator,legacy,M_smkless_def_text_youth,M_smkless_def_text_youth,Youth smokeless tobacco use indicator definition,,,pending_verification
+m_smkless_prev_adult,gho,indicator,legacy,M_smkless_prev_adult,M_smkless_prev_adult,Adult smokeless tobacco use indicator rate,,,pending_verification
+m_smkless_prev_youth,gho,indicator,legacy,M_smkless_prev_youth,M_smkless_prev_youth,Youth smokeless tobacco use indicator rate,,,pending_verification
+m_smkless_survey_title_adult,gho,indicator,legacy,M_smkless_survey_title_adult,M_smkless_survey_title_adult,Name of survey of adults - smokeless,,,pending_verification
+m_smkless_survey_title_youth,gho,indicator,legacy,M_smkless_survey_title_youth,M_smkless_survey_title_youth,Name of survey of youth - smokeless,,,pending_verification
+m_smkless_svy_national_adult,gho,indicator,legacy,M_smkless_svy_national_adult,M_smkless_svy_national_adult,Representativeness of survey of adults - smokeless,,,pending_verification
+m_smkless_svy_national_youth,gho,indicator,legacy,M_smkless_svy_national_youth,M_smkless_svy_national_youth,Representativeness of survey of youth - smokeless,,,pending_verification
+m_smkless_svy_yr_adult,gho,indicator,legacy,M_smkless_svy_yr_adult,M_smkless_svy_yr_adult,Year of survey of adults - smokeless,,,pending_verification
+m_smkless_svy_yr_youth,gho,indicator,legacy,M_smkless_svy_yr_youth,M_smkless_svy_yr_youth,Year of survey of youth - smokeless,,,pending_verification
+m_survey_title_adult,gho,indicator,legacy,M_survey_title_adult,M_survey_title_adult,Name of survey of adults,,,pending_verification
+m_survey_title_youth,gho,indicator,legacy,M_survey_title_youth,M_survey_title_youth,Name of survey of youth,,,pending_verification
+m_svy_age_adult,gho,indicator,legacy,M_svy_age_adult,M_svy_age_adult,Adult survey age range,,,pending_verification
+m_svy_age_youth,gho,indicator,legacy,M_svy_age_youth,M_svy_age_youth,Youth survey age range,,,pending_verification
+m_svy_national_adult,gho,indicator,legacy,M_svy_national_adult,M_svy_national_adult,Representativeness of survey of adults,,,pending_verification
+m_svy_national_youth,gho,indicator,legacy,M_svy_national_youth,M_svy_national_youth,Representativeness of youth survey,,,pending_verification
+m_svy_yr_adult,gho,indicator,legacy,M_svy_yr_adult,M_svy_yr_adult,Year of latest adult prevalence survey,,,pending_verification
+m_svy_yr_youth,gho,indicator,legacy,M_svy_yr_youth,M_svy_yr_youth,Year of survey of youth,,,pending_verification

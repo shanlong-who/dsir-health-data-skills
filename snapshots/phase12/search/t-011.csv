@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+tb_ret_tad,gho,indicator,legacy,TB_ret_tad,TB_ret_tad,Retreatment cases: treatment after default (pulmonary smear and/or culture positive),,,pending_verification
+tb_ret_taf,gho,indicator,legacy,TB_ret_taf,TB_ret_taf,Retreatment cases: treatment after failure (pulmonary smear and/or culture positive),,,pending_verification
+tb_rr_care_cascade_num,gho,indicator,xmart,TB_rr_care_cascade_num,TB_rr_care_cascade_num,Cascade of care for RR-TB,,,pending_verification
+tb_rr_detected_treated_num,gho,indicator,xmart,TB_rr_detected_treated_num,TB_rr_detected_treated_num,People diagnosed with rifampicin-resistant and number enrolled into SLD,,,pending_verification
+tb_rr_dst_rlt_prct,gho,indicator,xmart,TB_rr_dst_rlt_prct,TB_rr_dst_rlt_prct,TB_rr_dst_rlt_prct,,,pending_verification
+tb_rr_frqr_bdq_rlt_prct,gho,indicator,xmart,TB_rr_frqr_bdq_rlt_prct,TB_rr_frqr_bdq_rlt_prct,TB_rr_frqr_rlt_prct,,,pending_verification
+tb_rr_mdr,gho,indicator,legacy,TB_rr_mdr,TB_rr_mdr,Confirmed cases of RR-/MDR-TB,,,pending_verification
+tb_rr_num,gho,indicator,xmart,TB_rr_num,TB_rr_num,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+tb_rr_prct,gho,indicator,xmart,TB_rr_prct,TB_rr_prct,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+tb_sb,gho,indicator,xmart,TB_sb,TB_sb,Standards and benchmarks for TB and vital registration system surveillance,,,pending_verification
+tb_sb,gho,indicator,legacy,TB_sb,TB_sb,Standards and benchmarks for TB and vital registration system surveillance,,,pending_verification
+tb_sb_014_prct,gho,indicator,xmart,TB_sb_014_prct,TB_sb_014_prct,Percent of children among notified new and relapse TB cases,,,pending_verification
+tb_sb_04to514_rr,gho,indicator,xmart,TB_sb_04to514_rr,TB_sb_04to514_rr,"Rate Ratio 0-4 to 5-14 year olds (new and relapse, all forms TB)",,,pending_verification
+tb_sb_5yr_cng_bc_prct,gho,indicator,xmart,TB_sb_5yr_cng_bc_prct,TB_sb_5yr_cng_bc_prct,Overall percentage of decline in proportion of bacteriologically confirmed pulmonary TB,,,pending_verification
+tb_sb_annual_change_prct,gho,indicator,xmart,TB_sb_annual_change_prct,TB_sb_annual_change_prct,Year-to-year change in TB notification rates: all forms vs bacteriologically confirmed pulmonary TB,,,pending_verification
+tb_sb_cngbcptb_prct,gho,indicator,xmart,TB_sb_cngbcptb_prct,TB_sb_cngbcptb_prct,Year-to-year change in the case notification rate for new bacteriologically confirmed TB,,,pending_verification
+tb_sb_cngtbrate_prct,gho,indicator,xmart,TB_sb_cngtbrate_prct,TB_sb_cngtbrate_prct,Year-to-year change in the case notification rate for all forms of TB (new episode: new and recurrent),,,pending_verification
+tb_sb_drs_year,gho,indicator,xmart,TB_sb_drs_year,TB_sb_drs_year,latest nationally representative anti-TB drug resistance survey,,,pending_verification
+tb_sb_ep_prct,gho,indicator,xmart,TB_sb_ep_prct,TB_sb_ep_prct,Percent of extrapulmonary among new and relapse TB cases,,,pending_verification
+tb_sb_mf_ratio,gho,indicator,xmart,TB_sb_mf_ratio,TB_sb_mf_ratio,Male to Female ratio among new and relapse TB cases,,,pending_verification
+tb_sb_not_to_num,gho,indicator,xmart,TB_sb_not_to_num,TB_sb_not_to_num,TB notification VS treatment outcome cohort,,,pending_verification
+tb_sb_presum_not_ratio,gho,indicator,xmart,TB_sb_presum_not_ratio,TB_sb_presum_not_ratio,Ratio of the number of people with presumptive TB to total notifications of TB cases,,,pending_verification
+tb_sb_ret_prct,gho,indicator,xmart,TB_sb_ret_prct,TB_sb_ret_prct,Percent of retreated TB cases among all notified cases,,,pending_verification
+tb_sb_vrs_prct,gho,indicator,xmart,TB_sb_vrs_prct,TB_sb_vrs_prct,Vital registration data (provided by) CRVS,,,pending_verification
+tb_sdg_pop_slum_prct,gho,indicator,xmart,TB_sdg_pop_slum_prct,TB_sdg_pop_slum_prct,Percentage of urban population living in slums,,,pending_verification
+tb_sdg_pov_int_prct,gho,indicator,xmart,TB_sdg_pov_int_prct,TB_sdg_pov_int_prct,Percentage of population living below international poverty line,,,pending_verification
+tb_sldst_avail,gho,indicator,legacy,TB_sldst_avail,TB_sldst_avail,Second-line drug susceptibility testing (DST) available,,,pending_verification
+tb_tot_newrel,gho,indicator,legacy,TB_tot_newrel,TB_tot_newrel,Tuberculosis - new and relapse cases,,,pending_verification
+tb_treatment_coverage,gho,indicator,legacy,TB_treatment_coverage,TB_treatment_coverage,xxx,,,pending_verification
+tb_wb_chex_pp_money,gho,indicator,xmart,TB_wb_chex_pp_money,TB_wb_chex_pp_money,"Health expenditure per capita, PPP (current international $)",,,pending_verification
+tb_wb_clean_fuel_prct,gho,indicator,xmart,TB_wb_clean_fuel_prct,TB_wb_clean_fuel_prct,Percentage of population with access to clean fuels and technologies for cooking,,,pending_verification
+tb_wb_gdp_pc_constant_lcu,gho,indicator,xmart,TB_wb_gdp_pc_constant_lcu,TB_wb_gdp_pc_constant_lcu,TB_wb_gdp_pc_constant_lcu,,,pending_verification
+tb_wb_gdp_pc_current_lcu,gho,indicator,xmart,TB_wb_gdp_pc_current_lcu,TB_wb_gdp_pc_current_lcu,TB_wb_gdp_pc_current_lcu,,,pending_verification
+tb_wb_gdp_pc_ppp,gho,indicator,xmart,TB_wb_gdp_pc_ppp,TB_wb_gdp_pc_ppp,GDP per capita (current international $),,,pending_verification
+tb_wb_gdp_pc_ppp_21ci,gho,indicator,xmart,TB_wb_gdp_pc_ppp_21ci,TB_wb_gdp_pc_ppp_21ci,"GDP per capita, PPP (constant 2021 international $)",,,pending_verification
+tb_wb_gini_index,gho,indicator,xmart,TB_wb_gini_index,TB_wb_gini_index,GINI index,,,pending_verification
+tb_wb_pov_heacount_nat_prct,gho,indicator,xmart,TB_wb_pov_heacount_nat_prct,TB_wb_pov_heacount_nat_prct,Poverty headcount ratio national: Percentage of population living below the national poverty line.,,,pending_verification
+tb_wrd_test_performed_num,gho,indicator,xmart,TB_wrd_test_performed_num,TB_wrd_test_performed_num,Total number of diagnostic tests performed using molecular WHO-recommended rapid diagnostics,,,pending_verification
+tb_wrd_test_pos_num,gho,indicator,xmart,TB_wrd_test_pos_num,TB_wrd_test_pos_num,positive results among the diagnostic tests performed using molecular WHO-recommended rapid diagnostic,,,pending_verification
+tb_wrd_test_pos_prct,gho,indicator,xmart,TB_wrd_test_pos_prct,TB_wrd_test_pos_prct,Percentage of positive results among diagnostic tests performed using molecular WHO recommended rapid diagnostic tests,,,pending_verification
+tb_xdr_num,gho,indicator,xmart,TB_xdr_num,TB_xdr_num,"Number of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+tb_xdr_prct,gho,indicator,xmart,TB_xdr_prct,TB_xdr_prct,"P of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+teach,gho,indicator,legacy,GOE_Q103,GOE_Q103,eLearning is used in pre-service education to teach health sciences students,,,pending_verification
+teacher,sdg,indicator,unsdg,12.8.1,12.8.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification
+teacher,sdg,indicator,unsdg,13.3.1,13.3.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification
+teacher,sdg,indicator,unsdg,4.7.1,4.7.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification
+teacher,sdg,series,unsdg,SE_GCEDESD_TED,4.7.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in teacher education,,,pending_verification
+teacher,sdg,series,unsdg,SE_GCEDESD_TED,12.8.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in teacher education,,,pending_verification
+teacher,sdg,series,unsdg,SE_GCEDESD_TED,13.3.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in teacher education,,,pending_verification
+teachers,sdg,indicator,unsdg,4.c.1,4.c.1,"Proportion of teachers with the minimum required qualifications, by education level",,,pending_verification
+teachers,sdg,series,unsdg,SE_GPI_TCAQ,4.5.1,"Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",,,pending_verification
+teachers,sdg,series,unsdg,SE_TRA_GRDL,4.c.1,"Proportion of teachers with the minimum required qualifications, by education level and sex (%)",,,pending_verification
+teaching,gho,indicator,legacy,GOE_Q139,GOE_Q139,Insitutional educational policy does not include eLearning as an approach to teaching health sciences,,,pending_verification
+team,gho,indicator,xmart,WCO_TEAMCOMPOSITION_NUM,WCO_TEAMCOMPOSITION_NUM,"Team composition, number of staff",,,pending_verification
+team,gho,indicator,legacy,WCO_TEAMCOMPOSITION_NUM,WCO_TEAMCOMPOSITION_NUM,"Team composition, number of staff",,,pending_verification
+team,gho,indicator,xmart,WCO_TEAMCOMPOSITION_PER100,WCO_TEAMCOMPOSITION_PER100,Team composition (%),,,pending_verification
+team,gho,indicator,legacy,WCO_TEAMCOMPOSITION_PER100,WCO_TEAMCOMPOSITION_PER100,Team composition (%),,,pending_verification
+tech,sdg,indicator,unsdg,9.b.1,9.b.1,Proportion of medium and high-tech industry value added in total value added,,,pending_verification
+tech,sdg,series,unsdg,NV_IND_TECH,9.b.1,Proportion of medium and high-tech manufacturing value added in total value added (%),,,pending_verification
+technical,gho,indicator,xmart,2019_FA_7.7d,2019_FA_7.7d,National AMR Laboratory network in animal health and food safety sectors - Technical level of data management of the laboratory network in the AMR surveillance system,,,pending_verification
+technical,gho,indicator,xmart,2022_OH_2.3.e,2022_OH_2.3.e,"Do you have adequate technical capacity, resources and established systems in the country to collect data across all relevant sectors?",,,pending_verification
+technical,gho,indicator,legacy,DEVICES20,DEVICES20,Availability of technical specifications of medical devices to support procurement or donations,,,pending_verification
+technical,sdg,series,unsdg,DC_FTA_TOTAL,17.9.1,Total official development assistance (gross disbursement) for technical cooperation (millions of 2024 United States dollars),,,pending_verification

@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+outbreak,gho,indicator,legacy,MIN_IPC_REQTS_MET,MIN_IPC_REQTS_MET,"Percentage of WHO’s minimum requirements for IPC met at the national level, particularly to support outbreak preparedness, readiness, and response",,,pending_verification
+outcome,gho,indicator,legacy,Camp_eval_impact,Camp_eval_impact,Outcome evaluation was employed to assess effectiveness,,,pending_verification
+outcome,gho,indicator,xmart,MERS_CASES_CUM_OUTCOME,MERS_CASES_CUM_OUTCOME,MERS Cases by outcome (Cumulative),,,pending_verification
+outcome,gho,indicator,xmart,TB_adm1_newrel_to_prct,TB_adm1_newrel_to_prct,TB treatment outcome among people with episod of TB who started rifampicin-susceptible TB treatment,,,pending_verification
+outcome,gho,indicator,xmart,TB_sb_not_to_num,TB_sb_not_to_num,TB notification VS treatment outcome cohort,,,pending_verification
+outdoor,gho,indicator,legacy,E5_billboards,E5_billboards,Ban on advertising: Billboards and outdoor advertising,,,pending_verification
+outdoor,gho,indicator,legacy,E5_compliance,E5_compliance,Compliance of ban on advertising on billboards and outdoor advertising,,,pending_verification
+outdoor,gho,indicator,legacy,E_compl_e5,E_compl_e5,Compliance with ban on billboard and outdoor advertising (score),,,pending_verification
+outlet,gho,indicator,legacy,SA_0000001528,SA_0000001528,Off-premise sales restrictions on outlet density,,,pending_verification
+outlet,gho,indicator,legacy,SA_0000001528_ARCHIVED,SA_0000001528_ARCHIVED,Off-premise sales restrictions on outlet density,,,pending_verification
+outlet,gho,indicator,legacy,SA_0000001534,SA_0000001534,On-premise sales restrictions on outlet density,,,pending_verification
+outlet,gho,indicator,legacy,SA_0000001534_ARCHIVED,SA_0000001534_ARCHIVED,On-premise sales restrictions on outlet density,,,pending_verification
+outpatient,gho,indicator,xmart,CC_24_c,CC_24_c,User fee exemptions for sick child outpatient care,,,pending_verification
+outpatient,gho,indicator,xmart,CC_25_a,CC_25_a,User fee exemptions for outpatient care visits for adolescents,,,pending_verification
+outpatient,gho,indicator,legacy,GDO_q16x2_2,GDO_q16x2_2,Availability of routine outpatient visit records for people with dementia for monitoring purposes,,,pending_verification
+outpatient,gho,indicator,legacy,GDO_q16x2_3,GDO_q16x2_3,Availability of routine outpatient intervention and treatment records for people with dementia for monitoring purposes,,,pending_verification
+outpatient,gho,indicator,legacy,GDO_q9_5,GDO_q9_5,Outpatient health centres,,,pending_verification
+outpatient,gho,indicator,legacy,GDO_q9_6,GDO_q9_6,Outpatient social centres,,,pending_verification
+outpatient,gho,indicator,legacy,GDO_q9x5_1,GDO_q9x5_1,"Density of outpatient health centres (per 100,000 population)",,,pending_verification
+outpatient,gho,indicator,legacy,GDO_q9x5_2,GDO_q9x5_2,Estimated number of people with dementia receiving services at outpatient health centre,,,pending_verification
+outpatient,gho,indicator,legacy,GDO_q9x6_1,GDO_q9x6_1,"Density of outpatient social centres (per 100,000 population)",,,pending_verification
+outpatient,gho,indicator,legacy,GDO_q9x6_2,GDO_q9x6_2,Estimated number of people with dementia receiving services at outpatient social centre,,,pending_verification
+outpatient,gho,indicator,legacy,MH_10,MH_10,"Mental health outpatient facilities (per 100,000)",,,pending_verification
+outpatient,gho,indicator,legacy,MH_20,MH_20,"Outpatient visits (per 100,000)",,,pending_verification
+outpatient,gho,indicator,legacy,RSUD_31,RSUD_31,Sector for outpatient treatment of alcohol dependence,,,pending_verification
+outpatient,gho,indicator,legacy,RSUD_36,RSUD_36,Sector for outpatient treatment of drug dependence,,,pending_verification
+outpatient,gho,indicator,legacy,RSUD_44,RSUD_44,"Treatment slots for alcohol and drug use disorders, outpatient, per 10 000",,,pending_verification
+output,gho,indicator,xmart,COVID_WASTEWATER_SURVEILLANCE,COVID_WASTEWATER_SURVEILLANCE,Publicly available wastewater surveillance output,,,pending_verification
+output,gho,indicator,legacy,GDO_q20,GDO_q20,Total number of published dementia research output,,,pending_verification
+output,sdg,series,unsdg,AG_LND_FOVH,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of farm output value per hectare (%),,,pending_verification
+output,sdg,series,unsdg,PD_AGR_LSFP,2.3.1,"Productivity of large-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+output,sdg,series,unsdg,PD_AGR_SSFP,2.3.1,"Productivity of small-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+outside,gho,indicator,legacy,TOBACCO_0000000347,TOBACCO_0000000347,Exposure to smoke outside home,,,pending_verification
+outside,gho,indicator,legacy,TOBACCO_0000000392,TOBACCO_0000000392,Health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale,,,pending_verification
+outside,gho,indicator,legacy,W11_outside_pack_A,W11_outside_pack_A,Do health warnings appear on each cigarette package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+outside,gho,indicator,legacy,W11_outside_pack_B,W11_outside_pack_B,Do health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+outside,gho,indicator,legacy,W11_outside_pack_C,W11_outside_pack_C,Do health warnings appear on each smokeless tobacco package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+outside,gho,indicator,legacy,WCO_HEADSWHO_WRS_OUTSIDEREGIONS_PER100,WCO_HEADSWHO_WRS_OUTSIDEREGIONS_PER100,Percentage of Heads of WHO Country Offices/WRs from outside the region,,,pending_verification
+outside,gho,indicator,legacy,pnchome,pnchome,Postnatal care visit within two days of birth - born outside a health facility (in the x years preceding the survey) (%),,,pending_verification
+outside,gho,indicator,legacy,pnchome3,pnchome3,Postnatal care visit within two days of birth - born outside a health facility (in the three years preceding the survey) (%),,,pending_verification
+outside,gho,indicator,legacy,pnchome5,pnchome5,Postnatal care visit within two days of birth - born outside a health facility (in the five years preceding the survey) (%),,,pending_verification
+outward,sdg,indicator,unsdg,16.4.1,16.4.1,Total value of inward and outward illicit financial flows (in current United States dollars),,,pending_verification
+outward,sdg,series,unsdg,DI_ILL_OUT,16.4.1,Total value of outward illicit financial flows,,,pending_verification
+outward,sdg,series,unsdg,SG_CPA_OFDI,17.5.1,"Number of countries with an outward investment promotion scheme which can benefit developing countries, including LDCs (1 = YES, 0 = NO)",,,pending_verification
+ovary,ghe,cause,xmart,730,730,Ovary cancer,,,pending_verification
+over,gho,indicator,xmart,2022_EV_6.1.4,2022_EV_6.1.4,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+over,gho,indicator,xmart,2022_EV_6.1.5,2022_EV_6.1.5,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+over,gho,indicator,xmart,2022_EV_6.1.9,2022_EV_6.1.9,"Have risk assessments been conducted? [Disposal of food, plant or animal products contaminated with antimicrobial residues over the MRL (maximum residue limit) ]",,,pending_verification
+over,gho,indicator,xmart,2022_EV_6.2.4,2022_EV_6.2.4,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+over,gho,indicator,xmart,2022_EV_6.2.5,2022_EV_6.2.5,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+over,gho,indicator,xmart,2022_EV_6.2.9,2022_EV_6.2.9,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of food, plant or animal products contaminated with antimicrobial residues over the MRL (maximum residue limit) ]",,,pending_verification
+over,gho,indicator,xmart,AGE_INSUFACT,AGE_INSUFACT,Prevalence of insufficient physical activity in older people aged 60 or over,,,pending_verification
+over,gho,indicator,xmart,AGE_LTCWORK,AGE_LTCWORK,Formal long-term care workers in institutions per 100 population aged 65 years old and over,,,pending_verification
+over,gho,indicator,xmart,AGE_LTCWORKHOME,AGE_LTCWORKHOME,Formal long-term care workers at home per 100 population aged 65 years old and over,,,pending_verification
+over,gho,indicator,xmart,AGE_OVER60,AGE_OVER60,Number of persons aged over 60 years or over (thousands),,,pending_verification
+over,gho,indicator,xmart,AGE_OVER60PCT,AGE_OVER60PCT,Percentage of total population aged 60 years or over,,,pending_verification
+over,gho,indicator,xmart,AGE_OVER60PCTRES,AGE_OVER60PCTRES,Percentage of older people aged 60 or over living in rural and urban areas,,,pending_verification
+over,gho,indicator,xmart,AGE_OVER80PCT,AGE_OVER80PCT,Percentage of total population aged 80 years or over,,,pending_verification
+over,gho,indicator,xmart,AML036,AML036,Population over time by age,,,pending_verification
+over,gho,indicator,legacy,CATARACTSURGICAL,CATARACTSURGICAL,Cataract surgical coverage of adults aged 50 and over (%),,,pending_verification
+over,gho,indicator,legacy,CATARACTSURGICALEFFECTIVE,CATARACTSURGICALEFFECTIVE,Effective cataract surgical coverage of adults aged 50 and over (%),,,pending_verification
+over,gho,indicator,legacy,GOE_Q136,GOE_Q136,Lack of evidence over cost-effectiveness,,,pending_verification
+over,gho,indicator,xmart,PERC_CHG_TPR,PERC_CHG_TPR,Percentage change in SARS-CoV-2 TPR over the last 7 days,,,pending_verification
+over,gho,indicator,xmart,POPULATION_OVER_TIME_TOTAL_BY_SEX,POPULATION_OVER_TIME_TOTAL_BY_SEX,Population over time by sex,,,pending_verification
+over,gho,indicator,xmart,POPULATION_OVER_TIME_TOTAL_BY_SEX_AGE,POPULATION_OVER_TIME_TOTAL_BY_SEX_AGE,Population over time by sex and age,,,pending_verification
+over,gho,indicator,legacy,PRISON_F1_INJECTDRUGUSERS_TOT,PRISON_F1_INJECTDRUGUSERS_TOT,"In-prison people who inject/have injected drugs (number of prisoners, over the last 12 months)",,,pending_verification

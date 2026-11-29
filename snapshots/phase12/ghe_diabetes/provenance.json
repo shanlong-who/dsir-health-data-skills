@@ -1,0 +1,91 @@
+{
+  "dsir_version": "0.15.0",
+  "workflow_run": "46221634628",
+  "source_rows": 26352,
+  "excluded_rows": 0,
+  "export_rows": 26352,
+  "sources": [
+    {
+      "component": "response",
+      "backend": "xmart",
+      "endpoint": "https://xmart-api-public.who.int/DEX_CMS/GHE_FULL",
+      "retrieved_at": "2026-11-29T03:45:18Z",
+      "retrieval_status": "live",
+      "record_count": 4392,
+      "api_version": null,
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "filter": "(DIM_SEX_CODE eq 'FEMALE') and (DIM_AGEGROUP_CODE eq 'TOTAL') and (DIM_GHECAUSE_CODE eq 800)",
+        "select": ["Sys_PK", "DIM_COUNTRY_CODE", "DIM_YEAR_CODE", "DIM_SEX_CODE", "DIM_AGEGROUP_CODE", "DIM_GHECAUSE_CODE", "DIM_GHECAUSE_TITLE", "ATTR_POPULATION_NUMERIC", "FLAG_LEVEL", "DIM_CAUSE_GROUP", "FLAG_RANKABLE", "VAL_DTHS_COUNT_NUMERIC", "VAL_DTHS_RATE100K_NUMERIC", "VAL_DTHS_COUNT_LOW", "VAL_DTHS_COUNT_HIGH"],
+        "group": null,
+        "order": "Sys_PK"
+      }
+    },
+    {
+      "component": "response",
+      "backend": "xmart",
+      "endpoint": "https://xmart-api-public.who.int/DEX_CMS/GHE_FULL",
+      "retrieved_at": "2026-11-29T03:45:51Z",
+      "retrieval_status": "live",
+      "record_count": 4392,
+      "api_version": null,
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "filter": "(DIM_SEX_CODE eq 'MALE') and (DIM_AGEGROUP_CODE eq 'TOTAL') and (DIM_GHECAUSE_CODE eq 800)",
+        "select": ["Sys_PK", "DIM_COUNTRY_CODE", "DIM_YEAR_CODE", "DIM_SEX_CODE", "DIM_AGEGROUP_CODE", "DIM_GHECAUSE_CODE", "DIM_GHECAUSE_TITLE", "ATTR_POPULATION_NUMERIC", "FLAG_LEVEL", "DIM_CAUSE_GROUP", "FLAG_RANKABLE", "VAL_DTHS_COUNT_NUMERIC", "VAL_DTHS_RATE100K_NUMERIC", "VAL_DTHS_COUNT_LOW", "VAL_DTHS_COUNT_HIGH"],
+        "group": null,
+        "order": "Sys_PK"
+      }
+    },
+    {
+      "component": "response",
+      "backend": "xmart",
+      "endpoint": "https://xmart-api-public.who.int/DEX_CMS/GHE_FULL",
+      "retrieved_at": "2026-11-29T03:46:34Z",
+      "retrieval_status": "live",
+      "record_count": 4392,
+      "api_version": null,
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "filter": "(DIM_SEX_CODE eq 'TOTAL') and (DIM_AGEGROUP_CODE eq 'TOTAL') and (DIM_GHECAUSE_CODE eq 800)",
+        "select": ["Sys_PK", "DIM_COUNTRY_CODE", "DIM_YEAR_CODE", "DIM_SEX_CODE", "DIM_AGEGROUP_CODE", "DIM_GHECAUSE_CODE", "DIM_GHECAUSE_TITLE", "ATTR_POPULATION_NUMERIC", "FLAG_LEVEL", "DIM_CAUSE_GROUP", "FLAG_RANKABLE", "VAL_DTHS_COUNT_NUMERIC", "VAL_DTHS_RATE100K_NUMERIC", "VAL_DTHS_COUNT_LOW", "VAL_DTHS_COUNT_HIGH"],
+        "group": null,
+        "order": "Sys_PK"
+      }
+    }
+  ],
+  "independent_sample": {
+    "rows": 2,
+    "sources": [
+      {
+        "component": "response",
+        "backend": "xmart",
+        "endpoint": "https://xmart-api-public.who.int/DEX_CMS/GHE_FULL",
+        "retrieved_at": "2026-11-29T03:46:35Z",
+        "retrieval_status": "live",
+        "record_count": 1,
+        "api_version": null,
+        "source_release": null,
+        "cache_hit": false,
+        "status": "success",
+        "complete": true,
+        "query": {
+          "filter": "(DIM_COUNTRY_CODE eq 'VNM') and (DIM_YEAR_CODE eq 2023) and (DIM_SEX_CODE eq 'TOTAL') and (DIM_AGEGROUP_CODE eq 'TOTAL') and (DIM_GHECAUSE_CODE eq 800)",
+          "select": ["Sys_PK", "DIM_COUNTRY_CODE", "DIM_YEAR_CODE", "DIM_SEX_CODE", "DIM_AGEGROUP_CODE", "DIM_GHECAUSE_CODE", "DIM_GHECAUSE_TITLE", "ATTR_POPULATION_NUMERIC", "FLAG_LEVEL", "DIM_CAUSE_GROUP", "FLAG_RANKABLE", "VAL_DTHS_COUNT_NUMERIC", "VAL_DTHS_RATE100K_NUMERIC", "VAL_DTHS_COUNT_LOW", "VAL_DTHS_COUNT_HIGH"],
+          "group": null,
+          "order": "Sys_PK"
+        }
+      }
+    ]
+  },
+  "geo_url": null
+}

@@ -1,0 +1,61 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+level,gho,indicator,legacy,MIN_IPC_REQTS_MET,MIN_IPC_REQTS_MET,"Percentage of WHO’s minimum requirements for IPC met at the national level, particularly to support outbreak preparedness, readiness, and response",,,pending_verification
+level,gho,indicator,legacy,NCD_CCS_BPmsmt,NCD_CCS_BPmsmt,General availability of blood pressure measurement at the primary health care level,,,pending_verification
+level,gho,indicator,legacy,NCD_CCS_BowelCancer,NCD_CCS_BowelCancer,General availability of colon cancer screening at the primary health care level,,,pending_verification
+level,gho,indicator,legacy,NCD_CCS_BreastCancer,NCD_CCS_BreastCancer,General availability of breast cancer screening (by palpation or mammogram) at the primary health care level,,,pending_verification
+level,gho,indicator,legacy,NCD_CCS_CANCER_DEPT,NCD_CCS_CANCER_DEPT,General availability of cancer centres or cancer departments at tertiary level in the public sector,,,pending_verification
+level,gho,indicator,legacy,NCD_CCS_CervCy,NCD_CCS_CervCy,General availability of cervical cytology at the primary health care level,,,pending_verification
+level,gho,indicator,legacy,NCD_CCS_CholMsmt,NCD_CCS_CholMsmt,General availability of total cholesterol measurement at the primary health care level,,,pending_verification
+level,gho,indicator,legacy,NCD_CCS_DiabetesTest,NCD_CCS_DiabetesTest,"General availability of diabetes testing (by blood glucose measurement, OGTT, or HbA1c) at the primary health care level",,,pending_verification
+level,gho,indicator,legacy,NCD_CCS_HbA1c,NCD_CCS_HbA1c,General availability of diabetes testing (by HbA1c) at the primary health care level,,,pending_verification
+level,gho,indicator,legacy,NCD_CCS_PeakFlow,NCD_CCS_PeakFlow,General availability of peak flow measurement at the primary health care level,,,pending_verification
+level,gho,indicator,legacy,NCD_CCS_Spirom,NCD_CCS_Spirom,General availability of spirometry at the primary health care level,,,pending_verification
+level,gho,indicator,legacy,NCD_CCS_diabtest,NCD_CCS_diabtest,"General availability of diabetes testing (by blood glucose measurement, OGTT) at the primary health care level",,,pending_verification
+level,gho,indicator,legacy,NCD_CCS_dilated_fundus,NCD_CCS_dilated_fundus,General availability of dilated fundus examination at the primary health care level,,,pending_verification
+level,gho,indicator,legacy,NCD_CCS_foot_vibr,NCD_CCS_foot_vibr,General availability of foot vibration perception by tuning fork at the primary health care level,,,pending_verification
+level,gho,indicator,legacy,NCD_CCS_urine_strips_gluc_ketone,NCD_CCS_urine_strips_gluc_ketone,General availability of urine strips for glucose and ketone measurement at the primary health care level,,,pending_verification
+level,gho,indicator,legacy,RADON_Q501,RADON_Q501,Existence of national reference level for dwellings and buildings with high public occupancy,,,pending_verification
+level,gho,indicator,legacy,RADON_Q501_1,RADON_Q501_1,Reference level for dwellings (Bq/m3),,,pending_verification
+level,gho,indicator,legacy,RADON_Q502,RADON_Q502,Existence of national reference level for buildings with high public occupancy,,,pending_verification
+level,gho,indicator,legacy,RADON_Q502_1,RADON_Q502_1,Reference level for buildings with high public occupancy (Bq/m3),,,pending_verification
+level,gho,indicator,legacy,RADON_Q503,RADON_Q503,Existence of national reference level for workplaces,,,pending_verification
+level,gho,indicator,legacy,RADON_Q503_1,RADON_Q503_1,Reference level for workplaces (Bq/m3),,,pending_verification
+level,gho,indicator,legacy,RSUD_12,RSUD_12,Substance use policy at the national level,,,pending_verification
+level,gho,indicator,legacy,RSUD_13,RSUD_13,"Substance use policy at the national level, level of integration",,,pending_verification
+level,gho,indicator,legacy,RS_193,RS_193,Income level,,,pending_verification
+level,gho,indicator,legacy,SA_0000001693,SA_0000001693,Level of adoption of national alcohol policy,,,pending_verification
+level,gho,indicator,legacy,SA_0000001693_ARCHIVED,SA_0000001693_ARCHIVED,Level of adoption of national alcohol policy,,,pending_verification
+level,gho,indicator,legacy,SA_0000001731,SA_0000001731,Level of taxation adjusted for inflation,,,pending_verification
+level,gho,indicator,legacy,SA_0000001731_ARCHIVED,SA_0000001731_ARCHIVED,Level of taxation adjusted for inflation,,,pending_verification
+level,gho,indicator,legacy,SA_0000001779,SA_0000001779,Level of enforcement of BAC limits,,,pending_verification
+level,gho,indicator,legacy,SE_G23_MATH,SE_G23_MATH,Proportion of children in grades 2/3 achieving at least a minimum proficiency level in mathematics (%),,,pending_verification
+level,gho,indicator,legacy,SE_G23_RDG,SE_G23_RDG,Proportion of children in grades 2/3 achieving at least a minimum proficiency level in reading (%),,,pending_verification
+level,gho,indicator,legacy,SE_LSC_MATH,SE_LSC_MATH,Proportion of children at the end of lower secondary achieving at least a minimum proficiency level in mathematics (%),,,pending_verification
+level,gho,indicator,legacy,SE_LSC_RDNG,SE_LSC_RDNG,Proportion of children at the end of lower secondary achieving at least a minimum proficiency level in reading (%),,,pending_verification
+level,gho,indicator,legacy,SE_PRM_MATH,SE_PRM_MATH,Proportion of children at the end of primary achieving at least a minimum proficiency level in mathematics (%),,,pending_verification
+level,gho,indicator,legacy,SE_PRM_RDNG,SE_PRM_RDNG,Proportion of children at the end of primary achieving at least a minimum proficiency level in reading (%),,,pending_verification
+level,gho,indicator,legacy,WCO_FUNDING_LEVEL_PER100,WCO_FUNDING_LEVEL_PER100,Funds available per level of the Organization (%),,,pending_verification
+level,gho,indicator,xmart,carep,carep,"Children aged < 5 years with pneumonia symptoms taken to a health facility (%) (by wealth quintile, age group, sex, educational level, resistence- area type)",,,pending_verification
+level,sdg,indicator,unsdg,11.4.1,11.4.1,"Total per capita expenditure on the preservation, protection and conservation of all cultural and natural heritage, by source of funding (public, private), type of heritage (cultural, natural) and level of government (national, regional, and local/municipal)",,,pending_verification
+level,sdg,indicator,unsdg,4.1.1,4.1.1,"Proportion of children and young people (a) in grades 2/3; (b) at the end of primary; and (c) at the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex",,,pending_verification
+level,sdg,indicator,unsdg,4.c.1,4.c.1,"Proportion of teachers with the minimum required qualifications, by education level",,,pending_verification
+level,sdg,indicator,unsdg,6.4.2,6.4.2,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources,,,pending_verification
+level,sdg,indicator,unsdg,8.8.2,8.8.2,"Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation, by sex and migrant status",,,pending_verification
+level,sdg,series,unsdg,AG_LND_AGRBIO,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of use of agro-biodiversity supportive practices (%),,,pending_verification
+level,sdg,series,unsdg,AG_LND_AGRWAG,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of wage rate in agriculture (%),,,pending_verification
+level,sdg,series,unsdg,AG_LND_FERTMG,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of management of fertilizers (%),,,pending_verification
+level,sdg,series,unsdg,AG_LND_FIES,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of food security (%),,,pending_verification
+level,sdg,series,unsdg,AG_LND_FOVH,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of farm output value per hectare (%),,,pending_verification
+level,sdg,series,unsdg,AG_LND_H2OAVAIL,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of variation in water availability (%),,,pending_verification
+level,sdg,series,unsdg,AG_LND_LNDSTR,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of secure tenure rights to agricultural land (%),,,pending_verification
+level,sdg,series,unsdg,AG_LND_NFI,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of net farm income (%),,,pending_verification
+level,sdg,series,unsdg,AG_LND_PSTCDSMG,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of management of pesticides (%),,,pending_verification
+level,sdg,series,unsdg,AG_LND_RMM,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of risk mitigation mechanisms (%),,,pending_verification
+level,sdg,series,unsdg,AG_LND_SDGRD,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of soil degradation (%),,,pending_verification
+level,sdg,series,unsdg,EG_EGY_PRIM,7.3.1,Energy intensity level of primary energy (megajoules per constant 2021 purchasing power parity GDP),,,pending_verification
+level,sdg,series,unsdg,EN_SCP_FRMN,12.6.1,"Number of companies publishing sustainability reports with disclosure by dimension, by level of requirement (Number)",,,pending_verification
+level,sdg,series,unsdg,ER_H2O_PARTIC,6.b.1,Proportion of countries with high level of users/communities participating in planning programs in rural drinking-water supply (%),,,pending_verification
+level,sdg,series,unsdg,ER_H2O_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in rural drinking-water supply, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+level,sdg,series,unsdg,ER_H2O_RURP,6.b.1,"Countries with users/communities participating in planning programs in rural drinking-water supply, by level of participation (3 = High; 2 = Moderate; 1 = Low; 0 = NA)",,,pending_verification
+level,sdg,series,unsdg,ER_H2O_STRESS,6.4.2,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources (%),,,pending_verification
+level,sdg,series,unsdg,ER_REG_SSFRAR,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries (level of implementation: 1 lowest to 5 highest),,,pending_verification

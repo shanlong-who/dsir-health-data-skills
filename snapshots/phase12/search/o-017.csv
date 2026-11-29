@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+one,gho,indicator,legacy,IR_ORGANOPHOSPHATE_PRESENCE,IR_ORGANOPHOSPHATE_PRESENCE,Organophosphate resistance reported for at least one site,,,pending_verification
+one,gho,indicator,legacy,IR_PYRETHROID_PRESENCE,IR_PYRETHROID_PRESENCE,Pyrethroid resistance reported for at least one site,,,pending_verification
+one,gho,indicator,xmart,MALARIA_HOUSEHOLDITNIRS,MALARIA_HOUSEHOLDITNIRS,Proportion of households with at least one insecticide-treated net (ITN) for every 2 people and/or sprayed by indoor residual spray (IRS) within the last 12 months,,,pending_verification
+one,gho,indicator,legacy,POP_COVERED_SOCIAL_PROT_BENEFIT,POP_COVERED_SOCIAL_PROT_BENEFIT,Proportion of population covered by at least one social protection benefit,,,pending_verification
+one,gho,indicator,legacy,P_comprehensive_subnat,P_comprehensive_subnat,Subnational smoking bans - at least one jurisdiction has a comprehensive ban in place,,,pending_verification
+one,gho,indicator,xmart,SE_PRE_PARTN,SE_PRE_PARTN,Participation rate in organized learning (one year before the official primary entry age) (SDG 4.2.2),,,pending_verification
+one,gho,indicator,legacy,SE_PRE_PARTN,SE_PRE_PARTN,Participation rate in organized learning (one year before the official primary entry age) (%),,,pending_verification
+one,gho,indicator,xmart,SG_REG_CENSUS,SG_REG_CENSUS,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100% birth registration and 80% death registration (SDG 17.19.2),,,pending_verification
+one,gho,indicator,legacy,SG_REG_CENSUS,SG_REG_CENSUS,Proportion of countries that have conducted at least one population and housing census in the last 10 years (%),,,pending_verification
+one,gho,indicator,legacy,SG_REG_CENSUSN,SG_REG_CENSUSN,Number of countries that have conducted at least one population and housing census in the last 10 years,,,pending_verification
+one,gho,indicator,xmart,TB_dno_adm1_os_rdx_num,TB_dno_adm1_os_rdx_num,Number of Admin 1 areas (eg. Province) with at least one mWRD on-site diagnostic testing,,,pending_verification
+one,gho,indicator,xmart,TB_dno_adm1_os_rdx_prct,TB_dno_adm1_os_rdx_prct,% of Admin 1 areas (eg. Province) with at least one mWRD on-site diagnostic testing,,,pending_verification
+one,gho,indicator,xmart,TB_dno_adm2_rdx_num,TB_dno_adm2_rdx_num,Number of Admin 2 areas (eg. District) with at least one mWRD on-site diagnostic testing,,,pending_verification
+one,gho,indicator,xmart,TB_dno_pop_ref_dx_1h_prct,TB_dno_pop_ref_dx_1h_prct,% of Admin 2 areas (eg. District) with at least one mWRD on-site diagnostic testing,,,pending_verification
+one,gho,indicator,xmart,TB_drs_rr_oth_r_prct,TB_drs_rr_oth_r_prct,"Prevalence additional drug resistance among RR-TB cases, including levofloxacin resistance, moxifloxacin resistance, any fluoroquinolone resistance, bedaquiline resistance and resistance to any fluoroquinolone and at least one other Group A drug.",,,pending_verification
+one,gho,indicator,xmart,TB_fqr_num,TB_fqr_num,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+one,gho,indicator,xmart,TB_fqr_prct,TB_fqr_prct,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+one,gho,indicator,xmart,TB_ilo_socprotbenef_prct,TB_ilo_socprotbenef_prct,Population covered by at least one social protection benefit,,,pending_verification
+one,gho,indicator,legacy,W23_emissions_front_back_A,W23_emissions_front_back_A,Cigarette packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,,,pending_verification
+one,gho,indicator,legacy,W23_emissions_front_back_B,W23_emissions_front_back_B,Other smoked tobacco packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,,,pending_verification
+one,gho,indicator,legacy,W23_emissions_front_back_C,W23_emissions_front_back_C,Smokeless tobacco packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,,,pending_verification
+one,gho,indicator,xmart,WCAH_SBOMD30D,WCAH_SBOMD30D,Proportion of students who were bullied on one or more days during the past 30 days,,,pending_verification
+one,gho,indicator,xmart,WCAH_SPFOM12M,WCAH_SPFOM12M,Proportion of students who were in a physical fight one or more times during the past 12 months,,,pending_verification
+one,gho,indicator,legacy,WHS4_111,WHS4_111,Antenatal care coverage - at least one visit (%),,,pending_verification
+one,gho,indicator,legacy,WHS4_111_AGE1519,WHS4_111_AGE1519,"Antenatal care coverage - at least one visit, among girls aged 15-19 (%)",,,pending_verification
+one,gho,indicator,legacy,anc15,anc15,Antenatal care coverage - at least one visit (in the five years preceding the survey) (%),,,pending_verification
+one,gho,indicator,legacy,bcgv,bcgv,BCG immunization coverage among one-year-olds (%),,,pending_verification
+one,gho,indicator,legacy,dptv,dptv,DTP3 immunization coverage among one-year-olds (%),,,pending_verification
+one,gho,indicator,legacy,fullv,fullv,Full immunization coverage among one-year-olds (%),,,pending_verification
+one,gho,indicator,legacy,mslv,mslv,Measles immunization coverage among one-year-olds (%),,,pending_verification
+one,gho,indicator,legacy,poliov,poliov,Polio immunization coverage among one-year-olds (%),,,pending_verification
+one,sdg,indicator,unsdg,16.5.1,16.5.1,"Proportion of persons who had at least one contact with a public official and who paid a bribe to a public official, or were asked for a bribe by those public officials, during the previous 12 months",,,pending_verification
+one,sdg,indicator,unsdg,16.5.2,16.5.2,"Proportion of businesses that had at least one contact with a public official and that paid a bribe to a public official, or were asked for a bribe by those public officials during the previous 12 months",,,pending_verification
+one,sdg,indicator,unsdg,17.19.2,17.19.2,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100 per cent birth registration and 80 per cent death registration,,,pending_verification
+one,sdg,indicator,unsdg,4.2.2,4.2.2,"Participation rate in organized learning (one year before the official primary entry age), by sex",,,pending_verification
+one,sdg,series,unsdg,IC_FRM_BRIB,16.5.2,Bribery incidence (% of firms experiencing at least one bribe payment request),,,pending_verification
+one,sdg,series,unsdg,SE_GPI_PTNPRE,4.5.1,"Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",,,pending_verification
+one,sdg,series,unsdg,SE_PRE_PARTN,4.2.2,"Participation rate in organized learning (one year before the official primary entry age), by sex (%)",,,pending_verification
+one,sdg,series,unsdg,SG_REG_CENSUS,17.19.2,Proportion of countries that have conducted at least one population and housing census in the last 10 years (%),,,pending_verification
+one,sdg,series,unsdg,SG_REG_CENSUSN,17.19.2,Countries that have conducted at least one population and housing census in the last 10 years (1 = YES; 0 = NO),,,pending_verification
+one,sdg,series,unsdg,SI_COV_BENFTS,1.3.1,"[ILO] Proportion of population covered by at least one social protection benefit, by sex (%)",,,pending_verification
+one,sdg,series,unsdg,VC_VAW_MTUHRAN,16.10.1,"Countries with at least one verified case of killings of human rights defenders, journalists, and trade unionists (1 = YES, 0 = NO)",,,pending_verification
+one,sdg,series,unsdg,VC_VOC_ENFDISN,16.10.1,"Countries with at least one verified case of enforced disappearance of human rights defenders, journalists, and trade unionists (1 = YES, 0 = NO)",,,pending_verification
+ones,sdg,series,unsdg,ER_GRF_ANIMKPT_TRB,2.5.1,Number of transboundary breeds (including extinct ones),,,pending_verification
+ongoing,gho,indicator,xmart,MN_51,MN_51,"National policy/guideline on education of midwifery care providers that includes competencies in pre-pregnancy and antenatal care, care during labour and birth, and ongoing care of women and newborns",,,pending_verification
+ongoing,gho,indicator,legacy,SCSUD_HWFSUPPORT,SCSUD_HWFSUPPORT,"Substance use disorders service coverage, system of ongoing support for health workforce",,,pending_verification
+online,gho,indicator,xmart,AGE_GS_ONLINETRANCARE,AGE_GS_ONLINETRANCARE,Percentage of countries with programmes (in-person or online) available for caregivers of older persons,,,pending_verification
+online,sdg,series,unsdg,ER_CBD_ORSPGRFA,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported through the Online Reporting System on Compliance of the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO)",,,pending_verification
+only,gho,indicator,legacy,GDO_q11x2x2_3,GDO_q11x2x2_3,Dementia nongovernmental organization office branches (National only),,,pending_verification
+only,gho,indicator,legacy,SA_0000001404,SA_0000001404,"Alcohol, drinkers only per capita (15+) consumption in litres of pure alcohol, three-year average",,,pending_verification
+only,gho,indicator,legacy,SA_0000001404_ARCHIVED,SA_0000001404_ARCHIVED,"Alcohol, drinkers only per capita (15+)consumption in litres of pure alcohol",,,pending_verification
+only,gho,indicator,legacy,SA_0000001416,SA_0000001416,"Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%), age-standardized",,,pending_verification
+only,gho,indicator,legacy,SA_0000001416_ARCHIVED,SA_0000001416_ARCHIVED,"Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%)",,,pending_verification
+only,gho,indicator,legacy,SA_0000001756,SA_0000001756,"15-19 years old heavy episodic drinkers (drinkers only), %",,,pending_verification
+only,gho,indicator,legacy,SA_0000001756_ARCHIVED,SA_0000001756_ARCHIVED,"15-19 years old heavy episodic drinkers (drinkers only), %",,,pending_verification
+only,gho,indicator,legacy,SA_0000001820,SA_0000001820,"Heavy episodic drinking (youth 15 -19 years), drinkers only, past 30 days (%)",,,pending_verification
+only,gho,indicator,legacy,SA_0000001840,SA_0000001840,"Alcohol, heavy continuous drinkers, drinkers only, past year (%)",,,pending_verification
+only,gho,indicator,legacy,SA_0000001842,SA_0000001842,"Alcohol, 15-19 years heavy continuous drinkers, drinkers only, past year (%)",,,pending_verification

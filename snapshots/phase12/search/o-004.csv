@@ -1,0 +1,60 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+offices,gho,indicator,legacy,P5_indoor_off,P5_indoor_off,National smoking ban in INDOOR OFFICES,,,pending_verification
+offices,gho,indicator,legacy,P_compl_p5,P_compl_p5,Compliance with smoke-free indoor offices law (score),,,pending_verification
+offices,gho,indicator,legacy,TOBACCO_0000000364,TOBACCO_0000000364,Smoking cessation support is available in offices of health professionals,,,pending_verification
+offices,gho,indicator,legacy,WCO_COLINKS,WCO_COLINKS,Relevants Country Offices links,,,pending_verification
+offices,gho,indicator,legacy,WCO_FUNDING_TYPE,WCO_FUNDING_TYPE,Financing of WHO country offices - MTR (in US$ million),,,pending_verification
+offices,gho,indicator,legacy,WCO_HEADSWHO_WRS_NUM,WCO_HEADSWHO_WRS_NUM,Number of Heads of WHO Country Offices/WRs,,,pending_verification
+offices,gho,indicator,legacy,WCO_HEADSWHO_WRS_OUTSIDEREGIONS_PER100,WCO_HEADSWHO_WRS_OUTSIDEREGIONS_PER100,Percentage of Heads of WHO Country Offices/WRs from outside the region,,,pending_verification
+offices,gho,indicator,legacy,WCO_TOTALCO_NUM,WCO_TOTALCO_NUM,"Total number country offices, by region",,,pending_verification
+offices,gho,indicator,legacy,WCO_TOTALSTAFFCO_NUM,WCO_TOTALSTAFFCO_NUM,"Total number of staff in country offices, by region",,,pending_verification
+offices,gho,indicator,legacy,WCO_TOTALSTAFFCO_PER100,WCO_TOTALSTAFFCO_PER100,"Total number of staff in country offices, by region (%)",,,pending_verification
+official,gho,indicator,legacy,PRISON_A1_CAPACITY,PRISON_A1_CAPACITY,Official prison capacity (count),,,pending_verification
+official,gho,indicator,legacy,RADON_Q601,RADON_Q601,Existence of official protocols for radon measurements,,,pending_verification
+official,gho,indicator,legacy,RADON_Q604,RADON_Q604,Authorization/accreditation required for official radon measurement providers,,,pending_verification
+official,gho,indicator,legacy,RADON_Q605,RADON_Q605,Authorization/accreditation required for official radon measurement providers,,,pending_verification
+official,gho,indicator,legacy,RADON_Q705,RADON_Q705,Official standards/guidelines for prevention/mitigation,,,pending_verification
+official,gho,indicator,legacy,RSUD_100,RSUD_100,Government unit/official responsible for prevention for substance use,,,pending_verification
+official,gho,indicator,legacy,RSUD_130,RSUD_130,Government unit/official responsible for treatment of substance use disorders,,,pending_verification
+official,gho,indicator,legacy,R_Price_lowest_cost_usd,R_Price_lowest_cost_usd,Cheapest brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+official,gho,indicator,legacy,R_Price_mp_estimate_usd,R_Price_mp_estimate_usd,Most sold brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+official,gho,indicator,legacy,R_Price_premium_usd,R_Price_premium_usd,Premium brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+official,gho,indicator,legacy,SCSUD_MEDNTG,SCSUD_MEDNTG,"Substance use disorders service coverage, medicine included into official manual/ national treatment guidelines",,,pending_verification
+official,gho,indicator,legacy,SDGODA,SDGODA,"Total net official development assistance to medical research and basic health sectors per capita (constant 2014 US$), by recipient",,,pending_verification
+official,gho,indicator,xmart,SDGODA01,SDGODA01,"Total net official development assistance to medical research and basic health per capita (US$), by recipient country",,,pending_verification
+official,gho,indicator,legacy,SDGODA01,SDGODA01,"Total net official development assistance to medical research and basic health sectors per capita (US$), by recipient country",,,pending_verification
+official,gho,indicator,legacy,SDGODA02,SDGODA02,"Official development assistance for medical research and basic health sectors as a percentage of GNI (%), by donor country",,,pending_verification
+official,gho,indicator,xmart,SDGODAWS,SDGODAWS,Amount of water and sanitation related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+official,gho,indicator,legacy,SDGODAWS,SDGODAWS,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan (constant 2024 US$ millions),,,pending_verification
+official,gho,indicator,xmart,SE_PRE_PARTN,SE_PRE_PARTN,Participation rate in organized learning (one year before the official primary entry age) (SDG 4.2.2),,,pending_verification
+official,gho,indicator,legacy,SE_PRE_PARTN,SE_PRE_PARTN,Participation rate in organized learning (one year before the official primary entry age) (%),,,pending_verification
+official,sdg,indicator,unsdg,1.a.1,1.a.1,Total official development assistance grants that focus on poverty reduction as a share of the recipient country’s gross national income,,,pending_verification
+official,sdg,indicator,unsdg,10.b.1,10.b.1,"Total resource flows for development (e.g. official development assistance, foreign direct investment and other flows)",,,pending_verification
+official,sdg,indicator,unsdg,11.c.1,11.c.1,"Total official development assistance and other official flows in support of urban infrastructure or urban infrastructure projects, by sector",,,pending_verification
+official,sdg,indicator,unsdg,15.a.1,15.a.1,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,,,pending_verification
+official,sdg,indicator,unsdg,15.b.1,15.b.1,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,,,pending_verification
+official,sdg,indicator,unsdg,16.5.1,16.5.1,"Proportion of persons who had at least one contact with a public official and who paid a bribe to a public official, or were asked for a bribe by those public officials, during the previous 12 months",,,pending_verification
+official,sdg,indicator,unsdg,16.5.2,16.5.2,"Proportion of businesses that had at least one contact with a public official and that paid a bribe to a public official, or were asked for a bribe by those public officials during the previous 12 months",,,pending_verification
+official,sdg,indicator,unsdg,17.18.2,17.18.2,Number of countries that have national statistical legislation that complies with the Fundamental Principles of Official Statistics,,,pending_verification
+official,sdg,indicator,unsdg,17.2.1,17.2.1,"Net official development assistance, total and to least developed countries, as a proportion of the Organization for Economic Cooperation and Development (OECD) Development Assistance Committee donors’ gross national income (GNI)",,,pending_verification
+official,sdg,indicator,unsdg,17.9.1,17.9.1,Dollar value of official development assistance committed to developing countries,,,pending_verification
+official,sdg,indicator,unsdg,2.a.2,2.a.2,Total official flows (official development assistance plus other official flows) to the agriculture sector,,,pending_verification
+official,sdg,indicator,unsdg,3.b.2,3.b.2,Total net official development assistance to medical research and basic health sectors,,,pending_verification
+official,sdg,indicator,unsdg,4.2.2,4.2.2,"Participation rate in organized learning (one year before the official primary entry age), by sex",,,pending_verification
+official,sdg,indicator,unsdg,4.b.1,4.b.1,Volume of official development assistance flows for scholarships,,,pending_verification
+official,sdg,indicator,unsdg,6.a.1,6.a.1,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+official,sdg,indicator,unsdg,9.a.1,9.a.1,Total official international support (official development assistance plus other official flows) to infrastructure,,,pending_verification
+official,sdg,series,unsdg,DC_FTA_TOTAL,17.9.1,Total official development assistance (gross disbursement) for technical cooperation (millions of 2024 United States dollars),,,pending_verification
+official,sdg,series,unsdg,DC_ODA_BDVDL,15.a.1,"Total official development assistance for biodiversity, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+official,sdg,series,unsdg,DC_ODA_BDVDL,15.b.1,"Total official development assistance for biodiversity, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+official,sdg,series,unsdg,DC_ODA_BDVL,15.a.1,"Total official development assistance for biodiversity, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+official,sdg,series,unsdg,DC_ODA_BDVL,15.b.1,"Total official development assistance for biodiversity, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+official,sdg,series,unsdg,DC_ODA_LDCG,17.2.1,"Net official development assistance (ODA) to LDCs as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+official,sdg,series,unsdg,DC_ODA_LDCS,17.2.1,"Net official development assistance (ODA) to LDCs from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+official,sdg,series,unsdg,DC_ODA_LLDC,17.2.1,"Net official development assistance (ODA) to landlocked developing countries from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+official,sdg,series,unsdg,DC_ODA_LLDCG,17.2.1,"Net official development assistance (ODA) to landlocked developing countries as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+official,sdg,series,unsdg,DC_ODA_POVDLG,1.a.1,"Official development assistance grants for poverty reduction, by donor countries (percentage of GNI)",,,pending_verification
+official,sdg,series,unsdg,DC_ODA_POVG,1.a.1,Official development assistance grants for poverty reduction (percentage of GNI),,,pending_verification
+official,sdg,series,unsdg,DC_ODA_POVLG,1.a.1,"Official development assistance grants for poverty reduction, by recipient countries (percentage of GNI)",,,pending_verification
+official,sdg,series,unsdg,DC_ODA_SIDS,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+official,sdg,series,unsdg,DC_ODA_SIDSG,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification

@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+poverty,gho,indicator,legacy,FINPROTECTION_IMP_PG_RELPL_STD,FINPROTECTION_IMP_PG_RELPL_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of a relative poverty line - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+poverty,gho,indicator,legacy,FINPROTECTION_IMP_PRELPL_POP,FINPROTECTION_IMP_PRELPL_POP,"Population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+poverty,gho,indicator,legacy,FINPROTECTION_IMP_PREL_LEVEL_MILLION,FINPROTECTION_IMP_PREL_LEVEL_MILLION,"Total population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (millions, regional, global)",,,pending_verification
+poverty,gho,indicator,legacy,FINPROTECTION_IMP_PREL_LEVEL_SH,FINPROTECTION_IMP_PREL_LEVEL_SH,"Total population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, regional, global)",,,pending_verification
+poverty,gho,indicator,legacy,FINPROTECTION_IMP_P_215_LEVEL_MILLION,FINPROTECTION_IMP_P_215_LEVEL_MILLION,"Total population pushed further below the $2.15 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+poverty,gho,indicator,legacy,FINPROTECTION_IMP_P_215_LEVEL_SH,FINPROTECTION_IMP_P_215_LEVEL_SH,"Total population pushed further below the $2.15 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+poverty,gho,indicator,legacy,FINPROTECTION_IMP_P_365_LEVEL_MILLION,FINPROTECTION_IMP_P_365_LEVEL_MILLION,"Total population pushed further below the $3.65 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+poverty,gho,indicator,legacy,FINPROTECTION_IMP_P_365_LEVEL_SH,FINPROTECTION_IMP_P_365_LEVEL_SH,"Total population pushed further below the $3.65 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+poverty,gho,indicator,xmart,SI_POV_DAY1,SI_POV_DAY1,Proportion of population below the international poverty line (SDG 1.1.1 ),,,pending_verification
+poverty,gho,indicator,legacy,SI_POV_DAY1,SI_POV_DAY1,Proportion of population below the international poverty line of US$1.90 per day (%),,,pending_verification
+poverty,gho,indicator,legacy,SI_POV_EMP1,SI_POV_EMP1,Employed population below the international poverty line of US$1.90 per day (the working poor) (%),,,pending_verification
+poverty,gho,indicator,xmart,TB_pcs_below_poverty_prct,TB_pcs_below_poverty_prct,Percentage of TB-affected households living below international poverty line - before TB episode and during TB episode,,,pending_verification
+poverty,gho,indicator,xmart,TB_sdg_pov_int_prct,TB_sdg_pov_int_prct,Percentage of population living below international poverty line,,,pending_verification
+poverty,gho,indicator,xmart,TB_wb_pov_heacount_nat_prct,TB_wb_pov_heacount_nat_prct,Poverty headcount ratio national: Percentage of population living below the national poverty line.,,,pending_verification
+poverty,sdg,indicator,unsdg,1.1.1,1.1.1,"Proportion of the population living below the international poverty line by sex, age, employment status and geographic location (urban/rural)",,,pending_verification
+poverty,sdg,indicator,unsdg,1.2.1,1.2.1,"Proportion of population living below the national poverty line, by sex and age",,,pending_verification
+poverty,sdg,indicator,unsdg,1.2.2,1.2.2,"Proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions",,,pending_verification
+poverty,sdg,indicator,unsdg,1.a.1,1.a.1,Total official development assistance grants that focus on poverty reduction as a share of the recipient country’s gross national income,,,pending_verification
+poverty,sdg,series,unsdg,DC_ODA_POVDLG,1.a.1,"Official development assistance grants for poverty reduction, by donor countries (percentage of GNI)",,,pending_verification
+poverty,sdg,series,unsdg,DC_ODA_POVG,1.a.1,Official development assistance grants for poverty reduction (percentage of GNI),,,pending_verification
+poverty,sdg,series,unsdg,DC_ODA_POVLG,1.a.1,"Official development assistance grants for poverty reduction, by recipient countries (percentage of GNI)",,,pending_verification
+poverty,sdg,series,unsdg,SD_MDP_CSMP,1.2.2,Proportion of children living in child-specific multidimensional poverty (%),,,pending_verification
+poverty,sdg,series,unsdg,SD_MDP_MUHC,1.2.2,Proportion of population living in multidimensional poverty (%),,,pending_verification
+poverty,sdg,series,unsdg,SD_MDP_MUHHC,1.2.2,Proportion of households living in multidimensional poverty (%),,,pending_verification
+poverty,sdg,series,unsdg,SI_POV_DAY1,1.1.1,Proportion of population below international poverty line (%),,,pending_verification
+poverty,sdg,series,unsdg,SI_POV_EMP1,1.1.1,"Employed population below international poverty line, by sex and age (%)",,,pending_verification
+poverty,sdg,series,unsdg,SI_POV_NAHC,1.2.1,Proportion of population living below the national poverty line (%),,,pending_verification
+power,gho,indicator,legacy,EMFLIMITPOWERDENSITY,EMFLIMITPOWERDENSITY,Power density (W/m^2),,,pending_verification
+power,gho,indicator,legacy,EMFLIMITPOWERDENSITY1800,EMFLIMITPOWERDENSITY1800,Power density limit at 1800 MHz (W/m^2),,,pending_verification
+power,gho,indicator,legacy,EMFLIMITPOWERDENSITY900,EMFLIMITPOWERDENSITY900,Power density limit at 900 MHz (W/m^2),,,pending_verification
+power,gho,indicator,legacy,EMFPOWERFREQUENCY,EMFPOWERFREQUENCY,Power frequency (Hz),,,pending_verification
+power,gho,indicator,legacy,GDO_q4x3x4_1,GDO_q4x3x4_1,"Existence of standards/ guidelines/ protocols for advance care directives, power of attorney or guardianship for people with dementia",,,pending_verification
+power,gho,indicator,legacy,R_afford_inflation_adjusted_price_ppp,R_afford_inflation_adjusted_price_ppp,Inflation-adjusted prices for most sold brand of cigarettes: Prices in purchasing power parity adjusted by year on year changes in average consumer prices in the United States of America,,,pending_verification
+power,sdg,series,unsdg,EG_EGY_PRIM,7.3.1,Energy intensity level of primary energy (megajoules per constant 2021 purchasing power parity GDP),,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_bacconf_prct,TB_ppm_bacconf_prct,TB_ppm_bacconf_prct,,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_dx_cascade_num,TB_ppm_dx_cascade_num,PPM contribution to TB diagnosis by facility ownership and levels,,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_enrol_tx_num,TB_ppm_enrol_tx_num,TB_ppm_enrol_tx_num,,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_enrol_tx_prct,TB_ppm_enrol_tx_prct,TB_ppm_enrol_tx_prct,,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_newinc_pulm_rdx_num,TB_ppm_newinc_pulm_rdx_num,TB_ppm_newinc_pulm_rdx_num,,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_newinc_pulm_rdx_prct,TB_ppm_newinc_pulm_rdx_prct,TB_ppm_newinc_pulm_rdx_prct,,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_newinc_rdx_num,TB_ppm_newinc_rdx_num,TB_ppm_newinc_rdx_num,,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_newinc_rdx_prct,TB_ppm_newinc_rdx_prct,TB_ppm_newinc_rdx_prct,,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_newrel_num,TB_ppm_newrel_num,TB_ppm_newrel_num,,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_presum_num,TB_ppm_presum_num,TB_ppm_presum_num,,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_prevtx_num,TB_ppm_prevtx_num,TB_ppm_prevtx_num,,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_providers_num,TB_ppm_providers_num,TB_ppm_providers_num,,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_providers_prct,TB_ppm_providers_prct,TB_ppm_providers_prct,,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_rdst_num,TB_ppm_rdst_num,TB_ppm_rdst_num,,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_rdst_prct,TB_ppm_rdst_prct,TB_ppm_rdst_prct,,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_rr_cascade_num,TB_ppm_rr_cascade_num,Cascade of care for RR-TB (PPM),,,pending_verification
+ppm,gho,indicator,xmart,TB_ppm_succ_newrel_prct,TB_ppm_succ_newrel_prct,TB_ppm_succ_newrel_prct,,,pending_verification
+ppp,gho,indicator,xmart,CCO_1,CCO_1,Poverty headcount ratio at $2.15 a day (2017 PPP) (% of population),,,pending_verification
+ppp,gho,indicator,legacy,CCO_1,CCO_1,Poverty headcount ratio at $1.25 a day (PPP) (% of population),,,pending_verification
+ppp,gho,indicator,legacy,GHED_CHE_pc_PPP_SHA2011,GHED_CHE_pc_PPP_SHA2011,Current health expenditure (CHE) per capita in PPP int$,,,pending_verification
+ppp,gho,indicator,legacy,GHED_EXT_pc_PPP_SHA2011,GHED_EXT_pc_PPP_SHA2011,External health expenditure (EXT) per capita in PPP int$,,,pending_verification
+ppp,gho,indicator,legacy,GHED_GGHE-D_pc_PPP_SHA2011,GHED_GGHE-D_pc_PPP_SHA2011,Domestic general government health expenditure (GGHE-D) per capita in PPP int$,,,pending_verification
+ppp,gho,indicator,legacy,GHED_OOP_pc_PPP_SHA2011,GHED_OOP_pc_PPP_SHA2011,Out-of-pocket expenditure (OOP) per capita in PPP int$,,,pending_verification
+ppp,gho,indicator,legacy,GHED_PVT-D_pc_PPP_SHA2011,GHED_PVT-D_pc_PPP_SHA2011,Domestic private health expenditure (PVT-D) per capita in PPP int$,,,pending_verification
+ppp,gho,indicator,xmart,HE_FP_PPP,HE_FP_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+ppp,gho,indicator,xmart,HE_MATERNAL_PPP,HE_MATERNAL_PPP,"Health expenditures on Maternal Conditions,in constant (2020) international $ (PPP) per capita",,,pending_verification
+ppp,gho,indicator,xmart,HE_RH_PPP,HE_RH_PPP,"Health expenditures on Reproductive Health,in constant (2020) international $ (PPP) per capita",,,pending_verification
+ppp,gho,indicator,xmart,HE_UNDER5_PPP,HE_UNDER5_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+ppp,gho,indicator,legacy,ORALHEALTH_DENOMINATOR_CHEPPP,ORALHEALTH_DENOMINATOR_CHEPPP,Per capita current health expenditure in PPP (oral health),,,pending_verification
+ppp,gho,indicator,legacy,R_Price_lowest_cost_ppp,R_Price_lowest_cost_ppp,Cheapest brand of cigarettes - price in PPP$,,,pending_verification
+ppp,gho,indicator,legacy,R_Price_mp_estimate_ppp,R_Price_mp_estimate_ppp,Most sold brand of cigarettes - price in PPP$,,,pending_verification
+ppp,gho,indicator,xmart,TB_wb_chex_pp_money,TB_wb_chex_pp_money,"Health expenditure per capita, PPP (current international $)",,,pending_verification

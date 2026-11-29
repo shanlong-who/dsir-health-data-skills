@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+rh_23,gho,indicator,xmart,RH_23,RH_23,Comprehensive national cervical cancer prevention and control policy/guideline,,,pending_verification
+rh_24_a,gho,indicator,xmart,RH_24_a,RH_24_a,National policy/guideline on cervical cancer prevention and control recommends provision of HPV vaccination program,,,pending_verification
+rh_24_b,gho,indicator,xmart,RH_24_b,RH_24_b,National policy/guideline on cervical cancer prevention and control recommends provision of screening for cervical pre-cancer lesions,,,pending_verification
+rh_26,gho,indicator,xmart,RH_26,RH_26,National laws/policies/guidelines on infertility management,,,pending_verification
+rh_31,gho,indicator,xmart,RH_31,RH_31,National policies/laws/guidelines on sexual health services,,,pending_verification
+rh_34,gho,indicator,xmart,RH_34,RH_34,Policies/laws/guidelines for mandatory Comprehensive Sexuality Education as part of the regular educational curriculum,,,pending_verification
+rh_37,gho,indicator,xmart,RH_37,RH_37,National policy/guideline on self-care interventions for sexual and reproductive health,,,pending_verification
+rheumatic,ghe,cause,xmart,1110,1110,Rheumatic heart disease,,,pending_verification
+rheumatic,gho,indicator,legacy,NCD_CCS_rheum,NCD_CCS_rheum,Provision for secondary prevention of rheumatic fever and rheumatic heart disease in more than 50% of public sector health facilities,,,pending_verification
+rheumatic,gho,indicator,legacy,NCD_CCS_rheumfollowup,NCD_CCS_rheumfollowup,Has systems for follow-up/recall to deliver long-term penicillin prophylaxis to patients with rheumatic fever and rheumatic heart disease,,,pending_verification
+rheumatic,gho,indicator,legacy,NCD_CCS_rheumreg,NCD_CCS_rheumreg,Existence of a register of patients who had rheumatic fever and rheumatic heart disease,,,pending_verification
+rheumatoid,ghe,cause,xmart,1350,1350,Rheumatoid arthritis,,,pending_verification
+rhodesiense,gho,indicator,legacy,NTD_5,NTD_5,Number of new reported cases of human African trypanosomiasis (T.b. rhodesiense),,,pending_verification
+rhr_ipv,gho,indicator,legacy,RHR_IPV,RHR_IPV,Intimate partner violence prevalence among ever partnered women (%),,,pending_verification
+rhr_npsv,gho,indicator,legacy,RHR_NPSV,RHR_NPSV,Proportion of women and girls aged 15 years and older who have been subjected to sexual violence by someone other than a partner in their lifetime since age 15 (%),,,pending_verification
+rhr_npsv12m,gho,indicator,legacy,RHR_NPSV12M,RHR_NPSV12M,Proportion of women and girls aged 15 years or older who have been subjected to sexual violence by someone other than a partner in the past 12 months (%) – related to SDG 5.2.2,,,pending_verification
+rif,gho,indicator,xmart,TB_drs_dr_h_nr_oth_r_prct,TB_drs_dr_h_nr_oth_r_prct,"Prevalence additional drug resistance among pulmonary INH-resistant TB cases who are RIF-susceptible, including levofloxacin resistance, moxifloxacin resistance and any fluoroquinolone resistance",,,pending_verification
+rifampicin,gho,indicator,xmart,TB_adm1_dst_rlt_prct,TB_adm1_dst_rlt_prct,Subnational testing for both rifampicin and isoniazid susceptibility,,,pending_verification
+rifampicin,gho,indicator,xmart,TB_adm1_newrel_to_prct,TB_adm1_newrel_to_prct,TB treatment outcome among people with episod of TB who started rifampicin-susceptible TB treatment,,,pending_verification
+rifampicin,gho,indicator,xmart,TB_adm1_rr_num,TB_adm1_rr_num,Number of people diagnosed with bacteriologically confirmed pulmonary TB that is resistant to rifampicin,,,pending_verification
+rifampicin,gho,indicator,legacy,TB_c_nrr_tsr,TB_c_nrr_tsr,Tuberculosis treatment success rate: rifampicin-susceptible TB treatment (%),,,pending_verification
+rifampicin,gho,indicator,xmart,TB_drs_dr_h_nr_prct,TB_drs_dr_h_nr_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases (95%CI)",,,pending_verification
+rifampicin,gho,indicator,xmart,TB_drs_rr_prct,TB_drs_rr_prct,Prevalence of rifampicin resistance among new and retreated treated pulmonary TB cases (95%CI),,,pending_verification
+rifampicin,gho,indicator,legacy,TB_drs_rr_prct,TB_drs_rr_prct,Prevalence of rifampicin resistance among pulmonary TB cases.,,,pending_verification
+rifampicin,gho,indicator,legacy,TB_e_inc_rr_num,TB_e_inc_rr_num,"Tuberculosis: rifampicin-resistant TB incidence, number",,,pending_verification
+rifampicin,gho,indicator,xmart,TB_e_rr_100k,TB_e_rr_100k,Estimated rifampicin-resistant TB incidence rate per 100 000 population,,,pending_verification
+rifampicin,gho,indicator,xmart,TB_e_rr_num,TB_e_rr_num,Estimated number of incident cases of rifampicin-resistant TB,,,pending_verification
+rifampicin,gho,indicator,xmart,TB_e_rr_prct,TB_e_rr_prct,Estimated percentage of TB cases with rifampicin resistance,,,pending_verification
+rifampicin,gho,indicator,xmart,TB_hr_rs_num,TB_hr_rs_num,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+rifampicin,gho,indicator,xmart,TB_hr_rs_prct,TB_hr_rs_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+rifampicin,gho,indicator,xmart,TB_prevtx_short_rifamycin_num,TB_prevtx_short_rifamycin_num,Number of individuals started on shorter TB preventive treatment regimens containing rifampicin or rifapentine,,,pending_verification
+rifampicin,gho,indicator,xmart,TB_rdst_num,TB_rdst_num,Testing for drug resistance: Number of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+rifampicin,gho,indicator,legacy,TB_rdst_num,TB_rdst_num,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients.,,,pending_verification
+rifampicin,gho,indicator,legacy,TB_rdst_num_prct,TB_rdst_num_prct,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients expressed as percentage.,,,pending_verification
+rifampicin,gho,indicator,xmart,TB_rdst_prct,TB_rdst_prct,Testing for drug resistance: Percentage of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+rifampicin,gho,indicator,xmart,TB_rr_detected_treated_num,TB_rr_detected_treated_num,People diagnosed with rifampicin-resistant and number enrolled into SLD,,,pending_verification
+rifampicin,gho,indicator,xmart,TB_rr_num,TB_rr_num,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+rifampicin,gho,indicator,xmart,TB_rr_prct,TB_rr_prct,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+rifapentine,gho,indicator,xmart,TB_prevtx_short_rifamycin_num,TB_prevtx_short_rifamycin_num,Number of individuals started on shorter TB preventive treatment regimens containing rifampicin or rifapentine,,,pending_verification
+right,gho,indicator,legacy,GOE_Q178,GOE_Q178,Individuals have the legal right to specify which health-related data from their EHR can be shared with health professionals of their choice,,,pending_verification
+rights,gho,indicator,xmart,AGE_GS_HUMANLEGAL,AGE_GS_HUMANLEGAL,"Percentage of countries with specific legal, administrative, or other effective remedies (anti-discrimination body; national human rights institution) to older persons who have been subject to discrimination",,,pending_verification
+rights,gho,indicator,xmart,AGE_GS_HUMANMECHANI,AGE_GS_HUMANMECHANI,Percentage of countries with human rights mechanisms dedicated to the promotion and protection of the rights of older persons,,,pending_verification
+rights,gho,indicator,xmart,CC_29,CC_29,Country has a child rights/child welfare/child protection act/law,,,pending_verification
+rights,gho,indicator,xmart,CRC,CRC,Country has ratified the Convention on the Rights of the Child<br>(UN Treaty Body Database),,,pending_verification
+rights,gho,indicator,legacy,GDO_q12x2_4,GDO_q12x2_4,Existence of information on legal rights for dementia carers,,,pending_verification
+rights,gho,indicator,legacy,GDO_q12x2x1x1_4,GDO_q12x2x1x1_4,"Accessibility of information on legal rights for dementia carers [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+rights,gho,indicator,legacy,GDO_q12x2x1x1_4NGO,GDO_q12x2x1x1_4NGO,Majority provider of information on legal rights for dementia carers (NGO),,,pending_verification
+rights,gho,indicator,legacy,GDO_q12x2x1x1_4PRV,GDO_q12x2x1x1_4PRV,Majority provider of information on legal rights for dementia carers (Private sector),,,pending_verification
+rights,gho,indicator,legacy,GDO_q12x2x1x1_4PUB,GDO_q12x2x1x1_4PUB,Majority provider of information on legal rights for dementia carers (Public sector),,,pending_verification
+rights,gho,indicator,legacy,GDO_q12x2x4x3,GDO_q12x2x4x3,Estimated number of dementia carers receiving information on legal rights,,,pending_verification
+rights,gho,indicator,legacy,GDO_q2x4_1,GDO_q2x4_1,Inclusion of human rights as a guiding principle of the dementia plan,,,pending_verification
+rights,gho,indicator,legacy,GDO_q3x2,GDO_q3x2,Existence of other laws that apply to the rights of people with dementia,,,pending_verification
+rights,gho,indicator,legacy,GDO_q3x3a_2,GDO_q3x3a_2,Existence of legislation to file appeals protecting the rights of people with dementia,,,pending_verification
+rights,gho,indicator,legacy,GDO_q3x3a_4,GDO_q3x3a_4,Existence of legislation to promote monitoring of human rights conditions of people with dementia in facilities where they reside,,,pending_verification
+rights,gho,indicator,legacy,RSUD_84,RSUD_84,"Standards of care for health professionals, human rights",,,pending_verification
+rights,sdg,indicator,unsdg,1.4.2,1.4.2,"Proportion of total adult population with secure tenure rights to land, (a) with legally recognized documentation, and (b) who perceive their rights to land as secure, by sex and type of tenure",,,pending_verification
+rights,sdg,indicator,unsdg,10.3.1,10.3.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+rights,sdg,indicator,unsdg,10.6.1,10.6.1,Proportion of members and voting rights of developing countries in international organizations,,,pending_verification

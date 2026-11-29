@@ -1,0 +1,61 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+physical,gho,indicator,legacy,SDGIPV12M,SDGIPV12M,Proportion of ever-partnered women and girls aged 15 years or older subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months,,,pending_verification
+physical,gho,indicator,xmart,SDGIPVLT,SDGIPVLT,Proportion of ever- partnered women and girls aged 15– 49 years subjected to physical and/or sexual violence by a current or former intimate partner in their lifetime (%),,,pending_verification
+physical,gho,indicator,legacy,SDGIPVLT,SDGIPVLT,Proportion of ever-partnered women and girls aged 15–49 years subjected to physical and/or sexual violence by a current or former intimate partner in their lifetime,,,pending_verification
+physical,gho,indicator,legacy,SE_DEV_ONTRK,SE_DEV_ONTRK,"Children aged 36-59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development and learning (%)",,,pending_verification
+physical,gho,indicator,legacy,VIOLENCE_CHILD_NEGLECT,VIOLENCE_CHILD_NEGLECT,Lifetime prevalence of child physical neglect (%),,,pending_verification
+physical,gho,indicator,legacy,VIOLENCE_CHILD_PHYSICAL,VIOLENCE_CHILD_PHYSICAL,Lifetime prevalence of child physical abuse (%),,,pending_verification
+physical,gho,indicator,legacy,VIOLENCE_PHYSICAL_FIGHTING,VIOLENCE_PHYSICAL_FIGHTING,"Physical fighting, past 12 months (%)",,,pending_verification
+physical,gho,indicator,xmart,WCAH_SPFOM12M,WCAH_SPFOM12M,Proportion of students who were in a physical fight one or more times during the past 12 months,,,pending_verification
+physical,gho,indicator,xmart,WCAH_VD_PAPP,WCAH_VD_PAPP,Proportion of children 1-14 years old who experience any violent discipline (psychological aggression and/or physical punishment),,,pending_verification
+physical,sdg,indicator,unsdg,16.1.3,16.1.3,"Proportion of population subjected to (a) physical violence, (b) psychological violence and/or (c) sexual violence in the previous 12 months",,,pending_verification
+physical,sdg,indicator,unsdg,16.2.1,16.2.1,Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,,,pending_verification
+physical,sdg,indicator,unsdg,16.3.1,16.3.1,"Proportion of victims of (a) physical, (b) psychological and/or (c) sexual violence in the previous 12 months who reported their victimization to competent authorities or other officially recognized conflict resolution mechanisms",,,pending_verification
+physical,sdg,indicator,unsdg,5.2.1,5.2.1,"Proportion of ever-partnered women and girls aged 15 years and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months, by form of violence and by age",,,pending_verification
+physical,sdg,series,unsdg,SE_DEV_ONTRK,4.2.1,"Proportion of children aged 36−59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development, and learning (% of children aged 36-59 months)",,,pending_verification
+physical,sdg,series,unsdg,VC_PRR_PHYV,16.3.1,"Police reporting rate for physical assault in the previous 12 months, by sex (%)",,,pending_verification
+physical,sdg,series,unsdg,VC_PRR_PHY_VIO,16.3.1,"Police reporting rate for physical violence in the previous 12 months, by sex (%)",,,pending_verification
+physical,sdg,series,unsdg,VC_VAW_MARR,5.2.1,"Proportion of ever-partnered women and girls subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months, by age (%)",,,pending_verification
+physical,sdg,series,unsdg,VC_VAW_PHYPYV,16.2.1,Proportion of children aged 1-14 years who experienced physical punishment and/or psychological aggression by caregivers in last month (% of children aged 1-14 years),,,pending_verification
+physical,sdg,series,unsdg,VC_VOV_PHYL,16.1.3,"Proportion of population subjected to physical violence in the previous 12 months, by sex (%)",,,pending_verification
+physical,sdg,series,unsdg,VC_VOV_PHY_ASLT,16.1.3,"Proportion of population subjected to physical assault in the previous 12 months, by sex (%)",,,pending_verification
+physicalactivity_activeenvironments,gho,indicator,xmart,PHYSICALACTIVITY_ACTIVEENVIRONMENTS,PHYSICALACTIVITY_ACTIVEENVIRONMENTS,Physical activity active environments,,,pending_verification
+physicalactivity_activeenvironments,gho,indicator,legacy,PHYSICALACTIVITY_ACTIVEENVIRONMENTS,PHYSICALACTIVITY_ACTIVEENVIRONMENTS,Physical activity active environments,,,pending_verification
+physicalactivity_activepeople,gho,indicator,xmart,PHYSICALACTIVITY_ACTIVEPEOPLE,PHYSICALACTIVITY_ACTIVEPEOPLE,Physical activity active people,,,pending_verification
+physicalactivity_activepeople,gho,indicator,legacy,PHYSICALACTIVITY_ACTIVEPEOPLE,PHYSICALACTIVITY_ACTIVEPEOPLE,Physical activity policies focused on active people,,,pending_verification
+physicalactivity_activesocieties,gho,indicator,xmart,PHYSICALACTIVITY_ACTIVESOCIETIES,PHYSICALACTIVITY_ACTIVESOCIETIES,Physical activity active societies,,,pending_verification
+physicalactivity_activesocieties,gho,indicator,legacy,PHYSICALACTIVITY_ACTIVESOCIETIES,PHYSICALACTIVITY_ACTIVESOCIETIES,Physical activity policies for activie societies,,,pending_verification
+physicalactivity_activesystems,gho,indicator,xmart,PHYSICALACTIVITY_ACTIVESYSTEMS,PHYSICALACTIVITY_ACTIVESYSTEMS,Physical activity active systems,,,pending_verification
+physicalactivity_activesystems,gho,indicator,legacy,PHYSICALACTIVITY_ACTIVESYSTEMS,PHYSICALACTIVITY_ACTIVESYSTEMS,Physical activity policies focused on active systems,,,pending_verification
+physicalactivity_ado_day,gho,indicator,xmart,PHYSICALACTIVITY_ADO_DAY,PHYSICALACTIVITY_ADO_DAY,"Physical activity among adolescents, mean active days per week",,,pending_verification
+physicalactivity_ado_day,gho,indicator,legacy,PHYSICALACTIVITY_ADO_DAY,PHYSICALACTIVITY_ADO_DAY,"Physical activity among adolescents, mean active days per week",,,pending_verification
+physicalactivity_ado_prev_0day,gho,indicator,xmart,PHYSICALACTIVITY_ADO_PREV_0DAY,PHYSICALACTIVITY_ADO_PREV_0DAY,"Physical activity among adolescents, no active days in the past week, prevalence (%)",,,pending_verification
+physicalactivity_ado_prev_0day,gho,indicator,legacy,PHYSICALACTIVITY_ADO_PREV_0DAY,PHYSICALACTIVITY_ADO_PREV_0DAY,"Physical activity among adolescents, no active days in the past week, prevalence (%)",,,pending_verification
+physicalactivity_ado_prev_7day,gho,indicator,xmart,PHYSICALACTIVITY_ADO_PREV_7DAY,PHYSICALACTIVITY_ADO_PREV_7DAY,"Physical activity among adolescents, active on all 7 days of the past week, prevalence (%)",,,pending_verification
+physicalactivity_ado_prev_7day,gho,indicator,legacy,PHYSICALACTIVITY_ADO_PREV_7DAY,PHYSICALACTIVITY_ADO_PREV_7DAY,"Physical activity among adolescents, active on all 7 days of the past week, prevalence (%)",,,pending_verification
+physicalactivity_region,gho,indicator,xmart,PHYSICALACTIVITY_REGION,PHYSICALACTIVITY_REGION,Countries in region where physical activity-related law or policy exists(%),,,pending_verification
+physicalactivity_region,gho,indicator,legacy,PHYSICALACTIVITY_REGION,PHYSICALACTIVITY_REGION,Physical activity regional summary,,,pending_verification
+physicians,gho,indicator,legacy,GDO_q6x2_1,GDO_q6x2_1,Inclusion of basic dementia competencies in training of physicians,,,pending_verification
+physicians,gho,indicator,legacy,HRH_02,HRH_02,Number of physicians,,,pending_verification
+physicians,gho,indicator,legacy,HRH_26,HRH_26,Physicians density (per 1000 population),,,pending_verification
+physicians,gho,indicator,xmart,HWF_0001,HWF_0001,Density of physicians (per 10 000 population),,,pending_verification
+physicians,gho,indicator,legacy,PRISON_B9_1_PHYSICIANS_RATIO,PRISON_B9_1_PHYSICIANS_RATIO,Physicians in prisons (FTEs per 1000 prisoners),,,pending_verification
+physiotherapists,gho,indicator,legacy,HWF_0021,HWF_0021,Physiotherapists (number),,,pending_verification
+physiotherapy,gho,indicator,legacy,HWF_0022,HWF_0022,Physiotherapy Technicians and Assistants (number),,,pending_verification
+pig,gho,indicator,legacy,NTD_TSOL4,NTD_TSOL4,Practice of backyard pig production,,,pending_verification
+pigs,gho,indicator,legacy,NTD_TSOL3,NTD_TSOL3,Number of pigs in the country,,,pending_verification
+pillar,sdg,series,unsdg,IQ_SPI_PIL4,17.18.1,Data Sources performance index (Statistical Performance Indicators Pillar 4) (Index),,,pending_verification
+pillar,sdg,series,unsdg,IQ_SPI_PIL5,17.18.1,Data Infrastructure performance index (Statistical Performance Indicators Pillar 5) (Index),,,pending_verification
+pinta,gho,indicator,legacy,NTD_PINTASTATUS,NTD_PINTASTATUS,Status of pinta endemicity,,,pending_verification
+place,gho,indicator,xmart,AD_17,AD_17,Continuous professional education system in place for primary health-care clinicians and/or nurses to receive specific training for adolescent health,,,pending_verification
+place,gho,indicator,xmart,AGE_GS_COMPASSESS,AGE_GS_COMPASSESS,Percentage of countries with national policies in place to support comprehensive assessments of the health and social care needs of older people,,,pending_verification
+place,gho,indicator,legacy,CCH_SURVEY_AGREEMENT_MOH_OTHERSECTORS,CCH_SURVEY_AGREEMENT_MOH_OTHERSECTORS,Agreement in place between the Ministry of Health and other sector(s) in relation to health and climate change policy or programs,,,pending_verification
+place,gho,indicator,legacy,E23_subnat_complete_bans_exist,E23_subnat_complete_bans_exist,"Subnational advertising, promotion and sponsorship bans - at least one jurisdiction has a comprehensive ban in place",,,pending_verification
+place,gho,indicator,legacy,E_comprehensive_subnat,E_comprehensive_subnat,"Subnational bans on advertising, promotion and sponsorship - at least one jurisdiction has a comprehensive ban in place",,,pending_verification
+place,gho,indicator,legacy,GOE_Q201,GOE_Q201,Privacy and security laws need to be in place,,,pending_verification
+place,gho,indicator,xmart,MERS_CASES_CUM_TRANS_PLACE,MERS_CASES_CUM_TRANS_PLACE,MERS Cases by trans place (Cumulative),,,pending_verification
+place,gho,indicator,legacy,NCD_CCS_SurvMonRep9NCD,NCD_CCS_SurvMonRep9NCD,Existence of an NCD surveillance and monitoring system in place to enable reporting against the nine global NCD targets,,,pending_verification
+place,gho,indicator,legacy,O_Bup_where,O_Bup_where,Bupropion - place available,,,pending_verification
+place,gho,indicator,legacy,O_Cytisine_where,O_Cytisine_where,Cytisine - place available,,,pending_verification
+place,gho,indicator,legacy,O_NRT_where,O_NRT_where,Nicotine replacement therapy - place available,,,pending_verification
+place,gho,indicator,legacy,O_Varen_where,O_Varen_where,Varenicline - place available,,,pending_verification

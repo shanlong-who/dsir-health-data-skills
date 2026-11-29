@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+who,sdg,series,unsdg,IU_DMK_INCL,16.7.2,Proportion of population who believe decision-making is inclusive (%),,,pending_verification
+who,sdg,series,unsdg,IU_DMK_RESP,16.7.2,Proportion of population who believe decision-making is responsive (%),,,pending_verification
+who,sdg,series,unsdg,SE_DEV_ONTRK,4.2.1,"Proportion of children aged 36−59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development, and learning (% of children aged 36-59 months)",,,pending_verification
+who,sdg,series,unsdg,SE_DEV_ONTRKWB,4.2.1,"Percentage of children aged 24-59 months of age who are developmentally on track in health, learning and psychosocial well-being (% of children aged 24-59 months)",,,pending_verification
+who,sdg,series,unsdg,SH_ACS_DTP3,3.b.1,Proportion of the target population who received 3 doses of diphtheria-tetanus-pertussis (DTP3) vaccine (%),,,pending_verification
+who,sdg,series,unsdg,SH_ACS_HPV,3.b.1,Proportion of the target population who received the final dose of human papillomavirus (HPV) vaccine (%),,,pending_verification
+who,sdg,series,unsdg,SH_ACS_MCV2,3.b.1,Proportion of the target population who received measles-containing-vaccine second-dose (MCV2) (%),,,pending_verification
+who,sdg,series,unsdg,SH_ACS_PCV3,3.b.1,Proportion of the target population who received a 3rd dose of pneumococcal conjugate (PCV3) vaccine (%),,,pending_verification
+who,sdg,series,unsdg,SH_FPL_INFM,5.6.1,"Proportion of women who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care (% of women aged 15-49 years)",,,pending_verification
+who,sdg,series,unsdg,SH_FPL_INFMCU,5.6.1,Proportion of women who make their own informed decisions regarding contraceptive use (% of women aged 15-49 years),,,pending_verification
+who,sdg,series,unsdg,SH_FPL_INFMRH,5.6.1,Proportion of women who make their own informed decisions regarding reproductive health care (% of women aged 15-49 years),,,pending_verification
+who,sdg,series,unsdg,SH_FPL_INFMSR,5.6.1,Proportion of women who make their own informed decisions regarding sexual relations (% of women aged 15-49 years),,,pending_verification
+who,sdg,series,unsdg,SH_FPL_MTMM,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (% of women aged 15-49 years),,,pending_verification
+who,sdg,series,unsdg,SH_STA_FGMS,5.3.2,"Proportion of girls and women aged 15-49 years who have undergone female genital mutilation, by age (%)",,,pending_verification
+who,sdg,series,unsdg,SP_DISP_RESOL,16.3.3,Proportion of the population who have experienced a dispute in the past two years who accessed a formal or informal dispute resolution mechanism (%),,,pending_verification
+who,sdg,series,unsdg,SP_DYN_MRBF15,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 15 (%),,,pending_verification
+who,sdg,series,unsdg,SP_DYN_MRBF18,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 18 (%),,,pending_verification
+who,sdg,series,unsdg,SP_LGL_LNDSEC,1.4.2,"Proportion of people who perceive their rights to land as secure out of total adult population, by sex (%)",,,pending_verification
+who,sdg,series,unsdg,SP_PSR_OSATIS_GOV,16.6.2,Proportion of population who say that overall they are satisfied with the quality of government services (%),,,pending_verification
+who,sdg,series,unsdg,SP_PSR_OSATIS_HLTH,16.6.2,Proportion of population who say that overall they are satisfied with the quality of healthcare services (%),,,pending_verification
+who,sdg,series,unsdg,SP_PSR_OSATIS_PRM,16.6.2,Proportion of population who say that overall they are satisfied with the quality of primary education services (%),,,pending_verification
+who,sdg,series,unsdg,SP_PSR_OSATIS_SEC,16.6.2,Proportion of population who say that overall they are satisfied with the quality of secondary education services (%),,,pending_verification
+who,sdg,series,unsdg,SP_ROD_R2KM,9.1.1,Proportion of the rural population who live within 2 km of an all-season road,,,pending_verification
+who,sdg,series,unsdg,VC_VAW_PHYPYV,16.2.1,Proportion of children aged 1-14 years who experienced physical punishment and/or psychological aggression by caregivers in last month (% of children aged 1-14 years),,,pending_verification
+who,sdg,series,unsdg,VC_VAW_SXVLN,16.2.3,"Proportion of population aged 18-29 years who experienced sexual violence by age 18, by sex (% of population aged 18-29)",,,pending_verification
+who_locationfacilities,gho,indicator,legacy,WHO_LOCATIONFACILITIES,WHO_LOCATIONFACILITIES,Locations and facilities,,,pending_verification
+who_locationfacilities_grouped_per100,gho,indicator,legacy,WHO_LOCATIONFACILITIES_GROUPED_PER100,WHO_LOCATIONFACILITIES_GROUPED_PER100,Locations and facilities by groups (%),,,pending_verification
+wholesale,gho,indicator,legacy,SA_0000001796,SA_0000001796,Licensing required for wholesale/distribution of alcoholic beverages,,,pending_verification
+wholesale,gho,indicator,legacy,SA_0000001799,SA_0000001799,"Licenses issued for wholesale/distribution, change since 2010",,,pending_verification
+wholesale,gho,indicator,legacy,SA_0000001802,SA_0000001802,Monopoly on wholesale /distribution of alcoholic beverages,,,pending_verification
+whom,gho,indicator,xmart,WCAH_U5FSC,WCAH_U5FSC,Proportion of children under five years of age with fever for whom advice or treatment was sought,,,pending_verification
+whooping,ghe,cause,xmart,130,130,Whooping cough,,,pending_verification
+whose,gho,indicator,xmart,RC_BRU5,RC_BRU5,Proportion of children under 5 years of age whose births are registered (SDG 16.9.1),,,pending_verification
+whose,gho,indicator,legacy,SG_REG_BRTH,SG_REG_BRTH,Proportion of children under 5 years of age whose births have been registered with a civil authority,,,pending_verification
+whose,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+whose,gho,indicator,xmart,TB_hivtest_hivpos_prct,TB_hivtest_hivpos_prct,"Percentage of people diagnosed with a new episode of TB whose HIV status was documented, among them percentage of people who were HIV-positive.",,,pending_verification
+whose,sdg,indicator,unsdg,16.4.2,16.4.2,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",,,pending_verification
+whose,sdg,indicator,unsdg,16.9.1,16.9.1,"Proportion of children under 5 years of age whose births have been registered with a civil authority, by age",,,pending_verification
+whose,sdg,series,unsdg,SG_REG_BRTH,16.9.1,Proportion of children under 5 years of age whose births have been registered with a civil authority (% of children under 5 years of age),,,pending_verification
+whose,sdg,series,unsdg,SH_BLD_ECOLI,3.d.2,"Percentage of bloodstream infection due to Escherichia coli resistant to 3rd-generation cephalosporin (e.g., ESBL- E. coli) among patients seeking care and whose blood sample is taken and tested (%)",,,pending_verification
+whose,sdg,series,unsdg,SH_BLD_MRSA,3.d.2,Percentage of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) among patients seeking care and whose blood sample is taken and tested (%),,,pending_verification
+whose,sdg,series,unsdg,VC_ARM_SZTRACE,16.4.2,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",,,pending_verification
+whose,sdg,series,unsdg,VC_DSR_PDAN,1.5.1,Number of people whose damaged dwellings were attributed to disasters (number),,,pending_verification
+whose,sdg,series,unsdg,VC_DSR_PDAN,11.5.1,Number of people whose damaged dwellings were attributed to disasters (number),,,pending_verification
+whose,sdg,series,unsdg,VC_DSR_PDAN,13.1.1,Number of people whose damaged dwellings were attributed to disasters (number),,,pending_verification
+whose,sdg,series,unsdg,VC_DSR_PDLN,1.5.1,"Number of people whose livelihoods were disrupted or destroyed, attributed to disasters (number)",,,pending_verification
+whose,sdg,series,unsdg,VC_DSR_PDLN,11.5.1,"Number of people whose livelihoods were disrupted or destroyed, attributed to disasters (number)",,,pending_verification
+whose,sdg,series,unsdg,VC_DSR_PDLN,13.1.1,"Number of people whose livelihoods were disrupted or destroyed, attributed to disasters (number)",,,pending_verification
+whose,sdg,series,unsdg,VC_DSR_PDYN,1.5.1,Number of people whose destroyed dwellings were attributed to disasters (number),,,pending_verification
+whose,sdg,series,unsdg,VC_DSR_PDYN,11.5.1,Number of people whose destroyed dwellings were attributed to disasters (number),,,pending_verification
+whose,sdg,series,unsdg,VC_DSR_PDYN,13.1.1,Number of people whose destroyed dwellings were attributed to disasters (number),,,pending_verification
+whosis_000001,gho,indicator,xmart,WHOSIS_000001,WHOSIS_000001,Life expectancy at birth (years),life_expectancy,,published
+whosis_000001,gho,indicator,legacy,WHOSIS_000001,WHOSIS_000001,Life expectancy at birth (years),,,pending_verification
+whosis_000002,gho,indicator,xmart,WHOSIS_000002,WHOSIS_000002,Healthy life expectancy at birth (years),hale,,published
+whosis_000002,gho,indicator,legacy,WHOSIS_000002,WHOSIS_000002,Healthy life expectancy (HALE) at birth (years),,,pending_verification
+whosis_000003,gho,indicator,xmart,WHOSIS_000003,WHOSIS_000003,Neonatal mortality rate (per 1000 live births),,,pending_verification
+whosis_000003,gho,indicator,legacy,WHOSIS_000003,WHOSIS_000003,Neonatal mortality rate (per 1000 live births),,,pending_verification
+whosis_000004,gho,indicator,legacy,WHOSIS_000004,WHOSIS_000004,Adult mortality rate (probability of dying between 15 and 60 years per 1000 population),,,pending_verification
+whosis_000005,gho,indicator,legacy,WHOSIS_000005,WHOSIS_000005,Low-birth-weight newborns (%),,,pending_verification
+whosis_000006,gho,indicator,legacy,WHOSIS_000006,WHOSIS_000006,Infants exclusively breastfed for the first six months of life (%),,,pending_verification
+whosis_000007,gho,indicator,xmart,WHOSIS_000007,WHOSIS_000007,Healthy life expectancy (HALE) at age 60 (years),,,pending_verification
+whosis_000007,gho,indicator,legacy,WHOSIS_000007,WHOSIS_000007,Healthy life expectancy (HALE) at age 60 (years),,,pending_verification

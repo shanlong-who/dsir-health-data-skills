@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+standardization,gho,indicator,xmart,2019_FA_7.7b,2019_FA_7.7b,National AMR Laboratory network in animal health and food safety sectors - Level of the standardization and harmonization of procedures among laboratories included in the AMR surveillance system,,,pending_verification
+standardized,gho,indicator,xmart,2022_HH_3.4.6,2022_HH_3.4.6,Standardized AST guidelines used by the National Reference Bacteriology/AST Laboratory (NRBL) and by clinical bacteriology laboratories at all levels of the public health system,,,pending_verification
+standardized,gho,indicator,xmart,AIR_39,AIR_39,"Household air pollution attributable DALYs (per 100 000, age-standardized)",,,pending_verification
+standardized,gho,indicator,legacy,AIR_39,AIR_39,"Household air pollution attributable DALYs (per 100 000, age-standardized)",,,pending_verification
+standardized,gho,indicator,xmart,AIR_42,AIR_42,"Ambient air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+standardized,gho,indicator,legacy,AIR_42,AIR_42,"Ambient air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+standardized,gho,indicator,legacy,AIR_44,AIR_44,DALYs attributable to ambient air pollution (age-standardized),,,pending_verification
+standardized,gho,indicator,legacy,AIR_46,AIR_46,YLLs attributable to ambient air pollution (age-standardized),,,pending_verification
+standardized,gho,indicator,legacy,AIR_50,AIR_50,"Ambient air pollution attributable deaths (per 100 000 population, age-standardized)",,,pending_verification
+standardized,gho,indicator,xmart,AIR_52,AIR_52,"Household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+standardized,gho,indicator,legacy,AIR_52,AIR_52,"Household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+standardized,gho,indicator,xmart,AIR_62,AIR_62,"Household and ambient air pollution attributable DALYs (per 100 000 capita, age-standardized)",,,pending_verification
+standardized,gho,indicator,legacy,AIR_62,AIR_62,"Household and ambient air pollution attributable DALYs (per 100 000 capita, age-standardized)",,,pending_verification
+standardized,gho,indicator,xmart,AIR_90,AIR_90,"Ambient air pollution attributable DALYs (per 100 000 population, age-standardized)",,,pending_verification
+standardized,gho,indicator,legacy,AIR_90,AIR_90,"Ambient air pollution attributable DALYs (per 100 000 population, age-standardized)",,,pending_verification
+standardized,gho,indicator,legacy,BP_04,BP_04,Raised blood pressure (SBP>=140 OR DBP>=90) (age-standardized estimate),,,pending_verification
+standardized,gho,indicator,legacy,BP_06,BP_06,Mean systolic blood pressure (age-standardized estimate),,,pending_verification
+standardized,gho,indicator,legacy,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,"Childhood cancer survival for lymphoid leukaemia, age-standardized 5-year net survival (%)",,,pending_verification
+standardized,gho,indicator,legacy,GBD_DALYRTAGE,GBD_DALYRTAGE,"Age-standardized DALYs (per 100,000)",,,pending_verification
+standardized,gho,indicator,legacy,MH_12,MH_12,Age-standardized suicide rates (per 100 000 population),,,pending_verification
+standardized,gho,indicator,legacy,M_Est_cig_curr_std,M_Est_cig_curr_std,Estimate of current cigarette smoking prevalence (%) (age-standardized),,,pending_verification
+standardized,gho,indicator,legacy,M_Est_cig_daily_std,M_Est_cig_daily_std,Estimate of daily cigarette smoking prevalence (%) (age-standardized),,,pending_verification
+standardized,gho,indicator,xmart,M_Est_smk_curr_std,M_Est_smk_curr_std,Estimate of current tobacco smoking prevalence (%) (age-standardized rate),,,pending_verification
+standardized,gho,indicator,legacy,M_Est_smk_curr_std,M_Est_smk_curr_std,Estimate of current tobacco smoking prevalence (%) (age-standardized),,,pending_verification
+standardized,gho,indicator,legacy,M_Est_smk_daily_std,M_Est_smk_daily_std,Estimate of daily tobacco smoking prevalence (%) (age-standardized),,,pending_verification
+standardized,gho,indicator,xmart,M_Est_tob_curr_std,M_Est_tob_curr_std,Age-standardized prevalence of tobacco use among persons 15 years and older (%),,,pending_verification
+standardized,gho,indicator,legacy,M_Est_tob_curr_std,M_Est_tob_curr_std,Estimate of current tobacco use prevalence (%) (age-standardized),,,pending_verification
+standardized,gho,indicator,legacy,M_Est_tob_daily_std,M_Est_tob_daily_std,Estimate of daily tobacco use prevalence (%) (age-standardized),,,pending_verification
+standardized,gho,indicator,xmart,NCD_BMI_18A,NCD_BMI_18A,"Prevalence of underweight among adults, BMI < 18.5 (age-standardized estimate) (%)",,,pending_verification
+standardized,gho,indicator,legacy,NCD_BMI_18A,NCD_BMI_18A,"Underweight among adults, BMI < 18.5 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+standardized,gho,indicator,legacy,NCD_BMI_25A,NCD_BMI_25A,"Overweight among adults, BMI ≥ 25 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+standardized,gho,indicator,xmart,NCD_BMI_30A,NCD_BMI_30A,Age-standardized prevalence of obesity among adults (18+ years),,,pending_verification
+standardized,gho,indicator,legacy,NCD_BMI_30A,NCD_BMI_30A,"Obesity among adults, BMI ≥ 30 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+standardized,gho,indicator,legacy,NCD_BMI_MEAN,NCD_BMI_MEAN,Mean BMI (kg/m²) (age-standardized estimate),,,pending_verification
+standardized,gho,indicator,legacy,NCD_BMI_MINUS2A,NCD_BMI_MINUS2A,"Prevalence of thinness among children and adolescents, BMI < -2 standard deviations below the median (age-standardized estimate) (%)",,,pending_verification
+standardized,gho,indicator,legacy,NCD_BMI_PLUS1A,NCD_BMI_PLUS1A,"Prevalence of overweight among children and adolescents, BMI > +1 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+standardized,gho,indicator,legacy,NCD_BMI_PLUS2A,NCD_BMI_PLUS2A,"Prevalence of obesity among children and adolescents, BMI > +2 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+standardized,gho,indicator,legacy,NCD_CHOL_MEANHDL_A,NCD_CHOL_MEANHDL_A,"Mean HDL cholesterol, age-standardized",,,pending_verification
+standardized,gho,indicator,legacy,NCD_CHOL_MEANNONHDL_A,NCD_CHOL_MEANNONHDL_A,"Mean Non-HDL cholesterol, age-standardized",,,pending_verification
+standardized,gho,indicator,legacy,NCD_CHOL_MEANTOTALCHOL_A,NCD_CHOL_MEANTOTALCHOL_A,"Mean total cholesterol, age-standardized",,,pending_verification
+standardized,gho,indicator,legacy,NCD_DIABETES_PREVALENCE_AGESTD,NCD_DIABETES_PREVALENCE_AGESTD,"Prevalence of diabetes, age-standardized",,,pending_verification
+standardized,gho,indicator,legacy,NCD_DIABETES_TREATMENT_AGESTD,NCD_DIABETES_TREATMENT_AGESTD,"Diabetes treatment coverage, age-standardized",,,pending_verification
+standardized,gho,indicator,legacy,NCD_GLUC_01,NCD_GLUC_01,Mean fasting blood glucose (mmol/l) (age-standardized estimate),,,pending_verification
+standardized,gho,indicator,xmart,NCD_GLUC_04,NCD_GLUC_04,Raised fasting blood glucose (>=7.0 mmol/L) (age-standardized estimate),,,pending_verification
+standardized,gho,indicator,legacy,NCD_GLUC_04,NCD_GLUC_04,Raised fasting blood glucose (>=7.0 mmol/L) (age-standardized estimate),,,pending_verification
+standardized,gho,indicator,legacy,NCD_HYP_CONTROL_A,NCD_HYP_CONTROL_A,"Hypertension effective treatment coverage (controlled hypertension )among adults aged 30-79, age-standardized (%)",,,pending_verification
+standardized,gho,indicator,legacy,NCD_HYP_DIAGNOSIS_A,NCD_HYP_DIAGNOSIS_A,"Hypertension: diagnosis coverage among adults aged 30-79 with hypertension, age-standardized (%)",,,pending_verification
+standardized,gho,indicator,xmart,NCD_HYP_PREVALENCE_A,NCD_HYP_PREVALENCE_A,Age-standardized prevalence of hypertension among adults aged 30 to 79 years (%),,,pending_verification
+standardized,gho,indicator,legacy,NCD_HYP_PREVALENCE_A,NCD_HYP_PREVALENCE_A,"Hypertension among adults aged 30-79 years, prevalence, age-standardized",,,pending_verification
+standardized,gho,indicator,legacy,NCD_HYP_TREATMENT_A,NCD_HYP_TREATMENT_A,"Hypertension treatment coverage among adults aged 30-79 with hypertension, age-standardized (%)",,,pending_verification
+standardized,gho,indicator,xmart,NCD_PAA,NCD_PAA,Prevalence of insufficient physical activity among adults aged 18+ years (age-standardized estimate) (%),,,pending_verification
+standardized,gho,indicator,legacy,NCD_PAA,NCD_PAA,Prevalence of insufficient physical activity among adults aged 18+ years (age-standardized estimate) (%),,,pending_verification
+standardized,gho,indicator,legacy,PRISON_B14_ERRORS,PRISON_B14_ERRORS,In-prison standardized process for medication errors,,,pending_verification
+standardized,gho,indicator,legacy,PRISON_B15_REPDRUGEVENTS,PRISON_B15_REPDRUGEVENTS,In-prison standardized process for adverse drug events,,,pending_verification
+standardized,gho,indicator,legacy,PRISON_B16_SUICIDERISK,PRISON_B16_SUICIDERISK,In-prison standardized protocol for suicide,,,pending_verification
+standardized,gho,indicator,legacy,RSUD_3,RSUD_3,"Age-standardized death rates, alcohol and drug use disorders, per 100 000",,,pending_verification
+standardized,gho,indicator,legacy,RSUD_5,RSUD_5,"Age-standardized DALYs, alcohol and drug use disorders, per 100 000",,,pending_verification
+standardized,gho,indicator,legacy,SA_0000001409,SA_0000001409,"Alcohol, abstainers lifetime (%), age-standardized",,,pending_verification
+standardized,gho,indicator,legacy,SA_0000001411,SA_0000001411,"Alcohol, abstainers past 12 months (%), age-standardized",,,pending_verification
+standardized,gho,indicator,legacy,SA_0000001413,SA_0000001413,"Alcohol, consumers past 12 months (%), age-standardized",,,pending_verification
+standardized,gho,indicator,legacy,SA_0000001414,SA_0000001414,"Alcohol, former drinkers (%), age-standardized",,,pending_verification
+standardized,gho,indicator,legacy,SA_0000001416,SA_0000001416,"Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%), age-standardized",,,pending_verification
+standardized,gho,indicator,legacy,SA_0000001418,SA_0000001418,"Age-standardized DALYs, alcohol use disorders, per 100,000",,,pending_verification
+standardized,gho,indicator,legacy,SA_0000001419,SA_0000001419,"Age-standardized DALYs, breast cancer, per 100,000",,,pending_verification
+standardized,gho,indicator,legacy,SA_0000001420,SA_0000001420,"Age-standardized DALYs, colon and rectum cancers, per 100,000",,,pending_verification
+standardized,gho,indicator,legacy,SA_0000001421,SA_0000001421,"Age-standardized DALYs, diabetes mellitus, per 100,000",,,pending_verification

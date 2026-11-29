@@ -1,0 +1,58 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+sg_scp_cntry,sdg,series,unsdg,SG_SCP_CNTRY,12.1.1,Countries with sustainable consumption and production (SCP) national action plans or SCP mainstreamed as a priority or target into national policies (1 = YES; 0 = NO),,,pending_verification
+sg_scp_polins,sdg,series,unsdg,SG_SCP_POLINS,12.1.1,Countries with policy instrument for sustainable consumption and production (1 = YES; 0 = NO),,,pending_verification
+sg_scp_procn,sdg,series,unsdg,SG_SCP_PROCN,12.7.1,Number of countries implementing sustainable public procurement policies and action plans,,,pending_verification
+sg_scp_procn_hs,sdg,series,unsdg,SG_SCP_PROCN_HS,12.7.1,Number of countries implementing sustainable public procurement policies and action plans at higher subnational level by level of implementation (1 = YES; 0 = NO),,,pending_verification
+sg_scp_procn_ls,sdg,series,unsdg,SG_SCP_PROCN_LS,12.7.1,Number of countries implementing sustainable public procurement policies and action plans at lower subnational level by level of implementation (1 = YES; 0 = NO),,,pending_verification
+sg_scp_totln,sdg,series,unsdg,SG_SCP_TOTLN,12.1.1,"Number of policies, instruments and mechanism in place for sustainable consumption and production (Number)",,,pending_verification
+sg_stt_capty,sdg,series,unsdg,SG_STT_CAPTY,17.19.1,Dollar value of all resources made available to strengthen statistical capacity in developing countries (current United States dollars),,,pending_verification
+sg_stt_fpos,sdg,series,unsdg,SG_STT_FPOS,17.18.2,Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),,,pending_verification
+sg_stt_nsdsfddnr,sdg,series,unsdg,SG_STT_NSDSFDDNR,17.18.3,Countries with national statistical plans with funding from donors (1 = YES; 0 = NO),,,pending_verification
+sg_stt_nsdsfdgvt,sdg,series,unsdg,SG_STT_NSDSFDGVT,17.18.3,Countries with national statistical plans with funding from Government (1 = YES; 0 = NO),,,pending_verification
+sg_stt_nsdsfdothr,sdg,series,unsdg,SG_STT_NSDSFDOTHR,17.18.3,Countries with national statistical plans with funding from others (1 = YES; 0 = NO),,,pending_verification
+sg_stt_nsdsfnd,sdg,series,unsdg,SG_STT_NSDSFND,17.18.3,Countries with national statistical plans that are fully funded (1 = YES; 0 = NO),,,pending_verification
+sg_stt_nsdsimpl,sdg,series,unsdg,SG_STT_NSDSIMPL,17.18.3,Countries with national statistical plans that are under implementation (1 = YES; 0 = NO),,,pending_verification
+sg_stt_odin,sdg,series,unsdg,SG_STT_ODIN,17.18.1,Open Data Inventory (ODIN) Coverage Index,,,pending_verification
+sg_urb_cspart,sdg,series,unsdg,SG_URB_CSPART,11.3.2,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,,,pending_verification
+sg_xpd_educ,sdg,series,unsdg,SG_XPD_EDUC,1.a.2,"Proportion of total government spending on essential services, education (%)",,,pending_verification
+sg_xpd_essrv,sdg,series,unsdg,SG_XPD_ESSRV,1.a.2,Proportion of total government spending on essential services (%),,,pending_verification
+sg_xpd_hlth,sdg,series,unsdg,SG_XPD_HLTH,1.a.2,"Proportion of total government spending on essential services, health (%)",,,pending_verification
+sg_xpd_pr,sdg,series,unsdg,SG_XPD_PR,1.b.1,Proportion of government spending which benefits the poorest 20 percent (%),,,pending_verification
+sg_xpd_pr_educ,sdg,series,unsdg,SG_XPD_PR_EDUC,1.b.1,Proportion of government spending on education which benefits the poorest 20 percent (%),,,pending_verification
+sg_xpd_pr_hlth,sdg,series,unsdg,SG_XPD_PR_HLTH,1.b.1,Proportion of government spending on health which benefits the poorest 20 percent (%),,,pending_verification
+sg_xpd_pr_soc,sdg,series,unsdg,SG_XPD_PR_SOC,1.b.1,Proportion of government spending on social transfers which benefits the poorest 20 percent (%),,,pending_verification
+sg_xpd_prot,sdg,series,unsdg,SG_XPD_PROT,1.a.2,"Proportion of total government spending on essential services, social protection (%)",,,pending_verification
+sh_aap_asmort,sdg,series,unsdg,SH_AAP_ASMORT,3.9.1,"Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)",,,pending_verification
+sh_acs_dtp3,sdg,series,unsdg,SH_ACS_DTP3,3.b.1,Proportion of the target population who received 3 doses of diphtheria-tetanus-pertussis (DTP3) vaccine (%),,,pending_verification
+sh_acs_hpv,sdg,series,unsdg,SH_ACS_HPV,3.b.1,Proportion of the target population who received the final dose of human papillomavirus (HPV) vaccine (%),,,pending_verification
+sh_acs_mcv2,sdg,series,unsdg,SH_ACS_MCV2,3.b.1,Proportion of the target population who received measles-containing-vaccine second-dose (MCV2) (%),,,pending_verification
+sh_acs_pcv3,sdg,series,unsdg,SH_ACS_PCV3,3.b.1,Proportion of the target population who received a 3rd dose of pneumococcal conjugate (PCV3) vaccine (%),,,pending_verification
+sh_acs_unhc_25,sdg,series,unsdg,SH_ACS_UNHC_25,3.8.1,"Universal health coverage (UHC) service coverage index, 2025 methodology",,,pending_verification
+sh_alc_conspt,sdg,series,unsdg,SH_ALC_CONSPT,3.5.2,Alcohol consumption per capita (aged 15 years and older) within a calendar year (litres of pure alcohol),,,pending_verification
+sh_bld_ecoli,sdg,series,unsdg,SH_BLD_ECOLI,3.d.2,"Percentage of bloodstream infection due to Escherichia coli resistant to 3rd-generation cephalosporin (e.g., ESBL- E. coli) among patients seeking care and whose blood sample is taken and tested (%)",,,pending_verification
+sh_bld_mrsa,sdg,series,unsdg,SH_BLD_MRSA,3.d.2,Percentage of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) among patients seeking care and whose blood sample is taken and tested (%),,,pending_verification
+sh_dth_ncom,sdg,series,unsdg,SH_DTH_NCOM,3.4.1,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease (probability)",,,pending_verification
+sh_dyn_imrt,sdg,series,unsdg,SH_DYN_IMRT,3.2.1,"Infant mortality rate (deaths per 1,000 live births)",child,,published
+sh_dyn_imrtn,sdg,series,unsdg,SH_DYN_IMRTN,3.2.1,Infant deaths (number),child,,published
+sh_dyn_mort,sdg,series,unsdg,SH_DYN_MORT,3.2.1,"Under-five mortality rate, by sex (deaths per 1,000 live births)",child,,published
+sh_dyn_mortn,sdg,series,unsdg,SH_DYN_MORTN,3.2.1,Under-five deaths (number),child,,published
+sh_dyn_nmrt,sdg,series,unsdg,SH_DYN_NMRT,3.2.2,"Neonatal mortality rate (deaths per 1,000 live births)",neonatal,,published
+sh_dyn_nmrtn,sdg,series,unsdg,SH_DYN_NMRTN,3.2.2,Neonatal deaths (number),neonatal,,published
+sh_fpl_infm,sdg,series,unsdg,SH_FPL_INFM,5.6.1,"Proportion of women who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care (% of women aged 15-49 years)",,,pending_verification
+sh_fpl_infmcu,sdg,series,unsdg,SH_FPL_INFMCU,5.6.1,Proportion of women who make their own informed decisions regarding contraceptive use (% of women aged 15-49 years),,,pending_verification
+sh_fpl_infmrh,sdg,series,unsdg,SH_FPL_INFMRH,5.6.1,Proportion of women who make their own informed decisions regarding reproductive health care (% of women aged 15-49 years),,,pending_verification
+sh_fpl_infmsr,sdg,series,unsdg,SH_FPL_INFMSR,5.6.1,Proportion of women who make their own informed decisions regarding sexual relations (% of women aged 15-49 years),,,pending_verification
+sh_fpl_mtmm,sdg,series,unsdg,SH_FPL_MTMM,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (% of women aged 15-49 years),,,pending_verification
+sh_h2o_safe,sdg,series,unsdg,SH_H2O_SAFE,6.1.1,"Proportion of population using safely managed drinking water services, by urban/rural (%)",,,pending_verification
+sh_hap_asmort,sdg,series,unsdg,SH_HAP_ASMORT,3.9.1,"Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)",,,pending_verification
+sh_hap_hbsag_26,sdg,series,unsdg,SH_HAP_HBSAG_26,3.3.4,"Prevalence of hepatitis B surface antigen (HBsAg), 2026 methodology (%)",,,pending_verification
+sh_hiv_incd,sdg,series,unsdg,SH_HIV_INCD,3.3.1,"Number of new HIV infections per 1,000 uninfected population, by sex and age (per 1,000 uninfected population)",,,pending_verification
+sh_hlf_emed,sdg,series,unsdg,SH_HLF_EMED,3.b.3,Proportion of health facilities that have a core set of relevant essential medicines available and affordable on a sustainable basis (%),,,pending_verification
+sh_ihr_caps,sdg,series,unsdg,SH_IHR_CAPS,3.d.1,"International Health Regulations (IHR) capacity, by type of IHR capacity (%)",,,pending_verification
+sh_lgr_acsrhe,sdg,series,unsdg,SH_LGR_ACSRHE,5.6.2,"Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education (%)",,,pending_verification
+sh_lgr_acsrhec1,sdg,series,unsdg,SH_LGR_ACSRHEC1,5.6.2,"(S.1.C.1) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 1: Maternity Care (%)",,,pending_verification
+sh_lgr_acsrhec10,sdg,series,unsdg,SH_LGR_ACSRHEC10,5.6.2,"(S.4.C.10) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 10: HIV Counselling and Test Services",,,pending_verification
+sh_lgr_acsrhec11,sdg,series,unsdg,SH_LGR_ACSRHEC11,5.6.2,"(S.4.C.11) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 11: HIV Treatment and Care Services (%)",,,pending_verification
+sh_lgr_acsrhec12,sdg,series,unsdg,SH_LGR_ACSRHEC12,5.6.2,"(S.4.C.12) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 12: HIV Confidentiality (%)",,,pending_verification
+sh_lgr_acsrhec13,sdg,series,unsdg,SH_LGR_ACSRHEC13,5.6.2,"(S.4.C.13) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 13: HPV Vaccine (%)",,,pending_verification
+sh_lgr_acsrhec2,sdg,series,unsdg,SH_LGR_ACSRHEC2,5.6.2,"(S.1.C.2) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 2: Life Saving Commodities (%)",,,pending_verification

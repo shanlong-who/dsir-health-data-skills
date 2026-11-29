@@ -1,0 +1,69 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+credit,sdg,indicator,unsdg,9.3.2,9.3.2,Proportion of small-scale industries with a loan or line of credit,,,pending_verification
+credit,sdg,series,unsdg,FC_ACC_SSID,9.3.2,Proportion of small-scale industries with a loan or line of credit (%),,,pending_verification
+crimes,gho,indicator,legacy,SA_0000001789,SA_0000001789,Alcohol-related crimes (% of all crimes),,,pending_verification
+crimes,gho,indicator,legacy,SA_0000001789_ARCHIVED,SA_0000001789_ARCHIVED,Alcohol-related crimes (% of all crimes),,,pending_verification
+criminal,gho,indicator,legacy,RSUD_210,RSUD_210,Voluntary treatment for people with alcohol use disorders in the criminal justice system,,,pending_verification
+criminal,gho,indicator,legacy,RSUD_220,RSUD_220,Voluntary treatment for people with drug use disorders in the criminal justice system,,,pending_verification
+criminal,gho,indicator,legacy,RSUD_230,RSUD_230,Compulsory treatment for people with alcohol use disorders in the criminal justice system,,,pending_verification
+criminal,gho,indicator,legacy,RSUD_240,RSUD_240,Compulsory treatment for people with drug use disorders in the criminal justice system,,,pending_verification
+criteria,gho,indicator,legacy,GOE_Q169,GOE_Q169,"To address patient safety and quality of care based on data quality, data transmission standards, or clinical competency criteria",,,pending_verification
+critical,sdg,indicator,unsdg,11.5.3,11.5.3,"(a) Damage to critical infrastructure and (b) number of disruptions to basic services, attributed to disasters",,,pending_verification
+critical,sdg,series,unsdg,VC_DSR_CDAN,11.5.3,Number of damaged critical infrastructure attributed to disasters (number),,,pending_verification
+critical,sdg,series,unsdg,VC_DSR_CDYN,11.5.3,Number of other destroyed or damaged critical infrastructure units and facilities attributed to disasters (number),,,pending_verification
+critical,sdg,series,unsdg,VC_DSR_CILN,1.5.2,Direct economic loss resulting from damaged or destroyed critical infrastructure attributed to disasters (current United States dollars),,,pending_verification
+critical,sdg,series,unsdg,VC_DSR_CILN,11.5.2,Direct economic loss resulting from damaged or destroyed critical infrastructure attributed to disasters (current United States dollars),,,pending_verification
+critically,gho,indicator,xmart,2022_HH_3.4.2,2022_HH_3.4.2,Capacity to perform AST for critically important bacteria,,,pending_verification
+critically,gho,indicator,xmart,2022_HH_3.4.3,2022_HH_3.4.3,Capacity to perform AST for critically important fungi,,,pending_verification
+cross,gho,indicator,xmart,AGE_GS_INDDATA,AGE_GS_INDDATA,"Percentage of countries with cross-sectional, nationally representative, publicly available and anonymous individual level data on older persons and their health status and needs collected since 2010",,,pending_verification
+crude,ghe,selection,xmart,death_rate,1130,Ischaemic heart disease crude death rate,ghe_ihd,,published
+crude,ghe,selection,xmart,death_rate,800,Diabetes mellitus crude death rate,ghe_diabetes,,published
+crude,gho,indicator,xmart,AGE_AGEIST,AGE_AGEIST,Crude prevalence of ageist attitude in the population,,,pending_verification
+crude,gho,indicator,xmart,BD_NOBC,BD_NOBC,Crude birth rate (births per 1000 population),,,pending_verification
+crude,gho,indicator,xmart,BD_NODC,BD_NODC,Crude death rate (deaths per 1000 population),,,pending_verification
+crude,gho,indicator,legacy,BP_03,BP_03,Raised blood pressure (SBP>=140 OR DBP>=90) (crude estimate),,,pending_verification
+crude,gho,indicator,legacy,BP_05,BP_05,Mean systolic blood pressure (crude estimate),,,pending_verification
+crude,gho,indicator,legacy,M_Est_cig_curr_crude,M_Est_cig_curr_crude,"Current cigarette smoking, crude adjusted",,,pending_verification
+crude,gho,indicator,legacy,M_Est_cig_daily_crude,M_Est_cig_daily_crude,"Daily cigarette smoking, crude adjusted",,,pending_verification
+crude,gho,indicator,legacy,M_Est_tob_daily_crude,M_Est_tob_daily_crude,"Daily tobacco smoking, crude adjusted",,,pending_verification
+crude,gho,indicator,xmart,NCD_BMI_18C,NCD_BMI_18C,"Prevalence of underweight among adults, BMI < 18 (crude estimate) (%)",,,pending_verification
+crude,gho,indicator,legacy,NCD_BMI_18C,NCD_BMI_18C,"Underweight among adults, BMI < 18.5 kg/m2 (crude estimate) (%)",,,pending_verification
+crude,gho,indicator,legacy,NCD_BMI_25C,NCD_BMI_25C,"Overweight among adults, BMI ≥ 25 kg/m2 (crude estimate) (%)",,,pending_verification
+crude,gho,indicator,legacy,NCD_BMI_30C,NCD_BMI_30C,"Obesity among adults, BMI ≥ 30 kg/m2 (crude estimate) (%)",,,pending_verification
+crude,gho,indicator,legacy,NCD_BMI_MEANC,NCD_BMI_MEANC,Mean BMI (kg/m&#xb2;) (crude estimate),,,pending_verification
+crude,gho,indicator,xmart,NCD_BMI_MINUS2C,NCD_BMI_MINUS2C,"Prevalence of thinness among children and adolescents, BMI < -2 standard deviations below the median (crude estimate) (%)",,,pending_verification
+crude,gho,indicator,xmart,NCD_BMI_PLUS1C,NCD_BMI_PLUS1C,Prevalence of overweight among adolescents aged 10-19 years (BMI > +1 standard deviations above the median (crude estimate)),,,pending_verification
+crude,gho,indicator,legacy,NCD_BMI_PLUS1C,NCD_BMI_PLUS1C,"Overweight among children and adolescents, BMI-for-age > +1 standard deviations above the median (crude estimate) (%)",,,pending_verification
+crude,gho,indicator,legacy,NCD_BMI_PLUS2C,NCD_BMI_PLUS2C,"Obesity among children and adolescents, BMI-for-age > +2 standard deviations above the median (crude estimate) (%)",,,pending_verification
+crude,gho,indicator,legacy,NCD_CHOL_MEANHDL_C,NCD_CHOL_MEANHDL_C,"Mean HDL cholesterol, crude",,,pending_verification
+crude,gho,indicator,legacy,NCD_CHOL_MEANNONHDL_C,NCD_CHOL_MEANNONHDL_C,"Mean Non-HDL cholesterol, crude",,,pending_verification
+crude,gho,indicator,legacy,NCD_CHOL_MEANTOTALCHOL_C,NCD_CHOL_MEANTOTALCHOL_C,"Mean total cholesterol, crude",,,pending_verification
+crude,gho,indicator,legacy,NCD_DIABETES_PREVALENCE_CRUDE,NCD_DIABETES_PREVALENCE_CRUDE,"Prevalence of diabetes, crude",,,pending_verification
+crude,gho,indicator,legacy,NCD_DIABETES_TREATMENT_CRUDE,NCD_DIABETES_TREATMENT_CRUDE,"Diabetes treatment coverage, crude",,,pending_verification
+crude,gho,indicator,legacy,NCD_GLUC_02,NCD_GLUC_02,Mean fasting blood glucose (mmol/l) (crude estimate),,,pending_verification
+crude,gho,indicator,xmart,NCD_GLUC_03,NCD_GLUC_03,Raised fasting blood glucose (>= 7.0 mmol/L) (crude estimate),,,pending_verification
+crude,gho,indicator,legacy,NCD_GLUC_03,NCD_GLUC_03,Raised fasting blood glucose (>= 7.0 mmol/L) (crude estimate),,,pending_verification
+crude,gho,indicator,legacy,NCD_HYP_CONTROL_C,NCD_HYP_CONTROL_C,"Hypertension: effective treatment coverage (controlled hypertension) among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+crude,gho,indicator,legacy,NCD_HYP_DIAGNOSIS_C,NCD_HYP_DIAGNOSIS_C,"Hypertension: diagnosis coverage among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+crude,gho,indicator,legacy,NCD_HYP_PREVALENCE_C,NCD_HYP_PREVALENCE_C,"Hypertension among adults aged 30-79 years, prevalence, crude",,,pending_verification
+crude,gho,indicator,legacy,NCD_HYP_TREATMENT_C,NCD_HYP_TREATMENT_C,"Hypertension treatment coverage among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+crude,gho,indicator,xmart,NCD_PAC,NCD_PAC,Prevalence of insufficient physical activity among adults aged 18+ years (crude) (%),,,pending_verification
+crude,gho,indicator,legacy,NCD_PAC,NCD_PAC,Prevalence of insufficient physical activity among adults aged 18+ years (crude estimate) (%),,,pending_verification
+crude,gho,indicator,legacy,NCD_PAC_ADO,NCD_PAC_ADO,Insufficiently active (crude estimate),,,pending_verification
+crude,gho,indicator,legacy,SDGSUICIDE,SDGSUICIDE,Crude suicide rates (per 100 000 population),,,pending_verification
+crude,gho,indicator,legacy,TOBACCO_0000000342,TOBACCO_0000000342,Daily users of any smokeless tobacco product (crude rate),,,pending_verification
+crvs,gho,indicator,xmart,TB_sb_vrs_prct,TB_sb_vrs_prct,Vital registration data (provided by) CRVS,,,pending_verification
+csection,gho,indicator,legacy,csection,csection,Births by caesarean section (in the two or three years preceding the survey) (%),,,pending_verification
+csection5,gho,indicator,legacy,csection5,csection5,Births by caesarean section (in the five years preceding the survey) (%),,,pending_verification
+csr,gho,indicator,legacy,E15d_csr_ban,E15d_csr_ban,Ban on Corporate Social Responsibility activities (CSR),,,pending_verification
+csr,gho,indicator,legacy,E17a_csr_ban,E17a_csr_ban,Ban on Corporate Social Responsibility activities (CSR),,,pending_verification
+csr,gho,indicator,legacy,E17b_csr_promo_self,E17b_csr_promo_self,Ban on tobacco companies/the tobacco industry publicizing their CSR activities,,,pending_verification
+csr,gho,indicator,legacy,E17c_csr_promo_others,E17c_csr_promo_others,Ban on entities other than tobacco companies/the tobacco industry publicizing the CSR activities of the tobacco companies/industry,,,pending_verification
+cubic,sdg,series,unsdg,EN_ATM_PM25,11.6.2,"Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",,,pending_verification
+cubic,sdg,series,unsdg,EN_WBE_NDQTGRW,6.6.1,Nationally derived quantity of groundwater (millions of cubic metres per annum),,,pending_verification
+cubic,sdg,series,unsdg,ER_H2O_WUEYST,6.4.1,Water Use Efficiency (United States dollars per cubic meter),,,pending_verification
+cultural,sdg,indicator,unsdg,11.4.1,11.4.1,"Total per capita expenditure on the preservation, protection and conservation of all cultural and natural heritage, by source of funding (public, private), type of heritage (cultural, natural) and level of government (national, regional, and local/municipal)",,,pending_verification
+cultural,sdg,series,unsdg,GB_XPD_CULNAT_PB,11.4.1,"Total expenditure per capita spent on cultural and natural heritage, public (PPP, constant 2017 United States dollars)",,,pending_verification
+cultural,sdg,series,unsdg,GB_XPD_CULNAT_PBPV,11.4.1,"Total expenditure per capita spent on cultural and natural heritage, public and private (PPP, constant 2017 United States dollars)",,,pending_verification
+cultural,sdg,series,unsdg,GB_XPD_CULNAT_PV,11.4.1,"Total expenditure per capita spent on cultural and natural heritage, private (PPP, constant 2017 United States dollars)",,,pending_verification
+cultural,sdg,series,unsdg,GB_XPD_CUL_PBPV,11.4.1,"Total expenditure per capita spent on cultural heritage, public and private (PPP, constant 2017 United States dollars)",,,pending_verification

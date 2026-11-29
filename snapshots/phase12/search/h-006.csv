@@ -1,0 +1,61 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+hbsag,gho,indicator,xmart,SDGHEPHBSAGPRV,SDGHEPHBSAGPRV,"Hepatitis, Hep B surface antigen (HBsAg) prevalence",,,pending_verification
+hbsag,gho,indicator,legacy,SDGHEPHBSAGPRV,SDGHEPHBSAGPRV,Hepatitis B surface antigen (HBsAg) prevalence (%),,,pending_verification
+hbsag,sdg,series,unsdg,SH_HAP_HBSAG_26,3.3.4,"Prevalence of hepatitis B surface antigen (HBsAg), 2026 methodology (%)",,,pending_verification
+hbv,gho,indicator,legacy,HEPATITIS_HBV_ADDEDTEST_ANC_PERCENT,HEPATITIS_HBV_ADDEDTEST_ANC_PERCENT,Pregnant women attending antenatal care who received additional testing for HBV (percent),,,pending_verification
+hbv,gho,indicator,legacy,HEPATITIS_HBV_DEATHS_NUM,HEPATITIS_HBV_DEATHS_NUM,Deaths caused by chronic hepatitis B (HBV) infection (number),,,pending_verification
+hbv,gho,indicator,legacy,HEPATITIS_HBV_DIAGNOSED_NUM,HEPATITIS_HBV_DIAGNOSED_NUM,Chronic hepatitis B (HBV) infected persons diagnosed (number),,,pending_verification
+hbv,gho,indicator,legacy,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,Chronic hepatitis B (HBV) diagnosis coverage as a percentage of infected (%),,,pending_verification
+hbv,gho,indicator,legacy,HEPATITIS_HBV_INFECTIONS_NEW_NUM,HEPATITIS_HBV_INFECTIONS_NEW_NUM,New chronic hepatitis B (HBV) infections (number),,,pending_verification
+hbv,gho,indicator,legacy,HEPATITIS_HBV_LIVINGWITH_NUM,HEPATITIS_HBV_LIVINGWITH_NUM,People living with chronic hepatitis B (HBV) (number),,,pending_verification
+hbv,gho,indicator,legacy,HEPATITIS_HBV_PREVALENCE_PER100,HEPATITIS_HBV_PREVALENCE_PER100,Prevalence of chronic hepatitis B (HBV) in the general population (%),,,pending_verification
+hbv,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_ANC_PERCENT,HEPATITIS_HBV_TREATMENT_ANC_PERCENT,Eligible women attending antenatal care who were treated for HBV,,,pending_verification
+hbv,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_NUM,HEPATITIS_HBV_TREATMENT_NUM,Persons on chronic hepatitis B (HBV) treatment (number),,,pending_verification
+hbv,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of diagnosed (%),,,pending_verification
+hbv,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of total infected (%),,,pending_verification
+hbv,gho,indicator,xmart,HEP_EMTCT_HBV_VOLTRON,HEP_EMTCT_HBV_VOLTRON,HBV surface antigen (HBsAg) testing among women attending antenatal care services,,,pending_verification
+hbv_diag_and_test_coverage_total_voltron,gho,indicator,xmart,HBV_DIAG_AND_TEST_COVERAGE_TOTAL_VOLTRON,HBV_DIAG_AND_TEST_COVERAGE_TOTAL_VOLTRON,"Hepatitis, Coverage of Hep B testing and treatment",,,pending_verification
+hbv_test_and_treat_cascade_voltron,gho,indicator,xmart,HBV_TEST_AND_TREAT_CASCADE_VOLTRON,HBV_TEST_AND_TREAT_CASCADE_VOLTRON,Hepatitis testing and treatment cascade (number),,,pending_verification
+hcf_no_electricity,gho,indicator,legacy,HCF_NO_ELECTRICITY,HCF_NO_ELECTRICITY,Percentage of health-care facilities with no access to any electricity supply (%),,,pending_verification
+hcf_rel_electricity,gho,indicator,legacy,HCF_REL_ELECTRICITY,HCF_REL_ELECTRICITY,Percentage of health-care facilities with reliable electricity supply (%),,,pending_verification
+hcf_unrel_electricity,gho,indicator,legacy,HCF_UNREL_ELECTRICITY,HCF_UNREL_ELECTRICITY,Percentage of health-care facilities with unreliable electricity supply (%),,,pending_verification
+hcv,gho,indicator,legacy,HEPATITIS_HCV_DEATHS_NUM,HEPATITIS_HCV_DEATHS_NUM,Deaths caused by chronic hepatitis C (HCV) infection (number),,,pending_verification
+hcv,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,"Chronic hepatitis C (HCV) infected persons diagnosed, including cured (number)",,,pending_verification
+hcv,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSED_NUM,HEPATITIS_HCV_DIAGNOSED_NUM,Chronic hepatitis C (HCV) infected persons diagnosed (number),,,pending_verification
+hcv,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) diagnosis coverage as percentage of total HCV infected, including cured (%)",,,pending_verification
+hcv,gho,indicator,legacy,HEPATITIS_HCV_INFECTIONS_NEW_NUM,HEPATITIS_HCV_INFECTIONS_NEW_NUM,New chronic hepatitis C (HCV) infections (number),,,pending_verification
+hcv,gho,indicator,legacy,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,People living with chronic hepatitis C (HCV) including cured (all ages) (adjusted number),,,pending_verification
+hcv,gho,indicator,legacy,HEPATITIS_HCV_LIVINGWITH_NUM,HEPATITIS_HCV_LIVINGWITH_NUM,People living with chronic hepatitis C (HCV) (number),,,pending_verification
+hcv,gho,indicator,legacy,HEPATITIS_HCV_PREVALENCE_PER100,HEPATITIS_HCV_PREVALENCE_PER100,Prevalence of chronic hepatitis C (HCV) ) in the general population (%),,,pending_verification
+hcv,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_NUM,HEPATITIS_HCV_TREATMENT_CUM_NUM,"Persons on chronic hepatitis C (HCV) treatment, cumulative (number)",,,pending_verification
+hcv,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) cumulative treatment rate as percentage of total infected, including cured  (%)",,,pending_verification
+hcv,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_INITIATED_NUM,HEPATITIS_HCV_TREATMENT_INITIATED_NUM,Persons initiated chronic hepatitis C(HCV) treatment (number),,,pending_verification
+hcv,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100,HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100,Chronic hepatitis C (HCV) treatment rate as percentage of diagnosed (%),,,pending_verification
+hdl,gho,indicator,legacy,NCD_CHOL_MEANHDL_A,NCD_CHOL_MEANHDL_A,"Mean HDL cholesterol, age-standardized",,,pending_verification
+hdl,gho,indicator,legacy,NCD_CHOL_MEANHDL_C,NCD_CHOL_MEANHDL_C,"Mean HDL cholesterol, crude",,,pending_verification
+hdl,gho,indicator,legacy,NCD_CHOL_MEANNONHDL_A,NCD_CHOL_MEANNONHDL_A,"Mean Non-HDL cholesterol, age-standardized",,,pending_verification
+hdl,gho,indicator,legacy,NCD_CHOL_MEANNONHDL_C,NCD_CHOL_MEANNONHDL_C,"Mean Non-HDL cholesterol, crude",,,pending_verification
+he_fp_che,gho,indicator,xmart,HE_FP_CHE,HE_FP_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+he_fp_ppp,gho,indicator,xmart,HE_FP_PPP,HE_FP_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+he_maternal_che,gho,indicator,xmart,HE_MATERNAL_CHE,HE_MATERNAL_CHE,"Health expenditures on Maternal Conditions, as % of current health expenditure (CHE)",,,pending_verification
+he_maternal_ppp,gho,indicator,xmart,HE_MATERNAL_PPP,HE_MATERNAL_PPP,"Health expenditures on Maternal Conditions,in constant (2020) international $ (PPP) per capita",,,pending_verification
+he_rh_che,gho,indicator,xmart,HE_RH_CHE,HE_RH_CHE,"Health expenditures on Reproductive Health, as % of current health expenditure (CHE)",,,pending_verification
+he_rh_ppp,gho,indicator,xmart,HE_RH_PPP,HE_RH_PPP,"Health expenditures on Reproductive Health,in constant (2020) international $ (PPP) per capita",,,pending_verification
+he_under5_che,gho,indicator,xmart,HE_UNDER5_CHE,HE_UNDER5_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+he_under5_ppp,gho,indicator,xmart,HE_UNDER5_PPP,HE_UNDER5_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+head,sdg,series,unsdg,SH_OOP_XPD_EARNNET40,3.8.2,"Proportion of the population with positive out-of-pocket household expenditure on health exceeding 40% of household discretionary budget, by location, quintile, type of household and characteristics of the head of household (%)",,,pending_verification
+headache,ghe,cause,xmart,1000,1000,Non-migraine headache,,,pending_verification
+headcount,gho,indicator,xmart,CCO_1,CCO_1,Poverty headcount ratio at $2.15 a day (2017 PPP) (% of population),,,pending_verification
+headcount,gho,indicator,legacy,CCO_1,CCO_1,Poverty headcount ratio at $1.25 a day (PPP) (% of population),,,pending_verification
+headcount,gho,indicator,xmart,TB_wb_pov_heacount_nat_prct,TB_wb_pov_heacount_nat_prct,Poverty headcount ratio national: Percentage of population living below the national poverty line.,,,pending_verification
+heads,gho,indicator,legacy,WCO_HEADSWHO_WRS_NUM,WCO_HEADSWHO_WRS_NUM,Number of Heads of WHO Country Offices/WRs,,,pending_verification
+heads,gho,indicator,legacy,WCO_HEADSWHO_WRS_OUTSIDEREGIONS_PER100,WCO_HEADSWHO_WRS_OUTSIDEREGIONS_PER100,Percentage of Heads of WHO Country Offices/WRs from outside the region,,,pending_verification
+health,gho,indicator,xmart,2017_HH_6.2,2017_HH_6.2,Training and professional education on AMR in the human health sector,,,pending_verification
+health,gho,indicator,xmart,2017_HH_7.1,2017_HH_7.1,National monitoring system for consumption and rational use of antimicrobials in human health,,,pending_verification
+health,gho,indicator,xmart,2017_OH_Q4.1,2017_OH_Q4.1,Multi-sector and One Health collaboration/coordination,,,pending_verification
+health,gho,indicator,xmart,2018_HH_8.1,2018_HH_8.1,Infection Prevention and Control (IPC) in human health care,,,pending_verification
+health,gho,indicator,xmart,2018_HH_9.1,2018_HH_9.1,Optimizing antimicrobial use in human health,,,pending_verification
+health,gho,indicator,xmart,2019_FA_7.7a,2019_FA_7.7a,National AMR Laboratory network in animal health and food safety sectors - Effective integration of laboratories in the AMR surveillance,,,pending_verification
+health,gho,indicator,xmart,2019_FA_7.7b,2019_FA_7.7b,National AMR Laboratory network in animal health and food safety sectors - Level of the standardization and harmonization of procedures among laboratories included in the AMR surveillance system,,,pending_verification
+health,gho,indicator,xmart,2019_FA_7.7c,2019_FA_7.7c,National AMR Laboratory network in animal health and food safety sectors - Relevance of diagnostic techniques used by laboratories included in the AMR surveillance system,,,pending_verification
+health,gho,indicator,xmart,2019_FA_7.7d,2019_FA_7.7d,National AMR Laboratory network in animal health and food safety sectors - Technical level of data management of the laboratory network in the AMR surveillance system,,,pending_verification

@@ -1,0 +1,55 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+epidemiological,gho,indicator,legacy,RSUD_820,RSUD_820,Epidemiological data collection for substance use,,,pending_verification
+epidemiological,gho,indicator,legacy,RSUD_840,RSUD_840,Regular reports on epidemiological and service delivery data for substance use,,,pending_verification
+epidemiological,gho,indicator,legacy,RSUD_870,RSUD_870,Epidemiological data collection system for substance use among children and adolescents,,,pending_verification
+epidemiological,gho,indicator,legacy,RSUD_880,RSUD_880,Epidemiological data collection system for substance use among children and adolescents,,,pending_verification
+epidemiological,gho,indicator,legacy,SA_0000001809,SA_0000001809,National system of epidemiological data collection for alcohol use,,,pending_verification
+epidemiological,gho,indicator,legacy,SA_0000001811,SA_0000001811,Report with epidemiological data on lcohol use and AUDs,,,pending_verification
+epilepsy,ghe,cause,xmart,970,970,Epilepsy,,,pending_verification
+episod,gho,indicator,xmart,TB_adm1_newrel_to_prct,TB_adm1_newrel_to_prct,TB treatment outcome among people with episod of TB who started rifampicin-susceptible TB treatment,,,pending_verification
+episode,gho,indicator,xmart,TB_bacconf_num,TB_bacconf_num,People diagnosed with a new episode of pulmonary TB who were bacteriologically confirmed,,,pending_verification
+episode,gho,indicator,xmart,TB_bacconf_prct,TB_bacconf_prct,Percentage of people diagnosed with a new episode of pulmonary TB who were bacteriologically confirmed,,,pending_verification
+episode,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+episode,gho,indicator,xmart,TB_hivtest_hivpos_prct,TB_hivtest_hivpos_prct,"Percentage of people diagnosed with a new episode of TB whose HIV status was documented, among them percentage of people who were HIV-positive.",,,pending_verification
+episode,gho,indicator,xmart,TB_newrel_100k,TB_newrel_100k,People diagnosed with a new episode of TB per 100 000 population,,,pending_verification
+episode,gho,indicator,xmart,TB_newrel_agesex_100k,TB_newrel_agesex_100k,People diagnosed with a new episode of TB by age and sex per 100 000 population,,,pending_verification
+episode,gho,indicator,xmart,TB_newrel_num,TB_newrel_num,number of people diagnosed with new episode of TB,,,pending_verification
+episode,gho,indicator,legacy,TB_notif_num,TB_notif_num,Number of people notified with new episode of TB in a given year,,,pending_verification
+episode,gho,indicator,legacy,TB_notif_num_agesex,TB_notif_num_agesex,Number of people diagnosed with new episode TB who by age group and sex.,,,pending_verification
+episode,gho,indicator,legacy,TB_notif_num_labconf,TB_notif_num_labconf,Number of people diagnosed with new episode of pulmonary TB who are bacteriologically confirmed.,,,pending_verification
+episode,gho,indicator,legacy,TB_notif_num_newrel_clindx,TB_notif_num_newrel_clindx,Number of people diagnosed with new episode of pulmonary TB who are clinically diagnosed.,,,pending_verification
+episode,gho,indicator,legacy,TB_notif_num_newrel_ep,TB_notif_num_newrel_ep,Number of people diagnosed with new episode of pulmonary TB who have extrapulmonary TB.,,,pending_verification
+episode,gho,indicator,xmart,TB_outcome_newrel_prct,TB_outcome_newrel_prct,Treatment success rate among people diagnosed with a new episode of TB and treated for drug-susceptible TB,,,pending_verification
+episode,gho,indicator,xmart,TB_pcs_below_poverty_prct,TB_pcs_below_poverty_prct,Percentage of TB-affected households living below international poverty line - before TB episode and during TB episode,,,pending_verification
+episode,gho,indicator,xmart,TB_pcs_income_hh_mean,TB_pcs_income_hh_mean,Mean self-reported monthly household income before and during TB episode,,,pending_verification
+episode,gho,indicator,xmart,TB_pcs_unemployed_prct,TB_pcs_unemployed_prct,Proportion of TB patients who were unemployed before TB and during TB episode,,,pending_verification
+episode,gho,indicator,xmart,TB_ppm_pulm_num,TB_ppm_pulm_num,Number of notifications of people diagnosed with a new episode of pulmonary TB,,,pending_verification
+episode,gho,indicator,xmart,TB_sb_cngtbrate_prct,TB_sb_cngtbrate_prct,Year-to-year change in the case notification rate for all forms of TB (new episode: new and recurrent),,,pending_verification
+episodic,gho,indicator,legacy,SA_0000001415_ARCHIVED,SA_0000001415_ARCHIVED,"Alcohol, heavy episodic drinking (population) past 30 days (%)",,,pending_verification
+episodic,gho,indicator,legacy,SA_0000001416,SA_0000001416,"Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%), age-standardized",,,pending_verification
+episodic,gho,indicator,legacy,SA_0000001416_ARCHIVED,SA_0000001416_ARCHIVED,"Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%)",,,pending_verification
+episodic,gho,indicator,legacy,SA_0000001739,SA_0000001739,"Alcohol, heavy episodic drinking (15+) past 30 days (%), age-standardized",,,pending_verification
+episodic,gho,indicator,legacy,SA_0000001739_ARCHIVED,SA_0000001739_ARCHIVED,"Alcohol, heavy episodic drinking (15+) past 30 days (%), age-standardized with 95%CI",,,pending_verification
+episodic,gho,indicator,legacy,SA_0000001755,SA_0000001755,"15-19 years old heavy episodic drinkers (population), % with 95%CI",,,pending_verification
+episodic,gho,indicator,legacy,SA_0000001755_ARCHIVED,SA_0000001755_ARCHIVED,"15-19 years old heavy episodic drinkers (population), % with 95%CI",,,pending_verification
+episodic,gho,indicator,legacy,SA_0000001756,SA_0000001756,"15-19 years old heavy episodic drinkers (drinkers only), %",,,pending_verification
+episodic,gho,indicator,legacy,SA_0000001756_ARCHIVED,SA_0000001756_ARCHIVED,"15-19 years old heavy episodic drinkers (drinkers only), %",,,pending_verification
+episodic,gho,indicator,xmart,SA_0000001819,SA_0000001819,Prevalence of heavy episodic drinking among 15-19 year old adolescents (%),,,pending_verification
+episodic,gho,indicator,legacy,SA_0000001819,SA_0000001819,Heavy episodic drinking (youth 15 -19 years) past 30 days (%),,,pending_verification
+episodic,gho,indicator,legacy,SA_0000001820,SA_0000001820,"Heavy episodic drinking (youth 15 -19 years), drinkers only, past 30 days (%)",,,pending_verification
+eq_condomuse,gho,indicator,legacy,EQ_CONDOMUSE,EQ_CONDOMUSE,People who identify the use of condoms as a way to avoid AIDS (%),,,pending_verification
+eq_overweightadult,gho,indicator,legacy,EQ_OVERWEIGHTADULT,EQ_OVERWEIGHTADULT,Prevalence of overweight and obesity,,,pending_verification
+equal,gho,indicator,legacy,FULL_EQUAL_ACCESS_SRHC,FULL_EQUAL_ACCESS_SRHC,"Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education (%)",,,pending_verification
+equal,gho,indicator,legacy,NONNATIONAL_HEALTHCARE_ACCESS,NONNATIONAL_HEALTHCARE_ACCESS,Does the government provide non-national (including refugees and migrants) equal access to (i) essential and/or (ii) emergency health care,,,pending_verification
+equal,sdg,indicator,unsdg,5.6.2,5.6.2,"Number of countries with laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education",,,pending_verification
+equal,sdg,indicator,unsdg,5.a.2,5.a.2,Proportion of countries where the legal framework (including customary law) guarantees women’s equal rights to land ownership and/or control,,,pending_verification
+equal,sdg,series,unsdg,SG_LGL_LNDFEMOD,5.a.2,Degree to which the legal framework (including customary law) guarantees women’s equal rights to land ownership and/or control (1=No evidence to 6=Highest levels of guarantees),,,pending_verification
+equal,sdg,series,unsdg,SH_LGR_ACSRHE,5.6.2,"Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education (%)",,,pending_verification
+equal,sdg,series,unsdg,SH_LGR_ACSRHEC1,5.6.2,"(S.1.C.1) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 1: Maternity Care (%)",,,pending_verification
+equal,sdg,series,unsdg,SH_LGR_ACSRHEC10,5.6.2,"(S.4.C.10) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 10: HIV Counselling and Test Services",,,pending_verification
+equal,sdg,series,unsdg,SH_LGR_ACSRHEC11,5.6.2,"(S.4.C.11) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 11: HIV Treatment and Care Services (%)",,,pending_verification
+equal,sdg,series,unsdg,SH_LGR_ACSRHEC12,5.6.2,"(S.4.C.12) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 12: HIV Confidentiality (%)",,,pending_verification
+equal,sdg,series,unsdg,SH_LGR_ACSRHEC13,5.6.2,"(S.4.C.13) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 13: HPV Vaccine (%)",,,pending_verification
+equal,sdg,series,unsdg,SH_LGR_ACSRHEC2,5.6.2,"(S.1.C.2) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 2: Life Saving Commodities (%)",,,pending_verification
+equal,sdg,series,unsdg,SH_LGR_ACSRHEC3,5.6.2,"(S.1.C.3) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 3: Abortion",,,pending_verification
+equal,sdg,series,unsdg,SH_LGR_ACSRHEC4,5.6.2,"(S.1.C.4) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 4: Post-Abortion Care (%)",,,pending_verification

@@ -1,0 +1,78 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+dementia,gho,indicator,legacy,GDO_q9_1,GDO_q9_1,Dementia care facilities [hospitals],,,pending_verification
+dementia,gho,indicator,legacy,GDO_q9x1_3,GDO_q9x1_3,"Dementia-specific hospital beds (per 10,000 population)",,,pending_verification
+dementia,gho,indicator,legacy,GDO_q9x1_5,GDO_q9x1_5,"Total dementia hospital admissions (per 100,000)",,,pending_verification
+dementia,gho,indicator,legacy,GDO_q9x1_7,GDO_q9x1_7,Estimated percentage of hospitals following national dementia standards,,,pending_verification
+dementia,gho,indicator,legacy,GDO_q9x2_3,GDO_q9x2_3,"Dementia-specific residential long-term care beds (per 10,000 population)",,,pending_verification
+dementia,gho,indicator,legacy,GDO_q9x2_4,GDO_q9x2_4,Estimated number of people with dementia living in residential long-term care,,,pending_verification
+dementia,gho,indicator,legacy,GDO_q9x2_5,GDO_q9x2_5,Estimated percentage of residential long-term care facilities following national dementia standards,,,pending_verification
+dementia,gho,indicator,legacy,GDO_q9x3_3,GDO_q9x3_3,"Dementia-specific hospice care beds (per 10,000 population)",,,pending_verification
+dementia,gho,indicator,legacy,GDO_q9x4_3,GDO_q9x4_3,"Dementia-specific adult day centre places (per 10,000 population)",,,pending_verification
+dementia,gho,indicator,legacy,GDO_q9x5_2,GDO_q9x5_2,Estimated number of people with dementia receiving services at outpatient health centre,,,pending_verification
+dementia,gho,indicator,legacy,GDO_q9x6_2,GDO_q9x6_2,Estimated number of people with dementia receiving services at outpatient social centre,,,pending_verification
+dementias,ghe,cause,xmart,950,950,Alzheimer disease and other dementias,,,pending_verification
+democratically,sdg,indicator,unsdg,11.3.2,11.3.2,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,,,pending_verification
+democratically,sdg,series,unsdg,SG_URB_CSPART,11.3.2,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,,,pending_verification
+dengue,ghe,cause,xmart,300,300,Dengue,,,pending_verification
+density,gho,indicator,legacy,DEVICES00,DEVICES00,Total density per 100 000 population: Hospitals,,,pending_verification
+density,gho,indicator,legacy,DEVICES01,DEVICES01,Total density per 100 000 population: Health posts,,,pending_verification
+density,gho,indicator,legacy,DEVICES02,DEVICES02,Total density per 100 000 population: Health centres,,,pending_verification
+density,gho,indicator,legacy,DEVICES03,DEVICES03,Total density per 100 000 population: District/rural hospitals,,,pending_verification
+density,gho,indicator,legacy,DEVICES04,DEVICES04,Total density per 100 000 population: Provincial hospitals,,,pending_verification
+density,gho,indicator,legacy,DEVICES05,DEVICES05,Total density per 100 000 population: Specialized hospitals,,,pending_verification
+density,gho,indicator,legacy,DEVICES08,DEVICES08,Total density per million population: Magnetic Resonance Imaging,,,pending_verification
+density,gho,indicator,legacy,DEVICES09,DEVICES09,Total density per million population: Computed tomography units,,,pending_verification
+density,gho,indicator,legacy,DEVICES10,DEVICES10,Total density per million population: Positron Emission tomography,,,pending_verification
+density,gho,indicator,legacy,DEVICES11,DEVICES11,Total density per million population: Gamma camera or Nuclear medicine,,,pending_verification
+density,gho,indicator,legacy,DEVICES12,DEVICES12,Total density per million population: Linear Accelerator,,,pending_verification
+density,gho,indicator,legacy,DEVICES21,DEVICES21,Total density per million population: Telecobalt Unit,,,pending_verification
+density,gho,indicator,legacy,DEVICES22,DEVICES22,Total density per million population: Radiotherapy units,,,pending_verification
+density,gho,indicator,legacy,DEVICES23,DEVICES23,Total density per million females aged from 50 to 69 years old: Mammography units,,,pending_verification
+density,gho,indicator,legacy,EMFLIMITMAGNETIC,EMFLIMITMAGNETIC,Magnetic flux density (microT),,,pending_verification
+density,gho,indicator,legacy,EMFLIMITPOWERDENSITY,EMFLIMITPOWERDENSITY,Power density (W/m^2),,,pending_verification
+density,gho,indicator,legacy,EMFLIMITPOWERDENSITY1800,EMFLIMITPOWERDENSITY1800,Power density limit at 1800 MHz (W/m^2),,,pending_verification
+density,gho,indicator,legacy,EMFLIMITPOWERDENSITY900,EMFLIMITPOWERDENSITY900,Power density limit at 900 MHz (W/m^2),,,pending_verification
+density,gho,indicator,legacy,GDO_q9x2_1,GDO_q9x2_1,"Density of residential long-term care facilities (per 100,000 population)",,,pending_verification
+density,gho,indicator,legacy,GDO_q9x3_1,GDO_q9x3_1,"Density of hospice centres (per 100,000 population)",,,pending_verification
+density,gho,indicator,legacy,GDO_q9x4_1,GDO_q9x4_1,"Density of adult day centres (per 100,000 population)",,,pending_verification
+density,gho,indicator,legacy,GDO_q9x5_1,GDO_q9x5_1,"Density of outpatient health centres (per 100,000 population)",,,pending_verification
+density,gho,indicator,legacy,GDO_q9x6_1,GDO_q9x6_1,"Density of outpatient social centres (per 100,000 population)",,,pending_verification
+density,gho,indicator,legacy,HRH_25,HRH_25,Pharmaceutical personnel density (per 1000 population),,,pending_verification
+density,gho,indicator,legacy,HRH_26,HRH_26,Physicians density (per 1000 population),,,pending_verification
+density,gho,indicator,legacy,HRH_27,HRH_27,Laboratory health workers density (per 1000 population),,,pending_verification
+density,gho,indicator,legacy,HRH_28,HRH_28,Dentistry personnel density (per 1000 population),,,pending_verification
+density,gho,indicator,legacy,HRH_29,HRH_29,Community and traditional health workers density (per 1000 population),,,pending_verification
+density,gho,indicator,legacy,HRH_30,HRH_30,Other health workers density (per 1000 population),,,pending_verification
+density,gho,indicator,legacy,HRH_31,HRH_31,Environmental and public health workers density (per 1000 population),,,pending_verification
+density,gho,indicator,legacy,HRH_32,HRH_32,Health management & support workers density (per 1000 population),,,pending_verification
+density,gho,indicator,legacy,HRH_33,HRH_33,Nursing and midwifery personnel density (per 1000 population),,,pending_verification
+density,gho,indicator,legacy,HRH_40,HRH_40,Biomedical engineers density (per 10 000 population),,,pending_verification
+density,gho,indicator,legacy,HRH_45,HRH_45,Biomedical technicians density (per 10 000 population),,,pending_verification
+density,gho,indicator,xmart,HWF_0001,HWF_0001,Density of physicians (per 10 000 population),,,pending_verification
+density,gho,indicator,xmart,HWF_0006,HWF_0006,Density of nursing and midwifery personnel (per 10 000 population),,,pending_verification
+density,gho,indicator,xmart,HWF_0010,HWF_0010,Density of dentistry personnel (per 10 000 population),,,pending_verification
+density,gho,indicator,xmart,HWF_0014,HWF_0014,Density of pharmaceutical personnel (per 10 000 population),,,pending_verification
+density,gho,indicator,legacy,SA_0000001528,SA_0000001528,Off-premise sales restrictions on outlet density,,,pending_verification
+density,gho,indicator,legacy,SA_0000001528_ARCHIVED,SA_0000001528_ARCHIVED,Off-premise sales restrictions on outlet density,,,pending_verification
+density,gho,indicator,legacy,SA_0000001534,SA_0000001534,On-premise sales restrictions on outlet density,,,pending_verification
+density,gho,indicator,legacy,SA_0000001534_ARCHIVED,SA_0000001534_ARCHIVED,On-premise sales restrictions on outlet density,,,pending_verification
+density,gho,indicator,legacy,SDGSHP,SDGSHP,Skilled health professionals density (per 10 000 population),,,pending_verification
+density,gho,indicator,legacy,TRAD_MED_HWF_DENSITY,TRAD_MED_HWF_DENSITY,"Traditional, Complementary, and Integrative Medicine Healthworkforce Density (per 10,000 population)",,,pending_verification
+density,gho,indicator,legacy,WHS6_144,WHS6_144,Dentistry personnel density (per 10 000 population),,,pending_verification
+density,gho,indicator,legacy,WHS6_148,WHS6_148,Nursing and midwifery personnel density (per 10 000 population),,,pending_verification
+density,gho,indicator,legacy,WHS6_150,WHS6_150,Community health workers density (per 10 000 population),,,pending_verification
+density,gho,indicator,legacy,WHS6_519,WHS6_519,Density of pharmaceutical personnel (per 10 000 population),,,pending_verification
+density,gho,indicator,legacy,WHS6_520,WHS6_520,Density of environment and public health workers (per 10 000 population),,,pending_verification
+density,sdg,indicator,unsdg,14.1.1,14.1.1,(a) Index of coastal eutrophication; and (b) plastic debris density,,,pending_verification
+density,sdg,indicator,unsdg,3.c.1,3.c.1,Health worker density and distribution,,,pending_verification
+density,sdg,series,unsdg,EN_MAR_PLASDD,14.1.1,Floating plastic debris density (count per km2),,,pending_verification
+density,sdg,series,unsdg,SH_MED_DEN,3.c.1,"Health worker density, by type of occupation (per 10,000 population)",,,pending_verification
+dental,ghe,cause,xmart,1480,1480,Dental caries,,,pending_verification
+dental,gho,indicator,legacy,HRH_10,HRH_10,Number of dental technicians/assistants,,,pending_verification
+dental,gho,indicator,legacy,HWF_0012,HWF_0012,Dental Assistants and Therapists (number),,,pending_verification
+dental,gho,indicator,legacy,HWF_0013,HWF_0013,Dental Prosthetic Technicians (number),,,pending_verification
+dental,gho,indicator,legacy,ORALHEALTH_AVAILABILITY_RESTORATIVE,ORALHEALTH_AVAILABILITY_RESTORATIVE,Oral health: Basic restorative dental procedures to treat existing dental decay,,,pending_verification
+dental,gho,indicator,legacy,ORALHEALTH_DENTALAMALGAMPHASEDOWN,ORALHEALTH_DENTALAMALGAMPHASEDOWN,Measures to phase down the use of dental amalgam,,,pending_verification
+dental,gho,indicator,legacy,ORALHEALTH_DENTALHEALTHCARE_EXP_PERCAP,ORALHEALTH_DENTALHEALTHCARE_EXP_PERCAP,Per capita expenditure on dental healthcare (US$),,,pending_verification
+dental,gho,indicator,legacy,ORALHEALTH_DENTALHEALTHCARE_EXP_TOTAL,ORALHEALTH_DENTALHEALTHCARE_EXP_TOTAL,Total expenditure on dental healthcare in million (US$),,,pending_verification
+dental,gho,indicator,legacy,ORALHEALTH_EMLDENTALPREP,ORALHEALTH_EMLDENTALPREP,Presence of an EML with dental preparations,,,pending_verification

@@ -1,0 +1,58 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+cirrhosis,gho,indicator,legacy,SA_0000001457_ARCHIVED,SA_0000001457_ARCHIVED,"Liver cirrhosis, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+cirrhosis,gho,indicator,legacy,SA_0000001741,SA_0000001741,"Alcohol-attributable fractions (15+), liver cirrhosis deaths (%)",,,pending_verification
+cirrhosis,gho,indicator,legacy,SA_0000001741_ARCHIVED,SA_0000001741_ARCHIVED,"Alcohol-attributable fractions (15+), liver cirrhosis deaths (%)",,,pending_verification
+cirrhosis,gho,indicator,legacy,SA_0000001825,SA_0000001825,"Regional prevalence, AAFs (15+), liver cirrhosis deaths (%)",,,pending_verification
+cities,gho,indicator,xmart,AGE_CITYFRIEND,AGE_CITYFRIEND,Proportion of older people living in age-friendly cities and communities,,,pending_verification
+cities,gho,indicator,xmart,AGE_GS_FRIENDCITY,AGE_GS_FRIENDCITY,Percentage of countries that have a national programme to support activities in line with the WHO Global Network for Age-friendly Cities and Communities,,,pending_verification
+cities,gho,indicator,legacy,AIR_3,AIR_3,Percentage of the total population living in cities > 100'000 inhabitants,,,pending_verification
+cities,gho,indicator,legacy,AIR_3_1,AIR_3_1,Percent of urban inhabitants living in cities covered by PM measurements,,,pending_verification
+cities,gho,indicator,legacy,GDO_q12x2x1x1_1,GDO_q12x2x1x1_1,"Accessibility of dementia carer training and education [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+cities,gho,indicator,legacy,GDO_q12x2x1x1_2,GDO_q12x2x1x1_2,"Accessibility of psycho-social supports for dementia carers [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+cities,gho,indicator,legacy,GDO_q12x2x1x1_3,GDO_q12x2x1x1_3,"Accessibility of respite care for dementia carers [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+cities,gho,indicator,legacy,GDO_q12x2x1x1_4,GDO_q12x2x1x1_4,"Accessibility of information on legal rights for dementia carers [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+cities,gho,indicator,legacy,GDO_q12x2x1x1_5,GDO_q12x2x1x1_5,"Accessibility of financial benefits/social protection for dementia carers [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+cities,gho,indicator,legacy,GDO_q8x3_1,GDO_q8x3_1,"Accessibility of diagnostic services in community for dementia [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+cities,gho,indicator,legacy,GDO_q8x3_2,GDO_q8x3_2,"Accessibility of behaviour and psychological management in community for dementia [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+cities,gho,indicator,legacy,GDO_q8x3_3,GDO_q8x3_3,"Accessibility of psychosocial and rehabilitation services in community for dementia [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+cities,gho,indicator,legacy,GDO_q8x3_4,GDO_q8x3_4,"Accessibility of activities of daily living support services in community for dementia [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+cities,gho,indicator,legacy,GDO_q8x3_5,GDO_q8x3_5,"Accessibility of palliative and end-of-life care services in community for dementia [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+cities,gho,indicator,legacy,GDO_q8x3_6,GDO_q8x3_6,"Accessibility of social and financial protection for dementia [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+cities,gho,indicator,legacy,HEALTH_PROMOTING_CITIES,HEALTH_PROMOTING_CITIES,"Proportion of cities, municipalities and localities in regional Healthy City networks that are health-promoting",,,pending_verification
+cities,sdg,indicator,unsdg,11.3.2,11.3.2,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,,,pending_verification
+cities,sdg,indicator,unsdg,11.6.1,11.6.1,"Proportion of municipal solid waste collected and managed in controlled facilities out of total municipal waste generated, by cities",,,pending_verification
+cities,sdg,indicator,unsdg,11.6.2,11.6.2,Annual mean levels of fine particulate matter (e.g. PM2.5 and PM10) in cities (population weighted),,,pending_verification
+cities,sdg,indicator,unsdg,11.7.1,11.7.1,"Average share of the built-up area of cities that is open space for public use for all, by sex, age and persons with disabilities",,,pending_verification
+cities,sdg,series,unsdg,EN_REF_WASCOL,11.6.1,"Municipal Solid Waste collection coverage, by cities (%)",,,pending_verification
+cities,sdg,series,unsdg,EN_URB_OPENSP,11.7.1,Average share of the built-up area of cities that is open space for public use for all (%),,,pending_verification
+cities,sdg,series,unsdg,SG_URB_CSPART,11.3.2,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,,,pending_verification
+citizen,gho,indicator,legacy,P15_complaints,P15_complaints,National smoking ban: CITIZEN COMPLAINTS AND INVESTIGATIONS,,,pending_verification
+citizen,gho,indicator,legacy,TOBACCO_0000000213,TOBACCO_0000000213,Citizen complaints and investigations,,,pending_verification
+citizenship,sdg,indicator,unsdg,12.8.1,12.8.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification
+citizenship,sdg,indicator,unsdg,13.3.1,13.3.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification
+citizenship,sdg,indicator,unsdg,4.7.1,4.7.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification
+citizenship,sdg,series,unsdg,SE_GCEDESD_CUR,4.7.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in curricula,,,pending_verification
+citizenship,sdg,series,unsdg,SE_GCEDESD_CUR,12.8.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in curricula,,,pending_verification
+citizenship,sdg,series,unsdg,SE_GCEDESD_CUR,13.3.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in curricula,,,pending_verification
+citizenship,sdg,series,unsdg,SE_GCEDESD_NEP,4.7.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in national education policies,,,pending_verification
+citizenship,sdg,series,unsdg,SE_GCEDESD_NEP,12.8.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in national education policies,,,pending_verification
+citizenship,sdg,series,unsdg,SE_GCEDESD_NEP,13.3.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in national education policies,,,pending_verification
+citizenship,sdg,series,unsdg,SE_GCEDESD_SAS,4.7.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in student assessment,,,pending_verification
+citizenship,sdg,series,unsdg,SE_GCEDESD_SAS,12.8.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in student assessment,,,pending_verification
+citizenship,sdg,series,unsdg,SE_GCEDESD_SAS,13.3.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in student assessment,,,pending_verification
+citizenship,sdg,series,unsdg,SE_GCEDESD_TED,4.7.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in teacher education,,,pending_verification
+citizenship,sdg,series,unsdg,SE_GCEDESD_TED,12.8.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in teacher education,,,pending_verification
+citizenship,sdg,series,unsdg,SE_GCEDESD_TED,13.3.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in teacher education,,,pending_verification
+city,gho,indicator,legacy,HEALTH_PROMOTING_CITIES,HEALTH_PROMOTING_CITIES,"Proportion of cities, municipalities and localities in regional Healthy City networks that are health-promoting",,,pending_verification
+civil,gho,indicator,legacy,GDO_q5x1x1_7,GDO_q5x1x1_7,Identification of different sectors in dementia care coordination (Civil society),,,pending_verification
+civil,gho,indicator,legacy,SA_0000001713,SA_0000001713,Interventions/projects actively involving young people and civil society,,,pending_verification
+civil,gho,indicator,legacy,SG_REG_BRTH,SG_REG_BRTH,Proportion of children under 5 years of age whose births have been registered with a civil authority,,,pending_verification
+civil,gho,indicator,legacy,WHS10_8,WHS10_8,Civil registration coverage of cause-of-death (%),,,pending_verification
+civil,gho,indicator,legacy,WHS9_91,WHS9_91,Civil registration coverage of births (%),,,pending_verification
+civil,gho,indicator,legacy,WHS9_94,WHS9_94,Civil registration coverage of causes of deaths (%),,,pending_verification
+civil,sdg,indicator,unsdg,11.3.2,11.3.2,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,,,pending_verification
+civil,sdg,indicator,unsdg,16.9.1,16.9.1,"Proportion of children under 5 years of age whose births have been registered with a civil authority, by age",,,pending_verification
+civil,sdg,series,unsdg,SG_REG_BRTH,16.9.1,Proportion of children under 5 years of age whose births have been registered with a civil authority (% of children under 5 years of age),,,pending_verification
+civil,sdg,series,unsdg,SG_URB_CSPART,11.3.2,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,,,pending_verification
+civilians,sdg,series,unsdg,VC_DTH_TOCVN,16.1.2,"Number of conflict-related deaths (civilians), by sex, age and cause of death (Number)",,,pending_verification
+civilians,sdg,series,unsdg,VC_DTH_TONCVN,16.1.2,"Number of conflict-related deaths (non-civilians), by sex, age and cause of death (Number)",,,pending_verification

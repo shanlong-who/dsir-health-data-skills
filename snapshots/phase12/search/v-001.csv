@@ -1,0 +1,61 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+vaccinated,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,Persons vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+vaccinated,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,Percentage of total population vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+vaccinated,gho,indicator,xmart,COVID_VACCINE_PERSONS_FULLY_VACCINATED,COVID_VACCINE_PERSONS_FULLY_VACCINATED,Persons vaccinated with a complete primary series of a COVID-19 vaccine,,,pending_verification
+vaccinated,gho,indicator,xmart,COVID_VACCINE_PERSONS_FULLY_VACCINATED_PERCENT,COVID_VACCINE_PERSONS_FULLY_VACCINATED_PERCENT,Percentage of total population vaccinated with a complete primary series of a COVID-19 vaccine,,,pending_verification
+vaccinated,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,Persons vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+vaccinated,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,Percentage of total population vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+vaccination,gho,indicator,xmart,CC_25_h,CC_25_h,User fee exemptions for HPV vaccination for adolescents,,,pending_verification
+vaccination,gho,indicator,xmart,HEP_HBV_BIRTH_DOSE_COVERAGE,HEP_HBV_BIRTH_DOSE_COVERAGE,Hepatitis B birth dose vaccination coverage,,,pending_verification
+vaccination,gho,indicator,legacy,IMMUNIZATION_VACCINATIONCARDSSEEN,IMMUNIZATION_VACCINATIONCARDSSEEN,Proportion of vaccination cards seen (%),,,pending_verification
+vaccination,gho,indicator,legacy,NCD_CCS_hpv,NCD_CCS_hpv,Existence of national HPV vaccination programme,,,pending_verification
+vaccination,gho,indicator,legacy,PRISON_B11_VACPREV_DTP,PRISON_B11_VACPREV_DTP,In-prison vaccination for DTP,,,pending_verification
+vaccination,gho,indicator,legacy,PRISON_B11_VACPREV_FLU,PRISON_B11_VACPREV_FLU,In-prison vaccination for seasonal flu,,,pending_verification
+vaccination,gho,indicator,legacy,PRISON_B11_VACPREV_HEPA,PRISON_B11_VACPREV_HEPA,In-prison vaccination for Hepatitis A,,,pending_verification
+vaccination,gho,indicator,legacy,PRISON_B11_VACPREV_HEPB,PRISON_B11_VACPREV_HEPB,In-prison vaccination for Hepatitis B,,,pending_verification
+vaccination,gho,indicator,legacy,PRISON_B11_VACPREV_HPV,PRISON_B11_VACPREV_HPV,In-prison vaccination for HPV,,,pending_verification
+vaccination,gho,indicator,legacy,PRISON_B11_VACPREV_MMR,PRISON_B11_VACPREV_MMR,In-prison vaccination for MMR,,,pending_verification
+vaccination,gho,indicator,xmart,RH_24_a,RH_24_a,National policy/guideline on cervical cancer prevention and control recommends provision of HPV vaccination program,,,pending_verification
+vaccine,gho,indicator,xmart,COVID_VACCINE_FIRST_DATE,COVID_VACCINE_FIRST_DATE,Date of first COVID-19 vaccine product introduction,,,pending_verification
+vaccine,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,Persons vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+vaccine,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,Percentage of total population vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+vaccine,gho,indicator,xmart,COVID_VACCINE_PERSONS_FULLY_VACCINATED,COVID_VACCINE_PERSONS_FULLY_VACCINATED,Persons vaccinated with a complete primary series of a COVID-19 vaccine,,,pending_verification
+vaccine,gho,indicator,xmart,COVID_VACCINE_PERSONS_FULLY_VACCINATED_PERCENT,COVID_VACCINE_PERSONS_FULLY_VACCINATED_PERCENT,Percentage of total population vaccinated with a complete primary series of a COVID-19 vaccine,,,pending_verification
+vaccine,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,Persons vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+vaccine,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,Percentage of total population vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+vaccine,gho,indicator,xmart,COVID_VACCINE_TOTAL_VACCINATIONS,COVID_VACCINE_TOTAL_VACCINATIONS,Total COVID-19 vaccine doses administered,,,pending_verification
+vaccine,gho,indicator,xmart,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,Total COVID-19 vaccine doses administered per 100 population,,,pending_verification
+vaccine,gho,indicator,xmart,MCV2,MCV2,Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%),mcv2,,published
+vaccine,gho,indicator,legacy,MCV2,MCV2,Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+vaccine,gho,indicator,xmart,MN_HEPB_BD,MN_HEPB_BD,Hepatitis B first dose vaccine given within 24 hours after birth (%),,,pending_verification
+vaccine,gho,indicator,xmart,SDGHPVRECEIVED,SDGHPVRECEIVED,Percentage of 15 years old girls received the recommended doses of HPV vaccine,,,pending_verification
+vaccine,gho,indicator,legacy,VACCINECOVERAGE_IPV1,VACCINECOVERAGE_IPV1,Inactivated first-dose polio vaccine (IPV1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+vaccine,gho,indicator,legacy,VACCINECOVERAGE_MENA_C,VACCINECOVERAGE_MENA_C,Meningococcal A conjugate (MENGA) vaccine immunization coverage (%) (WUENIC),,,pending_verification
+vaccine,gho,indicator,legacy,VACCINECOVERAGE_YFV,VACCINECOVERAGE_YFV,Yellow fever vaccine (YFV) immunization coverage among 1-year olds (%),,,pending_verification
+vaccine,gho,indicator,legacy,WHS4_544,WHS4_544,Polio vaccine: inactivated second or third-dose polio vaccine (IPVc) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+vaccine,gho,indicator,legacy,WHS8_110,WHS8_110,Measles-containing-vaccine first-dose (MCV1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+vaccine,sdg,series,unsdg,SH_ACS_DTP3,3.b.1,Proportion of the target population who received 3 doses of diphtheria-tetanus-pertussis (DTP3) vaccine (%),,,pending_verification
+vaccine,sdg,series,unsdg,SH_ACS_HPV,3.b.1,Proportion of the target population who received the final dose of human papillomavirus (HPV) vaccine (%),,,pending_verification
+vaccine,sdg,series,unsdg,SH_ACS_MCV2,3.b.1,Proportion of the target population who received measles-containing-vaccine second-dose (MCV2) (%),,,pending_verification
+vaccine,sdg,series,unsdg,SH_ACS_PCV3,3.b.1,Proportion of the target population who received a 3rd dose of pneumococcal conjugate (PCV3) vaccine (%),,,pending_verification
+vaccine,sdg,series,unsdg,SH_LGR_ACSRHEC13,5.6.2,"(S.4.C.13) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 13: HPV Vaccine (%)",,,pending_verification
+vaccinecoverage_dtp1,gho,indicator,legacy,VACCINECOVERAGE_DTP1,VACCINECOVERAGE_DTP1,Diphtheria tetanus toxoid and pertussis first-dose (DTP1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+vaccinecoverage_ipv1,gho,indicator,legacy,VACCINECOVERAGE_IPV1,VACCINECOVERAGE_IPV1,Inactivated first-dose polio vaccine (IPV1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+vaccinecoverage_mena_c,gho,indicator,legacy,VACCINECOVERAGE_MENA_C,VACCINECOVERAGE_MENA_C,Meningococcal A conjugate (MENGA) vaccine immunization coverage (%) (WUENIC),,,pending_verification
+vaccinecoverage_yfv,gho,indicator,legacy,VACCINECOVERAGE_YFV,VACCINECOVERAGE_YFV,Yellow fever vaccine (YFV) immunization coverage among 1-year olds (%),,,pending_verification
+vaccinepreventable_wildpolio,gho,indicator,xmart,VACCINEPREVENTABLE_WILDPOLIO,VACCINEPREVENTABLE_WILDPOLIO,Number of cases of poliomyelitis caused by wild poliovirus (WPV),,,pending_verification
+vaccinepreventable_wildpolio,gho,indicator,legacy,VACCINEPREVENTABLE_WILDPOLIO,VACCINEPREVENTABLE_WILDPOLIO,Number of reported cases of poliomyelitis by wild poliovirus (WPV),,,pending_verification
+vaccines,gho,indicator,legacy,PCV3,PCV3,Pneumococcal conjugate second or third-dose vaccines (PCVc) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+vaccines,gho,indicator,legacy,ROTAC,ROTAC,Rotavirus vaccines completed dose (RotaC) immunization coverage among 1-year-olds (%),,,pending_verification
+vaccines,sdg,indicator,unsdg,3.b.1,3.b.1,Proportion of the target population covered by all vaccines included in their national programme,,,pending_verification
+vaginal,gho,indicator,xmart,MN_19,MN_19,National policy/guideline on assisted vaginal delivery,,,pending_verification
+valorem,gho,indicator,legacy,R_Ad_val,R_Ad_val,Taxes as a % of price: ad valorem excise,,,pending_verification
+valorem,gho,indicator,legacy,R_Ad_val_average,R_Ad_val_average,Average - taxes as a % of cigarette price - ad valorem excise,,,pending_verification
+valorem,gho,indicator,legacy,R_Ad_val_estimate,R_Ad_val_estimate,Most sold brand of cigarettes - taxes as a % of price - ad valorem excise,,,pending_verification
+valorem,gho,indicator,legacy,R_excise_min_specific,R_excise_min_specific,Tax structure: Minimum specific tax applied in ad valorem or mixed excise regime,,,pending_verification
+valorem,gho,indicator,legacy,R_excise_retail_price_base,R_excise_retail_price_base,Tax structure: Retail price used as base of ad valorem component in ad valorem or mixed excise regime (or retail price exclusive of VAT),,,pending_verification
+valorem,gho,indicator,legacy,Rev_excise,Rev_excise,Annual tax revenues - total excise (specific and ad valorem),,,pending_verification
+valorem,gho,indicator,legacy,TAXBEV_ADVALOREMBASE,TAXBEV_ADVALOREMBASE,Base for ad valorem excise tax on beverage,,,pending_verification
+value,gho,indicator,legacy,RADON_Q702,RADON_Q702,Mandatory mitigation measures if legal value is exceeded (existing buildings),,,pending_verification
+value,gho,indicator,legacy,R_VAT,R_VAT,Taxes as a % of price: value added tax,,,pending_verification
+value,gho,indicator,legacy,R_VAT_average,R_VAT_average,Average - taxes as a % of cigarette price - value added tax,,,pending_verification

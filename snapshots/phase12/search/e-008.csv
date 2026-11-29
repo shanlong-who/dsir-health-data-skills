@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+emissions,gho,indicator,legacy,W22_emissions_qual_C,W22_emissions_qual_C,Smokeless tobacco packaging and labelling must display qualitative information on relevant constituents and emissions,,,pending_verification
+emissions,gho,indicator,legacy,W23_emissions_front_back_A,W23_emissions_front_back_A,Cigarette packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,,,pending_verification
+emissions,gho,indicator,legacy,W23_emissions_front_back_B,W23_emissions_front_back_B,Other smoked tobacco packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,,,pending_verification
+emissions,gho,indicator,legacy,W23_emissions_front_back_C,W23_emissions_front_back_C,Smokeless tobacco packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,,,pending_verification
+emissions,sdg,indicator,unsdg,13.2.2,13.2.2,Total greenhouse gas emissions per year,,,pending_verification
+emissions,sdg,series,unsdg,EN_ATM_CO2,9.4.1,Carbon dioxide emissions from fuel combustion (millions of tonnes),,,pending_verification
+emissions,sdg,series,unsdg,EN_ATM_CO2GDP,9.4.1,Carbon dioxide emissions per unit of GDP PPP (kilogrammes of CO2 per constant 2021 United States dollars),,,pending_verification
+emissions,sdg,series,unsdg,EN_ATM_CO2MVA,9.4.1,Carbon dioxide emissions from manufacturing industries per unit of manufacturing value added (kilogrammes of CO2 per constant 2020 United States dollars),,,pending_verification
+emissions,sdg,series,unsdg,EN_ATM_GHGT_WLU,13.2.2,Total greenhouse gas emissions with LULUCF (Mt CO₂ equivalent),,,pending_verification
+emissions,sdg,series,unsdg,EN_ATM_GHGT_WOLU,13.2.2,Total greenhouse gas emissions without LULUCF (Mt CO₂ equivalent),,,pending_verification
+eml,gho,indicator,legacy,ORALHEALTH_EMLDENTALPREP,ORALHEALTH_EMLDENTALPREP,Presence of an EML with dental preparations,,,pending_verification
+emotional,gho,indicator,legacy,SE_DEV_ONTRK,SE_DEV_ONTRK,"Children aged 36-59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development and learning (%)",,,pending_verification
+emotional,gho,indicator,legacy,VIOLENCE_CHILD_EMOTIONAL,VIOLENCE_CHILD_EMOTIONAL,Lifetime prevalence of child emotional abuse (%),,,pending_verification
+emotional,sdg,series,unsdg,SE_DEV_ONTRK,4.2.1,"Proportion of children aged 36−59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development, and learning (% of children aged 36-59 months)",,,pending_verification
+employed,gho,indicator,legacy,Camp_airtime,Camp_airtime,Process evaluation was employed to assess implementation,,,pending_verification
+employed,gho,indicator,legacy,Camp_eval_impact,Camp_eval_impact,Outcome evaluation was employed to assess effectiveness,,,pending_verification
+employed,gho,indicator,legacy,Camp_media_monitor,Camp_media_monitor,Process evaluation was employed to assess implementation of the campaign,,,pending_verification
+employed,gho,indicator,legacy,SI_POV_EMP1,SI_POV_EMP1,Employed population below the international poverty line of US$1.90 per day (the working poor) (%),,,pending_verification
+employed,sdg,indicator,unsdg,8.2.1,8.2.1,Annual growth rate of real GDP per employed person,,,pending_verification
+employed,sdg,indicator,unsdg,8.9.2,8.9.2,Employed persons in the tourism industries,,,pending_verification
+employed,sdg,series,unsdg,SI_COV_WKINJRY,1.3.1,"[ILO] Proportion of employed population covered in the event of work injury, by sex (%)",,,pending_verification
+employed,sdg,series,unsdg,SI_POV_EMP1,1.1.1,"Employed population below international poverty line, by sex and age (%)",,,pending_verification
+employed,sdg,series,unsdg,SL_EMP_PCAP,8.2.1,Annual growth rate of real GDP per employed person (%),,,pending_verification
+employed,sdg,series,unsdg,ST_EMP_TRSMN,8.9.2,Employed persons in the tourism industries (number),,,pending_verification
+employee,sdg,indicator,unsdg,10.7.1,10.7.1,Recruitment cost borne by employee as a proportion of monthly income earned in country of destination,,,pending_verification
+employees,sdg,indicator,unsdg,8.5.1,8.5.1,"Average hourly earnings of employees, by sex, age, occupation and persons with disabilities",,,pending_verification
+employees,sdg,series,unsdg,SL_EMP_EARN,8.5.1,Average hourly earnings of employees by sex and occupation (local currency),,,pending_verification
+employees,sdg,series,unsdg,SL_EMP_FTLINJUR,8.8.1,"Fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+employees,sdg,series,unsdg,SL_EMP_INJUR,8.8.1,"Non-fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+employment,gho,indicator,legacy,GDO_q5x1x1_4,GDO_q5x1x1_4,Identification of different sectors in dementia care coordination (Employment),,,pending_verification
+employment,gho,indicator,legacy,RSUD_700,RSUD_700,Employment services for alcohol use disorders,,,pending_verification
+employment,gho,indicator,legacy,RSUD_710,RSUD_710,Employment services for drug use disorders,,,pending_verification
+employment,gho,indicator,xmart,WCAH_YNIEET,WCAH_YNIEET,"Proportion of young people aged 15-24 years not in education, employment or training",,,pending_verification
+employment,sdg,indicator,unsdg,1.1.1,1.1.1,"Proportion of the population living below the international poverty line by sex, age, employment status and geographic location (urban/rural)",,,pending_verification
+employment,sdg,indicator,unsdg,8.3.1,8.3.1,"Proportion of informal employment in total employment, by sector and sex",,,pending_verification
+employment,sdg,indicator,unsdg,8.6.1,8.6.1,"Proportion of youth (aged 15-24 years) not in education, employment or training",,,pending_verification
+employment,sdg,indicator,unsdg,8.b.1,8.b.1,"Existence of a developed and operationalized national strategy for youth employment, as a distinct strategy or as part of a national employment strategy",,,pending_verification
+employment,sdg,indicator,unsdg,9.2.2,9.2.2,Manufacturing employment as a proportion of total employment,,,pending_verification
+employment,sdg,series,unsdg,SG_LGL_GENEQEMP,5.1.1,"Legal frameworks that promote, enforce and monitor gender equality (percentage of achievement, 0 - 100) -- Area 3: employment and economic benefits",,,pending_verification
+employment,sdg,series,unsdg,SL_CPA_YEMP,8.b.1,"Existence of a developed and operationalized national strategy for youth employment, as a distinct strategy or as part of a national employment strategy",,,pending_verification
+employment,sdg,series,unsdg,SL_ISV_IFEM,8.3.1,"Proportion of informal employment, by sector and sex - 13th ICLS (%)",,,pending_verification
+employment,sdg,series,unsdg,SL_ISV_IFEM_19ICLS,8.3.1,"Proportion of informal employment, by sector and sex - 19th ICLS (%)",,,pending_verification
+employment,sdg,series,unsdg,SL_TLF_MANF,9.2.2,Manufacturing employment as a proportion of total employment - 13th ICLS (%),,,pending_verification
+employment,sdg,series,unsdg,SL_TLF_MANF_19ICLS,9.2.2,Manufacturing employment as a proportion of total employment - 19th ICLS(%),,,pending_verification
+employment,sdg,series,unsdg,SL_TLF_NEET,8.6.1,"Proportion of youth not in education, employment or training, by sex and age - 13th ICLS (%)",,,pending_verification
+employment,sdg,series,unsdg,SL_TLF_NEET_19ICLS,8.6.1,"Proportion of youth not in education, employment or training, by sex and age - 19th ICLS (%)",,,pending_verification
+empowerment,gho,indicator,legacy,GDO_q2x4_3,GDO_q2x4_3,Inclusion of empowerment as a guiding principle of the dementia plan,,,pending_verification
+empowerment,sdg,indicator,unsdg,5.c.1,5.c.1,Proportion of countries with systems to track and make public allocations for gender equality and women’s empowerment,,,pending_verification
+empowerment,sdg,series,unsdg,SG_GEN_EQPWN,5.c.1,Proportion of countries with systems to track and make public allocations for gender equality and women's empowerment (%),,,pending_verification
+empowerment,sdg,series,unsdg,SG_GEN_EQPWNN,5.c.1,Countries with systems to track and make public allocations for gender equality and women's empowerment (0 = does not meet the requirement; 1 = approached the requirement; 2 = Fully meets requirement),,,pending_verification
+emtct,gho,indicator,legacy,HEP_EMTCT_VOLTRON,HEP_EMTCT_VOLTRON,Hepatitis EMTCT voltron indicator,,,pending_verification
+en_acs_urb_opensp,sdg,series,unsdg,EN_ACS_URB_OPENSP,11.7.1,Average share of urban population with convenient access to open public spaces (%),,,pending_verification
+en_adap_com,sdg,series,unsdg,EN_ADAP_COM,13.2.1,Number of countries with adaptation communications (Number),,,pending_verification
+en_adap_com_dv,sdg,series,unsdg,EN_ADAP_COM_DV,13.b.1,Number of least developed countries and small island developing States with adaptation communications (Number),,,pending_verification
+en_atm_co2,sdg,series,unsdg,EN_ATM_CO2,9.4.1,Carbon dioxide emissions from fuel combustion (millions of tonnes),,,pending_verification
+en_atm_co2gdp,sdg,series,unsdg,EN_ATM_CO2GDP,9.4.1,Carbon dioxide emissions per unit of GDP PPP (kilogrammes of CO2 per constant 2021 United States dollars),,,pending_verification
+en_atm_co2mva,sdg,series,unsdg,EN_ATM_CO2MVA,9.4.1,Carbon dioxide emissions from manufacturing industries per unit of manufacturing value added (kilogrammes of CO2 per constant 2020 United States dollars),,,pending_verification
+en_atm_ghgt_wlu,sdg,series,unsdg,EN_ATM_GHGT_WLU,13.2.2,Total greenhouse gas emissions with LULUCF (Mt CO₂ equivalent),,,pending_verification
+en_atm_ghgt_wolu,sdg,series,unsdg,EN_ATM_GHGT_WOLU,13.2.2,Total greenhouse gas emissions without LULUCF (Mt CO₂ equivalent),,,pending_verification
+en_atm_pm25,sdg,series,unsdg,EN_ATM_PM25,11.6.2,"Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",,,pending_verification
+en_bitr_rep,sdg,series,unsdg,EN_BITR_REP,13.2.1,Number of countries with biennial transparency reports (Number),,,pending_verification
+en_bitr_rep_dv,sdg,series,unsdg,EN_BITR_REP_DV,13.b.1,Number of least developed countries and small island developing States with biennial transparency reports (Number),,,pending_verification
+en_ewt_collpcap,sdg,series,unsdg,EN_EWT_COLLPCAP,12.4.2,"Electronic waste collected, per capita (KG)",,,pending_verification
+en_ewt_collr,sdg,series,unsdg,EN_EWT_COLLR,12.4.2,Proportion of electronic waste collected (%),,,pending_verification
+en_ewt_collv,sdg,series,unsdg,EN_EWT_COLLV,12.4.2,Electronic waste collected (Tonnes),,,pending_verification

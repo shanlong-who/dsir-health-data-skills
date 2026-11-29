@@ -1,0 +1,290 @@
+{
+  "schema": 1,
+  "release": "0.12.0",
+  "definitions": {
+    "published": "Validated observations and manifest for a selected scope.",
+    "pending_verification": "Catalogue entry discovered; observations have not been validated for publication.",
+    "no_observations": "A complete request verified zero rows for the exact recorded scope.",
+    "retrieval_failed": "The recorded request failed to establish complete verified observations."
+  },
+  "sources": {
+    "gho_xmart": {
+      "status": "refreshed",
+      "attempted_at": "2026-11-29T04:05:47Z",
+      "rows": 938,
+      "failure": null
+    },
+    "gho_legacy": {
+      "status": "refreshed",
+      "attempted_at": "2026-11-29T04:05:49Z",
+      "rows": 3093,
+      "failure": null
+    },
+    "sdg": {
+      "status": "refreshed",
+      "attempted_at": "2026-11-29T04:05:49Z",
+      "rows": 779,
+      "failure": null
+    },
+    "ghe_causes": {
+      "status": "refreshed",
+      "attempted_at": "2026-11-29T04:05:52Z",
+      "rows": 226,
+      "failure": null
+    },
+    "ghe_measures": {
+      "status": "refreshed",
+      "attempted_at": "2026-11-29T04:05:53Z",
+      "rows": 11,
+      "failure": null
+    }
+  },
+  "coverage": [
+    {
+      "source": "ghe",
+      "kind": "cause",
+      "status": "pending_verification",
+      "n": 226
+    },
+    {
+      "source": "ghe",
+      "kind": "measure",
+      "status": "pending_verification",
+      "n": 11
+    },
+    {
+      "source": "ghe",
+      "kind": "selection",
+      "status": "published",
+      "n": 8
+    },
+    {
+      "source": "gho",
+      "kind": "indicator",
+      "status": "no_observations",
+      "n": 1
+    },
+    {
+      "source": "gho",
+      "kind": "indicator",
+      "status": "pending_verification",
+      "n": 4023
+    },
+    {
+      "source": "gho",
+      "kind": "indicator",
+      "status": "published",
+      "n": 7
+    },
+    {
+      "source": "sdg",
+      "kind": "indicator",
+      "status": "pending_verification",
+      "n": 251
+    },
+    {
+      "source": "sdg",
+      "kind": "series",
+      "status": "pending_verification",
+      "n": 766
+    },
+    {
+      "source": "sdg",
+      "kind": "series",
+      "status": "published",
+      "n": 13
+    }
+  ],
+  "routes": {
+    "0": {
+      "path": "search/0.csv",
+      "sha256": "69ac667a55d8d33c4f4dc786cf342cb39a15209176d8e6aab7f442864e727baf",
+      "bytes": 624
+    },
+    "1": {
+      "path": "search/1.csv",
+      "sha256": "918f22462298b211c1fe55f113a2de3009eada2472d911e992e36f88ecd99d52",
+      "bytes": 2560
+    },
+    "2": {
+      "path": "search/2.csv",
+      "sha256": "9ffe7449cbdfa2ad7206e314e608f4f6b901fa5a6392a760fc10a904f9df8dc4",
+      "bytes": 885
+    },
+    "3": {
+      "path": "search/3.csv",
+      "sha256": "7394066b32febb786d9ac3314ad8894de2130986c5e23945d1e809807579c939",
+      "bytes": 234
+    },
+    "4": {
+      "path": "search/4.csv",
+      "sha256": "bab213fe8ab6b53a7c43f21570c169a450bfc4d4ade587aaa499af608aa2402b",
+      "bytes": 231
+    },
+    "5": {
+      "path": "search/5.csv",
+      "sha256": "87d1d2f1e91883cc5a8c605630d19a9f85110ccaf6c7a006a2e9c25ccc9ef04e",
+      "bytes": 237
+    },
+    "6": {
+      "path": "search/6.csv",
+      "sha256": "6139d574c3fa6a9db855a0e682c42f0e90ae9be03a54ebded1f0ab79813ccc21",
+      "bytes": 231
+    },
+    "7": {
+      "path": "search/7.csv",
+      "sha256": "6b407b9741adc45e9cce504ef3571df18ef351d9c553c60d09d7b40902379b53",
+      "bytes": 134
+    },
+    "8": {
+      "path": "search/8.csv",
+      "sha256": "f057b8c504ad823a61f9f959e3aeee7a971797f533c42d3c4ebf0ecfbb003126",
+      "bytes": 231
+    },
+    "9": {
+      "path": "search/9.csv",
+      "sha256": "062b8fed903a83b7d7ded2c01f3d90fe806ca25c8e346a7c0391c73b177e8dda",
+      "bytes": 231
+    },
+    "a": {
+      "path": "search/a.csv",
+      "sha256": "8789425ee7952cdbe5adde678fb7a402c7c71b1a8437ff89827e4d0b2e22ea69",
+      "bytes": 7564
+    },
+    "b": {
+      "path": "search/b.csv",
+      "sha256": "d8c9c43e4eab3632bc12558487a21959b8312f1552fcecbc72448c35aecd8247",
+      "bytes": 2005
+    },
+    "c": {
+      "path": "search/c.csv",
+      "sha256": "e09b40d5a66051f768d51c36fa23a27d6536e89c830afdce789b750c2c3b0eff",
+      "bytes": 6575
+    },
+    "d": {
+      "path": "search/d.csv",
+      "sha256": "1be4a1bc9b4292558490fa7e7fbc1fc7f447b0ba02026fc54c1d542ff84e9e4b",
+      "bytes": 4895
+    },
+    "e": {
+      "path": "search/e.csv",
+      "sha256": "378091e656d43571fee21dbd3eeaa23034fe5f0cf80c145355ef77b3e1649ea4",
+      "bytes": 3234
+    },
+    "f": {
+      "path": "search/f.csv",
+      "sha256": "a1a69d38c7f8b559082a78c4b43a67c6729469d30afc1fc0fa5ca1ede7daa345",
+      "bytes": 2307
+    },
+    "g": {
+      "path": "search/g.csv",
+      "sha256": "bf7ab61405fb9b9b61c3d749e757c7c5ad3836b848e61c41768ca0c96afdabd8",
+      "bytes": 2168
+    },
+    "h": {
+      "path": "search/h.csv",
+      "sha256": "283e592ecfe79a6747e89b6e2c6026ae36bc68287c883b0d14d5a949ea49f540",
+      "bytes": 2964
+    },
+    "i": {
+      "path": "search/i.csv",
+      "sha256": "7111a43a994c9f3d8ea11195f9f99a2bf3936ae6d7d14c1a45f04f3c26c1c846",
+      "bytes": 3136
+    },
+    "j": {
+      "path": "search/j.csv",
+      "sha256": "e4c450be278af405d8a6341ea75aba223ef8312d3c6d8f495d694e1cd3ed9fd1",
+      "bytes": 143
+    },
+    "k": {
+      "path": "search/k.csv",
+      "sha256": "71e232bb7773d6aa99c3bab69ec81183c23812db2f50159d9ad0a7b3242751c2",
+      "bytes": 233
+    },
+    "l": {
+      "path": "search/l.csv",
+      "sha256": "8bd10aa19643b887049e3b68e1df9649721c04dbd107d4a7f56e6fe2a6b85b54",
+      "bytes": 2442
+    },
+    "m": {
+      "path": "search/m.csv",
+      "sha256": "7e4c7390635b226ef59829a4f78d1edf198fdcf684d6e105524dd9a6685adacb",
+      "bytes": 3310
+    },
+    "n": {
+      "path": "search/n.csv",
+      "sha256": "0e9c1057af582a296c512187376d51b1f5cc04b1617c0bfe32d1bbef7013e667",
+      "bytes": 3336
+    },
+    "o": {
+      "path": "search/o.csv",
+      "sha256": "4cfbb410a96fa52349c968d8c49f70a595d0c30a7ac22bd6903f66e25cabd7e2",
+      "bytes": 2864
+    },
+    "p": {
+      "path": "search/p.csv",
+      "sha256": "5036125878ff0582df05ab0da2ba1b250ea33ac2242456810b18f68f9fd125de",
+      "bytes": 8895
+    },
+    "q": {
+      "path": "search/q.csv",
+      "sha256": "fd744c3f5850186bafa1884dcf82757c36ed459140ebe7d8d9ab9e81b39ace4a",
+      "bytes": 249
+    },
+    "r": {
+      "path": "search/r.csv",
+      "sha256": "e2be459a2c67c5a05cc7567c846a660269f54e8c509fca9d81cebf6d9dee734c",
+      "bytes": 4251
+    },
+    "s": {
+      "path": "search/s.csv",
+      "sha256": "3903e9dc7e1507ae02621a1afed36093c7004ceefecc903f2cb28588c313251b",
+      "bytes": 7569
+    },
+    "t": {
+      "path": "search/t.csv",
+      "sha256": "871727c174d62b53bb2b6c47db77e5edfb2a39f9d30f8abf0f3d1840de84c8ec",
+      "bytes": 4912
+    },
+    "u": {
+      "path": "search/u.csv",
+      "sha256": "0211bdad00a3e7262b765484302980c8c0d9d33fb86eeb962068120dd889dde3",
+      "bytes": 1580
+    },
+    "v": {
+      "path": "search/v.csv",
+      "sha256": "a01f799caf2080a38721af951a7f07e94b431b69390e828a42ded71eaaddd0b8",
+      "bytes": 823
+    },
+    "w": {
+      "path": "search/w.csv",
+      "sha256": "163dd0623f11eced949d6eedd39431022ad8c9e8833191977a565389c14588f1",
+      "bytes": 2608
+    },
+    "x": {
+      "path": "search/x.csv",
+      "sha256": "e25f3ab354200a34d7f293ddfc5cf59ca199cdba934d671ff58bbe4561ec8f05",
+      "bytes": 131
+    },
+    "y": {
+      "path": "search/y.csv",
+      "sha256": "35092c8658a09a3aa90cffe01f06f38885c898b6e862fbfb76964d1c04fdfaa1",
+      "bytes": 1180
+    },
+    "z": {
+      "path": "search/z.csv",
+      "sha256": "54725232e08d5897b98f912a3328b59fa9cc03145563cdc08f984d4e745f534c",
+      "bytes": 157
+    }
+  },
+  "entries": {
+    "path": "search/entries.csv",
+    "sha256": "6ac223723c99967daffc4d3a7dab3a5904937bba01b7ac4e2fe304d4c0171cfc",
+    "bytes": 764083
+  },
+  "attempts": {
+    "path": "search/attempts.json",
+    "sha256": "68c32b9b7e165dba0c1aa102a6cc68004707820f4dabab05583e7204500f43ea",
+    "bytes": 3203
+  }
+}

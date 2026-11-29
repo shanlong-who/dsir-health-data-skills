@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+g2d,gho,indicator,legacy,NTD_LEPR5,NTD_LEPR5,Number of new G2D leprosy cases,,,pending_verification
+g2d,gho,indicator,legacy,NTD_LEPR7,NTD_LEPR7,Leprosy - New leprosy cases with G2D rate per 1 000 000 population,,,pending_verification
+g2d,gho,indicator,legacy,NTD_LEPR9,NTD_LEPR9,Number of new leprosy cases with G2D among children (less than 15 years of age),,,pending_verification
+gain,gho,indicator,legacy,GOE_Q134,GOE_Q134,Not possible to gain a health sciences degree entirely through eLearning,,,pending_verification
+gallbladder,ghe,cause,xmart,1246,1246,Gallbladder and biliary diseases,,,pending_verification
+gallbladder,ghe,cause,xmart,752,752,Gallbladder and biliary tract cancer,,,pending_verification
+gam,gho,indicator,legacy,HEP_GAM_VOLTRON,HEP_GAM_VOLTRON,Hepatitis GAM-sourced indicator,,,pending_verification
+gambiense,gho,indicator,legacy,NTD_4,NTD_4,Number of new reported cases of human African trypanosomiasis (T.b. gambiense),,,pending_verification
+gambling,gho,indicator,legacy,RSUD_650,RSUD_650,Special treatment programmes for gambling disorder,,,pending_verification
+gamma,gho,indicator,legacy,DEVICES11,DEVICES11,Total density per million population: Gamma camera or Nuclear medicine,,,pending_verification
+gap,gho,indicator,legacy,FINPROTECTION_IMP_PG_190,FINPROTECTION_IMP_PG_190,"Increase in poverty gap due to household health expenditures at the $1.90 a day poverty line, in cents of international dollars",,,pending_verification
+gap,gho,indicator,legacy,FINPROTECTION_IMP_PG_190_STD,FINPROTECTION_IMP_PG_190_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $1.90 a-day poverty line (%)",,,pending_verification
+gap,gho,indicator,legacy,FINPROTECTION_IMP_PG_215_STD,FINPROTECTION_IMP_PG_215_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $2.15 a-day poverty line (%, national, rural, urban)",,,pending_verification
+gap,gho,indicator,legacy,FINPROTECTION_IMP_PG_310,FINPROTECTION_IMP_PG_310,"Increase in poverty gap due to household health expenditures at the $3.10a day poverty line, in cents of international dollars",,,pending_verification
+gap,gho,indicator,legacy,FINPROTECTION_IMP_PG_310_STD,FINPROTECTION_IMP_PG_310_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $3.20 a-day poverty line (%, national, rural, urban)",,,pending_verification
+gap,gho,indicator,legacy,FINPROTECTION_IMP_PG_365_STD,FINPROTECTION_IMP_PG_365_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $3.65 a-day poverty line (%, national, rural, urban)",,,pending_verification
+gap,gho,indicator,legacy,FINPROTECTION_IMP_PG_RELPL_STD,FINPROTECTION_IMP_PG_RELPL_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of a relative poverty line - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+gap,gho,indicator,legacy,R_afford_price_dispersion,R_afford_price_dispersion,Tobacco tax structure: Price dispersion: Share of cheapest brand price in premium brand price (%) (the higher the % the smaller the gap),,,pending_verification
+gap,gho,indicator,legacy,R_afford_price_gap_decreased,R_afford_price_gap_decreased,Tobacco tax structure: Price gap decreased over the last two years (cheapest brand of cigarettes versus the premium brand),,,pending_verification
+gap,gho,indicator,xmart,TB_budget_gap_money,TB_budget_gap_money,TB_budget_gap_money,,,pending_verification
+gas,gho,indicator,legacy,HEALTHCARE_GREENHOUSE_GAS_EMISSION,HEALTHCARE_GREENHOUSE_GAS_EMISSION,Healthcare sector greenhouse gas emissions,,,pending_verification
+gas,sdg,indicator,unsdg,13.2.2,13.2.2,Total greenhouse gas emissions per year,,,pending_verification
+gas,sdg,series,unsdg,EN_ATM_GHGT_WLU,13.2.2,Total greenhouse gas emissions with LULUCF (Mt CO₂ equivalent),,,pending_verification
+gas,sdg,series,unsdg,EN_ATM_GHGT_WOLU,13.2.2,Total greenhouse gas emissions without LULUCF (Mt CO₂ equivalent),,,pending_verification
+gas,sdg,series,unsdg,EN_LGHG_STR,13.2.1,Number of countries with long-term low greenhouse gas emission development strategies (Number),,,pending_verification
+gas,sdg,series,unsdg,EN_LGHG_STR_DV,13.b.1,Number of least developed countries and small island developing States with long-term low greenhouse gas emission development strategies (Number),,,pending_verification
+gasp,gho,indicator,xmart,GASPRP,GASPRP,Reporting Countries (WHO-GASP),,,pending_verification
+gasp,gho,indicator,xmart,GASPRSAZM,GASPRSAZM,Proportion of isolates with resistance to azithromycin reported to WHO-GASP,,,pending_verification
+gasp,gho,indicator,legacy,GASPRSAZM,GASPRSAZM,Proportion of isolates with resistance to azithromycin reported to WHO-GASP,,,pending_verification
+gasp,gho,indicator,xmart,GASPRSCFM,GASPRSCFM,Proportion of isolates with decreased susceptibility or resistance (DS/R) to cefixime reported to WHO-GASP,,,pending_verification
+gasp,gho,indicator,legacy,GASPRSCFM,GASPRSCFM,Proportion of isolates with decreased susceptibility or resistance (DS/R) to cefixime reported to WHO-GASP,,,pending_verification
+gasp,gho,indicator,xmart,GASPRSCIP,GASPRSCIP,Proportion of isolates with resistance to ciprofloxacin reported to WHO-GASP,,,pending_verification
+gasp,gho,indicator,legacy,GASPRSCIP,GASPRSCIP,Proportion of isolates with resistance to ciprofloxacin reported to WHO-GASP,,,pending_verification
+gasp,gho,indicator,xmart,GASPRSCRO,GASPRSCRO,Proportion of isolates with decreased susceptibility or resistance (DS/R) to ceftriaxone reported to WHO-GASP,,,pending_verification
+gasp,gho,indicator,legacy,GASPRSCRO,GASPRSCRO,Proportion of isolates with decreased susceptibility or resistance (DS/R) to ceftriaxone reported to WHO-GASP,,,pending_verification
+gasp,gho,indicator,xmart,GASPRSESC,GASPRSESC,Proportion of isolates with decreased susceptibility or resistance (DS/R) to extended-spectrum cephalosporins reported to WHO-GASP,,,pending_verification
+gasp,gho,indicator,legacy,GASPRSESC,GASPRSESC,Proportion of isolates with decreased susceptibility or resistance (DS/R) to extended-spectrum cephalosporins reported to WHO-GASP,,,pending_verification
+gasp,gho,indicator,legacy,GASP_ISOLATESDSR_PROPORTION,GASP_ISOLATESDSR_PROPORTION,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials in Neisseria gonorrhoea isolates (WHO-GASP) (proportion),,,pending_verification
+gasp,gho,indicator,legacy,GASP_ISOLATESTESTED_NUMBER,GASP_ISOLATESTESTED_NUMBER,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials testing in Neisseria gonorrhoea isolates (WHO-GASP) (number),,,pending_verification
+gasp_isolatesdsr_proportion,gho,indicator,legacy,GASP_ISOLATESDSR_PROPORTION,GASP_ISOLATESDSR_PROPORTION,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials in Neisseria gonorrhoea isolates (WHO-GASP) (proportion),,,pending_verification
+gasp_isolatestested_number,gho,indicator,legacy,GASP_ISOLATESTESTED_NUMBER,GASP_ISOLATESTESTED_NUMBER,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials testing in Neisseria gonorrhoea isolates (WHO-GASP) (number),,,pending_verification
+gasprp,gho,indicator,xmart,GASPRP,GASPRP,Reporting Countries (WHO-GASP),,,pending_verification
+gasprp,gho,indicator,legacy,GASPRP,GASPRP,Reporting countries,,,pending_verification
+gasprsazm,gho,indicator,xmart,GASPRSAZM,GASPRSAZM,Proportion of isolates with resistance to azithromycin reported to WHO-GASP,,,pending_verification
+gasprsazm,gho,indicator,legacy,GASPRSAZM,GASPRSAZM,Proportion of isolates with resistance to azithromycin reported to WHO-GASP,,,pending_verification
+gasprscfm,gho,indicator,xmart,GASPRSCFM,GASPRSCFM,Proportion of isolates with decreased susceptibility or resistance (DS/R) to cefixime reported to WHO-GASP,,,pending_verification
+gasprscfm,gho,indicator,legacy,GASPRSCFM,GASPRSCFM,Proportion of isolates with decreased susceptibility or resistance (DS/R) to cefixime reported to WHO-GASP,,,pending_verification
+gasprscip,gho,indicator,xmart,GASPRSCIP,GASPRSCIP,Proportion of isolates with resistance to ciprofloxacin reported to WHO-GASP,,,pending_verification
+gasprscip,gho,indicator,legacy,GASPRSCIP,GASPRSCIP,Proportion of isolates with resistance to ciprofloxacin reported to WHO-GASP,,,pending_verification
+gasprscro,gho,indicator,xmart,GASPRSCRO,GASPRSCRO,Proportion of isolates with decreased susceptibility or resistance (DS/R) to ceftriaxone reported to WHO-GASP,,,pending_verification
+gasprscro,gho,indicator,legacy,GASPRSCRO,GASPRSCRO,Proportion of isolates with decreased susceptibility or resistance (DS/R) to ceftriaxone reported to WHO-GASP,,,pending_verification
+gasprsesc,gho,indicator,xmart,GASPRSESC,GASPRSESC,Proportion of isolates with decreased susceptibility or resistance (DS/R) to extended-spectrum cephalosporins reported to WHO-GASP,,,pending_verification
+gasprsesc,gho,indicator,legacy,GASPRSESC,GASPRSESC,Proportion of isolates with decreased susceptibility or resistance (DS/R) to extended-spectrum cephalosporins reported to WHO-GASP,,,pending_verification
+gasptiazm,gho,indicator,xmart,GASPTIAZM,GASPTIAZM,Number of isolates tested for azithromycin,,,pending_verification
+gasptiazm,gho,indicator,legacy,GASPTIAZM,GASPTIAZM,Number of isolates tested for azithromycin,,,pending_verification
+gaspticfm,gho,indicator,xmart,GASPTICFM,GASPTICFM,Number of isolates tested for cefixime,,,pending_verification
+gaspticfm,gho,indicator,legacy,GASPTICFM,GASPTICFM,Number of isolates tested for cefixime,,,pending_verification
+gaspticip,gho,indicator,xmart,GASPTICIP,GASPTICIP,Number of isolates tested for ciprofloxacin,,,pending_verification
+gaspticip,gho,indicator,legacy,GASPTICIP,GASPTICIP,Number of isolates tested for ciprofloxacin,,,pending_verification
+gaspticro,gho,indicator,xmart,GASPTICRO,GASPTICRO,Number of isolates tested for ceftriaxone,,,pending_verification
+gaspticro,gho,indicator,legacy,GASPTICRO,GASPTICRO,Number of isolates tested for ceftriaxone,,,pending_verification
+gasptiesc,gho,indicator,xmart,GASPTIESC,GASPTIESC,Number of isolates tested for extended-spectrum cephalosporins,,,pending_verification
+gasptiesc,gho,indicator,legacy,GASPTIESC,GASPTIESC,Number of isolates tested for extended-spectrum cephalosporins,,,pending_verification
+gastritis,ghe,cause,xmart,1241,1241,Gastritis and duodenitis,,,pending_verification
+gb_pop_scierd,sdg,series,unsdg,GB_POP_SCIERD,9.5.2,"Researchers (in full-time equivalent) per million inhabitants (per 1,000,000 population)",,,pending_verification

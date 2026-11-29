@@ -1,0 +1,76 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+year,gho,indicator,legacy,STI_SYPHILIS_INCIDENTCASES,STI_SYPHILIS_INCIDENTCASES,Incident cases of active syphilis in 15-49 year olds (in thousands),,,pending_verification
+year,gho,indicator,legacy,STI_SYPHILIS_PREVALENCE_PER100,STI_SYPHILIS_PREVALENCE_PER100,Prevalence of active syphilis in 15-49 year olds (%),,,pending_verification
+year,gho,indicator,legacy,SUNBEDEXISTYEAR,SUNBEDEXISTYEAR,Year of national implementation of regulation,,,pending_verification
+year,gho,indicator,legacy,TAXBEV_AFFORD_LESS,TAXBEV_AFFORD_LESS,Beverage has become less affordable since last survey year,,,pending_verification
+year,gho,indicator,legacy,TB_Notification_agesex_num,TB_Notification_agesex_num,The number of new and relapse cases of tuberculosis detected in a given year by age and sex,,,pending_verification
+year,gho,indicator,xmart,TB_is_e_inc_100k,TB_is_e_inc_100k,The estimated number of new and recurrent TB cases arising in a given year per 100 000 population,,,pending_verification
+year,gho,indicator,legacy,TB_notif_num,TB_notif_num,Number of people notified with new episode of TB in a given year,,,pending_verification
+year,gho,indicator,xmart,TB_sb_04to514_rr,TB_sb_04to514_rr,"Rate Ratio 0-4 to 5-14 year olds (new and relapse, all forms TB)",,,pending_verification
+year,gho,indicator,xmart,TB_sb_annual_change_prct,TB_sb_annual_change_prct,Year-to-year change in TB notification rates: all forms vs bacteriologically confirmed pulmonary TB,,,pending_verification
+year,gho,indicator,xmart,TB_sb_cngbcptb_prct,TB_sb_cngbcptb_prct,Year-to-year change in the case notification rate for new bacteriologically confirmed TB,,,pending_verification
+year,gho,indicator,xmart,TB_sb_cngtbrate_prct,TB_sb_cngtbrate_prct,Year-to-year change in the case notification rate for all forms of TB (new episode: new and recurrent),,,pending_verification
+year,gho,indicator,legacy,TOBACCO_0000000505,TOBACCO_0000000505,Year of survey of youth,,,pending_verification
+year,gho,indicator,legacy,VACCINECOVERAGE_DTP1,VACCINECOVERAGE_DTP1,Diphtheria tetanus toxoid and pertussis first-dose (DTP1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+year,gho,indicator,legacy,VACCINECOVERAGE_IPV1,VACCINECOVERAGE_IPV1,Inactivated first-dose polio vaccine (IPV1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+year,gho,indicator,legacy,VACCINECOVERAGE_YFV,VACCINECOVERAGE_YFV,Yellow fever vaccine (YFV) immunization coverage among 1-year olds (%),,,pending_verification
+year,gho,indicator,xmart,WCAH_HIVU14,WCAH_HIVU14,Number of new HIV infections among 0-14 year olds,,,pending_verification
+year,gho,indicator,xmart,WCAH_HIVU14LVG,WCAH_HIVU14LVG,Number of 0-14 year olds living with HIV,,,pending_verification
+year,gho,indicator,legacy,WHS10_1,WHS10_1,Most recent census (year),,,pending_verification
+year,gho,indicator,xmart,WHS4_100,WHS4_100,Diphtheria-tetanus-pertussis (DTP3) immunization coverage among 1 year olds (%),dtp3,,published
+year,gho,indicator,legacy,WHS4_100,WHS4_100,Diphtheria tetanus toxoid and pertussis third-dose  (DTP3) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+year,gho,indicator,xmart,WHS4_117,WHS4_117,Hepatitis B (HepB3) immunization coverage among 1-year-olds (%),,hepb3,no_observations
+year,gho,indicator,legacy,WHS4_117,WHS4_117,Hepatitis B (HepB3) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+year,gho,indicator,legacy,WHS4_129,WHS4_129,Hib (Hib3) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+year,gho,indicator,xmart,WHS4_543,WHS4_543,Baccille Calmette Guérin (BCG) immunization coverage among 1-year-olds (%),,,pending_verification
+year,gho,indicator,legacy,WHS4_543,WHS4_543,BCG immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+year,gho,indicator,legacy,WHS8_110,WHS8_110,Measles-containing-vaccine first-dose (MCV1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+year,gho,indicator,legacy,Youth_svy_yr,Youth_svy_yr,Year of most recent adolescent survey,,,pending_verification
+year,gho,indicator,legacy,Yth_nonsmoked_svy_yr,Yth_nonsmoked_svy_yr,Year of latest youth prevalence survey (nonsmoked),,,pending_verification
+year,gho,indicator,legacy,bcgv,bcgv,BCG immunization coverage among one-year-olds (%),,,pending_verification
+year,gho,indicator,legacy,dptv,dptv,DTP3 immunization coverage among one-year-olds (%),,,pending_verification
+year,gho,indicator,legacy,fullv,fullv,Full immunization coverage among one-year-olds (%),,,pending_verification
+year,gho,indicator,legacy,mslv,mslv,Measles immunization coverage among one-year-olds (%),,,pending_verification
+year,gho,indicator,legacy,poliov,poliov,Polio immunization coverage among one-year-olds (%),,,pending_verification
+year,sdg,indicator,unsdg,13.2.2,13.2.2,Total greenhouse gas emissions per year,,,pending_verification
+year,sdg,indicator,unsdg,13.a.1,13.a.1,Amounts provided and mobilized in United States dollars per year in relation to the continued existing collective mobilization goal of the $100 billion commitment through to 2025,,,pending_verification
+year,sdg,indicator,unsdg,3.5.2,3.5.2,Alcohol per capita consumption (aged 15 years and older) within a calendar year in litres of pure alcohol,,,pending_verification
+year,sdg,indicator,unsdg,4.2.2,4.2.2,"Participation rate in organized learning (one year before the official primary entry age), by sex",,,pending_verification
+year,sdg,series,unsdg,EN_WWT_GEN,6.3.1,Total wastewater generated (million m3/year),,,pending_verification
+year,sdg,series,unsdg,EN_WWT_TREAT,6.3.1,Total wastewater treated (million m3/year),,,pending_verification
+year,sdg,series,unsdg,EN_WWT_TREAT_SF,6.3.1,Total wastewater safely treated (million m3/year),,,pending_verification
+year,sdg,series,unsdg,SE_GPI_PTNPRE,4.5.1,"Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",,,pending_verification
+year,sdg,series,unsdg,SE_PRE_PARTN,4.2.2,"Participation rate in organized learning (one year before the official primary entry age), by sex (%)",,,pending_verification
+year,sdg,series,unsdg,SH_ALC_CONSPT,3.5.2,Alcohol consumption per capita (aged 15 years and older) within a calendar year (litres of pure alcohol),,,pending_verification
+years,ghe,measure,xmart,daly,daly,Disability-adjusted life years,,,pending_verification
+years,ghe,selection,xmart,daly,1140,Stroke disability-adjusted life years,ghe_daly,,published
+years,ghe,measure,xmart,yld,yld,Years lived with disability,,,pending_verification
+years,ghe,measure,xmart,yll,yll,Years of life lost,,,pending_verification
+years,gho,indicator,xmart,AD_MORT_ALL,AD_MORT_ALL,All-cause mortality rate for adolescents aged 10-19 years,,,pending_verification
+years,gho,indicator,xmart,AGE_LABOUR,AGE_LABOUR,Labour force participation rate by older people (65+ years) (SDG 8.5),,,pending_verification
+years,gho,indicator,xmart,AGE_LTCWORK,AGE_LTCWORK,Formal long-term care workers in institutions per 100 population aged 65 years old and over,,,pending_verification
+years,gho,indicator,xmart,AGE_LTCWORKHOME,AGE_LTCWORKHOME,Formal long-term care workers at home per 100 population aged 65 years old and over,,,pending_verification
+years,gho,indicator,xmart,AGE_OVER60,AGE_OVER60,Number of persons aged over 60 years or over (thousands),,,pending_verification
+years,gho,indicator,xmart,AGE_OVER60PCT,AGE_OVER60PCT,Percentage of total population aged 60 years or over,,,pending_verification
+years,gho,indicator,xmart,AGE_OVER80PCT,AGE_OVER80PCT,Percentage of total population aged 80 years or over,,,pending_verification
+years,gho,indicator,xmart,AGE_YLD,AGE_YLD,Years of healthy life lost due to disability (YLD),,,pending_verification
+years,gho,indicator,legacy,AIR_10,AIR_10,Ambient air pollution attributable DALYs per 100'000 children under 5 years,,,pending_verification
+years,gho,indicator,legacy,AIR_12,AIR_12,Household air pollution attributable deaths in children under 5 years,,,pending_verification
+years,gho,indicator,legacy,AIR_14,AIR_14,Household air pollution attributable deaths per 100'000 children under 5 years,,,pending_verification
+years,gho,indicator,legacy,AIR_16,AIR_16,Household air pollution attributable DALYs in children under 5 years,,,pending_verification
+years,gho,indicator,legacy,AIR_18,AIR_18,Household air pollution attributable DALYs per 100'000 children under 5 years,,,pending_verification
+years,gho,indicator,legacy,AIR_36,AIR_36,Joint effects of air pollution attributable deaths in children under 5 years,,,pending_verification
+years,gho,indicator,legacy,AIR_4,AIR_4,Ambient air pollution attributable deaths in children under 5 years,,,pending_verification
+years,gho,indicator,legacy,AIR_6,AIR_6,Ambient air pollution attributable deaths per 100'000 children under 5 years,,,pending_verification
+years,gho,indicator,legacy,AIR_63,AIR_63,Household and ambient air pollution attributable DALYs in children under 5 years ('000),,,pending_verification
+years,gho,indicator,legacy,AIR_8,AIR_8,Ambient air pollution attributable DALYs in children under 5 years,,,pending_verification
+years,gho,indicator,xmart,BC_CPAMM,BC_CPAMM,Contraceptive prevalence - any modern method (among women aged 15-49 years),,,pending_verification
+years,gho,indicator,xmart,BC_FPSMM,BC_FPSMM,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (SDG 3.7.1),,,pending_verification
+years,gho,indicator,legacy,CCO_WHS9_85,CCO_WHS9_85,Literacy rate among adults aged >= 15 years (%),,,pending_verification
+years,gho,indicator,legacy,CC_5,CC_5,Climate change attributable deaths ('000) in children under 5 years,,,pending_verification
+years,gho,indicator,legacy,CC_6,CC_6,Climate change attributable deaths per 100'000 children under 5 years,,,pending_verification
+years,gho,indicator,legacy,CC_7,CC_7,Climate change attributable DALYs ('000) in children under 5 years,,,pending_verification
+years,gho,indicator,legacy,CC_8,CC_8,Climate change attributable DALYs per 100'000 children under 5 years,,,pending_verification
+years,gho,indicator,xmart,CC_LR,CC_LR,"Youth literacy rate, population 15-24 years (%)",,,pending_verification
+years,gho,indicator,xmart,CHILDDEATH5TO14,CHILDDEATH5TO14,Number of deaths among children 5 to 14 years of age,,,pending_verification
+years,gho,indicator,legacy,CHILDDEATH5TO14,CHILDDEATH5TO14,Number of deaths among children 5 to 14 years of age,,,pending_verification

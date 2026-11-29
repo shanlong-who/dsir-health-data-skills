@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+numbers,gho,indicator,legacy,NUTOVERWEIGHTNUM,NUTOVERWEIGHTNUM,"Overweight numbers among children under 5 years of age (thousands), model-based estimates",,,pending_verification
+numbers,gho,indicator,legacy,NUTSEVWASTINGNUM,NUTSEVWASTINGNUM,"Severe wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+numbers,gho,indicator,legacy,NUTSTUNTINGNUM,NUTSTUNTINGNUM,"Stunting numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+numbers,gho,indicator,legacy,NUTUNDERWEIGHTNUM,NUTUNDERWEIGHTNUM,"Underweight numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+numbers,gho,indicator,legacy,NUTWASTINGNUM,NUTWASTINGNUM,"Wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+numbers,gho,indicator,legacy,W19_colours_numbers_A,W19_colours_numbers_A,Cigarette packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,,,pending_verification
+numbers,gho,indicator,legacy,W19_colours_numbers_B,W19_colours_numbers_B,Other smoked tobacco packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,,,pending_verification
+numbers,gho,indicator,legacy,W19_colours_numbers_C,W19_colours_numbers_C,Smokeless tobacco packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,,,pending_verification
+numeracy,gho,indicator,legacy,SE_DEV_ONTRK,SE_DEV_ONTRK,"Children aged 36-59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development and learning (%)",,,pending_verification
+numeracy,sdg,series,unsdg,SE_DEV_ONTRK,4.2.1,"Proportion of children aged 36−59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development, and learning (% of children aged 36-59 months)",,,pending_verification
+nurses,gho,indicator,xmart,AD_17,AD_17,Continuous professional education system in place for primary health-care clinicians and/or nurses to receive specific training for adolescent health,,,pending_verification
+nurses,gho,indicator,legacy,GDO_q6x2_3,GDO_q6x2_3,Inclusion of basic dementia competencies in training of nurses,,,pending_verification
+nurses,gho,indicator,legacy,MH_7,MH_7,"Nurses working in mental health sector (per 100,000)",,,pending_verification
+nurses,gho,indicator,xmart,MN_52,MN_52,National policy recognising a distinct occupational group of midwives separate to nurses,,,pending_verification
+nurses,gho,indicator,legacy,PRISON_B9_1_NURSES_RATIO,PRISON_B9_1_NURSES_RATIO,Nurses in prisons (FTEs per 1000 prisoners),,,pending_verification
+nurses,gho,indicator,xmart,RH_11,RH_11,Continuous professional education system in place for primary health-care clinicians and/or nurses to receive specific training for sexual and reproductive health care,,,pending_verification
+nursing,gho,indicator,legacy,GDO_q4x3x4_3,GDO_q4x3x4_3,Existence of standards/ guidelines/ protocols of care in nursing & residential care facilities for people with dementia,,,pending_verification
+nursing,gho,indicator,legacy,HRH_01,HRH_01,Number of nursing personnel,,,pending_verification
+nursing,gho,indicator,legacy,HRH_24,HRH_24,Number of nursing and midwifery personnel,,,pending_verification
+nursing,gho,indicator,legacy,HRH_33,HRH_33,Nursing and midwifery personnel density (per 1000 population),,,pending_verification
+nursing,gho,indicator,xmart,HWF_0006,HWF_0006,Density of nursing and midwifery personnel (per 10 000 population),,,pending_verification
+nursing,gho,indicator,legacy,HWF_0006,HWF_0006,"Nursing and midwifery personnel (per 10,000)",,,pending_verification
+nursing,gho,indicator,legacy,HWF_0007,HWF_0007,Nursing and midwifery personnel (number),,,pending_verification
+nursing,gho,indicator,legacy,HWF_0008,HWF_0008,Nursing personnel (number),,,pending_verification
+nursing,gho,indicator,legacy,HWF_0026,HWF_0026,Nursing personnel (%),,,pending_verification
+nursing,gho,indicator,legacy,WHS6_127,WHS6_127,Number of nursing and midwifery personnel,,,pending_verification
+nursing,gho,indicator,legacy,WHS6_148,WHS6_148,Nursing and midwifery personnel density (per 10 000 population),,,pending_verification
+nut_bf_cbf,gho,indicator,legacy,NUT_BF_CBF,NUT_BF_CBF,Continued breastfeeding 12-23 months,,,pending_verification
+nut_bf_ebf,gho,indicator,legacy,NUT_BF_EBF,NUT_BF_EBF,Exclusive breastfeeding under six months,,,pending_verification
+nut_bf_ebf2d,gho,indicator,legacy,NUT_BF_EBF2D,NUT_BF_EBF2D,Exclusively breastfed for the first two days after birth,,,pending_verification
+nut_bf_ebf_numth,gho,indicator,legacy,NUT_BF_EBF_NUMTH,NUT_BF_EBF_NUMTH,Exclusive breastfeeding under six months (in thousands),,,pending_verification
+nut_bf_eibf,gho,indicator,legacy,NUT_BF_EIBF,NUT_BF_EIBF,"Early Initiation of Breastfeeding, Children born in the last 24 months",,,pending_verification
+nut_bf_evbf,gho,indicator,legacy,NUT_BF_EVBF,NUT_BF_EVBF,Ever breastfed,,,pending_verification
+nut_cf_eff,gho,indicator,legacy,NUT_CF_EFF,NUT_CF_EFF,Egg and/or Flesh Food Consumption 6-23 months,,,pending_verification
+nut_cf_isssf,gho,indicator,legacy,NUT_CF_ISSSF,NUT_CF_ISSSF,"Introduction of solid, semi-solid or soft foods 6-8 months",,,pending_verification
+nut_cf_mad,gho,indicator,legacy,NUT_CF_MAD,NUT_CF_MAD,Minimum Acceptable Diet 6-23 months,,,pending_verification
+nut_cf_mdd,gho,indicator,legacy,NUT_CF_MDD,NUT_CF_MDD,Minimum dietary diversity 6-23 months,,,pending_verification
+nut_cf_mmf,gho,indicator,legacy,NUT_CF_MMF,NUT_CF_MMF,Minimum Meal Frequency 6-23 months,,,pending_verification
+nut_cf_zvf,gho,indicator,legacy,NUT_CF_ZVF,NUT_CF_ZVF,"Zero vegetable or fruit consumption, 6-23 months",,,pending_verification
+nutoverweightnum,gho,indicator,legacy,NUTOVERWEIGHTNUM,NUTOVERWEIGHTNUM,"Overweight numbers among children under 5 years of age (thousands), model-based estimates",,,pending_verification
+nutoverweightprev,gho,indicator,xmart,NUTOVERWEIGHTPREV,NUTOVERWEIGHTPREV,Prevalence of overweight in children under 5 (%),,,pending_verification
+nutoverweightprev,gho,indicator,legacy,NUTOVERWEIGHTPREV,NUTOVERWEIGHTPREV,"Overweight prevalence among children under 5 years of age (% weight-for-height >+2 SD), model-based estimates",,,pending_verification
+nutrition,gho,indicator,legacy,NCD_CCS_DIET_AWARE,NCD_CCS_DIET_AWARE,Implementation of a nutrition public awareness program,,,pending_verification
+nutrition_2005,gho,indicator,legacy,NUTRITION_2005,NUTRITION_2005,Proportion of children aged 6-23 months who receive a minimum acceptable diet,,,pending_verification
+nutrition_564,gho,indicator,legacy,NUTRITION_564,NUTRITION_564,Children aged <5 years wasted for age (%),,,pending_verification
+nutrition_570,gho,indicator,legacy,NUTRITION_570,NUTRITION_570,Early initiation of breastfeeding (%),,,pending_verification
+nutrition_579,gho,indicator,legacy,NUTRITION_579,NUTRITION_579,Exclusive breastfeeding under 6 months (%),,,pending_verification
+nutrition_anaemia_children_num,gho,indicator,legacy,NUTRITION_ANAEMIA_CHILDREN_NUM,NUTRITION_ANAEMIA_CHILDREN_NUM,Number of children aged 6-59 months with anaemia (thousands),,,pending_verification
+nutrition_anaemia_children_prev,gho,indicator,xmart,NUTRITION_ANAEMIA_CHILDREN_PREV,NUTRITION_ANAEMIA_CHILDREN_PREV,Prevalence of anaemia among children under 5 years (%),,,pending_verification
+nutrition_anaemia_children_prev,gho,indicator,legacy,NUTRITION_ANAEMIA_CHILDREN_PREV,NUTRITION_ANAEMIA_CHILDREN_PREV,Prevalence of anaemia in children aged 6-59 months (%),,,pending_verification
+nutrition_anaemia_nonpregnant_num,gho,indicator,legacy,NUTRITION_ANAEMIA_NONPREGNANT_NUM,NUTRITION_ANAEMIA_NONPREGNANT_NUM,Number of non-pregnant women (aged 15-49 years) with anaemia (thousands),,,pending_verification
+nutrition_anaemia_nonpregnant_prev,gho,indicator,legacy,NUTRITION_ANAEMIA_NONPREGNANT_PREV,NUTRITION_ANAEMIA_NONPREGNANT_PREV,Prevalence of anaemia in non-pregnant women (aged 15-49) (%),,,pending_verification
+nutrition_anaemia_pregnant_num,gho,indicator,legacy,NUTRITION_ANAEMIA_PREGNANT_NUM,NUTRITION_ANAEMIA_PREGNANT_NUM,Number of pregnant women (aged 15-49 years) with anaemia (thousands),,,pending_verification
+nutrition_anaemia_pregnant_prev,gho,indicator,legacy,NUTRITION_ANAEMIA_PREGNANT_PREV,NUTRITION_ANAEMIA_PREGNANT_PREV,Prevalence of anaemia in pregnant women (aged 15-49) (%),,,pending_verification
+nutrition_anaemia_reproductiveage_num,gho,indicator,legacy,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_NUM,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_NUM,Number of women of reproductive age (aged 15-49 years) with anaemia (thousands),,,pending_verification
+nutrition_anaemia_reproductiveage_prev,gho,indicator,xmart,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV,Prevalence of anaemia in women aged 15 to 49 (%),,,pending_verification
+nutrition_anaemia_reproductiveage_prev,gho,indicator,legacy,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV,Prevalence of anaemia in women of reproductive age (aged 15-49) (%),,,pending_verification
+nutrition_ane_ifa_w_90p,gho,indicator,legacy,NUTRITION_ANE_IFA_W_90P,NUTRITION_ANE_IFA_W_90P,Percentage of women consuming at least 90 iron-containing supplements during pregnancy,,,pending_verification
+nutrition_ant_haz_ne2,gho,indicator,legacy,NUTRITION_ANT_HAZ_NE2,NUTRITION_ANT_HAZ_NE2,"Stunting prevalence among children under 5 years of age (% height-for-age <-2 SD), survey-based estimates",,,pending_verification
+nutrition_ant_whz_ne2,gho,indicator,legacy,NUTRITION_ANT_WHZ_NE2,NUTRITION_ANT_WHZ_NE2,"Overweight prevalence among children under 5 years of age (% weight-for-height >+2 SD), survey-based estimates",,,pending_verification
+nutrition_voltron,gho,indicator,legacy,NUTRITION_VOLTRON,NUTRITION_VOLTRON,Chimera voltron indicator to show summary table,,,pending_verification
+nutrition_wa_2,gho,indicator,xmart,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+nutrition_wa_2,gho,indicator,legacy,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification

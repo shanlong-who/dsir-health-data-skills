@@ -1,0 +1,71 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+2.1.1,sdg,indicator,unsdg,2.1.1,2.1.1,Prevalence of undernourishment,,,pending_verification
+2.1.1,sdg,series,unsdg,SN_ITK_DEFC,2.1.1,Prevalence of undernourishment (%),,,pending_verification
+2.1.1,sdg,series,unsdg,SN_ITK_DEFCN,2.1.1,Number of undernourished people (millions),,,pending_verification
+2.1.2,sdg,indicator,unsdg,2.1.2,2.1.2,"Prevalence of moderate or severe food insecurity in the population, based on the Food Insecurity Experience Scale (FIES)",,,pending_verification
+2.1.2,sdg,series,unsdg,AG_PRD_FIESMS,2.1.2,Prevalence of moderate or severe food insecurity in the population (%),,,pending_verification
+2.1.2,sdg,series,unsdg,AG_PRD_FIESMSN,2.1.2,Population in moderate or severe food insecurity (thousands of people),,,pending_verification
+2.1.2,sdg,series,unsdg,AG_PRD_FIESS,2.1.2,Prevalence of severe food insecurity in the population (%),,,pending_verification
+2.1.2,sdg,series,unsdg,AG_PRD_FIESSN,2.1.2,Population in severe food insecurity (thousands of people),,,pending_verification
+2.2.1,sdg,indicator,unsdg,2.2.1,2.2.1,Prevalence of stunting (height for age <-2 standard deviation from the median of the World Health Organization (WHO) Child Growth Standards) among children under 5 years of age,,,pending_verification
+2.2.1,sdg,series,unsdg,SH_STA_STNT,2.2.1,Proportion of children moderately or severely stunted (%),,,pending_verification
+2.2.1,sdg,series,unsdg,SH_STA_STNTN,2.2.1,Children moderately or severely stunted (thousands),,,pending_verification
+2.2.2,sdg,indicator,unsdg,2.2.2,2.2.2,"Prevalence of malnutrition (weight for height >+2 or <-2 standard deviation from the median of the WHO Child Growth Standards) among children under 5 years of age, by type (wasting and overweight)",,,pending_verification
+2.2.2,sdg,series,unsdg,SH_STA_WAST,2.2.2,Proportion of children moderately or severely wasted (%),,,pending_verification
+2.2.2,sdg,series,unsdg,SH_STA_WASTN,2.2.2,Children moderately or severely wasted (thousands),,,pending_verification
+2.2.2,sdg,series,unsdg,SN_STA_OVWGT,2.2.2,Proportion of children moderately or severely overweight (%),,,pending_verification
+2.2.2,sdg,series,unsdg,SN_STA_OVWGTN,2.2.2,Children moderately or severely overweight (thousands),,,pending_verification
+2.2.3,sdg,indicator,unsdg,2.2.3,2.2.3,"Prevalence of anaemia in women aged 15 to 49 years, by pregnancy status (percentage)",,,pending_verification
+2.2.3,sdg,series,unsdg,SH_STA_ANEM,2.2.3,Proportion of women aged 15-49 years with anaemia (%),,,pending_verification
+2.2.3,sdg,series,unsdg,SH_STA_ANEM_NPRG,2.2.3,"Proportion of women aged 15-49 years with anaemia, non-pregnant (%)",,,pending_verification
+2.2.3,sdg,series,unsdg,SH_STA_ANEM_PREG,2.2.3,"Proportion of women aged 15-49 years with anaemia, pregnant (%)",,,pending_verification
+2.2.4,sdg,indicator,unsdg,2.2.4,2.2.4,"Prevalence of minimum dietary diversity, by population group (children aged 6 to 23 months and non-pregnant women aged 15 to 49 years)",,,pending_verification
+2.2.4,sdg,series,unsdg,SH_MDD_CHLD,2.2.4,Prevalence of minimum dietary diversity among children aged 6-23 months (%),,,pending_verification
+2.2.4,sdg,series,unsdg,SH_MDD_WMN_NPRG,2.2.4,Prevalence of minimum dietary diversity among non-pregnant women aged 15-49 years (%),,,pending_verification
+2.3.1,sdg,indicator,unsdg,2.3.1,2.3.1,Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size,,,pending_verification
+2.3.1,sdg,series,unsdg,PD_AGR_LSFP,2.3.1,"Productivity of large-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+2.3.1,sdg,series,unsdg,PD_AGR_SSFP,2.3.1,"Productivity of small-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+2.3.2,sdg,indicator,unsdg,2.3.2,2.3.2,"Average income of small-scale food producers, by sex and indigenous status",,,pending_verification
+2.3.2,sdg,series,unsdg,SI_AGR_LSFP,2.3.2,"Average income of large-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+2.3.2,sdg,series,unsdg,SI_AGR_SSFP,2.3.2,"Average income of small-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+2.4.1,sdg,indicator,unsdg,2.4.1,2.4.1,Proportion of agricultural area under productive and sustainable agriculture,,,pending_verification
+2.4.1,sdg,series,unsdg,AG_LND_AGRBIO,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of use of agro-biodiversity supportive practices (%),,,pending_verification
+2.4.1,sdg,series,unsdg,AG_LND_AGRWAG,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of wage rate in agriculture (%),,,pending_verification
+2.4.1,sdg,series,unsdg,AG_LND_FERTMG,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of management of fertilizers (%),,,pending_verification
+2.4.1,sdg,series,unsdg,AG_LND_FIES,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of food security (%),,,pending_verification
+2.4.1,sdg,series,unsdg,AG_LND_FOVH,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of farm output value per hectare (%),,,pending_verification
+2.4.1,sdg,series,unsdg,AG_LND_H2OAVAIL,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of variation in water availability (%),,,pending_verification
+2.4.1,sdg,series,unsdg,AG_LND_LNDSTR,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of secure tenure rights to agricultural land (%),,,pending_verification
+2.4.1,sdg,series,unsdg,AG_LND_NFI,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of net farm income (%),,,pending_verification
+2.4.1,sdg,series,unsdg,AG_LND_PSTCDSMG,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of management of pesticides (%),,,pending_verification
+2.4.1,sdg,series,unsdg,AG_LND_RMM,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of risk mitigation mechanisms (%),,,pending_verification
+2.4.1,sdg,series,unsdg,AG_LND_SDGRD,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of soil degradation (%),,,pending_verification
+2.4.1,sdg,series,unsdg,AG_LND_SUST,2.4.1,Proportion of agricultural area under productive and sustainable agriculture (%),,,pending_verification
+2.4.1,sdg,series,unsdg,AG_LND_SUST_PRXCSS,2.4.1,"[PROXY] Progress toward productive and sustainable agriculture, current status score",,,pending_verification
+2.4.1,sdg,series,unsdg,AG_LND_SUST_PRXTS,2.4.1,"[PROXY] Progress toward productive and sustainable agriculture, trend score",,,pending_verification
+2.5.1,sdg,indicator,unsdg,2.5.1,2.5.1,Number of (a) plant and (b) animal genetic resources for food and agriculture secured in either medium- or long-term conservation facilities,,,pending_verification
+2.5.1,sdg,series,unsdg,ER_GRF_ANIMKPT,2.5.1,Number of local breeds kept in the country,,,pending_verification
+2.5.1,sdg,series,unsdg,ER_GRF_ANIMKPT_TRB,2.5.1,Number of transboundary breeds (including extinct ones),,,pending_verification
+2.5.1,sdg,series,unsdg,ER_GRF_ANIMRCNTN,2.5.1,Number of local breeds for which sufficient genetic resources are stored for reconstitution,,,pending_verification
+2.5.1,sdg,series,unsdg,ER_GRF_ANIMRCNTN_TRB,2.5.1,Number of transboundary breeds for which sufficient genetic resources are stored for reconstitution,,,pending_verification
+2.5.1,sdg,series,unsdg,ER_GRF_PLNTSTOR,2.5.1,Plant genetic resources accessions stored ex situ (number),,,pending_verification
+2.5.2,sdg,indicator,unsdg,2.5.2,2.5.2,Proportion of local and transboundary breeds classified as being at risk of extinction,,,pending_verification
+2.5.2,sdg,series,unsdg,ER_NOEX_LBREDN,2.5.2,Number of local breeds (not extinct) (number),,,pending_verification
+2.5.2,sdg,series,unsdg,ER_NOEX_TRBBREDN,2.5.2,Number of transboundary breeds (not extinct) (number),,,pending_verification
+2.5.2,sdg,series,unsdg,ER_RSK_LBREDS,2.5.2,Proportion of local breeds classified as being at risk of extinction as a share of local breeds with known level of extinction risk (%),,,pending_verification
+2.5.2,sdg,series,unsdg,ER_RSK_TRBBREDS,2.5.2,Proportion of transboundary breeds classified as being at risk of extinction as a share of local breeds with known level of extinction risk (%),,,pending_verification
+2.5.2,sdg,series,unsdg,ER_UNK_LBREDN,2.5.2,Number of local breeds with unknown risk status (number),,,pending_verification
+2.5.2,sdg,series,unsdg,ER_UNK_TRBBREDN,2.5.2,Number of transboundary breeds with unknown risk status (number),,,pending_verification
+2.a.1,sdg,indicator,unsdg,2.a.1,2.a.1,The agriculture orientation index for government expenditures,,,pending_verification
+2.a.1,sdg,series,unsdg,AG_PRD_AGVAS,2.a.1,Agriculture value added share of GDP (%),,,pending_verification
+2.a.1,sdg,series,unsdg,AG_PRD_ORTIND,2.a.1,Agriculture orientation index for government expenditures,,,pending_verification
+2.a.1,sdg,series,unsdg,AG_XPD_AGSGB,2.a.1,Agriculture share of Government Expenditure (%),,,pending_verification
+2.a.2,sdg,indicator,unsdg,2.a.2,2.a.2,Total official flows (official development assistance plus other official flows) to the agriculture sector,,,pending_verification
+2.a.2,sdg,series,unsdg,DC_TOF_AGRL,2.a.2,"Total official flows (disbursements) for agriculture, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+2.b.1,sdg,indicator,unsdg,2.b.1,2.b.1,Agricultural export subsidies,,,pending_verification
+2.b.1,sdg,series,unsdg,AG_PRD_XSUBDY,2.b.1,Agricultural export subsidies (millions of current United States dollars),,,pending_verification
+2.c.1,sdg,indicator,unsdg,2.c.1,2.c.1,Indicator of food price anomalies,,,pending_verification
+2.c.1,sdg,series,unsdg,AG_FPA_CFPI,2.c.1,"Indicator of Food Price Anomalies (IFPA), by Consumer Food Price Index",,,pending_verification
+2.c.1,sdg,series,unsdg,AG_FPA_COMM,2.c.1,"Indicator of Food Price Anomalies (IFPA), by type of product",,,pending_verification
+2.c.1,sdg,series,unsdg,AG_FPA_HMFP,2.c.1,"Proportion of countries recording abnormally high or moderately high food prices, according to the Indicator of Food Price Anomalies (%)",,,pending_verification
+20,ghe,cause,xmart,20,20,Infectious and parasitic diseases,,,pending_verification

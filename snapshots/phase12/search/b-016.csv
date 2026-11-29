@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+bp_05,gho,indicator,legacy,BP_05,BP_05,Mean systolic blood pressure (crude estimate),,,pending_verification
+bp_06,gho,indicator,legacy,BP_06,BP_06,Mean systolic blood pressure (age-standardized estimate),,,pending_verification
+bq,gho,indicator,legacy,RADON_Q501_1,RADON_Q501_1,Reference level for dwellings (Bq/m3),,,pending_verification
+bq,gho,indicator,legacy,RADON_Q502_1,RADON_Q502_1,Reference level for buildings with high public occupancy (Bq/m3),,,pending_verification
+bq,gho,indicator,legacy,RADON_Q503_1,RADON_Q503_1,Reference level for workplaces (Bq/m3),,,pending_verification
+br,gho,indicator,xmart,ABORTION_INDUCED,ABORTION_INDUCED,National guidelines for induced abortion<br>(WHO Global Abortion Policies Database),,,pending_verification
+br,gho,indicator,xmart,ABORTION_POSTCARE,ABORTION_POSTCARE,National guidelines for post-abortion care<br>(WHO Global Abortion Policies Database),,,pending_verification
+br,gho,indicator,xmart,CRC,CRC,Country has ratified the Convention on the Rights of the Child<br>(UN Treaty Body Database),,,pending_verification
+brain,ghe,cause,xmart,751,751,Brain and nervous system cancers,,,pending_verification
+branch,gho,indicator,legacy,GDO_q1x1x1,GDO_q1x1x1,"Inclusion of dementia in a branch of government [health, ageing, social services, mental health, noncommunicable disease]",,,pending_verification
+branch,gho,indicator,legacy,NCD_CCS_NCDUnit_Operational,NCD_CCS_NCDUnit_Operational,"Existence of an Operational Unit, Branch, or Dept. in Ministry of Health with responsibility for NCDs",,,pending_verification
+branches,gho,indicator,legacy,GDO_q11x2x2_1,GDO_q11x2x2_1,Dementia nongovernmental organization office branches (Sub-national),,,pending_verification
+branches,gho,indicator,legacy,GDO_q11x2x2_2,GDO_q11x2x2_2,Dementia nongovernmental organization office branches (Local),,,pending_verification
+branches,gho,indicator,legacy,GDO_q11x2x2_3,GDO_q11x2x2_3,Dementia nongovernmental organization office branches (National only),,,pending_verification
+branches,sdg,indicator,unsdg,8.10.1,8.10.1,"(a) Number of commercial bank branches per 100,000 adults and (b) number of automated teller machines (ATMs) per 100,000 adults",,,pending_verification
+branches,sdg,series,unsdg,FB_CBK_BRCH,8.10.1,"Number of commercial bank branches per 100,000 adults",,,pending_verification
+brand,gho,indicator,legacy,E11_brand_stretching,E11_brand_stretching,Ban on non-tobacco goods AND services identified with tobacco brand names,,,pending_verification
+brand,gho,indicator,legacy,E11_compliance,E11_compliance,Compliance of ban on non-tobacco goods AND services identified with tobacco brand names,,,pending_verification
+brand,gho,indicator,legacy,E12_brand_sharing,E12_brand_sharing,Ban on brand name of non-tobacco products used for tobacco product,,,pending_verification
+brand,gho,indicator,legacy,E12_compliance,E12_compliance,Compliance of ban on brand name of non-tobacco products used for tobacco product,,,pending_verification
+brand,gho,indicator,legacy,E_compl_e11,E_compl_e11,Compliance with ban on use of brand name of non-tobacco product for tobacco product (score),,,pending_verification
+brand,gho,indicator,legacy,E_compl_e12,E_compl_e12,Compliance with ban on indentifying non-tobacco products with tobacco brand names (score),,,pending_verification
+brand,gho,indicator,legacy,R_Ad_val_estimate,R_Ad_val_estimate,Most sold brand of cigarettes - taxes as a % of price - ad valorem excise,,,pending_verification
+brand,gho,indicator,legacy,R_Curr_lowest_cost,R_Curr_lowest_cost,Cheapest brand of cigarettes - currency reported,,,pending_verification
+brand,gho,indicator,legacy,R_Curr_mp,R_Curr_mp,Most sold brand of cigarettes - currency reported,,,pending_verification
+brand,gho,indicator,legacy,R_Curr_premium_cost,R_Curr_premium_cost,Premium brand of cigarettes - currency reported,,,pending_verification
+brand,gho,indicator,legacy,R_Other_estimate,R_Other_estimate,Most sold brand of cigarettes - taxes as a % of price - other taxes,,,pending_verification
+brand,gho,indicator,legacy,R_Price_lowest_cost_estimate,R_Price_lowest_cost_estimate,Cheapest brand of cigarettes - price in currency reported,,,pending_verification
+brand,gho,indicator,legacy,R_Price_lowest_cost_ppp,R_Price_lowest_cost_ppp,Cheapest brand of cigarettes - price in PPP$,,,pending_verification
+brand,gho,indicator,legacy,R_Price_lowest_cost_usd,R_Price_lowest_cost_usd,Cheapest brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+brand,gho,indicator,legacy,R_Price_mp_estimate,R_Price_mp_estimate,Most sold brand of cigarettes - price in currency reported,,,pending_verification
+brand,gho,indicator,legacy,R_Price_mp_estimate_ppp,R_Price_mp_estimate_ppp,Most sold brand of cigarettes - price in PPP$,,,pending_verification
+brand,gho,indicator,legacy,R_Price_mp_estimate_usd,R_Price_mp_estimate_usd,Most sold brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+brand,gho,indicator,legacy,R_Price_premium_estimate,R_Price_premium_estimate,Premium brand of cigarettes - price in currency reported,,,pending_verification
+brand,gho,indicator,legacy,R_Price_premium_ppp,R_Price_premium_ppp,Premium brand of cigarettes - price in international dollars,,,pending_verification
+brand,gho,indicator,legacy,R_Price_premium_usd,R_Price_premium_usd,Premium brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+brand,gho,indicator,legacy,R_Sp_excise_estimate,R_Sp_excise_estimate,Most sold brand of cigarettes - taxes as a % of price - specific excise,,,pending_verification
+brand,gho,indicator,legacy,R_VAT_estimate,R_VAT_estimate,Most sold brand of cigarettes - taxes as a % of price - value added tax,,,pending_verification
+brand,gho,indicator,legacy,R_afford_gdp,R_afford_gdp,Affordability - percentage of GDP per capita required to purchase 2000 cigarettes of the most sold brand,,,pending_verification
+brand,gho,indicator,legacy,R_afford_inflation_adjusted_price_lcu,R_afford_inflation_adjusted_price_lcu,Inflation-adjusted prices for most sold brand of cigarettes: Price in local currency adjusted by year on year changes in average consumer prices in each country,,,pending_verification
+brand,gho,indicator,legacy,R_afford_inflation_adjusted_price_ppp,R_afford_inflation_adjusted_price_ppp,Inflation-adjusted prices for most sold brand of cigarettes: Prices in purchasing power parity adjusted by year on year changes in average consumer prices in the United States of America,,,pending_verification
+brand,gho,indicator,legacy,R_afford_price_dispersion,R_afford_price_dispersion,Tobacco tax structure: Price dispersion: Share of cheapest brand price in premium brand price (%) (the higher the % the smaller the gap),,,pending_verification
+brand,gho,indicator,legacy,R_afford_price_gap_decreased,R_afford_price_gap_decreased,Tobacco tax structure: Price gap decreased over the last two years (cheapest brand of cigarettes versus the premium brand),,,pending_verification
+brand,gho,indicator,legacy,R_imp_duty_estimate,R_imp_duty_estimate,Most sold brand of cigarettes - taxes as a % of price - import duties,,,pending_verification
+brand,gho,indicator,legacy,R_total_tax_estimate,R_total_tax_estimate,Most sold brand of cigarettes - taxes as a % of price - total tax,,,pending_verification
+brand,gho,indicator,legacy,R_type_variant,R_type_variant,Most sold brand of other tobacco type,,,pending_verification
+brand,gho,indicator,legacy,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,Tobacco Raise taxes: Inflation-adjusted prices for most sold brand of cigarettes,,,pending_verification
+brand,gho,indicator,legacy,W21_emissions_A,W21_emissions_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+brand,gho,indicator,legacy,W21_emissions_B,W21_emissions_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+brand,gho,indicator,legacy,W21_emissions_quant_A,W21_emissions_quant_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+brand,gho,indicator,legacy,W21_emissions_quant_B,W21_emissions_quant_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+brand,gho,indicator,legacy,W21_emissions_quant_C,W21_emissions_quant_C,Smokeless tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+brand,gho,indicator,legacy,W26_plainSPACEpackaging_A,W26_plainSPACEpackaging_A,Plain packaging of cigarettes is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+brand,gho,indicator,legacy,W26_plain_packaging_A,W26_plain_packaging_A,Plain packaging of cigarettes is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+brand,gho,indicator,legacy,W26_plain_packaging_B,W26_plain_packaging_B,Plain packaging of other smoked tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+brand,gho,indicator,legacy,W26_plain_packaging_C,W26_plain_packaging_C,Plain packaging of smokeless tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+brands,gho,indicator,legacy,E13_brand_placement,E13_brand_placement,Ban on appearance of tobacco brands in TV and/or films (product placement),,,pending_verification
+brands,gho,indicator,legacy,E13_compliance,E13_compliance,Compliance of ban on appearance of tobacco brands in TV and/or films (product placement),,,pending_verification

@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+direct,sdg,series,unsdg,VC_DSR_CILN,1.5.2,Direct economic loss resulting from damaged or destroyed critical infrastructure attributed to disasters (current United States dollars),,,pending_verification
+direct,sdg,series,unsdg,VC_DSR_CILN,11.5.2,Direct economic loss resulting from damaged or destroyed critical infrastructure attributed to disasters (current United States dollars),,,pending_verification
+direct,sdg,series,unsdg,VC_DSR_DDPA,1.5.2,Direct economic loss to other damaged or destroyed productive assets attributed to disasters (current United States dollars),,,pending_verification
+direct,sdg,series,unsdg,VC_DSR_DDPA,11.5.2,Direct economic loss to other damaged or destroyed productive assets attributed to disasters (current United States dollars),,,pending_verification
+direct,sdg,series,unsdg,VC_DSR_GDPLS,1.5.2,Direct economic loss attributed to disasters (current United States dollars),,,pending_verification
+direct,sdg,series,unsdg,VC_DSR_GDPLS,11.5.2,Direct economic loss attributed to disasters (current United States dollars),,,pending_verification
+direct,sdg,series,unsdg,VC_DSR_HOLH,1.5.2,Direct economic loss in the housing sector attributed to disasters (current United States dollars),,,pending_verification
+direct,sdg,series,unsdg,VC_DSR_HOLH,11.5.2,Direct economic loss in the housing sector attributed to disasters (current United States dollars),,,pending_verification
+direct,sdg,series,unsdg,VC_DSR_LSGP,1.5.2,Direct economic loss attributed to disasters relative to GDP (%),,,pending_verification
+direct,sdg,series,unsdg,VC_DSR_LSGP,11.5.2,Direct economic loss attributed to disasters relative to GDP (%),,,pending_verification
+directed,gho,indicator,legacy,E18_csr_anti_tobacco_media,E18_csr_anti_tobacco_media,"Ban on tobacco companies funding or making contributions (including in-kind contributions) to smoking prevention media campaigns, including those directed at youth",,,pending_verification
+directives,gho,indicator,legacy,GDO_q3x4_1,GDO_q3x4_1,Existence of legislation for advanced care directives for people with dementia,,,pending_verification
+directives,gho,indicator,legacy,GDO_q4x3x4_1,GDO_q4x3x4_1,"Existence of standards/ guidelines/ protocols for advance care directives, power of attorney or guardianship for people with dementia",,,pending_verification
+directly,sdg,indicator,unsdg,1.5.1,1.5.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+directly,sdg,indicator,unsdg,11.5.1,11.5.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+directly,sdg,indicator,unsdg,13.1.1,13.1.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+directly,sdg,series,unsdg,VC_DSR_DAFF,1.5.1,"Number of directly affected persons attributed to disasters per 100,000 population (number)",,,pending_verification
+directly,sdg,series,unsdg,VC_DSR_DAFF,11.5.1,"Number of directly affected persons attributed to disasters per 100,000 population (number)",,,pending_verification
+directly,sdg,series,unsdg,VC_DSR_DAFF,13.1.1,"Number of directly affected persons attributed to disasters per 100,000 population (number)",,,pending_verification
+disabilities,sdg,indicator,unsdg,1.3.1,1.3.1,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",,,pending_verification
+disabilities,sdg,indicator,unsdg,10.2.1,10.2.1,"Proportion of people living below 50 per cent of median income, by sex, age and persons with disabilities",,,pending_verification
+disabilities,sdg,indicator,unsdg,11.2.1,11.2.1,"Proportion of population that has convenient access to public transport, by sex, age and persons with disabilities",,,pending_verification
+disabilities,sdg,indicator,unsdg,11.7.1,11.7.1,"Average share of the built-up area of cities that is open space for public use for all, by sex, age and persons with disabilities",,,pending_verification
+disabilities,sdg,indicator,unsdg,16.7.1,16.7.1,"Proportions of positions in national and local institutions, including (a) the legislatures; (b) the public service; and (c) the judiciary, compared to national distributions, by sex, age, persons with disabilities and population groups",,,pending_verification
+disabilities,sdg,indicator,unsdg,8.5.1,8.5.1,"Average hourly earnings of employees, by sex, age, occupation and persons with disabilities",,,pending_verification
+disabilities,sdg,indicator,unsdg,8.5.2,8.5.2,"Unemployment rate, by sex, age and persons with disabilities",,,pending_verification
+disabilities,sdg,series,unsdg,SE_INF_DSBL,4.a.1,"Proportion of schools with access to adapted infrastructure and materials for students with disabilities, by education level (%)",,,pending_verification
+disabilities,sdg,series,unsdg,SI_COV_DISAB,1.3.1,"[ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",,,pending_verification
+disability,ghe,cause,xmart,920,920,Idiopathic intellectual disability,,,pending_verification
+disability,ghe,measure,xmart,daly,daly,Disability-adjusted life years,,,pending_verification
+disability,ghe,selection,xmart,daly,1140,Stroke disability-adjusted life years,ghe_daly,,published
+disability,ghe,measure,xmart,yld,yld,Years lived with disability,,,pending_verification
+disability,gho,indicator,xmart,AGE_YLD,AGE_YLD,Years of healthy life lost due to disability (YLD),,,pending_verification
+disability,gho,indicator,xmart,CH_DALY,CH_DALY,Disability-adjusted life year (DALY) estimates for 0-4 year olds,,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_DALY,FOODBORNE_DALY,Foodborne disability-adjusted life years,,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_DALY_100k,FOODBORNE_DALY_100k,Foodborne disability-adjusted life years per 100 000,,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_DALY_100k_GE5,FOODBORNE_DALY_100k_GE5,"Foodborne disability-adjusted life years per 100 000, aged 5 years and above",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_DALY_100k_LT5,FOODBORNE_DALY_100k_LT5,"Foodborne disability-adjusted life years per 100 000, aged less than 5 years",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_DALY_100k_TOTAL,FOODBORNE_DALY_100k_TOTAL,"Foodborne disability-adjusted life years per 100 000, all ages",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_DALY_CASE,FOODBORNE_DALY_CASE,Foodborne disability-adjusted life years per case,,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_DALY_CASE_GE5,FOODBORNE_DALY_CASE_GE5,"Foodborne disability-adjusted life years per case, aged 5 years and above",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_DALY_CASE_LT5,FOODBORNE_DALY_CASE_LT5,"Foodborne disability-adjusted life years per case, aged less than 5 years",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_DALY_CASE_TOTAL,FOODBORNE_DALY_CASE_TOTAL,"Foodborne disability-adjusted life years per case, all ages",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_DALY_GE5,FOODBORNE_DALY_GE5,"Foodborne disability-adjusted life years, aged 5 years and above",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_DALY_LT5,FOODBORNE_DALY_LT5,"Foodborne disability-adjusted life years, aged less than 5 years",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_DALY_TOTAL,FOODBORNE_DALY_TOTAL,"Foodborne disability-adjusted life years, all ages",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_YLD,FOODBORNE_YLD,Foodborne years lived with disability,,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_YLD_100K,FOODBORNE_YLD_100K,Foodborne years lived with disability per 100 000,,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_YLD_100K_GE5,FOODBORNE_YLD_100K_GE5,"Foodborne years lived with disability per 100 000, aged 5 years and above",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_YLD_100K_LT5,FOODBORNE_YLD_100K_LT5,"Foodborne years lived with disability per 100 000, aged less than 5 years",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_YLD_100K_TOTAL,FOODBORNE_YLD_100K_TOTAL,"Foodborne years lived with disability per 100 000, all ages",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_YLD_CASE,FOODBORNE_YLD_CASE,Foodborne years lived with disability per case,,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_YLD_CASE_GE5,FOODBORNE_YLD_CASE_GE5,"Foodborne years lived with disability per case, aged 5 years and above",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_YLD_CASE_LT5,FOODBORNE_YLD_CASE_LT5,"Foodborne years lived with disability per case, aged less than 5 years",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_YLD_CASE_TOTAL,FOODBORNE_YLD_CASE_TOTAL,"Foodborne years lived with disability per case, all ages",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_YLD_GE5,FOODBORNE_YLD_GE5,"Foodborne years lived with disability, aged 5 years and above",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_YLD_LT5,FOODBORNE_YLD_LT5,"Foodborne years lived with disability, aged less than 5 years",,,pending_verification
+disability,gho,indicator,legacy,FOODBORNE_YLD_TOTAL,FOODBORNE_YLD_TOTAL,"Foodborne years lived with disability, all ages",,,pending_verification
+disability,gho,indicator,legacy,GDO_Q2x2x1_DISAB,GDO_Q2x2x1_DISAB,Identification of other plans in which dementia is integrated (Disability),,,pending_verification
+disability,gho,indicator,legacy,GHE_DALYNUM,GHE_DALYNUM,Disability-adjusted life years (DALYs),,,pending_verification
+disability,gho,indicator,legacy,GHE_DALYRATE,GHE_DALYRATE,Disability-adjusted life years (DALYs) (per 100 000 population),,,pending_verification
+disability,gho,indicator,legacy,GHE_YLDNUM,GHE_YLDNUM,Years of healthy life lost due to disability (YLDs),,,pending_verification
+disability,gho,indicator,legacy,GHE_YLDRATE,GHE_YLDRATE,Years of healthy life lost due to disability (YLDs) (per 100 000 population),,,pending_verification
+disability,gho,indicator,legacy,HAZARD_DALY_GE5,HAZARD_DALY_GE5,"Disability-adjusted life years caused by hazards, aged 5 years and above",,,pending_verification
+disability,gho,indicator,legacy,HAZARD_DALY_LT5,HAZARD_DALY_LT5,"Disability-adjusted life years caused by hazards, aged less than 5 years",,,pending_verification

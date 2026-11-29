@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+tb,gho,indicator,xmart,TB_dst_rlt_prct,TB_dst_rlt_prct,TB_dst_rlt_prct,,,pending_verification
+tb,gho,indicator,xmart,TB_e_attr_risk_num,TB_e_attr_risk_num,TB_e_attr_risk_num,,,pending_verification
+tb,gho,indicator,xmart,TB_e_inc_agesex_100k,TB_e_inc_agesex_100k,TB incidence rate by age and sex per 100 000 population,,,pending_verification
+tb,gho,indicator,xmart,TB_e_inc_agesex_num,TB_e_inc_agesex_num,TB incidence by age and sex,,,pending_verification
+tb,gho,indicator,legacy,TB_e_inc_rr_num,TB_e_inc_rr_num,"Tuberculosis: rifampicin-resistant TB incidence, number",,,pending_verification
+tb,gho,indicator,xmart,TB_e_inc_tbhiv_100k,TB_e_inc_tbhiv_100k,HIV-positive TB incidence,,,pending_verification
+tb,gho,indicator,xmart,TB_e_inc_tbhiv_num,TB_e_inc_tbhiv_num,HIV-positive TB incidence,,,pending_verification
+tb,gho,indicator,legacy,TB_e_mdr_num,TB_e_mdr_num,Estimated MDR-TB cases among notified pulmonary TB cases,,,pending_verification
+tb,gho,indicator,xmart,TB_e_mort_100k,TB_e_mort_100k,HIV-negative TB mortality,,,pending_verification
+tb,gho,indicator,xmart,TB_e_mort_agesex_100k,TB_e_mort_agesex_100k,TB mortality rate by age and sex per 100 000 population,,,pending_verification
+tb,gho,indicator,xmart,TB_e_mort_agesex_num,TB_e_mort_agesex_num,Number of TB deaths by age and sex excluding TB/HIV deaths,,,pending_verification
+tb,gho,indicator,xmart,TB_e_mort_change_1520_prct,TB_e_mort_change_1520_prct,change in number of TB deaths between 2015 and 2024,,,pending_verification
+tb,gho,indicator,xmart,TB_e_mort_num,TB_e_mort_num,HIV-negative TB mortality,,,pending_verification
+tb,gho,indicator,xmart,TB_e_rr_100k,TB_e_rr_100k,Estimated rifampicin-resistant TB incidence rate per 100 000 population,,,pending_verification
+tb,gho,indicator,xmart,TB_e_rr_num,TB_e_rr_num,Estimated number of incident cases of rifampicin-resistant TB,,,pending_verification
+tb,gho,indicator,xmart,TB_e_rr_prct,TB_e_rr_prct,Estimated percentage of TB cases with rifampicin resistance,,,pending_verification
+tb,gho,indicator,xmart,TB_e_tbhiv_prct,TB_e_tbhiv_prct,Estimated HIV percentage among new and relapse TB,,,pending_verification
+tb,gho,indicator,xmart,TB_e_tx_coverage_prct,TB_e_tx_coverage_prct,TB treatment coverage,,,pending_verification
+tb,gho,indicator,xmart,TB_enrol_tx_prct,TB_enrol_tx_prct,TB_enrol_tx_prct,,,pending_verification
+tb,gho,indicator,xmart,TB_fao_foodinsecur_modsev_prct,TB_fao_foodinsecur_modsev_prct,TB_fao_foodinsecur_modsev_prct,,,pending_verification
+tb,gho,indicator,xmart,TB_fqr_num,TB_fqr_num,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+tb,gho,indicator,xmart,TB_fqr_prct,TB_fqr_prct,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+tb,gho,indicator,xmart,TB_fund_rcvd_exp_money,TB_fund_rcvd_exp_money,TB_fund_rcvd_exp_money,,,pending_verification
+tb,gho,indicator,xmart,TB_fund_rcvd_money,TB_fund_rcvd_money,TB_fund_rcvd_money,,,pending_verification
+tb,gho,indicator,xmart,TB_hdst_prct,TB_hdst_prct,People diagnosed with bacteriologically confirmed pulmonary TB who had isoniazid susceptibility testing performed,,,pending_verification
+tb,gho,indicator,xmart,TB_hiv_all_tpt_completed_prct,TB_hiv_all_tpt_completed_prct,Percentage of people living with HIV who completed TB preventive treatment,,,pending_verification
+tb,gho,indicator,legacy,TB_hiv_art_pct,TB_hiv_art_pct,HIV-positive TB patients on ART (antiretroviral therapy) (%),,,pending_verification
+tb,gho,indicator,xmart,TB_hiv_art_prct,TB_hiv_art_prct,"Percentage of HIV-positive TB patients started or continued on ART during the reporting period, among new and recurrent TB patients recorded as HIV-positive during the reporting period.",,,pending_verification
+tb,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+tb,gho,indicator,legacy,TB_hiv_cpt_pct,TB_hiv_cpt_pct,HIV-positive TB patients on CPT (co-trimoxazole preventive therapy) (%),,,pending_verification
+tb,gho,indicator,xmart,TB_hivtest_hivpos_prct,TB_hivtest_hivpos_prct,"Percentage of people diagnosed with a new episode of TB whose HIV status was documented, among them percentage of people who were HIV-positive.",,,pending_verification
+tb,gho,indicator,legacy,TB_hivtest_pct,TB_hivtest_pct,TB patients with known HIV status (%),,,pending_verification
+tb,gho,indicator,legacy,TB_hivtest_pos_pct,TB_hivtest_pos_pct,Tested TB patients HIV-positive (%),,,pending_verification
+tb,gho,indicator,xmart,TB_hr_rs_num,TB_hr_rs_num,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+tb,gho,indicator,xmart,TB_hr_rs_prct,TB_hr_rs_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+tb,gho,indicator,xmart,TB_ilo_socprot_exp_gdp_prct,TB_ilo_socprot_exp_gdp_prct,TB_ilo_socprot_exp_gdp_prct,,,pending_verification
+tb,gho,indicator,xmart,TB_is_e_dx_prct,TB_is_e_dx_prct,"Estimated proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP among estimated incident number of TB patients in the same period.Indicator name ​",,,pending_verification
+tb,gho,indicator,xmart,TB_is_e_inc_100k,TB_is_e_inc_100k,The estimated number of new and recurrent TB cases arising in a given year per 100 000 population,,,pending_verification
+tb,gho,indicator,xmart,TB_is_nrep_prct,TB_is_nrep_prct,"Proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP",,,pending_verification
+tb,gho,indicator,legacy,TB_mdr,TB_mdr,Confirmed cases of MDR-TB,,,pending_verification
+tb,gho,indicator,xmart,TB_mdr_num,TB_mdr_num,TB_mdr_num,,,pending_verification
+tb,gho,indicator,xmart,TB_mdr_prct,TB_mdr_prct,TB_mdr_prct,,,pending_verification
+tb,gho,indicator,legacy,TB_new_snuoth,TB_new_snuoth,TB new snuoth,,,pending_verification
+tb,gho,indicator,xmart,TB_newinc_con_screen_prct,TB_newinc_con_screen_prct,Percentage of household contacts (or all close contacts) who were evaluated for TB (disease or infection),,,pending_verification
+tb,gho,indicator,xmart,TB_newinc_rdx_prct,TB_newinc_rdx_prct,Percentage of people with TB who were initially tested with a WHO-recommended rapid test,,,pending_verification
+tb,gho,indicator,xmart,TB_newrel_100k,TB_newrel_100k,People diagnosed with a new episode of TB per 100 000 population,,,pending_verification
+tb,gho,indicator,xmart,TB_newrel_agesex_100k,TB_newrel_agesex_100k,People diagnosed with a new episode of TB by age and sex per 100 000 population,,,pending_verification
+tb,gho,indicator,xmart,TB_newrel_est_rr,TB_newrel_est_rr,Rate ratio of estimated TB incident cases to notified,,,pending_verification
+tb,gho,indicator,xmart,TB_newrel_num,TB_newrel_num,number of people diagnosed with new episode of TB,,,pending_verification
+tb,gho,indicator,xmart,TB_notif_num,TB_notif_num,"Number of people diagnosed with TB (All, new and relapse, new and relapse bacteriologically confirmed, new and relapse clinically diagnosed, new and relapse extrapulmonary",,,pending_verification
+tb,gho,indicator,legacy,TB_notif_num,TB_notif_num,Number of people notified with new episode of TB in a given year,,,pending_verification
+tb,gho,indicator,legacy,TB_notif_num_agesex,TB_notif_num_agesex,Number of people diagnosed with new episode TB who by age group and sex.,,,pending_verification
+tb,gho,indicator,legacy,TB_notif_num_labconf,TB_notif_num_labconf,Number of people diagnosed with new episode of pulmonary TB who are bacteriologically confirmed.,,,pending_verification
+tb,gho,indicator,legacy,TB_notif_num_newrel_clindx,TB_notif_num_newrel_clindx,Number of people diagnosed with new episode of pulmonary TB who are clinically diagnosed.,,,pending_verification
+tb,gho,indicator,legacy,TB_notif_num_newrel_ep,TB_notif_num_newrel_ep,Number of people diagnosed with new episode of pulmonary TB who have extrapulmonary TB.,,,pending_verification
+tb,gho,indicator,xmart,TB_outcome_all_prct,TB_outcome_all_prct,Percentage of all TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+tb,gho,indicator,xmart,TB_outcome_newrel_prct,TB_outcome_newrel_prct,Treatment success rate among people diagnosed with a new episode of TB and treated for drug-susceptible TB,,,pending_verification
+tb,gho,indicator,xmart,TB_outcome_prexdr_prct,TB_outcome_prexdr_prct,Percentage of pre-XDR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+tb,gho,indicator,xmart,TB_outcome_rr_prct,TB_outcome_rr_prct,Percentage of RR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+tb,gho,indicator,xmart,TB_outcome_tbhiv_prct,TB_outcome_tbhiv_prct,Percentage of TB/HIV patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+tb,gho,indicator,xmart,TB_pcs_below_poverty_prct,TB_pcs_below_poverty_prct,Percentage of TB-affected households living below international poverty line - before TB episode and during TB episode,,,pending_verification
+tb,gho,indicator,xmart,TB_pcs_cat_total_mean,TB_pcs_cat_total_mean,Mean cost incurred by TB-affected households,,,pending_verification
+tb,gho,indicator,xmart,TB_pcs_cc_prct,TB_pcs_cc_prct,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB,,,pending_verification
+tb,gho,indicator,xmart,TB_pcs_coping_prct,TB_pcs_coping_prct,"Percent of TB-affected household that adopted coping mechanisms including dissaving, taking loans, selling household assets, and any coping mechanism",,,pending_verification
+tb,gho,indicator,xmart,TB_pcs_cost_category_indirect_prct ​,TB_pcs_cost_category_indirect_prct ​,TB_pcs_cost_category_indirect_prct ​,,,pending_verification

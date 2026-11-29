@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+mean,gho,indicator,legacy,NCD_CHOL_MEANTOTALCHOL_A,NCD_CHOL_MEANTOTALCHOL_A,"Mean total cholesterol, age-standardized",,,pending_verification
+mean,gho,indicator,legacy,NCD_CHOL_MEANTOTALCHOL_C,NCD_CHOL_MEANTOTALCHOL_C,"Mean total cholesterol, crude",,,pending_verification
+mean,gho,indicator,legacy,NCD_GLUC_01,NCD_GLUC_01,Mean fasting blood glucose (mmol/l) (age-standardized estimate),,,pending_verification
+mean,gho,indicator,legacy,NCD_GLUC_02,NCD_GLUC_02,Mean fasting blood glucose (mmol/l) (crude estimate),,,pending_verification
+mean,gho,indicator,xmart,PHYSICALACTIVITY_ADO_DAY,PHYSICALACTIVITY_ADO_DAY,"Physical activity among adolescents, mean active days per week",,,pending_verification
+mean,gho,indicator,legacy,PHYSICALACTIVITY_ADO_DAY,PHYSICALACTIVITY_ADO_DAY,"Physical activity among adolescents, mean active days per week",,,pending_verification
+mean,gho,indicator,xmart,SDGPM25,SDGPM25,Annual mean concentrations of fine particulate matter (PM2.5) in urban areas (µg/m3),,,pending_verification
+mean,gho,indicator,xmart,TB_pcs_cat_total_mean,TB_pcs_cat_total_mean,Mean cost incurred by TB-affected households,,,pending_verification
+mean,gho,indicator,xmart,TB_pcs_income_hh_mean,TB_pcs_income_hh_mean,Mean self-reported monthly household income before and during TB episode,,,pending_verification
+mean,gho,indicator,legacy,UHC_NCD_FPG,UHC_NCD_FPG,Mean fasting plasma glucose,,,pending_verification
+mean,sdg,indicator,unsdg,11.6.2,11.6.2,Annual mean levels of fine particulate matter (e.g. PM2.5 and PM10) in cities (population weighted),,,pending_verification
+mean,sdg,series,unsdg,EN_ATM_PM25,11.6.2,"Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",,,pending_verification
+means,gho,indicator,legacy,E9_compliance,E9_compliance,Compliance of ban on free distribution of tobacco products in the mail or through other means,,,pending_verification
+means,gho,indicator,legacy,E9_free_distrib,E9_free_distrib,Ban on free distribution of tobacco products in the mail or through other means,,,pending_verification
+means,gho,indicator,legacy,E_compl_e9,E_compl_e9,Compliance with ban on free distribution in mail or through other means (score),,,pending_verification
+measles,ghe,cause,xmart,150,150,Measles,,,pending_verification
+measles,gho,indicator,xmart,MCV2,MCV2,Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%),mcv2,,published
+measles,gho,indicator,legacy,MCV2,MCV2,Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+measles,gho,indicator,legacy,WHS2_168,WHS2_168,Distribution of causes of death among children aged <5 years (%) - Measles,,,pending_verification
+measles,gho,indicator,legacy,WHS3_62,WHS3_62,Measles - number of reported cases,,,pending_verification
+measles,gho,indicator,legacy,WHS8_110,WHS8_110,Measles-containing-vaccine first-dose (MCV1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+measles,gho,indicator,legacy,mslv,mslv,Measles immunization coverage among one-year-olds (%),,,pending_verification
+measles,sdg,series,unsdg,SH_ACS_MCV2,3.b.1,Proportion of the target population who received measles-containing-vaccine second-dose (MCV2) (%),,,pending_verification
+measured,gho,indicator,legacy,SCORE_INDEX_IMPROVED_HIS,SCORE_INDEX_IMPROVED_HIS,"Countries that improved health information systems, measured by the SCORE Index",,,pending_verification
+measured,sdg,indicator,unsdg,14.3.1,14.3.1,Average marine acidity (pH) measured at agreed suite of representative sampling stations,,,pending_verification
+measured,sdg,indicator,unsdg,7.3.1,7.3.1,Energy intensity measured in terms of primary energy and GDP,,,pending_verification
+measured,sdg,series,unsdg,ER_OAW_MNACD,14.3.1,Average marine acidity (pH) measured at agreed suite of representative sampling stations,,,pending_verification
+measurement,gho,indicator,legacy,NCD_CCS_BPmsmt,NCD_CCS_BPmsmt,General availability of blood pressure measurement at the primary health care level,,,pending_verification
+measurement,gho,indicator,legacy,NCD_CCS_CholMsmt,NCD_CCS_CholMsmt,General availability of total cholesterol measurement at the primary health care level,,,pending_verification
+measurement,gho,indicator,legacy,NCD_CCS_DiabetesTest,NCD_CCS_DiabetesTest,"General availability of diabetes testing (by blood glucose measurement, OGTT, or HbA1c) at the primary health care level",,,pending_verification
+measurement,gho,indicator,legacy,NCD_CCS_PeakFlow,NCD_CCS_PeakFlow,General availability of peak flow measurement at the primary health care level,,,pending_verification
+measurement,gho,indicator,legacy,NCD_CCS_diabtest,NCD_CCS_diabtest,"General availability of diabetes testing (by blood glucose measurement, OGTT) at the primary health care level",,,pending_verification
+measurement,gho,indicator,legacy,NCD_CCS_urine_strips_gluc_ketone,NCD_CCS_urine_strips_gluc_ketone,General availability of urine strips for glucose and ketone measurement at the primary health care level,,,pending_verification
+measurement,gho,indicator,legacy,RADON_Q604,RADON_Q604,Authorization/accreditation required for official radon measurement providers,,,pending_verification
+measurement,gho,indicator,legacy,RADON_Q605,RADON_Q605,Authorization/accreditation required for official radon measurement providers,,,pending_verification
+measurements,gho,indicator,legacy,AIR_3_1,AIR_3_1,Percent of urban inhabitants living in cities covered by PM measurements,,,pending_verification
+measurements,gho,indicator,legacy,RADON_Q601,RADON_Q601,Existence of official protocols for radon measurements,,,pending_verification
+measurements,gho,indicator,legacy,RADON_Q602,RADON_Q602,Radon concentration measurements for new buildings,,,pending_verification
+measurements,gho,indicator,legacy,RADON_Q603,RADON_Q603,Radon concentration measurements for existing buildings,,,pending_verification
+measurements,gho,indicator,legacy,RADON_Q802,RADON_Q802,Inclusion of radon measurements in property transactions,,,pending_verification
+measures,gho,indicator,legacy,ORALHEALTH_DENTALAMALGAMPHASEDOWN,ORALHEALTH_DENTALAMALGAMPHASEDOWN,Measures to phase down the use of dental amalgam,,,pending_verification
+measures,gho,indicator,legacy,ORALHEALTH_FREESUGARSREDUCTION,ORALHEALTH_FREESUGARSREDUCTION,Implementing policy measures aiming to reduce free sugars intake,,,pending_verification
+measures,gho,indicator,legacy,RADON_Q701,RADON_Q701,Mandatory preventive measures (new buildings),,,pending_verification
+measures,gho,indicator,legacy,RADON_Q702,RADON_Q702,Mandatory mitigation measures if legal value is exceeded (existing buildings),,,pending_verification
+measures,gho,indicator,legacy,SA_0000001650,SA_0000001650,"Standard drink measures, in grams per unit",,,pending_verification
+measures,gho,indicator,legacy,SA_0000001650_ARCHIVED,SA_0000001650_ARCHIVED,"Standard drink measures, in grams per unit",,,pending_verification
+measures,gho,indicator,legacy,SA_0000001721,SA_0000001721,Importance of measures for enhancing compliance with age limits,,,pending_verification
+measures,gho,indicator,legacy,SA_0000001721_ARCHIVED,SA_0000001721_ARCHIVED,Importance of measures for enhancing compliance with age limits,,,pending_verification
+measures,gho,indicator,legacy,SA_0000001730,SA_0000001730,Price measures,,,pending_verification
+measures,gho,indicator,legacy,SA_0000001730_ARCHIVED,SA_0000001730_ARCHIVED,Price measures,,,pending_verification
+measures,sdg,series,unsdg,ER_CBD_ABSCLRHS,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported to the Access and Benefit-Sharing Clearing-House (1 = YES; 0 = NO)",,,pending_verification
+measures,sdg,series,unsdg,ER_CBD_ORSPGRFA,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported through the Online Reporting System on Compliance of the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO)",,,pending_verification
+mechanical,ghe,cause,xmart,1575,1575,Exposure to mechanical forces,,,pending_verification
+mechanism,gho,indicator,xmart,2022_HH_3.4.5,2022_HH_3.4.5,Continuity of services for clinical bacteriology labs - mechanism to report stockouts,,,pending_verification
+mechanism,gho,indicator,xmart,2022_OH_2.3.g,2022_OH_2.3.g,Is the data analysed and used by the AMR multisector coordination mechanism for decision making across all relevant sectors and to advocate for policy changes and allocation of adequate resources?,,,pending_verification
+mechanism,gho,indicator,xmart,2022_OH_2.4.a,2022_OH_2.4.a,Does the multisector coordination mechanism meet to discuss the response to the TrACSS questionnaire before submission?,,,pending_verification
+mechanism,gho,indicator,xmart,2022_OH_2.4.b,2022_OH_2.4.b,Does the multisector coordination mechanism review current and previous year data from TrACSS as a way to monitor progress of AMR national action plan implementation?,,,pending_verification
+mechanism,gho,indicator,xmart,2022_OH_2.6.1,2022_OH_2.6.1,"[One Health Strategy or One Health mechanism] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+mechanism,gho,indicator,xmart,2022_OH_Q2.2.1,2022_OH_Q2.2.1,[Human Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+mechanism,gho,indicator,xmart,2022_OH_Q2.2.2,2022_OH_Q2.2.2,[Terrestrial Animal Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+mechanism,gho,indicator,xmart,2022_OH_Q2.2.3,2022_OH_Q2.2.3,[Aquatic Animal Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+mechanism,gho,indicator,xmart,2022_OH_Q2.2.4,2022_OH_Q2.2.4,[Plant Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+mechanism,gho,indicator,xmart,2022_OH_Q2.2.5,2022_OH_Q2.2.5,[Food Production] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+mechanism,gho,indicator,xmart,2022_OH_Q2.2.6,2022_OH_Q2.2.6,[Food Safety] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+mechanism,gho,indicator,xmart,2022_OH_Q2.2.7,2022_OH_Q2.2.7,[Environment] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification

@@ -1,0 +1,73 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+women,sdg,series,unsdg,SP_DYN_ADKL,3.7.2,"Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)",sdg_adolescent_births,sdg_adolescent_births,published
+women,sdg,series,unsdg,SP_DYN_MRBF15,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 15 (%),,,pending_verification
+women,sdg,series,unsdg,SP_DYN_MRBF18,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 18 (%),,,pending_verification
+women,sdg,series,unsdg,SP_GNP_WNOWNS,5.a.1,"Share of women among owners or rights-bearers of agricultural land, by type of tenure (%)",,,pending_verification
+women,sdg,series,unsdg,VC_VAW_MARR,5.2.1,"Proportion of ever-partnered women and girls subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months, by age (%)",,,pending_verification
+women,sdg,series,unsdg,VC_VAW_NONMARR,5.2.2,Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months (%),,,pending_verification
+work,sdg,indicator,unsdg,1.3.1,1.3.1,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",,,pending_verification
+work,sdg,indicator,unsdg,5.4.1,5.4.1,"Proportion of time spent on unpaid domestic and care work, by sex, age and location",,,pending_verification
+work,sdg,series,unsdg,SI_COV_WKINJRY,1.3.1,"[ILO] Proportion of employed population covered in the event of work injury, by sex (%)",,,pending_verification
+work,sdg,series,unsdg,SL_DOM_TSPD,5.4.1,"Proportion of time spent on unpaid domestic chores and care work, by sex, age and location (%)",,,pending_verification
+work,sdg,series,unsdg,SL_DOM_TSPDCW,5.4.1,"Proportion of time spent on unpaid care work, by sex, age and location (%)",,,pending_verification
+worker,sdg,indicator,unsdg,3.c.1,3.c.1,Health worker density and distribution,,,pending_verification
+worker,sdg,series,unsdg,SH_MED_DEN,3.c.1,"Health worker density, by type of occupation (per 10,000 population)",,,pending_verification
+worker,sdg,series,unsdg,SH_MED_HWRKDIS,3.c.1,"Health worker distribution, by sex and type of occupation (%)",,,pending_verification
+workers,gho,indicator,xmart,AGE_GS_COMFRAMGERIATRIC,AGE_GS_COMFRAMGERIATRIC,Percentage of countries with national competency frameworks for geriatrics care workers,,,pending_verification
+workers,gho,indicator,xmart,AGE_LTCWORK,AGE_LTCWORK,Formal long-term care workers in institutions per 100 population aged 65 years old and over,,,pending_verification
+workers,gho,indicator,xmart,AGE_LTCWORKHOME,AGE_LTCWORKHOME,Formal long-term care workers at home per 100 population aged 65 years old and over,,,pending_verification
+workers,gho,indicator,legacy,GDO_q15x1,GDO_q15x1,Inclusion of dementia training and education for non-health workers,,,pending_verification
+workers,gho,indicator,legacy,GDO_q15x2_5,GDO_q15x2_5,Existence of dementia training for community workers,,,pending_verification
+workers,gho,indicator,legacy,GDO_q6x2_5,GDO_q6x2_5,Inclusion of basic dementia competencies in training of social workers,,,pending_verification
+workers,gho,indicator,legacy,GDO_q6x2_6,GDO_q6x2_6,Inclusion of basic dementia competencies in training of personal support workers,,,pending_verification
+workers,gho,indicator,legacy,HRH_06,HRH_06,Number of community health workers,,,pending_verification
+workers,gho,indicator,legacy,HRH_09,HRH_09,Number of other health workers,,,pending_verification
+workers,gho,indicator,legacy,HRH_11,HRH_11,Number of health management & support workers,,,pending_verification
+workers,gho,indicator,legacy,HRH_12,HRH_12,Number of environment and public health workers,,,pending_verification
+workers,gho,indicator,legacy,HRH_18,HRH_18,Number of personal care workers,,,pending_verification
+workers,gho,indicator,legacy,HRH_20,HRH_20,Number of laboratory health workers,,,pending_verification
+workers,gho,indicator,legacy,HRH_22,HRH_22,Number of community and traditional health workers,,,pending_verification
+workers,gho,indicator,legacy,HRH_23,HRH_23,Number of other health workers,,,pending_verification
+workers,gho,indicator,legacy,HRH_27,HRH_27,Laboratory health workers density (per 1000 population),,,pending_verification
+workers,gho,indicator,legacy,HRH_29,HRH_29,Community and traditional health workers density (per 1000 population),,,pending_verification
+workers,gho,indicator,legacy,HRH_30,HRH_30,Other health workers density (per 1000 population),,,pending_verification
+workers,gho,indicator,legacy,HRH_31,HRH_31,Environmental and public health workers density (per 1000 population),,,pending_verification
+workers,gho,indicator,legacy,HRH_32,HRH_32,Health management & support workers density (per 1000 population),,,pending_verification
+workers,gho,indicator,legacy,HWF_0024,HWF_0024,Community Health Workers (number),,,pending_verification
+workers,gho,indicator,legacy,MH_8,MH_8,"Social workers working in mental health sector (per 100,000)",,,pending_verification
+workers,gho,indicator,legacy,OHS_POLICYSTATUS,OHS_POLICYSTATUS,Existence of national policy instruments for occupational health and safety for health workers,,,pending_verification
+workers,gho,indicator,legacy,PercposSW,PercposSW,Sex workers with active syphilis (%),,,pending_verification
+workers,gho,indicator,legacy,SW_CONDOMUSE_PERCENT,SW_CONDOMUSE_PERCENT,Sex workers: Condom use (percent),,,pending_verification
+workers,gho,indicator,xmart,SW_PSE_NUM,SW_PSE_NUM,Sex workers: Population size estimate (number),,,pending_verification
+workers,gho,indicator,legacy,SW_PSE_NUM,SW_PSE_NUM,Sex workers: Population size estimate (number),,,pending_verification
+workers,gho,indicator,legacy,SW_SYPHILISPREV_PERCENT,SW_SYPHILISPREV_PERCENT,Sex workers: Syphilis prevalence (percent),,,pending_verification
+workers,gho,indicator,legacy,WHS6_140,WHS6_140,Number of community health workers,,,pending_verification
+workers,gho,indicator,legacy,WHS6_150,WHS6_150,Community health workers density (per 10 000 population),,,pending_verification
+workers,gho,indicator,legacy,WHS6_518,WHS6_518,Number of environment and public health workers,,,pending_verification
+workers,gho,indicator,legacy,WHS6_520,WHS6_520,Density of environment and public health workers (per 10 000 population),,,pending_verification
+workers,sdg,indicator,unsdg,8.8.1,8.8.1,"Fatal and non-fatal occupational injuries per 100,000 workers, by sex and migrant status",,,pending_verification
+workforce,gho,indicator,xmart,AGE_GS_CAPBUILGERIC,AGE_GS_CAPBUILGERIC,Percentage of countries with capacity-building plans to strengthen the geriatric and gerontology workforce,,,pending_verification
+workforce,gho,indicator,xmart,ASSISTIVETECH_Q06,ASSISTIVETECH_Q06,Workforce availability for assistive technology,,,pending_verification
+workforce,gho,indicator,legacy,ASSISTIVETECH_Q06,ASSISTIVETECH_Q06,Workforce availability for assistive technology,,,pending_verification
+workforce,gho,indicator,legacy,GDO_q2x5_4,GDO_q2x5_4,Inclusion of dementia workforce training as a specific action of the dementia plan,,,pending_verification
+workforce,gho,indicator,legacy,MH_21,MH_21,"Total workforce in mental health sector (per 100,000)",,,pending_verification
+workforce,gho,indicator,legacy,SCSUD_HWFAVAILABILITY,SCSUD_HWFAVAILABILITY,"Substance use disorders service coverage, availability and quantity of specialized human workforce",,,pending_verification
+workforce,gho,indicator,legacy,SCSUD_HWFDEV,SCSUD_HWFDEV,"Substance use disorders service coverage, health workforce access to professional development and education",,,pending_verification
+workforce,gho,indicator,legacy,SCSUD_HWFPROGRESS,SCSUD_HWFPROGRESS,"Substance use disorders service coverage, health workforce progress",,,pending_verification
+workforce,gho,indicator,legacy,SCSUD_HWFSUPPORT,SCSUD_HWFSUPPORT,"Substance use disorders service coverage, system of ongoing support for health workforce",,,pending_verification
+working,gho,indicator,xmart,2022_OH_2.3.c,2022_OH_2.3.c,Is there a focal point or specific working group responsible for the monitoring and evaluation of the implementation of the national AMR action plan?,,,pending_verification
+working,gho,indicator,xmart,AGE_GS_HUMANOPENEND,AGE_GS_HUMANOPENEND,Percentage of countries contributing to the UN-Open ended working group on ageing,,,pending_verification
+working,gho,indicator,legacy,GOE_Q202,GOE_Q202,Research into new analytical methods needs occur to meet the challenges of working with big data,,,pending_verification
+working,gho,indicator,legacy,HRH_41,HRH_41,Number of licensed qualified surgeons actively working,,,pending_verification
+working,gho,indicator,legacy,HRH_42,HRH_42,Number of licensed qualified obstetricians actively working,,,pending_verification
+working,gho,indicator,legacy,HRH_43,HRH_43,Number of licensed qualified anaesthesiologists actively working,,,pending_verification
+working,gho,indicator,legacy,MH_6,MH_6,"Psychiatrists working in mental health sector (per 100,000)",,,pending_verification
+working,gho,indicator,legacy,MH_7,MH_7,"Nurses working in mental health sector (per 100,000)",,,pending_verification
+working,gho,indicator,legacy,MH_8,MH_8,"Social workers working in mental health sector (per 100,000)",,,pending_verification
+working,gho,indicator,legacy,MH_9,MH_9,"Psychologists working in mental health sector (per 100,000)",,,pending_verification
+working,gho,indicator,legacy,ORALHEALTH_NCD_STAFF,ORALHEALTH_NCD_STAFF,Presence of dedicated staff for oral health working on NCDs at the MoH,,,pending_verification
+working,gho,indicator,legacy,SI_POV_EMP1,SI_POV_EMP1,Employed population below the international poverty line of US$1.90 per day (the working poor) (%),,,pending_verification
+workplace,gho,indicator,legacy,NCD_CCS_PA_POL_WORK,NCD_CCS_PA_POL_WORK,Existence of policy promoting physical activity: workplace initiatives,,,pending_verification
+workplace,gho,indicator,legacy,SA_0000001763,SA_0000001763,Workplace representatives nationally involved to prevent and address alcohol-related harm,,,pending_verification
+workplace,gho,indicator,legacy,SA_0000001763_ARCHIVED,SA_0000001763_ARCHIVED,Workplace representatives nationally involved to prevent and address alcohol-related harm,,,pending_verification
+workplace,gho,indicator,legacy,SA_0000001777,SA_0000001777,Data collected on harm from alcohol at workplace,,,pending_verification

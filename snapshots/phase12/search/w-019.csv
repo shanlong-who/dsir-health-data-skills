@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+within,gho,indicator,xmart,MN_HEPB_BD,MN_HEPB_BD,Hepatitis B first dose vaccine given within 24 hours after birth (%),,,pending_verification
+within,gho,indicator,legacy,NLIS_NU_CA_003,NLIS_NU_CA_003,NLIS: Early initiation of breastfeeding within 1 hour of birth (%),,,pending_verification
+within,gho,indicator,xmart,TB_dno_dist_km,TB_dno_dist_km,80% of samples referred for mWRD diagnostic testing (excluding on-site testing) were transported within a distance of,,,pending_verification
+within,gho,indicator,xmart,TB_dno_pop_os_dx_1h_prct,TB_dno_pop_os_dx_1h_prct,% pop within 1 hour travel time from HF on-site dx,,,pending_verification
+within,gho,indicator,xmart,TB_dno_rdx_dist_min,TB_dno_rdx_dist_min,Number of health facilities within [0-15min] travel time of a mWRD testing site,,,pending_verification
+within,gho,indicator,legacy,UNICEF_PNCMOTHER,UNICEF_PNCMOTHER,Women age 15-49 years who received a health check within 2 days after delivery of their most recent live birth in the last 2 years (%),,,pending_verification
+within,gho,indicator,xmart,UNICEF_PNCMOTHER?,UNICEF_PNCMOTHER?,Proportion of mothers who had postnatal contact with a health provider within 2 days of delivery,,,pending_verification
+within,gho,indicator,legacy,UNICEF_PNCNEWBORN,UNICEF_PNCNEWBORN,Proportion of newborns who have postnatal contact with a health provider within 2 days of delivery (%),,,pending_verification
+within,gho,indicator,legacy,pncall,pncall,Postnatal care visit within two days of birth (in the x years preceding the survey) (%),,,pending_verification
+within,gho,indicator,legacy,pncall3,pncall3,Postnatal care visit within two days of birth (in the three years preceding the survey) (%),,,pending_verification
+within,gho,indicator,legacy,pncall5,pncall5,Postnatal care visit within two days of birth (in the five years preceding the survey) (%),,,pending_verification
+within,gho,indicator,legacy,pnchome,pnchome,Postnatal care visit within two days of birth - born outside a health facility (in the x years preceding the survey) (%),,,pending_verification
+within,gho,indicator,legacy,pnchome3,pnchome3,Postnatal care visit within two days of birth - born outside a health facility (in the three years preceding the survey) (%),,,pending_verification
+within,gho,indicator,legacy,pnchome5,pnchome5,Postnatal care visit within two days of birth - born outside a health facility (in the five years preceding the survey) (%),,,pending_verification
+within,sdg,indicator,unsdg,14.4.1,14.4.1,Proportion of fish stocks within biologically sustainable levels,,,pending_verification
+within,sdg,indicator,unsdg,3.5.2,3.5.2,Alcohol per capita consumption (aged 15 years and older) within a calendar year in litres of pure alcohol,,,pending_verification
+within,sdg,indicator,unsdg,9.1.1,9.1.1,Proportion of the rural population who live within 2 km of an all-season road,,,pending_verification
+within,sdg,series,unsdg,AG_LND_FRSTPRCT,15.2.1,Proportion of forest area within legally established protected areas (%),,,pending_verification
+within,sdg,series,unsdg,ER_H2O_FWTL,14.4.1,Proportion of fish stocks within biologically sustainable levels (not overexploited) (%),,,pending_verification
+within,sdg,series,unsdg,SH_ALC_CONSPT,3.5.2,Alcohol consumption per capita (aged 15 years and older) within a calendar year (litres of pure alcohol),,,pending_verification
+within,sdg,series,unsdg,SP_ROD_R2KM,9.1.1,Proportion of the rural population who live within 2 km of an all-season road,,,pending_verification
+without,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+without,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+without,sdg,series,unsdg,EN_ATM_GHGT_WOLU,13.2.2,Total greenhouse gas emissions without LULUCF (Mt CO₂ equivalent),,,pending_verification
+woman,gho,indicator,xmart,BD_TFFMLE,BD_TFFMLE,Total fertility rate (live births per woman),,,pending_verification
+woman,gho,indicator,legacy,WHS9_95,WHS9_95,Total fertility rate (per woman),,,pending_verification
+woman,gho,indicator,legacy,tfr,tfr,Total fertility rate (per woman),,,pending_verification
+women,gho,indicator,legacy,ABORTION_ADMISSIONS,ABORTION_ADMISSIONS,Abortion admissions per 1000 women of reproductive age,,,pending_verification
+women,gho,indicator,xmart,BC_CPAMM,BC_CPAMM,Contraceptive prevalence - any modern method (among women aged 15-49 years),,,pending_verification
+women,gho,indicator,xmart,BC_FPSMM,BC_FPSMM,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (SDG 3.7.1),,,pending_verification
+women,gho,indicator,xmart,CC_22_a,CC_22_a,Family planning provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+women,gho,indicator,xmart,CC_22_b,CC_22_b,Antenatal care provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+women,gho,indicator,xmart,CC_22_c,CC_22_c,Childbirth (normal delivery) provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+women,gho,indicator,xmart,CC_22_f,CC_22_f,Postnatal care for women provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+women,gho,indicator,xmart,CC_22_g,CC_22_g,Testing and treatment for sexually transmitted infections provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+women,gho,indicator,xmart,CC_22_i,CC_22_i,Screening for cervical cancer provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+women,gho,indicator,xmart,CC_23_b,CC_23_b,Postnatal care for newborns provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+women,gho,indicator,legacy,FAMILYPLANNINGUNPDUHC,FAMILYPLANNINGUNPDUHC,Women who have their need for family planning satisfied with modern methods (%) - modelled estimates,,,pending_verification
+women,gho,indicator,legacy,FULL_EQUAL_ACCESS_SRHC,FULL_EQUAL_ACCESS_SRHC,"Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education (%)",,,pending_verification
+women,gho,indicator,xmart,GS_SH_FPL_INFM,GS_SH_FPL_INFM,"Proportion of women aged 15-49 who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care (SDG 5.6.1)",,,pending_verification
+women,gho,indicator,xmart,GS_SH_LGR_ACSRHE,GS_SH_LGR_ACSRHE,"Extent to which countries have laws and regulations that guarantee women aged 15-49 access to sexual and reproductive health care, information and education (SDG 5.6.2)",,,pending_verification
+women,gho,indicator,legacy,HEMOGLOBINLEVEL_NONPREGNANT_MEAN,HEMOGLOBINLEVEL_NONPREGNANT_MEAN,Mean hemoglobin level of non-pregnant women (aged 15-49 years),,,pending_verification
+women,gho,indicator,legacy,HEMOGLOBINLEVEL_PREGNANT_MEAN,HEMOGLOBINLEVEL_PREGNANT_MEAN,Mean hemoglobin level of pregnant women (aged 15-49 years),,,pending_verification
+women,gho,indicator,legacy,HEMOGLOBINLEVEL_REPRODUCTIVEAGE_MEAN,HEMOGLOBINLEVEL_REPRODUCTIVEAGE_MEAN,Mean hemoglobin level of women of reproductive age (aged 15-49 years),,,pending_verification
+women,gho,indicator,legacy,HEPATITIS_HBV_ADDEDTEST_ANC_PERCENT,HEPATITIS_HBV_ADDEDTEST_ANC_PERCENT,Pregnant women attending antenatal care who received additional testing for HBV (percent),,,pending_verification
+women,gho,indicator,legacy,HEPATITIS_HBV_TESTING_ANC_PERCENT,HEPATITIS_HBV_TESTING_ANC_PERCENT,"Pregnant women attending antenatal care, tested for HBsAg (percent)",,,pending_verification
+women,gho,indicator,legacy,HEPATITIS_HBV_TESTPOSITIVE_ANC_PERCENT,HEPATITIS_HBV_TESTPOSITIVE_ANC_PERCENT,"Pregnant women attending antenatal care, tested positive for HBsAg (percent)",,,pending_verification
+women,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_ANC_PERCENT,HEPATITIS_HBV_TREATMENT_ANC_PERCENT,Eligible women attending antenatal care who were treated for HBV,,,pending_verification
+women,gho,indicator,xmart,HEP_EMTCT_HBV_VOLTRON,HEP_EMTCT_HBV_VOLTRON,HBV surface antigen (HBsAg) testing among women attending antenatal care services,,,pending_verification
+women,gho,indicator,legacy,HIV_0000000015,HIV_0000000015,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+women,gho,indicator,legacy,HIV_0000000016,HIV_0000000016,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+women,gho,indicator,legacy,HIV_0000000020,HIV_0000000020,Estimated number of pregnant women living with HIV,,,pending_verification
+women,gho,indicator,legacy,HIV_0000000021,HIV_0000000021,Estimated number of pregnant women living with HIV needing antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+women,gho,indicator,xmart,MALARIA_IPTP3_COVERAGE,MALARIA_IPTP3_COVERAGE,Pregnant women attending antenatal careÂ  at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%),,,pending_verification
+women,gho,indicator,legacy,MALARIA_IPTP3_COVERAGE,MALARIA_IPTP3_COVERAGE,Pregnant women attending antenatal care  at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%),,,pending_verification
+women,gho,indicator,xmart,MDG_0000000003,MDG_0000000003,Adolescent birth rate (per 1000 women),,,pending_verification
+women,gho,indicator,legacy,MDG_0000000003,MDG_0000000003,Adolescent birth rate (per 1000 women),,,pending_verification
+women,gho,indicator,xmart,MN_26,MN_26,National policy/guideline on postnatal care for women and/or newborns,,,pending_verification

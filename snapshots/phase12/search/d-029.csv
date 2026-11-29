@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+disability,gho,indicator,legacy,HAZARD_DALY_TOTAL,HAZARD_DALY_TOTAL,"Disability-adjusted life years caused by hazards, all ages",,,pending_verification
+disability,gho,indicator,legacy,HAZARD_YLD_GE5,HAZARD_YLD_GE5,"Years lived with disability caused by hazards, aged 5 years and above",,,pending_verification
+disability,gho,indicator,legacy,HAZARD_YLD_LT5,HAZARD_YLD_LT5,"Years lived with disability caused by hazards, aged less than 5 years",,,pending_verification
+disability,gho,indicator,legacy,HAZARD_YLD_TOTAL,HAZARD_YLD_TOTAL,"Years lived with disability caused by hazards, all ages",,,pending_verification
+disability,gho,indicator,legacy,LEPTO_DALY,LEPTO_DALY,Disability-adjusted life years (DALYs) due to leptospirosis,,,pending_verification
+disability,gho,indicator,legacy,LEPTO_DALY100K,LEPTO_DALY100K,Disability-adjusted life years (DALYs) (per 100 000 population) due to leptospirosis,,,pending_verification
+disability,gho,indicator,legacy,LEPTO_YLD,LEPTO_YLD,Years of healthy life lost to disability (YLDs) due to leptospirosis,,,pending_verification
+disability,gho,indicator,legacy,LEPTO_YLD100K,LEPTO_YLD100K,Years of healthy life lost to disability (YLDs) (per 100 000 population) due to leptospirosis,,,pending_verification
+disability,gho,indicator,legacy,RSUD_27,RSUD_27,"Government benefits for alcohol use disorders, subsidy or disability pension",,,pending_verification
+disability,gho,indicator,legacy,RSUD_28,RSUD_28,"Government benefits for drug use disorders, subsidy or disability pension",,,pending_verification
+disability,gho,indicator,legacy,TOTENV_3,TOTENV_3,Disability-adjusted life years (DALYs) attributable to the environment,,,pending_verification
+disability,gho,indicator,legacy,TOTENV_6,TOTENV_6,Disability-adjusted life years (DALYs) attributable to the environment (%),,,pending_verification
+disability,sdg,indicator,unsdg,11.7.2,11.7.2,"Proportion of persons victim of non-sexual or sexual harassment, by sex, age, disability status and place of occurrence, in the previous 12 months",,,pending_verification
+disability,sdg,indicator,unsdg,16.7.2,16.7.2,"Proportion of population who believe decision-making is inclusive and responsive, by sex, age, disability and population group",,,pending_verification
+disability,sdg,indicator,unsdg,4.5.1,4.5.1,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",,,pending_verification
+disability,sdg,series,unsdg,SI_COV_DISAB,1.3.1,"[ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",,,pending_verification
+disability,sdg,series,unsdg,SL_TLF_UEMDIS,8.5.2,"Unemployment rate, by sex and disability - 13th ICLS (%)",,,pending_verification
+disability,sdg,series,unsdg,SL_TLF_UEMDIS_19ICLS,8.5.2,"Unemployment rate, by sex and disability - 19th ICLS (%)",,,pending_verification
+disability,sdg,series,unsdg,VC_VOV_GDSD,10.3.1,"Proportion of population reporting having felt discriminated against, by grounds of discrimination, sex and disability (%)",,,pending_verification
+disability,sdg,series,unsdg,VC_VOV_GDSD,16.b.1,"Proportion of population reporting having felt discriminated against, by grounds of discrimination, sex and disability (%)",,,pending_verification
+disaggregated,gho,indicator,xmart,2022_OH_2.3.f,2022_OH_2.3.f,"Are relevant data disaggregated by sex, geographic location, income, etc.?",,,pending_verification
+disaggregated,gho,indicator,legacy,GDO_q16x1x2_2,GDO_q16x1x2_2,Data used to routinely monitor people with dementia can be disaggregated,,,pending_verification
+disaggregated,sdg,indicator,unsdg,4.5.1,4.5.1,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",,,pending_verification
+disappearance,sdg,indicator,unsdg,16.10.1,16.10.1,"Number of verified cases of killing, kidnapping, enforced disappearance, arbitrary detention and torture of journalists, associated media personnel, trade unionists and human rights advocates in the previous 12 months",,,pending_verification
+disappearance,sdg,series,unsdg,VC_VOC_ENFDIS,16.10.1,"Number of cases of enforced disappearance of human rights defenders, journalists and trade unionists (Number)",,,pending_verification
+disappearance,sdg,series,unsdg,VC_VOC_ENFDISN,16.10.1,"Countries with at least one verified case of enforced disappearance of human rights defenders, journalists, and trade unionists (1 = YES, 0 = NO)",,,pending_verification
+disappearances,sdg,series,unsdg,SM_DTH_MIGR,10.7.3,Total deaths and disappearances recorded during migration (number),,,pending_verification
+disappeared,sdg,indicator,unsdg,10.7.3,10.7.3,Number of people who died or disappeared in the process of migration towards an international destination,,,pending_verification
+disaster,sdg,indicator,unsdg,1.5.3,1.5.3,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015-2030,,,pending_verification
+disaster,sdg,indicator,unsdg,1.5.4,1.5.4,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,,,pending_verification
+disaster,sdg,indicator,unsdg,11.b.1,11.b.1,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015-2030,,,pending_verification
+disaster,sdg,indicator,unsdg,11.b.2,11.b.2,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,,,pending_verification
+disaster,sdg,indicator,unsdg,13.1.2,13.1.2,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015-2030,,,pending_verification
+disaster,sdg,indicator,unsdg,13.1.3,13.1.3,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,,,pending_verification
+disaster,sdg,series,unsdg,SG_DSR_SILS,1.5.4,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies (%),,,pending_verification
+disaster,sdg,series,unsdg,SG_DSR_SILS,11.b.2,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies (%),,,pending_verification
+disaster,sdg,series,unsdg,SG_DSR_SILS,13.1.3,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies (%),,,pending_verification
+disaster,sdg,series,unsdg,VC_DSR_AFFCT,1.5.1,Number of people affected by disaster (number),,,pending_verification
+disaster,sdg,series,unsdg,VC_DSR_AFFCT,11.5.1,Number of people affected by disaster (number),,,pending_verification
+disaster,sdg,series,unsdg,VC_DSR_AFFCT,13.1.1,Number of people affected by disaster (number),,,pending_verification
+disaster,sdg,series,unsdg,VC_DSR_MISS,1.5.1,Number of missing persons due to disaster (number),,,pending_verification
+disaster,sdg,series,unsdg,VC_DSR_MISS,11.5.1,Number of missing persons due to disaster (number),,,pending_verification
+disaster,sdg,series,unsdg,VC_DSR_MISS,13.1.1,Number of missing persons due to disaster (number),,,pending_verification
+disaster,sdg,series,unsdg,VC_DSR_MORT,1.5.1,Number of deaths due to disaster (number),,,pending_verification
+disaster,sdg,series,unsdg,VC_DSR_MORT,11.5.1,Number of deaths due to disaster (number),,,pending_verification
+disaster,sdg,series,unsdg,VC_DSR_MORT,13.1.1,Number of deaths due to disaster (number),,,pending_verification
+disasters,ghe,cause,xmart,1580,1580,Natural disasters,,,pending_verification
+disasters,gho,indicator,legacy,SDGDISASTER,SDGDISASTER,Average death rate due to natural disasters (per 100 000 population),,,pending_verification
+disasters,sdg,indicator,unsdg,1.5.1,1.5.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+disasters,sdg,indicator,unsdg,1.5.2,1.5.2,Direct economic loss attributed to disasters in relation to global gross domestic product (GDP),,,pending_verification
+disasters,sdg,indicator,unsdg,11.5.1,11.5.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+disasters,sdg,indicator,unsdg,11.5.2,11.5.2,Direct economic loss attributed to disasters in relation to global gross domestic product (GDP),,,pending_verification
+disasters,sdg,indicator,unsdg,11.5.3,11.5.3,"(a) Damage to critical infrastructure and (b) number of disruptions to basic services, attributed to disasters",,,pending_verification
+disasters,sdg,indicator,unsdg,13.1.1,13.1.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+disasters,sdg,series,unsdg,VC_DSR_AGLH,1.5.2,Direct agriculture loss attributed to disasters (current United States dollars),,,pending_verification
+disasters,sdg,series,unsdg,VC_DSR_AGLH,11.5.2,Direct agriculture loss attributed to disasters (current United States dollars),,,pending_verification
+disasters,sdg,series,unsdg,VC_DSR_BSDN,11.5.3,Number of disruptions to basic services attributed to disasters (number),,,pending_verification
+disasters,sdg,series,unsdg,VC_DSR_CDAN,11.5.3,Number of damaged critical infrastructure attributed to disasters (number),,,pending_verification
+disasters,sdg,series,unsdg,VC_DSR_CDYN,11.5.3,Number of other destroyed or damaged critical infrastructure units and facilities attributed to disasters (number),,,pending_verification
+disasters,sdg,series,unsdg,VC_DSR_CHLN,1.5.2,Direct economic loss to cultural heritage damaged or destroyed attributed to disasters (millions of current United States dollars),,,pending_verification
+disasters,sdg,series,unsdg,VC_DSR_CHLN,11.5.2,Direct economic loss to cultural heritage damaged or destroyed attributed to disasters (millions of current United States dollars),,,pending_verification
+disasters,sdg,series,unsdg,VC_DSR_CILN,1.5.2,Direct economic loss resulting from damaged or destroyed critical infrastructure attributed to disasters (current United States dollars),,,pending_verification

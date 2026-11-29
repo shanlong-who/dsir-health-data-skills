@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+14.1.1,sdg,series,unsdg,EN_MAR_CHLANM,14.1.1,"Chlorophyll-a anomaly, remote sensing (%)",,,pending_verification
+14.1.1,sdg,series,unsdg,EN_MAR_CHLCONC,14.1.1,Chlorophyll-a concentration (milligram per liter),,,pending_verification
+14.1.1,sdg,series,unsdg,EN_MAR_CHLDEV,14.1.1,"Chlorophyll-a deviations, remote sensing (%)",,,pending_verification
+14.1.1,sdg,series,unsdg,EN_MAR_COEUPO,14.1.1,Indicator for Coastal Eutrophication Potential (ICEP) (kilograms of carbon from algae biomass per sq. km. of river basin area per day),,,pending_verification
+14.1.1,sdg,series,unsdg,EN_MAR_DSI,14.1.1,Coastal eutrophication: Dissolved silica (DSi) (kilograms of silica from algae biomass per sq. km. of river basin area per day),,,pending_verification
+14.1.1,sdg,series,unsdg,EN_MAR_DSI_MML,14.1.1,Coastal Eutrophication: Total Dissolved Silica (micromole per liter),,,pending_verification
+14.1.1,sdg,series,unsdg,EN_MAR_PLASDD,14.1.1,Floating plastic debris density (count per km2),,,pending_verification
+14.1.1,sdg,series,unsdg,EN_MAR_TN,14.1.1,Coastal eutrophication: Total Nitrogen (TN) (kilograms of nitrogen from algae biomass per sq. km. of river basin area per day),,,pending_verification
+14.1.1,sdg,series,unsdg,EN_MAR_TN_MML,14.1.1,Coastal Eutrophication: Total Nitrogen (micromole per liter),,,pending_verification
+14.1.1,sdg,series,unsdg,EN_MAR_TP,14.1.1,Coastal eutrophication: Total Phosphorus (TP) (kilograms of phosphorus from algae biomass per sq. km. of river basin area per day),,,pending_verification
+14.1.1,sdg,series,unsdg,EN_MAR_TP_MML,14.1.1,Coastal Eutrophication: Total Phosphorus (micromole per liter),,,pending_verification
+14.2.1,sdg,indicator,unsdg,14.2.1,14.2.1,Number of countries using ecosystem-based approaches to managing marine areas,,,pending_verification
+14.2.1,sdg,series,unsdg,EN_SCP_ECSYBA,14.2.1,Number of countries using ecosystem-based approaches to managing marine areas (1 = YES; 0 = NO),,,pending_verification
+14.3.1,sdg,indicator,unsdg,14.3.1,14.3.1,Average marine acidity (pH) measured at agreed suite of representative sampling stations,,,pending_verification
+14.3.1,sdg,series,unsdg,ER_OAW_MNACD,14.3.1,Average marine acidity (pH) measured at agreed suite of representative sampling stations,,,pending_verification
+14.4.1,sdg,indicator,unsdg,14.4.1,14.4.1,Proportion of fish stocks within biologically sustainable levels,,,pending_verification
+14.4.1,sdg,series,unsdg,ER_H2O_FWTL,14.4.1,Proportion of fish stocks within biologically sustainable levels (not overexploited) (%),,,pending_verification
+14.5.1,sdg,indicator,unsdg,14.5.1,14.5.1,Coverage of protected areas in relation to marine areas,,,pending_verification
+14.5.1,sdg,series,unsdg,ER_MRN_MPA,14.5.1,Average proportion of Marine Key Biodiversity Areas (KBAs) covered by protected areas (%),,,pending_verification
+14.6.1,sdg,indicator,unsdg,14.6.1,14.6.1,"Degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing",,,pending_verification
+14.6.1,sdg,series,unsdg,ER_REG_UNFCIM,14.6.1,"Progress by countries in the degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing (level of implementation: 1 lowest to 5 highest)",,,pending_verification
+14.7.1,sdg,indicator,unsdg,14.7.1,14.7.1,"Sustainable fisheries as a proportion of GDP in small island developing States, least developed countries and all countries",,,pending_verification
+14.7.1,sdg,series,unsdg,EN_SCP_FSHGDP,14.7.1,Sustainable fisheries as a proportion of GDP,,,pending_verification
+14.a.1,sdg,indicator,unsdg,14.a.1,14.a.1,Proportion of total research budget allocated to research in the field of marine technology,,,pending_verification
+14.a.1,sdg,series,unsdg,ER_RDE_OSEX,14.a.1,National ocean science expenditure as a share of total research and development funding (%),,,pending_verification
+14.b.1,sdg,indicator,unsdg,14.b.1,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries,,,pending_verification
+14.b.1,sdg,series,unsdg,ER_REG_SSFRAR,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries (level of implementation: 1 lowest to 5 highest),,,pending_verification
+14.c.1,sdg,indicator,unsdg,14.c.1,14.c.1,"Number of countries making progress in ratifying, accepting and implementing through legal, policy and institutional frameworks, ocean-related instruments that implement international law, as reflected in the United Nations Convention on the Law of the Sea, for the conservation and sustainable use of the oceans and their resources",,,pending_verification
+14.c.1,sdg,series,unsdg,ER_UNCLOS_IMPLE,14.c.1,Score for the implementation of UNCLOS and its two implementing agreements (%),,,pending_verification
+14.c.1,sdg,series,unsdg,ER_UNCLOS_RATACC,14.c.1,Score for the ratification of and accession to UNCLOS and its two implementing agreements (%),,,pending_verification
+140,ghe,cause,xmart,140,140,Diphtheria,,,pending_verification
+140,gho,indicator,legacy,BP_03,BP_03,Raised blood pressure (SBP>=140 OR DBP>=90) (crude estimate),,,pending_verification
+140,gho,indicator,legacy,BP_04,BP_04,Raised blood pressure (SBP>=140 OR DBP>=90) (age-standardized estimate),,,pending_verification
+1400,ghe,cause,xmart,1400,1400,Congenital anomalies,,,pending_verification
+1410,ghe,cause,xmart,1410,1410,Neural tube defects,,,pending_verification
+1420,ghe,cause,xmart,1420,1420,Cleft lip and cleft palate,,,pending_verification
+1430,ghe,cause,xmart,1430,1430,Down syndrome,,,pending_verification
+1440,ghe,cause,xmart,1440,1440,Congenital heart anomalies,,,pending_verification
+1450,ghe,cause,xmart,1450,1450,Other chromosomal anomalies,,,pending_verification
+1460,ghe,cause,xmart,1460,1460,Other congenital anomalies,,,pending_verification
+1470,ghe,cause,xmart,1470,1470,Oral conditions,,,pending_verification
+1480,ghe,cause,xmart,1480,1480,Dental caries,,,pending_verification
+1490,ghe,cause,xmart,1490,1490,Periodontal disease,,,pending_verification
+15,gho,indicator,xmart,BC_CPAMM,BC_CPAMM,Contraceptive prevalence - any modern method (among women aged 15-49 years),,,pending_verification
+15,gho,indicator,xmart,BC_FPSMM,BC_FPSMM,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (SDG 3.7.1),,,pending_verification
+15,gho,indicator,xmart,CCO_1,CCO_1,Poverty headcount ratio at $2.15 a day (2017 PPP) (% of population),,,pending_verification
+15,gho,indicator,legacy,CCO_WHS9_85,CCO_WHS9_85,Literacy rate among adults aged >= 15 years (%),,,pending_verification
+15,gho,indicator,xmart,CC_22_a,CC_22_a,Family planning provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+15,gho,indicator,xmart,CC_22_b,CC_22_b,Antenatal care provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+15,gho,indicator,xmart,CC_22_c,CC_22_c,Childbirth (normal delivery) provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+15,gho,indicator,xmart,CC_22_f,CC_22_f,Postnatal care for women provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+15,gho,indicator,xmart,CC_22_g,CC_22_g,Testing and treatment for sexually transmitted infections provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+15,gho,indicator,xmart,CC_22_i,CC_22_i,Screening for cervical cancer provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+15,gho,indicator,xmart,CC_23_b,CC_23_b,Postnatal care for newborns provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+15,gho,indicator,xmart,CC_LR,CC_LR,"Youth literacy rate, population 15-24 years (%)",,,pending_verification
+15,gho,indicator,legacy,FINPROTECTION_IMP_NP215_POP,FINPROTECTION_IMP_NP215_POP,"Population pushed below the $2.15 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+15,gho,indicator,legacy,FINPROTECTION_IMP_NP_215_LEVEL_MILLION,FINPROTECTION_IMP_NP_215_LEVEL_MILLION,"Total population pushed below the $2.15 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+15,gho,indicator,legacy,FINPROTECTION_IMP_NP_215_LEVEL_SH,FINPROTECTION_IMP_NP_215_LEVEL_SH,"Total population pushed below the $2.15 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+15,gho,indicator,legacy,FINPROTECTION_IMP_P215_POP,FINPROTECTION_IMP_P215_POP,"Population pushed further below the $2.15 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+15,gho,indicator,legacy,FINPROTECTION_IMP_PG_215_STD,FINPROTECTION_IMP_PG_215_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $2.15 a-day poverty line (%, national, rural, urban)",,,pending_verification
+15,gho,indicator,legacy,FINPROTECTION_IMP_P_215_LEVEL_MILLION,FINPROTECTION_IMP_P_215_LEVEL_MILLION,"Total population pushed further below the $2.15 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+15,gho,indicator,legacy,FINPROTECTION_IMP_P_215_LEVEL_SH,FINPROTECTION_IMP_P_215_LEVEL_SH,"Total population pushed further below the $2.15 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+15,gho,indicator,legacy,FULL_EQUAL_ACCESS_SRHC,FULL_EQUAL_ACCESS_SRHC,"Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education (%)",,,pending_verification
+15,gho,indicator,xmart,GS_SH_FPL_INFM,GS_SH_FPL_INFM,"Proportion of women aged 15-49 who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care (SDG 5.6.1)",,,pending_verification
+15,gho,indicator,xmart,GS_SH_LGR_ACSRHE,GS_SH_LGR_ACSRHE,"Extent to which countries have laws and regulations that guarantee women aged 15-49 access to sexual and reproductive health care, information and education (SDG 5.6.2)",,,pending_verification
+15,gho,indicator,legacy,HEMOGLOBINLEVEL_NONPREGNANT_MEAN,HEMOGLOBINLEVEL_NONPREGNANT_MEAN,Mean hemoglobin level of non-pregnant women (aged 15-49 years),,,pending_verification

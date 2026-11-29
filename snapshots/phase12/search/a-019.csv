@@ -1,0 +1,69 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+age,gho,indicator,legacy,NCD_DIABETES_PREVALENCE_AGESTD,NCD_DIABETES_PREVALENCE_AGESTD,"Prevalence of diabetes, age-standardized",,,pending_verification
+age,gho,indicator,legacy,NCD_DIABETES_TREATMENT_AGESTD,NCD_DIABETES_TREATMENT_AGESTD,"Diabetes treatment coverage, age-standardized",,,pending_verification
+age,gho,indicator,legacy,NCD_GLUC_01,NCD_GLUC_01,Mean fasting blood glucose (mmol/l) (age-standardized estimate),,,pending_verification
+age,gho,indicator,xmart,NCD_GLUC_04,NCD_GLUC_04,Raised fasting blood glucose (>=7.0 mmol/L) (age-standardized estimate),,,pending_verification
+age,gho,indicator,legacy,NCD_GLUC_04,NCD_GLUC_04,Raised fasting blood glucose (>=7.0 mmol/L) (age-standardized estimate),,,pending_verification
+age,gho,indicator,legacy,NCD_HYP_CONTROL_A,NCD_HYP_CONTROL_A,"Hypertension effective treatment coverage (controlled hypertension )among adults aged 30-79, age-standardized (%)",,,pending_verification
+age,gho,indicator,legacy,NCD_HYP_DIAGNOSIS_A,NCD_HYP_DIAGNOSIS_A,"Hypertension: diagnosis coverage among adults aged 30-79 with hypertension, age-standardized (%)",,,pending_verification
+age,gho,indicator,xmart,NCD_HYP_PREVALENCE_A,NCD_HYP_PREVALENCE_A,Age-standardized prevalence of hypertension among adults aged 30 to 79 years (%),,,pending_verification
+age,gho,indicator,legacy,NCD_HYP_PREVALENCE_A,NCD_HYP_PREVALENCE_A,"Hypertension among adults aged 30-79 years, prevalence, age-standardized",,,pending_verification
+age,gho,indicator,legacy,NCD_HYP_TREATMENT_A,NCD_HYP_TREATMENT_A,"Hypertension treatment coverage among adults aged 30-79 with hypertension, age-standardized (%)",,,pending_verification
+age,gho,indicator,xmart,NCD_PAA,NCD_PAA,Prevalence of insufficient physical activity among adults aged 18+ years (age-standardized estimate) (%),,,pending_verification
+age,gho,indicator,legacy,NCD_PAA,NCD_PAA,Prevalence of insufficient physical activity among adults aged 18+ years (age-standardized estimate) (%),,,pending_verification
+age,gho,indicator,legacy,NTD_LEPR13,NTD_LEPR13,New leprosy child case detection rate (less than 15 years of age) per 1 000 000 child population,,,pending_verification
+age,gho,indicator,legacy,NTD_LEPR8,NTD_LEPR8,Leprosy - Number of new leprosy cases among children (less than 15 years of age),,,pending_verification
+age,gho,indicator,legacy,NTD_LEPR9,NTD_LEPR9,Number of new leprosy cases with G2D among children (less than 15 years of age),,,pending_verification
+age,gho,indicator,legacy,NUTOVERWEIGHTNUM,NUTOVERWEIGHTNUM,"Overweight numbers among children under 5 years of age (thousands), model-based estimates",,,pending_verification
+age,gho,indicator,legacy,NUTOVERWEIGHTPREV,NUTOVERWEIGHTPREV,"Overweight prevalence among children under 5 years of age (% weight-for-height >+2 SD), model-based estimates",,,pending_verification
+age,gho,indicator,legacy,NUTRITION_564,NUTRITION_564,Children aged <5 years wasted for age (%),,,pending_verification
+age,gho,indicator,legacy,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_NUM,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_NUM,Number of women of reproductive age (aged 15-49 years) with anaemia (thousands),,,pending_verification
+age,gho,indicator,legacy,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV,Prevalence of anaemia in women of reproductive age (aged 15-49) (%),,,pending_verification
+age,gho,indicator,legacy,NUTRITION_ANT_HAZ_NE2,NUTRITION_ANT_HAZ_NE2,"Stunting prevalence among children under 5 years of age (% height-for-age <-2 SD), survey-based estimates",,,pending_verification
+age,gho,indicator,legacy,NUTRITION_ANT_WHZ_NE2,NUTRITION_ANT_WHZ_NE2,"Overweight prevalence among children under 5 years of age (% weight-for-height >+2 SD), survey-based estimates",,,pending_verification
+age,gho,indicator,xmart,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+age,gho,indicator,legacy,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+age,gho,indicator,legacy,NUTRITION_WH_2,NUTRITION_WH_2,"Wasting prevalence among children under 5 years of age (% weight-for-height <-2 SD), survey-based estimates",,,pending_verification
+age,gho,indicator,legacy,NUTRITION_WH_2_NUM,NUTRITION_WH_2_NUM,"Wasting among children under 5 years of age (weight-for-height <-2 SD), number (in thousands), survey-based estimates",,,pending_verification
+age,gho,indicator,legacy,NUTRITION_WH_3,NUTRITION_WH_3,"Severe wasted prevalence among children under 5 years of age (% weight-for-height <-3 SD), survey-based estimates",,,pending_verification
+age,gho,indicator,legacy,NUTSEVWASTINGNUM,NUTSEVWASTINGNUM,"Severe wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+age,gho,indicator,legacy,NUTSEVWASTINGPREV,NUTSEVWASTINGPREV,"Severe wasted prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+age,gho,indicator,legacy,NUTSTUNTINGNUM,NUTSTUNTINGNUM,"Stunting numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+age,gho,indicator,legacy,NUTSTUNTINGPREV,NUTSTUNTINGPREV,"Stunting prevalence among children under 5 years of age (% height-for-age <-2 SD), model-based estimates",,,pending_verification
+age,gho,indicator,legacy,NUTUNDERWEIGHTNUM,NUTUNDERWEIGHTNUM,"Underweight numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+age,gho,indicator,xmart,NUTUNDERWEIGHTPREV,NUTUNDERWEIGHTPREV,"Underweight prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+age,gho,indicator,legacy,NUTUNDERWEIGHTPREV,NUTUNDERWEIGHTPREV,"Underweight prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+age,gho,indicator,legacy,NUTWASTINGNUM,NUTWASTINGNUM,"Wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+age,gho,indicator,legacy,NUTWASTINGPREV,NUTWASTINGPREV,"Wasted prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+age,gho,indicator,legacy,PCV3,PCV3,Pneumococcal conjugate second or third-dose vaccines (PCVc) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+age,gho,indicator,xmart,POP2040ALL?,POP2040ALL?,Median age (years),,,pending_verification
+age,gho,indicator,xmart,POPULATION_OVER_TIME_TOTAL_BY_SEX_AGE,POPULATION_OVER_TIME_TOTAL_BY_SEX_AGE,Population over time by sex and age,,,pending_verification
+age,gho,indicator,xmart,POP_WRA,POP_WRA,Women of reproductive age (15-49 years) population (thousands),,,pending_verification
+age,gho,indicator,xmart,RC_BRU5,RC_BRU5,Proportion of children under 5 years of age whose births are registered (SDG 16.9.1),,,pending_verification
+age,gho,indicator,legacy,RHR_NPSV,RHR_NPSV,Proportion of women and girls aged 15 years and older who have been subjected to sexual violence by someone other than a partner in their lifetime since age 15 (%),,,pending_verification
+age,gho,indicator,legacy,RSUD_3,RSUD_3,"Age-standardized death rates, alcohol and drug use disorders, per 100 000",,,pending_verification
+age,gho,indicator,legacy,RSUD_5,RSUD_5,"Age-standardized DALYs, alcohol and drug use disorders, per 100 000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001409,SA_0000001409,"Alcohol, abstainers lifetime (%), age-standardized",,,pending_verification
+age,gho,indicator,legacy,SA_0000001411,SA_0000001411,"Alcohol, abstainers past 12 months (%), age-standardized",,,pending_verification
+age,gho,indicator,legacy,SA_0000001413,SA_0000001413,"Alcohol, consumers past 12 months (%), age-standardized",,,pending_verification
+age,gho,indicator,legacy,SA_0000001414,SA_0000001414,"Alcohol, former drinkers (%), age-standardized",,,pending_verification
+age,gho,indicator,legacy,SA_0000001416,SA_0000001416,"Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%), age-standardized",,,pending_verification
+age,gho,indicator,legacy,SA_0000001418,SA_0000001418,"Age-standardized DALYs, alcohol use disorders, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001419,SA_0000001419,"Age-standardized DALYs, breast cancer, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001420,SA_0000001420,"Age-standardized DALYs, colon and rectum cancers, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001421,SA_0000001421,"Age-standardized DALYs, diabetes mellitus, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001422,SA_0000001422,"Age-standardized DALYs, drownings, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001423,SA_0000001423,"Age-standardized DALYs, falls, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001424,SA_0000001424,"Age-standardized DALYs, fires, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001425,SA_0000001425,"Age-standardized DALYs, ischaemic heart disease, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001426,SA_0000001426,"Age-standardized DALYs, liver cancer, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001427,SA_0000001427,"Age-standardized DALYs, liver cirrhosis, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001429,SA_0000001429,"Age-standardized DALYs, mouth and oropharynx cancer, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001430,SA_0000001430,"Age-standardized DALYs, oesophagus cancer, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001431,SA_0000001431,"Age-standardized DALYs, poisoning, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001432,SA_0000001432,"Age-standardized DALYs, prematurity and low birth rate, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001433,SA_0000001433,"Age-standardized DALYs, road traffic accidents, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001434,SA_0000001434,"Age-standardized DALYs, self-inflicted injury, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001435,SA_0000001435,"Age-standardized DALYs, other unintentional injuries, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001436,SA_0000001436,"Age-standardized DALYs, violence, per 100,000",,,pending_verification
+age,gho,indicator,legacy,SA_0000001437,SA_0000001437,"Age-standardized death rates, alcohol use disorders, per 100,000",,,pending_verification

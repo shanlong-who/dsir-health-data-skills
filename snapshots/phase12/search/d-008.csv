@@ -1,0 +1,71 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+death,gho,indicator,xmart,AIR_52,AIR_52,"Household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+death,gho,indicator,legacy,AIR_52,AIR_52,"Household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+death,gho,indicator,xmart,BD_NODC,BD_NODC,Crude death rate (deaths per 1000 population),,,pending_verification
+death,gho,indicator,xmart,COVID_DEATHS_COUNTRIES_REPORTING,COVID_DEATHS_COUNTRIES_REPORTING,Number of countries reporting COVID-19 death data to WHO (time series),,,pending_verification
+death,gho,indicator,legacy,LIFE_0000000029,LIFE_0000000029,nMx - age-specific death rate between ages x and x+n,,,pending_verification
+death,gho,indicator,xmart,MN_54,MN_54,National guideline/policy/law that requires audit and/or review of maternal or perinatal death,,,pending_verification
+death,gho,indicator,xmart,MN_61,MN_61,National guideline/policy/law requiring the MPDSR Committee at health facilities or the MoH to develop a response plan on quality improvements based on the analysed death reviews,,,pending_verification
+death,gho,indicator,legacy,MORT_300,MORT_300,Distribution of causes of death among children aged < 5 years (%),,,pending_verification
+death,gho,indicator,xmart,RC_CDR,RC_CDR,Coverage of death registration (%),,,pending_verification
+death,gho,indicator,legacy,RSUD_3,RSUD_3,"Age-standardized death rates, alcohol and drug use disorders, per 100 000",,,pending_verification
+death,gho,indicator,legacy,RS_198,RS_198,Estimated road traffic death rate (per 100 000 population),,,pending_verification
+death,gho,indicator,legacy,SA_0000001437,SA_0000001437,"Age-standardized death rates, alcohol use disorders, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001438,SA_0000001438,"Age-standardized death rates, breast cancer, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001439,SA_0000001439,"Age-standardized death rates, colon and rectum cancers, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001440,SA_0000001440,"Age-standardized death rates, diabetes mellitus, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001441,SA_0000001441,"Age-standardized death rates, drownings, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001442,SA_0000001442,"Age-standardized death rates, falls, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001443,SA_0000001443,"Age-standardized death rates, fires, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001444,SA_0000001444,"Age-standardized death rates, ischaemic heart disease, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001445,SA_0000001445,"Age-standardized death rates, liver cancer, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001446,SA_0000001446,"Age-standardized death rates, liver cirrhosis, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001448,SA_0000001448,"Age-standardized death rates, mouth and oropharynx cancer, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001449,SA_0000001449,"Age-standardized death rates, oesophagus cancer, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001450,SA_0000001450,"Age-standardized death rates, poisoning, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001451,SA_0000001451,"Age-standardized death rates, prematurity and low birth rate, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001452,SA_0000001452,"Age-standardized death rates, road traffic accidents, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001453,SA_0000001453,"Age-standardized death rates, self-inflicted injury, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001454,SA_0000001454,"Age-standardized death rates, other unintentional injuries, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001455,SA_0000001455,"Age-standardized death rates, violence, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001456,SA_0000001456,"Age-standardized death rates (15+ years), alcoholic liver disease, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001457,SA_0000001457,"Liver cirrhosis, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+death,gho,indicator,legacy,SA_0000001457_AA,SA_0000001457_AA,"Liver cirrhosis, alcohol-attributable, age-standardized death rates, per 100,000 population",,,pending_verification
+death,gho,indicator,legacy,SA_0000001457_ARCHIVED,SA_0000001457_ARCHIVED,"Liver cirrhosis, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+death,gho,indicator,legacy,SA_0000001458,SA_0000001458,"Age-standardized death rates (15+ years), poisoning, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001459,SA_0000001459,"Road traffic crash deaths, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+death,gho,indicator,legacy,SA_0000001459_AA,SA_0000001459_AA,"Road traffic crash deaths, alcohol-attributable, age-standardized death rates, per 100,000 population",,,pending_verification
+death,gho,indicator,legacy,SA_0000001459_ARCHIVED,SA_0000001459_ARCHIVED,"Road traffic crash deaths, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+death,gho,indicator,legacy,SA_0000001460,SA_0000001460,"Age-standardized death rates (15+ years), violence, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001690,SA_0000001690,"Age-standardized death rates, cerebrovascular disease, per 100,000",,,pending_verification
+death,gho,indicator,legacy,SA_0000001807,SA_0000001807,"Cancer, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+death,gho,indicator,legacy,SA_0000001807_AA,SA_0000001807_AA,"Cancer, alcohol-attributable, age-standardized death rates, per 100,000 population",,,pending_verification
+death,gho,indicator,legacy,SDGAIRBOD,SDGAIRBOD,Ambient and household air pollution attributable death rate (per 100 000 population),,,pending_verification
+death,gho,indicator,legacy,SDGAIRBODA,SDGAIRBODA,"Ambient and household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+death,gho,indicator,legacy,SDGCODCOMPLETENESS,SDGCODCOMPLETENESS,Completeness of cause-of-death data (%),,,pending_verification
+death,gho,indicator,legacy,SDGDISASTER,SDGDISASTER,Average death rate due to natural disasters (per 100 000 population),,,pending_verification
+death,gho,indicator,xmart,SG_REG_CENSUS,SG_REG_CENSUS,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100% birth registration and 80% death registration (SDG 17.19.2),,,pending_verification
+death,gho,indicator,legacy,WHS10_2,WHS10_2,Number of cause-of-death registration years available,,,pending_verification
+death,gho,indicator,legacy,WHS10_8,WHS10_8,Civil registration coverage of cause-of-death (%),,,pending_verification
+death,gho,indicator,legacy,WHS10_9,WHS10_9,Ill-defined causes in cause-of-death registration (%),,,pending_verification
+death,gho,indicator,legacy,WHS2_164,WHS2_164,Distribution of causes of death among children aged <5 years (%) - Malaria,,,pending_verification
+death,gho,indicator,legacy,WHS2_165,WHS2_165,Distribution of causes of death among children aged <5 years (%) - Pneumonia,,,pending_verification
+death,gho,indicator,legacy,WHS2_166,WHS2_166,Distribution of causes of death among children aged <5 years (%) - Injuries,,,pending_verification
+death,gho,indicator,legacy,WHS2_167,WHS2_167,Distribution of causes of death among children aged <5 years (%) - Diarrhoea,,,pending_verification
+death,gho,indicator,legacy,WHS2_168,WHS2_168,Distribution of causes of death among children aged <5 years (%) - Measles,,,pending_verification
+death,gho,indicator,legacy,WHS2_170,WHS2_170,Distribution of causes of death among children aged <5 years (%) - HIV/AIDS,,,pending_verification
+death,gho,indicator,legacy,WHS2_171,WHS2_171,Distribution of causes of death among children aged <5 years (%) - Other diseases,,,pending_verification
+death,gho,indicator,legacy,WHS2_514,WHS2_514,Distribution of causes of death among children aged <5 years (%) - Prematurity,,,pending_verification
+death,gho,indicator,legacy,WHS2_515,WHS2_515,Distribution of causes of death among children aged <5 years (%) - Neonatal sepsis,,,pending_verification
+death,gho,indicator,legacy,WHS2_516,WHS2_516,Distribution of causes of death among children aged <5 years (%) - Congenital anomalies,,,pending_verification
+death,gho,indicator,legacy,WHS2_523,WHS2_523,Distribution of causes of death among children aged <5 years (%) - Birth asphyxia,,,pending_verification
+death,sdg,indicator,unsdg,17.19.2,17.19.2,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100 per cent birth registration and 80 per cent death registration,,,pending_verification
+death,sdg,indicator,unsdg,3.6.1,3.6.1,Death rate due to road traffic injuries,,,pending_verification
+death,sdg,series,unsdg,SG_REG_DETH75,17.19.2,Proportion of countries with death registration data that are at least 75 percent complete (%),,,pending_verification
+death,sdg,series,unsdg,SG_REG_DETH75N,17.19.2,Countries with death registration data that are at least 75 percent complete (1 = YES; 0 = NO),,,pending_verification
+death,sdg,series,unsdg,SH_STA_TRAF,3.6.1,"Death rate due to road traffic injuries, by sex (per 100,000 population)",road,,published
+death,sdg,series,unsdg,VC_DTH_TOCVN,16.1.2,"Number of conflict-related deaths (civilians), by sex, age and cause of death (Number)",,,pending_verification
+death,sdg,series,unsdg,VC_DTH_TONCVN,16.1.2,"Number of conflict-related deaths (non-civilians), by sex, age and cause of death (Number)",,,pending_verification
+death,sdg,series,unsdg,VC_DTH_TOTN,16.1.2,"Number of total conflict-related deaths, by sex, age and cause of death (Number)",,,pending_verification
+death,sdg,series,unsdg,VC_DTH_TOTPT,16.1.2,"Conflict-related total death rate, by sex, age and cause of death (%)",,,pending_verification
+death,sdg,series,unsdg,VC_DTH_TOUNN,16.1.2,"Number of conflict-related deaths (unknown), by sex, age and cause of death (Number)",,,pending_verification

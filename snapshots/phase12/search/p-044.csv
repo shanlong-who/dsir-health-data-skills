@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+preceding,gho,indicator,legacy,pnchome5,pnchome5,Postnatal care visit within two days of birth - born outside a health facility (in the five years preceding the survey) (%),,,pending_verification
+preceding,gho,indicator,legacy,sba,sba,Births attended by skilled health personnel (in the two or three years preceding the survey) (%),,,pending_verification
+preceding,gho,indicator,legacy,sba5,sba5,Births attended by skilled health personnel (in the five years preceding the survey) (%),,,pending_verification
+precondition,gho,indicator,xmart,CC_40,CC_40,National guideline/policy/law requires proof of a birth certificate as a precondition for access to health services,,,pending_verification
+preferential,sdg,series,unsdg,TM_TAX_DPRF,17.12.1,"Average tariff applied by developed countries, preferential status, by type of product (%)",,,pending_verification
+preferential,sdg,series,unsdg,TM_TAX_WMPS,17.10.1,"Worldwide weighted tariff-average, preferential status, by type of product (%)",,,pending_verification
+pregnancy,gho,indicator,xmart,MN_09_summary,MN_09_summary,Recommended number of antenatal care contacts for a normal pregnancy as indicated in policy/guideline,,,pending_verification
+pregnancy,gho,indicator,xmart,MN_51,MN_51,"National policy/guideline on education of midwifery care providers that includes competencies in pre-pregnancy and antenatal care, care during labour and birth, and ongoing care of women and newborns",,,pending_verification
+pregnancy,gho,indicator,xmart,MN_IPT_MDLP,MN_IPT_MDLP,Proportion of women aged 15–49 years who received intermittent preventive treatment for malaria during last pregnancy,,,pending_verification
+pregnancy,gho,indicator,legacy,NUTRITION_ANE_IFA_W_90P,NUTRITION_ANE_IFA_W_90P,Percentage of women consuming at least 90 iron-containing supplements during pregnancy,,,pending_verification
+pregnancy,gho,indicator,legacy,SA_0000001803,SA_0000001803,Health warning labels on pregnancy,,,pending_verification
+pregnancy,gho,indicator,legacy,SRH_PREGNANCY_UNINTENDED_RATE,SRH_PREGNANCY_UNINTENDED_RATE,Unintended pregnancy rate (model-estimated),,,pending_verification
+pregnancy,sdg,indicator,unsdg,2.2.3,2.2.3,"Prevalence of anaemia in women aged 15 to 49 years, by pregnancy status (percentage)",,,pending_verification
+pregnant,gho,indicator,legacy,HEMOGLOBINLEVEL_NONPREGNANT_MEAN,HEMOGLOBINLEVEL_NONPREGNANT_MEAN,Mean hemoglobin level of non-pregnant women (aged 15-49 years),,,pending_verification
+pregnant,gho,indicator,legacy,HEMOGLOBINLEVEL_PREGNANT_MEAN,HEMOGLOBINLEVEL_PREGNANT_MEAN,Mean hemoglobin level of pregnant women (aged 15-49 years),,,pending_verification
+pregnant,gho,indicator,legacy,HEPATITIS_HBV_ADDEDTEST_ANC_PERCENT,HEPATITIS_HBV_ADDEDTEST_ANC_PERCENT,Pregnant women attending antenatal care who received additional testing for HBV (percent),,,pending_verification
+pregnant,gho,indicator,legacy,HEPATITIS_HBV_TESTING_ANC_PERCENT,HEPATITIS_HBV_TESTING_ANC_PERCENT,"Pregnant women attending antenatal care, tested for HBsAg (percent)",,,pending_verification
+pregnant,gho,indicator,legacy,HEPATITIS_HBV_TESTPOSITIVE_ANC_PERCENT,HEPATITIS_HBV_TESTPOSITIVE_ANC_PERCENT,"Pregnant women attending antenatal care, tested positive for HBsAg (percent)",,,pending_verification
+pregnant,gho,indicator,legacy,HIV_0000000015,HIV_0000000015,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+pregnant,gho,indicator,legacy,HIV_0000000016,HIV_0000000016,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+pregnant,gho,indicator,legacy,HIV_0000000020,HIV_0000000020,Estimated number of pregnant women living with HIV,,,pending_verification
+pregnant,gho,indicator,legacy,HIV_0000000021,HIV_0000000021,Estimated number of pregnant women living with HIV needing antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+pregnant,gho,indicator,xmart,MALARIA_IPTP3_COVERAGE,MALARIA_IPTP3_COVERAGE,Pregnant women attending antenatal careÂ  at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%),,,pending_verification
+pregnant,gho,indicator,legacy,MALARIA_IPTP3_COVERAGE,MALARIA_IPTP3_COVERAGE,Pregnant women attending antenatal care  at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%),,,pending_verification
+pregnant,gho,indicator,xmart,MN_ARV_PMTCT,MN_ARV_PMTCT,Estimated pregnant women living with HIV who received antiretroviral medicine for preventing mother-to-child transmission (%),,,pending_verification
+pregnant,gho,indicator,xmart,MN_PW_SUIT,MN_PW_SUIT,Proportion of pregnant women aged 15-49 years old who slept under an insecticide-treated net the previous night,,,pending_verification
+pregnant,gho,indicator,legacy,NUTRITION_ANAEMIA_NONPREGNANT_NUM,NUTRITION_ANAEMIA_NONPREGNANT_NUM,Number of non-pregnant women (aged 15-49 years) with anaemia (thousands),,,pending_verification
+pregnant,gho,indicator,legacy,NUTRITION_ANAEMIA_NONPREGNANT_PREV,NUTRITION_ANAEMIA_NONPREGNANT_PREV,Prevalence of anaemia in non-pregnant women (aged 15-49) (%),,,pending_verification
+pregnant,gho,indicator,legacy,NUTRITION_ANAEMIA_PREGNANT_NUM,NUTRITION_ANAEMIA_PREGNANT_NUM,Number of pregnant women (aged 15-49 years) with anaemia (thousands),,,pending_verification
+pregnant,gho,indicator,legacy,NUTRITION_ANAEMIA_PREGNANT_PREV,NUTRITION_ANAEMIA_PREGNANT_PREV,Prevalence of anaemia in pregnant women (aged 15-49) (%),,,pending_verification
+pregnant,gho,indicator,legacy,SA_0000001716,SA_0000001716,Counselling to pregnant women with alcohol problems,,,pending_verification
+pregnant,gho,indicator,legacy,WHS4_99,WHS4_99,Antiretroviral therapy coverage among HIV-infected pregnant women for PMTCT (%),,,pending_verification
+pregnant,gho,indicator,legacy,itnwm,itnwm,Pregnant women sleeping under insecticide-treated nets (%),,,pending_verification
+pregnant,gho,indicator,legacy,obesewm,obesewm,"Obesity prevalence in non-pregnant women aged 15-49 years, BMI >= 30 (%)",,,pending_verification
+pregnant,sdg,indicator,unsdg,1.3.1,1.3.1,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",,,pending_verification
+pregnant,sdg,indicator,unsdg,2.2.4,2.2.4,"Prevalence of minimum dietary diversity, by population group (children aged 6 to 23 months and non-pregnant women aged 15 to 49 years)",,,pending_verification
+pregnant,sdg,series,unsdg,SH_MDD_WMN_NPRG,2.2.4,Prevalence of minimum dietary diversity among non-pregnant women aged 15-49 years (%),,,pending_verification
+pregnant,sdg,series,unsdg,SH_STA_ANEM_NPRG,2.2.3,"Proportion of women aged 15-49 years with anaemia, non-pregnant (%)",,,pending_verification
+pregnant,sdg,series,unsdg,SH_STA_ANEM_PREG,2.2.3,"Proportion of women aged 15-49 years with anaemia, pregnant (%)",,,pending_verification
+premature,gho,indicator,xmart,NCDMORT3070,NCDMORT3070,Probability of premature mortality from NCDs,,,pending_verification
+premature,gho,indicator,legacy,NCD_UNDER70,NCD_UNDER70,Premature deaths due to noncommunicable diseases (NCD) as a proportion of all NCD deaths,,,pending_verification
+prematurity,gho,indicator,legacy,SA_0000001432,SA_0000001432,"Age-standardized DALYs, prematurity and low birth rate, per 100,000",,,pending_verification
+prematurity,gho,indicator,legacy,SA_0000001451,SA_0000001451,"Age-standardized death rates, prematurity and low birth rate, per 100,000",,,pending_verification
+prematurity,gho,indicator,legacy,WHS2_514,WHS2_514,Distribution of causes of death among children aged <5 years (%) - Prematurity,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001518,SA_0000001518,Age limits on-premise service,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001518_ARCHIVED,SA_0000001518_ARCHIVED,Age limits on-premise service,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001525,SA_0000001525,Off-premise sales restrictions on days,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001525_ARCHIVED,SA_0000001525_ARCHIVED,Off-premise sales restrictions on days,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001526,SA_0000001526,Off-premise sales restrictions on hours,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001526_ARCHIVED,SA_0000001526_ARCHIVED,Off-premise sales restrictions on hours,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001527,SA_0000001527,Off-premise sales restrictions on places,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001527_ARCHIVED,SA_0000001527_ARCHIVED,Off-premise sales restrictions on places,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001528,SA_0000001528,Off-premise sales restrictions on outlet density,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001528_ARCHIVED,SA_0000001528_ARCHIVED,Off-premise sales restrictions on outlet density,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001529,SA_0000001529,Off-premise sales restrictions at specific events,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001529_ARCHIVED,SA_0000001529_ARCHIVED,Off-premise sales restrictions at specific events,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001530,SA_0000001530,Off-premise sales restrictions at petrol stations,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001530_ARCHIVED,SA_0000001530_ARCHIVED,Off-premise sales restrictions at petrol stations,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001531,SA_0000001531,On-premise sales restrictions on days,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001531_ARCHIVED,SA_0000001531_ARCHIVED,On-premise sales restrictions on days,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001532,SA_0000001532,On-premise sales restrictions on hours,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001532_ARCHIVED,SA_0000001532_ARCHIVED,On-premise sales restrictions on hours,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001533,SA_0000001533,On-premise sales restrictions on places,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001533_ARCHIVED,SA_0000001533_ARCHIVED,On-premise sales restrictions on places,,,pending_verification
+premise,gho,indicator,legacy,SA_0000001534,SA_0000001534,On-premise sales restrictions on outlet density,,,pending_verification

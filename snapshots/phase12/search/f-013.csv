@@ -1,0 +1,69 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+foodborne,gho,indicator,legacy,FOODBORNE_YLD_GE5,FOODBORNE_YLD_GE5,"Foodborne years lived with disability, aged 5 years and above",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLD_LT5,FOODBORNE_YLD_LT5,"Foodborne years lived with disability, aged less than 5 years",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLD_TOTAL,FOODBORNE_YLD_TOTAL,"Foodborne years lived with disability, all ages",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLL,FOODBORNE_YLL,Foodborne years of life lost,,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLL_100K,FOODBORNE_YLL_100K,Foodborne years of life lost per 100 000,,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLL_100K_GE5,FOODBORNE_YLL_100K_GE5,"Foodborne years of life lost per 100 000, aged 5 years and above",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLL_100K_LT5,FOODBORNE_YLL_100K_LT5,"Foodborne years of life lost per 100 000, aged less than 5 years",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLL_100K_TOTAL,FOODBORNE_YLL_100K_TOTAL,"Foodborne years of life lost per 100 000, all ages",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLL_CASE,FOODBORNE_YLL_CASE,Foodborne years of life lost per case,,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLL_CASE_GE5,FOODBORNE_YLL_CASE_GE5,"Foodborne years of life lost per case, aged 5 years and above",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLL_CASE_LT5,FOODBORNE_YLL_CASE_LT5,"Foodborne years of life lost per case, aged less than 5 years",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLL_CASE_TOTAL,FOODBORNE_YLL_CASE_TOTAL,"Foodborne years of life lost per case, all ages",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLL_GE5,FOODBORNE_YLL_GE5,"Foodborne years of life lost, aged 5 years and above",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLL_LT5,FOODBORNE_YLL_LT5,"Foodborne years of life lost, aged less than 5 years",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLL_TOTAL,FOODBORNE_YLL_TOTAL,"Foodborne years of life lost, all ages",,,pending_verification
+foodborne_daly,gho,indicator,legacy,FOODBORNE_DALY,FOODBORNE_DALY,Foodborne disability-adjusted life years,,,pending_verification
+foodborne_daly_100k,gho,indicator,legacy,FOODBORNE_DALY_100k,FOODBORNE_DALY_100k,Foodborne disability-adjusted life years per 100 000,,,pending_verification
+foodborne_daly_100k_ge5,gho,indicator,legacy,FOODBORNE_DALY_100k_GE5,FOODBORNE_DALY_100k_GE5,"Foodborne disability-adjusted life years per 100 000, aged 5 years and above",,,pending_verification
+foodborne_daly_100k_lt5,gho,indicator,legacy,FOODBORNE_DALY_100k_LT5,FOODBORNE_DALY_100k_LT5,"Foodborne disability-adjusted life years per 100 000, aged less than 5 years",,,pending_verification
+foodborne_daly_100k_total,gho,indicator,legacy,FOODBORNE_DALY_100k_TOTAL,FOODBORNE_DALY_100k_TOTAL,"Foodborne disability-adjusted life years per 100 000, all ages",,,pending_verification
+foodborne_daly_case,gho,indicator,legacy,FOODBORNE_DALY_CASE,FOODBORNE_DALY_CASE,Foodborne disability-adjusted life years per case,,,pending_verification
+foodborne_daly_case_ge5,gho,indicator,legacy,FOODBORNE_DALY_CASE_GE5,FOODBORNE_DALY_CASE_GE5,"Foodborne disability-adjusted life years per case, aged 5 years and above",,,pending_verification
+foodborne_daly_case_lt5,gho,indicator,legacy,FOODBORNE_DALY_CASE_LT5,FOODBORNE_DALY_CASE_LT5,"Foodborne disability-adjusted life years per case, aged less than 5 years",,,pending_verification
+foodborne_daly_case_total,gho,indicator,legacy,FOODBORNE_DALY_CASE_TOTAL,FOODBORNE_DALY_CASE_TOTAL,"Foodborne disability-adjusted life years per case, all ages",,,pending_verification
+foodborne_daly_ge5,gho,indicator,legacy,FOODBORNE_DALY_GE5,FOODBORNE_DALY_GE5,"Foodborne disability-adjusted life years, aged 5 years and above",,,pending_verification
+foodborne_daly_lt5,gho,indicator,legacy,FOODBORNE_DALY_LT5,FOODBORNE_DALY_LT5,"Foodborne disability-adjusted life years, aged less than 5 years",,,pending_verification
+foodborne_daly_total,gho,indicator,legacy,FOODBORNE_DALY_TOTAL,FOODBORNE_DALY_TOTAL,"Foodborne disability-adjusted life years, all ages",,,pending_verification
+foodborne_dth,gho,indicator,legacy,FOODBORNE_DTH,FOODBORNE_DTH,Foodborne deaths,,,pending_verification
+foodborne_dth_100k,gho,indicator,legacy,FOODBORNE_DTH_100K,FOODBORNE_DTH_100K,Foodborne deaths per 100 000,,,pending_verification
+foodborne_dth_100k_ge5,gho,indicator,legacy,FOODBORNE_DTH_100K_GE5,FOODBORNE_DTH_100K_GE5,"Foodborne deaths per 100 000, aged 5 years and above",,,pending_verification
+foodborne_dth_100k_lt5,gho,indicator,legacy,FOODBORNE_DTH_100K_LT5,FOODBORNE_DTH_100K_LT5,"Foodborne deaths per 100 000, aged less than 5 years",,,pending_verification
+foodborne_dth_100k_total,gho,indicator,legacy,FOODBORNE_DTH_100K_TOTAL,FOODBORNE_DTH_100K_TOTAL,"Foodborne deaths per 100 000, all ages",,,pending_verification
+foodborne_dth_case,gho,indicator,legacy,FOODBORNE_DTH_CASE,FOODBORNE_DTH_CASE,Foodborne deaths per case,,,pending_verification
+foodborne_dth_ge5,gho,indicator,legacy,FOODBORNE_DTH_GE5,FOODBORNE_DTH_GE5,"Foodborne deaths, aged 5 years and above",,,pending_verification
+foodborne_dth_lt5,gho,indicator,legacy,FOODBORNE_DTH_LT5,FOODBORNE_DTH_LT5,"Foodborne deaths, aged less than 5 years",,,pending_verification
+foodborne_dth_total,gho,indicator,legacy,FOODBORNE_DTH_TOTAL,FOODBORNE_DTH_TOTAL,"Foodborne deaths, all ages",,,pending_verification
+foodborne_ill,gho,indicator,legacy,FOODBORNE_ILL,FOODBORNE_ILL,Foodborne illnesses,,,pending_verification
+foodborne_ill_100k,gho,indicator,legacy,FOODBORNE_ILL_100K,FOODBORNE_ILL_100K,Foodborne illnesses per 100 000,,,pending_verification
+foodborne_ill_100k_ge5,gho,indicator,legacy,FOODBORNE_ILL_100K_GE5,FOODBORNE_ILL_100K_GE5,"Foodborne illnesses per 100 000, aged 5 years and above",,,pending_verification
+foodborne_ill_100k_lt5,gho,indicator,legacy,FOODBORNE_ILL_100K_LT5,FOODBORNE_ILL_100K_LT5,"Foodborne illnesses per 100 000, aged less than 5 years",,,pending_verification
+foodborne_ill_100k_total,gho,indicator,legacy,FOODBORNE_ILL_100K_TOTAL,FOODBORNE_ILL_100K_TOTAL,"Foodborne illnesses per 100 000, all ages",,,pending_verification
+foodborne_ill_ge5,gho,indicator,legacy,FOODBORNE_ILL_GE5,FOODBORNE_ILL_GE5,"Foodborne illnesses, aged 5 years and above",,,pending_verification
+foodborne_ill_lt5,gho,indicator,legacy,FOODBORNE_ILL_LT5,FOODBORNE_ILL_LT5,"Foodborne illnesses, aged less than 5 years",,,pending_verification
+foodborne_ill_total,gho,indicator,legacy,FOODBORNE_ILL_TOTAL,FOODBORNE_ILL_TOTAL,"Foodborne illnesses, all ages",,,pending_verification
+foodborne_yld,gho,indicator,legacy,FOODBORNE_YLD,FOODBORNE_YLD,Foodborne years lived with disability,,,pending_verification
+foodborne_yld_100k,gho,indicator,legacy,FOODBORNE_YLD_100K,FOODBORNE_YLD_100K,Foodborne years lived with disability per 100 000,,,pending_verification
+foodborne_yld_100k_ge5,gho,indicator,legacy,FOODBORNE_YLD_100K_GE5,FOODBORNE_YLD_100K_GE5,"Foodborne years lived with disability per 100 000, aged 5 years and above",,,pending_verification
+foodborne_yld_100k_lt5,gho,indicator,legacy,FOODBORNE_YLD_100K_LT5,FOODBORNE_YLD_100K_LT5,"Foodborne years lived with disability per 100 000, aged less than 5 years",,,pending_verification
+foodborne_yld_100k_total,gho,indicator,legacy,FOODBORNE_YLD_100K_TOTAL,FOODBORNE_YLD_100K_TOTAL,"Foodborne years lived with disability per 100 000, all ages",,,pending_verification
+foodborne_yld_case,gho,indicator,legacy,FOODBORNE_YLD_CASE,FOODBORNE_YLD_CASE,Foodborne years lived with disability per case,,,pending_verification
+foodborne_yld_case_ge5,gho,indicator,legacy,FOODBORNE_YLD_CASE_GE5,FOODBORNE_YLD_CASE_GE5,"Foodborne years lived with disability per case, aged 5 years and above",,,pending_verification
+foodborne_yld_case_lt5,gho,indicator,legacy,FOODBORNE_YLD_CASE_LT5,FOODBORNE_YLD_CASE_LT5,"Foodborne years lived with disability per case, aged less than 5 years",,,pending_verification
+foodborne_yld_case_total,gho,indicator,legacy,FOODBORNE_YLD_CASE_TOTAL,FOODBORNE_YLD_CASE_TOTAL,"Foodborne years lived with disability per case, all ages",,,pending_verification
+foodborne_yld_ge5,gho,indicator,legacy,FOODBORNE_YLD_GE5,FOODBORNE_YLD_GE5,"Foodborne years lived with disability, aged 5 years and above",,,pending_verification
+foodborne_yld_lt5,gho,indicator,legacy,FOODBORNE_YLD_LT5,FOODBORNE_YLD_LT5,"Foodborne years lived with disability, aged less than 5 years",,,pending_verification
+foodborne_yld_total,gho,indicator,legacy,FOODBORNE_YLD_TOTAL,FOODBORNE_YLD_TOTAL,"Foodborne years lived with disability, all ages",,,pending_verification
+foodborne_yll,gho,indicator,legacy,FOODBORNE_YLL,FOODBORNE_YLL,Foodborne years of life lost,,,pending_verification
+foodborne_yll_100k,gho,indicator,legacy,FOODBORNE_YLL_100K,FOODBORNE_YLL_100K,Foodborne years of life lost per 100 000,,,pending_verification
+foodborne_yll_100k_ge5,gho,indicator,legacy,FOODBORNE_YLL_100K_GE5,FOODBORNE_YLL_100K_GE5,"Foodborne years of life lost per 100 000, aged 5 years and above",,,pending_verification
+foodborne_yll_100k_lt5,gho,indicator,legacy,FOODBORNE_YLL_100K_LT5,FOODBORNE_YLL_100K_LT5,"Foodborne years of life lost per 100 000, aged less than 5 years",,,pending_verification
+foodborne_yll_100k_total,gho,indicator,legacy,FOODBORNE_YLL_100K_TOTAL,FOODBORNE_YLL_100K_TOTAL,"Foodborne years of life lost per 100 000, all ages",,,pending_verification
+foodborne_yll_case,gho,indicator,legacy,FOODBORNE_YLL_CASE,FOODBORNE_YLL_CASE,Foodborne years of life lost per case,,,pending_verification
+foodborne_yll_case_ge5,gho,indicator,legacy,FOODBORNE_YLL_CASE_GE5,FOODBORNE_YLL_CASE_GE5,"Foodborne years of life lost per case, aged 5 years and above",,,pending_verification
+foodborne_yll_case_lt5,gho,indicator,legacy,FOODBORNE_YLL_CASE_LT5,FOODBORNE_YLL_CASE_LT5,"Foodborne years of life lost per case, aged less than 5 years",,,pending_verification
+foodborne_yll_case_total,gho,indicator,legacy,FOODBORNE_YLL_CASE_TOTAL,FOODBORNE_YLL_CASE_TOTAL,"Foodborne years of life lost per case, all ages",,,pending_verification
+foodborne_yll_ge5,gho,indicator,legacy,FOODBORNE_YLL_GE5,FOODBORNE_YLL_GE5,"Foodborne years of life lost, aged 5 years and above",,,pending_verification
+foodborne_yll_lt5,gho,indicator,legacy,FOODBORNE_YLL_LT5,FOODBORNE_YLL_LT5,"Foodborne years of life lost, aged less than 5 years",,,pending_verification
+foodborne_yll_total,gho,indicator,legacy,FOODBORNE_YLL_TOTAL,FOODBORNE_YLL_TOTAL,"Foodborne years of life lost, all ages",,,pending_verification

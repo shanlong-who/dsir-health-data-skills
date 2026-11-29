@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+16.1.3,sdg,indicator,unsdg,16.1.3,16.1.3,"Proportion of population subjected to (a) physical violence, (b) psychological violence and/or (c) sexual violence in the previous 12 months",,,pending_verification
+16.1.3,sdg,series,unsdg,VC_VOV_PHYL,16.1.3,"Proportion of population subjected to physical violence in the previous 12 months, by sex (%)",,,pending_verification
+16.1.3,sdg,series,unsdg,VC_VOV_PHY_ASLT,16.1.3,"Proportion of population subjected to physical assault in the previous 12 months, by sex (%)",,,pending_verification
+16.1.3,sdg,series,unsdg,VC_VOV_PSYCHL,16.1.3,"Proportion of population subjected to psychological violence in the previous 12 months, by sex (%)",,,pending_verification
+16.1.3,sdg,series,unsdg,VC_VOV_ROBB,16.1.3,"Proportion of population subjected to robbery in the previous 12 months, by sex (%)",,,pending_verification
+16.1.3,sdg,series,unsdg,VC_VOV_SEXL,16.1.3,"Proportion of population subjected to sexual violence in the previous 12 months, by sex (%)",,,pending_verification
+16.1.3,sdg,series,unsdg,VC_VOV_SEX_ASLT,16.1.3,"Proportion of population subjected to sexual assault in the previous 12 months, by sex (%)",,,pending_verification
+16.1.4,sdg,indicator,unsdg,16.1.4,16.1.4,Proportion of population that feel safe walking alone around the area they live after dark,,,pending_verification
+16.1.4,sdg,series,unsdg,VC_SNS_WALN_DRK,16.1.4,Proportion of population that feel safe walking alone around the area they live after dark (%),,,pending_verification
+16.10.1,sdg,indicator,unsdg,16.10.1,16.10.1,"Number of verified cases of killing, kidnapping, enforced disappearance, arbitrary detention and torture of journalists, associated media personnel, trade unionists and human rights advocates in the previous 12 months",,,pending_verification
+16.10.1,sdg,series,unsdg,VC_VAW_MTUHRA,16.10.1,"Number of cases of killings of human rights defenders, journalists and trade unionists",,,pending_verification
+16.10.1,sdg,series,unsdg,VC_VAW_MTUHRAN,16.10.1,"Countries with at least one verified case of killings of human rights defenders, journalists, and trade unionists (1 = YES, 0 = NO)",,,pending_verification
+16.10.1,sdg,series,unsdg,VC_VOC_ENFDIS,16.10.1,"Number of cases of enforced disappearance of human rights defenders, journalists and trade unionists (Number)",,,pending_verification
+16.10.1,sdg,series,unsdg,VC_VOC_ENFDISN,16.10.1,"Countries with at least one verified case of enforced disappearance of human rights defenders, journalists, and trade unionists (1 = YES, 0 = NO)",,,pending_verification
+16.10.2,sdg,indicator,unsdg,16.10.2,16.10.2,"Number of countries that adopt and implement constitutional, statutory and/or policy guarantees for public access to information",,,pending_verification
+16.10.2,sdg,series,unsdg,SG_INF_ACCSS,16.10.2,"Countries that adopt and implement constitutional, statutory and/or policy guarantees for public access to information",,,pending_verification
+16.2.1,sdg,indicator,unsdg,16.2.1,16.2.1,Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,,,pending_verification
+16.2.1,sdg,series,unsdg,VC_VAW_PHYPYV,16.2.1,Proportion of children aged 1-14 years who experienced physical punishment and/or psychological aggression by caregivers in last month (% of children aged 1-14 years),,,pending_verification
+16.2.2,sdg,indicator,unsdg,16.2.2,16.2.2,"Number of victims of human trafficking per 100,000 population, by sex, age and form of exploitation",,,pending_verification
+16.2.2,sdg,series,unsdg,VC_HTF_DETV,16.2.2,"Detected victims of human trafficking, by age and sex (number)",,,pending_verification
+16.2.2,sdg,series,unsdg,VC_HTF_DETVFL,16.2.2,"Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (number)",,,pending_verification
+16.2.2,sdg,series,unsdg,VC_HTF_DETVFLR,16.2.2,"Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (per 100,000 population)",,,pending_verification
+16.2.2,sdg,series,unsdg,VC_HTF_DETVOG,16.2.2,"Detected victims of human trafficking for removal of organ, by age and sex (number)",,,pending_verification
+16.2.2,sdg,series,unsdg,VC_HTF_DETVOGR,16.2.2,"Detected victims of human trafficking for removal of organ, by age and sex (per 100,000 population)",,,pending_verification
+16.2.2,sdg,series,unsdg,VC_HTF_DETVOP,16.2.2,"Detected victims of human trafficking for other purposes, by age and sex (number)",,,pending_verification
+16.2.2,sdg,series,unsdg,VC_HTF_DETVOPR,16.2.2,"Detected victims of human trafficking for other purposes, by age and sex (per 100,000 population)",,,pending_verification
+16.2.2,sdg,series,unsdg,VC_HTF_DETVR,16.2.2,"Detected victims of human trafficking, by age and sex (per 100,000 population)",,,pending_verification
+16.2.2,sdg,series,unsdg,VC_HTF_DETVSX,16.2.2,"Detected victims of human trafficking for sexual exploitation, by age and sex (number)",,,pending_verification
+16.2.2,sdg,series,unsdg,VC_HTF_DETVSXR,16.2.2,"Detected victims of human trafficking for sexual exploitation, by age and sex (per 100,000 population)",,,pending_verification
+16.2.3,sdg,indicator,unsdg,16.2.3,16.2.3,Proportion of young women and men aged 18-29 years who experienced sexual violence by age 18,,,pending_verification
+16.2.3,sdg,series,unsdg,VC_VAW_SXVLN,16.2.3,"Proportion of population aged 18-29 years who experienced sexual violence by age 18, by sex (% of population aged 18-29)",,,pending_verification
+16.3.1,sdg,indicator,unsdg,16.3.1,16.3.1,"Proportion of victims of (a) physical, (b) psychological and/or (c) sexual violence in the previous 12 months who reported their victimization to competent authorities or other officially recognized conflict resolution mechanisms",,,pending_verification
+16.3.1,sdg,series,unsdg,VC_PRR_PHYV,16.3.1,"Police reporting rate for physical assault in the previous 12 months, by sex (%)",,,pending_verification
+16.3.1,sdg,series,unsdg,VC_PRR_PHY_VIO,16.3.1,"Police reporting rate for physical violence in the previous 12 months, by sex (%)",,,pending_verification
+16.3.1,sdg,series,unsdg,VC_PRR_PSYCHV,16.3.1,"Police reporting rate for psychological violence in the previous 12 months, by sex (%)",,,pending_verification
+16.3.1,sdg,series,unsdg,VC_PRR_ROBB,16.3.1,"Police reporting rate for robbery in the previous 12 months, by sex (%)",,,pending_verification
+16.3.1,sdg,series,unsdg,VC_PRR_SEXV,16.3.1,"Police reporting rate for sexual assault in the previous 12 months, by sex (%)",,,pending_verification
+16.3.1,sdg,series,unsdg,VC_PRR_SEX_VIO,16.3.1,"Police reporting rate for sexual violence in the previous 12 months, by sex (%)",,,pending_verification
+16.3.2,sdg,indicator,unsdg,16.3.2,16.3.2,Unsentenced detainees as a proportion of overall prison population,,,pending_verification
+16.3.2,sdg,series,unsdg,VC_PRS_UNSNT,16.3.2,Unsentenced detainees as a proportion of overall prison population (%),,,pending_verification
+16.3.3,sdg,indicator,unsdg,16.3.3,16.3.3,"Proportion of the population who have experienced a dispute in the past two years and who accessed a formal or informal dispute resolution mechanism, by type of mechanism",,,pending_verification
+16.3.3,sdg,series,unsdg,SP_DISP_RESOL,16.3.3,Proportion of the population who have experienced a dispute in the past two years who accessed a formal or informal dispute resolution mechanism (%),,,pending_verification
+16.4.1,sdg,indicator,unsdg,16.4.1,16.4.1,Total value of inward and outward illicit financial flows (in current United States dollars),,,pending_verification
+16.4.1,sdg,series,unsdg,DI_ILL_IN,16.4.1,Total value of inward illicit financial flows,,,pending_verification
+16.4.1,sdg,series,unsdg,DI_ILL_OUT,16.4.1,Total value of outward illicit financial flows,,,pending_verification
+16.4.2,sdg,indicator,unsdg,16.4.2,16.4.2,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",,,pending_verification
+16.4.2,sdg,series,unsdg,VC_ARM_SZTRACE,16.4.2,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",,,pending_verification
+16.5.1,sdg,indicator,unsdg,16.5.1,16.5.1,"Proportion of persons who had at least one contact with a public official and who paid a bribe to a public official, or were asked for a bribe by those public officials, during the previous 12 months",,,pending_verification
+16.5.1,sdg,series,unsdg,IU_COR_BRIB,16.5.1,"Prevalence rate of bribery, by sex (%)",,,pending_verification
+16.5.2,sdg,indicator,unsdg,16.5.2,16.5.2,"Proportion of businesses that had at least one contact with a public official and that paid a bribe to a public official, or were asked for a bribe by those public officials during the previous 12 months",,,pending_verification
+16.5.2,sdg,series,unsdg,IC_FRM_BRIB,16.5.2,Bribery incidence (% of firms experiencing at least one bribe payment request),,,pending_verification
+16.6.1,sdg,indicator,unsdg,16.6.1,16.6.1,"Primary government expenditures as a proportion of original approved budget, by sector (or by budget codes or similar)",,,pending_verification
+16.6.1,sdg,series,unsdg,GF_XPD_GBPC,16.6.1,Primary government expenditures as a proportion of original approved budget (%),,,pending_verification
+16.6.2,sdg,indicator,unsdg,16.6.2,16.6.2,Proportion of population satisfied with their last experience of public services,,,pending_verification
+16.6.2,sdg,series,unsdg,SP_PSR_OSATIS_GOV,16.6.2,Proportion of population who say that overall they are satisfied with the quality of government services (%),,,pending_verification
+16.6.2,sdg,series,unsdg,SP_PSR_OSATIS_HLTH,16.6.2,Proportion of population who say that overall they are satisfied with the quality of healthcare services (%),,,pending_verification
+16.6.2,sdg,series,unsdg,SP_PSR_OSATIS_PRM,16.6.2,Proportion of population who say that overall they are satisfied with the quality of primary education services (%),,,pending_verification
+16.6.2,sdg,series,unsdg,SP_PSR_OSATIS_SEC,16.6.2,Proportion of population who say that overall they are satisfied with the quality of secondary education services (%),,,pending_verification
+16.6.2,sdg,series,unsdg,SP_PSR_SATIS_GOV,16.6.2,"Proportion of population satisfied with their last experience of public services, government services (%)",,,pending_verification
+16.6.2,sdg,series,unsdg,SP_PSR_SATIS_HLTH,16.6.2,"Proportion of population satisfied with their last experience of public services, healthcare services (%)",,,pending_verification
+16.6.2,sdg,series,unsdg,SP_PSR_SATIS_PRM,16.6.2,"Proportion of population satisfied with their last experience of public services, primary education services (%)",,,pending_verification

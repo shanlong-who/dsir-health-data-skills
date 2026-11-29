@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+yaws,gho,indicator,legacy,NTD_YAWSEND,NTD_YAWSEND,Status of yaws endemicity,,,pending_verification
+yaws,gho,indicator,legacy,NTD_YAWSNUM,NTD_YAWSNUM,Number of cases of yaws reported,,,pending_verification
+yaws,gho,indicator,legacy,NTD_YAWSNUM_CONF,NTD_YAWSNUM_CONF,Number of confirmed yaws cases reported,,,pending_verification
+yaws,gho,indicator,legacy,NTD_YAWSNUM_SUSP,NTD_YAWSNUM_SUSP,Number of suspected yaws cases reported,,,pending_verification
+year,gho,indicator,xmart,2022_OH_2.4.b,2022_OH_2.4.b,Does the multisector coordination mechanism review current and previous year data from TrACSS as a way to monitor progress of AMR national action plan implementation?,,,pending_verification
+year,gho,indicator,legacy,CANCERSURVIVAL_BREASTCANCER,CANCERSURVIVAL_BREASTCANCER,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",,,pending_verification
+year,gho,indicator,legacy,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,"Childhood cancer survival for lymphoid leukaemia, age-standardized 5-year net survival (%)",,,pending_verification
+year,gho,indicator,legacy,CHILDMORT5TO14,CHILDMORT5TO14,Mortality rate for 5-14 year-olds (probability of dying per 1000 children aged 5-14 years),,,pending_verification
+year,gho,indicator,xmart,CH_DALY,CH_DALY,Disability-adjusted life year (DALY) estimates for 0-4 year olds,,,pending_verification
+year,gho,indicator,xmart,HE_FP_CHE,HE_FP_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+year,gho,indicator,xmart,HE_FP_PPP,HE_FP_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+year,gho,indicator,xmart,HE_UNDER5_CHE,HE_UNDER5_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+year,gho,indicator,xmart,HE_UNDER5_PPP,HE_UNDER5_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+year,gho,indicator,legacy,HIV_0000000012,HIV_0000000012,"Reported number of children receiving antiretroviral therapy, month and year of report",,,pending_verification
+year,gho,indicator,legacy,HIV_NSP_COVERAGE_RATE,HIV_NSP_COVERAGE_RATE,NSP coverage among PWID per year (rate),,,pending_verification
+year,gho,indicator,legacy,HIV_POSITIVITY,HIV_POSITIVITY,Percentage of HIV-positive results returned to people in the calendar year,,,pending_verification
+year,gho,indicator,legacy,MDG_0000000020,MDG_0000000020,Incidence of tuberculosis (per 100 000 population per year),,,pending_verification
+year,gho,indicator,legacy,MH_26,MH_26,Year the law was enacted (latest revision),,,pending_verification
+year,gho,indicator,legacy,MH_27,MH_27,Publication year of the policy or plan (latest revision),,,pending_verification
+year,gho,indicator,legacy,M_smkless_svy_yr_adult,M_smkless_svy_yr_adult,Year of survey of adults - smokeless,,,pending_verification
+year,gho,indicator,legacy,M_smkless_svy_yr_youth,M_smkless_svy_yr_youth,Year of survey of youth - smokeless,,,pending_verification
+year,gho,indicator,legacy,M_svy_yr_adult,M_svy_yr_adult,Year of latest adult prevalence survey,,,pending_verification
+year,gho,indicator,legacy,M_svy_yr_youth,M_svy_yr_youth,Year of survey of youth,,,pending_verification
+year,gho,indicator,legacy,NLIS_NU_CA_114,NLIS_NU_CA_114,NLIS: Continued breastfeeding at 1 year in infants 12-15 months (%),,,pending_verification
+year,gho,indicator,legacy,NTCP_budget_year,NTCP_budget_year,Budget year,,,pending_verification
+year,gho,indicator,legacy,NTD_2,NTD_2,Dracunculiasis certification status of countries at the beginning of the year,,,pending_verification
+year,gho,indicator,legacy,ORALHEALTH_SEVEREPERIODONTALDISEASE,ORALHEALTH_SEVEREPERIODONTALDISEASE,Prevalence of severe periodontal disease in people 15+ year (%),,,pending_verification
+year,gho,indicator,xmart,PCV3,PCV3,Pneumococcal conjugate 3rd dose (PCV3) immunization coverage among 1 year olds (%),pcv3,pcv3,published
+year,gho,indicator,legacy,PRISON_D3_DEATHS_COVID_MRATE,PRISON_D3_DEATHS_COVID_MRATE,In-prison COVID-19 mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+year,gho,indicator,legacy,PRISON_D3_DEATHS_DRUG_MRATE,PRISON_D3_DEATHS_DRUG_MRATE,In-prison drug overdose mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+year,gho,indicator,legacy,PRISON_D3_DEATHS_SUICIDE_MRATE,PRISON_D3_DEATHS_SUICIDE_MRATE,In-prison suicide mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+year,gho,indicator,legacy,ROTAC,ROTAC,Rotavirus vaccines completed dose (RotaC) immunization coverage among 1-year-olds (%),,,pending_verification
+year,gho,indicator,legacy,RSUD_250,RSUD_250,Five-year change in government resources for prevention for substance use,,,pending_verification
+year,gho,indicator,legacy,RSUD_260,RSUD_260,Five-year change in government resources for treatment of substance use disorders,,,pending_verification
+year,gho,indicator,legacy,R_afford_inflation_adjusted_price_lcu,R_afford_inflation_adjusted_price_lcu,Inflation-adjusted prices for most sold brand of cigarettes: Price in local currency adjusted by year on year changes in average consumer prices in each country,,,pending_verification
+year,gho,indicator,legacy,R_afford_inflation_adjusted_price_ppp,R_afford_inflation_adjusted_price_ppp,Inflation-adjusted prices for most sold brand of cigarettes: Prices in purchasing power parity adjusted by year on year changes in average consumer prices in the United States of America,,,pending_verification
+year,gho,indicator,legacy,Rev_year,Rev_year,Annual tax revenues - year,,,pending_verification
+year,gho,indicator,legacy,SA_0000001401,SA_0000001401,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+year,gho,indicator,legacy,SA_0000001401_ARCHIVED,SA_0000001401_ARCHIVED,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+year,gho,indicator,legacy,SA_0000001402,SA_0000001402,"Alcohol, estimate of five-year change in recorded per capita (15+) consumption 2006-2010",,,pending_verification
+year,gho,indicator,legacy,SA_0000001402_ARCHIVED,SA_0000001402_ARCHIVED,"Alcohol, estimate of five-year change in recorded per capita (15+) consumption 2006-2010",,,pending_verification
+year,gho,indicator,legacy,SA_0000001403,SA_0000001403,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol)",,,pending_verification
+year,gho,indicator,legacy,SA_0000001403_ARCHIVED,SA_0000001403_ARCHIVED,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol)",,,pending_verification
+year,gho,indicator,legacy,SA_0000001404,SA_0000001404,"Alcohol, drinkers only per capita (15+) consumption in litres of pure alcohol, three-year average",,,pending_verification
+year,gho,indicator,legacy,SA_0000001688,SA_0000001688,"Alcohol, total per capita (15+) consumption (in litres of pure alcohol) (SDG Indicator 3.5.2), three-year average",,,pending_verification
+year,gho,indicator,legacy,SA_0000001697,SA_0000001697,"Adopted written national policy on alcohol, year adopted",,,pending_verification
+year,gho,indicator,legacy,SA_0000001697_ARCHIVED,SA_0000001697_ARCHIVED,"Adopted written national policy on alcohol, year adopted",,,pending_verification
+year,gho,indicator,legacy,SA_0000001698,SA_0000001698,"Adopted written national policy on alcohol, year revised",,,pending_verification
+year,gho,indicator,legacy,SA_0000001698_ARCHIVED,SA_0000001698_ARCHIVED,"Adopted written national policy on alcohol, year revised",,,pending_verification
+year,gho,indicator,legacy,SA_0000001747,SA_0000001747,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+year,gho,indicator,legacy,SA_0000001747_ARCHIVED,SA_0000001747_ARCHIVED,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average with 95%CI",,,pending_verification
+year,gho,indicator,legacy,SA_0000001749,SA_0000001749,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+year,gho,indicator,legacy,SA_0000001749_ARCHIVED,SA_0000001749_ARCHIVED,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+year,gho,indicator,legacy,SA_0000001751,SA_0000001751,"Alcohol, average daily intake in grams among drinkers, three-year average",,,pending_verification
+year,gho,indicator,xmart,SA_0000001759,SA_0000001759,Prevalence of current drinking among 15-19 year old adolescents,,,pending_verification
+year,gho,indicator,xmart,SA_0000001819,SA_0000001819,Prevalence of heavy episodic drinking among 15-19 year old adolescents (%),,,pending_verification
+year,gho,indicator,legacy,SA_0000001821,SA_0000001821,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+year,gho,indicator,legacy,SA_0000001823,SA_0000001823,"Alcohol, tourist consumption (in litres of pure alcohol), three-year average",,,pending_verification
+year,gho,indicator,legacy,SA_0000001839,SA_0000001839,"Alcohol, heavy continuous drinkers past year (%)",,,pending_verification
+year,gho,indicator,legacy,SA_0000001840,SA_0000001840,"Alcohol, heavy continuous drinkers, drinkers only, past year (%)",,,pending_verification
+year,gho,indicator,legacy,SA_0000001841,SA_0000001841,"Alcohol, 15-19 years heavy continuous drinkers past year (%)",,,pending_verification
+year,gho,indicator,legacy,SA_0000001842,SA_0000001842,"Alcohol, 15-19 years heavy continuous drinkers, drinkers only, past year (%)",,,pending_verification
+year,gho,indicator,xmart,SDGMALARIA,SDGMALARIA,Malaria incident cases per 1000 persons per year (SDG 3.3.3),,,pending_verification
+year,gho,indicator,xmart,SE_PRE_PARTN,SE_PRE_PARTN,Participation rate in organized learning (one year before the official primary entry age) (SDG 4.2.2),,,pending_verification
+year,gho,indicator,legacy,SE_PRE_PARTN,SE_PRE_PARTN,Participation rate in organized learning (one year before the official primary entry age) (%),,,pending_verification

@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+persons,gho,indicator,xmart,AGE_GS_OUTPATIENT,AGE_GS_OUTPATIENT,Percentage of countries that provide out-patient-service free of charge in the public sector for older persons,,,pending_verification
+persons,gho,indicator,xmart,AGE_GS_RESOURCES_ICOPE,AGE_GS_RESOURCES_ICOPE,Availability of resources (human and finance) to implement actions on integration care for older persons,,,pending_verification
+persons,gho,indicator,xmart,AGE_GS_RESOURCES_LTC,AGE_GS_RESOURCES_LTC,Availability of resources (human and finance) to implement actions on long-term care for older persons,,,pending_verification
+persons,gho,indicator,xmart,AGE_GS_SURVEYDATA,AGE_GS_SURVEYDATA,"Percentage of countries with longitudinal, nationally representative surveys (cohort or panel) on older persons and their health status and needs available in the public domain",,,pending_verification
+persons,gho,indicator,xmart,AGE_OVER60,AGE_OVER60,Number of persons aged over 60 years or over (thousands),,,pending_verification
+persons,gho,indicator,xmart,AGE_PENSION,AGE_PENSION,Proportion of persons above retirement age receiving a pension (SDG 1.3.1),,,pending_verification
+persons,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,Persons vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+persons,gho,indicator,xmart,COVID_VACCINE_PERSONS_FULLY_VACCINATED,COVID_VACCINE_PERSONS_FULLY_VACCINATED,Persons vaccinated with a complete primary series of a COVID-19 vaccine,,,pending_verification
+persons,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,Persons vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+persons,gho,indicator,legacy,HEPATITIS_HBV_DIAGNOSED_NUM,HEPATITIS_HBV_DIAGNOSED_NUM,Chronic hepatitis B (HBV) infected persons diagnosed (number),,,pending_verification
+persons,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_NUM,HEPATITIS_HBV_TREATMENT_NUM,Persons on chronic hepatitis B (HBV) treatment (number),,,pending_verification
+persons,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,"Chronic hepatitis C (HCV) infected persons diagnosed, including cured (number)",,,pending_verification
+persons,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSED_NUM,HEPATITIS_HCV_DIAGNOSED_NUM,Chronic hepatitis C (HCV) infected persons diagnosed (number),,,pending_verification
+persons,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_NUM,HEPATITIS_HCV_TREATMENT_CUM_NUM,"Persons on chronic hepatitis C (HCV) treatment, cumulative (number)",,,pending_verification
+persons,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_INITIATED_NUM,HEPATITIS_HCV_TREATMENT_INITIATED_NUM,Persons initiated chronic hepatitis C(HCV) treatment (number),,,pending_verification
+persons,gho,indicator,xmart,M_Est_tob_curr_std,M_Est_tob_curr_std,Age-standardized prevalence of tobacco use among persons 15 years and older (%),,,pending_verification
+persons,gho,indicator,legacy,PRISON_D3_DEATHS_COVID_MRATE,PRISON_D3_DEATHS_COVID_MRATE,In-prison COVID-19 mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+persons,gho,indicator,legacy,PRISON_D3_DEATHS_DRUG_MRATE,PRISON_D3_DEATHS_DRUG_MRATE,In-prison drug overdose mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+persons,gho,indicator,legacy,PRISON_D3_DEATHS_SUICIDE_MRATE,PRISON_D3_DEATHS_SUICIDE_MRATE,In-prison suicide mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+persons,gho,indicator,legacy,RSUD_26,RSUD_26,Governement benefits for persons with substance use disorders,,,pending_verification
+persons,gho,indicator,legacy,SA_0000001536,SA_0000001536,On-premise sales restrictions to intoxicated persons,,,pending_verification
+persons,gho,indicator,legacy,SA_0000001536_ARCHIVED,SA_0000001536_ARCHIVED,On-premise sales restrictions to intoxicated persons,,,pending_verification
+persons,gho,indicator,legacy,SA_0000001707,SA_0000001707,Persons with alcohol use disorders receiving treatment (%),,,pending_verification
+persons,gho,indicator,xmart,SDGMALARIA,SDGMALARIA,Malaria incident cases per 1000 persons per year (SDG 3.3.3),,,pending_verification
+persons,gho,indicator,xmart,SDGTOBACCO,SDGTOBACCO,Age-standardized prevalence of current tobacco smoking among persons aged 15 years and older (SDG 3.a.1),,,pending_verification
+persons,gho,indicator,legacy,SDGTOBACCO,SDGTOBACCO,Age-standardized prevalence of current tobacco smoking among persons aged 15 years and older,,,pending_verification
+persons,gho,indicator,xmart,TB_ilo_socprotectpoor_prct,TB_ilo_socprotectpoor_prct,Proportion of poor persons covered by social protection systms,,,pending_verification
+persons,gho,indicator,xmart,TB_ilo_vulnsocassist_prct,TB_ilo_vulnsocassist_prct,Vulnerable persons covered by social assistance,,,pending_verification
+persons,gho,indicator,legacy,TOBACCO_0000000192,TOBACCO_0000000192,Prevalence of smoking any tobacco product among persons aged >= 15 years,,,pending_verification
+persons,sdg,indicator,unsdg,1.3.1,1.3.1,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",,,pending_verification
+persons,sdg,indicator,unsdg,1.5.1,1.5.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+persons,sdg,indicator,unsdg,10.2.1,10.2.1,"Proportion of people living below 50 per cent of median income, by sex, age and persons with disabilities",,,pending_verification
+persons,sdg,indicator,unsdg,11.2.1,11.2.1,"Proportion of population that has convenient access to public transport, by sex, age and persons with disabilities",,,pending_verification
+persons,sdg,indicator,unsdg,11.5.1,11.5.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+persons,sdg,indicator,unsdg,11.7.1,11.7.1,"Average share of the built-up area of cities that is open space for public use for all, by sex, age and persons with disabilities",,,pending_verification
+persons,sdg,indicator,unsdg,11.7.2,11.7.2,"Proportion of persons victim of non-sexual or sexual harassment, by sex, age, disability status and place of occurrence, in the previous 12 months",,,pending_verification
+persons,sdg,indicator,unsdg,13.1.1,13.1.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+persons,sdg,indicator,unsdg,16.5.1,16.5.1,"Proportion of persons who had at least one contact with a public official and who paid a bribe to a public official, or were asked for a bribe by those public officials, during the previous 12 months",,,pending_verification
+persons,sdg,indicator,unsdg,16.7.1,16.7.1,"Proportions of positions in national and local institutions, including (a) the legislatures; (b) the public service; and (c) the judiciary, compared to national distributions, by sex, age, persons with disabilities and population groups",,,pending_verification
+persons,sdg,indicator,unsdg,3.a.1,3.a.1,Age-standardized prevalence of current tobacco use among persons aged 15 years and older,,,pending_verification
+persons,sdg,indicator,unsdg,5.2.2,5.2.2,"Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months, by age and place of occurrence",,,pending_verification
+persons,sdg,indicator,unsdg,8.5.1,8.5.1,"Average hourly earnings of employees, by sex, age, occupation and persons with disabilities",,,pending_verification
+persons,sdg,indicator,unsdg,8.5.2,8.5.2,"Unemployment rate, by sex, age and persons with disabilities",,,pending_verification
+persons,sdg,indicator,unsdg,8.9.2,8.9.2,Employed persons in the tourism industries,,,pending_verification
+persons,sdg,series,unsdg,SH_PRV_SMOK,3.a.1,"Age-standardized prevalence of current tobacco use among persons aged 15 years and older, by sex (%)",,,pending_verification
+persons,sdg,series,unsdg,SI_COV_UEMP,1.3.1,"[ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",,,pending_verification
+persons,sdg,series,unsdg,ST_EMP_TRSMN,8.9.2,Employed persons in the tourism industries (number),,,pending_verification
+persons,sdg,series,unsdg,VC_DSR_DAFF,1.5.1,"Number of directly affected persons attributed to disasters per 100,000 population (number)",,,pending_verification
+persons,sdg,series,unsdg,VC_DSR_DAFF,11.5.1,"Number of directly affected persons attributed to disasters per 100,000 population (number)",,,pending_verification
+persons,sdg,series,unsdg,VC_DSR_DAFF,13.1.1,"Number of directly affected persons attributed to disasters per 100,000 population (number)",,,pending_verification
+persons,sdg,series,unsdg,VC_DSR_MISS,1.5.1,Number of missing persons due to disaster (number),,,pending_verification
+persons,sdg,series,unsdg,VC_DSR_MISS,11.5.1,Number of missing persons due to disaster (number),,,pending_verification
+persons,sdg,series,unsdg,VC_DSR_MISS,13.1.1,Number of missing persons due to disaster (number),,,pending_verification
+persons,sdg,series,unsdg,VC_DSR_MMHN,1.5.1,Number of deaths and missing persons attributed to disasters (number),,,pending_verification
+persons,sdg,series,unsdg,VC_DSR_MMHN,11.5.1,Number of deaths and missing persons attributed to disasters (number),,,pending_verification
+persons,sdg,series,unsdg,VC_DSR_MMHN,13.1.1,Number of deaths and missing persons attributed to disasters (number),,,pending_verification
+persons,sdg,series,unsdg,VC_DSR_MTMP,1.5.1,"Number of deaths and missing persons attributed to disasters per 100,000 population (number)",,,pending_verification
+persons,sdg,series,unsdg,VC_DSR_MTMP,11.5.1,"Number of deaths and missing persons attributed to disasters per 100,000 population (number)",,,pending_verification
+persons,sdg,series,unsdg,VC_DSR_MTMP,13.1.1,"Number of deaths and missing persons attributed to disasters per 100,000 population (number)",,,pending_verification
+persons,sdg,series,unsdg,VC_VAW_NONMARR,5.2.2,Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months (%),,,pending_verification
+persons,sdg,series,unsdg,VC_VOH_SXPH,11.7.2,"Proportion of persons victim of non-sexual or sexual harassment, in the previous 12 months (%)",,,pending_verification

@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+as,gho,indicator,legacy,GHED_GGHE-DCHE_SHA2011,GHED_GGHE-DCHE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of current health expenditure (CHE) (%),,,pending_verification
+as,gho,indicator,legacy,GHED_GGHE-DGDP_SHA2011,GHED_GGHE-DGDP_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of gross domestic product (GDP) (%),,,pending_verification
+as,gho,indicator,xmart,GHED_GGHE-DGGE_SHA2011,GHED_GGHE-DGGE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of general government expenditure (GGE) (%),,,pending_verification
+as,gho,indicator,legacy,GHED_GGHE-DGGE_SHA2011,GHED_GGHE-DGGE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of general government expenditure (GGE) (%),,,pending_verification
+as,gho,indicator,xmart,GHED_OOPSCHE_SHA2011,GHED_OOPSCHE_SHA2011,Out-of-pocket expenditure as percentage of current health expenditure (CHE) (%),,,pending_verification
+as,gho,indicator,legacy,GHED_OOPSCHE_SHA2011,GHED_OOPSCHE_SHA2011,Out-of-pocket expenditure as percentage of current health expenditure (CHE) (%),,,pending_verification
+as,gho,indicator,legacy,GHED_PHC_GGHE-D_PHC_SHA2011,GHED_PHC_GGHE-D_PHC_SHA2011,Domestic general government expenditure on PHC as % of primary health care expenditure (PHCE) (%),,,pending_verification
+as,gho,indicator,legacy,GHED_PVT-DCHE_SHA2011,GHED_PVT-DCHE_SHA2011,Domestic private health expenditure (PVT-D) as percentage of current health expenditure (CHE) (%),,,pending_verification
+as,gho,indicator,xmart,GLASSAMC_TC,GLASSAMC_TC,Total consumption of antibacterials expressed as DDD per 1000 inhabitants per day,,,pending_verification
+as,gho,indicator,legacy,GLASSAMC_TC,GLASSAMC_TC,Total use of antibacterials expressed as DDD per 1000 inhabitants per day,,,pending_verification
+as,gho,indicator,legacy,GOE_Q070,GOE_Q070,Strategy includes objectives as to how telehealth contributes to UHC,,,pending_verification
+as,gho,indicator,legacy,GOE_Q139,GOE_Q139,Insitutional educational policy does not include eLearning as an approach to teaching health sciences,,,pending_verification
+as,gho,indicator,legacy,GOE_Q168,GOE_Q168,"To define medical jurisdiction, liability or reimbursement of eHealth services such as telehealth",,,pending_verification
+as,gho,indicator,legacy,GOE_Q171,GOE_Q171,To protect the privacy of individuals' health-related data held in electronic format as an EHR,,,pending_verification
+as,gho,indicator,xmart,GS_RDEXPHEALTH,GS_RDEXPHEALTH,Research and development expenditure on health as a proportion of GDP (SDG 9.5.1),,,pending_verification
+as,gho,indicator,legacy,HEALTH_FACILITIES_POST_RAPE_CARE,HEALTH_FACILITIES_POST_RAPE_CARE,Proportion of health facilities that provide comprehensive post-rape care as per WHO guidelines,,,pending_verification
+as,gho,indicator,legacy,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,Chronic hepatitis B (HBV) diagnosis coverage as a percentage of infected (%),,,pending_verification
+as,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of diagnosed (%),,,pending_verification
+as,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of total infected (%),,,pending_verification
+as,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) diagnosis coverage as percentage of total HCV infected, including cured (%)",,,pending_verification
+as,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) cumulative treatment rate as percentage of total infected, including cured  (%)",,,pending_verification
+as,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100,HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100,Chronic hepatitis C (HCV) treatment rate as percentage of diagnosed (%),,,pending_verification
+as,gho,indicator,xmart,HE_FP_CHE,HE_FP_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+as,gho,indicator,xmart,HE_MATERNAL_CHE,HE_MATERNAL_CHE,"Health expenditures on Maternal Conditions, as % of current health expenditure (CHE)",,,pending_verification
+as,gho,indicator,xmart,HE_RH_CHE,HE_RH_CHE,"Health expenditures on Reproductive Health, as % of current health expenditure (CHE)",,,pending_verification
+as,gho,indicator,xmart,HE_UNDER5_CHE,HE_UNDER5_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+as,gho,indicator,legacy,MH_4,MH_4,Government expenditures on mental health as a percentage of total government expenditures on health (%),,,pending_verification
+as,gho,indicator,legacy,MH_5,MH_5,Government expenditures on mental hospitals as a percentage of total government expenditures on mental health (%),,,pending_verification
+as,gho,indicator,xmart,MN_09_summary,MN_09_summary,Recommended number of antenatal care contacts for a normal pregnancy as indicated in policy/guideline,,,pending_verification
+as,gho,indicator,xmart,MN_10_summary,MN_10_summary,Recommended timing of first ANC contact as indicated in national policy/guideline,,,pending_verification
+as,gho,indicator,xmart,MN_29_summary,MN_29_summary,Recommended number of routine postnatal care contacts as indicated in national policy/guideline,,,pending_verification
+as,gho,indicator,legacy,NCD_UNDER70,NCD_UNDER70,Premature deaths due to noncommunicable diseases (NCD) as a proportion of all NCD deaths,,,pending_verification
+as,gho,indicator,legacy,NHAGGHEGDP,NHAGGHEGDP,General government expenditure on health as percentage of gross domestic product,,,pending_verification
+as,gho,indicator,legacy,NHAOOPSTHE,NHAOOPSTHE,Out-of-Pocket expenditure on health as percentage of total health expenditure??,,,pending_verification
+as,gho,indicator,legacy,NHAPREPAIDTHE,NHAPREPAIDTHE,Prepaid plans as percentage of total health expenditure?,,,pending_verification
+as,gho,indicator,legacy,NTD_6,NTD_6,Status of elimination of trachoma as a public health problem,,,pending_verification
+as,gho,indicator,legacy,NTD_7,NTD_7,"Population in areas that warrant treatment with antibiotics, facial cleanliness and environmental improvement for elimination of trachoma as a public health problem",,,pending_verification
+as,gho,indicator,legacy,ORALHEALTH_NOMA,ORALHEALTH_NOMA,Oral health: Noma recognized as a national public health problem,,,pending_verification
+as,gho,indicator,legacy,ORALHEALTH_UHC_ADVANCE_CURATIVE,ORALHEALTH_UHC_ADVANCE_CURATIVE,Oral health interventions as part of health benefit packages: Advanced curative oral health care,,,pending_verification
+as,gho,indicator,legacy,ORALHEALTH_UHC_ESSENTIAL_CURATIVE,ORALHEALTH_UHC_ESSENTIAL_CURATIVE,Oral health interventions as part of health benefit packages: Essential curative oral health care,,,pending_verification
+as,gho,indicator,legacy,ORALHEALTH_UHC_GOVSCHEME,ORALHEALTH_UHC_GOVSCHEME,Oral health interventions as part of health benefit packages: Coverage of the largest government health financing scheme (%),,,pending_verification
+as,gho,indicator,legacy,ORALHEALTH_UHC_PREVENTIVE,ORALHEALTH_UHC_PREVENTIVE,Oral health interventions as part of health benefit packages: Routine and preventive oral health care,,,pending_verification
+as,gho,indicator,legacy,ORALHEALTH_UHC_REHABILITATION,ORALHEALTH_UHC_REHABILITATION,Oral health interventions as part of health benefit packages: Rehabilitatative oral health care,,,pending_verification
+as,gho,indicator,xmart,POP_ADLPCT,POP_ADLPCT,Adolescent population as percentage of total population,,,pending_verification
+as,gho,indicator,xmart,RH_34,RH_34,Policies/laws/guidelines for mandatory Comprehensive Sexuality Education as part of the regular educational curriculum,,,pending_verification
+as,gho,indicator,legacy,R_Ad_val,R_Ad_val,Taxes as a % of price: ad valorem excise,,,pending_verification
+as,gho,indicator,legacy,R_Ad_val_average,R_Ad_val_average,Average - taxes as a % of cigarette price - ad valorem excise,,,pending_verification
+as,gho,indicator,legacy,R_Ad_val_estimate,R_Ad_val_estimate,Most sold brand of cigarettes - taxes as a % of price - ad valorem excise,,,pending_verification
+as,gho,indicator,legacy,R_Imp_duty,R_Imp_duty,Taxes as a % of price: import duties,,,pending_verification
+as,gho,indicator,legacy,R_Other_average,R_Other_average,Average - taxes as a % of cigarette price - other taxes,,,pending_verification
+as,gho,indicator,legacy,R_Other_estimate,R_Other_estimate,Most sold brand of cigarettes - taxes as a % of price - other taxes,,,pending_verification
+as,gho,indicator,legacy,R_Sp_excise,R_Sp_excise,Taxes as a % of price: specific excise,,,pending_verification
+as,gho,indicator,legacy,R_Sp_excise_average,R_Sp_excise_average,Average - taxes as a % of cigarette price - specific excise,,,pending_verification
+as,gho,indicator,legacy,R_Sp_excise_estimate,R_Sp_excise_estimate,Most sold brand of cigarettes - taxes as a % of price - specific excise,,,pending_verification
+as,gho,indicator,legacy,R_Total_tax,R_Total_tax,Taxes as a % of price: total tax,,,pending_verification
+as,gho,indicator,legacy,R_VAT,R_VAT,Taxes as a % of price: value added tax,,,pending_verification
+as,gho,indicator,legacy,R_VAT_average,R_VAT_average,Average - taxes as a % of cigarette price - value added tax,,,pending_verification
+as,gho,indicator,legacy,R_VAT_estimate,R_VAT_estimate,Most sold brand of cigarettes - taxes as a % of price - value added tax,,,pending_verification
+as,gho,indicator,legacy,R_excise_retail_price_base,R_excise_retail_price_base,Tax structure: Retail price used as base of ad valorem component in ad valorem or mixed excise regime (or retail price exclusive of VAT),,,pending_verification
+as,gho,indicator,legacy,R_imp_duty_average,R_imp_duty_average,Average - taxes as a % of cigarette price - import duties,,,pending_verification
+as,gho,indicator,legacy,R_imp_duty_estimate,R_imp_duty_estimate,Most sold brand of cigarettes - taxes as a % of price - import duties,,,pending_verification
+as,gho,indicator,legacy,R_tax_other,R_tax_other,Taxes as a % of price: other taxes,,,pending_verification
+as,gho,indicator,legacy,R_total_tax_average,R_total_tax_average,Average - taxes as a % of cigarette price - total tax,,,pending_verification
+as,gho,indicator,legacy,R_total_tax_estimate,R_total_tax_estimate,Most sold brand of cigarettes - taxes as a % of price - total tax,,,pending_verification

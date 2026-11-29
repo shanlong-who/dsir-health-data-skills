@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+tests,gho,indicator,legacy,HIV_0000000028,HIV_0000000028,"HIV tests performed where results were received by a person (testing volume), estimated number per 1000 population",,,pending_verification
+tests,gho,indicator,legacy,HIV_0000000029,HIV_0000000029,"HIV tests performed where results were received by a person (testing volume), reporting period",,,pending_verification
+tests,gho,indicator,legacy,PRISON_C16_LABTESTS,PRISON_C16_LABTESTS,In-prison laboratory tests,,,pending_verification
+tests,gho,indicator,xmart,TB_dno_test_100k,TB_dno_test_100k,Tests per 100k population,,,pending_verification
+tests,gho,indicator,xmart,TB_wrd_test_performed_num,TB_wrd_test_performed_num,Total number of diagnostic tests performed using molecular WHO-recommended rapid diagnostics,,,pending_verification
+tests,gho,indicator,xmart,TB_wrd_test_pos_num,TB_wrd_test_pos_num,positive results among the diagnostic tests performed using molecular WHO-recommended rapid diagnostic,,,pending_verification
+tests,gho,indicator,xmart,TB_wrd_test_pos_prct,TB_wrd_test_pos_prct,Percentage of positive results among diagnostic tests performed using molecular WHO recommended rapid diagnostic tests,,,pending_verification
+tetanus,ghe,cause,xmart,160,160,Tetanus,,,pending_verification
+tetanus,gho,indicator,legacy,VACCINECOVERAGE_DTP1,VACCINECOVERAGE_DTP1,Diphtheria tetanus toxoid and pertussis first-dose (DTP1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+tetanus,gho,indicator,legacy,WHS3_46,WHS3_46,Total tetanus - number of reported cases,,,pending_verification
+tetanus,gho,indicator,legacy,WHS3_56,WHS3_56,Neonatal tetanus - number of reported cases,,,pending_verification
+tetanus,gho,indicator,xmart,WHS4_100,WHS4_100,Diphtheria-tetanus-pertussis (DTP3) immunization coverage among 1 year olds (%),dtp3,,published
+tetanus,gho,indicator,legacy,WHS4_100,WHS4_100,Diphtheria tetanus toxoid and pertussis third-dose  (DTP3) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+tetanus,gho,indicator,xmart,WHS4_128,WHS4_128,Neonates protected at birth against neonatal tetanus (%),,,pending_verification
+tetanus,gho,indicator,legacy,WHS4_128,WHS4_128,Neonates protected at birth against neonatal tetanus (PAB) (%),,,pending_verification
+tetanus,sdg,series,unsdg,SH_ACS_DTP3,3.b.1,Proportion of the target population who received 3 doses of diphtheria-tetanus-pertussis (DTP3) vaccine (%),,,pending_verification
+teus,sdg,series,unsdg,IS_RDP_PORFVOL,9.1.2,"Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",,,pending_verification
+textual,sdg,indicator,unsdg,8.8.2,8.8.2,"Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation, by sex and migrant status",,,pending_verification
+textual,sdg,series,unsdg,SL_LBR_NTLCPL,8.8.2,Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation,,,pending_verification
+tfa,gho,indicator,legacy,UHCTRANSFATS,UHCTRANSFATS,Best-practice policy implemented for industrially produced trans-fatty acids (TFA) (Y/N),,,pending_verification
+tfr,gho,indicator,legacy,tfr,tfr,Total fertility rate (per woman),,,pending_verification
+tg_condomuse_percent,gho,indicator,legacy,TG_CONDOMUSE_PERCENT,TG_CONDOMUSE_PERCENT,Transgender: Condom use (percent),,,pending_verification
+tg_pse_num,gho,indicator,xmart,TG_PSE_NUM,TG_PSE_NUM,Transgender: Population size estimate (number),,,pending_verification
+tg_pse_num,gho,indicator,legacy,TG_PSE_NUM,TG_PSE_NUM,Transgender: Population size estimate (number),,,pending_verification
+tg_syphilisprev_percent,gho,indicator,legacy,TG_SYPHILISPREV_PERCENT,TG_SYPHILISPREV_PERCENT,Transgender: Syphilis prevalence (percent),,,pending_verification
+tg_val_totl_gd_zs,sdg,series,unsdg,TG_VAL_TOTL_GD_ZS,17.13.1,Merchandise trade as a proportion of GDP (%),,,pending_verification
+thalassaemias,ghe,cause,xmart,811,811,Thalassaemias,,,pending_verification
+than,gho,indicator,legacy,E17_csr_promo_others,E17_csr_promo_others,Ban on entities other than tobacco companies/tobacco industry publicizing the Corporate Social Responsibility activities of the tobacco companies,,,pending_verification
+than,gho,indicator,legacy,E17c_csr_promo_others,E17c_csr_promo_others,Ban on entities other than tobacco companies/the tobacco industry publicizing the CSR activities of the tobacco companies/industry,,,pending_verification
+than,gho,indicator,legacy,FINPROTECTION_CATA_CTPFHU_40_HH,FINPROTECTION_CATA_CTPFHU_40_HH,"Households with out-of-pocket payments greater than 40% of capacity to pay for health care (food, housing and utilities approach - developed by WHO/Europe) (%, national)",,,pending_verification
+than,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_LEVEL_MILLION,FINPROTECTION_CATA_TOT_10_LEVEL_MILLION,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (millions)",,,pending_verification
+than,gho,indicator,xmart,FINPROTECTION_CATA_TOT_10_LEVEL_SH,FINPROTECTION_CATA_TOT_10_LEVEL_SH,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+than,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_LEVEL_SH,FINPROTECTION_CATA_TOT_10_LEVEL_SH,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+than,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_POP,FINPROTECTION_CATA_TOT_10_POP,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, reported data) (%)",,,pending_verification
+than,gho,indicator,legacy,FINPROTECTION_CATA_TOT_25_LEVEL_MILLION,FINPROTECTION_CATA_TOT_25_LEVEL_MILLION,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, estimated data) (millions)",,,pending_verification
+than,gho,indicator,xmart,FINPROTECTION_CATA_TOT_25_LEVEL_SH,FINPROTECTION_CATA_TOT_25_LEVEL_SH,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+than,gho,indicator,legacy,FINPROTECTION_CATA_TOT_25_LEVEL_SH,FINPROTECTION_CATA_TOT_25_LEVEL_SH,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+than,gho,indicator,legacy,FINPROTECTION_CATA_TOT_25_POP,FINPROTECTION_CATA_TOT_25_POP,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, reported data) (%)",,,pending_verification
+than,gho,indicator,legacy,FOODBORNE_DALY_100k_LT5,FOODBORNE_DALY_100k_LT5,"Foodborne disability-adjusted life years per 100 000, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,FOODBORNE_DALY_CASE_LT5,FOODBORNE_DALY_CASE_LT5,"Foodborne disability-adjusted life years per case, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,FOODBORNE_DALY_LT5,FOODBORNE_DALY_LT5,"Foodborne disability-adjusted life years, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,FOODBORNE_DTH_100K_LT5,FOODBORNE_DTH_100K_LT5,"Foodborne deaths per 100 000, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,FOODBORNE_DTH_LT5,FOODBORNE_DTH_LT5,"Foodborne deaths, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,FOODBORNE_ILL_100K_LT5,FOODBORNE_ILL_100K_LT5,"Foodborne illnesses per 100 000, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,FOODBORNE_ILL_LT5,FOODBORNE_ILL_LT5,"Foodborne illnesses, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,FOODBORNE_YLD_100K_LT5,FOODBORNE_YLD_100K_LT5,"Foodborne years lived with disability per 100 000, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,FOODBORNE_YLD_CASE_LT5,FOODBORNE_YLD_CASE_LT5,"Foodborne years lived with disability per case, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,FOODBORNE_YLD_LT5,FOODBORNE_YLD_LT5,"Foodborne years lived with disability, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,FOODBORNE_YLL_100K_LT5,FOODBORNE_YLL_100K_LT5,"Foodborne years of life lost per 100 000, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,FOODBORNE_YLL_CASE_LT5,FOODBORNE_YLL_CASE_LT5,"Foodborne years of life lost per case, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,FOODBORNE_YLL_LT5,FOODBORNE_YLL_LT5,"Foodborne years of life lost, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,HAZARD_DALY_LT5,HAZARD_DALY_LT5,"Disability-adjusted life years caused by hazards, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,HAZARD_DTH_LT5,HAZARD_DTH_LT5,"Deaths caused by hazards, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,HAZARD_ILL_LT5,HAZARD_ILL_LT5,"Illnesses caused by hazards, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,HAZARD_YLD_LT5,HAZARD_YLD_LT5,"Years lived with disability caused by hazards, aged less than 5 years",,,pending_verification
+than,gho,indicator,legacy,HAZARD_YLL_LT5,HAZARD_YLL_LT5,"Years of life lost caused by hazards, aged less than 5 years",,,pending_verification
+than,gho,indicator,xmart,HE_FP_CHE,HE_FP_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+than,gho,indicator,xmart,HE_FP_PPP,HE_FP_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+than,gho,indicator,xmart,HE_UNDER5_CHE,HE_UNDER5_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+than,gho,indicator,xmart,HE_UNDER5_PPP,HE_UNDER5_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+than,gho,indicator,legacy,NCD_CCS_rheum,NCD_CCS_rheum,Provision for secondary prevention of rheumatic fever and rheumatic heart disease in more than 50% of public sector health facilities,,,pending_verification
+than,gho,indicator,legacy,NCD_CCS_stroke,NCD_CCS_stroke,Provision for care of acute stroke and rehabilitation in more than 50% of public sector health facilities,,,pending_verification

@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+manufactured,gho,indicator,legacy,W12_imports_dutyfree_C,W12_imports_dutyfree_C,Health warnings on smokeless tobacco packaging law applys to products whether manufactured domestically imported AND for duty-free sale,,,pending_verification
+manufacturing,gho,indicator,xmart,2019_FA_8.3,2019_FA_8.3,Good manufacturing and hygiene practices to reduce the development and transmission of AMR in food processing,,,pending_verification
+manufacturing,gho,indicator,xmart,2022_EV_6.1.8,2022_EV_6.1.8,Have risk assessments been conducted? [Wastewater discharges from manufacturing sites for antimicrobial agents (either as Active Pharmaceutical Ingredient (API) or finished products). ],,,pending_verification
+manufacturing,gho,indicator,xmart,2022_EV_6.2.8,2022_EV_6.2.8,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from manufacturing sites for antimicrobial agents (either as Active Pharmaceutical Ingredient (API) or finished products). ],,,pending_verification
+manufacturing,sdg,indicator,unsdg,9.2.1,9.2.1,Manufacturing value added as a proportion of GDP and per capita,,,pending_verification
+manufacturing,sdg,indicator,unsdg,9.2.2,9.2.2,Manufacturing employment as a proportion of total employment,,,pending_verification
+manufacturing,sdg,series,unsdg,EN_ATM_CO2MVA,9.4.1,Carbon dioxide emissions from manufacturing industries per unit of manufacturing value added (kilogrammes of CO2 per constant 2020 United States dollars),,,pending_verification
+manufacturing,sdg,series,unsdg,NV_IND_MANF,9.2.1,Manufacturing value added (constant 2020 United States dollars) as a proportion of GDP (%),,,pending_verification
+manufacturing,sdg,series,unsdg,NV_IND_MANFPC,9.2.1,Manufacturing value added per capita (constant 2020 United States dollars),,,pending_verification
+manufacturing,sdg,series,unsdg,NV_IND_MANF_CD,9.2.1,Manufacturing value added (current United States dollars) as a proportion of GDP (%),,,pending_verification
+manufacturing,sdg,series,unsdg,NV_IND_SSIS,9.3.1,Proportion of small-scale manufacturing industries in total manufacturing value added based on international classification (%),,,pending_verification
+manufacturing,sdg,series,unsdg,NV_IND_TECH,9.b.1,Proportion of medium and high-tech manufacturing value added in total value added (%),,,pending_verification
+manufacturing,sdg,series,unsdg,SL_TLF_MANF,9.2.2,Manufacturing employment as a proportion of total employment - 13th ICLS (%),,,pending_verification
+manufacturing,sdg,series,unsdg,SL_TLF_MANF_19ICLS,9.2.2,Manufacturing employment as a proportion of total employment - 19th ICLS(%),,,pending_verification
+many,gho,indicator,legacy,W16_number_hw_A,W16_number_hw_A,How many health warnings are approved by the law for cigarette packaging?,,,pending_verification
+many,gho,indicator,legacy,W16_number_hw_B,W16_number_hw_B,How many health warnings are approved by the law for other smoked tobacco packaging?,,,pending_verification
+many,gho,indicator,legacy,W16_number_hw_C,W16_number_hw_C,How many health warnings are approved by the law for smokeless tobacco packaging?,,,pending_verification
+map,gho,indicator,legacy,RADON_Q305,RADON_Q305,Existence of national radon map,,,pending_verification
+marijuana,gho,indicator,xmart,WCAH_SEUM,WCAH_SEUM,Proportion of students who ever used marijuana,,,pending_verification
+marine,sdg,indicator,unsdg,14.2.1,14.2.1,Number of countries using ecosystem-based approaches to managing marine areas,,,pending_verification
+marine,sdg,indicator,unsdg,14.3.1,14.3.1,Average marine acidity (pH) measured at agreed suite of representative sampling stations,,,pending_verification
+marine,sdg,indicator,unsdg,14.5.1,14.5.1,Coverage of protected areas in relation to marine areas,,,pending_verification
+marine,sdg,indicator,unsdg,14.a.1,14.a.1,Proportion of total research budget allocated to research in the field of marine technology,,,pending_verification
+marine,sdg,series,unsdg,EN_SCP_ECSYBA,14.2.1,Number of countries using ecosystem-based approaches to managing marine areas (1 = YES; 0 = NO),,,pending_verification
+marine,sdg,series,unsdg,ER_MRN_MPA,14.5.1,Average proportion of Marine Key Biodiversity Areas (KBAs) covered by protected areas (%),,,pending_verification
+marine,sdg,series,unsdg,ER_OAW_MNACD,14.3.1,Average marine acidity (pH) measured at agreed suite of representative sampling stations,,,pending_verification
+maritime,sdg,series,unsdg,IS_RDP_LULFRG,9.1.2,"Freight loaded and unloaded, maritime transport (metric tons)",,,pending_verification
+maritime,sdg,series,unsdg,IS_RDP_PORFVOL,9.1.2,"Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",,,pending_verification
+market,sdg,series,unsdg,SI_COV_LMKT,1.3.1,[World Bank] Proportion of population covered by labour market programs (%),,,pending_verification
+marketing,gho,indicator,xmart,AD_23_b,AD_23_b,National policy/law to regulate the marketing of alcohol to adolescents,,,pending_verification
+marketing,gho,indicator,legacy,NCD_CCS_Mkting,NCD_CCS_Mkting,Existence of any policies on marketing of foods to children,,,pending_verification
+marketing,gho,indicator,legacy,SA_0000001728,SA_0000001728,Detection of marketing infringements,,,pending_verification
+marketing,gho,indicator,legacy,SA_0000001728_ARCHIVED,SA_0000001728_ARCHIVED,Detection of marketing infringements,,,pending_verification
+marketing,gho,indicator,legacy,SA_0000001729,SA_0000001729,Penalties for marketing infringements,,,pending_verification
+marketing,gho,indicator,legacy,SA_0000001729_ARCHIVED,SA_0000001729_ARCHIVED,Penalties for marketing infringements,,,pending_verification
+markets,gho,indicator,xmart,2022_EV_6.1.10,2022_EV_6.1.10,"Have risk assessments been conducted? [Runoff and solid waste from slaughterhouses (abattoirs), traditional markets and food processing plants.*]",,,pending_verification
+markets,gho,indicator,xmart,2022_EV_6.2.10,2022_EV_6.2.10,"Are there legislation and/or regulation and policies to mitigate risks? [Runoff and solid waste from slaughterhouses (abattoirs), traditional markets and food processing plants.*]",,,pending_verification
+marking,gho,indicator,legacy,R_admin_covert_marking,R_admin_covert_marking,Tobacco tax administration: Marking is covert,,,pending_verification
+marking,gho,indicator,legacy,R_admin_identifier_track_and_trace,R_admin_identifier_track_and_trace,Tobacco tax administration: Marking/unique identifier contains data for track and tracing purposes,,,pending_verification
+marking,gho,indicator,legacy,R_admin_overt_marking,R_admin_overt_marking,Tobacco tax administration: Marking is overt,,,pending_verification
+marking,gho,indicator,legacy,R_admin_tax_stamps_cig,R_admin_tax_stamps_cig,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on cigarettes",,,pending_verification
+marking,gho,indicator,legacy,R_admin_tax_stamps_other,R_admin_tax_stamps_other,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on other tobacco products",,,pending_verification
+markings,gho,indicator,legacy,W9_no_obscure_A,W9_no_obscure_A,Health warnings on cigarette packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+markings,gho,indicator,legacy,W9_no_obscure_B,W9_no_obscure_B,Health warnings on other smoked tobacco packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+markings,gho,indicator,legacy,W9_no_obscure_C,W9_no_obscure_C,Health warnings on smokeless tobacco packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+marks,gho,indicator,legacy,R_admin_tax_stamps_cig,R_admin_tax_stamps_cig,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on cigarettes",,,pending_verification
+marks,gho,indicator,legacy,R_admin_tax_stamps_other,R_admin_tax_stamps_other,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on other tobacco products",,,pending_verification
+marriage,sdg,series,unsdg,SG_LGL_GENEQMAR,5.1.1,"Legal frameworks that promote, enforce and monitor gender equality (percentage of achievement, 0 - 100) -- Area 4: marriage and family",,,pending_verification
+married,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+married,gho,indicator,legacy,SP_DYN_MRBF15,SP_DYN_MRBF15,Proportion of women aged 20-24 years who were married or in a union by age 15 (%),,,pending_verification
+married,gho,indicator,legacy,SP_DYN_MRBF18,SP_DYN_MRBF18,Proportion of women aged 20-24 years who were married or in a union by age 18 (%),,,pending_verification
+married,gho,indicator,xmart,WCAH_POWMIU,WCAH_POWMIU,Percentage of women aged 20-24 who were married or in a union before age 15 and before age 18 (SDG 5.3.1),,,pending_verification
+married,gho,indicator,xmart,WCAH_POWMIU_15,WCAH_POWMIU_15,Proportion of women aged 20-24 years who were married or in a union before age 15 (SDG 5.3.1),,,pending_verification
+married,gho,indicator,xmart,WCAH_POWMIU_18,WCAH_POWMIU_18,Proportion of women aged 20-24 years who were married or in a union before age 18 (SDG 5.3.1),,,pending_verification
+married,sdg,indicator,unsdg,5.3.1,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 15 and before age 18,,,pending_verification
+married,sdg,series,unsdg,SP_DYN_MRBF15,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 15 (%),,,pending_verification
+married,sdg,series,unsdg,SP_DYN_MRBF18,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 18 (%),,,pending_verification
+marrow,gho,indicator,legacy,NCD_CCS_bone_marrow,NCD_CCS_bone_marrow,General availability of bone marrow transplantation in the public health system,,,pending_verification
+mart,gho,indicator,legacy,AIR_71,AIR_71,"Archived, see AP_BOD_HIST mart",,,pending_verification
+mart,gho,indicator,legacy,AIR_72,AIR_72,"Archived, see AP_BOD_HIST mart",,,pending_verification
+mart,gho,indicator,legacy,AIR_73,AIR_73,"Archived, see AP_BOD_HIST mart",,,pending_verification
+mart,gho,indicator,legacy,AIR_74,AIR_74,"Archived, see AP_BOD_HIST mart",,,pending_verification
+mart,gho,indicator,legacy,AIR_75,AIR_75,"Archived, see AP_BOD_HIST mart",,,pending_verification
+mass,gho,indicator,xmart,AGE_OBESITY,AGE_OBESITY,Mean Body Mass Index,,,pending_verification

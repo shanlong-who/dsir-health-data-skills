@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+hospitals,gho,indicator,legacy,GDO_q9x1_7,GDO_q9x1_7,Estimated percentage of hospitals following national dementia standards,,,pending_verification
+hospitals,gho,indicator,legacy,MH_13,MH_13,"Beds for mental health in general hospitals (per 100,000)",,,pending_verification
+hospitals,gho,indicator,legacy,MH_16,MH_16,"Beds in mental hospitals (per 100,000)",,,pending_verification
+hospitals,gho,indicator,legacy,MH_17,MH_17,"Mental hospitals (per 100,000)",,,pending_verification
+hospitals,gho,indicator,legacy,MH_18,MH_18,"Mental health units in general hospitals (per 100,000)",,,pending_verification
+hospitals,gho,indicator,legacy,MH_24,MH_24,"Mental health units in general hospitals admissions (per 100,000)",,,pending_verification
+hospitals,gho,indicator,legacy,MH_5,MH_5,Government expenditures on mental hospitals as a percentage of total government expenditures on mental health (%),,,pending_verification
+hospitals,gho,indicator,legacy,O_Avail_hosp,O_Avail_hosp,Treatment for tobacco dependence available in hospitals,,,pending_verification
+hospitals,gho,indicator,legacy,O_Ins_hosp,O_Ins_hosp,Treatment for tobacco dependence in hospitals cost covered,,,pending_verification
+hospitals,gho,indicator,legacy,TOBACCO_0000000362,TOBACCO_0000000362,Smoking cessation support is available in hospitals,,,pending_verification
+hot,ghe,cause,xmart,1560,1560,"Fire, heat and hot substances",,,pending_verification
+hour,gho,indicator,xmart,CANUT_EIBF,CANUT_EIBF,Proportion of newborns put to the breast within one hour of birth,,,pending_verification
+hour,gho,indicator,legacy,NLIS_NU_CA_003,NLIS_NU_CA_003,NLIS: Early initiation of breastfeeding within 1 hour of birth (%),,,pending_verification
+hour,gho,indicator,xmart,TB_dno_pop_os_dx_1h_prct,TB_dno_pop_os_dx_1h_prct,% pop within 1 hour travel time from HF on-site dx,,,pending_verification
+hourly,sdg,indicator,unsdg,8.5.1,8.5.1,"Average hourly earnings of employees, by sex, age, occupation and persons with disabilities",,,pending_verification
+hourly,sdg,series,unsdg,SL_EMP_EARN,8.5.1,Average hourly earnings of employees by sex and occupation (local currency),,,pending_verification
+hours,gho,indicator,xmart,MN_HEPB_BD,MN_HEPB_BD,Hepatitis B first dose vaccine given within 24 hours after birth (%),,,pending_verification
+hours,gho,indicator,legacy,SA_0000001526,SA_0000001526,Off-premise sales restrictions on hours,,,pending_verification
+hours,gho,indicator,legacy,SA_0000001526_ARCHIVED,SA_0000001526_ARCHIVED,Off-premise sales restrictions on hours,,,pending_verification
+hours,gho,indicator,legacy,SA_0000001532,SA_0000001532,On-premise sales restrictions on hours,,,pending_verification
+hours,gho,indicator,legacy,SA_0000001532_ARCHIVED,SA_0000001532_ARCHIVED,On-premise sales restrictions on hours,,,pending_verification
+house,sdg,series,unsdg,ER_CBD_ABSCLRHS,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported to the Access and Benefit-Sharing Clearing-House (1 = YES; 0 = NO)",,,pending_verification
+household,gho,indicator,xmart,AGE_RESIDE,AGE_RESIDE,Household living arrangements,,,pending_verification
+household,gho,indicator,xmart,AIR_11,AIR_11,Household air pollution attributable deaths,,,pending_verification
+household,gho,indicator,legacy,AIR_11,AIR_11,Household air pollution attributable deaths,,,pending_verification
+household,gho,indicator,legacy,AIR_12,AIR_12,Household air pollution attributable deaths in children under 5 years,,,pending_verification
+household,gho,indicator,legacy,AIR_13,AIR_13,Household air pollution attributable deaths per 100'000 capita,,,pending_verification
+household,gho,indicator,legacy,AIR_14,AIR_14,Household air pollution attributable deaths per 100'000 children under 5 years,,,pending_verification
+household,gho,indicator,xmart,AIR_15,AIR_15,Household air pollution attributable DALYs,,,pending_verification
+household,gho,indicator,legacy,AIR_15,AIR_15,Household air pollution attributable DALYs,,,pending_verification
+household,gho,indicator,legacy,AIR_16,AIR_16,Household air pollution attributable DALYs in children under 5 years,,,pending_verification
+household,gho,indicator,legacy,AIR_17,AIR_17,Household air pollution attributable DALYs (per 100 000 population),,,pending_verification
+household,gho,indicator,legacy,AIR_18,AIR_18,Household air pollution attributable DALYs per 100'000 children under 5 years,,,pending_verification
+household,gho,indicator,xmart,AIR_35,AIR_35,Household and ambient air pollution attributable deaths,,,pending_verification
+household,gho,indicator,xmart,AIR_39,AIR_39,"Household air pollution attributable DALYs (per 100 000, age-standardized)",,,pending_verification
+household,gho,indicator,legacy,AIR_39,AIR_39,"Household air pollution attributable DALYs (per 100 000, age-standardized)",,,pending_verification
+household,gho,indicator,legacy,AIR_51,AIR_51,Household air pollution attributable death rate (per 100 000 population),,,pending_verification
+household,gho,indicator,xmart,AIR_52,AIR_52,"Household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+household,gho,indicator,legacy,AIR_52,AIR_52,"Household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+household,gho,indicator,xmart,AIR_60,AIR_60,Household and ambient air pollution attributable DALYs,,,pending_verification
+household,gho,indicator,legacy,AIR_60,AIR_60,Household and ambient air pollution attributable DALYs,,,pending_verification
+household,gho,indicator,legacy,AIR_61,AIR_61,Household and ambient air pollution attributable DALYs (per 100 000 capita),,,pending_verification
+household,gho,indicator,xmart,AIR_62,AIR_62,"Household and ambient air pollution attributable DALYs (per 100 000 capita, age-standardized)",,,pending_verification
+household,gho,indicator,legacy,AIR_62,AIR_62,"Household and ambient air pollution attributable DALYs (per 100 000 capita, age-standardized)",,,pending_verification
+household,gho,indicator,legacy,AIR_63,AIR_63,Household and ambient air pollution attributable DALYs in children under 5 years ('000),,,pending_verification
+household,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_LEVEL_MILLION,FINPROTECTION_CATA_TOT_10_LEVEL_MILLION,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (millions)",,,pending_verification
+household,gho,indicator,xmart,FINPROTECTION_CATA_TOT_10_LEVEL_SH,FINPROTECTION_CATA_TOT_10_LEVEL_SH,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+household,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_LEVEL_SH,FINPROTECTION_CATA_TOT_10_LEVEL_SH,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+household,gho,indicator,xmart,FINPROTECTION_CATA_TOT_10_POP,FINPROTECTION_CATA_TOT_10_POP,Population with household expenditures on health > 10% of total household expenditure or income (%),,,pending_verification
+household,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_POP,FINPROTECTION_CATA_TOT_10_POP,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, reported data) (%)",,,pending_verification
+household,gho,indicator,legacy,FINPROTECTION_CATA_TOT_25_LEVEL_MILLION,FINPROTECTION_CATA_TOT_25_LEVEL_MILLION,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, estimated data) (millions)",,,pending_verification
+household,gho,indicator,xmart,FINPROTECTION_CATA_TOT_25_LEVEL_SH,FINPROTECTION_CATA_TOT_25_LEVEL_SH,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+household,gho,indicator,legacy,FINPROTECTION_CATA_TOT_25_LEVEL_SH,FINPROTECTION_CATA_TOT_25_LEVEL_SH,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+household,gho,indicator,xmart,FINPROTECTION_CATA_TOT_25_POP,FINPROTECTION_CATA_TOT_25_POP,Population with household expenditures on health > 25% of total household expenditure or income (%),,,pending_verification
+household,gho,indicator,legacy,FINPROTECTION_CATA_TOT_25_POP,FINPROTECTION_CATA_TOT_25_POP,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, reported data) (%)",,,pending_verification
+household,gho,indicator,legacy,FINPROTECTION_IMP_NP190_POP,FINPROTECTION_IMP_NP190_POP,Population pushed below the $1.90 a day poverty line by household health expenditures (%),,,pending_verification
+household,gho,indicator,legacy,FINPROTECTION_IMP_NP215_POP,FINPROTECTION_IMP_NP215_POP,"Population pushed below the $2.15 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+household,gho,indicator,legacy,FINPROTECTION_IMP_NP310_POP,FINPROTECTION_IMP_NP310_POP,"Population pushed below the $3.20 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+household,gho,indicator,legacy,FINPROTECTION_IMP_NP365_POP,FINPROTECTION_IMP_NP365_POP,"Population pushed below the $3.65 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+household,gho,indicator,legacy,FINPROTECTION_IMP_NPRELPL_POP,FINPROTECTION_IMP_NPRELPL_POP,"Population pushed below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+household,gho,indicator,legacy,FINPROTECTION_IMP_NP_190_LEVEL_MILLION,FINPROTECTION_IMP_NP_190_LEVEL_MILLION,Total population pushed below the $1.90 a day poverty line by household health expenditures (millions),,,pending_verification
+household,gho,indicator,legacy,FINPROTECTION_IMP_NP_190_LEVEL_SH,FINPROTECTION_IMP_NP_190_LEVEL_SH,Total population pushed below the $1.90 a day poverty line by household health expenditures (%),,,pending_verification
+household,gho,indicator,legacy,FINPROTECTION_IMP_NP_215_LEVEL_MILLION,FINPROTECTION_IMP_NP_215_LEVEL_MILLION,"Total population pushed below the $2.15 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+household,gho,indicator,legacy,FINPROTECTION_IMP_NP_215_LEVEL_SH,FINPROTECTION_IMP_NP_215_LEVEL_SH,"Total population pushed below the $2.15 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification

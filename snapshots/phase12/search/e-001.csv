@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+e1,gho,indicator,legacy,TOBACCO_MPOWER_E1_DIRECTADBANS,TOBACCO_MPOWER_E1_DIRECTADBANS,Tobacco Enforce bans: E1 direct advertising,,,pending_verification
+e10_compliance,gho,indicator,legacy,E10_compliance,E10_compliance,Compliance of ban on promotional discounts,,,pending_verification
+e10_promo_discounts,gho,indicator,legacy,E10_promo_discounts,E10_promo_discounts,Ban on promotional discounts,,,pending_verification
+e11_brand_stretching,gho,indicator,legacy,E11_brand_stretching,E11_brand_stretching,Ban on non-tobacco goods AND services identified with tobacco brand names,,,pending_verification
+e11_compliance,gho,indicator,legacy,E11_compliance,E11_compliance,Compliance of ban on non-tobacco goods AND services identified with tobacco brand names,,,pending_verification
+e12_brand_sharing,gho,indicator,legacy,E12_brand_sharing,E12_brand_sharing,Ban on brand name of non-tobacco products used for tobacco product,,,pending_verification
+e12_compliance,gho,indicator,legacy,E12_compliance,E12_compliance,Compliance of ban on brand name of non-tobacco products used for tobacco product,,,pending_verification
+e13_brand_placement,gho,indicator,legacy,E13_brand_placement,E13_brand_placement,Ban on appearance of tobacco brands in TV and/or films (product placement),,,pending_verification
+e13_compliance,gho,indicator,legacy,E13_compliance,E13_compliance,Compliance of ban on appearance of tobacco brands in TV and/or films (product placement),,,pending_verification
+e14_compliance,gho,indicator,legacy,E14_compliance,E14_compliance,Compliance of ban on appearance of tobacco products in TV and/or films,,,pending_verification
+e14_prod_tv_films,gho,indicator,legacy,E14_prod_tv_films,E14_prod_tv_films,Appearance of tobacco products in TV and/or films,,,pending_verification
+e14a_prod_tv_films,gho,indicator,legacy,E14a_prod_tv_films,E14a_prod_tv_films,Ban on appearance of tobacco products in TV and/or films,,,pending_verification
+e14b_movies_anti_tob_ads,gho,indicator,legacy,E14b_movies_anti_tob_ads,E14b_movies_anti_tob_ads,"Requirement to present prescribed anti-tobacco ads before, during or after the broadcasting or showing of any visual entertainment media product that depicts tobacco products, use or images",,,pending_verification
+e15_compliance,gho,indicator,legacy,E15_compliance,E15_compliance,Compliance of ban on sponsored events,,,pending_verification
+e15_sponsored_events,gho,indicator,legacy,E15_sponsored_events,E15_sponsored_events,Sponsored events,,,pending_verification
+e15a_sponsorship,gho,indicator,legacy,E15a_sponsorship,E15a_sponsorship,Complete ban on sponsorship,,,pending_verification
+e15b_sponsor_contribution,gho,indicator,legacy,E15b_sponsor_contribution,E15b_sponsor_contribution,"Ban on any form of contribution (financial or other support) to any event, activity or individual",,,pending_verification
+e15c_sponsor_publicity,gho,indicator,legacy,E15c_sponsor_publicity,E15c_sponsor_publicity,"Banning the publicity of financial or other sponsorship or support by the tobacco industry of events, activities, individuals",,,pending_verification
+e15d_csr_ban,gho,indicator,legacy,E15d_csr_ban,E15d_csr_ban,Ban on Corporate Social Responsibility activities (CSR),,,pending_verification
+e16_csr_promo_self,gho,indicator,legacy,E16_csr_promo_self,E16_csr_promo_self,Ban on tobacco companies/tobacco industry publicizing their “Corporate Social Responsibility” activities,,,pending_verification
+e17_csr_promo_others,gho,indicator,legacy,E17_csr_promo_others,E17_csr_promo_others,Ban on entities other than tobacco companies/tobacco industry publicizing the Corporate Social Responsibility activities of the tobacco companies,,,pending_verification
+e17a_csr_ban,gho,indicator,legacy,E17a_csr_ban,E17a_csr_ban,Ban on Corporate Social Responsibility activities (CSR),,,pending_verification
+e17b_csr_promo_self,gho,indicator,legacy,E17b_csr_promo_self,E17b_csr_promo_self,Ban on tobacco companies/the tobacco industry publicizing their CSR activities,,,pending_verification
+e17c_csr_promo_others,gho,indicator,legacy,E17c_csr_promo_others,E17c_csr_promo_others,Ban on entities other than tobacco companies/the tobacco industry publicizing the CSR activities of the tobacco companies/industry,,,pending_verification
+e18_csr_anti_tobacco_media,gho,indicator,legacy,E18_csr_anti_tobacco_media,E18_csr_anti_tobacco_media,"Ban on tobacco companies funding or making contributions (including in-kind contributions) to smoking prevention media campaigns, including those directed at youth",,,pending_verification
+e19_indirect_ad_fines,gho,indicator,legacy,E19_indirect_ad_fines,E19_indirect_ad_fines,Law requires fines for violations of indirect advertising bans,,,pending_verification
+e19_movies_anti_tob_ads,gho,indicator,legacy,E19_movies_anti_tob_ads,E19_movies_anti_tob_ads,"Required anti-tobacco ads for any visual entertainment media product that depicts tobacco products, use or images",,,pending_verification
+e1_compliance,gho,indicator,legacy,E1_compliance,E1_compliance,Compliance of ban on advertising on national TV and radio,,,pending_verification
+e1_nat_tv_radio,gho,indicator,legacy,E1_nat_tv_radio,E1_nat_tv_radio,Ban on advertising: National TV and radio,,,pending_verification
+e2,gho,indicator,legacy,TOBACCO_MPOWER_E2_INDIRECTADBANS,TOBACCO_MPOWER_E2_INDIRECTADBANS,Tobacco Enforce bans: E2 indirect advertising,,,pending_verification
+e20_subnational_exists,gho,indicator,legacy,E20_subnational_exists,E20_subnational_exists,"Subnational laws or regulations exist banning some or all types of tobacco advertising, promotion and sponsorship",,,pending_verification
+e21_vending_machines,gho,indicator,legacy,E21_vending_machines,E21_vending_machines,Complete ban on tobacco vending machines,,,pending_verification
+e21a_direct_ad_fines,gho,indicator,legacy,E21a_direct_ad_fines,E21a_direct_ad_fines,Law requires fines for violations of advertising bans,,,pending_verification
+e21b_indirect_ad_fines,gho,indicator,legacy,E21b_indirect_ad_fines,E21b_indirect_ad_fines,Law requires fines for violations of promotion and sponsorship bans,,,pending_verification
+e22_subnational_authority_exists,gho,indicator,legacy,E22_subnational_authority_exists,E22_subnational_authority_exists,"Subnational bans on tobacco advertising, promotion and sponsorship authority exists",,,pending_verification
+e22_subnational_exists,gho,indicator,legacy,E22_subnational_exists,E22_subnational_exists,"Subnational bans on tobacco advertising, promotion and sponsorship",,,pending_verification
+e23_subnat_complete_bans_exist,gho,indicator,legacy,E23_subnat_complete_bans_exist,E23_subnat_complete_bans_exist,"Subnational advertising, promotion and sponsorship bans - at least one jurisdiction has a comprehensive ban in place",,,pending_verification
+e23_vending_machines,gho,indicator,legacy,E23_vending_machines,E23_vending_machines,Ban on tobacco vending machines,,,pending_verification
+e24_internet_sales_ban,gho,indicator,legacy,E24_internet_sales_ban,E24_internet_sales_ban,Ban on internet sales of tobacco products,,,pending_verification
+e25_ban_display_pt_of_sale,gho,indicator,legacy,E25_ban_display_pt_of_sale,E25_ban_display_pt_of_sale,Ban on display of tobacco products at points of sale,,,pending_verification
+e26_direct_ad_fines,gho,indicator,legacy,E26_direct_ad_fines,E26_direct_ad_fines,Law requires fines for violations of direct advertising bans,,,pending_verification
+e27_indirect_ad_fines,gho,indicator,legacy,E27_indirect_ad_fines,E27_indirect_ad_fines,Law requires fines for violations of indirect advertising bans,,,pending_verification
+e2_intl_tv_radio,gho,indicator,legacy,E2_intl_tv_radio,E2_intl_tv_radio,"Ban on advertising: International TV and radio (broadcast from abroad, including satellite)",,,pending_verification
+e3,gho,indicator,legacy,TOBACCO_MPOWER_E3_INDIRECTADBANSPLUS,TOBACCO_MPOWER_E3_INDIRECTADBANSPLUS,"Tobacco Enforce bans: E3 indirect advertising, additional bans",,,pending_verification
+e3_compliance,gho,indicator,legacy,E3_compliance,E3_compliance,Compliance of ban on advertising on local magazines and newspapers,,,pending_verification
+e3_nat_print,gho,indicator,legacy,E3_nat_print,E3_nat_print,Ban on advertising: Local magazines and newspapers,,,pending_verification
+e4_intl_print,gho,indicator,legacy,E4_intl_print,E4_intl_print,Ban on advertising: International magazines and newspapers,,,pending_verification
+e5_billboards,gho,indicator,legacy,E5_billboards,E5_billboards,Ban on advertising: Billboards and outdoor advertising,,,pending_verification
+e5_compliance,gho,indicator,legacy,E5_compliance,E5_compliance,Compliance of ban on advertising on billboards and outdoor advertising,,,pending_verification
+e6_compliance,gho,indicator,legacy,E6_compliance,E6_compliance,Compliance of ban on advertising at point of sale,,,pending_verification
+e6_pt_of_sale,gho,indicator,legacy,E6_pt_of_sale,E6_pt_of_sale,Ban on advertising: Point of sale,,,pending_verification
+e6a_pt_of_sale,gho,indicator,legacy,E6a_pt_of_sale,E6a_pt_of_sale,Ban on advertising at point of sale,,,pending_verification
+e6b_ban_display_pt_of_sale,gho,indicator,legacy,E6b_ban_display_pt_of_sale,E6b_ban_display_pt_of_sale,Ban on display of tobacco products at points of sale,,,pending_verification
+e7_internet,gho,indicator,legacy,E7_internet,E7_internet,Ban on advertising: Internet,,,pending_verification
+e8_direct_ad_fines,gho,indicator,legacy,E8_direct_ad_fines,E8_direct_ad_fines,Law requires fines for violations of direct advertising bans,,,pending_verification
+e9_compliance,gho,indicator,legacy,E9_compliance,E9_compliance,Compliance of ban on free distribution of tobacco products in the mail or through other means,,,pending_verification
+e9_free_distrib,gho,indicator,legacy,E9_free_distrib,E9_free_distrib,Ban on free distribution of tobacco products in the mail or through other means,,,pending_verification
+e_compl_all_dir,gho,indicator,legacy,E_compl_all_dir,E_compl_all_dir,Overall compliance with bans on direct advertising (score),,,pending_verification
+e_compl_e1,gho,indicator,legacy,E_compl_e1,E_compl_e1,Compliance with ban on advertising on national television and radio (score),,,pending_verification
+e_compl_e10,gho,indicator,legacy,E_compl_e10,E_compl_e10,Compliance with ban on promotional discounts (score),,,pending_verification
+e_compl_e11,gho,indicator,legacy,E_compl_e11,E_compl_e11,Compliance with ban on use of brand name of non-tobacco product for tobacco product (score),,,pending_verification
+e_compl_e12,gho,indicator,legacy,E_compl_e12,E_compl_e12,Compliance with ban on indentifying non-tobacco products with tobacco brand names (score),,,pending_verification

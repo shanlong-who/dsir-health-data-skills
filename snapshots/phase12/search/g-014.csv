@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+government,sdg,series,unsdg,NE_CON_GOVT_KD_ZG,17.13.1,Annual growth of the general government final consumption expenditure (%),,,pending_verification
+government,sdg,series,unsdg,SD_XPD_ESED,1.a.2,"Proportion of total government spending on essential services, education [UIS methodology] (%)",,,pending_verification
+government,sdg,series,unsdg,SG_GEN_LOCGELS,5.5.1,Proportion of elected seats held by women in deliberative bodies of local government (%),,,pending_verification
+government,sdg,series,unsdg,SG_PLN_PRVRIMON,17.15.1,Proportion of results indicators which will be monitored using government sources and monitoring systems - data by provider (%),,,pending_verification
+government,sdg,series,unsdg,SG_PLN_RECRIMON,17.15.1,Proportion of results indicators which will be monitored using government sources and monitoring systems - data by recipient (%),,,pending_verification
+government,sdg,series,unsdg,SG_STT_NSDSFDGVT,17.18.3,Countries with national statistical plans with funding from Government (1 = YES; 0 = NO),,,pending_verification
+government,sdg,series,unsdg,SG_XPD_EDUC,1.a.2,"Proportion of total government spending on essential services, education (%)",,,pending_verification
+government,sdg,series,unsdg,SG_XPD_ESSRV,1.a.2,Proportion of total government spending on essential services (%),,,pending_verification
+government,sdg,series,unsdg,SG_XPD_HLTH,1.a.2,"Proportion of total government spending on essential services, health (%)",,,pending_verification
+government,sdg,series,unsdg,SG_XPD_PR,1.b.1,Proportion of government spending which benefits the poorest 20 percent (%),,,pending_verification
+government,sdg,series,unsdg,SG_XPD_PROT,1.a.2,"Proportion of total government spending on essential services, social protection (%)",,,pending_verification
+government,sdg,series,unsdg,SG_XPD_PR_EDUC,1.b.1,Proportion of government spending on education which benefits the poorest 20 percent (%),,,pending_verification
+government,sdg,series,unsdg,SG_XPD_PR_HLTH,1.b.1,Proportion of government spending on health which benefits the poorest 20 percent (%),,,pending_verification
+government,sdg,series,unsdg,SG_XPD_PR_SOC,1.b.1,Proportion of government spending on social transfers which benefits the poorest 20 percent (%),,,pending_verification
+government,sdg,series,unsdg,SP_PSR_OSATIS_GOV,16.6.2,Proportion of population who say that overall they are satisfied with the quality of government services (%),,,pending_verification
+government,sdg,series,unsdg,SP_PSR_SATIS_GOV,16.6.2,"Proportion of population satisfied with their last experience of public services, government services (%)",,,pending_verification
+governmental,gho,indicator,legacy,GDO_q11x2x5,GDO_q11x2x5,Provision of governmental funding to dementia nongovernmental organization for activities/services,,,pending_verification
+governmental,gho,indicator,legacy,SCSUD_FINANCINGEXP,SCSUD_FINANCINGEXP,"Substance use disorders service coverage, information on governmental expenditures",,,pending_verification
+governmental,gho,indicator,legacy,SCSUD_FINANCINGSUPPORT,SCSUD_FINANCINGSUPPORT,"Substance use disorders service coverage, information on governmental support available",,,pending_verification
+governments,sdg,indicator,unsdg,1.5.4,1.5.4,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,,,pending_verification
+governments,sdg,indicator,unsdg,11.b.2,11.b.2,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,,,pending_verification
+governments,sdg,indicator,unsdg,13.1.3,13.1.3,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,,,pending_verification
+governments,sdg,indicator,unsdg,5.5.1,5.5.1,Proportion of seats held by women in (a) national parliaments and (b) local governments,,,pending_verification
+governments,sdg,series,unsdg,SG_DSR_SILN,1.5.4,Number of local governments that adopt and implement local DRR strategies in line with national strategies (number),,,pending_verification
+governments,sdg,series,unsdg,SG_DSR_SILN,11.b.2,Number of local governments that adopt and implement local DRR strategies in line with national strategies (number),,,pending_verification
+governments,sdg,series,unsdg,SG_DSR_SILN,13.1.3,Number of local governments that adopt and implement local DRR strategies in line with national strategies (number),,,pending_verification
+governments,sdg,series,unsdg,SG_DSR_SILS,1.5.4,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies (%),,,pending_verification
+governments,sdg,series,unsdg,SG_DSR_SILS,11.b.2,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies (%),,,pending_verification
+governments,sdg,series,unsdg,SG_DSR_SILS,13.1.3,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies (%),,,pending_verification
+governments,sdg,series,unsdg,SG_GOV_LOGV,1.5.4,Number of local governments (number),,,pending_verification
+governments,sdg,series,unsdg,SG_GOV_LOGV,11.b.2,Number of local governments (number),,,pending_verification
+governments,sdg,series,unsdg,SG_GOV_LOGV,13.1.3,Number of local governments (number),,,pending_verification
+governs,gho,indicator,legacy,GOE_Q172,GOE_Q172,Which governs the sharing of digital data between health professionals in other health services in the same country through the use of an EHR,,,pending_verification
+governs,gho,indicator,legacy,GOE_Q173,GOE_Q173,Which governs the sharing of digital data between health professionals in health services in other countries through the use of an EHR,,,pending_verification
+gpw13,gho,indicator,xmart,GLASSAMC_GPW13_t4b,GLASSAMC_GPW13_t4b,Antibacterial consumption: Target ≥60% of total antibiotic consumption being Access group antibiotics (GPW13 target 4b),,,pending_verification
+gpw13,gho,indicator,legacy,WCO_STAFFING_GPW13_NUM,WCO_STAFFING_GPW13_NUM,WCO staffing under each GPW13 strategic priority,,,pending_verification
+gr_g14_gdp,sdg,series,unsdg,GR_G14_GDP,17.1.1,Total government revenue (budgetary central government) as a proportion of GDP (%),,,pending_verification
+gr_g14_xdc,sdg,series,unsdg,GR_G14_XDC,17.1.1,"Total government revenue, in local currency",,,pending_verification
+grade,gho,indicator,legacy,SE_PRM_PRSL_ZS,SE_PRM_PRSL_ZS,Persistence to last grade of primary (% of cohort),,,pending_verification
+grades,gho,indicator,legacy,SE_G23_MATH,SE_G23_MATH,Proportion of children in grades 2/3 achieving at least a minimum proficiency level in mathematics (%),,,pending_verification
+grades,gho,indicator,legacy,SE_G23_RDG,SE_G23_RDG,Proportion of children in grades 2/3 achieving at least a minimum proficiency level in reading (%),,,pending_verification
+grades,sdg,indicator,unsdg,4.1.1,4.1.1,"Proportion of children and young people (a) in grades 2/3; (b) at the end of primary; and (c) at the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex",,,pending_verification
+graduated,gho,indicator,xmart,AD_23_a,AD_23_a,National policy/law to provide graduated licensing for novice drivers,,,pending_verification
+graduated,gho,indicator,legacy,SA_0000001791,SA_0000001791,Graduated licensing,,,pending_verification
+grams,gho,indicator,legacy,SA_0000001650,SA_0000001650,"Standard drink measures, in grams per unit",,,pending_verification
+grams,gho,indicator,legacy,SA_0000001650_ARCHIVED,SA_0000001650_ARCHIVED,"Standard drink measures, in grams per unit",,,pending_verification
+grams,gho,indicator,legacy,SA_0000001751,SA_0000001751,"Alcohol, average daily intake in grams among drinkers, three-year average",,,pending_verification
+grams,gho,indicator,legacy,SA_0000001751_ARCHIVED,SA_0000001751_ARCHIVED,"Alcohol, average daily intake in grams among drinkers with 95%CI",,,pending_verification
+grams,gho,indicator,legacy,SA_0000001845,SA_0000001845,"Average daily intake in grams of alcohol, population (15+)",,,pending_verification
+grant,sdg,series,unsdg,DC_ODA_TOTGGE,17.2.1,"Official development assistance (ODA) as a percentage of OECD-DAC donors' GNI on grant equivalent basis, by donor countries (%)",,,pending_verification
+grant,sdg,series,unsdg,DC_ODA_TOTLGE,17.2.1,"Official development assistance (ODA) from OECD-DAC countries on grant equivalent basis, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+grants,sdg,indicator,unsdg,1.a.1,1.a.1,Total official development assistance grants that focus on poverty reduction as a share of the recipient country’s gross national income,,,pending_verification
+grants,sdg,series,unsdg,DC_ODA_POVDLG,1.a.1,"Official development assistance grants for poverty reduction, by donor countries (percentage of GNI)",,,pending_verification
+grants,sdg,series,unsdg,DC_ODA_POVG,1.a.1,Official development assistance grants for poverty reduction (percentage of GNI),,,pending_verification
+grants,sdg,series,unsdg,DC_ODA_POVLG,1.a.1,"Official development assistance grants for poverty reduction, by recipient countries (percentage of GNI)",,,pending_verification
+grants,sdg,series,unsdg,DC_OSSD_GRT,17.3.1,Gross receipts by developing countries of official sustainable development grants (millions of United States dollars),,,pending_verification
+grants,sdg,series,unsdg,DC_OSSD_GRT_SSC,17.3.1,Gross receipts by developing countries of official sustainable development grants from South-South cooperation providers (millions of United States dollars),,,pending_verification
+grants,sdg,series,unsdg,DC_OSSD_PRVGRT,17.3.1,Gross receipts by developing countries of private grants (millions of United States dollars),,,pending_verification
+grape,gho,indicator,legacy,SA_0000001686,SA_0000001686,Exports of wine (grape) in 1000s hectolitres,,,pending_verification
+graphic,gho,indicator,legacy,TOBACCO_0000000396,TOBACCO_0000000396,Health warnings on other smoked tobacco packaging must include a photograph or graphic,,,pending_verification
+graphic,gho,indicator,legacy,W10_graphic_A,W10_graphic_A,Do the health warnings on cigarette packaging include a photograph or graphic?,,,pending_verification
+graphic,gho,indicator,legacy,W10_graphic_B,W10_graphic_B,Do the health warnings on other smoked tobacco packaging include a photograph or graphic?,,,pending_verification

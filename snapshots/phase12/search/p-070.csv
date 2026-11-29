@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+proportion,sdg,series,unsdg,SG_XPD_PR,1.b.1,Proportion of government spending which benefits the poorest 20 percent (%),,,pending_verification
+proportion,sdg,series,unsdg,SG_XPD_PROT,1.a.2,"Proportion of total government spending on essential services, social protection (%)",,,pending_verification
+proportion,sdg,series,unsdg,SG_XPD_PR_EDUC,1.b.1,Proportion of government spending on education which benefits the poorest 20 percent (%),,,pending_verification
+proportion,sdg,series,unsdg,SG_XPD_PR_HLTH,1.b.1,Proportion of government spending on health which benefits the poorest 20 percent (%),,,pending_verification
+proportion,sdg,series,unsdg,SG_XPD_PR_SOC,1.b.1,Proportion of government spending on social transfers which benefits the poorest 20 percent (%),,,pending_verification
+proportion,sdg,series,unsdg,SH_ACS_DTP3,3.b.1,Proportion of the target population who received 3 doses of diphtheria-tetanus-pertussis (DTP3) vaccine (%),,,pending_verification
+proportion,sdg,series,unsdg,SH_ACS_HPV,3.b.1,Proportion of the target population who received the final dose of human papillomavirus (HPV) vaccine (%),,,pending_verification
+proportion,sdg,series,unsdg,SH_ACS_MCV2,3.b.1,Proportion of the target population who received measles-containing-vaccine second-dose (MCV2) (%),,,pending_verification
+proportion,sdg,series,unsdg,SH_ACS_PCV3,3.b.1,Proportion of the target population who received a 3rd dose of pneumococcal conjugate (PCV3) vaccine (%),,,pending_verification
+proportion,sdg,series,unsdg,SH_FPL_INFM,5.6.1,"Proportion of women who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care (% of women aged 15-49 years)",,,pending_verification
+proportion,sdg,series,unsdg,SH_FPL_INFMCU,5.6.1,Proportion of women who make their own informed decisions regarding contraceptive use (% of women aged 15-49 years),,,pending_verification
+proportion,sdg,series,unsdg,SH_FPL_INFMRH,5.6.1,Proportion of women who make their own informed decisions regarding reproductive health care (% of women aged 15-49 years),,,pending_verification
+proportion,sdg,series,unsdg,SH_FPL_INFMSR,5.6.1,Proportion of women who make their own informed decisions regarding sexual relations (% of women aged 15-49 years),,,pending_verification
+proportion,sdg,series,unsdg,SH_FPL_MTMM,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (% of women aged 15-49 years),,,pending_verification
+proportion,sdg,series,unsdg,SH_H2O_SAFE,6.1.1,"Proportion of population using safely managed drinking water services, by urban/rural (%)",,,pending_verification
+proportion,sdg,series,unsdg,SH_HLF_EMED,3.b.3,Proportion of health facilities that have a core set of relevant essential medicines available and affordable on a sustainable basis (%),,,pending_verification
+proportion,sdg,series,unsdg,SH_OOP_XPD_EARNNET40,3.8.2,"Proportion of the population with positive out-of-pocket household expenditure on health exceeding 40% of household discretionary budget, by location, quintile, type of household and characteristics of the head of household (%)",,,pending_verification
+proportion,sdg,series,unsdg,SH_SAN_DEFECT,6.2.1,"Proportion of population practicing open defecation, by urban/rural (%)",,,pending_verification
+proportion,sdg,series,unsdg,SH_SAN_HNDWSH,6.2.1,"Proportion of population with basic handwashing facilities on premises, by urban/rural (%)",,,pending_verification
+proportion,sdg,series,unsdg,SH_SAN_SAFE,6.2.1,"Proportion of population using safely managed sanitation services, by urban/rural (%)",,,pending_verification
+proportion,sdg,series,unsdg,SH_STA_ANEM,2.2.3,Proportion of women aged 15-49 years with anaemia (%),,,pending_verification
+proportion,sdg,series,unsdg,SH_STA_ANEM_NPRG,2.2.3,"Proportion of women aged 15-49 years with anaemia, non-pregnant (%)",,,pending_verification
+proportion,sdg,series,unsdg,SH_STA_ANEM_PREG,2.2.3,"Proportion of women aged 15-49 years with anaemia, pregnant (%)",,,pending_verification
+proportion,sdg,series,unsdg,SH_STA_BRTC,3.1.2,Proportion of births attended by skilled health personnel (%),sba,,published
+proportion,sdg,series,unsdg,SH_STA_FGMS,5.3.2,"Proportion of girls and women aged 15-49 years who have undergone female genital mutilation, by age (%)",,,pending_verification
+proportion,sdg,series,unsdg,SH_STA_STNT,2.2.1,Proportion of children moderately or severely stunted (%),,,pending_verification
+proportion,sdg,series,unsdg,SH_STA_WAST,2.2.2,Proportion of children moderately or severely wasted (%),,,pending_verification
+proportion,sdg,series,unsdg,SI_COV_BENFTS,1.3.1,"[ILO] Proportion of population covered by at least one social protection benefit, by sex (%)",,,pending_verification
+proportion,sdg,series,unsdg,SI_COV_CHLD,1.3.1,"[ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",,,pending_verification
+proportion,sdg,series,unsdg,SI_COV_DISAB,1.3.1,"[ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",,,pending_verification
+proportion,sdg,series,unsdg,SI_COV_LMKT,1.3.1,[World Bank] Proportion of population covered by labour market programs (%),,,pending_verification
+proportion,sdg,series,unsdg,SI_COV_MATNL,1.3.1,[ILO] Proportion of mothers with newborns receiving maternity cash benefit (%),,,pending_verification
+proportion,sdg,series,unsdg,SI_COV_PENSN,1.3.1,"[ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",,,pending_verification
+proportion,sdg,series,unsdg,SI_COV_POOR,1.3.1,"[ILO] Proportion of poor population receiving social assistance cash benefit, by sex (%)",,,pending_verification
+proportion,sdg,series,unsdg,SI_COV_SOCAST,1.3.1,[World Bank] Proportion of population covered by social assistance programs (%),,,pending_verification
+proportion,sdg,series,unsdg,SI_COV_SOCINS,1.3.1,[World Bank] Proportion of population covered by social insurance programs (%),,,pending_verification
+proportion,sdg,series,unsdg,SI_COV_UEMP,1.3.1,"[ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",,,pending_verification
+proportion,sdg,series,unsdg,SI_COV_VULN,1.3.1,"[ILO] Proportion of vulnerable population receiving social assistance cash benefit, by sex (%)",,,pending_verification
+proportion,sdg,series,unsdg,SI_COV_WKINJRY,1.3.1,"[ILO] Proportion of employed population covered in the event of work injury, by sex (%)",,,pending_verification
+proportion,sdg,series,unsdg,SI_POV_50MI,10.2.1,Proportion of people living below 50 percent of median income (%),,,pending_verification
+proportion,sdg,series,unsdg,SI_POV_DAY1,1.1.1,Proportion of population below international poverty line (%),,,pending_verification
+proportion,sdg,series,unsdg,SI_POV_NAHC,1.2.1,Proportion of population living below the national poverty line (%),,,pending_verification
+proportion,sdg,series,unsdg,SI_RMT_COST,10.c.1,Average remittance costs of sending $200 to a receiving country as a proportion of the amount remitted (%),,,pending_verification
+proportion,sdg,series,unsdg,SI_RMT_COST_BC,10.c.1,Average remittance costs of sending $200 in a corridor as a proportion of the amount remitted (%),,,pending_verification
+proportion,sdg,series,unsdg,SI_RMT_COST_SC,10.c.1,SmaRT average remittance costs of sending $200 in a corridor as a proportion of the amount remitted (%),,,pending_verification
+proportion,sdg,series,unsdg,SI_RMT_COST_SND,10.c.1,Average remittance costs of sending $200 for a sending country as a proportion of the amount remitted (%),,,pending_verification
+proportion,sdg,series,unsdg,SL_DOM_TSPD,5.4.1,"Proportion of time spent on unpaid domestic chores and care work, by sex, age and location (%)",,,pending_verification
+proportion,sdg,series,unsdg,SL_DOM_TSPDCW,5.4.1,"Proportion of time spent on unpaid care work, by sex, age and location (%)",,,pending_verification
+proportion,sdg,series,unsdg,SL_DOM_TSPDDC,5.4.1,"Proportion of time spent on unpaid domestic chores, by sex, age and location (%)",,,pending_verification
+proportion,sdg,series,unsdg,SL_ISV_IFEM,8.3.1,"Proportion of informal employment, by sector and sex - 13th ICLS (%)",,,pending_verification
+proportion,sdg,series,unsdg,SL_ISV_IFEM_19ICLS,8.3.1,"Proportion of informal employment, by sector and sex - 19th ICLS (%)",,,pending_verification
+proportion,sdg,series,unsdg,SL_TLF_CHLDEA,8.7.1,"Proportion of children engaged in economic activity, by sex and age (%)",,,pending_verification
+proportion,sdg,series,unsdg,SL_TLF_CHLDEC,8.7.1,"Proportion of children engaged in economic activity and household chores, by sex and age (%)",,,pending_verification
+proportion,sdg,series,unsdg,SL_TLF_MANF,9.2.2,Manufacturing employment as a proportion of total employment - 13th ICLS (%),,,pending_verification
+proportion,sdg,series,unsdg,SL_TLF_MANF_19ICLS,9.2.2,Manufacturing employment as a proportion of total employment - 19th ICLS(%),,,pending_verification
+proportion,sdg,series,unsdg,SL_TLF_NEET,8.6.1,"Proportion of youth not in education, employment or training, by sex and age - 13th ICLS (%)",,,pending_verification
+proportion,sdg,series,unsdg,SL_TLF_NEET_19ICLS,8.6.1,"Proportion of youth not in education, employment or training, by sex and age - 19th ICLS (%)",,,pending_verification
+proportion,sdg,series,unsdg,SN_STA_OVWGT,2.2.2,Proportion of children moderately or severely overweight (%),,,pending_verification
+proportion,sdg,series,unsdg,SP_ACS_BSRVH2O,1.4.1,"Proportion of population using basic drinking water services, by location (%)",,,pending_verification
+proportion,sdg,series,unsdg,SP_ACS_BSRVSAN,1.4.1,"Proportion of population using basic sanitation services, by location (%)",,,pending_verification
+proportion,sdg,series,unsdg,SP_DISP_RESOL,16.3.3,Proportion of the population who have experienced a dispute in the past two years who accessed a formal or informal dispute resolution mechanism (%),,,pending_verification
+proportion,sdg,series,unsdg,SP_DYN_MRBF15,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 15 (%),,,pending_verification
+proportion,sdg,series,unsdg,SP_DYN_MRBF18,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 18 (%),,,pending_verification
+proportion,sdg,series,unsdg,SP_LGL_LNDAGSEC,5.a.1,"Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex (%)",,,pending_verification
+proportion,sdg,series,unsdg,SP_LGL_LNDDOC,1.4.2,"Proportion of people with legally recognized documentation of their rights to land out of total adult population, by sex (%)",,,pending_verification

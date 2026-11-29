@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+newborns,gho,indicator,xmart,LBW_PREVALENCE,LBW_PREVALENCE,Low birthweight (% newborns who weigh <2.5kg),,,pending_verification
+newborns,gho,indicator,xmart,MN_26,MN_26,National policy/guideline on postnatal care for women and/or newborns,,,pending_verification
+newborns,gho,indicator,xmart,MN_30,MN_30,National policy/guideline recommends the timings of routine postnatal contacts for women or newborns,,,pending_verification
+newborns,gho,indicator,xmart,MN_39,MN_39,National policy/guideline on management of low birthweight and preterm newborns,,,pending_verification
+newborns,gho,indicator,xmart,MN_40,MN_40,National policy/guideline that recommends pre-term/low birthweight newborns should be fed breastmilk,,,pending_verification
+newborns,gho,indicator,xmart,MN_42,MN_42,"National policy/guidelines that recommends Kangaroo Mother Care for clinically stable newborns weighing 2000 g or less at birth, in health facilities",,,pending_verification
+newborns,gho,indicator,xmart,MN_51,MN_51,"National policy/guideline on education of midwifery care providers that includes competencies in pre-pregnancy and antenatal care, care during labour and birth, and ongoing care of women and newborns",,,pending_verification
+newborns,gho,indicator,legacy,UNICEF_PNCNEWBORN,UNICEF_PNCNEWBORN,Proportion of newborns who have postnatal contact with a health provider within 2 days of delivery (%),,,pending_verification
+newborns,gho,indicator,legacy,WHOSIS_000005,WHOSIS_000005,Low-birth-weight newborns (%),,,pending_verification
+newborns,sdg,indicator,unsdg,1.3.1,1.3.1,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",,,pending_verification
+newborns,sdg,series,unsdg,SI_COV_MATNL,1.3.1,[ILO] Proportion of mothers with newborns receiving maternity cash benefit (%),,,pending_verification
+newinc,gho,indicator,xmart,TB_ppm_newinc_pulm_rdx_num,TB_ppm_newinc_pulm_rdx_num,TB_ppm_newinc_pulm_rdx_num,,,pending_verification
+newinc,gho,indicator,xmart,TB_ppm_newinc_pulm_rdx_prct,TB_ppm_newinc_pulm_rdx_prct,TB_ppm_newinc_pulm_rdx_prct,,,pending_verification
+newinc,gho,indicator,xmart,TB_ppm_newinc_rdx_num,TB_ppm_newinc_rdx_num,TB_ppm_newinc_rdx_num,,,pending_verification
+newinc,gho,indicator,xmart,TB_ppm_newinc_rdx_prct,TB_ppm_newinc_rdx_prct,TB_ppm_newinc_rdx_prct,,,pending_verification
+newly,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS,Percentage change in the newly COVID-19 cases (in the last 7 days),,,pending_verification
+newly,gho,indicator,legacy,PRISON_A4_NEWPRISONERS_PER100KPOP,PRISON_A4_NEWPRISONERS_PER100KPOP,Number of people newly-admitted to prison (per 100 000 inhabitants),,,pending_verification
+newly,gho,indicator,xmart,TB_prevtx_hiv_prct,TB_prevtx_hiv_prct,TPT coverage among PLHIV newly started on ART,,,pending_verification
+newrel,gho,indicator,xmart,TB_ppm_newrel_num,TB_ppm_newrel_num,TB_ppm_newrel_num,,,pending_verification
+newrel,gho,indicator,xmart,TB_ppm_succ_newrel_prct,TB_ppm_succ_newrel_prct,TB_ppm_succ_newrel_prct,,,pending_verification
+newspapers,gho,indicator,legacy,E3_compliance,E3_compliance,Compliance of ban on advertising on local magazines and newspapers,,,pending_verification
+newspapers,gho,indicator,legacy,E3_nat_print,E3_nat_print,Ban on advertising: Local magazines and newspapers,,,pending_verification
+newspapers,gho,indicator,legacy,E4_intl_print,E4_intl_print,Ban on advertising: International magazines and newspapers,,,pending_verification
+newspapers,gho,indicator,legacy,E_compl_e3,E_compl_e3,Compliance with ban on advertising in local magazines and newspapers (score),,,pending_verification
+ngo,gho,indicator,legacy,GDO_q12x2x1x1_1NGO,GDO_q12x2x1x1_1NGO,Majority provider of dementia carer training and education (NGO),,,pending_verification
+ngo,gho,indicator,legacy,GDO_q12x2x1x1_2NGO,GDO_q12x2x1x1_2NGO,Majority provider of psycho-social supports for dementia carers (NGO),,,pending_verification
+ngo,gho,indicator,legacy,GDO_q12x2x1x1_3NGO,GDO_q12x2x1x1_3NGO,Majority provider of respite care for dementia carers (NGO),,,pending_verification
+ngo,gho,indicator,legacy,GDO_q12x2x1x1_4NGO,GDO_q12x2x1x1_4NGO,Majority provider of information on legal rights for dementia carers (NGO),,,pending_verification
+ngo,gho,indicator,legacy,GDO_q12x2x1x1_5NGO,GDO_q12x2x1x1_5NGO,Majority provider of information on financial benefits/social protection for dementia carers (NGO),,,pending_verification
+ngos,gho,indicator,legacy,RSUD_85,RSUD_85,NGOs for alcohol use disorders,,,pending_verification
+ngos,gho,indicator,legacy,RSUD_86,RSUD_86,NGOs for drug use disorders,,,pending_verification
+nha,gho,indicator,legacy,NHABASIS,NHABASIS,Basis for NHA estimate,,,pending_verification
+nhabasis,gho,indicator,legacy,NHABASIS,NHABASIS,Basis for NHA estimate,,,pending_verification
+nhagghegdp,gho,indicator,legacy,NHAGGHEGDP,NHAGGHEGDP,General government expenditure on health as percentage of gross domestic product,,,pending_verification
+nhaoopsthe,gho,indicator,legacy,NHAOOPSTHE,NHAOOPSTHE,Out-of-Pocket expenditure on health as percentage of total health expenditure??,,,pending_verification
+nhaprepaidthe,gho,indicator,legacy,NHAPREPAIDTHE,NHAPREPAIDTHE,Prepaid plans as percentage of total health expenditure?,,,pending_verification
+nicotine,gho,indicator,legacy,NCD_CCS_Nicotine,NCD_CCS_Nicotine,General availability of nicotine replacement therapy in the public health sector,,,pending_verification
+nicotine,gho,indicator,legacy,O_NRT_EML,O_NRT_EML,Nicotine replacement therapy on the Essential Medicines List,,,pending_verification
+nicotine,gho,indicator,legacy,O_NRT_ins,O_NRT_ins,Nicotine replacement therapy - cost covered,,,pending_verification
+nicotine,gho,indicator,legacy,O_NRT_sold,O_NRT_sold,Nicotine replacement therapy - legally sold,,,pending_verification
+nicotine,gho,indicator,legacy,O_NRT_where,O_NRT_where,Nicotine replacement therapy - place available,,,pending_verification
+nicotine,gho,indicator,legacy,R_contains_nicotine,R_contains_nicotine,Cheapest breand of e-liquid contains nicotine or not,,,pending_verification
+nicotine,gho,indicator,legacy,TOBACCO_0000000367,TOBACCO_0000000367,Nicotine replacement therapy - legally sold,,,pending_verification
+nicotine,gho,indicator,legacy,TOBACCO_0000000368,TOBACCO_0000000368,Nicotine replacement therapy - place available,,,pending_verification
+nicotine,gho,indicator,legacy,TOBACCO_MPOWER_R_PRICE,TOBACCO_MPOWER_R_PRICE,Tobacco Raise taxes: Retail price for tobacco and nicotine products,,,pending_verification
+nicotine,gho,indicator,legacy,TOBACCO_MPOWER_R_TAX,TOBACCO_MPOWER_R_TAX,Tobacco Raise taxes: National taxes for tobacco and nicotine products,,,pending_verification
+nicotine,gho,indicator,legacy,TOB_R_PRICE,TOB_R_PRICE,Retail price for tobacco and nicotine products,,,pending_verification
+nicotine,gho,indicator,legacy,W21_emissions_A,W21_emissions_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+nicotine,gho,indicator,legacy,W21_emissions_B,W21_emissions_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+nicotine,gho,indicator,legacy,W21_emissions_quant_A,W21_emissions_quant_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+nicotine,gho,indicator,legacy,W21_emissions_quant_B,W21_emissions_quant_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+nicotine,gho,indicator,legacy,W21_emissions_quant_C,W21_emissions_quant_C,Smokeless tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+night,gho,indicator,legacy,MALARIA_ITN_USE,MALARIA_ITN_USE,Malaria ITN use: Population in malaria-endemic areas who slept under an insecticide-treated bed net (ITN) the previous night (%),,,pending_verification
+night,gho,indicator,xmart,MN_PW_SUIT,MN_PW_SUIT,Proportion of pregnant women aged 15-49 years old who slept under an insecticide-treated net the previous night,,,pending_verification
+nine,gho,indicator,legacy,NCD_CCS_SurvMonRep9NCD,NCD_CCS_SurvMonRep9NCD,Existence of an NCD surveillance and monitoring system in place to enable reporting against the nine global NCD targets,,,pending_verification
+nitrogen,sdg,series,unsdg,EN_MAR_TN,14.1.1,Coastal eutrophication: Total Nitrogen (TN) (kilograms of nitrogen from algae biomass per sq. km. of river basin area per day),,,pending_verification
+nitrogen,sdg,series,unsdg,EN_MAR_TN_MML,14.1.1,Coastal Eutrophication: Total Nitrogen (micromole per liter),,,pending_verification
+nlis,gho,indicator,legacy,NLIS_NU_CA_003,NLIS_NU_CA_003,NLIS: Early initiation of breastfeeding within 1 hour of birth (%),,,pending_verification
+nlis,gho,indicator,legacy,NLIS_NU_CA_041,NLIS_NU_CA_041,NLIS: Children with diarrhoea <5 y receiving oral rehydration therapy (ORT) and continued feeding (%),,,pending_verification
+nlis,gho,indicator,legacy,NLIS_NU_CA_049,NLIS_NU_CA_049,NLIS: Children with diarrhoea receiving zinc and ORS (%),,,pending_verification
+nlis,gho,indicator,legacy,NLIS_NU_CA_053,NLIS_NU_CA_053,"NLIS: Introduction to solid, semisolid or soft foods in infants 6-8 months (%)",,,pending_verification
+nlis,gho,indicator,legacy,NLIS_NU_CA_095,NLIS_NU_CA_095,NLIS: Minimum acceptable diet (MAD) in children 6-23 months (%),,,pending_verification
+nlis,gho,indicator,legacy,NLIS_NU_CA_114,NLIS_NU_CA_114,NLIS: Continued breastfeeding at 1 year in infants 12-15 months (%),,,pending_verification
+nlis,gho,indicator,legacy,NLIS_NU_CA_115,NLIS_NU_CA_115,NLIS: Continued breastfeeding at 2 years in infants 20-23 months (%),,,pending_verification
+nlis,gho,indicator,legacy,NLIS_NU_CA_116,NLIS_NU_CA_116,NLIS: Minimum dietary diversity (MDD) in children 6-23 months (%),,,pending_verification

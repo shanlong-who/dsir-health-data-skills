@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+11,gho,indicator,legacy,ICD11_IMPL_LVL,ICD11_IMPL_LVL,ICD-11 implementation progress level,,,pending_verification
+11,gho,indicator,xmart,NCD_PAC_ADO,NCD_PAC_ADO,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years (%),,,pending_verification
+11,gho,indicator,xmart,NCD_PAC_ADO_NULL,NCD_PAC_ADO_NULL,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years,,,pending_verification
+11,sdg,series,unsdg,SH_LGR_ACSRHEC11,5.6.2,"(S.4.C.11) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 11: HIV Treatment and Care Services (%)",,,pending_verification
+11.1.1,sdg,indicator,unsdg,11.1.1,11.1.1,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+11.1.1,sdg,series,unsdg,EN_LND_INDQTHSNG,11.1.1,Proportion of urban population living in inadequate housing (%),,,pending_verification
+11.1.1,sdg,series,unsdg,EN_LND_SLUM,11.1.1,Proportion of urban population living in slums (%),,,pending_verification
+11.2.1,sdg,indicator,unsdg,11.2.1,11.2.1,"Proportion of population that has convenient access to public transport, by sex, age and persons with disabilities",,,pending_verification
+11.2.1,sdg,series,unsdg,SP_TRN_PUBL,11.2.1,Proportion of population that has convenient access to public transport (%),,,pending_verification
+11.3.1,sdg,indicator,unsdg,11.3.1,11.3.1,Ratio of land consumption rate to population growth rate,,,pending_verification
+11.3.1,sdg,series,unsdg,EN_LND_CNSPOP,11.3.1,Ratio of land consumption rate to population growth rate,,,pending_verification
+11.3.2,sdg,indicator,unsdg,11.3.2,11.3.2,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,,,pending_verification
+11.3.2,sdg,series,unsdg,SG_URB_CSPART,11.3.2,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,,,pending_verification
+11.4.1,sdg,indicator,unsdg,11.4.1,11.4.1,"Total per capita expenditure on the preservation, protection and conservation of all cultural and natural heritage, by source of funding (public, private), type of heritage (cultural, natural) and level of government (national, regional, and local/municipal)",,,pending_verification
+11.4.1,sdg,series,unsdg,GB_XPD_CULNAT_PB,11.4.1,"Total expenditure per capita spent on cultural and natural heritage, public (PPP, constant 2017 United States dollars)",,,pending_verification
+11.4.1,sdg,series,unsdg,GB_XPD_CULNAT_PBPV,11.4.1,"Total expenditure per capita spent on cultural and natural heritage, public and private (PPP, constant 2017 United States dollars)",,,pending_verification
+11.4.1,sdg,series,unsdg,GB_XPD_CULNAT_PV,11.4.1,"Total expenditure per capita spent on cultural and natural heritage, private (PPP, constant 2017 United States dollars)",,,pending_verification
+11.4.1,sdg,series,unsdg,GB_XPD_CUL_PBPV,11.4.1,"Total expenditure per capita spent on cultural heritage, public and private (PPP, constant 2017 United States dollars)",,,pending_verification
+11.4.1,sdg,series,unsdg,GB_XPD_NAT_PBPV,11.4.1,"Total expenditure per capita spent on natural heritage, public and private (PPP, constant 2017 United States dollars)",,,pending_verification
+11.5.1,sdg,indicator,unsdg,11.5.1,11.5.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+11.5.1,sdg,series,unsdg,VC_DSR_AFFCT,11.5.1,Number of people affected by disaster (number),,,pending_verification
+11.5.1,sdg,series,unsdg,VC_DSR_DAFF,11.5.1,"Number of directly affected persons attributed to disasters per 100,000 population (number)",,,pending_verification
+11.5.1,sdg,series,unsdg,VC_DSR_IJILN,11.5.1,Number of injured or ill people attributed to disasters (number),,,pending_verification
+11.5.1,sdg,series,unsdg,VC_DSR_MISS,11.5.1,Number of missing persons due to disaster (number),,,pending_verification
+11.5.1,sdg,series,unsdg,VC_DSR_MMHN,11.5.1,Number of deaths and missing persons attributed to disasters (number),,,pending_verification
+11.5.1,sdg,series,unsdg,VC_DSR_MORT,11.5.1,Number of deaths due to disaster (number),,,pending_verification
+11.5.1,sdg,series,unsdg,VC_DSR_MTMP,11.5.1,"Number of deaths and missing persons attributed to disasters per 100,000 population (number)",,,pending_verification
+11.5.1,sdg,series,unsdg,VC_DSR_PDAN,11.5.1,Number of people whose damaged dwellings were attributed to disasters (number),,,pending_verification
+11.5.1,sdg,series,unsdg,VC_DSR_PDLN,11.5.1,"Number of people whose livelihoods were disrupted or destroyed, attributed to disasters (number)",,,pending_verification
+11.5.1,sdg,series,unsdg,VC_DSR_PDYN,11.5.1,Number of people whose destroyed dwellings were attributed to disasters (number),,,pending_verification
+11.5.2,sdg,indicator,unsdg,11.5.2,11.5.2,Direct economic loss attributed to disasters in relation to global gross domestic product (GDP),,,pending_verification
+11.5.2,sdg,series,unsdg,VC_DSR_AGLH,11.5.2,Direct agriculture loss attributed to disasters (current United States dollars),,,pending_verification
+11.5.2,sdg,series,unsdg,VC_DSR_CHLN,11.5.2,Direct economic loss to cultural heritage damaged or destroyed attributed to disasters (millions of current United States dollars),,,pending_verification
+11.5.2,sdg,series,unsdg,VC_DSR_CILN,11.5.2,Direct economic loss resulting from damaged or destroyed critical infrastructure attributed to disasters (current United States dollars),,,pending_verification
+11.5.2,sdg,series,unsdg,VC_DSR_DDPA,11.5.2,Direct economic loss to other damaged or destroyed productive assets attributed to disasters (current United States dollars),,,pending_verification
+11.5.2,sdg,series,unsdg,VC_DSR_GDPLS,11.5.2,Direct economic loss attributed to disasters (current United States dollars),,,pending_verification
+11.5.2,sdg,series,unsdg,VC_DSR_HOLH,11.5.2,Direct economic loss in the housing sector attributed to disasters (current United States dollars),,,pending_verification
+11.5.2,sdg,series,unsdg,VC_DSR_LSGP,11.5.2,Direct economic loss attributed to disasters relative to GDP (%),,,pending_verification
+11.5.3,sdg,indicator,unsdg,11.5.3,11.5.3,"(a) Damage to critical infrastructure and (b) number of disruptions to basic services, attributed to disasters",,,pending_verification
+11.5.3,sdg,series,unsdg,VC_DSR_BSDN,11.5.3,Number of disruptions to basic services attributed to disasters (number),,,pending_verification
+11.5.3,sdg,series,unsdg,VC_DSR_CDAN,11.5.3,Number of damaged critical infrastructure attributed to disasters (number),,,pending_verification
+11.5.3,sdg,series,unsdg,VC_DSR_CDYN,11.5.3,Number of other destroyed or damaged critical infrastructure units and facilities attributed to disasters (number),,,pending_verification
+11.5.3,sdg,series,unsdg,VC_DSR_EFDN,11.5.3,Number of destroyed or damaged educational facilities attributed to disasters (number),,,pending_verification
+11.5.3,sdg,series,unsdg,VC_DSR_ESDN,11.5.3,Number of disruptions to educational services attributed to disasters (number),,,pending_verification
+11.5.3,sdg,series,unsdg,VC_DSR_HFDN,11.5.3,Number of destroyed or damaged health facilities attributed to disasters (number),,,pending_verification
+11.5.3,sdg,series,unsdg,VC_DSR_HSDN,11.5.3,Number of disruptions to health services attributed to disasters (number),,,pending_verification
+11.5.3,sdg,series,unsdg,VC_DSR_OBDN,11.5.3,Number of disruptions to other basic services attributed to disasters (number),,,pending_verification
+11.6.1,sdg,indicator,unsdg,11.6.1,11.6.1,"Proportion of municipal solid waste collected and managed in controlled facilities out of total municipal waste generated, by cities",,,pending_verification
+11.6.1,sdg,series,unsdg,EN_REF_WASCOL,11.6.1,"Municipal Solid Waste collection coverage, by cities (%)",,,pending_verification
+11.6.2,sdg,indicator,unsdg,11.6.2,11.6.2,Annual mean levels of fine particulate matter (e.g. PM2.5 and PM10) in cities (population weighted),,,pending_verification
+11.6.2,sdg,series,unsdg,EN_ATM_PM25,11.6.2,"Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",,,pending_verification
+11.7.1,sdg,indicator,unsdg,11.7.1,11.7.1,"Average share of the built-up area of cities that is open space for public use for all, by sex, age and persons with disabilities",,,pending_verification
+11.7.1,sdg,series,unsdg,EN_ACS_URB_OPENSP,11.7.1,Average share of urban population with convenient access to open public spaces (%),,,pending_verification
+11.7.1,sdg,series,unsdg,EN_URB_OPENSP,11.7.1,Average share of the built-up area of cities that is open space for public use for all (%),,,pending_verification
+11.7.2,sdg,indicator,unsdg,11.7.2,11.7.2,"Proportion of persons victim of non-sexual or sexual harassment, by sex, age, disability status and place of occurrence, in the previous 12 months",,,pending_verification
+11.7.2,sdg,series,unsdg,VC_VOH_SXPH,11.7.2,"Proportion of persons victim of non-sexual or sexual harassment, in the previous 12 months (%)",,,pending_verification
+11.a.1,sdg,indicator,unsdg,11.a.1,11.a.1,Number of countries that have national urban policies or regional development plans that (a) respond to population dynamics; (b) ensure balanced territorial development; and (c) increase local fiscal space,,,pending_verification
+11.a.1,sdg,series,unsdg,SD_CPA_UPRDP,11.a.1,Countries that have national urban policies or regional development plans that respond to population dynamics; ensure balanced territorial development; and increase local fiscal space (1 = YES; 0 = NO),,,pending_verification
+11.b.1,sdg,indicator,unsdg,11.b.1,11.b.1,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015-2030,,,pending_verification
+11.b.1,sdg,series,unsdg,SG_DSR_LGRGSR,11.b.1,Score of adoption and implementation of national DRR strategies in line with the Sendai Framework,,,pending_verification
+11.b.1,sdg,series,unsdg,SG_DSR_SFDRR,11.b.1,Number of countries that reported having a National DRR Strategy which is aligned to the Sendai Framework,,,pending_verification
+11.b.2,sdg,indicator,unsdg,11.b.2,11.b.2,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,,,pending_verification

@@ -1,0 +1,57 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+among,sdg,series,unsdg,SH_BLD_ECOLI,3.d.2,"Percentage of bloodstream infection due to Escherichia coli resistant to 3rd-generation cephalosporin (e.g., ESBL- E. coli) among patients seeking care and whose blood sample is taken and tested (%)",,,pending_verification
+among,sdg,series,unsdg,SH_BLD_MRSA,3.d.2,Percentage of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) among patients seeking care and whose blood sample is taken and tested (%),,,pending_verification
+among,sdg,series,unsdg,SH_MDD_CHLD,2.2.4,Prevalence of minimum dietary diversity among children aged 6-23 months (%),,,pending_verification
+among,sdg,series,unsdg,SH_MDD_WMN_NPRG,2.2.4,Prevalence of minimum dietary diversity among non-pregnant women aged 15-49 years (%),,,pending_verification
+among,sdg,series,unsdg,SH_PRV_SMOK,3.a.1,"Age-standardized prevalence of current tobacco use among persons aged 15 years and older, by sex (%)",,,pending_verification
+among,sdg,series,unsdg,SL_EMP_FTLINJUR,8.8.1,"Fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+among,sdg,series,unsdg,SL_EMP_INJUR,8.8.1,"Non-fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+among,sdg,series,unsdg,SP_GNP_WNOWNS,5.a.1,"Share of women among owners or rights-bearers of agricultural land, by type of tenure (%)",,,pending_verification
+amount,gho,indicator,xmart,SDGODAWS,SDGODAWS,Amount of water and sanitation related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+amount,gho,indicator,legacy,SDGODAWS,SDGODAWS,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan (constant 2024 US$ millions),,,pending_verification
+amount,sdg,indicator,unsdg,10.c.1,10.c.1,Remittance costs as a proportion of the amount remitted,,,pending_verification
+amount,sdg,indicator,unsdg,12.c.1,12.c.1,Amount of fossil-fuel subsidies (production and consumption) per unit of GDP,,,pending_verification
+amount,sdg,indicator,unsdg,17.17.1,17.17.1,Amount in United States dollars committed to public-private partnerships for infrastructure,,,pending_verification
+amount,sdg,indicator,unsdg,17.7.1,17.7.1,"Total amount of funding for developing and developed countries to promote the development, transfer, dissemination and diffusion of environmentally sound technologies",,,pending_verification
+amount,sdg,indicator,unsdg,6.a.1,6.a.1,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+amount,sdg,series,unsdg,DC_ENVTECH_EXP,17.7.1,Amount of tracked exported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+amount,sdg,series,unsdg,DC_ENVTECH_IMP,17.7.1,Amount of tracked imported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+amount,sdg,series,unsdg,DC_ENVTECH_REXP,17.7.1,Amount of tracked re-exported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+amount,sdg,series,unsdg,DC_ENVTECH_RIMP,17.7.1,Amount of tracked re-imported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+amount,sdg,series,unsdg,GF_COM_PPPI,17.17.1,"Amount of United States dollars committed to public-private partnerships for infrastructure, million USD nominal",,,pending_verification
+amount,sdg,series,unsdg,GF_COM_PPPI_KD,17.17.1,"Amount of United States dollars committed to public-private partnerships for infrastructure, million USD real",,,pending_verification
+amount,sdg,series,unsdg,SI_RMT_COST,10.c.1,Average remittance costs of sending $200 to a receiving country as a proportion of the amount remitted (%),,,pending_verification
+amount,sdg,series,unsdg,SI_RMT_COST_BC,10.c.1,Average remittance costs of sending $200 in a corridor as a proportion of the amount remitted (%),,,pending_verification
+amount,sdg,series,unsdg,SI_RMT_COST_SC,10.c.1,SmaRT average remittance costs of sending $200 in a corridor as a proportion of the amount remitted (%),,,pending_verification
+amount,sdg,series,unsdg,SI_RMT_COST_SND,10.c.1,Average remittance costs of sending $200 for a sending country as a proportion of the amount remitted (%),,,pending_verification
+amounts,sdg,indicator,unsdg,13.a.1,13.a.1,Amounts provided and mobilized in United States dollars per year in relation to the continued existing collective mobilization goal of the $100 billion commitment through to 2025,,,pending_verification
+amp,gho,indicator,legacy,GB_XPD_RSDV,GB_XPD_RSDV,Research and development (R&amp;D) expenditure as a proportion of GDP,,,pending_verification
+amphetamine,ghe,cause,xmart,873,873,Amphetamine use disorders,,,pending_verification
+amr,gho,indicator,xmart,2017_AH_6.3,2017_AH_6.3,Training and professional education on AMR in the veterinary sector,,,pending_verification
+amr,gho,indicator,xmart,2017_HH_6.2,2017_HH_6.2,Training and professional education on AMR in the human health sector,,,pending_verification
+amr,gho,indicator,xmart,2017_HH_7.4,2017_HH_7.4,National surveillance system for antimicrobial resistance (AMR) in humans,,,pending_verification
+amr,gho,indicator,xmart,2018_FA_6.4,2018_FA_6.4,"Training and professional education on AMR provided to the agriculture (animal and plant), food production, food safety and the environment sectors",,,pending_verification
+amr,gho,indicator,xmart,2019_FA_7.5c,2019_FA_7.5c,National surveillance system for antimicrobial resistance (AMR) in food (animal and plant origin),,,pending_verification
+amr,gho,indicator,xmart,2019_FA_7.7a,2019_FA_7.7a,National AMR Laboratory network in animal health and food safety sectors - Effective integration of laboratories in the AMR surveillance,,,pending_verification
+amr,gho,indicator,xmart,2019_FA_7.7b,2019_FA_7.7b,National AMR Laboratory network in animal health and food safety sectors - Level of the standardization and harmonization of procedures among laboratories included in the AMR surveillance system,,,pending_verification
+amr,gho,indicator,xmart,2019_FA_7.7c,2019_FA_7.7c,National AMR Laboratory network in animal health and food safety sectors - Relevance of diagnostic techniques used by laboratories included in the AMR surveillance system,,,pending_verification
+amr,gho,indicator,xmart,2019_FA_7.7d,2019_FA_7.7d,National AMR Laboratory network in animal health and food safety sectors - Technical level of data management of the laboratory network in the AMR surveillance system,,,pending_verification
+amr,gho,indicator,xmart,2019_FA_8.3,2019_FA_8.3,Good manufacturing and hygiene practices to reduce the development and transmission of AMR in food processing,,,pending_verification
+amr,gho,indicator,xmart,2019_OH_6.1,2019_OH_6.1,Raising awareness and understanding of AMR risks and response,,,pending_verification
+amr,gho,indicator,xmart,2022_AH_4.10,2022_AH_4.10,Biosecurity and good animal husbandry practices to reduce the use of antimicrobials and minimize development and transmission of AMR in aquatic animal production,,,pending_verification
+amr,gho,indicator,xmart,2022_AH_4.2,2022_AH_4.2,Training and professional education on AMR in the aquatic animal health sector,,,pending_verification
+amr,gho,indicator,xmart,2022_AH_4.7,2022_AH_4.7,National surveillance system for antimicrobial resistance (AMR) in live terrestrial animals,,,pending_verification
+amr,gho,indicator,xmart,2022_AH_4.7.1.a,2022_AH_4.7.1.a,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Terrestrial animal isolates linked to animal disease.],,,pending_verification
+amr,gho,indicator,xmart,2022_AH_4.7.1.b,2022_AH_4.7.1.b,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Zoonotic pathogenic bacteria (e.g. Salmonella spp. in terrestrial animals.],,,pending_verification
+amr,gho,indicator,xmart,2022_AH_4.7.1.c,2022_AH_4.7.1.c,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Commensal isolates (e.g. E. coli for terrestrial animals)],,,pending_verification
+amr,gho,indicator,xmart,2022_AH_4.7.1.d,2022_AH_4.7.1.d,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Specific resistance phenotypes (e.g. ESBL producing indicator E. coli obtained from healthy animals in key food producing species)],,,pending_verification
+amr,gho,indicator,xmart,2022_AH_4.8,2022_AH_4.8,National surveillance system for antimicrobial resistance (AMR) in live aquatic animals,,,pending_verification
+amr,gho,indicator,xmart,2022_AH_4.8.1.a,2022_AH_4.8.1.a,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Aquatic animal isolates linked to animal disease (e.g. Aeromonas spp.).,,,pending_verification
+amr,gho,indicator,xmart,2022_AH_4.8.1.b,2022_AH_4.8.1.b,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Zoonotic pathogenic bacteria (e.g. Vibrio parahaemolyticus),,,pending_verification
+amr,gho,indicator,xmart,2022_AH_4.8.1.c,2022_AH_4.8.1.c,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Commensal isolates (e.g. non-pathogenic Aeromonas hydrophila),,,pending_verification
+amr,gho,indicator,xmart,2022_AH_4.9,2022_AH_4.9,Biosecurity and good animal husbandry practices to reduce the use of antimicrobials and minimize development and transmission of AMR in terrestrial animal production,,,pending_verification
+amr,gho,indicator,xmart,2022_FA_5.3.1.a,2022_FA_5.3.1.a,AMR surveillance is systematically undertaken in food (terrestrial and aquatic animal and plant origin) in (A Food borne pathogenic bacteria [Terrestrial animal origin]),,,pending_verification
+amr,gho,indicator,xmart,2022_FA_5.3.1.b,2022_FA_5.3.1.b,AMR surveillance is systematically undertaken in food (terrestrial and aquatic animal and plant origin) in (A Food borne pathogenic bacteria [Aquatic animal origin]),,,pending_verification
+amr,gho,indicator,xmart,2022_FA_5.3.1.c,2022_FA_5.3.1.c,AMR surveillance is systematically undertaken in food (terrestrial and aquatic animal and plant origin) in (A Food borne pathogenic bacteria [Plant origin]),,,pending_verification
+amr,gho,indicator,xmart,2022_FA_5.3.1.d,2022_FA_5.3.1.d,"AMR surveillance is systematically undertaken in food (terrestrial and aquatic animal and plant origin) (B Indicator bacteria (e.g. E.coli, Enterococcus spp.) [Terrestrial animal origin])",,,pending_verification
+amr,gho,indicator,xmart,2022_FA_5.3.1.e,2022_FA_5.3.1.e,"AMR surveillance is systematically undertaken in food (terrestrial and aquatic animal and plant origin) in (B Indicator bacteria (e.g. E.coli, Enterococcus spp.) [Aquatic animal origin])",,,pending_verification

@@ -1,0 +1,112 @@
+{
+  "pcv3": {
+    "dataset": "pcv3",
+    "backend": "xmart",
+    "indicator": "PCV3",
+    "series": [
+      "PCV3"
+    ],
+    "scope": "global_country_area",
+    "started_at": "2026-11-29T04:05:47Z",
+    "finished_at": "2026-11-29T04:05:58Z",
+    "status": "published",
+    "exit_status": 0,
+    "detail": null,
+    "manifest": "pcv3/manifest.json",
+    "rows": 3295
+  },
+  "hepb3": {
+    "dataset": "hepb3",
+    "backend": "xmart",
+    "indicator": "WHS4_117",
+    "series": [
+      "WHS4_117"
+    ],
+    "scope": "global_country_area",
+    "started_at": "2026-11-29T04:05:48Z",
+    "finished_at": "2026-11-29T04:05:50Z",
+    "status": "no_observations",
+    "exit_status": 0,
+    "detail": null,
+    "sources": {
+      "global": [
+        {
+          "component": "response",
+          "backend": "xmart",
+          "endpoint": "https://xmart-api-public.who.int/DATA_/RELAY_WHS",
+          "retrieved_at": "2026-11-29T04:05:49Z",
+          "retrieval_status": "live",
+          "record_count": 0,
+          "api_version": null,
+          "source_release": null,
+          "cache_hit": false,
+          "status": "empty",
+          "complete": true,
+          "query": {
+            "filter": "(IND_ID eq 'B940C388D2049A') and (DIM_GEO_CODE_TYPE in ('COUNTRY','NATIONAL LIBERATION MOVEMENT','ORGANIZED, UNINCORPORATED TERRITORY','TERRITORY'))",
+            "select": null,
+            "group": null,
+            "order": "Sys_PK"
+          }
+        }
+      ],
+      "independent_sample": {
+        "rows": 0,
+        "sources": [
+          {
+            "component": "response",
+            "backend": "xmart",
+            "endpoint": "https://xmart-api-public.who.int/DATA_/RELAY_WHS",
+            "retrieved_at": "2026-11-29T04:05:50Z",
+            "retrieval_status": "live",
+            "record_count": 0,
+            "api_version": null,
+            "source_release": null,
+            "cache_hit": false,
+            "status": "empty",
+            "complete": true,
+            "query": {
+              "filter": "(IND_ID eq 'B940C388D2049A') and (DIM_GEO_CODE_TYPE in ('COUNTRY','NATIONAL LIBERATION MOVEMENT','ORGANIZED, UNINCORPORATED TERRITORY','TERRITORY')) and (DIM_GEO_CODE_M49 eq '704')",
+              "select": null,
+              "group": null,
+              "order": "Sys_PK"
+            }
+          }
+        ],
+        "area": "VNM"
+      }
+    }
+  },
+  "sdg_malaria": {
+    "dataset": "sdg_malaria",
+    "backend": "unsdg",
+    "indicator": "3.3.3",
+    "series": [
+      "SH_STA_MALR"
+    ],
+    "scope": "global_country_area",
+    "started_at": "2026-11-29T04:05:47Z",
+    "finished_at": "2026-11-29T04:06:27Z",
+    "status": "published",
+    "exit_status": 0,
+    "detail": null,
+    "manifest": "sdg_malaria/manifest.json",
+    "rows": 2725
+  },
+  "sdg_adolescent_births": {
+    "dataset": "sdg_adolescent_births",
+    "backend": "unsdg",
+    "indicator": "3.7.2",
+    "series": [
+      "SP_DYN_ADKL"
+    ],
+    "scope": "global_country_area",
+    "started_at": "2026-11-29T04:05:47Z",
+    "finished_at": "2026-11-29T04:06:39Z",
+    "status": "published",
+    "exit_status": 0,
+    "detail": null,
+    "manifest": "sdg_adolescent_births/manifest.json",
+    "rows": 7289
+  }
+}

@@ -1,0 +1,75 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+mort_500,gho,indicator,legacy,MORT_500,MORT_500,Number of deaths,,,pending_verification
+mort_600,gho,indicator,legacy,MORT_600,MORT_600,Projection of number of deaths,,,pending_verification
+mort_700,gho,indicator,legacy,MORT_700,MORT_700,Projection of deaths per 100 000 population,,,pending_verification
+mort_maternalnum,gho,indicator,xmart,MORT_MATERNALNUM,MORT_MATERNALNUM,Number of maternal deaths,,,pending_verification
+mort_maternalnum,gho,indicator,legacy,MORT_MATERNALNUM,MORT_MATERNALNUM,Number of maternal deaths,,,pending_verification
+mortado,gho,indicator,xmart,MORTADO,MORTADO,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+mortado,gho,indicator,legacy,MORTADO,MORTADO,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+mortality,gho,indicator,xmart,AD_MORT_ALL,AD_MORT_ALL,All-cause mortality rate for adolescents aged 10-19 years,,,pending_verification
+mortality,gho,indicator,xmart,AD_MORT_TOP20,AD_MORT_TOP20,Adolescent mortality rate - top 20 causes (global and regions),,,pending_verification
+mortality,gho,indicator,xmart,AD_MORT_TOP5,AD_MORT_TOP5,Adolescent mortality ranking - top 5 causes (country),,,pending_verification
+mortality,gho,indicator,xmart,AGE_MORT_ALL,AGE_MORT_ALL,All-cause mortality rate in older people (per 100 000 population),,,pending_verification
+mortality,gho,indicator,xmart,AGE_MORT_TOP10,AGE_MORT_TOP10,Mortality ranking in older people - top 10 causes (country),,,pending_verification
+mortality,gho,indicator,xmart,AGE_MORT_TOP20,AGE_MORT_TOP20,Mortality rate in older people - top 20 causes (global and regions),,,pending_verification
+mortality,gho,indicator,xmart,AGE_SUICIDE,AGE_SUICIDE,Suicide mortality rate (per 100 000 population) among older people (SDG 3.4.2),,,pending_verification
+mortality,gho,indicator,legacy,CHILDMORT10TO19,CHILDMORT10TO19,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+mortality,gho,indicator,xmart,CHILDMORT5TO14,CHILDMORT5TO14,Mortality rate among children ages 5 to 14 years of age,,,pending_verification
+mortality,gho,indicator,legacy,CHILDMORT5TO14,CHILDMORT5TO14,Mortality rate for 5-14 year-olds (probability of dying per 1000 children aged 5-14 years),,,pending_verification
+mortality,gho,indicator,legacy,CHILDMORT_MORTALITY_10TO14,CHILDMORT_MORTALITY_10TO14,Mortality rate among children ages 10 to 14 years (per 1000 children aged 10),,,pending_verification
+mortality,gho,indicator,legacy,GHE_YLLNUM,GHE_YLLNUM,Years of life lost from mortality (YLLs),,,pending_verification
+mortality,gho,indicator,legacy,GHE_YLLRATE,GHE_YLLRATE,Years of life lost from mortality (YLLs) (per 100 000 population),,,pending_verification
+mortality,gho,indicator,xmart,MALARIA_EST_MORTALITY,MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),,,pending_verification
+mortality,gho,indicator,legacy,MALARIA_EST_MORTALITY,MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),,,pending_verification
+mortality,gho,indicator,xmart,MDG_0000000001,MDG_0000000001,Infant mortality rate (per 1000 live births),,,pending_verification
+mortality,gho,indicator,legacy,MDG_0000000001,MDG_0000000001,Infant mortality rate (probability of dying between birth and age 1 per 1000 live births),,,pending_verification
+mortality,gho,indicator,xmart,MDG_0000000007,MDG_0000000007,Under-five mortality rate (per 1000 live births),,,pending_verification
+mortality,gho,indicator,legacy,MDG_0000000007,MDG_0000000007,Under-five mortality rate (probability of dying by age 5 per 1000 live births),,,pending_verification
+mortality,gho,indicator,xmart,MDG_0000000017,MDG_0000000017,Estimated TB mortality rates in HIV-negative people (per 100 000 population),,,pending_verification
+mortality,gho,indicator,xmart,MDG_0000000026,MDG_0000000026,Maternal mortality ratio (per 100 000 live births),,,pending_verification
+mortality,gho,indicator,legacy,MDG_0000000026,MDG_0000000026,Maternal mortality ratio (per 100 000 live births),,,pending_verification
+mortality,gho,indicator,legacy,MDG_0000000032,MDG_0000000032,Maternal mortality ratio (per 100 000 live births) - Country reported estimates,,,pending_verification
+mortality,gho,indicator,xmart,MORTADO,MORTADO,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+mortality,gho,indicator,legacy,MORTADO,MORTADO,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+mortality,gho,indicator,xmart,NCDMORT3070,NCDMORT3070,Probability of premature mortality from NCDs,,,pending_verification
+mortality,gho,indicator,legacy,NCD_CCS_MORT_TARGET,NCD_CCS_MORT_TARGET,Existence of a national target on NCD mortality,,,pending_verification
+mortality,gho,indicator,legacy,PRISON_D3_DEATHS_COVID_MRATE,PRISON_D3_DEATHS_COVID_MRATE,In-prison COVID-19 mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+mortality,gho,indicator,legacy,PRISON_D3_DEATHS_DRUG_MRATE,PRISON_D3_DEATHS_DRUG_MRATE,In-prison drug overdose mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+mortality,gho,indicator,legacy,PRISON_D3_DEATHS_SUICIDE_MRATE,PRISON_D3_DEATHS_SUICIDE_MRATE,In-prison suicide mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+mortality,gho,indicator,xmart,RS_198,RS_198,Road traffic mortality rate (per 100 000 population),,,pending_verification
+mortality,gho,indicator,legacy,SA_0000001472,SA_0000001472,"Alcohol-related injury mortality, per 1,000",,,pending_verification
+mortality,gho,indicator,legacy,SA_0000001473,SA_0000001473,"Alcohol-related disease mortality, per 100,000 (15+ years)",,,pending_verification
+mortality,gho,indicator,xmart,SDGAIRBODA,SDGAIRBODA,Age-standardized mortality rate attributed to household and ambient air pollution (per 100 000 population),,,pending_verification
+mortality,gho,indicator,xmart,SDGPOISON,SDGPOISON,Mortality rate from unintentional poisoning (per 100 000 population),,,pending_verification
+mortality,gho,indicator,legacy,SDGPOISON,SDGPOISON,Mortality rate attributed to unintentional poisoning (per 100 000 population),,,pending_verification
+mortality,gho,indicator,legacy,SDGROADAGE,SDGROADAGE,Age-standardized road traffic mortality (per 100 000 population),,,pending_verification
+mortality,gho,indicator,xmart,SDGSUICIDE,SDGSUICIDE,Suicide mortality rate (per 100 000 population),,,pending_verification
+mortality,gho,indicator,xmart,SDGWSHBOD,SDGWSHBOD,Mortality rate attributed to exposure to unsafe WASH services (per 100 000 population),,,pending_verification
+mortality,gho,indicator,legacy,SDGWSHBOD,SDGWSHBOD,Mortality rate attributed to exposure to unsafe WASH services (per 100 000 population) (SDG 3.9.2),,,pending_verification
+mortality,gho,indicator,xmart,TB_e_mort_100k,TB_e_mort_100k,HIV-negative TB mortality,,,pending_verification
+mortality,gho,indicator,xmart,TB_e_mort_agesex_100k,TB_e_mort_agesex_100k,TB mortality rate by age and sex per 100 000 population,,,pending_verification
+mortality,gho,indicator,xmart,TB_e_mort_num,TB_e_mort_num,HIV-negative TB mortality,,,pending_verification
+mortality,gho,indicator,xmart,VIOLENCE_HOMICIDERATE,VIOLENCE_HOMICIDERATE,Mortality rate due to homicide (per 100 000 population),,,pending_verification
+mortality,gho,indicator,xmart,WHOSIS_000003,WHOSIS_000003,Neonatal mortality rate (per 1000 live births),,,pending_verification
+mortality,gho,indicator,legacy,WHOSIS_000003,WHOSIS_000003,Neonatal mortality rate (per 1000 live births),,,pending_verification
+mortality,gho,indicator,legacy,WHOSIS_000004,WHOSIS_000004,Adult mortality rate (probability of dying between 15 and 60 years per 1000 population),,,pending_verification
+mortality,gho,indicator,xmart,WHOSIS_000016,WHOSIS_000016,Mortality rate among children ages 5 to 9 years (per 1000 children aged 5),,,pending_verification
+mortality,gho,indicator,legacy,WHOSIS_000016,WHOSIS_000016,Mortality rate among children ages 5 to 9 years (per 1000 children aged 5),,,pending_verification
+mortality,gho,indicator,legacy,WHS10_4,WHS10_4,Number of national population surveys - child mortality,,,pending_verification
+mortality,gho,indicator,legacy,WHS10_5,WHS10_5,Number of national population surveys - maternal mortality,,,pending_verification
+mortality,gho,indicator,legacy,WHS2_131,WHS2_131,Age-standardized NCD mortality rate (per 100 000 population),,,pending_verification
+mortality,gho,indicator,legacy,WHS2_160,WHS2_160,Age-standardized mortality rate by cause (per 100 000 population) - Cancer,,,pending_verification
+mortality,gho,indicator,legacy,WHS2_161,WHS2_161,Age-standardized mortality rate by cause (per 100 000 population) - Cardiovascular,,,pending_verification
+mortality,gho,indicator,legacy,imr,imr,Infant mortality rate (deaths per 1000 live births),,,pending_verification
+mortality,gho,indicator,legacy,nmr,nmr,Neonatal mortality rate (deaths per 1000 live births),,,pending_verification
+mortality,gho,indicator,legacy,u5mr,u5mr,Under-five mortality rate (deaths per 1000 live births),,,pending_verification
+mortality,sdg,indicator,unsdg,3.1.1,3.1.1,Maternal mortality ratio,,,pending_verification
+mortality,sdg,indicator,unsdg,3.2.1,3.2.1,Under‑5 mortality rate,,,pending_verification
+mortality,sdg,indicator,unsdg,3.2.2,3.2.2,Neonatal mortality rate,,,pending_verification
+mortality,sdg,indicator,unsdg,3.4.1,3.4.1,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease",,,pending_verification
+mortality,sdg,indicator,unsdg,3.4.2,3.4.2,Suicide mortality rate,,,pending_verification
+mortality,sdg,indicator,unsdg,3.9.1,3.9.1,Mortality rate attributed to household and ambient air pollution,,,pending_verification
+mortality,sdg,indicator,unsdg,3.9.2,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (exposure to unsafe Water, Sanitation and Hygiene for All (WASH) services)",,,pending_verification
+mortality,sdg,indicator,unsdg,3.9.3,3.9.3,Mortality rate attributed to unintentional poisoning,,,pending_verification
+mortality,sdg,series,unsdg,SH_AAP_ASMORT,3.9.1,"Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)",,,pending_verification
+mortality,sdg,series,unsdg,SH_DTH_NCOM,3.4.1,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease (probability)",,,pending_verification

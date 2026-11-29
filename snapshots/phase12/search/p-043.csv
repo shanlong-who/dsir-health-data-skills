@@ -1,0 +1,71 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+ppp,gho,indicator,xmart,TB_wb_gdp_pc_ppp_21ci,TB_wb_gdp_pc_ppp_21ci,"GDP per capita, PPP (constant 2021 international $)",,,pending_verification
+ppp,gho,indicator,legacy,WHS7_105,WHS7_105,Per capita total expenditure on health (PPP int. $),,,pending_verification
+ppp,gho,indicator,legacy,WHS7_108,WHS7_108,Per capita government expenditure on health (PPP int. $),,,pending_verification
+ppp,gho,indicator,legacy,WHS9_90,WHS9_90,Population living on <$1 (PPP int. $) a day (%),,,pending_verification
+ppp,gho,indicator,legacy,WHS9_93,WHS9_93,Gross national income per capita (PPP int. $),,,pending_verification
+ppp,sdg,series,unsdg,EN_ATM_CO2GDP,9.4.1,Carbon dioxide emissions per unit of GDP PPP (kilogrammes of CO2 per constant 2021 United States dollars),,,pending_verification
+ppp,sdg,series,unsdg,GB_XPD_CULNAT_PB,11.4.1,"Total expenditure per capita spent on cultural and natural heritage, public (PPP, constant 2017 United States dollars)",,,pending_verification
+ppp,sdg,series,unsdg,GB_XPD_CULNAT_PBPV,11.4.1,"Total expenditure per capita spent on cultural and natural heritage, public and private (PPP, constant 2017 United States dollars)",,,pending_verification
+ppp,sdg,series,unsdg,GB_XPD_CULNAT_PV,11.4.1,"Total expenditure per capita spent on cultural and natural heritage, private (PPP, constant 2017 United States dollars)",,,pending_verification
+ppp,sdg,series,unsdg,GB_XPD_CUL_PBPV,11.4.1,"Total expenditure per capita spent on cultural heritage, public and private (PPP, constant 2017 United States dollars)",,,pending_verification
+ppp,sdg,series,unsdg,GB_XPD_NAT_PBPV,11.4.1,"Total expenditure per capita spent on natural heritage, public and private (PPP, constant 2017 United States dollars)",,,pending_verification
+ppp,sdg,series,unsdg,PD_AGR_LSFP,2.3.1,"Productivity of large-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+ppp,sdg,series,unsdg,PD_AGR_SSFP,2.3.1,"Productivity of small-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+ppp,sdg,series,unsdg,SI_AGR_LSFP,2.3.2,"Average income of large-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+ppp,sdg,series,unsdg,SI_AGR_SSFP,2.3.2,"Average income of small-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+pr,gho,indicator,xmart,WCO_SEAHPRTRAINING,WCO_SEAHPRTRAINING,SEAH PR Training,,,pending_verification
+practice,gho,indicator,legacy,NTD_TSOL4,NTD_TSOL4,Practice of backyard pig production,,,pending_verification
+practice,gho,indicator,legacy,UHCTRANSFATS,UHCTRANSFATS,Best-practice policy implemented for industrially produced trans-fatty acids (TFA) (Y/N),,,pending_verification
+practices,gho,indicator,xmart,2019_FA_8.3,2019_FA_8.3,Good manufacturing and hygiene practices to reduce the development and transmission of AMR in food processing,,,pending_verification
+practices,gho,indicator,xmart,2022_AH_4.10,2022_AH_4.10,Biosecurity and good animal husbandry practices to reduce the use of antimicrobials and minimize development and transmission of AMR in aquatic animal production,,,pending_verification
+practices,gho,indicator,xmart,2022_AH_4.9,2022_AH_4.9,Biosecurity and good animal husbandry practices to reduce the use of antimicrobials and minimize development and transmission of AMR in terrestrial animal production,,,pending_verification
+practices,gho,indicator,legacy,GDO_q3x3b_1,GDO_q3x3b_1,Existence of legislation to end coercieve practices for people with dementia,,,pending_verification
+practices,gho,indicator,legacy,GOE_Q198,GOE_Q198,Effective standards and best practices for data capture not fully established,,,pending_verification
+practices,sdg,series,unsdg,AG_LND_AGRBIO,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of use of agro-biodiversity supportive practices (%),,,pending_verification
+practicing,sdg,series,unsdg,SH_SAN_DEFECT,6.2.1,"Proportion of population practicing open defecation, by urban/rural (%)",,,pending_verification
+practising,gho,indicator,legacy,WSH_SANITATION_OD,WSH_SANITATION_OD,Population practising open defecation (%),,,pending_verification
+practitioners,gho,indicator,legacy,HRH_16,HRH_16,Number of traditional medicine practitioners,,,pending_verification
+practitioners,gho,indicator,legacy,HWF_0003,HWF_0003,Generalist medical practitioners (number),,,pending_verification
+practitioners,gho,indicator,legacy,HWF_0004,HWF_0004,Specialist medical practitioners (number),,,pending_verification
+prct,gho,indicator,xmart,TB_budget_source_prct,TB_budget_source_prct,TB_budget_source_prct,,,pending_verification
+prct,gho,indicator,xmart,TB_dst_rlt_prct,TB_dst_rlt_prct,TB_dst_rlt_prct,,,pending_verification
+prct,gho,indicator,xmart,TB_enrol_tx_prct,TB_enrol_tx_prct,TB_enrol_tx_prct,,,pending_verification
+prct,gho,indicator,xmart,TB_fao_foodinsecur_modsev_prct,TB_fao_foodinsecur_modsev_prct,TB_fao_foodinsecur_modsev_prct,,,pending_verification
+prct,gho,indicator,xmart,TB_ilo_socprot_exp_gdp_prct,TB_ilo_socprot_exp_gdp_prct,TB_ilo_socprot_exp_gdp_prct,,,pending_verification
+prct,gho,indicator,xmart,TB_mdr_prct,TB_mdr_prct,TB_mdr_prct,,,pending_verification
+prct,gho,indicator,xmart,TB_pcs_cost_category_indirect_prct ​,TB_pcs_cost_category_indirect_prct ​,TB_pcs_cost_category_indirect_prct ​,,,pending_verification
+prct,gho,indicator,xmart,TB_pcs_cost_category_nonmedical_prct ​,TB_pcs_cost_category_nonmedical_prct ​,TB_pcs_cost_category_nonmedical_prct ​,,,pending_verification
+prct,gho,indicator,xmart,TB_ppm_bacconf_prct,TB_ppm_bacconf_prct,TB_ppm_bacconf_prct,,,pending_verification
+prct,gho,indicator,xmart,TB_ppm_enrol_tx_prct,TB_ppm_enrol_tx_prct,TB_ppm_enrol_tx_prct,,,pending_verification
+prct,gho,indicator,xmart,TB_ppm_newinc_pulm_rdx_prct,TB_ppm_newinc_pulm_rdx_prct,TB_ppm_newinc_pulm_rdx_prct,,,pending_verification
+prct,gho,indicator,xmart,TB_ppm_newinc_rdx_prct,TB_ppm_newinc_rdx_prct,TB_ppm_newinc_rdx_prct,,,pending_verification
+prct,gho,indicator,xmart,TB_ppm_providers_prct,TB_ppm_providers_prct,TB_ppm_providers_prct,,,pending_verification
+prct,gho,indicator,xmart,TB_ppm_rdst_prct,TB_ppm_rdst_prct,TB_ppm_rdst_prct,,,pending_verification
+prct,gho,indicator,xmart,TB_ppm_succ_newrel_prct,TB_ppm_succ_newrel_prct,TB_ppm_succ_newrel_prct,,,pending_verification
+prct,gho,indicator,xmart,TB_rr_dst_rlt_prct,TB_rr_dst_rlt_prct,TB_rr_dst_rlt_prct,,,pending_verification
+prct,gho,indicator,xmart,TB_rr_frqr_bdq_rlt_prct,TB_rr_frqr_bdq_rlt_prct,TB_rr_frqr_rlt_prct,,,pending_verification
+pre,gho,indicator,legacy,Camp_mat_tested,Camp_mat_tested,Campaign was pre-tested,,,pending_verification
+pre,gho,indicator,legacy,GOE_Q103,GOE_Q103,eLearning is used in pre-service education to teach health sciences students,,,pending_verification
+pre,gho,indicator,legacy,GOE_Q109,GOE_Q109,Pre-service eLearning programmes have been evaluated,,,pending_verification
+pre,gho,indicator,xmart,MN_40,MN_40,National policy/guideline that recommends pre-term/low birthweight newborns should be fed breastmilk,,,pending_verification
+pre,gho,indicator,xmart,MN_51,MN_51,"National policy/guideline on education of midwifery care providers that includes competencies in pre-pregnancy and antenatal care, care during labour and birth, and ongoing care of women and newborns",,,pending_verification
+pre,gho,indicator,xmart,RH_24_b,RH_24_b,National policy/guideline on cervical cancer prevention and control recommends provision of screening for cervical pre-cancer lesions,,,pending_verification
+pre,gho,indicator,legacy,RS_237,RS_237,Existence of a formal pre-hospital care system,,,pending_verification
+pre,gho,indicator,legacy,RS_238,RS_238,Existence of a universal access telephone number for pre-hospital care,,,pending_verification
+pre,gho,indicator,xmart,TB_fqr_num,TB_fqr_num,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+pre,gho,indicator,xmart,TB_fqr_prct,TB_fqr_prct,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+pre,gho,indicator,xmart,TB_outcome_prexdr_prct,TB_outcome_prexdr_prct,Percentage of pre-XDR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+pre,gho,indicator,legacy,TB_ret_rel,TB_ret_rel,Relapse cases (pre-2013 definition),,,pending_verification
+preceding,gho,indicator,legacy,anc15,anc15,Antenatal care coverage - at least one visit (in the five years preceding the survey) (%),,,pending_verification
+preceding,gho,indicator,legacy,anc4,anc4,Antenatal care coverage - at least four visits (in the two or three years preceding the survey) (%),,,pending_verification
+preceding,gho,indicator,legacy,anc45,anc45,Antenatal care coverage - at least four visits (in the five years preceding the survey) (%),,,pending_verification
+preceding,gho,indicator,legacy,csection,csection,Births by caesarean section (in the two or three years preceding the survey) (%),,,pending_verification
+preceding,gho,indicator,legacy,csection5,csection5,Births by caesarean section (in the five years preceding the survey) (%),,,pending_verification
+preceding,gho,indicator,legacy,ebreast,ebreast,Early initiation of breastfeeding (in the two or three years preceding the survey) (%),,,pending_verification
+preceding,gho,indicator,legacy,ebreast5,ebreast5,Early initiation of breastfeeding (in the five years preceding the survey) (%),,,pending_verification
+preceding,gho,indicator,legacy,pncall,pncall,Postnatal care visit within two days of birth (in the x years preceding the survey) (%),,,pending_verification
+preceding,gho,indicator,legacy,pncall3,pncall3,Postnatal care visit within two days of birth (in the three years preceding the survey) (%),,,pending_verification
+preceding,gho,indicator,legacy,pncall5,pncall5,Postnatal care visit within two days of birth (in the five years preceding the survey) (%),,,pending_verification
+preceding,gho,indicator,legacy,pnchome,pnchome,Postnatal care visit within two days of birth - born outside a health facility (in the x years preceding the survey) (%),,,pending_verification
+preceding,gho,indicator,legacy,pnchome3,pnchome3,Postnatal care visit within two days of birth - born outside a health facility (in the three years preceding the survey) (%),,,pending_verification

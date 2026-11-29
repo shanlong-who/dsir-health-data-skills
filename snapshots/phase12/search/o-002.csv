@@ -1,0 +1,75 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+obstetric,gho,indicator,legacy,OBGYN_ADMISSIONS_ABORTION,OBGYN_ADMISSIONS_ABORTION,Obstetric and gynaecological admissions owing to abortion,,,pending_verification
+obstetricians,gho,indicator,legacy,HRH_42,HRH_42,Number of licensed qualified obstetricians actively working,,,pending_verification
+obstruction,ghe,cause,xmart,1242,1242,Paralytic ileus and intestinal obstruction,,,pending_verification
+obstructive,ghe,cause,xmart,1180,1180,Chronic obstructive pulmonary disease,,,pending_verification
+obtain,gho,indicator,xmart,ASSISTIVETECH_TRAVELDISTANCEAT,ASSISTIVETECH_TRAVELDISTANCEAT,Travel distance to obtain assistive products (%),,,pending_verification
+obtain,gho,indicator,legacy,ASSISTIVETECH_TRAVELDISTANCEAT,ASSISTIVETECH_TRAVELDISTANCEAT,Travel distance to obtain assistive products (%),,,pending_verification
+obtained,gho,indicator,xmart,2022_AH_4.7.1.d,2022_AH_4.7.1.d,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Specific resistance phenotypes (e.g. ESBL producing indicator E. coli obtained from healthy animals in key food producing species)],,,pending_verification
+occ_1,gho,indicator,legacy,OCC_1,OCC_1,Occupational risk factors attributable deaths,,,pending_verification
+occ_10,gho,indicator,legacy,OCC_10,OCC_10,Occupational carcinogens attributable DALYs ('000),,,pending_verification
+occ_11,gho,indicator,legacy,OCC_11,OCC_11,Occupational carcinogens attributable deaths per 100'000 capita,,,pending_verification
+occ_12,gho,indicator,legacy,OCC_12,OCC_12,Occupational carcinogens attributable DALYs per 100'000 capita,,,pending_verification
+occ_13,gho,indicator,legacy,OCC_13,OCC_13,Occupational noise attributable DALYs ('000),,,pending_verification
+occ_14,gho,indicator,legacy,OCC_14,OCC_14,Occupational noise attributable DALYs per 100'000 capita,,,pending_verification
+occ_15,gho,indicator,legacy,OCC_15,OCC_15,Occupational ergonomic stressors attributable deaths,,,pending_verification
+occ_16,gho,indicator,legacy,OCC_16,OCC_16,Occupational ergonomic stressors attributable DALYs ('000),,,pending_verification
+occ_17,gho,indicator,legacy,OCC_17,OCC_17,Occupational ergonomic stressors attributable deaths per 100'000 capita,,,pending_verification
+occ_18,gho,indicator,legacy,OCC_18,OCC_18,Occupational ergonomic stressors attributable DALYs per 100'000 capita,,,pending_verification
+occ_19,gho,indicator,legacy,OCC_19,OCC_19,Occupational injuries attributable deaths,,,pending_verification
+occ_2,gho,indicator,legacy,OCC_2,OCC_2,Occupational risk factors attributable DALYs ('000),,,pending_verification
+occ_20,gho,indicator,legacy,OCC_20,OCC_20,Occupational injuries attributable DALYs ('000),,,pending_verification
+occ_21,gho,indicator,legacy,OCC_21,OCC_21,Occupational injuries attributable deaths per 100'000 capita,,,pending_verification
+occ_22,gho,indicator,legacy,OCC_22,OCC_22,Occupational injuries attributable DALYs per 100'000 capita,,,pending_verification
+occ_3,gho,indicator,legacy,OCC_3,OCC_3,Occupational risk factors attributable deaths per 100'000 capita,,,pending_verification
+occ_4,gho,indicator,legacy,OCC_4,OCC_4,Occupational risk factors attributable DALYs per 100'000 capita,,,pending_verification
+occ_5,gho,indicator,legacy,OCC_5,OCC_5,Occupational airborne particulates attributable deaths,,,pending_verification
+occ_6,gho,indicator,legacy,OCC_6,OCC_6,Occupational airborne particulates attributable DALYs ('000),,,pending_verification
+occ_7,gho,indicator,legacy,OCC_7,OCC_7,Occupational airborne particulates attributable deaths per 100'000 capita,,,pending_verification
+occ_8,gho,indicator,legacy,OCC_8,OCC_8,Occupational airborne particulates attributable DALYs per 100'000 capita,,,pending_verification
+occ_9,gho,indicator,legacy,OCC_9,OCC_9,Occupational carcinogens attributable deaths,,,pending_verification
+occupancy,gho,indicator,legacy,RADON_Q501,RADON_Q501,Existence of national reference level for dwellings and buildings with high public occupancy,,,pending_verification
+occupancy,gho,indicator,legacy,RADON_Q502,RADON_Q502,Existence of national reference level for buildings with high public occupancy,,,pending_verification
+occupancy,gho,indicator,legacy,RADON_Q502_1,RADON_Q502_1,Reference level for buildings with high public occupancy (Bq/m3),,,pending_verification
+occupants,gho,indicator,legacy,RS_210,RS_210,Applicability of seat-belt law to all occupants,,,pending_verification
+occupants,gho,indicator,legacy,RS_219,RS_219,Applicability of national motorcycle helmet law to all occupants,,,pending_verification
+occupation,gho,indicator,xmart,MERS_CASES_CUM_OCC,MERS_CASES_CUM_OCC,MERS Cases by occupation (Cumulative),,,pending_verification
+occupation,sdg,indicator,unsdg,8.5.1,8.5.1,"Average hourly earnings of employees, by sex, age, occupation and persons with disabilities",,,pending_verification
+occupation,sdg,series,unsdg,SH_MED_DEN,3.c.1,"Health worker density, by type of occupation (per 10,000 population)",,,pending_verification
+occupation,sdg,series,unsdg,SH_MED_HWRKDIS,3.c.1,"Health worker distribution, by sex and type of occupation (%)",,,pending_verification
+occupation,sdg,series,unsdg,SL_EMP_EARN,8.5.1,Average hourly earnings of employees by sex and occupation (local currency),,,pending_verification
+occupational,gho,indicator,legacy,HWF_0017,HWF_0017,Environmental and Occupational Health and Hygiene Professionals (number),,,pending_verification
+occupational,gho,indicator,legacy,HWF_0018,HWF_0018,Environmental and Occupational Health Inspectors and Associates (number),,,pending_verification
+occupational,gho,indicator,legacy,MH_22,MH_22,"Occupational therapists in mental health sector (per 100,000)",,,pending_verification
+occupational,gho,indicator,xmart,MN_52,MN_52,National policy recognising a distinct occupational group of midwives separate to nurses,,,pending_verification
+occupational,gho,indicator,legacy,OCC_1,OCC_1,Occupational risk factors attributable deaths,,,pending_verification
+occupational,gho,indicator,legacy,OCC_10,OCC_10,Occupational carcinogens attributable DALYs ('000),,,pending_verification
+occupational,gho,indicator,legacy,OCC_11,OCC_11,Occupational carcinogens attributable deaths per 100'000 capita,,,pending_verification
+occupational,gho,indicator,legacy,OCC_12,OCC_12,Occupational carcinogens attributable DALYs per 100'000 capita,,,pending_verification
+occupational,gho,indicator,legacy,OCC_13,OCC_13,Occupational noise attributable DALYs ('000),,,pending_verification
+occupational,gho,indicator,legacy,OCC_14,OCC_14,Occupational noise attributable DALYs per 100'000 capita,,,pending_verification
+occupational,gho,indicator,legacy,OCC_15,OCC_15,Occupational ergonomic stressors attributable deaths,,,pending_verification
+occupational,gho,indicator,legacy,OCC_16,OCC_16,Occupational ergonomic stressors attributable DALYs ('000),,,pending_verification
+occupational,gho,indicator,legacy,OCC_17,OCC_17,Occupational ergonomic stressors attributable deaths per 100'000 capita,,,pending_verification
+occupational,gho,indicator,legacy,OCC_18,OCC_18,Occupational ergonomic stressors attributable DALYs per 100'000 capita,,,pending_verification
+occupational,gho,indicator,legacy,OCC_19,OCC_19,Occupational injuries attributable deaths,,,pending_verification
+occupational,gho,indicator,legacy,OCC_2,OCC_2,Occupational risk factors attributable DALYs ('000),,,pending_verification
+occupational,gho,indicator,legacy,OCC_20,OCC_20,Occupational injuries attributable DALYs ('000),,,pending_verification
+occupational,gho,indicator,legacy,OCC_21,OCC_21,Occupational injuries attributable deaths per 100'000 capita,,,pending_verification
+occupational,gho,indicator,legacy,OCC_22,OCC_22,Occupational injuries attributable DALYs per 100'000 capita,,,pending_verification
+occupational,gho,indicator,legacy,OCC_3,OCC_3,Occupational risk factors attributable deaths per 100'000 capita,,,pending_verification
+occupational,gho,indicator,legacy,OCC_4,OCC_4,Occupational risk factors attributable DALYs per 100'000 capita,,,pending_verification
+occupational,gho,indicator,legacy,OCC_5,OCC_5,Occupational airborne particulates attributable deaths,,,pending_verification
+occupational,gho,indicator,legacy,OCC_6,OCC_6,Occupational airborne particulates attributable DALYs ('000),,,pending_verification
+occupational,gho,indicator,legacy,OCC_7,OCC_7,Occupational airborne particulates attributable deaths per 100'000 capita,,,pending_verification
+occupational,gho,indicator,legacy,OCC_8,OCC_8,Occupational airborne particulates attributable DALYs per 100'000 capita,,,pending_verification
+occupational,gho,indicator,legacy,OCC_9,OCC_9,Occupational carcinogens attributable deaths,,,pending_verification
+occupational,gho,indicator,legacy,OHS_POLICYSTATUS,OHS_POLICYSTATUS,Existence of national policy instruments for occupational health and safety for health workers,,,pending_verification
+occupational,sdg,indicator,unsdg,8.8.1,8.8.1,"Fatal and non-fatal occupational injuries per 100,000 workers, by sex and migrant status",,,pending_verification
+occupational,sdg,series,unsdg,SL_EMP_FTLINJUR,8.8.1,"Fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+occupational,sdg,series,unsdg,SL_EMP_INJUR,8.8.1,"Non-fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+occur,gho,indicator,legacy,GOE_Q202,GOE_Q202,Research into new analytical methods needs occur to meet the challenges of working with big data,,,pending_verification
+occurrence,sdg,indicator,unsdg,11.7.2,11.7.2,"Proportion of persons victim of non-sexual or sexual harassment, by sex, age, disability status and place of occurrence, in the previous 12 months",,,pending_verification
+occurrence,sdg,indicator,unsdg,5.2.2,5.2.2,"Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months, by age and place of occurrence",,,pending_verification
+ocean,sdg,indicator,unsdg,14.c.1,14.c.1,"Number of countries making progress in ratifying, accepting and implementing through legal, policy and institutional frameworks, ocean-related instruments that implement international law, as reflected in the United Nations Convention on the Law of the Sea, for the conservation and sustainable use of the oceans and their resources",,,pending_verification
+ocean,sdg,series,unsdg,EN_MAR_BEALIT_OP,14.1.1,Beach litter originating from national land-based sources that ends in the ocean (%),,,pending_verification

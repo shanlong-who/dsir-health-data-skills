@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+who,gho,indicator,xmart,TB_ps_hs_sympt_pos_noaction_pct,TB_ps_hs_sympt_pos_noaction_pct,Proportion of symptom-screen positive survey participants who did not seek care,,,pending_verification
+who,gho,indicator,xmart,TB_ps_nsympt_tb_pct,TB_ps_nsympt_tb_pct,Percentage of people who were symptom-screen negative among prevalent TB patients,,,pending_verification
+who,gho,indicator,legacy,TB_ps_prev_bc_100k_byagegroup_sp,TB_ps_prev_bc_100k_byagegroup_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by age group",,,pending_verification
+who,gho,indicator,legacy,TB_ps_prev_bc_100k_bysex_sp,TB_ps_prev_bc_100k_bysex_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by sex.",,,pending_verification
+who,gho,indicator,legacy,TB_ps_prev_bc_100k_sp,TB_ps_prev_bc_100k_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+who,gho,indicator,xmart,TB_ps_prev_sp_100k,TB_ps_prev_sp_100k,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear-positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+who,gho,indicator,xmart,TB_ps_sympt_pos_hs_by_facility_pct,TB_ps_sympt_pos_hs_by_facility_pct,The proportion of symptomatic participants who sought care in a public facility/private facility/other,,,pending_verification
+who,gho,indicator,xmart,TB_rdst_num,TB_rdst_num,Testing for drug resistance: Number of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+who,gho,indicator,xmart,TB_rdst_prct,TB_rdst_prct,Testing for drug resistance: Percentage of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+who,gho,indicator,xmart,TB_rr_num,TB_rr_num,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+who,gho,indicator,xmart,TB_rr_prct,TB_rr_prct,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+who,gho,indicator,xmart,TB_wrd_test_performed_num,TB_wrd_test_performed_num,Total number of diagnostic tests performed using molecular WHO-recommended rapid diagnostics,,,pending_verification
+who,gho,indicator,xmart,TB_wrd_test_pos_num,TB_wrd_test_pos_num,positive results among the diagnostic tests performed using molecular WHO-recommended rapid diagnostic,,,pending_verification
+who,gho,indicator,xmart,TB_wrd_test_pos_prct,TB_wrd_test_pos_prct,Percentage of positive results among diagnostic tests performed using molecular WHO recommended rapid diagnostic tests,,,pending_verification
+who,gho,indicator,xmart,TB_xdr_num,TB_xdr_num,"Number of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+who,gho,indicator,xmart,TB_xdr_prct,TB_xdr_prct,"P of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+who,gho,indicator,legacy,UNICEF_PNCMOTHER,UNICEF_PNCMOTHER,Women age 15-49 years who received a health check within 2 days after delivery of their most recent live birth in the last 2 years (%),,,pending_verification
+who,gho,indicator,xmart,UNICEF_PNCMOTHER?,UNICEF_PNCMOTHER?,Proportion of mothers who had postnatal contact with a health provider within 2 days of delivery,,,pending_verification
+who,gho,indicator,legacy,UNICEF_PNCNEWBORN,UNICEF_PNCNEWBORN,Proportion of newborns who have postnatal contact with a health provider within 2 days of delivery (%),,,pending_verification
+who,gho,indicator,xmart,VC_VAW_SXVLN,VC_VAW_SXVLN,Proportion of young women and men aged 18-29 who experienced sexual violence by age 18 (SDG 16.2.3),,,pending_verification
+who,gho,indicator,xmart,WCAH_BWBM,WCAH_BWBM,Proportion of males 15-49 years who consider a husband to be justified in hitting or beating his wife,,,pending_verification
+who,gho,indicator,xmart,WCAH_POWMIU,WCAH_POWMIU,Percentage of women aged 20-24 who were married or in a union before age 15 and before age 18 (SDG 5.3.1),,,pending_verification
+who,gho,indicator,xmart,WCAH_POWMIU_15,WCAH_POWMIU_15,Proportion of women aged 20-24 years who were married or in a union before age 15 (SDG 5.3.1),,,pending_verification
+who,gho,indicator,xmart,WCAH_POWMIU_18,WCAH_POWMIU_18,Proportion of women aged 20-24 years who were married or in a union before age 18 (SDG 5.3.1),,,pending_verification
+who,gho,indicator,xmart,WCAH_SBOMD30D,WCAH_SBOMD30D,Proportion of students who were bullied on one or more days during the past 30 days,,,pending_verification
+who,gho,indicator,xmart,WCAH_SEUM,WCAH_SEUM,Proportion of students who ever used marijuana,,,pending_verification
+who,gho,indicator,xmart,WCAH_SPFOM12M,WCAH_SPFOM12M,Proportion of students who were in a physical fight one or more times during the past 12 months,,,pending_verification
+who,gho,indicator,xmart,WCAH_U5FHSM,WCAH_U5FHSM,Proportion of children under five years of age who had a fever and who had a finger or heel stick for malaria testing,,,pending_verification
+who,gho,indicator,xmart,WCAH_U5ITMN,WCAH_U5ITMN,Proportion of children under five years of age who slept under an insecticide-treated mosquito net,,,pending_verification
+who,gho,indicator,xmart,WCAH_VD_PAPP,WCAH_VD_PAPP,Proportion of children 1-14 years old who experience any violent discipline (psychological aggression and/or physical punishment),,,pending_verification
+who,gho,indicator,xmart,WCAH_WBGW,WCAH_WBGW,Proportion of females 15-49 years who consider a husband to be justified in hitting or beating his wife,,,pending_verification
+who,gho,indicator,legacy,WCO_FUNDING_TYPE,WCO_FUNDING_TYPE,Financing of WHO country offices - MTR (in US$ million),,,pending_verification
+who,gho,indicator,legacy,WCO_HEADSWHO_WRS_NUM,WCO_HEADSWHO_WRS_NUM,Number of Heads of WHO Country Offices/WRs,,,pending_verification
+who,gho,indicator,legacy,WCO_HEADSWHO_WRS_OUTSIDEREGIONS_PER100,WCO_HEADSWHO_WRS_OUTSIDEREGIONS_PER100,Percentage of Heads of WHO Country Offices/WRs from outside the region,,,pending_verification
+who,gho,indicator,legacy,WHOSIS_000010,WHOSIS_000010,Adults aged &#8805; 20 years who are obese (%),,,pending_verification
+who,gho,indicator,legacy,WHS4_108,WHS4_108,Children aged <5 years with ARI symptoms who took antibiotic treatment (%),,,pending_verification
+who,gho,indicator,legacy,WHS4_124,WHS4_124,Children aged 6-59 months who received vitamin A supplementation (%),,,pending_verification
+who,gho,indicator,legacy,vita,vita,Children aged 6-59 months who received vitamin A supplementation (%),,,pending_verification
+who,sdg,indicator,unsdg,1.4.2,1.4.2,"Proportion of total adult population with secure tenure rights to land, (a) with legally recognized documentation, and (b) who perceive their rights to land as secure, by sex and type of tenure",,,pending_verification
+who,sdg,indicator,unsdg,10.7.3,10.7.3,Number of people who died or disappeared in the process of migration towards an international destination,,,pending_verification
+who,sdg,indicator,unsdg,10.7.4,10.7.4,"Proportion of the population who are refugees, by country of origin",,,pending_verification
+who,sdg,indicator,unsdg,16.2.1,16.2.1,Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,,,pending_verification
+who,sdg,indicator,unsdg,16.2.3,16.2.3,Proportion of young women and men aged 18-29 years who experienced sexual violence by age 18,,,pending_verification
+who,sdg,indicator,unsdg,16.3.1,16.3.1,"Proportion of victims of (a) physical, (b) psychological and/or (c) sexual violence in the previous 12 months who reported their victimization to competent authorities or other officially recognized conflict resolution mechanisms",,,pending_verification
+who,sdg,indicator,unsdg,16.3.3,16.3.3,"Proportion of the population who have experienced a dispute in the past two years and who accessed a formal or informal dispute resolution mechanism, by type of mechanism",,,pending_verification
+who,sdg,indicator,unsdg,16.5.1,16.5.1,"Proportion of persons who had at least one contact with a public official and who paid a bribe to a public official, or were asked for a bribe by those public officials, during the previous 12 months",,,pending_verification
+who,sdg,indicator,unsdg,16.7.2,16.7.2,"Proportion of population who believe decision-making is inclusive and responsive, by sex, age, disability and population group",,,pending_verification
+who,sdg,indicator,unsdg,2.2.1,2.2.1,Prevalence of stunting (height for age <-2 standard deviation from the median of the World Health Organization (WHO) Child Growth Standards) among children under 5 years of age,,,pending_verification
+who,sdg,indicator,unsdg,2.2.2,2.2.2,"Prevalence of malnutrition (weight for height >+2 or <-2 standard deviation from the median of the WHO Child Growth Standards) among children under 5 years of age, by type (wasting and overweight)",,,pending_verification
+who,sdg,indicator,unsdg,3.7.1,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods,,,pending_verification
+who,sdg,indicator,unsdg,4.2.1,4.2.1,"Proportion of children aged 24-59 months who are developmentally on track in health, learning and psychosocial well-being, by sex",,,pending_verification
+who,sdg,indicator,unsdg,5.3.1,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 15 and before age 18,,,pending_verification
+who,sdg,indicator,unsdg,5.3.2,5.3.2,"Proportion of girls and women aged 15-49 years who have undergone female genital mutilation, by age",,,pending_verification
+who,sdg,indicator,unsdg,5.6.1,5.6.1,"Proportion of women aged 15-49 years who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care",,,pending_verification
+who,sdg,indicator,unsdg,5.b.1,5.b.1,"Proportion of individuals who own a mobile telephone, by sex",,,pending_verification
+who,sdg,indicator,unsdg,9.1.1,9.1.1,Proportion of the rural population who live within 2 km of an all-season road,,,pending_verification
+who,sdg,series,unsdg,IT_MOB_OWN,5.b.1,"Proportion of individuals who own a mobile telephone, by sex (%)",,,pending_verification
+who,sdg,series,unsdg,IU_DMK_ICRS,16.7.2,Proportion of population who believe decision-making is inclusive and responsive (%),,,pending_verification

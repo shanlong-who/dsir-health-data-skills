@@ -1,0 +1,72 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+food,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_P_HH,FINPROTECTION_IMP_BNLFHU_P_HH,"Households further impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+food,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_TOT_HH,FINPROTECTION_IMP_BNLFHU_TOT_HH,"Households pushed below or further below a relative poverty line (reflecting basic needs: food, housing, utilities - developed by WHO/Europe) by out-of-pocket payments (%, national)",,,pending_verification
+food,gho,indicator,legacy,FOODSAFETY_IHR_PERCENT,FOODSAFETY_IHR_PERCENT,Food safety IHR (%),,,pending_verification
+food,gho,indicator,legacy,FOODSAFETY_JEE_SCORE,FOODSAFETY_JEE_SCORE,Food safety JEE (score),,,pending_verification
+food,gho,indicator,legacy,IHR11,IHR11,Food safety,,,pending_verification
+food,gho,indicator,legacy,IHRSPAR2_C13,IHRSPAR2_C13,Food safety,,,pending_verification
+food,gho,indicator,legacy,IHRSPAR_CAPACITY04,IHRSPAR_CAPACITY04,Food Safety (SPAR),,,pending_verification
+food,gho,indicator,legacy,NUT_CF_EFF,NUT_CF_EFF,Egg and/or Flesh Food Consumption 6-23 months,,,pending_verification
+food,gho,indicator,xmart,TB_pcs_socialeffect_prct,TB_pcs_socialeffect_prct,"Percent of TB-affected households experiencing social and economic consequences including food insecurity, divorce, job loss, interrupted schooling, social exclusion and any of them.",,,pending_verification
+food,sdg,indicator,unsdg,12.3.1,12.3.1,(a) Food loss index and (b) food waste index,,,pending_verification
+food,sdg,indicator,unsdg,2.1.2,2.1.2,"Prevalence of moderate or severe food insecurity in the population, based on the Food Insecurity Experience Scale (FIES)",,,pending_verification
+food,sdg,indicator,unsdg,2.3.2,2.3.2,"Average income of small-scale food producers, by sex and indigenous status",,,pending_verification
+food,sdg,indicator,unsdg,2.5.1,2.5.1,Number of (a) plant and (b) animal genetic resources for food and agriculture secured in either medium- or long-term conservation facilities,,,pending_verification
+food,sdg,indicator,unsdg,2.c.1,2.c.1,Indicator of food price anomalies,,,pending_verification
+food,sdg,series,unsdg,AG_FLS_INDEX,12.3.1,Global food loss index,,,pending_verification
+food,sdg,series,unsdg,AG_FLS_PCT,12.3.1,Food loss percentage (%),,,pending_verification
+food,sdg,series,unsdg,AG_FOOD_WST,12.3.1,Food waste (Tonnes),,,pending_verification
+food,sdg,series,unsdg,AG_FOOD_WST_PC,12.3.1,Food waste per capita (KG),,,pending_verification
+food,sdg,series,unsdg,AG_FPA_CFPI,2.c.1,"Indicator of Food Price Anomalies (IFPA), by Consumer Food Price Index",,,pending_verification
+food,sdg,series,unsdg,AG_FPA_COMM,2.c.1,"Indicator of Food Price Anomalies (IFPA), by type of product",,,pending_verification
+food,sdg,series,unsdg,AG_FPA_HMFP,2.c.1,"Proportion of countries recording abnormally high or moderately high food prices, according to the Indicator of Food Price Anomalies (%)",,,pending_verification
+food,sdg,series,unsdg,AG_LND_FIES,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of food security (%),,,pending_verification
+food,sdg,series,unsdg,AG_PRD_FIESMS,2.1.2,Prevalence of moderate or severe food insecurity in the population (%),,,pending_verification
+food,sdg,series,unsdg,AG_PRD_FIESMSN,2.1.2,Population in moderate or severe food insecurity (thousands of people),,,pending_verification
+food,sdg,series,unsdg,AG_PRD_FIESS,2.1.2,Prevalence of severe food insecurity in the population (%),,,pending_verification
+food,sdg,series,unsdg,AG_PRD_FIESSN,2.1.2,Population in severe food insecurity (thousands of people),,,pending_verification
+food,sdg,series,unsdg,ER_CBD_ORSPGRFA,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported through the Online Reporting System on Compliance of the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO)",,,pending_verification
+food,sdg,series,unsdg,ER_CBD_PTYPGRFA,15.6.1,Countries that are contracting Parties to the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO),,,pending_verification
+food,sdg,series,unsdg,ER_CBD_SMTA,15.6.1,Total reported number of Standard Material Transfer Agreements (SMTAs) transferring plant genetic resources for food and agriculture to the country (number),,,pending_verification
+food,sdg,series,unsdg,PD_AGR_LSFP,2.3.1,"Productivity of large-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+food,sdg,series,unsdg,PD_AGR_SSFP,2.3.1,"Productivity of small-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+food,sdg,series,unsdg,SI_AGR_LSFP,2.3.2,"Average income of large-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+food,sdg,series,unsdg,SI_AGR_SSFP,2.3.2,"Average income of small-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DALY,FOODBORNE_DALY,Foodborne disability-adjusted life years,,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DALY_100k,FOODBORNE_DALY_100k,Foodborne disability-adjusted life years per 100 000,,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DALY_100k_GE5,FOODBORNE_DALY_100k_GE5,"Foodborne disability-adjusted life years per 100 000, aged 5 years and above",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DALY_100k_LT5,FOODBORNE_DALY_100k_LT5,"Foodborne disability-adjusted life years per 100 000, aged less than 5 years",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DALY_100k_TOTAL,FOODBORNE_DALY_100k_TOTAL,"Foodborne disability-adjusted life years per 100 000, all ages",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DALY_CASE,FOODBORNE_DALY_CASE,Foodborne disability-adjusted life years per case,,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DALY_CASE_GE5,FOODBORNE_DALY_CASE_GE5,"Foodborne disability-adjusted life years per case, aged 5 years and above",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DALY_CASE_LT5,FOODBORNE_DALY_CASE_LT5,"Foodborne disability-adjusted life years per case, aged less than 5 years",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DALY_CASE_TOTAL,FOODBORNE_DALY_CASE_TOTAL,"Foodborne disability-adjusted life years per case, all ages",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DALY_GE5,FOODBORNE_DALY_GE5,"Foodborne disability-adjusted life years, aged 5 years and above",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DALY_LT5,FOODBORNE_DALY_LT5,"Foodborne disability-adjusted life years, aged less than 5 years",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DALY_TOTAL,FOODBORNE_DALY_TOTAL,"Foodborne disability-adjusted life years, all ages",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DTH,FOODBORNE_DTH,Foodborne deaths,,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DTH_100K,FOODBORNE_DTH_100K,Foodborne deaths per 100 000,,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DTH_100K_GE5,FOODBORNE_DTH_100K_GE5,"Foodborne deaths per 100 000, aged 5 years and above",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DTH_100K_LT5,FOODBORNE_DTH_100K_LT5,"Foodborne deaths per 100 000, aged less than 5 years",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DTH_100K_TOTAL,FOODBORNE_DTH_100K_TOTAL,"Foodborne deaths per 100 000, all ages",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DTH_CASE,FOODBORNE_DTH_CASE,Foodborne deaths per case,,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DTH_GE5,FOODBORNE_DTH_GE5,"Foodborne deaths, aged 5 years and above",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DTH_LT5,FOODBORNE_DTH_LT5,"Foodborne deaths, aged less than 5 years",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_DTH_TOTAL,FOODBORNE_DTH_TOTAL,"Foodborne deaths, all ages",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_ILL,FOODBORNE_ILL,Foodborne illnesses,,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_ILL_100K,FOODBORNE_ILL_100K,Foodborne illnesses per 100 000,,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_ILL_100K_GE5,FOODBORNE_ILL_100K_GE5,"Foodborne illnesses per 100 000, aged 5 years and above",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_ILL_100K_LT5,FOODBORNE_ILL_100K_LT5,"Foodborne illnesses per 100 000, aged less than 5 years",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_ILL_100K_TOTAL,FOODBORNE_ILL_100K_TOTAL,"Foodborne illnesses per 100 000, all ages",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_ILL_GE5,FOODBORNE_ILL_GE5,"Foodborne illnesses, aged 5 years and above",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_ILL_LT5,FOODBORNE_ILL_LT5,"Foodborne illnesses, aged less than 5 years",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_ILL_TOTAL,FOODBORNE_ILL_TOTAL,"Foodborne illnesses, all ages",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLD,FOODBORNE_YLD,Foodborne years lived with disability,,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLD_100K,FOODBORNE_YLD_100K,Foodborne years lived with disability per 100 000,,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLD_100K_GE5,FOODBORNE_YLD_100K_GE5,"Foodborne years lived with disability per 100 000, aged 5 years and above",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLD_100K_LT5,FOODBORNE_YLD_100K_LT5,"Foodborne years lived with disability per 100 000, aged less than 5 years",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLD_100K_TOTAL,FOODBORNE_YLD_100K_TOTAL,"Foodborne years lived with disability per 100 000, all ages",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLD_CASE,FOODBORNE_YLD_CASE,Foodborne years lived with disability per case,,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLD_CASE_GE5,FOODBORNE_YLD_CASE_GE5,"Foodborne years lived with disability per case, aged 5 years and above",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLD_CASE_LT5,FOODBORNE_YLD_CASE_LT5,"Foodborne years lived with disability per case, aged less than 5 years",,,pending_verification
+foodborne,gho,indicator,legacy,FOODBORNE_YLD_CASE_TOTAL,FOODBORNE_YLD_CASE_TOTAL,"Foodborne years lived with disability per case, all ages",,,pending_verification

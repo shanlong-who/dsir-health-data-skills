@@ -1,0 +1,61 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+facilities,gho,indicator,xmart,SDGHEALTHFACILITIESESSENTIALMEDS,SDGHEALTHFACILITIESESSENTIALMEDS,Proportion of health facilities that have a core set of relevant essential medicines available and affordable on a sustainable basis,,,pending_verification
+facilities,gho,indicator,legacy,SDGHEALTHFACILITIESESSENTIALMEDS,SDGHEALTHFACILITIESESSENTIALMEDS,Proportion of health facilities with a core set of relevant essential medicines available and affordable on a sustainable basis,,,pending_verification
+facilities,gho,indicator,legacy,SUNBEDREG_CONTROL,SUNBEDREG_CONTROL,Restriction and inspection of facilities,,,pending_verification
+facilities,gho,indicator,xmart,TB_dno_adm1_hf_os_dx_prct,TB_dno_adm1_hf_os_dx_prct,Percentage of health facilities with on-site mWRD diagnostic testing by province,,,pending_verification
+facilities,gho,indicator,xmart,TB_dno_hf_num,TB_dno_hf_num,Health facilities and diagnostic testing coverage by administrative areas,,,pending_verification
+facilities,gho,indicator,xmart,TB_dno_hf_os_dx_num,TB_dno_hf_os_dx_num,Number of districts by coverage of on-site mWRD diagnostic testing in health facilities,,,pending_verification
+facilities,gho,indicator,xmart,TB_dno_hf_prct,TB_dno_hf_prct,Geographic coverage of health facilities and diagnostic testing,,,pending_verification
+facilities,gho,indicator,xmart,TB_dno_rdx_dist_min,TB_dno_rdx_dist_min,Number of health facilities within [0-15min] travel time of a mWRD testing site,,,pending_verification
+facilities,gho,indicator,xmart,TB_phcf_num,TB_phcf_num,Number of Primary Health Care facilities,,,pending_verification
+facilities,gho,indicator,legacy,TOBACCO_0000000363,TOBACCO_0000000363,Smoking cessation support is available in health clinics or other primary care facilities,,,pending_verification
+facilities,gho,indicator,xmart,WAS_ISF,WAS_ISF,Proportion of population using improved sanitation facilities (excluding shared),,,pending_verification
+facilities,gho,indicator,legacy,WHO_LOCATIONFACILITIES,WHO_LOCATIONFACILITIES,Locations and facilities,,,pending_verification
+facilities,gho,indicator,legacy,WHO_LOCATIONFACILITIES_GROUPED_PER100,WHO_LOCATIONFACILITIES_GROUPED_PER100,Locations and facilities by groups (%),,,pending_verification
+facilities,gho,indicator,legacy,WSH_HYGIENE_BASIC,WSH_HYGIENE_BASIC,Population with basic handwashing facilities at home (%),,,pending_verification
+facilities,sdg,indicator,unsdg,11.6.1,11.6.1,"Proportion of municipal solid waste collected and managed in controlled facilities out of total municipal waste generated, by cities",,,pending_verification
+facilities,sdg,indicator,unsdg,2.5.1,2.5.1,Number of (a) plant and (b) animal genetic resources for food and agriculture secured in either medium- or long-term conservation facilities,,,pending_verification
+facilities,sdg,series,unsdg,SE_ACC_HNDWSH,4.a.1,"Proportion of schools with basic handwashing facilities, by education level (%)",,,pending_verification
+facilities,sdg,series,unsdg,SH_HLF_EMED,3.b.3,Proportion of health facilities that have a core set of relevant essential medicines available and affordable on a sustainable basis (%),,,pending_verification
+facilities,sdg,series,unsdg,SH_SAN_HNDWSH,6.2.1,"Proportion of population with basic handwashing facilities on premises, by urban/rural (%)",,,pending_verification
+facilities,sdg,series,unsdg,VC_DSR_CDYN,11.5.3,Number of other destroyed or damaged critical infrastructure units and facilities attributed to disasters (number),,,pending_verification
+facilities,sdg,series,unsdg,VC_DSR_EFDN,11.5.3,Number of destroyed or damaged educational facilities attributed to disasters (number),,,pending_verification
+facilities,sdg,series,unsdg,VC_DSR_HFDN,11.5.3,Number of destroyed or damaged health facilities attributed to disasters (number),,,pending_verification
+facility,gho,indicator,xmart,AGE_RESIDELTA,AGE_RESIDELTA,Percentage of older people receiving long-term care at a residential care facility and at home,,,pending_verification
+facility,gho,indicator,xmart,BC_BHF,BC_BHF,Proportion of births delivered in a health facility,,,pending_verification
+facility,gho,indicator,legacy,GDO_q16x1x1_4,GDO_q16x1x1_4,Data sources used to routinely monitor people with dementia (Facility survey or records),,,pending_verification
+facility,gho,indicator,legacy,LTC_OLDER_PEOPLE,LTC_OLDER_PEOPLE,Percentage of older people receiving long-term care at a residential care facility and home,,,pending_verification
+facility,gho,indicator,xmart,MN_48,MN_48,National policy/guideline for treatment of young infants (0-59 days) with possible serious bacterial infection at primary health care facility when referral is not feasible,,,pending_verification
+facility,gho,indicator,legacy,SRHINSTITUTIONALBIRTH,SRHINSTITUTIONALBIRTH,Proportion of births delivered in a health facility (Facility births) (%),,,pending_verification
+facility,gho,indicator,xmart,TB_ppm_dx_cascade_num,TB_ppm_dx_cascade_num,PPM contribution to TB diagnosis by facility ownership and levels,,,pending_verification
+facility,gho,indicator,xmart,TB_ps_sympt_pos_hs_by_facility_pct,TB_ps_sympt_pos_hs_by_facility_pct,The proportion of symptomatic participants who sought care in a public facility/private facility/other,,,pending_verification
+facility,gho,indicator,xmart,WSH_HYGIENE_BASIC,WSH_HYGIENE_BASIC,Proportion of handwashing facility on premises with soap and water (SDG 6.2.1),,,pending_verification
+facility,gho,indicator,xmart,carep,carep,"Children aged < 5 years with pneumonia symptoms taken to a health facility (%) (by wealth quintile, age group, sex, educational level, resistence- area type)",,,pending_verification
+facility,gho,indicator,legacy,carep,carep,Children aged < 5 years with pneumonia symptoms taken to a health facility (%),,,pending_verification
+facility,gho,indicator,legacy,pnchome,pnchome,Postnatal care visit within two days of birth - born outside a health facility (in the x years preceding the survey) (%),,,pending_verification
+facility,gho,indicator,legacy,pnchome3,pnchome3,Postnatal care visit within two days of birth - born outside a health facility (in the three years preceding the survey) (%),,,pending_verification
+facility,gho,indicator,legacy,pnchome5,pnchome5,Postnatal care visit within two days of birth - born outside a health facility (in the five years preceding the survey) (%),,,pending_verification
+facility,sdg,indicator,unsdg,6.2.1,6.2.1,Proportion of population using (a) safely managed sanitation services and (b) a hand-washing facility with soap and water,,,pending_verification
+facing,gho,indicator,legacy,TB_cc_prct,TB_cc_prct,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB.,,,pending_verification
+facing,gho,indicator,legacy,TB_cc_prct_DRTB,TB_cc_prct_DRTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DR-TB.,,,pending_verification
+facing,gho,indicator,legacy,TB_cc_prct_DSTB,TB_cc_prct_DSTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DS-TB.,,,pending_verification
+facing,gho,indicator,legacy,TB_cc_prct_Q1,TB_cc_prct_Q1,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q1 (lowest) income or expenditure quantile.,,,pending_verification
+facing,gho,indicator,legacy,TB_cc_prct_Q2,TB_cc_prct_Q2,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q2 income or expenditure quantile.,,,pending_verification
+facing,gho,indicator,legacy,TB_cc_prct_Q3,TB_cc_prct_Q3,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q3 income or expenditure quantile.,,,pending_verification
+facing,gho,indicator,legacy,TB_cc_prct_Q4,TB_cc_prct_Q4,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q4 income or expenditure quantile.,,,pending_verification
+facing,gho,indicator,legacy,TB_cc_prct_Q5,TB_cc_prct_Q5,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q5 (highest) income or expenditure quantile.,,,pending_verification
+facing,gho,indicator,xmart,TB_pcs_cc_prct,TB_pcs_cc_prct,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB,,,pending_verification
+facing,gho,indicator,xmart,TB_pcs_risk_factors_or,TB_pcs_risk_factors_or,Risk factors associated with facing costs >20% of household income or expenditure due to TB,,,pending_verification
+factor,gho,indicator,legacy,NCD_CCS_ALC_SVY,NCD_CCS_ALC_SVY,"Has conducted a recent, national adult risk factor survey covering harmful alcohol use",,,pending_verification
+factor,gho,indicator,legacy,NCD_CCS_BP_SVY,NCD_CCS_BP_SVY,"Has conducted a recent, national adult risk factor survey covering raised blood pressure/hypertension",,,pending_verification
+factor,gho,indicator,legacy,NCD_CCS_CHOL_SVY,NCD_CCS_CHOL_SVY,"Has conducted a recent, national adult risk factor survey covering raised total cholesterol",,,pending_verification
+factor,gho,indicator,legacy,NCD_CCS_DIAB_SVY,NCD_CCS_DIAB_SVY,"Has conducted a recent, national adult risk factor survey covering raised blood glucose/diabetes",,,pending_verification
+factor,gho,indicator,legacy,NCD_CCS_DIET_SVY,NCD_CCS_DIET_SVY,"Has conducted a recent, national adult risk factor survey covering unhealthy diet",,,pending_verification
+factor,gho,indicator,legacy,NCD_CCS_OVWT_SVY,NCD_CCS_OVWT_SVY,"Has conducted a recent, national adult risk factor survey covering overweight and obesity",,,pending_verification
+factor,gho,indicator,legacy,NCD_CCS_PA_SVY,NCD_CCS_PA_SVY,"Has conducted a recent, national adult risk factor survey covering physical inactivity",,,pending_verification
+factor,gho,indicator,legacy,NCD_CCS_SALT_SVY,NCD_CCS_SALT_SVY,"Has conducted a recent, national adult risk factor survey covering salt/sodium intake",,,pending_verification
+factor,gho,indicator,legacy,NCD_CCS_TOB_SVY,NCD_CCS_TOB_SVY,"Has conducted a recent, national adult risk factor survey covering tobacco use",,,pending_verification
+factor,sdg,series,unsdg,PA_NUS_ATLS,17.13.1,DEC alternative conversion factor (in local currency unit per United States dollar),,,pending_verification
+factors,gho,indicator,legacy,NCD_CCS_integNCDplan,NCD_CCS_integNCDplan,"Existence of an operational, multisectoral national NCD policy, strategy or action plan that integrates several NCDs and their risk factors",,,pending_verification
+factors,gho,indicator,legacy,OCC_1,OCC_1,Occupational risk factors attributable deaths,,,pending_verification
+factors,gho,indicator,legacy,OCC_2,OCC_2,Occupational risk factors attributable DALYs ('000),,,pending_verification

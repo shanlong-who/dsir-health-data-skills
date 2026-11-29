@@ -1,0 +1,68 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+are,sdg,series,unsdg,SG_STT_NSDSFND,17.18.3,Countries with national statistical plans that are fully funded (1 = YES; 0 = NO),,,pending_verification
+are,sdg,series,unsdg,SG_STT_NSDSIMPL,17.18.3,Countries with national statistical plans that are under implementation (1 = YES; 0 = NO),,,pending_verification
+are,sdg,series,unsdg,SP_PSR_OSATIS_GOV,16.6.2,Proportion of population who say that overall they are satisfied with the quality of government services (%),,,pending_verification
+are,sdg,series,unsdg,SP_PSR_OSATIS_HLTH,16.6.2,Proportion of population who say that overall they are satisfied with the quality of healthcare services (%),,,pending_verification
+are,sdg,series,unsdg,SP_PSR_OSATIS_PRM,16.6.2,Proportion of population who say that overall they are satisfied with the quality of primary education services (%),,,pending_verification
+are,sdg,series,unsdg,SP_PSR_OSATIS_SEC,16.6.2,Proportion of population who say that overall they are satisfied with the quality of secondary education services (%),,,pending_verification
+area,gho,indicator,xmart,TB_adm1_newrel_num,TB_adm1_newrel_num,Number new and relaps cases by adm1 area,,,pending_verification
+area,gho,indicator,legacy,TOBACCO_0000000386,TOBACCO_0000000386,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,,,pending_verification
+area,gho,indicator,legacy,TOBACCO_0000000387,TOBACCO_0000000387,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,,,pending_verification
+area,gho,indicator,legacy,TOBACCO_0000000391,TOBACCO_0000000391,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,,,pending_verification
+area,gho,indicator,legacy,W2_pc_front_back_A,W2_pc_front_back_A,Percentage of principal display area mandated to be covered by health warnings - front and back of cigarette packaging,,,pending_verification
+area,gho,indicator,legacy,W2_pc_front_back_B,W2_pc_front_back_B,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,,,pending_verification
+area,gho,indicator,legacy,W2_pc_front_back_C,W2_pc_front_back_C,Percentage of principal display area mandated to be covered by health warnings - front and back of smokeless tobacco packaging,,,pending_verification
+area,gho,indicator,legacy,W3_pc_front_A,W3_pc_front_A,Percentage of principal display area mandated to be covered by health warnings - front of cigarette packaging,,,pending_verification
+area,gho,indicator,legacy,W3_pc_front_B,W3_pc_front_B,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,,,pending_verification
+area,gho,indicator,legacy,W3_pc_front_C,W3_pc_front_C,Percentage of principal display area mandated to be covered by health warnings - front of smokeless tobacco packaging,,,pending_verification
+area,gho,indicator,legacy,W4_pc_back_A,W4_pc_back_A,Percentage of principal display area mandated to be covered by health warnings - back of cigarette packaging,,,pending_verification
+area,gho,indicator,legacy,W4_pc_back_B,W4_pc_back_B,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,,,pending_verification
+area,gho,indicator,legacy,W4_pc_back_C,W4_pc_back_C,Percentage of principal display area mandated to be covered by health warnings - back of smokeless tobacco packaging,,,pending_verification
+area,gho,indicator,xmart,carep,carep,"Children aged < 5 years with pneumonia symptoms taken to a health facility (%) (by wealth quintile, age group, sex, educational level, resistence- area type)",,,pending_verification
+area,sdg,indicator,unsdg,11.7.1,11.7.1,"Average share of the built-up area of cities that is open space for public use for all, by sex, age and persons with disabilities",,,pending_verification
+area,sdg,indicator,unsdg,15.1.1,15.1.1,Forest area as a proportion of total land area,,,pending_verification
+area,sdg,indicator,unsdg,15.3.1,15.3.1,Proportion of land that is degraded over total land area,,,pending_verification
+area,sdg,indicator,unsdg,16.1.4,16.1.4,Proportion of population that feel safe walking alone around the area they live after dark,,,pending_verification
+area,sdg,indicator,unsdg,2.4.1,2.4.1,Proportion of agricultural area under productive and sustainable agriculture,,,pending_verification
+area,sdg,indicator,unsdg,6.5.2,6.5.2,Proportion of transboundary basin area with an operational arrangement for water cooperation,,,pending_verification
+area,sdg,series,unsdg,AG_LND_AGRBIO,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of use of agro-biodiversity supportive practices (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_AGRWAG,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of wage rate in agriculture (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_DGRD,15.3.1,Proportion of land that is degraded over total land area (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_FERTMG,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of management of fertilizers (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_FIES,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of food security (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_FOVH,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of farm output value per hectare (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_FRST,15.1.1,Forest area as a proportion of total land area (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_FRSTCERT,15.2.1,Forest area certified under an independently verified certification scheme (thousands of hectares),,,pending_verification
+area,sdg,series,unsdg,AG_LND_FRSTCHG,15.2.1,Annual forest area change rate (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_FRSTMGT,15.2.1,Proportion of forest area with a long-term management plan (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_FRSTN,15.1.1,Forest area (thousands of hectares),,,pending_verification
+area,sdg,series,unsdg,AG_LND_FRSTPRCT,15.2.1,Proportion of forest area within legally established protected areas (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_H2OAVAIL,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of variation in water availability (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_LNDSTR,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of secure tenure rights to agricultural land (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_NFI,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of net farm income (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_PSTCDSMG,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of management of pesticides (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_RMM,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of risk mitigation mechanisms (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_SDGRD,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of soil degradation (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_SUST,2.4.1,Proportion of agricultural area under productive and sustainable agriculture (%),,,pending_verification
+area,sdg,series,unsdg,AG_LND_TOTL,15.1.1,Land area (thousands of hectares),,,pending_verification
+area,sdg,series,unsdg,EN_LKRV_PWAC,6.6.1,Lakes and rivers permanent water area change (%),,,pending_verification
+area,sdg,series,unsdg,EN_LKRV_PWAN,6.6.1,Lakes and rivers permanent water area (square kilometres),,,pending_verification
+area,sdg,series,unsdg,EN_LKRV_PWAP,6.6.1,Lakes and rivers permanent water area (% of total land area),,,pending_verification
+area,sdg,series,unsdg,EN_LKRV_SWAC,6.6.1,Lakes and rivers seasonal water area change (%),,,pending_verification
+area,sdg,series,unsdg,EN_LKRV_SWAN,6.6.1,Lakes and rivers seasonal water area (square kilometres),,,pending_verification
+area,sdg,series,unsdg,EN_LKRV_SWAP,6.6.1,Lakes and rivers seasonal water area (% of total land area),,,pending_verification
+area,sdg,series,unsdg,EN_MAR_BEALIT_PUSA,14.1.1,Beach litter items per unit of surface area (Number of items per 100 square meters),,,pending_verification
+area,sdg,series,unsdg,EN_MAR_COEUPO,14.1.1,Indicator for Coastal Eutrophication Potential (ICEP) (kilograms of carbon from algae biomass per sq. km. of river basin area per day),,,pending_verification
+area,sdg,series,unsdg,EN_MAR_DSI,14.1.1,Coastal eutrophication: Dissolved silica (DSi) (kilograms of silica from algae biomass per sq. km. of river basin area per day),,,pending_verification
+area,sdg,series,unsdg,EN_MAR_TN,14.1.1,Coastal eutrophication: Total Nitrogen (TN) (kilograms of nitrogen from algae biomass per sq. km. of river basin area per day),,,pending_verification
+area,sdg,series,unsdg,EN_MAR_TP,14.1.1,Coastal eutrophication: Total Phosphorus (TP) (kilograms of phosphorus from algae biomass per sq. km. of river basin area per day),,,pending_verification
+area,sdg,series,unsdg,EN_RSRV_MNWAC,6.6.1,Reservoir minimum water area change (%),,,pending_verification
+area,sdg,series,unsdg,EN_RSRV_MNWAN,6.6.1,Reservoir minimum water area (square kilometres),,,pending_verification
+area,sdg,series,unsdg,EN_RSRV_MNWAP,6.6.1,Reservoir minimum water area (% of total land area),,,pending_verification
+area,sdg,series,unsdg,EN_RSRV_MXWAN,6.6.1,Reservoir maximum water area (square kilometres),,,pending_verification
+area,sdg,series,unsdg,EN_RSRV_MXWAP,6.6.1,Reservoir maximum water area (% of total land area),,,pending_verification
+area,sdg,series,unsdg,EN_URB_OPENSP,11.7.1,Average share of the built-up area of cities that is open space for public use for all (%),,,pending_verification
+area,sdg,series,unsdg,EN_WBE_MANGC,6.6.1,Mangrove total area change (%),,,pending_verification
+area,sdg,series,unsdg,EN_WBE_MANGN,6.6.1,Mangrove area (square kilometres),,,pending_verification
+area,sdg,series,unsdg,EN_WBE_WTLN,6.6.1,Wetlands area (square kilometres),,,pending_verification
+area,sdg,series,unsdg,EN_WBE_WTLP,6.6.1,Wetlands area (% of total land area),,,pending_verification

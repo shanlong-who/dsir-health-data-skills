@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+adjusted,gho,indicator,legacy,GHE_DALYNUM,GHE_DALYNUM,Disability-adjusted life years (DALYs),,,pending_verification
+adjusted,gho,indicator,legacy,GHE_DALYRATE,GHE_DALYRATE,Disability-adjusted life years (DALYs) (per 100 000 population),,,pending_verification
+adjusted,gho,indicator,legacy,HAZARD_DALY_GE5,HAZARD_DALY_GE5,"Disability-adjusted life years caused by hazards, aged 5 years and above",,,pending_verification
+adjusted,gho,indicator,legacy,HAZARD_DALY_LT5,HAZARD_DALY_LT5,"Disability-adjusted life years caused by hazards, aged less than 5 years",,,pending_verification
+adjusted,gho,indicator,legacy,HAZARD_DALY_TOTAL,HAZARD_DALY_TOTAL,"Disability-adjusted life years caused by hazards, all ages",,,pending_verification
+adjusted,gho,indicator,legacy,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,People living with chronic hepatitis C (HCV) including cured (all ages) (adjusted number),,,pending_verification
+adjusted,gho,indicator,legacy,LEPTO_DALY,LEPTO_DALY,Disability-adjusted life years (DALYs) due to leptospirosis,,,pending_verification
+adjusted,gho,indicator,legacy,LEPTO_DALY100K,LEPTO_DALY100K,Disability-adjusted life years (DALYs) (per 100 000 population) due to leptospirosis,,,pending_verification
+adjusted,gho,indicator,legacy,M_Est_cig_curr_crude,M_Est_cig_curr_crude,"Current cigarette smoking, crude adjusted",,,pending_verification
+adjusted,gho,indicator,legacy,M_Est_cig_daily_crude,M_Est_cig_daily_crude,"Daily cigarette smoking, crude adjusted",,,pending_verification
+adjusted,gho,indicator,legacy,M_Est_tob_daily_crude,M_Est_tob_daily_crude,"Daily tobacco smoking, crude adjusted",,,pending_verification
+adjusted,gho,indicator,legacy,R_afford_inflation_adjusted_price_lcu,R_afford_inflation_adjusted_price_lcu,Inflation-adjusted prices for most sold brand of cigarettes: Price in local currency adjusted by year on year changes in average consumer prices in each country,,,pending_verification
+adjusted,gho,indicator,legacy,R_afford_inflation_adjusted_price_ppp,R_afford_inflation_adjusted_price_ppp,Inflation-adjusted prices for most sold brand of cigarettes: Prices in purchasing power parity adjusted by year on year changes in average consumer prices in the United States of America,,,pending_verification
+adjusted,gho,indicator,legacy,R_afford_tax_auto_adjust,R_afford_tax_auto_adjust,Tobacco tax structure: Specific tax component automatically adjusted for inflation (or other),,,pending_verification
+adjusted,gho,indicator,legacy,SA_0000001731,SA_0000001731,Level of taxation adjusted for inflation,,,pending_verification
+adjusted,gho,indicator,legacy,SA_0000001731_ARCHIVED,SA_0000001731_ARCHIVED,Level of taxation adjusted for inflation,,,pending_verification
+adjusted,gho,indicator,legacy,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,Tobacco Raise taxes: Inflation-adjusted prices for most sold brand of cigarettes,,,pending_verification
+adjusted,gho,indicator,legacy,TOTENV_3,TOTENV_3,Disability-adjusted life years (DALYs) attributable to the environment,,,pending_verification
+adjusted,gho,indicator,legacy,TOTENV_6,TOTENV_6,Disability-adjusted life years (DALYs) attributable to the environment (%),,,pending_verification
+adjusted,sdg,series,unsdg,SE_ADT_AGP_LITR,4.5.1,Adjusted gender parity index for youth/adult literacy rate (ratio),,,pending_verification
+adjusted,sdg,series,unsdg,SE_ADT_ALP_LITR,4.5.1,Adjusted location parity index for youth/adult literacy rate (ratio),,,pending_verification
+adjusted,sdg,series,unsdg,SE_ADT_AMP_LITR,4.5.1,Adjusted immigration status parity index for youth/adult literacy rate (ratio),,,pending_verification
+adjusted,sdg,series,unsdg,SE_ADT_AWP_LITR,4.5.1,Adjusted wealth parity index for youth/adult literacy rate (ratio),,,pending_verification
+adjusted,sdg,series,unsdg,SE_AGP_CPRA,4.5.1,"Adjusted gender parity index for completion rate, by location, wealth quintile and education level",,,pending_verification
+adjusted,sdg,series,unsdg,SE_ALP_CPLR,4.5.1,"Adjusted location parity index for completion rate, by sex, wealth quintile and education level",,,pending_verification
+adjusted,sdg,series,unsdg,SE_AWP_CPRA,4.5.1,"Adjusted wealth parity index for completion rate, by sex, location and education level",,,pending_verification
+adjusted,sdg,series,unsdg,SE_GPI_PART,4.5.1,Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),,,pending_verification
+adjusted,sdg,series,unsdg,SE_GPI_PTNPRE,4.5.1,"Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",,,pending_verification
+adjusted,sdg,series,unsdg,SE_GPI_TCAQ,4.5.1,"Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",,,pending_verification
+adjusted,sdg,series,unsdg,SE_LGP_ACHI,4.5.1,Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+adjusted,sdg,series,unsdg,SE_NAP_ACHI,4.5.1,Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+adjusted,sdg,series,unsdg,SE_TOT_GPI,4.5.1,Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+adjusted,sdg,series,unsdg,SE_TOT_RUPI,4.5.1,Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+adjusted,sdg,series,unsdg,SE_TOT_SESPI,4.5.1,Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+adjustment,gho,indicator,legacy,GDO_q10x2_HOSUE,GDO_q10x2_HOSUE,Availability of atleast one housing adjustment for people with dementia,,,pending_verification
+adjustment,gho,indicator,legacy,TAXBEV_EXCISE_AUTOADJUST,TAXBEV_EXCISE_AUTOADJUST,Automatic adjustment of specific excise on beverage,,,pending_verification
+adm1,gho,indicator,xmart,TB_adm1_bacconf_num,TB_adm1_bacconf_num,TB_adm1_bacconf_num,,,pending_verification
+adm1,gho,indicator,xmart,TB_adm1_hivart_num,TB_adm1_hivart_num,TB_adm1_hivart_num,,,pending_verification
+adm1,gho,indicator,xmart,TB_adm1_hivpos_num,TB_adm1_hivpos_num,TB_adm1_hivpos_num,,,pending_verification
+adm1,gho,indicator,xmart,TB_adm1_hivtest_num,TB_adm1_hivtest_num,TB_adm1_hivtest_num,,,pending_verification
+adm1,gho,indicator,xmart,TB_adm1_newrel_num,TB_adm1_newrel_num,Number new and relaps cases by adm1 area,,,pending_verification
+adm1,gho,indicator,xmart,TB_adm1_rdst_num,TB_adm1_rdst_num,TB_adm1_rdst_num,,,pending_verification
+admin,gho,indicator,xmart,TB_dno_adm1_os_rdx_num,TB_dno_adm1_os_rdx_num,Number of Admin 1 areas (eg. Province) with at least one mWRD on-site diagnostic testing,,,pending_verification
+admin,gho,indicator,xmart,TB_dno_adm1_os_rdx_prct,TB_dno_adm1_os_rdx_prct,% of Admin 1 areas (eg. Province) with at least one mWRD on-site diagnostic testing,,,pending_verification
+admin,gho,indicator,xmart,TB_dno_adm2_num,TB_dno_adm2_num,Total admin 2 areas (eg. District),,,pending_verification
+admin,gho,indicator,xmart,TB_dno_adm2_rdx_num,TB_dno_adm2_rdx_num,Number of Admin 2 areas (eg. District) with at least one mWRD on-site diagnostic testing,,,pending_verification
+admin,gho,indicator,xmart,TB_dno_pop_ref_dx_1h_prct,TB_dno_pop_ref_dx_1h_prct,% of Admin 2 areas (eg. District) with at least one mWRD on-site diagnostic testing,,,pending_verification
+admin,gho,indicator,xmart,TB_dno_rdx_dist_km,TB_dno_rdx_dist_km,Total admin 1 areas (eg. Province),,,pending_verification
+administered,gho,indicator,xmart,COVID_VACCINE_TOTAL_VACCINATIONS,COVID_VACCINE_TOTAL_VACCINATIONS,Total COVID-19 vaccine doses administered,,,pending_verification
+administered,gho,indicator,xmart,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,Total COVID-19 vaccine doses administered per 100 population,,,pending_verification
+administration,gho,indicator,legacy,RSUD_61,RSUD_61,Supervision requirements for methadone administration,,,pending_verification
+administration,gho,indicator,legacy,RSUD_62,RSUD_62,Supervision requirements for buprenorphine administration,,,pending_verification
+administration,gho,indicator,legacy,RSUD_63,RSUD_63,Supervision requirements for buprenorphine/naloxone administration,,,pending_verification
+administration,gho,indicator,legacy,R_admin_covert_marking,R_admin_covert_marking,Tobacco tax administration: Marking is covert,,,pending_verification
+administration,gho,indicator,legacy,R_admin_duty_free_allowance,R_admin_duty_free_allowance,"Tax administration: If duty free imports are limited, duty free allowance (number of cigarette sticks)",,,pending_verification
+administration,gho,indicator,legacy,R_admin_duty_free_banned,R_admin_duty_free_banned,Tobacco tax administration: Sales of duty (or excise) free cigarettes banned,,,pending_verification
+administration,gho,indicator,legacy,R_admin_duty_free_limited,R_admin_duty_free_limited,Tax administration: Bans or limits on duty free imports by travellers,,,pending_verification
+administration,gho,indicator,legacy,R_admin_identifier_track_and_trace,R_admin_identifier_track_and_trace,Tobacco tax administration: Marking/unique identifier contains data for track and tracing purposes,,,pending_verification
+administration,gho,indicator,legacy,R_admin_overt_marking,R_admin_overt_marking,Tobacco tax administration: Marking is overt,,,pending_verification
+administration,gho,indicator,legacy,R_admin_tax_stamps,R_admin_tax_stamps,Tax administration: Tax stamps applied on tobacco products,,,pending_verification
+administration,gho,indicator,legacy,R_admin_tax_stamps_cig,R_admin_tax_stamps_cig,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on cigarettes",,,pending_verification
+administration,gho,indicator,legacy,R_admin_tax_stamps_other,R_admin_tax_stamps_other,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on other tobacco products",,,pending_verification
+administration,gho,indicator,legacy,R_admin_unique_identifier,R_admin_unique_identifier,Tobacco tax administration: Unique identifier,,,pending_verification
+administration,gho,indicator,legacy,TOBACCO_MPOWER_R_TAXADMINISTRATION,TOBACCO_MPOWER_R_TAXADMINISTRATION,Tobacco Raise taxes: Tax administration,,,pending_verification
+administrative,gho,indicator,xmart,2022_OH_2.7.3,2022_OH_2.7.3,COVID-19 Impact on AMR National Action Plan implementation: Negative governance and administrative impact,,,pending_verification

@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+4.1.1,sdg,indicator,unsdg,4.1.1,4.1.1,"Proportion of children and young people (a) in grades 2/3; (b) at the end of primary; and (c) at the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex",,,pending_verification
+4.1.1,sdg,series,unsdg,SE_TOT_PRFL,4.1.1,Proportion of children and young people achieving a minimum proficiency level in reading and mathematics (%),,,pending_verification
+4.1.2,sdg,indicator,unsdg,4.1.2,4.1.2,"Completion rate (primary education, lower secondary education, upper secondary education)",,,pending_verification
+4.1.2,sdg,series,unsdg,SE_TOT_CPLR,4.1.2,"Completion rate, by sex, location, wealth quintile and education level (%)",,,pending_verification
+4.2.1,sdg,indicator,unsdg,4.2.1,4.2.1,"Proportion of children aged 24-59 months who are developmentally on track in health, learning and psychosocial well-being, by sex",,,pending_verification
+4.2.1,sdg,series,unsdg,SE_DEV_ONTRK,4.2.1,"Proportion of children aged 36−59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development, and learning (% of children aged 36-59 months)",,,pending_verification
+4.2.1,sdg,series,unsdg,SE_DEV_ONTRKWB,4.2.1,"Percentage of children aged 24-59 months of age who are developmentally on track in health, learning and psychosocial well-being (% of children aged 24-59 months)",,,pending_verification
+4.2.2,sdg,indicator,unsdg,4.2.2,4.2.2,"Participation rate in organized learning (one year before the official primary entry age), by sex",,,pending_verification
+4.2.2,sdg,series,unsdg,SE_PRE_PARTN,4.2.2,"Participation rate in organized learning (one year before the official primary entry age), by sex (%)",,,pending_verification
+4.3.1,sdg,indicator,unsdg,4.3.1,4.3.1,"Participation rate of youth and adults in formal and non-formal education and training in the previous 12 months, by sex",,,pending_verification
+4.3.1,sdg,series,unsdg,SE_ADT_EDUCTRN,4.3.1,"Participation rate in formal and non-formal education and training, by sex (%)",,,pending_verification
+4.4.1,sdg,indicator,unsdg,4.4.1,4.4.1,"Proportion of youth and adults with information and communications technology (ICT) skills, by type of skill",,,pending_verification
+4.4.1,sdg,series,unsdg,SE_ADT_ACTS,4.4.1,"Proportion of youth and adults with information and communications technology (ICT) skills, by sex and type of skill (%)",,,pending_verification
+4.5.1,sdg,indicator,unsdg,4.5.1,4.5.1,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",,,pending_verification
+4.5.1,sdg,series,unsdg,SE_ADT_AGP_LITR,4.5.1,Adjusted gender parity index for youth/adult literacy rate (ratio),,,pending_verification
+4.5.1,sdg,series,unsdg,SE_ADT_ALP_LITR,4.5.1,Adjusted location parity index for youth/adult literacy rate (ratio),,,pending_verification
+4.5.1,sdg,series,unsdg,SE_ADT_AMP_LITR,4.5.1,Adjusted immigration status parity index for youth/adult literacy rate (ratio),,,pending_verification
+4.5.1,sdg,series,unsdg,SE_ADT_AWP_LITR,4.5.1,Adjusted wealth parity index for youth/adult literacy rate (ratio),,,pending_verification
+4.5.1,sdg,series,unsdg,SE_AGP_CPRA,4.5.1,"Adjusted gender parity index for completion rate, by location, wealth quintile and education level",,,pending_verification
+4.5.1,sdg,series,unsdg,SE_ALP_CPLR,4.5.1,"Adjusted location parity index for completion rate, by sex, wealth quintile and education level",,,pending_verification
+4.5.1,sdg,series,unsdg,SE_AWP_CPRA,4.5.1,"Adjusted wealth parity index for completion rate, by sex, location and education level",,,pending_verification
+4.5.1,sdg,series,unsdg,SE_GPI_ICTS,4.5.1,"Gender parity index for youth/adults with information and communications technology (ICT) skills, by type of skill (ratio)",,,pending_verification
+4.5.1,sdg,series,unsdg,SE_GPI_PART,4.5.1,Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),,,pending_verification
+4.5.1,sdg,series,unsdg,SE_GPI_PTNPRE,4.5.1,"Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",,,pending_verification
+4.5.1,sdg,series,unsdg,SE_GPI_TCAQ,4.5.1,"Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",,,pending_verification
+4.5.1,sdg,series,unsdg,SE_LGP_ACHI,4.5.1,Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+4.5.1,sdg,series,unsdg,SE_NAP_ACHI,4.5.1,Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+4.5.1,sdg,series,unsdg,SE_TOT_GPI,4.5.1,Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+4.5.1,sdg,series,unsdg,SE_TOT_RUPI,4.5.1,Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+4.5.1,sdg,series,unsdg,SE_TOT_SESPI,4.5.1,Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+4.6.1,sdg,indicator,unsdg,4.6.1,4.6.1,Youth/adult literacy rate,,,pending_verification
+4.6.1,sdg,series,unsdg,SE_ADT_LITR,4.6.1,Youth/adult literacy rate (%),,,pending_verification
+4.7.1,sdg,indicator,unsdg,4.7.1,4.7.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification
+4.7.1,sdg,series,unsdg,SE_GCEDESD_CUR,4.7.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in curricula,,,pending_verification
+4.7.1,sdg,series,unsdg,SE_GCEDESD_NEP,4.7.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in national education policies,,,pending_verification
+4.7.1,sdg,series,unsdg,SE_GCEDESD_SAS,4.7.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in student assessment,,,pending_verification
+4.7.1,sdg,series,unsdg,SE_GCEDESD_TED,4.7.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in teacher education,,,pending_verification
+4.7.1,sdg,series,unsdg,SE_SGE_BIODIV,4.7.1,Score on greening education in biodiversity (%),,,pending_verification
+4.7.1,sdg,series,unsdg,SE_SGE_CLIMCH,4.7.1,Score on greening education in climate change (%),,,pending_verification
+4.7.1,sdg,series,unsdg,SE_SGE_ENVSUST,4.7.1,Score on greening education in environment and sustainability (%),,,pending_verification
+4.7.1,sdg,series,unsdg,SE_SGE_OVERALL,4.7.1,"Score on greening education in environment and sustainability, climate change, and biodiversity (%)",,,pending_verification
+4.a.1,sdg,indicator,unsdg,4.a.1,4.a.1,"Proportion of schools offering basic services, by type of service",,,pending_verification
+4.a.1,sdg,series,unsdg,SE_ACC_HNDWSH,4.a.1,"Proportion of schools with basic handwashing facilities, by education level (%)",,,pending_verification
+4.a.1,sdg,series,unsdg,SE_ACS_CMPTR,4.a.1,"Proportion of schools with access to computers for pedagogical purposes, by education level (%)",,,pending_verification
+4.a.1,sdg,series,unsdg,SE_ACS_ELECT,4.a.1,"Proportion of schools with access to electricity, by education level (%)",,,pending_verification
+4.a.1,sdg,series,unsdg,SE_ACS_H2O,4.a.1,"Proportion of schools with access to basic drinking water, by education level (%)",,,pending_verification
+4.a.1,sdg,series,unsdg,SE_ACS_INTNT,4.a.1,"Proportion of schools with access to the internet for pedagogical purposes, by education level (%)",,,pending_verification
+4.a.1,sdg,series,unsdg,SE_ACS_SANIT,4.a.1,"Proportion of schools with access to single-sex basic sanitation, by education level (%)",,,pending_verification
+4.a.1,sdg,series,unsdg,SE_INF_DSBL,4.a.1,"Proportion of schools with access to adapted infrastructure and materials for students with disabilities, by education level (%)",,,pending_verification
+4.b.1,sdg,indicator,unsdg,4.b.1,4.b.1,Volume of official development assistance flows for scholarships,,,pending_verification
+4.b.1,sdg,series,unsdg,DC_TOF_SCHIPSL,4.b.1,"Total official flows for scholarships, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+4.c.1,sdg,indicator,unsdg,4.c.1,4.c.1,"Proportion of teachers with the minimum required qualifications, by education level",,,pending_verification
+4.c.1,sdg,series,unsdg,SE_TRA_GRDL,4.c.1,"Proportion of teachers with the minimum required qualifications, by education level and sex (%)",,,pending_verification
+40,ghe,cause,xmart,40,40,STDs excluding HIV,,,pending_verification
+40,gho,indicator,legacy,FINPROTECTION_CATA_CTPFHU_40_HH,FINPROTECTION_CATA_CTPFHU_40_HH,"Households with out-of-pocket payments greater than 40% of capacity to pay for health care (food, housing and utilities approach - developed by WHO/Europe) (%, national)",,,pending_verification
+40,sdg,indicator,unsdg,10.1.1,10.1.1,Growth rates of household expenditure or income per capita among the bottom 40 per cent of the population and the total population,,,pending_verification
+40,sdg,indicator,unsdg,3.8.2,3.8.2,Proportion of population with positive out-of-pocket household expenditures on health exceeding 40 per cent of household discretionary budget,,,pending_verification
+40,sdg,series,unsdg,SH_OOP_XPD_EARNNET40,3.8.2,"Proportion of the population with positive out-of-pocket household expenditure on health exceeding 40% of household discretionary budget, by location, quintile, type of household and characteristics of the head of household (%)",,,pending_verification
+400,ghe,cause,xmart,400,400,Upper respiratory infections,,,pending_verification
+410,ghe,cause,xmart,410,410,Otitis media,,,pending_verification
+420,ghe,cause,xmart,420,420,Maternal conditions,,,pending_verification
+49,gho,indicator,xmart,BC_CPAMM,BC_CPAMM,Contraceptive prevalence - any modern method (among women aged 15-49 years),,,pending_verification
+49,gho,indicator,xmart,BC_FPSMM,BC_FPSMM,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (SDG 3.7.1),,,pending_verification

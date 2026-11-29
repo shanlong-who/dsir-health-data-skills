@@ -1,0 +1,60 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+medicines,gho,indicator,xmart,2022_EV_6.2.4,2022_EV_6.2.4,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+medicines,gho,indicator,xmart,2022_EV_6.2.5,2022_EV_6.2.5,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+medicines,gho,indicator,legacy,MDG_0000000010,MDG_0000000010,Median availability of selected generic medicines (%) - Public,,,pending_verification
+medicines,gho,indicator,legacy,MDG_0000000011,MDG_0000000011,Median consumer price ratio of selected generic medicines - Public,,,pending_verification
+medicines,gho,indicator,legacy,NCD_CCS_ESS_MEDS_TECH_TARGET,NCD_CCS_ESS_MEDS_TECH_TARGET,Existence of a national target on essential medicines and technologies,,,pending_verification
+medicines,gho,indicator,legacy,O_NRT_EML,O_NRT_EML,Nicotine replacement therapy on the Essential Medicines List,,,pending_verification
+medicines,gho,indicator,legacy,PRISON_B13_ASSESSMENTS,PRISON_B13_ASSESSMENTS,In-prison regular assessments of essential medicines,,,pending_verification
+medicines,gho,indicator,legacy,RSUD_71,RSUD_71,Essential list of medicines,,,pending_verification
+medicines,gho,indicator,legacy,RSUD_72,RSUD_72,"Essential list of medicines, pharmacotherapy for substance use disorders",,,pending_verification
+medicines,gho,indicator,xmart,SDGHEALTHFACILITIESESSENTIALMEDS,SDGHEALTHFACILITIESESSENTIALMEDS,Proportion of health facilities that have a core set of relevant essential medicines available and affordable on a sustainable basis,,,pending_verification
+medicines,gho,indicator,legacy,SDGHEALTHFACILITIESESSENTIALMEDS,SDGHEALTHFACILITIESESSENTIALMEDS,Proportion of health facilities with a core set of relevant essential medicines available and affordable on a sustainable basis,,,pending_verification
+medicines,gho,indicator,legacy,WHS6_101,WHS6_101,Median availability of selected generic medicines (%) - Private,,,pending_verification
+medicines,gho,indicator,legacy,WHS6_116,WHS6_116,Median consumer price ratio of selected generic medicines - Private,,,pending_verification
+medicines,sdg,series,unsdg,SH_HLF_EMED,3.b.3,Proportion of health facilities that have a core set of relevant essential medicines available and affordable on a sustainable basis (%),,,pending_verification
+medico,gho,indicator,legacy,VIOLENCE_EXTENTIMP_VICTIMSMEDICOLEGAL,VIOLENCE_EXTENTIMP_VICTIMSMEDICOLEGAL,Extent of implementation of medico-legal services for victims of sexual violence,,,pending_verification
+medium,sdg,indicator,unsdg,2.5.1,2.5.1,Number of (a) plant and (b) animal genetic resources for food and agriculture secured in either medium- or long-term conservation facilities,,,pending_verification
+medium,sdg,indicator,unsdg,9.b.1,9.b.1,Proportion of medium and high-tech industry value added in total value added,,,pending_verification
+medium,sdg,series,unsdg,NV_IND_TECH,9.b.1,Proportion of medium and high-tech manufacturing value added in total value added (%),,,pending_verification
+meet,gho,indicator,xmart,2022_OH_2.4.a,2022_OH_2.4.a,Does the multisector coordination mechanism meet to discuss the response to the TrACSS questionnaire before submission?,,,pending_verification
+meet,gho,indicator,legacy,GOE_Q202,GOE_Q202,Research into new analytical methods needs occur to meet the challenges of working with big data,,,pending_verification
+meet,sdg,indicator,unsdg,12.4.1,12.4.1,"Number of parties to international multilateral environmental agreements on hazardous waste, and other chemicals that meet their commitments and obligations in transmitting information as required by each relevant agreement",,,pending_verification
+meet,sdg,series,unsdg,SG_GEN_EQPWNN,5.c.1,Countries with systems to track and make public allocations for gender equality and women's empowerment (0 = does not meet the requirement; 1 = approached the requirement; 2 = Fully meets requirement),,,pending_verification
+meeting,sdg,series,unsdg,SG_HAZ_CMRBASEL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Basel Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+meeting,sdg,series,unsdg,SG_HAZ_CMRMNMT,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Minamata Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+meeting,sdg,series,unsdg,SG_HAZ_CMRMNTRL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Montreal Protocol on hazardous waste, and other chemicals (%)",,,pending_verification
+meeting,sdg,series,unsdg,SG_HAZ_CMRROTDAM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Rotterdam Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+meeting,sdg,series,unsdg,SG_HAZ_CMRSTHOLM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Stockholm Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+meets,sdg,series,unsdg,SG_CPA_MIGRS,10.7.2,"Countries with migration policies to facilitate orderly, safe, regular and responsible migration and mobility of people, by policy domain (1 = Requires further progress; 2 = Partially meets; 3 = Meets; 4 = Fully meets)",,,pending_verification
+meets,sdg,series,unsdg,SG_GEN_EQPWNN,5.c.1,Countries with systems to track and make public allocations for gender equality and women's empowerment (0 = does not meet the requirement; 1 = approached the requirement; 2 = Fully meets requirement),,,pending_verification
+megajoules,sdg,series,unsdg,EG_EGY_PRIM,7.3.1,Energy intensity level of primary energy (megajoules per constant 2021 purchasing power parity GDP),,,pending_verification
+melanoma,ghe,cause,xmart,690,690,Melanoma and other skin cancers,,,pending_verification
+melanoma,ghe,cause,xmart,691,691,Malignant skin melanoma,,,pending_verification
+melanoma,ghe,cause,xmart,692,692,Non-melanoma skin cancer,,,pending_verification
+mellitus,ghe,cause,xmart,800,800,Diabetes mellitus,,,pending_verification
+mellitus,ghe,selection,xmart,death_rate,800,Diabetes mellitus crude death rate,ghe_diabetes,,published
+mellitus,ghe,selection,xmart,deaths,800,Diabetes mellitus deaths,ghe_diabetes,,published
+mellitus,gho,indicator,legacy,PRISON_D4_DIABETES_DIAG_TOT,PRISON_D4_DIABETES_DIAG_TOT,In-prison diabetes mellitus diagnosis (number of diagnoses),,,pending_verification
+mellitus,gho,indicator,legacy,SA_0000001421,SA_0000001421,"Age-standardized DALYs, diabetes mellitus, per 100,000",,,pending_verification
+mellitus,gho,indicator,legacy,SA_0000001440,SA_0000001440,"Age-standardized death rates, diabetes mellitus, per 100,000",,,pending_verification
+members,sdg,indicator,unsdg,10.6.1,10.6.1,Proportion of members and voting rights of developing countries in international organizations,,,pending_verification
+members,sdg,indicator,unsdg,16.8.1,16.8.1,Proportion of members and voting rights of developing countries in international organizations,,,pending_verification
+members,sdg,series,unsdg,SG_DMK_PARLMP_LC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+members,sdg,series,unsdg,SG_DMK_PARLMP_UC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+members,sdg,series,unsdg,SG_DMK_PARLYTHR_LC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+members,sdg,series,unsdg,SG_DMK_PARLYTHR_UC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+members,sdg,series,unsdg,SG_INT_MBRDEV,10.6.1,"Proportion of members of developing countries in international organizations, by organization (%)",,,pending_verification
+members,sdg,series,unsdg,SG_INT_MBRDEV,16.8.1,"Proportion of members of developing countries in international organizations, by organization (%)",,,pending_verification
+men,gho,indicator,legacy,FULL_EQUAL_ACCESS_SRHC,FULL_EQUAL_ACCESS_SRHC,"Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education (%)",,,pending_verification
+men,gho,indicator,legacy,MSM_CONDOMUSE_PERCENT,MSM_CONDOMUSE_PERCENT,Men who have sex with men: Condom use (percent),,,pending_verification
+men,gho,indicator,xmart,MSM_PSE_NUM,MSM_PSE_NUM,Men who have sex with men: Population size estimate (number),,,pending_verification
+men,gho,indicator,legacy,MSM_PSE_NUM,MSM_PSE_NUM,Men who have sex with men: Population size estimate (number),,,pending_verification
+men,gho,indicator,legacy,MSM_SYPHILISPREV_PERCENT,MSM_SYPHILISPREV_PERCENT,Men who have sex with men: Syphilis prevalence (percent),,,pending_verification
+men,gho,indicator,legacy,PercposMSM,PercposMSM,Men who have sex with men (MSM) with active syphilis (%),,,pending_verification
+men,gho,indicator,legacy,SHS_3,SHS_3,Percentage of men (15+ years) exposed to second-hand smoke,,,pending_verification
+men,gho,indicator,legacy,STI_URETHRAL_CASES_NUM,STI_URETHRAL_CASES_NUM,Reported cases of urethral discharge among men (number),,,pending_verification
+men,gho,indicator,xmart,VC_VAW_SXVLN,VC_VAW_SXVLN,Proportion of young women and men aged 18-29 who experienced sexual violence by age 18 (SDG 16.2.3),,,pending_verification
+men,sdg,indicator,unsdg,1.2.2,1.2.2,"Proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions",,,pending_verification
+men,sdg,indicator,unsdg,16.2.3,16.2.3,Proportion of young women and men aged 18-29 years who experienced sexual violence by age 18,,,pending_verification
+men,sdg,indicator,unsdg,5.6.2,5.6.2,"Number of countries with laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education",,,pending_verification

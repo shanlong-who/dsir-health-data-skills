@@ -1,0 +1,78 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+cases,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,Percentage change in number of COVID-19 cases last 7 days vs previous 7 days (per 100 000),,,pending_verification
+cases,gho,indicator,xmart,COVID_CASES_LAST_REPORTED,COVID_CASES_LAST_REPORTED,Date of last SARS-CoV-2 cases reported,,,pending_verification
+cases,gho,indicator,legacy,CaseCS,CaseCS,"Congenital syphilis number of cases, reported",,,pending_verification
+cases,gho,indicator,xmart,INF_PER_POS,INF_PER_POS,Influenza percent positivity in a week (Influenza positive proportion per 100 specimen tested cases),,,pending_verification
+cases,gho,indicator,xmart,LAST_UPDATE_MERS_CASES,LAST_UPDATE_MERS_CASES,Date of Last Update for MERS Cases,,,pending_verification
+cases,gho,indicator,legacy,MALARIA002,MALARIA002,Estimated number of malaria cases,,,pending_verification
+cases,gho,indicator,xmart,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+cases,gho,indicator,legacy,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+cases,gho,indicator,xmart,MALARIA_ACT_TREATED,MALARIA_ACT_TREATED,Number of malaria cases treated with artemisinin-based combination therapies (ACTs),,,pending_verification
+cases,gho,indicator,legacy,MALARIA_ACT_TREATED,MALARIA_ACT_TREATED,Number of malaria cases treated with artemisinin-based combination therapies (ACTs),,,pending_verification
+cases,gho,indicator,xmart,MALARIA_CASES_TYPE,MALARIA_CASES_TYPE,Number of malaria cases,,,pending_verification
+cases,gho,indicator,xmart,MALARIA_CONF_CASES,MALARIA_CONF_CASES,Number of confirmed malaria cases,,,pending_verification
+cases,gho,indicator,legacy,MALARIA_CONF_CASES,MALARIA_CONF_CASES,Number of confirmed malaria cases,,,pending_verification
+cases,gho,indicator,xmart,MALARIA_EST_CASES,MALARIA_EST_CASES,Estimated number of malaria cases,,,pending_verification
+cases,gho,indicator,legacy,MALARIA_EST_CASES,MALARIA_EST_CASES,Estimated number of malaria cases,,,pending_verification
+cases,gho,indicator,xmart,MALARIA_IMPORTED,MALARIA_IMPORTED,Number of imported malaria cases,,,pending_verification
+cases,gho,indicator,legacy,MALARIA_IMPORTED,MALARIA_IMPORTED,Number of imported malaria cases,,,pending_verification
+cases,gho,indicator,xmart,MALARIA_INDIG,MALARIA_INDIG,Number of indigenous malaria cases,,,pending_verification
+cases,gho,indicator,legacy,MALARIA_INDIG,MALARIA_INDIG,Number of indigenous malaria cases,,,pending_verification
+cases,gho,indicator,xmart,MALARIA_INDIG_STATUS,MALARIA_INDIG_STATUS,Status of indigenous malaria cases,,,pending_verification
+cases,gho,indicator,legacy,MALARIA_INDIG_STATUS,MALARIA_INDIG_STATUS,Status of indigenous malaria cases,,,pending_verification
+cases,gho,indicator,xmart,MALARIA_MICR_POS,MALARIA_MICR_POS,Number of malaria positive cases by microscopy,,,pending_verification
+cases,gho,indicator,legacy,MALARIA_MICR_POS,MALARIA_MICR_POS,Number of malaria positive cases by microscopy,,,pending_verification
+cases,gho,indicator,xmart,MALARIA_PF_INDIG,MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,,,pending_verification
+cases,gho,indicator,legacy,MALARIA_PF_INDIG,MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,,,pending_verification
+cases,gho,indicator,xmart,MALARIA_PRES_CASES,MALARIA_PRES_CASES,Number of presumed malaria cases,,,pending_verification
+cases,gho,indicator,legacy,MALARIA_PRES_CASES,MALARIA_PRES_CASES,Number of presumed malaria cases,,,pending_verification
+cases,gho,indicator,xmart,MALARIA_PV_INDIG,MALARIA_PV_INDIG,Number of indigenous P. vivax malaria cases,,,pending_verification
+cases,gho,indicator,legacy,MALARIA_PV_INDIG,MALARIA_PV_INDIG,Number of indigenous P. vivax malaria cases,,,pending_verification
+cases,gho,indicator,xmart,MALARIA_RDT_POS,MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),,,pending_verification
+cases,gho,indicator,legacy,MALARIA_RDT_POS,MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),,,pending_verification
+cases,gho,indicator,xmart,MALARIA_SUSPECTS,MALARIA_SUSPECTS,Number of suspected malaria cases,,,pending_verification
+cases,gho,indicator,legacy,MALARIA_SUSPECTS,MALARIA_SUSPECTS,Number of suspected malaria cases,,,pending_verification
+cases,gho,indicator,xmart,MALARIA_TOTAL_CASES,MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),,,pending_verification
+cases,gho,indicator,legacy,MALARIA_TOTAL_CASES,MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),,,pending_verification
+cases,gho,indicator,legacy,MENING_2,MENING_2,Number of suspected meningitis cases reported,,,pending_verification
+cases,gho,indicator,xmart,MERS_CASES_AGE,MERS_CASES_AGE,MERS Cases by Age,,,pending_verification
+cases,gho,indicator,xmart,MERS_CASES_AGE_SEX,MERS_CASES_AGE_SEX,MERS Cases by Age and Sex,,,pending_verification
+cases,gho,indicator,xmart,MERS_CASES_CUM,MERS_CASES_CUM,Cumulative MERS Cases,,,pending_verification
+cases,gho,indicator,xmart,MERS_CASES_CUM_ADM,MERS_CASES_CUM_ADM,MERS Cases by admission (Cumulative),,,pending_verification
+cases,gho,indicator,xmart,MERS_CASES_CUM_CASE_TYPE,MERS_CASES_CUM_CASE_TYPE,MERS Cases by case type (Cumulative),,,pending_verification
+cases,gho,indicator,xmart,MERS_CASES_CUM_EXP,MERS_CASES_CUM_EXP,MERS Cases by exposure (Cumulative),,,pending_verification
+cases,gho,indicator,xmart,MERS_CASES_CUM_OCC,MERS_CASES_CUM_OCC,MERS Cases by occupation (Cumulative),,,pending_verification
+cases,gho,indicator,xmart,MERS_CASES_CUM_OUTCOME,MERS_CASES_CUM_OUTCOME,MERS Cases by outcome (Cumulative),,,pending_verification
+cases,gho,indicator,xmart,MERS_CASES_CUM_SYM,MERS_CASES_CUM_SYM,MERS Cases by symptoms (Cumulative),,,pending_verification
+cases,gho,indicator,xmart,MERS_CASES_CUM_TRANS_PLACE,MERS_CASES_CUM_TRANS_PLACE,MERS Cases by trans place (Cumulative),,,pending_verification
+cases,gho,indicator,xmart,MERS_CASES_CUM_UD,MERS_CASES_CUM_UD,MERS Cases by underlying disease (Cumulative),,,pending_verification
+cases,gho,indicator,xmart,MERS_CASES_LAST_28DAYS,MERS_CASES_LAST_28DAYS,MERS Cases in the Last 28 Days,,,pending_verification
+cases,gho,indicator,xmart,MERS_CASES_LAST_7DAYS,MERS_CASES_LAST_7DAYS,MERS Cases in the Last 7 Days,,,pending_verification
+cases,gho,indicator,xmart,MERS_CASES_SEX,MERS_CASES_SEX,MERS Cases by Sex,,,pending_verification
+cases,gho,indicator,xmart,MERS_CASE_CUM_COM,MERS_CASE_CUM_COM,MERS Cases by Comorbidities (Cumulative),,,pending_verification
+cases,gho,indicator,legacy,NTD_1,NTD_1,Number of new reported cases of Buruli ulcer,,,pending_verification
+cases,gho,indicator,legacy,NTD_3,NTD_3,Annual incidence of dracunculiasis cases,,,pending_verification
+cases,gho,indicator,legacy,NTD_4,NTD_4,Number of new reported cases of human African trypanosomiasis (T.b. gambiense),,,pending_verification
+cases,gho,indicator,legacy,NTD_5,NTD_5,Number of new reported cases of human African trypanosomiasis (T.b. rhodesiense),,,pending_verification
+cases,gho,indicator,legacy,NTD_BU_CONF,NTD_BU_CONF,"Buruli ulcer: reported confirmed cases of Buruli ulcer, number",,,pending_verification
+cases,gho,indicator,legacy,NTD_BU_SUSP,NTD_BU_SUSP,"Buruli ulcer: reported suspected cases of Buruli ulcer, number",,,pending_verification
+cases,gho,indicator,legacy,NTD_DRACASES,NTD_DRACASES,Dracunculiasis cases,,,pending_verification
+cases,gho,indicator,legacy,NTD_LEISHCNUM,NTD_LEISHCNUM,Number of cases of cutaneous leishmaniasis reported,,,pending_verification
+cases,gho,indicator,legacy,NTD_LEISHCNUM_IM,NTD_LEISHCNUM_IM,Number of imported cases of cutaneous leishmaniasis reported,,,pending_verification
+cases,gho,indicator,legacy,NTD_LEISHVNUM,NTD_LEISHVNUM,Number of cases of visceral leishmaniasis reported,,,pending_verification
+cases,gho,indicator,legacy,NTD_LEISHVNUM_IM,NTD_LEISHVNUM_IM,Number of imported cases of visceral leishmaniasis reported,,,pending_verification
+cases,gho,indicator,legacy,NTD_LEPR11,NTD_LEPR11,Number of female leprosy new cases,,,pending_verification
+cases,gho,indicator,legacy,NTD_LEPR14,NTD_LEPR14,Number of non-autochthonous leprosy cases,,,pending_verification
+cases,gho,indicator,legacy,NTD_LEPR3,NTD_LEPR3,Leprosy - Number of cases registered for treatment,,,pending_verification
+cases,gho,indicator,legacy,NTD_LEPR5,NTD_LEPR5,Number of new G2D leprosy cases,,,pending_verification
+cases,gho,indicator,legacy,NTD_LEPR7,NTD_LEPR7,Leprosy - New leprosy cases with G2D rate per 1 000 000 population,,,pending_verification
+cases,gho,indicator,legacy,NTD_LEPR8,NTD_LEPR8,Leprosy - Number of new leprosy cases among children (less than 15 years of age),,,pending_verification
+cases,gho,indicator,legacy,NTD_LEPR9,NTD_LEPR9,Number of new leprosy cases with G2D among children (less than 15 years of age),,,pending_verification
+cases,gho,indicator,legacy,NTD_YAWSNUM,NTD_YAWSNUM,Number of cases of yaws reported,,,pending_verification
+cases,gho,indicator,legacy,NTD_YAWSNUM_CONF,NTD_YAWSNUM_CONF,Number of confirmed yaws cases reported,,,pending_verification
+cases,gho,indicator,legacy,NTD_YAWSNUM_SUSP,NTD_YAWSNUM_SUSP,Number of suspected yaws cases reported,,,pending_verification
+cases,gho,indicator,legacy,ORAL_HEALTH_CANCER_LIPORALCAVITY_NEWCASE_NUMBER,ORAL_HEALTH_CANCER_LIPORALCAVITY_NEWCASE_NUMBER,Number of new cases of lip and oral cavity cancer,,,pending_verification
+cases,gho,indicator,xmart,SDGMALARIA,SDGMALARIA,Malaria incident cases per 1000 persons per year (SDG 3.3.3),,,pending_verification
+cases,gho,indicator,legacy,STI_CHLAMYDIA_CASES_NUM,STI_CHLAMYDIA_CASES_NUM,Reported cases of chlamydia (number),,,pending_verification
+cases,gho,indicator,legacy,STI_CHLAMYDIA_INCIDENCE_PER1000,STI_CHLAMYDIA_INCIDENCE_PER1000,Incident cases of chlamydia in individuals (per 1000),,,pending_verification
+cases,gho,indicator,legacy,STI_CHLAMYDIA_INCIDENTCASES,STI_CHLAMYDIA_INCIDENTCASES,Incident cases of chlamydia in individuals (in thousands),,,pending_verification

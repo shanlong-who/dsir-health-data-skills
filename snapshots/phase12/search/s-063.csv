@@ -1,0 +1,69 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+survey,gho,indicator,legacy,M_smkless_survey_title_youth,M_smkless_survey_title_youth,Name of survey of youth - smokeless,,,pending_verification
+survey,gho,indicator,legacy,M_smkless_svy_national_adult,M_smkless_svy_national_adult,Representativeness of survey of adults - smokeless,,,pending_verification
+survey,gho,indicator,legacy,M_smkless_svy_national_youth,M_smkless_svy_national_youth,Representativeness of survey of youth - smokeless,,,pending_verification
+survey,gho,indicator,legacy,M_smkless_svy_yr_adult,M_smkless_svy_yr_adult,Year of survey of adults - smokeless,,,pending_verification
+survey,gho,indicator,legacy,M_smkless_svy_yr_youth,M_smkless_svy_yr_youth,Year of survey of youth - smokeless,,,pending_verification
+survey,gho,indicator,legacy,M_survey_title_adult,M_survey_title_adult,Name of survey of adults,,,pending_verification
+survey,gho,indicator,legacy,M_survey_title_youth,M_survey_title_youth,Name of survey of youth,,,pending_verification
+survey,gho,indicator,legacy,M_svy_age_adult,M_svy_age_adult,Adult survey age range,,,pending_verification
+survey,gho,indicator,legacy,M_svy_age_youth,M_svy_age_youth,Youth survey age range,,,pending_verification
+survey,gho,indicator,legacy,M_svy_national_adult,M_svy_national_adult,Representativeness of survey of adults,,,pending_verification
+survey,gho,indicator,legacy,M_svy_national_youth,M_svy_national_youth,Representativeness of youth survey,,,pending_verification
+survey,gho,indicator,legacy,M_svy_yr_adult,M_svy_yr_adult,Year of latest adult prevalence survey,,,pending_verification
+survey,gho,indicator,legacy,M_svy_yr_youth,M_svy_yr_youth,Year of survey of youth,,,pending_verification
+survey,gho,indicator,xmart,NCDCCS_COUNTRYRESPONSE,NCDCCS_COUNTRYRESPONSE,NCD Country Capacity Survey responses,,,pending_verification
+survey,gho,indicator,legacy,NCDCCS_COUNTRYRESPONSE,NCDCCS_COUNTRYRESPONSE,NCD country capacity survey response,,,pending_verification
+survey,gho,indicator,legacy,NCD_CCS_ALC_SVY,NCD_CCS_ALC_SVY,"Has conducted a recent, national adult risk factor survey covering harmful alcohol use",,,pending_verification
+survey,gho,indicator,legacy,NCD_CCS_BP_SVY,NCD_CCS_BP_SVY,"Has conducted a recent, national adult risk factor survey covering raised blood pressure/hypertension",,,pending_verification
+survey,gho,indicator,legacy,NCD_CCS_CHOL_SVY,NCD_CCS_CHOL_SVY,"Has conducted a recent, national adult risk factor survey covering raised total cholesterol",,,pending_verification
+survey,gho,indicator,legacy,NCD_CCS_DIAB_SVY,NCD_CCS_DIAB_SVY,"Has conducted a recent, national adult risk factor survey covering raised blood glucose/diabetes",,,pending_verification
+survey,gho,indicator,legacy,NCD_CCS_DIET_SVY,NCD_CCS_DIET_SVY,"Has conducted a recent, national adult risk factor survey covering unhealthy diet",,,pending_verification
+survey,gho,indicator,legacy,NCD_CCS_OVWT_SVY,NCD_CCS_OVWT_SVY,"Has conducted a recent, national adult risk factor survey covering overweight and obesity",,,pending_verification
+survey,gho,indicator,legacy,NCD_CCS_PA_SVY,NCD_CCS_PA_SVY,"Has conducted a recent, national adult risk factor survey covering physical inactivity",,,pending_verification
+survey,gho,indicator,legacy,NCD_CCS_PM3_Surv,NCD_CCS_PM3_Surv,Has a STEPS survey or a comprehensive health examination survey every 5 years,,,pending_verification
+survey,gho,indicator,legacy,NCD_CCS_SALT_SVY,NCD_CCS_SALT_SVY,"Has conducted a recent, national adult risk factor survey covering salt/sodium intake",,,pending_verification
+survey,gho,indicator,legacy,NCD_CCS_TOB_SVY,NCD_CCS_TOB_SVY,"Has conducted a recent, national adult risk factor survey covering tobacco use",,,pending_verification
+survey,gho,indicator,legacy,NUTRITION_ANT_HAZ_NE2,NUTRITION_ANT_HAZ_NE2,"Stunting prevalence among children under 5 years of age (% height-for-age <-2 SD), survey-based estimates",,,pending_verification
+survey,gho,indicator,legacy,NUTRITION_ANT_WHZ_NE2,NUTRITION_ANT_WHZ_NE2,"Overweight prevalence among children under 5 years of age (% weight-for-height >+2 SD), survey-based estimates",,,pending_verification
+survey,gho,indicator,xmart,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+survey,gho,indicator,legacy,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+survey,gho,indicator,legacy,NUTRITION_WH_2,NUTRITION_WH_2,"Wasting prevalence among children under 5 years of age (% weight-for-height <-2 SD), survey-based estimates",,,pending_verification
+survey,gho,indicator,legacy,NUTRITION_WH_2_NUM,NUTRITION_WH_2_NUM,"Wasting among children under 5 years of age (weight-for-height <-2 SD), number (in thousands), survey-based estimates",,,pending_verification
+survey,gho,indicator,legacy,NUTRITION_WH_3,NUTRITION_WH_3,"Severe wasted prevalence among children under 5 years of age (% weight-for-height <-3 SD), survey-based estimates",,,pending_verification
+survey,gho,indicator,legacy,PATIENTSAFETY_COREINDICATORRESPONSE,PATIENTSAFETY_COREINDICATORRESPONSE,Patient safety core indicator survey response,,,pending_verification
+survey,gho,indicator,legacy,RADON_Q301,RADON_Q301,Existence of national radon survey(s),,,pending_verification
+survey,gho,indicator,legacy,RSUD_10,RSUD_10,National survey on substance use among children and adolescents,,,pending_verification
+survey,gho,indicator,legacy,R_excise_incr,R_excise_incr,Tobacco excises increased over the survey period,,,pending_verification
+survey,gho,indicator,legacy,TAXBEV_AFFORD_LESS,TAXBEV_AFFORD_LESS,Beverage has become less affordable since last survey year,,,pending_verification
+survey,gho,indicator,xmart,TB_ps_current_tx_bctb_pct,TB_ps_current_tx_bctb_pct,Percentage bacteriologically confirmed TB cases detected by the survey who were currently on TB treatment,,,pending_verification
+survey,gho,indicator,xmart,TB_ps_current_tx_bysector_pct,TB_ps_current_tx_bysector_pct,"Percent of survey participants currently on TB treatment by public, private and other sectors among all who participants currenlty on TB treatment",,,pending_verification
+survey,gho,indicator,xmart,TB_ps_cxr_abn_pct,TB_ps_cxr_abn_pct,Proportion of survey participants aged ≥15 years with radiological abnormalities from field reading,,,pending_verification
+survey,gho,indicator,xmart,TB_ps_hs_sympt_pos_noaction_pct,TB_ps_hs_sympt_pos_noaction_pct,Proportion of symptom-screen positive survey participants who did not seek care,,,pending_verification
+survey,gho,indicator,xmart,TB_ps_sympt_pos_pct,TB_ps_sympt_pos_pct,Proportion of survey participants aged ≥15 years with symptoms suggestive of pulmonary TB,,,pending_verification
+survey,gho,indicator,xmart,TB_sb_drs_year,TB_sb_drs_year,latest nationally representative anti-TB drug resistance survey,,,pending_verification
+survey,gho,indicator,legacy,TOBACCO_0000000505,TOBACCO_0000000505,Year of survey of youth,,,pending_verification
+survey,gho,indicator,legacy,TOBACCO_0000000506,TOBACCO_0000000506,Representativeness of youth survey,,,pending_verification
+survey,gho,indicator,legacy,TOBACCO_0000000507,TOBACCO_0000000507,Repeating interval for survey of youth (years),,,pending_verification
+survey,gho,indicator,legacy,Youth_survey_title,Youth_survey_title,Title of most recent adolescent survey,,,pending_verification
+survey,gho,indicator,legacy,Youth_svy_age_range,Youth_svy_age_range,Age range of most recent adolescent survey,,,pending_verification
+survey,gho,indicator,legacy,Youth_svy_national,Youth_svy_national,Representativeness of most recent adolescent survey,,,pending_verification
+survey,gho,indicator,legacy,Youth_svy_yr,Youth_svy_yr,Year of most recent adolescent survey,,,pending_verification
+survey,gho,indicator,legacy,Yth_nonsmoked_age_grp,Yth_nonsmoked_age_grp,Age range of latest youth prevalence survey (nonsmoked),,,pending_verification
+survey,gho,indicator,legacy,Yth_nonsmoked_national,Yth_nonsmoked_national,Representation of latest youth prevalence survey (nonsmoked),,,pending_verification
+survey,gho,indicator,legacy,Yth_nonsmoked_svy_title,Yth_nonsmoked_svy_title,Name of latest youth prevalence survey (nonsmoked),,,pending_verification
+survey,gho,indicator,legacy,Yth_nonsmoked_svy_yr,Yth_nonsmoked_svy_yr,Year of latest youth prevalence survey (nonsmoked),,,pending_verification
+survey,gho,indicator,legacy,anc15,anc15,Antenatal care coverage - at least one visit (in the five years preceding the survey) (%),,,pending_verification
+survey,gho,indicator,legacy,anc4,anc4,Antenatal care coverage - at least four visits (in the two or three years preceding the survey) (%),,,pending_verification
+survey,gho,indicator,legacy,anc45,anc45,Antenatal care coverage - at least four visits (in the five years preceding the survey) (%),,,pending_verification
+survey,gho,indicator,legacy,csection,csection,Births by caesarean section (in the two or three years preceding the survey) (%),,,pending_verification
+survey,gho,indicator,legacy,csection5,csection5,Births by caesarean section (in the five years preceding the survey) (%),,,pending_verification
+survey,gho,indicator,legacy,ebreast,ebreast,Early initiation of breastfeeding (in the two or three years preceding the survey) (%),,,pending_verification
+survey,gho,indicator,legacy,ebreast5,ebreast5,Early initiation of breastfeeding (in the five years preceding the survey) (%),,,pending_verification
+survey,gho,indicator,legacy,pncall,pncall,Postnatal care visit within two days of birth (in the x years preceding the survey) (%),,,pending_verification
+survey,gho,indicator,legacy,pncall3,pncall3,Postnatal care visit within two days of birth (in the three years preceding the survey) (%),,,pending_verification
+survey,gho,indicator,legacy,pncall5,pncall5,Postnatal care visit within two days of birth (in the five years preceding the survey) (%),,,pending_verification
+survey,gho,indicator,legacy,pnchome,pnchome,Postnatal care visit within two days of birth - born outside a health facility (in the x years preceding the survey) (%),,,pending_verification
+survey,gho,indicator,legacy,pnchome3,pnchome3,Postnatal care visit within two days of birth - born outside a health facility (in the three years preceding the survey) (%),,,pending_verification
+survey,gho,indicator,legacy,pnchome5,pnchome5,Postnatal care visit within two days of birth - born outside a health facility (in the five years preceding the survey) (%),,,pending_verification
+survey,gho,indicator,legacy,sba,sba,Births attended by skilled health personnel (in the two or three years preceding the survey) (%),,,pending_verification

@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+fatty,gho,indicator,legacy,NCD_CCS_SatTransFat,NCD_CCS_SatTransFat,Existence of national policies on saturated fatty acids / trans-fats,,,pending_verification
+fatty,gho,indicator,legacy,NCD_CCS_TransFat,NCD_CCS_TransFat,Existence of national policies on trans-fatty acid elimination,,,pending_verification
+fatty,gho,indicator,legacy,UHCTRANSFATS,UHCTRANSFATS,Best-practice policy implemented for industrially produced trans-fatty acids (TFA) (Y/N),,,pending_verification
+favored,sdg,series,unsdg,TM_TAX_DMFN,17.12.1,"Average tariff applied by developed countries, most-favored nation status, by type of product (%)",,,pending_verification
+favoured,sdg,series,unsdg,TM_TAX_WMFN,17.10.1,"Worldwide weighted tariff-average, most-favoured-nation status, by type of product (%)",,,pending_verification
+fb_atm_totl,sdg,series,unsdg,FB_ATM_TOTL,8.10.1,"Number of automated teller machines (ATMs) per 100,000 adults",,,pending_verification
+fb_bnk_accss,sdg,series,unsdg,FB_BNK_ACCSS,8.10.2,"Proportion of adults (15 years and older) with an account at a financial institution or mobile-money-service provider, by sex (% of adults aged 15 years and older)",,,pending_verification
+fb_bnk_accss_ilf,sdg,series,unsdg,FB_BNK_ACCSS_ILF,8.10.2,Proportion of adults (15 years and older) active in labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),,,pending_verification
+fb_bnk_accss_olf,sdg,series,unsdg,FB_BNK_ACCSS_OLF,8.10.2,Proportion of adults (15 years and older) out of labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),,,pending_verification
+fb_bnk_capa_zs,sdg,series,unsdg,FB_BNK_CAPA_ZS,17.13.1,Bank capital to assets ratio (%),,,pending_verification
+fb_cbk_brch,sdg,series,unsdg,FB_CBK_BRCH,8.10.1,"Number of commercial bank branches per 100,000 adults",,,pending_verification
+fc_acc_ssid,sdg,series,unsdg,FC_ACC_SSID,9.3.2,Proportion of small-scale industries with a loan or line of credit (%),,,pending_verification
+fdi,sdg,series,unsdg,GF_FRN_FDI,17.3.1,Foreign direct investment (FDI) inflows (millions of United States dollars),,,pending_verification
+feasible,gho,indicator,xmart,MN_48,MN_48,National policy/guideline for treatment of young infants (0-59 days) with possible serious bacterial infection at primary health care facility when referral is not feasible,,,pending_verification
+fed,gho,indicator,xmart,CANUT_EBF,CANUT_EBF,Proportion of infants 0–5 months of age who are fed exclusively with breast milk,,,pending_verification
+fed,gho,indicator,xmart,MN_40,MN_40,National policy/guideline that recommends pre-term/low birthweight newborns should be fed breastmilk,,,pending_verification
+fee,gho,indicator,xmart,CC_24_a,CC_24_a,User fee exemptions for well child visits and growth monitoring for children,,,pending_verification
+fee,gho,indicator,xmart,CC_24_c,CC_24_c,User fee exemptions for sick child outpatient care,,,pending_verification
+fee,gho,indicator,xmart,CC_24_d,CC_24_d,User fee exemptions for paediatric inpatient care,,,pending_verification
+fee,gho,indicator,xmart,CC_25_a,CC_25_a,User fee exemptions for outpatient care visits for adolescents,,,pending_verification
+fee,gho,indicator,xmart,CC_25_b,CC_25_b,User fee exemptions for inpatient care visits for adolescents,,,pending_verification
+fee,gho,indicator,xmart,CC_25_h,CC_25_h,User fee exemptions for HPV vaccination for adolescents,,,pending_verification
+fee,gho,indicator,xmart,CC_38,CC_38,Fee for birth registration,,,pending_verification
+feed,gho,indicator,xmart,2022_OH_2.8.4,2022_OH_2.8.4,Country has laws or regulations on prescription and sale of medicated feed .,,,pending_verification
+feeding,gho,indicator,legacy,NLIS_NU_CA_041,NLIS_NU_CA_041,NLIS: Children with diarrhoea <5 y receiving oral rehydration therapy (ORT) and continued feeding (%),,,pending_verification
+feeding,gho,indicator,legacy,ort,ort,Children aged < 5 years with diarrhoea receiving oral rehydration therapy and continued feeding (%),,,pending_verification
+feel,sdg,indicator,unsdg,16.1.4,16.1.4,Proportion of population that feel safe walking alone around the area they live after dark,,,pending_verification
+feel,sdg,series,unsdg,VC_SNS_WALN_DRK,16.1.4,Proportion of population that feel safe walking alone around the area they live after dark (%),,,pending_verification
+felt,sdg,indicator,unsdg,10.3.1,10.3.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+felt,sdg,indicator,unsdg,16.b.1,16.b.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+felt,sdg,series,unsdg,VC_VOV_GDSD,10.3.1,"Proportion of population reporting having felt discriminated against, by grounds of discrimination, sex and disability (%)",,,pending_verification
+felt,sdg,series,unsdg,VC_VOV_GDSD,16.b.1,"Proportion of population reporting having felt discriminated against, by grounds of discrimination, sex and disability (%)",,,pending_verification
+female,gho,indicator,legacy,NTD_LEPR11,NTD_LEPR11,Number of female leprosy new cases,,,pending_verification
+female,gho,indicator,xmart,POP_SRBM,POP_SRBM,Sex ratio at birth (male births per female births),,,pending_verification
+female,gho,indicator,xmart,SH_STA_FGMS,SH_STA_FGMS,Proportion of women and girls aged 15-49 who have undergone female genital mutilation/cutting (SDG 5.3.2),,,pending_verification
+female,gho,indicator,legacy,SH_STA_FGMS,SH_STA_FGMS,Proportion of girls and women aged 15-49 years who have undergone female genital mutilation/cutting (FMG/C) (%),,,pending_verification
+female,gho,indicator,xmart,TB_ps_prev_mf_rr,TB_ps_prev_mf_rr,"Male: Female prevalence rate ratio (bacteriologically confirmed, ≥15 years)",,,pending_verification
+female,gho,indicator,xmart,TB_sb_mf_ratio,TB_sb_mf_ratio,Male to Female ratio among new and relapse TB cases,,,pending_verification
+female,sdg,indicator,unsdg,4.5.1,4.5.1,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",,,pending_verification
+female,sdg,indicator,unsdg,5.3.2,5.3.2,"Proportion of girls and women aged 15-49 years who have undergone female genital mutilation, by age",,,pending_verification
+female,sdg,series,unsdg,SG_DMK_PARLMP_LC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+female,sdg,series,unsdg,SG_DMK_PARLMP_UC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+female,sdg,series,unsdg,SH_STA_FGMS,5.3.2,"Proportion of girls and women aged 15-49 years who have undergone female genital mutilation, by age (%)",,,pending_verification
+females,gho,indicator,legacy,DEVICES23,DEVICES23,Total density per million females aged from 50 to 69 years old: Mammography units,,,pending_verification
+females,gho,indicator,xmart,WCAH_WBGW,WCAH_WBGW,Proportion of females 15-49 years who consider a husband to be justified in hitting or beating his wife,,,pending_verification
+fertility,gho,indicator,xmart,BD_TFFMLE,BD_TFFMLE,Total fertility rate (live births per woman),,,pending_verification
+fertility,gho,indicator,legacy,WHS9_95,WHS9_95,Total fertility rate (per woman),,,pending_verification
+fertility,gho,indicator,legacy,asfr1,asfr1,Adolescent fertility rate (per 1000 women aged 15-19 years),,,pending_verification
+fertility,gho,indicator,legacy,tfr,tfr,Total fertility rate (per woman),,,pending_verification
+fertilizer,gho,indicator,xmart,2022_EV_6.1.15,2022_EV_6.1.15,"Have risk assessments been conducted? [Dust, drift, and leaching following fertilizer applications]",,,pending_verification
+fertilizer,gho,indicator,xmart,2022_EV_6.2.15,2022_EV_6.2.15,"Are there legislation and/or regulation and policies to mitigate risks? [Dust, drift, and leaching following fertilizer applications]",,,pending_verification
+fertilizers,sdg,series,unsdg,AG_LND_FERTMG,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of management of fertilizers (%),,,pending_verification
+fever,ghe,cause,xmart,315,315,Yellow fever,,,pending_verification
+fever,gho,indicator,legacy,MDG_0000000014,MDG_0000000014,Children aged <5 years with fever who received treatment with any antimalarial (%),,,pending_verification
+fever,gho,indicator,legacy,NCD_CCS_rheum,NCD_CCS_rheum,Provision for secondary prevention of rheumatic fever and rheumatic heart disease in more than 50% of public sector health facilities,,,pending_verification
+fever,gho,indicator,legacy,NCD_CCS_rheumfollowup,NCD_CCS_rheumfollowup,Has systems for follow-up/recall to deliver long-term penicillin prophylaxis to patients with rheumatic fever and rheumatic heart disease,,,pending_verification
+fever,gho,indicator,legacy,NCD_CCS_rheumreg,NCD_CCS_rheumreg,Existence of a register of patients who had rheumatic fever and rheumatic heart disease,,,pending_verification
+fever,gho,indicator,legacy,VACCINECOVERAGE_YFV,VACCINECOVERAGE_YFV,Yellow fever vaccine (YFV) immunization coverage among 1-year olds (%),,,pending_verification
+fever,gho,indicator,xmart,WCAH_ACT,WCAH_ACT,Proportion of children under five with fever receiving ACT (first-line antimalarial drug),,,pending_verification
+fever,gho,indicator,xmart,WCAH_U5FHSM,WCAH_U5FHSM,Proportion of children under five years of age who had a fever and who had a finger or heel stick for malaria testing,,,pending_verification
+fever,gho,indicator,xmart,WCAH_U5FSC,WCAH_U5FSC,Proportion of children under five years of age with fever for whom advice or treatment was sought,,,pending_verification
+fever,gho,indicator,legacy,WHS3_50,WHS3_50,Yellow fever - number of reported cases,,,pending_verification
+fi_fsi_fsanl,sdg,series,unsdg,FI_FSI_FSANL,10.5.1,Non-performing loans to total gross loans (%),,,pending_verification
+fi_fsi_fsera,sdg,series,unsdg,FI_FSI_FSERA,10.5.1,Return on assets (%),,,pending_verification

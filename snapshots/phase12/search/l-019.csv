@@ -1,0 +1,76 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+live,gho,indicator,legacy,MDG_0000000026,MDG_0000000026,Maternal mortality ratio (per 100 000 live births),,,pending_verification
+live,gho,indicator,legacy,MDG_0000000032,MDG_0000000032,Maternal mortality ratio (per 100 000 live births) - Country reported estimates,,,pending_verification
+live,gho,indicator,xmart,MN_IRTSYR,MN_IRTSYR,Proportion of women with a live birth who received iron tablets or syrup during antenatal care,,,pending_verification
+live,gho,indicator,legacy,MORT_200,MORT_200,Deaths per 1 000 live births,,,pending_verification
+live,gho,indicator,legacy,POP_TOTAL_BIRTHS_NUM,POP_TOTAL_BIRTHS_NUM,Total number of live births,,,pending_verification
+live,gho,indicator,legacy,PRETERMBIRTH_RATE,PRETERMBIRTH_RATE,Preterm birth rate (per 100 live births),,,pending_verification
+live,gho,indicator,legacy,RateCS,RateCS,"Congenital syphilis rate per 100 000 live births, reported",,,pending_verification
+live,gho,indicator,legacy,UNICEF_PNCMOTHER,UNICEF_PNCMOTHER,Women age 15-49 years who received a health check within 2 days after delivery of their most recent live birth in the last 2 years (%),,,pending_verification
+live,gho,indicator,xmart,WHOSIS_000003,WHOSIS_000003,Neonatal mortality rate (per 1000 live births),,,pending_verification
+live,gho,indicator,legacy,WHOSIS_000003,WHOSIS_000003,Neonatal mortality rate (per 1000 live births),,,pending_verification
+live,gho,indicator,legacy,WHS_PBR,WHS_PBR,Preterm birth rate (per 100 live births),,,pending_verification
+live,gho,indicator,legacy,imr,imr,Infant mortality rate (deaths per 1000 live births),,,pending_verification
+live,gho,indicator,legacy,nmr,nmr,Neonatal mortality rate (deaths per 1000 live births),,,pending_verification
+live,gho,indicator,legacy,u5mr,u5mr,Under-five mortality rate (deaths per 1000 live births),,,pending_verification
+live,sdg,indicator,unsdg,16.1.4,16.1.4,Proportion of population that feel safe walking alone around the area they live after dark,,,pending_verification
+live,sdg,indicator,unsdg,9.1.1,9.1.1,Proportion of the rural population who live within 2 km of an all-season road,,,pending_verification
+live,sdg,series,unsdg,SH_DYN_IMRT,3.2.1,"Infant mortality rate (deaths per 1,000 live births)",child,,published
+live,sdg,series,unsdg,SH_DYN_MORT,3.2.1,"Under-five mortality rate, by sex (deaths per 1,000 live births)",child,,published
+live,sdg,series,unsdg,SH_DYN_NMRT,3.2.2,"Neonatal mortality rate (deaths per 1,000 live births)",neonatal,,published
+live,sdg,series,unsdg,SP_ROD_R2KM,9.1.1,Proportion of the rural population who live within 2 km of an all-season road,,,pending_verification
+live,sdg,series,unsdg,VC_SNS_WALN_DRK,16.1.4,Proportion of population that feel safe walking alone around the area they live after dark (%),,,pending_verification
+lived,ghe,measure,xmart,yld,yld,Years lived with disability,,,pending_verification
+lived,gho,indicator,legacy,FOODBORNE_YLD,FOODBORNE_YLD,Foodborne years lived with disability,,,pending_verification
+lived,gho,indicator,legacy,FOODBORNE_YLD_100K,FOODBORNE_YLD_100K,Foodborne years lived with disability per 100 000,,,pending_verification
+lived,gho,indicator,legacy,FOODBORNE_YLD_100K_GE5,FOODBORNE_YLD_100K_GE5,"Foodborne years lived with disability per 100 000, aged 5 years and above",,,pending_verification
+lived,gho,indicator,legacy,FOODBORNE_YLD_100K_LT5,FOODBORNE_YLD_100K_LT5,"Foodborne years lived with disability per 100 000, aged less than 5 years",,,pending_verification
+lived,gho,indicator,legacy,FOODBORNE_YLD_100K_TOTAL,FOODBORNE_YLD_100K_TOTAL,"Foodborne years lived with disability per 100 000, all ages",,,pending_verification
+lived,gho,indicator,legacy,FOODBORNE_YLD_CASE,FOODBORNE_YLD_CASE,Foodborne years lived with disability per case,,,pending_verification
+lived,gho,indicator,legacy,FOODBORNE_YLD_CASE_GE5,FOODBORNE_YLD_CASE_GE5,"Foodborne years lived with disability per case, aged 5 years and above",,,pending_verification
+lived,gho,indicator,legacy,FOODBORNE_YLD_CASE_LT5,FOODBORNE_YLD_CASE_LT5,"Foodborne years lived with disability per case, aged less than 5 years",,,pending_verification
+lived,gho,indicator,legacy,FOODBORNE_YLD_CASE_TOTAL,FOODBORNE_YLD_CASE_TOTAL,"Foodborne years lived with disability per case, all ages",,,pending_verification
+lived,gho,indicator,legacy,FOODBORNE_YLD_GE5,FOODBORNE_YLD_GE5,"Foodborne years lived with disability, aged 5 years and above",,,pending_verification
+lived,gho,indicator,legacy,FOODBORNE_YLD_LT5,FOODBORNE_YLD_LT5,"Foodborne years lived with disability, aged less than 5 years",,,pending_verification
+lived,gho,indicator,legacy,FOODBORNE_YLD_TOTAL,FOODBORNE_YLD_TOTAL,"Foodborne years lived with disability, all ages",,,pending_verification
+lived,gho,indicator,legacy,HAZARD_YLD_GE5,HAZARD_YLD_GE5,"Years lived with disability caused by hazards, aged 5 years and above",,,pending_verification
+lived,gho,indicator,legacy,HAZARD_YLD_LT5,HAZARD_YLD_LT5,"Years lived with disability caused by hazards, aged less than 5 years",,,pending_verification
+lived,gho,indicator,legacy,HAZARD_YLD_TOTAL,HAZARD_YLD_TOTAL,"Years lived with disability caused by hazards, all ages",,,pending_verification
+lived,gho,indicator,legacy,LIFE_0000000033,LIFE_0000000033,nLx - person-years lived between ages x and x+n,,,pending_verification
+lived,gho,indicator,legacy,LIFE_0000000034,LIFE_0000000034,Tx - person-years lived above age x,,,pending_verification
+livelihoods,sdg,series,unsdg,VC_DSR_PDLN,1.5.1,"Number of people whose livelihoods were disrupted or destroyed, attributed to disasters (number)",,,pending_verification
+livelihoods,sdg,series,unsdg,VC_DSR_PDLN,11.5.1,"Number of people whose livelihoods were disrupted or destroyed, attributed to disasters (number)",,,pending_verification
+livelihoods,sdg,series,unsdg,VC_DSR_PDLN,13.1.1,"Number of people whose livelihoods were disrupted or destroyed, attributed to disasters (number)",,,pending_verification
+liver,ghe,cause,xmart,1230,1230,Cirrhosis of the liver,,,pending_verification
+liver,ghe,cause,xmart,1234,1234,Other liver cirrhosis,,,pending_verification
+liver,ghe,cause,xmart,660,660,Liver cancer,,,pending_verification
+liver,ghe,cause,xmart,661,661,Liver cancer secondary to hepatitis B,,,pending_verification
+liver,ghe,cause,xmart,662,662,Liver cancer secondary to hepatitis C,,,pending_verification
+liver,ghe,cause,xmart,663,663,Liver cancer secondary to alcohol use,,,pending_verification
+liver,ghe,cause,xmart,664,664,Other liver cancer,,,pending_verification
+liver,gho,indicator,legacy,ORGANLIVERNUM,ORGANLIVERNUM,Liver transplants (absolute number),,,pending_verification
+liver,gho,indicator,legacy,ORGANLIVERRATE,ORGANLIVERRATE,Liver transplants (per million),,,pending_verification
+liver,gho,indicator,legacy,SA_0000001426,SA_0000001426,"Age-standardized DALYs, liver cancer, per 100,000",,,pending_verification
+liver,gho,indicator,legacy,SA_0000001427,SA_0000001427,"Age-standardized DALYs, liver cirrhosis, per 100,000",,,pending_verification
+liver,gho,indicator,legacy,SA_0000001445,SA_0000001445,"Age-standardized death rates, liver cancer, per 100,000",,,pending_verification
+liver,gho,indicator,legacy,SA_0000001446,SA_0000001446,"Age-standardized death rates, liver cirrhosis, per 100,000",,,pending_verification
+liver,gho,indicator,legacy,SA_0000001456,SA_0000001456,"Age-standardized death rates (15+ years), alcoholic liver disease, per 100,000",,,pending_verification
+liver,gho,indicator,legacy,SA_0000001457,SA_0000001457,"Liver cirrhosis, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+liver,gho,indicator,legacy,SA_0000001457_AA,SA_0000001457_AA,"Liver cirrhosis, alcohol-attributable, age-standardized death rates, per 100,000 population",,,pending_verification
+liver,gho,indicator,legacy,SA_0000001457_ARCHIVED,SA_0000001457_ARCHIVED,"Liver cirrhosis, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+liver,gho,indicator,legacy,SA_0000001466,SA_0000001466,"Hospital discharges, alcoholic liver disease, per 100,000",,,pending_verification
+liver,gho,indicator,legacy,SA_0000001741,SA_0000001741,"Alcohol-attributable fractions (15+), liver cirrhosis deaths (%)",,,pending_verification
+liver,gho,indicator,legacy,SA_0000001741_ARCHIVED,SA_0000001741_ARCHIVED,"Alcohol-attributable fractions (15+), liver cirrhosis deaths (%)",,,pending_verification
+liver,gho,indicator,legacy,SA_0000001825,SA_0000001825,"Regional prevalence, AAFs (15+), liver cirrhosis deaths (%)",,,pending_verification
+living,gho,indicator,xmart,AGE_CITYFRIEND,AGE_CITYFRIEND,Proportion of older people living in age-friendly cities and communities,,,pending_verification
+living,gho,indicator,xmart,AGE_OVER60PCTRES,AGE_OVER60PCTRES,Percentage of older people aged 60 or over living in rural and urban areas,,,pending_verification
+living,gho,indicator,xmart,AGE_RESIDE,AGE_RESIDE,Household living arrangements,,,pending_verification
+living,gho,indicator,legacy,AIR_3,AIR_3,Percentage of the total population living in cities > 100'000 inhabitants,,,pending_verification
+living,gho,indicator,legacy,AIR_3_1,AIR_3_1,Percent of urban inhabitants living in cities covered by PM measurements,,,pending_verification
+living,gho,indicator,legacy,GDO_q8x2_4,GDO_q8x2_4,Availability of activities of daily living support services in community for dementia,,,pending_verification
+living,gho,indicator,legacy,GDO_q8x3_4,GDO_q8x3_4,"Accessibility of activities of daily living support services in community for dementia [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+living,gho,indicator,legacy,GDO_q8x4_4,GDO_q8x4_4,"Majority provider of activities of daily living support services in community for dementia [public, private]",,,pending_verification
+living,gho,indicator,legacy,GDO_q8x5_4,GDO_q8x5_4,Estimated number of people receiving activities of daily living support services in community for dementia,,,pending_verification
+living,gho,indicator,legacy,GDO_q9x2_4,GDO_q9x2_4,Estimated number of people with dementia living in residential long-term care,,,pending_verification
+living,gho,indicator,legacy,HEPATITIS_HBV_LIVINGWITH_NUM,HEPATITIS_HBV_LIVINGWITH_NUM,People living with chronic hepatitis B (HBV) (number),,,pending_verification
+living,gho,indicator,legacy,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,People living with chronic hepatitis C (HCV) including cured (all ages) (adjusted number),,,pending_verification

@@ -1,0 +1,57 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+staff,gho,indicator,legacy,RSUD_81,RSUD_81,Clinical supervision of health care staff,,,pending_verification
+staff,gho,indicator,legacy,WCO_CORESTAFFCPCP_NUM,WCO_CORESTAFFCPCP_NUM,Number of WCO staff considered as core by the CPCP initiative,,,pending_verification
+staff,gho,indicator,legacy,WCO_CORESTAFFCPCP_PER100,WCO_CORESTAFFCPCP_PER100,Number of WCO staff considered as core by the CPCP initiative (%),,,pending_verification
+staff,gho,indicator,legacy,WCO_DISTRIBUTION_INTANDLOC_PER100,WCO_DISTRIBUTION_INTANDLOC_PER100,Gender distribution between international and local WCO staff,,,pending_verification
+staff,gho,indicator,xmart,WCO_TEAMCOMPOSITION_NUM,WCO_TEAMCOMPOSITION_NUM,"Team composition, number of staff",,,pending_verification
+staff,gho,indicator,legacy,WCO_TEAMCOMPOSITION_NUM,WCO_TEAMCOMPOSITION_NUM,"Team composition, number of staff",,,pending_verification
+staff,gho,indicator,legacy,WCO_TOTALSTAFFCO_NUM,WCO_TOTALSTAFFCO_NUM,"Total number of staff in country offices, by region",,,pending_verification
+staff,gho,indicator,legacy,WCO_TOTALSTAFFCO_PER100,WCO_TOTALSTAFFCO_PER100,"Total number of staff in country offices, by region (%)",,,pending_verification
+staff,gho,indicator,legacy,WCO_TYPEOFSTAFF_CO_PER100,WCO_TYPEOFSTAFF_CO_PER100,"Type of staff in country office, according to WCO typology (%)",,,pending_verification
+staffing,gho,indicator,legacy,WCO_STAFFING_GPW13_NUM,WCO_STAFFING_GPW13_NUM,WCO staffing under each GPW13 strategic priority,,,pending_verification
+stakeholder,gho,indicator,xmart,AGE_GS_FORUM,AGE_GS_FORUM,Percentage of countries with a national multi-stakeholder forum or committee on ageing and health,,,pending_verification
+stakeholder,gho,indicator,legacy,CCH_SURVEY_MULTISTAKEHOLDER_MECHANISM_EXISTS,CCH_SURVEY_MULTISTAKEHOLDER_MECHANISM_EXISTS,Existence of a multi-stakeholder mechanism on health and climate change,,,pending_verification
+stakeholder,sdg,indicator,unsdg,17.16.1,17.16.1,Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals,,,pending_verification
+stakeholder,sdg,series,unsdg,SG_PLN_MSTKSDG_P,17.16.1,"Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals, Provider (1 = YES; 0 = NO)",,,pending_verification
+stakeholder,sdg,series,unsdg,SG_PLN_MSTKSDG_R,17.16.1,"Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals, Recipient (1 = YES; 0 = NO)",,,pending_verification
+stakeholders,gho,indicator,legacy,SA_0000001712,SA_0000001712,Community-based interventions/projects involving stakeholders,,,pending_verification
+stakeholders,gho,indicator,legacy,SA_0000001723,SA_0000001723,Community-based interventions involving stakeholders,,,pending_verification
+stakeholders,gho,indicator,legacy,SA_0000001723_ARCHIVED,SA_0000001723_ARCHIVED,Community-based interventions involving stakeholders,,,pending_verification
+stamp,gho,indicator,legacy,SA_0000001549,SA_0000001549,Duty paid or excise stamp on alcohol container,,,pending_verification
+stamp,gho,indicator,legacy,SA_0000001549_ARCHIVED,SA_0000001549_ARCHIVED,Duty paid or excise stamp on alcohol container,,,pending_verification
+stamps,gho,indicator,legacy,R_admin_tax_stamps,R_admin_tax_stamps,Tax administration: Tax stamps applied on tobacco products,,,pending_verification
+stamps,gho,indicator,legacy,R_admin_tax_stamps_cig,R_admin_tax_stamps_cig,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on cigarettes",,,pending_verification
+stamps,gho,indicator,legacy,R_admin_tax_stamps_other,R_admin_tax_stamps_other,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on other tobacco products",,,pending_verification
+stamps,gho,indicator,legacy,W9_no_obscure_A,W9_no_obscure_A,Health warnings on cigarette packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+stamps,gho,indicator,legacy,W9_no_obscure_B,W9_no_obscure_B,Health warnings on other smoked tobacco packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+stamps,gho,indicator,legacy,W9_no_obscure_C,W9_no_obscure_C,Health warnings on smokeless tobacco packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+stand,gho,indicator,xmart,AGE_GS_LTCPOLICY,AGE_GS_LTCPOLICY,Percentage of countries that have a long-term care policy / plan / strategy / framework (stand-alone or integrated within an ageing and health plan),,,pending_verification
+stand,gho,indicator,legacy,MH_25,MH_25,Stand-alone policy or plan for mental health,,,pending_verification
+stand,gho,indicator,legacy,MH_3,MH_3,Stand-alone mental health legislation,,,pending_verification
+standard,gho,indicator,legacy,NCD_BMI_MINUS2A,NCD_BMI_MINUS2A,"Prevalence of thinness among children and adolescents, BMI < -2 standard deviations below the median (age-standardized estimate) (%)",,,pending_verification
+standard,gho,indicator,xmart,NCD_BMI_MINUS2C,NCD_BMI_MINUS2C,"Prevalence of thinness among children and adolescents, BMI < -2 standard deviations below the median (crude estimate) (%)",,,pending_verification
+standard,gho,indicator,legacy,NCD_BMI_MINUS2C,NCD_BMI_MINUS2C,"Thinness among children and adolescents, BMI-for-age < -2 standard deviations below the median (%)",,,pending_verification
+standard,gho,indicator,legacy,NCD_BMI_PLUS1A,NCD_BMI_PLUS1A,"Prevalence of overweight among children and adolescents, BMI > +1 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+standard,gho,indicator,xmart,NCD_BMI_PLUS1C,NCD_BMI_PLUS1C,Prevalence of overweight among adolescents aged 10-19 years (BMI > +1 standard deviations above the median (crude estimate)),,,pending_verification
+standard,gho,indicator,legacy,NCD_BMI_PLUS1C,NCD_BMI_PLUS1C,"Overweight among children and adolescents, BMI-for-age > +1 standard deviations above the median (crude estimate) (%)",,,pending_verification
+standard,gho,indicator,legacy,NCD_BMI_PLUS2A,NCD_BMI_PLUS2A,"Prevalence of obesity among children and adolescents, BMI > +2 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+standard,gho,indicator,legacy,NCD_BMI_PLUS2C,NCD_BMI_PLUS2C,"Obesity among children and adolescents, BMI-for-age > +2 standard deviations above the median (crude estimate) (%)",,,pending_verification
+standard,gho,indicator,legacy,SA_0000001650,SA_0000001650,"Standard drink measures, in grams per unit",,,pending_verification
+standard,gho,indicator,legacy,SA_0000001650_ARCHIVED,SA_0000001650_ARCHIVED,"Standard drink measures, in grams per unit",,,pending_verification
+standard,gho,indicator,legacy,SA_0000001734,SA_0000001734,Number of standard alcoholic drinks displayed on containers,,,pending_verification
+standard,gho,indicator,legacy,SA_0000001734_ARCHIVED,SA_0000001734_ARCHIVED,Number of standard alcoholic drinks displayed on containers,,,pending_verification
+standard,gho,indicator,legacy,SA_0000001768,SA_0000001768,Standard drink defined,,,pending_verification
+standard,gho,indicator,legacy,SA_0000001768_ARCHIVED,SA_0000001768_ARCHIVED,Standard drink defined,,,pending_verification
+standard,gho,indicator,legacy,TAXBEV_VATSPECIAL_LOHI,TAXBEV_VATSPECIAL_LOHI,Special VAT is lower or higher than standard VAT,,,pending_verification
+standard,gho,indicator,legacy,TAXBEV_VATSPECIAL_YN,TAXBEV_VATSPECIAL_YN,Special VAT (or sales tax) rate on non-alcoholic beverages (different from the standard VAT rate),,,pending_verification
+standard,gho,indicator,legacy,W26_plainSPACEpackaging_A,W26_plainSPACEpackaging_A,Plain packaging of cigarettes is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+standard,gho,indicator,legacy,W26_plain_packaging_A,W26_plain_packaging_A,Plain packaging of cigarettes is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+standard,gho,indicator,legacy,W26_plain_packaging_B,W26_plain_packaging_B,Plain packaging of other smoked tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+standard,gho,indicator,legacy,W26_plain_packaging_C,W26_plain_packaging_C,Plain packaging of smokeless tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+standard,sdg,indicator,unsdg,12.b.1,12.b.1,Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism sustainability,,,pending_verification
+standard,sdg,indicator,unsdg,2.2.1,2.2.1,Prevalence of stunting (height for age <-2 standard deviation from the median of the World Health Organization (WHO) Child Growth Standards) among children under 5 years of age,,,pending_verification
+standard,sdg,indicator,unsdg,2.2.2,2.2.2,"Prevalence of malnutrition (weight for height >+2 or <-2 standard deviation from the median of the WHO Child Growth Standards) among children under 5 years of age, by type (wasting and overweight)",,,pending_verification
+standard,sdg,series,unsdg,ER_CBD_SMTA,15.6.1,Total reported number of Standard Material Transfer Agreements (SMTAs) transferring plant genetic resources for food and agriculture to the country (number),,,pending_verification
+standard,sdg,series,unsdg,ST_EEV_ACCSEEA,12.b.1,Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism (SEEA tables),,,pending_verification
+standard,sdg,series,unsdg,ST_EEV_ACCTSA,12.b.1,Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism (Tourism Satellite Account tables),,,pending_verification
+standard,sdg,series,unsdg,ST_EEV_STDACCT,12.b.1,Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism (number of tables),,,pending_verification

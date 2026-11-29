@@ -1,0 +1,55 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+na,sdg,series,unsdg,ER_H2O_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in rural drinking-water supply, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+na,sdg,series,unsdg,ER_H2O_RURP,6.b.1,"Countries with users/communities participating in planning programs in rural drinking-water supply, by level of participation (3 = High; 2 = Moderate; 1 = Low; 0 = NA)",,,pending_verification
+na,sdg,series,unsdg,ER_WAT_PART,6.b.1,"Countries with users/communities participating in planning programs in water resources planning and management, by level of participation (3 = High; 2 = Moderate; 1 = Low; 0 = NA)",,,pending_verification
+na,sdg,series,unsdg,ER_WAT_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in water resources planning and management, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+nagoya,sdg,series,unsdg,ER_CBD_NAGOYA,15.6.1,Countries that are parties to the Nagoya Protocol (1 = YES; 0 = NO),,,pending_verification
+naloxone,gho,indicator,legacy,RSUD_450,RSUD_450,Pharmacotherapy with buprenorphine/naloxone,,,pending_verification
+naloxone,gho,indicator,legacy,RSUD_510,RSUD_510,Registration of naloxone for injection for opioid overdose,,,pending_verification
+naloxone,gho,indicator,legacy,RSUD_520,RSUD_520,Availability of naloxone,,,pending_verification
+naloxone,gho,indicator,legacy,RSUD_56,RSUD_56,Buprenorphine/naloxone used for the treatment of opioid dependence,,,pending_verification
+naloxone,gho,indicator,legacy,RSUD_57,RSUD_57,Buprenorphine/naloxone used for detoxification or maintenance,,,pending_verification
+naloxone,gho,indicator,legacy,RSUD_60,RSUD_60,Buprenorphine/naloxone provision in clinical and community-based settings,,,pending_verification
+naloxone,gho,indicator,legacy,RSUD_63,RSUD_63,Supervision requirements for buprenorphine/naloxone administration,,,pending_verification
+naloxone,gho,indicator,legacy,RSUD_66,RSUD_66,Prescription requirements for buprenorphine/naloxone,,,pending_verification
+name,gho,indicator,legacy,E12_brand_sharing,E12_brand_sharing,Ban on brand name of non-tobacco products used for tobacco product,,,pending_verification
+name,gho,indicator,legacy,E12_compliance,E12_compliance,Compliance of ban on brand name of non-tobacco products used for tobacco product,,,pending_verification
+name,gho,indicator,legacy,E_compl_e11,E_compl_e11,Compliance with ban on use of brand name of non-tobacco product for tobacco product (score),,,pending_verification
+name,gho,indicator,legacy,M_smkless_survey_title_adult,M_smkless_survey_title_adult,Name of survey of adults - smokeless,,,pending_verification
+name,gho,indicator,legacy,M_smkless_survey_title_youth,M_smkless_survey_title_youth,Name of survey of youth - smokeless,,,pending_verification
+name,gho,indicator,legacy,M_survey_title_adult,M_survey_title_adult,Name of survey of adults,,,pending_verification
+name,gho,indicator,legacy,M_survey_title_youth,M_survey_title_youth,Name of survey of youth,,,pending_verification
+name,gho,indicator,xmart,TB_is_e_dx_prct,TB_is_e_dx_prct,"Estimated proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP among estimated incident number of TB patients in the same period.Indicator name ​",,,pending_verification
+name,gho,indicator,legacy,W21_emissions_A,W21_emissions_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+name,gho,indicator,legacy,W21_emissions_B,W21_emissions_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+name,gho,indicator,legacy,W21_emissions_quant_A,W21_emissions_quant_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+name,gho,indicator,legacy,W21_emissions_quant_B,W21_emissions_quant_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+name,gho,indicator,legacy,W21_emissions_quant_C,W21_emissions_quant_C,Smokeless tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+name,gho,indicator,legacy,Yth_nonsmoked_svy_title,Yth_nonsmoked_svy_title,Name of latest youth prevalence survey (nonsmoked),,,pending_verification
+names,gho,indicator,legacy,E11_brand_stretching,E11_brand_stretching,Ban on non-tobacco goods AND services identified with tobacco brand names,,,pending_verification
+names,gho,indicator,legacy,E11_compliance,E11_compliance,Compliance of ban on non-tobacco goods AND services identified with tobacco brand names,,,pending_verification
+names,gho,indicator,legacy,E_compl_e12,E_compl_e12,Compliance with ban on indentifying non-tobacco products with tobacco brand names (score),,,pending_verification
+names,gho,indicator,legacy,W26_plainSPACEpackaging_A,W26_plainSPACEpackaging_A,Plain packaging of cigarettes is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+names,gho,indicator,legacy,W26_plain_packaging_A,W26_plain_packaging_A,Plain packaging of cigarettes is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+names,gho,indicator,legacy,W26_plain_packaging_B,W26_plain_packaging_B,Plain packaging of other smoked tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+names,gho,indicator,legacy,W26_plain_packaging_C,W26_plain_packaging_C,Plain packaging of smokeless tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+nasopharynx,ghe,cause,xmart,622,622,Nasopharynx,,,pending_verification
+nation,sdg,series,unsdg,TM_TAX_DMFN,17.12.1,"Average tariff applied by developed countries, most-favored nation status, by type of product (%)",,,pending_verification
+nation,sdg,series,unsdg,TM_TAX_WMFN,17.10.1,"Worldwide weighted tariff-average, most-favoured-nation status, by type of product (%)",,,pending_verification
+national,gho,indicator,xmart,2017_HH_7.1,2017_HH_7.1,National monitoring system for consumption and rational use of antimicrobials in human health,,,pending_verification
+national,gho,indicator,xmart,2017_HH_7.4,2017_HH_7.4,National surveillance system for antimicrobial resistance (AMR) in humans,,,pending_verification
+national,gho,indicator,xmart,2019_FA_7.5c,2019_FA_7.5c,National surveillance system for antimicrobial resistance (AMR) in food (animal and plant origin),,,pending_verification
+national,gho,indicator,xmart,2019_FA_7.7a,2019_FA_7.7a,National AMR Laboratory network in animal health and food safety sectors - Effective integration of laboratories in the AMR surveillance,,,pending_verification
+national,gho,indicator,xmart,2019_FA_7.7b,2019_FA_7.7b,National AMR Laboratory network in animal health and food safety sectors - Level of the standardization and harmonization of procedures among laboratories included in the AMR surveillance system,,,pending_verification
+national,gho,indicator,xmart,2019_FA_7.7c,2019_FA_7.7c,National AMR Laboratory network in animal health and food safety sectors - Relevance of diagnostic techniques used by laboratories included in the AMR surveillance system,,,pending_verification
+national,gho,indicator,xmart,2019_FA_7.7d,2019_FA_7.7d,National AMR Laboratory network in animal health and food safety sectors - Technical level of data management of the laboratory network in the AMR surveillance system,,,pending_verification
+national,gho,indicator,xmart,2020_HH_9.1.1,2020_HH_9.1.1,Adoption of “AWaRe” classification of antibiotics in the National Essential Medicines List,,,pending_verification
+national,gho,indicator,xmart,2021_EV_10.a,2021_EV_10.a,Has a national assessment of risks for residues of antimicrobial compounds and antimicrobial resistant pathogens in the environment been conducted?,,,pending_verification
+national,gho,indicator,xmart,2022_AH_4.5a,2022_AH_4.5a,National monitoring system for antimicrobials intended to be used in animals (terrestrial and aquatic) (sales/use),,,pending_verification
+national,gho,indicator,xmart,2022_AH_4.7,2022_AH_4.7,National surveillance system for antimicrobial resistance (AMR) in live terrestrial animals,,,pending_verification
+national,gho,indicator,xmart,2022_AH_4.8,2022_AH_4.8,National surveillance system for antimicrobial resistance (AMR) in live aquatic animals,,,pending_verification
+national,gho,indicator,xmart,2022_FA_5.2,2022_FA_5.2,National monitoring system for antimicrobial- pesticide use in plant production including bactericides and fungicides,,,pending_verification
+national,gho,indicator,xmart,2022_HH_3.4.6,2022_HH_3.4.6,Standardized AST guidelines used by the National Reference Bacteriology/AST Laboratory (NRBL) and by clinical bacteriology laboratories at all levels of the public health system,,,pending_verification
+national,gho,indicator,xmart,2022_HH_3.4.8,2022_HH_3.4.8,Country has developed a national list of essential in-vitro diagnostics that includes all essential AMR diagnostics,,,pending_verification
+national,gho,indicator,xmart,2022_OH_2.3.a,2022_OH_2.3.a,"If the national AMR plan has/or is about to expire, is the country in the process of revising the national AMR action plan or developing a new one?",,,pending_verification
+national,gho,indicator,xmart,2022_OH_2.3.b,2022_OH_2.3.b,Does the country have a monitoring and evaluation plan for the national AMR action plan?,,,pending_verification

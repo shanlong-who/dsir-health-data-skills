@@ -1,0 +1,55 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+household,gho,indicator,xmart,TB_pcs_risk_factors_or,TB_pcs_risk_factors_or,Risk factors associated with facing costs >20% of household income or expenditure due to TB,,,pending_verification
+household,gho,indicator,xmart,TB_ppm_prevtx_prct,TB_ppm_prevtx_prct,"Percentage of household contacts (or all close contacts) of a positive TB case who were started on TB preventive treatment, out of those eligible",,,pending_verification
+household,gho,indicator,xmart,TB_prevtx_cmplt_prct,TB_prevtx_cmplt_prct,Percentage of household contacts (or all close contacts) who completed TB preventive treatment during the reporting period,,,pending_verification
+household,sdg,indicator,unsdg,10.1.1,10.1.1,Growth rates of household expenditure or income per capita among the bottom 40 per cent of the population and the total population,,,pending_verification
+household,sdg,indicator,unsdg,3.8.2,3.8.2,Proportion of population with positive out-of-pocket household expenditures on health exceeding 40 per cent of household discretionary budget,,,pending_verification
+household,sdg,indicator,unsdg,3.9.1,3.9.1,Mortality rate attributed to household and ambient air pollution,,,pending_verification
+household,sdg,series,unsdg,SH_HAP_ASMORT,3.9.1,"Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)",,,pending_verification
+household,sdg,series,unsdg,SH_OOP_XPD_EARNNET40,3.8.2,"Proportion of the population with positive out-of-pocket household expenditure on health exceeding 40% of household discretionary budget, by location, quintile, type of household and characteristics of the head of household (%)",,,pending_verification
+household,sdg,series,unsdg,SH_STA_ASAIRP,3.9.1,"Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)",,,pending_verification
+household,sdg,series,unsdg,SI_HEI_TOTL,10.1.1,Growth rates of household expenditure or income per capita (%),,,pending_verification
+household,sdg,series,unsdg,SL_TLF_CHLDEC,8.7.1,"Proportion of children engaged in economic activity and household chores, by sex and age (%)",,,pending_verification
+households,gho,indicator,legacy,FINPROTECTION_CATA_CTPFHU_40_HH,FINPROTECTION_CATA_CTPFHU_40_HH,"Households with out-of-pocket payments greater than 40% of capacity to pay for health care (food, housing and utilities approach - developed by WHO/Europe) (%, national)",,,pending_verification
+households,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,"Households impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+households,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_P_HH,FINPROTECTION_IMP_BNLFHU_P_HH,"Households further impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+households,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_TOT_HH,FINPROTECTION_IMP_BNLFHU_TOT_HH,"Households pushed below or further below a relative poverty line (reflecting basic needs: food, housing, utilities - developed by WHO/Europe) by out-of-pocket payments (%, national)",,,pending_verification
+households,gho,indicator,xmart,MALARIA_HOUSEHOLDITNIRS,MALARIA_HOUSEHOLDITNIRS,Proportion of households with at least one insecticide-treated net (ITN) for every 2 people and/or sprayed by indoor residual spray (IRS) within the last 12 months,,,pending_verification
+households,gho,indicator,legacy,TB_cc_prct,TB_cc_prct,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB.,,,pending_verification
+households,gho,indicator,legacy,TB_cc_prct_DRTB,TB_cc_prct_DRTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DR-TB.,,,pending_verification
+households,gho,indicator,legacy,TB_cc_prct_DSTB,TB_cc_prct_DSTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DS-TB.,,,pending_verification
+households,gho,indicator,legacy,TB_cc_prct_Q1,TB_cc_prct_Q1,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q1 (lowest) income or expenditure quantile.,,,pending_verification
+households,gho,indicator,legacy,TB_cc_prct_Q2,TB_cc_prct_Q2,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q2 income or expenditure quantile.,,,pending_verification
+households,gho,indicator,legacy,TB_cc_prct_Q3,TB_cc_prct_Q3,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q3 income or expenditure quantile.,,,pending_verification
+households,gho,indicator,legacy,TB_cc_prct_Q4,TB_cc_prct_Q4,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q4 income or expenditure quantile.,,,pending_verification
+households,gho,indicator,legacy,TB_cc_prct_Q5,TB_cc_prct_Q5,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q5 (highest) income or expenditure quantile.,,,pending_verification
+households,gho,indicator,xmart,TB_pcs_below_poverty_prct,TB_pcs_below_poverty_prct,Percentage of TB-affected households living below international poverty line - before TB episode and during TB episode,,,pending_verification
+households,gho,indicator,xmart,TB_pcs_cat_total_mean,TB_pcs_cat_total_mean,Mean cost incurred by TB-affected households,,,pending_verification
+households,gho,indicator,xmart,TB_pcs_cc_prct,TB_pcs_cc_prct,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB,,,pending_verification
+households,gho,indicator,xmart,TB_pcs_socialeffect_prct,TB_pcs_socialeffect_prct,"Percent of TB-affected households experiencing social and economic consequences including food insecurity, divorce, job loss, interrupted schooling, social exclusion and any of them.",,,pending_verification
+households,sdg,indicator,unsdg,1.4.1,1.4.1,Proportion of population living in households with access to basic services,,,pending_verification
+households,sdg,series,unsdg,NE_CON_PRVT_KD_ZG,17.13.1,Annual growth of households and NPISHs final consumption expenditure (%),,,pending_verification
+households,sdg,series,unsdg,SD_MDP_ANDIHH,1.2.2,Average share of weighted deprivations of total households (intensity) (%),,,pending_verification
+households,sdg,series,unsdg,SD_MDP_MUHHC,1.2.2,Proportion of households living in multidimensional poverty (%),,,pending_verification
+households,sdg,series,unsdg,SI_COV_CHLD,1.3.1,"[ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",,,pending_verification
+housing,gho,indicator,legacy,FINPROTECTION_CATA_CTPFHU_40_HH,FINPROTECTION_CATA_CTPFHU_40_HH,"Households with out-of-pocket payments greater than 40% of capacity to pay for health care (food, housing and utilities approach - developed by WHO/Europe) (%, national)",,,pending_verification
+housing,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,"Households impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+housing,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_P_HH,FINPROTECTION_IMP_BNLFHU_P_HH,"Households further impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+housing,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_TOT_HH,FINPROTECTION_IMP_BNLFHU_TOT_HH,"Households pushed below or further below a relative poverty line (reflecting basic needs: food, housing, utilities - developed by WHO/Europe) by out-of-pocket payments (%, national)",,,pending_verification
+housing,gho,indicator,legacy,GDO_q10x2_HOSUE,GDO_q10x2_HOSUE,Availability of atleast one housing adjustment for people with dementia,,,pending_verification
+housing,gho,indicator,legacy,GDO_q5x1x1_6,GDO_q5x1x1_6,Identification of different sectors in dementia care coordination (Housing),,,pending_verification
+housing,gho,indicator,legacy,RSUD_680,RSUD_680,Special housing services for alcohol use disorders,,,pending_verification
+housing,gho,indicator,legacy,RSUD_690,RSUD_690,Special housing services for drug use disorders,,,pending_verification
+housing,gho,indicator,xmart,SG_REG_CENSUS,SG_REG_CENSUS,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100% birth registration and 80% death registration (SDG 17.19.2),,,pending_verification
+housing,gho,indicator,legacy,SG_REG_CENSUS,SG_REG_CENSUS,Proportion of countries that have conducted at least one population and housing census in the last 10 years (%),,,pending_verification
+housing,gho,indicator,legacy,SG_REG_CENSUSN,SG_REG_CENSUSN,Number of countries that have conducted at least one population and housing census in the last 10 years,,,pending_verification
+housing,gho,indicator,legacy,URBAN_POP_SLUM,URBAN_POP_SLUM,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+housing,sdg,indicator,unsdg,11.1.1,11.1.1,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+housing,sdg,indicator,unsdg,17.19.2,17.19.2,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100 per cent birth registration and 80 per cent death registration,,,pending_verification
+housing,sdg,series,unsdg,EN_LND_INDQTHSNG,11.1.1,Proportion of urban population living in inadequate housing (%),,,pending_verification
+housing,sdg,series,unsdg,SG_REG_CENSUS,17.19.2,Proportion of countries that have conducted at least one population and housing census in the last 10 years (%),,,pending_verification
+housing,sdg,series,unsdg,SG_REG_CENSUSN,17.19.2,Countries that have conducted at least one population and housing census in the last 10 years (1 = YES; 0 = NO),,,pending_verification
+housing,sdg,series,unsdg,VC_DSR_HOLH,1.5.2,Direct economic loss in the housing sector attributed to disasters (current United States dollars),,,pending_verification
+housing,sdg,series,unsdg,VC_DSR_HOLH,11.5.2,Direct economic loss in the housing sector attributed to disasters (current United States dollars),,,pending_verification
+how,gho,indicator,legacy,GOE_Q070,GOE_Q070,Strategy includes objectives as to how telehealth contributes to UHC,,,pending_verification
+how,gho,indicator,legacy,W16_number_hw_A,W16_number_hw_A,How many health warnings are approved by the law for cigarette packaging?,,,pending_verification

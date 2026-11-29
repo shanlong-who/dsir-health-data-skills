@@ -1,0 +1,77 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+ntds,gho,indicator,legacy,SDGNTDTREATMENT,SDGNTDTREATMENT,Reported number of people requiring interventions against NTDs,,,pending_verification
+ntp,gho,indicator,xmart,TB_is_e_dx_prct,TB_is_e_dx_prct,"Estimated proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP among estimated incident number of TB patients in the same period.Indicator name ​",,,pending_verification
+ntp,gho,indicator,xmart,TB_is_nrep_prct,TB_is_nrep_prct,"Proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP",,,pending_verification
+nuclear,gho,indicator,legacy,DEVICES11,DEVICES11,Total density per million population: Gamma camera or Nuclear medicine,,,pending_verification
+num,gho,indicator,xmart,TB_adm1_bacconf_num,TB_adm1_bacconf_num,TB_adm1_bacconf_num,,,pending_verification
+num,gho,indicator,xmart,TB_adm1_hivart_num,TB_adm1_hivart_num,TB_adm1_hivart_num,,,pending_verification
+num,gho,indicator,xmart,TB_adm1_hivpos_num,TB_adm1_hivpos_num,TB_adm1_hivpos_num,,,pending_verification
+num,gho,indicator,xmart,TB_adm1_hivtest_num,TB_adm1_hivtest_num,TB_adm1_hivtest_num,,,pending_verification
+num,gho,indicator,xmart,TB_adm1_rdst_num,TB_adm1_rdst_num,TB_adm1_rdst_num,,,pending_verification
+num,gho,indicator,xmart,TB_dst_rlt_num,TB_dst_rlt_num,TB_dst_rlt_num,,,pending_verification
+num,gho,indicator,xmart,TB_e_attr_risk_num,TB_e_attr_risk_num,TB_e_attr_risk_num,,,pending_verification
+num,gho,indicator,xmart,TB_mdr_num,TB_mdr_num,TB_mdr_num,,,pending_verification
+num,gho,indicator,xmart,TB_ppm_enrol_tx_num,TB_ppm_enrol_tx_num,TB_ppm_enrol_tx_num,,,pending_verification
+num,gho,indicator,xmart,TB_ppm_newinc_pulm_rdx_num,TB_ppm_newinc_pulm_rdx_num,TB_ppm_newinc_pulm_rdx_num,,,pending_verification
+num,gho,indicator,xmart,TB_ppm_newinc_rdx_num,TB_ppm_newinc_rdx_num,TB_ppm_newinc_rdx_num,,,pending_verification
+num,gho,indicator,xmart,TB_ppm_newrel_num,TB_ppm_newrel_num,TB_ppm_newrel_num,,,pending_verification
+num,gho,indicator,xmart,TB_ppm_presum_num,TB_ppm_presum_num,TB_ppm_presum_num,,,pending_verification
+num,gho,indicator,xmart,TB_ppm_prevtx_num,TB_ppm_prevtx_num,TB_ppm_prevtx_num,,,pending_verification
+num,gho,indicator,xmart,TB_ppm_providers_num,TB_ppm_providers_num,TB_ppm_providers_num,,,pending_verification
+num,gho,indicator,xmart,TB_ppm_rdst_num,TB_ppm_rdst_num,TB_ppm_rdst_num,,,pending_verification
+number,gho,indicator,xmart,AGE_OVER60,AGE_OVER60,Number of persons aged over 60 years or over (thousands),,,pending_verification
+number,gho,indicator,xmart,BD_NOB,BD_NOB,Number of births (thousands),,,pending_verification
+number,gho,indicator,xmart,CHILDDEATH5TO14,CHILDDEATH5TO14,Number of deaths among children 5 to 14 years of age,,,pending_verification
+number,gho,indicator,legacy,CHILDDEATH5TO14,CHILDDEATH5TO14,Number of deaths among children 5 to 14 years of age,,,pending_verification
+number,gho,indicator,legacy,CHILDMORT_DEATHS_10TO14,CHILDMORT_DEATHS_10TO14,Number of deaths among children ages 10 to 14 years,,,pending_verification
+number,gho,indicator,legacy,CHOLERA_0000000001,CHOLERA_0000000001,Number of reported cases of cholera,,,pending_verification
+number,gho,indicator,legacy,CHOLERA_0000000002,CHOLERA_0000000002,Number of reported deaths from cholera,,,pending_verification
+number,gho,indicator,xmart,CM_01,CM_01,Number of deaths among children under-five,,,pending_verification
+number,gho,indicator,legacy,CM_01,CM_01,Number of under-five deaths,,,pending_verification
+number,gho,indicator,xmart,CM_02,CM_02,Number of infant deaths (between birth and 11 months),,,pending_verification
+number,gho,indicator,legacy,CM_02,CM_02,Number of infant deaths,,,pending_verification
+number,gho,indicator,xmart,CM_03,CM_03,Number of neonatal deaths (0 to 27 days),,,pending_verification
+number,gho,indicator,legacy,CM_03,CM_03,Number of neonatal deaths,,,pending_verification
+number,gho,indicator,xmart,CM_04,CM_04,Number of deaths among children ages 5 to 9 years,,,pending_verification
+number,gho,indicator,legacy,CM_04,CM_04,Number of deaths among children ages 5 to 9 years,,,pending_verification
+number,gho,indicator,xmart,COVID_CASES_CONFIRMED_CUMULATIVE,COVID_CASES_CONFIRMED_CUMULATIVE,Number of COVID-19 cases reported to WHO (cumulative total),,,pending_verification
+number,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW,COVID_CASES_CONFIRMED_NEW,Number of COVID-19 cases reported to WHO,,,pending_verification
+number,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_EPIWEEK,COVID_CASES_CONFIRMED_NEW_EPIWEEK,Number of weekly COVID-19 cases reported to WHO,,,pending_verification
+number,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS,Number of COVID-19 cases reported to WHO,,,pending_verification
+number,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS,Number of COVID-19 cases reported to WHO,,,pending_verification
+number,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS,Number of New COVID-19 cases (in the previous 28 days),,,pending_verification
+number,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,Number of New COVID-19 cases (in the previous 28 days per 100 000 population),,,pending_verification
+number,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,Percentage change in number of COVID-19 cases last 7 days vs previous 7 days (per 100 000),,,pending_verification
+number,gho,indicator,xmart,COVID_CASES_COUNTRIES_REPORTING,COVID_CASES_COUNTRIES_REPORTING,Number of countries reporting COVID-19 case data to WHO (time series),,,pending_verification
+number,gho,indicator,xmart,COVID_DEATHS_COUNTRIES_REPORTING,COVID_DEATHS_COUNTRIES_REPORTING,Number of countries reporting COVID-19 death data to WHO (time series),,,pending_verification
+number,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE,COVID_DEATHS_CUMULATIVE,Number of COVID-19 deaths reported to WHO (cumulative total),,,pending_verification
+number,gho,indicator,xmart,COVID_DEATHS_NEW,COVID_DEATHS_NEW,Number of COVID-19 deaths reported to WHO,,,pending_verification
+number,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK,COVID_DEATHS_NEW_EPIWEEK,Number of weekly COVID-19 deaths reported to WHO,,,pending_verification
+number,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_28DAYS,COVID_DEATHS_NEW_LAST_28DAYS,Number of COVID-19 deaths reported to WHO,,,pending_verification
+number,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_7DAYS,COVID_DEATHS_NEW_LAST_7DAYS,Number of COVID-19 deaths reported to WHO,,,pending_verification
+number,gho,indicator,xmart,COVID_DEATHS_NEW_PREVIOUS_28DAYS,COVID_DEATHS_NEW_PREVIOUS_28DAYS,Number of New COVID-19 deaths (in the previous 28 days),,,pending_verification
+number,gho,indicator,xmart,COVID_HOSP_LAST_28DAYS,COVID_HOSP_LAST_28DAYS,Number of hospitalizations due to SARS-CoV-2 in last 28 days,,,pending_verification
+number,gho,indicator,xmart,COVID_ICU_LAST_28DAYS,COVID_ICU_LAST_28DAYS,Number of ICU admissions due to SARS-CoV-2 in last 28 days,,,pending_verification
+number,gho,indicator,xmart,COVID_NEW_HOSP,COVID_NEW_HOSP,Number of new hospitalizations due to SARS-CoV-2,,,pending_verification
+number,gho,indicator,xmart,COVID_NEW_ICU,COVID_NEW_ICU,Number of new ICU admissions due to SARS-CoV-3,,,pending_verification
+number,gho,indicator,xmart,COVID_SC2_NEGATIVE,COVID_SC2_NEGATIVE,Number of SARS-CoV-2 negative samples,,,pending_verification
+number,gho,indicator,xmart,COVID_SC2_POSITIVE,COVID_SC2_POSITIVE,Number of SARS-CoV-2 positive samples,,,pending_verification
+number,gho,indicator,xmart,COVID_SC2_PROCESSED,COVID_SC2_PROCESSED,Number of SARS-CoV-2 processed samples,,,pending_verification
+number,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_CUMULATIVE,COVID_VARIANT_COUNTRIES_CUMULATIVE,Number of countries where SARS-CoV-2 variant is found (Cumulative),,,pending_verification
+number,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_LAST_28DAYS,COVID_VARIANT_COUNTRIES_LAST_28DAYS,Number of countries where SARS-CoV-2 variant is found (Last 28 days),,,pending_verification
+number,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_PER_WEEK,COVID_VARIANT_COUNTRIES_PER_WEEK,Number of countries where SARS-CoV-2 variant is found (Per Week),,,pending_verification
+number,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_CUMULATIVE,COVID_VARIANT_SEQUENCES_CUMULATIVE,"Number of sequences of the SARS-CoV-2, by variant (Cumulative)",,,pending_verification
+number,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_LAST_28DAYS,COVID_VARIANT_SEQUENCES_LAST_28DAYS,"Number of sequences of the SARS-CoV-2, by variant (Last 28 days)",,,pending_verification
+number,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_PER_WEEK,COVID_VARIANT_SEQUENCES_PER_WEEK,"Number of sequences of the SARS-CoV-2, by variant (Per Week)",,,pending_verification
+number,gho,indicator,legacy,CaseCS,CaseCS,"Congenital syphilis number of cases, reported",,,pending_verification
+number,gho,indicator,xmart,DEATHADO,DEATHADO,Number of deaths among adolescents (10 to 19 years of age),,,pending_verification
+number,gho,indicator,legacy,DEATHADO,DEATHADO,Number of deaths among adolescents (10 to 19 years of age),,,pending_verification
+number,gho,indicator,xmart,GASPTIAZM,GASPTIAZM,Number of isolates tested for azithromycin,,,pending_verification
+number,gho,indicator,legacy,GASPTIAZM,GASPTIAZM,Number of isolates tested for azithromycin,,,pending_verification
+number,gho,indicator,xmart,GASPTICFM,GASPTICFM,Number of isolates tested for cefixime,,,pending_verification
+number,gho,indicator,legacy,GASPTICFM,GASPTICFM,Number of isolates tested for cefixime,,,pending_verification
+number,gho,indicator,xmart,GASPTICIP,GASPTICIP,Number of isolates tested for ciprofloxacin,,,pending_verification
+number,gho,indicator,legacy,GASPTICIP,GASPTICIP,Number of isolates tested for ciprofloxacin,,,pending_verification
+number,gho,indicator,xmart,GASPTICRO,GASPTICRO,Number of isolates tested for ceftriaxone,,,pending_verification
+number,gho,indicator,legacy,GASPTICRO,GASPTICRO,Number of isolates tested for ceftriaxone,,,pending_verification
+number,gho,indicator,xmart,GASPTIESC,GASPTIESC,Number of isolates tested for extended-spectrum cephalosporins,,,pending_verification

@@ -1,0 +1,70 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+population,gho,indicator,legacy,GHE_DALYRATE,GHE_DALYRATE,Disability-adjusted life years (DALYs) (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,GHE_YLDRATE,GHE_YLDRATE,Years of healthy life lost due to disability (YLDs) (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,GHE_YLLRATE,GHE_YLLRATE,Years of life lost from mortality (YLLs) (per 100 000 population),,,pending_verification
+population,gho,indicator,xmart,HA_HIVP_HIV,HA_HIVP_HIV,Age distribution of population,,,pending_verification
+population,gho,indicator,legacy,HEPATITIS_DEATHS_RATE,HEPATITIS_DEATHS_RATE,Hepatitis - Deaths caused by chronic hepatitis B and C (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,HEPATITIS_HBV_PREVALENCE_PER100,HEPATITIS_HBV_PREVALENCE_PER100,Prevalence of chronic hepatitis B (HBV) in the general population (%),,,pending_verification
+population,gho,indicator,legacy,HEPATITIS_HCV_PREVALENCE_PER100,HEPATITIS_HCV_PREVALENCE_PER100,Prevalence of chronic hepatitis C (HCV) ) in the general population (%),,,pending_verification
+population,gho,indicator,legacy,HEPB_HBSAG_CARRIER,HEPB_HBSAG_CARRIER,Hepatitis B surface antigen (HBsAG) carriers (per 100 000 population),,,pending_verification
+population,gho,indicator,xmart,HE_FP_CHE,HE_FP_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+population,gho,indicator,xmart,HE_FP_PPP,HE_FP_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+population,gho,indicator,xmart,HE_UNDER5_CHE,HE_UNDER5_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+population,gho,indicator,xmart,HE_UNDER5_PPP,HE_UNDER5_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+population,gho,indicator,legacy,HIV_0000000008,HIV_0000000008,"Testing and counselling facilities, estimated number per 100 000 adult population",,,pending_verification
+population,gho,indicator,legacy,HIV_0000000028,HIV_0000000028,"HIV tests performed where results were received by a person (testing volume), estimated number per 1000 population",,,pending_verification
+population,gho,indicator,xmart,HPOP_HEALTHIER,HPOP_HEALTHIER,Overall HPOP Population healthier,,,pending_verification
+population,gho,indicator,xmart,HPOP_HEALTHIER_CONTRIBUTION,HPOP_HEALTHIER_CONTRIBUTION,Overall HPOP Population healthier,,,pending_verification
+population,gho,indicator,xmart,HPOP_HEALTHIER_PERCENT,HPOP_HEALTHIER_PERCENT,Population healthier (Percent),,,pending_verification
+population,gho,indicator,legacy,HRH_25,HRH_25,Pharmaceutical personnel density (per 1000 population),,,pending_verification
+population,gho,indicator,legacy,HRH_26,HRH_26,Physicians density (per 1000 population),,,pending_verification
+population,gho,indicator,legacy,HRH_27,HRH_27,Laboratory health workers density (per 1000 population),,,pending_verification
+population,gho,indicator,legacy,HRH_28,HRH_28,Dentistry personnel density (per 1000 population),,,pending_verification
+population,gho,indicator,legacy,HRH_29,HRH_29,Community and traditional health workers density (per 1000 population),,,pending_verification
+population,gho,indicator,legacy,HRH_30,HRH_30,Other health workers density (per 1000 population),,,pending_verification
+population,gho,indicator,legacy,HRH_31,HRH_31,Environmental and public health workers density (per 1000 population),,,pending_verification
+population,gho,indicator,legacy,HRH_32,HRH_32,Health management & support workers density (per 1000 population),,,pending_verification
+population,gho,indicator,legacy,HRH_33,HRH_33,Nursing and midwifery personnel density (per 1000 population),,,pending_verification
+population,gho,indicator,legacy,HRH_40,HRH_40,Biomedical engineers density (per 10 000 population),,,pending_verification
+population,gho,indicator,legacy,HRH_45,HRH_45,Biomedical technicians density (per 10 000 population),,,pending_verification
+population,gho,indicator,xmart,HWF_0001,HWF_0001,Density of physicians (per 10 000 population),,,pending_verification
+population,gho,indicator,xmart,HWF_0006,HWF_0006,Density of nursing and midwifery personnel (per 10 000 population),,,pending_verification
+population,gho,indicator,xmart,HWF_0010,HWF_0010,Density of dentistry personnel (per 10 000 population),,,pending_verification
+population,gho,indicator,xmart,HWF_0014,HWF_0014,Density of pharmaceutical personnel (per 10 000 population),,,pending_verification
+population,gho,indicator,legacy,LEPTO_DALY100K,LEPTO_DALY100K,Disability-adjusted life years (DALYs) (per 100 000 population) due to leptospirosis,,,pending_verification
+population,gho,indicator,legacy,LEPTO_MORBIDITY,LEPTO_MORBIDITY,Estimated leptospirosis incidence (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,LEPTO_MORTALITY,LEPTO_MORTALITY,Estimated leptospirosis deaths (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,LEPTO_YLD100K,LEPTO_YLD100K,Years of healthy life lost to disability (YLDs) (per 100 000 population) due to leptospirosis,,,pending_verification
+population,gho,indicator,legacy,LEPTO_YLL100K,LEPTO_YLL100K,Years of life lost (YLLs) (per 100 000 population) due to leptospirosis,,,pending_verification
+population,gho,indicator,legacy,M2_adult_representative,M2_adult_representative,Most recent survey among adults was representative of the national population,,,pending_verification
+population,gho,indicator,legacy,M5_youth_representative,M5_youth_representative,Most recent school-based survey among adolescents was representative of the national population,,,pending_verification
+population,gho,indicator,legacy,MALARIA005,MALARIA005,Malaria incidence per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,MALARIA_EST_INCIDENCE,MALARIA_EST_INCIDENCE,Malaria incidence (per 1000 population at risk),,,pending_verification
+population,gho,indicator,legacy,MALARIA_EST_INCIDENCE,MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),,,pending_verification
+population,gho,indicator,xmart,MALARIA_EST_MORTALITY,MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,MALARIA_EST_MORTALITY,MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),,,pending_verification
+population,gho,indicator,xmart,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+population,gho,indicator,legacy,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+population,gho,indicator,legacy,MALARIA_ITN_USE,MALARIA_ITN_USE,Malaria ITN use: Population in malaria-endemic areas who slept under an insecticide-treated bed net (ITN) the previous night (%),,,pending_verification
+population,gho,indicator,legacy,MDG_0000000016,MDG_0000000016,Deaths due to malaria (per 100 000 population),,,pending_verification
+population,gho,indicator,xmart,MDG_0000000017,MDG_0000000017,Estimated TB mortality rates in HIV-negative people (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,MDG_0000000017,MDG_0000000017,Deaths due to tuberculosis among HIV-negative people (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,MDG_0000000018,MDG_0000000018,Deaths due to tuberculosis among HIV-positive people (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,MDG_0000000019,MDG_0000000019,Prevalence of HIV among adults aged >=15 years (per 100 000 population),,,pending_verification
+population,gho,indicator,xmart,MDG_0000000020,MDG_0000000020,Tuberculosis incidence (per 100 000 population),tb,,published
+population,gho,indicator,legacy,MDG_0000000020,MDG_0000000020,Incidence of tuberculosis (per 100 000 population per year),,,pending_verification
+population,gho,indicator,legacy,MDG_0000000021,MDG_0000000021,Population aged 15-24 years with comprehensive correct knowledge of HIV/AIDS (%),,,pending_verification
+population,gho,indicator,legacy,MDG_0000000023,MDG_0000000023,Prevalence of tuberculosis (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,MH_12,MH_12,Age-standardized suicide rates (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,MORT_400,MORT_400,Deaths per 100 000 population,,,pending_verification
+population,gho,indicator,legacy,MORT_700,MORT_700,Projection of deaths per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,MSM_PSE_NUM,MSM_PSE_NUM,Men who have sex with men: Population size estimate (number),,,pending_verification
+population,gho,indicator,legacy,MSM_PSE_NUM,MSM_PSE_NUM,Men who have sex with men: Population size estimate (number),,,pending_verification
+population,gho,indicator,legacy,NCD_CCS_CancerRegNational,NCD_CCS_CancerRegNational,Existence of population-based cancer registry,,,pending_verification
+population,gho,indicator,legacy,NCD_CCS_PBCR,NCD_CCS_PBCR,Existence of population-based cancer registry,,,pending_verification
+population,gho,indicator,legacy,NCD_CCS_SaltPol,NCD_CCS_SaltPol,Existence of any policies to reduce population salt consumption,,,pending_verification
+population,gho,indicator,legacy,NTD_7,NTD_7,"Population in areas that warrant treatment with antibiotics, facial cleanliness and environmental improvement for elimination of trachoma as a public health problem",,,pending_verification
+population,gho,indicator,legacy,NTD_LEPR13,NTD_LEPR13,New leprosy child case detection rate (less than 15 years of age) per 1 000 000 child population,,,pending_verification
+population,gho,indicator,legacy,NTD_LEPR2,NTD_LEPR2,New leprosy case detection rate per 1 000 000 population,,,pending_verification
+population,gho,indicator,legacy,NTD_LEPR4,NTD_LEPR4,Leprosy registered prevalence rate per 1 000 000 population,,,pending_verification
+population,gho,indicator,legacy,NTD_LEPR7,NTD_LEPR7,Leprosy - New leprosy cases with G2D rate per 1 000 000 population,,,pending_verification

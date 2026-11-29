@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+treatment,gho,indicator,legacy,TB_c_new_tsr,TB_c_new_tsr,Tuberculosis treatment success rate: new TB cases (%),,,pending_verification
+treatment,gho,indicator,legacy,TB_c_nrr_tsr,TB_c_nrr_tsr,Tuberculosis treatment success rate: rifampicin-susceptible TB treatment (%),,,pending_verification
+treatment,gho,indicator,legacy,TB_c_ret_tsr,TB_c_ret_tsr,Tuberculosis treatment success rate: previously treated TB cases (%),,,pending_verification
+treatment,gho,indicator,legacy,TB_c_tbhiv_tsr,TB_c_tbhiv_tsr,Tuberculosis treatment success rate: HIV-positive TB cases (%),,,pending_verification
+treatment,gho,indicator,legacy,TB_c_xdr_tsr,TB_c_xdr_tsr,Tuberculosis treatment success rate: XDR-TB cases (%),,,pending_verification
+treatment,gho,indicator,legacy,TB_conf_mdr_tx_pct,TB_conf_mdr_tx_pct,Confirmed cases of MDR-TB started treatment for MDR-TB (%),,,pending_verification
+treatment,gho,indicator,xmart,TB_drs_risk_factors_or,TB_drs_risk_factors_or,"Risk factors associated with RR/MDR-TB, including treatment history, age, HIV status and sex",,,pending_verification
+treatment,gho,indicator,xmart,TB_e_tx_coverage_prct,TB_e_tx_coverage_prct,TB treatment coverage,,,pending_verification
+treatment,gho,indicator,legacy,TB_effective_treatment_coverage,TB_effective_treatment_coverage,Tuberculosis effective treatment coverage (%),,,pending_verification
+treatment,gho,indicator,xmart,TB_hiv_all_tpt_completed_prct,TB_hiv_all_tpt_completed_prct,Percentage of people living with HIV who completed TB preventive treatment,,,pending_verification
+treatment,gho,indicator,legacy,TB_new_clindx,TB_new_clindx,"New or unknown treatment history cases: Pulmonary, clinically diagnosed",,,pending_verification
+treatment,gho,indicator,legacy,TB_new_labconf,TB_new_labconf,"New or unknown treatment history cases: Pulmonary, bacteriologically confirmed",,,pending_verification
+treatment,gho,indicator,legacy,TB_newret_oth,TB_newret_oth,Treatment history unknown,,,pending_verification
+treatment,gho,indicator,xmart,TB_outcome_all_prct,TB_outcome_all_prct,Percentage of all TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+treatment,gho,indicator,xmart,TB_outcome_newrel_prct,TB_outcome_newrel_prct,Treatment success rate among people diagnosed with a new episode of TB and treated for drug-susceptible TB,,,pending_verification
+treatment,gho,indicator,xmart,TB_outcome_prexdr_prct,TB_outcome_prexdr_prct,Percentage of pre-XDR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+treatment,gho,indicator,xmart,TB_outcome_rr_prct,TB_outcome_rr_prct,Percentage of RR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+treatment,gho,indicator,xmart,TB_outcome_tbhiv_prct,TB_outcome_tbhiv_prct,Percentage of TB/HIV patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+treatment,gho,indicator,xmart,TB_pcs_cost_category_prct,TB_pcs_cost_category_prct,Total cost by cost categories (including Direct medical costs for TB care of care expressed as percentage of total cost Direct non-medica costs of care seeking and TB treatment expressed as percentage of total cost Indirect costs of care seeking and TB treatment expressed as percentage of total costs),,,pending_verification
+treatment,gho,indicator,xmart,TB_ppm_prevtx_prct,TB_ppm_prevtx_prct,"Percentage of household contacts (or all close contacts) of a positive TB case who were started on TB preventive treatment, out of those eligible",,,pending_verification
+treatment,gho,indicator,xmart,TB_prevtx_cmplt_prct,TB_prevtx_cmplt_prct,Percentage of household contacts (or all close contacts) who completed TB preventive treatment during the reporting period,,,pending_verification
+treatment,gho,indicator,xmart,TB_prevtx_num,TB_prevtx_num,Number of people started on TB preventive treatment,,,pending_verification
+treatment,gho,indicator,xmart,TB_prevtx_short_rifamycin_num,TB_prevtx_short_rifamycin_num,Number of individuals started on shorter TB preventive treatment regimens containing rifampicin or rifapentine,,,pending_verification
+treatment,gho,indicator,xmart,TB_ps_current_tx_bctb_pct,TB_ps_current_tx_bctb_pct,Percentage bacteriologically confirmed TB cases detected by the survey who were currently on TB treatment,,,pending_verification
+treatment,gho,indicator,xmart,TB_ps_current_tx_bysector_pct,TB_ps_current_tx_bysector_pct,"Percent of survey participants currently on TB treatment by public, private and other sectors among all who participants currenlty on TB treatment",,,pending_verification
+treatment,gho,indicator,legacy,TB_ret_tad,TB_ret_tad,Retreatment cases: treatment after default (pulmonary smear and/or culture positive),,,pending_verification
+treatment,gho,indicator,legacy,TB_ret_taf,TB_ret_taf,Retreatment cases: treatment after failure (pulmonary smear and/or culture positive),,,pending_verification
+treatment,gho,indicator,xmart,TB_sb_not_to_num,TB_sb_not_to_num,TB notification VS treatment outcome cohort,,,pending_verification
+treatment,gho,indicator,legacy,TOBACCO_MPOWER_O1_TREATMENTSUPPORT,TOBACCO_MPOWER_O1_TREATMENTSUPPORT,Tobacco Offer help: O1 Support for treatment of tobacco dependence / Availability of smoking cessation support,,,pending_verification
+treatment,gho,indicator,legacy,UHC_TB_DT,UHC_TB_DT,Tuberculosis detection and treatment,,,pending_verification
+treatment,gho,indicator,xmart,WCAH_U5FSC,WCAH_U5FSC,Proportion of children under five years of age with fever for whom advice or treatment was sought,,,pending_verification
+treatment,gho,indicator,legacy,WHS4_108,WHS4_108,Children aged <5 years with ARI symptoms who took antibiotic treatment (%),,,pending_verification
+treatment,sdg,indicator,unsdg,12.4.2,12.4.2,"(a) Hazardous waste generated per capita; and (b) proportion of hazardous waste treated, by type of treatment",,,pending_verification
+treatment,sdg,indicator,unsdg,3.5.1,3.5.1,"Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders",,,pending_verification
+treatment,sdg,series,unsdg,EN_HAZ_TREATV,12.4.2,"Hazardous waste treated, by type of treatment (Tonnes)",,,pending_verification
+treatment,sdg,series,unsdg,EN_MWT_TREATR,12.4.2,"Proportion of municipal waste treated, by type of treatment (%)",,,pending_verification
+treatment,sdg,series,unsdg,EN_MWT_TREATV,12.4.2,Municipal waste treated by type of treatment (Tonnes),,,pending_verification
+treatment,sdg,series,unsdg,SH_LGR_ACSRHEC11,5.6.2,"(S.4.C.11) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 11: HIV Treatment and Care Services (%)",,,pending_verification
+treatment,sdg,series,unsdg,SH_SUD_TREAT,3.5.1,"Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders (%)",,,pending_verification
+treaty,gho,indicator,xmart,CRC,CRC,Country has ratified the Convention on the Rights of the Child<br>(UN Treaty Body Database),,,pending_verification
+treaty,sdg,series,unsdg,ER_CBD_ORSPGRFA,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported through the Online Reporting System on Compliance of the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO)",,,pending_verification
+treaty,sdg,series,unsdg,ER_CBD_PTYPGRFA,15.6.1,Countries that are contracting Parties to the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO),,,pending_verification
+trematodes,ghe,cause,xmart,362,362,Food-bourne trematodes,,,pending_verification
+trend,gho,indicator,legacy,R_afford_trend_growth_rate,R_afford_trend_growth_rate,Affordability - trend growth rate,,,pending_verification
+trend,gho,indicator,legacy,SA_0000001467,SA_0000001467,Perceived trend in alcohol-related harm and consequences,,,pending_verification
+trend,gho,indicator,legacy,SA_0000001680,SA_0000001680,Perceived trend in production,,,pending_verification
+trend,gho,indicator,legacy,SA_0000001681,SA_0000001681,Perceived trend in imports,,,pending_verification
+trend,gho,indicator,legacy,SA_0000001682,SA_0000001682,Perceived trend in sales,,,pending_verification
+trend,gho,indicator,legacy,SA_0000001683,SA_0000001683,Perceived trend in exports,,,pending_verification
+trend,sdg,series,unsdg,AG_LND_SUST_PRXTS,2.4.1,"[PROXY] Progress toward productive and sustainable agriculture, trend score",,,pending_verification
+trials,gho,indicator,legacy,GDO_q19x3,GDO_q19x3,Availability of investigational pharmaceutical trials for dementia,,,pending_verification
+trials,gho,indicator,legacy,GDO_q19x3x1_1,GDO_q19x3x1_1,Number of investigational pharmaceutical trials for dementia,,,pending_verification
+trichiasis,gho,indicator,legacy,NTD_TRA5,NTD_TRA5,Number of people operated for trachomatous trichiasis,,,pending_verification
+trichomoniasis,ghe,cause,xmart,80,80,Trichomoniasis,,,pending_verification
+trichomoniasis,gho,indicator,legacy,STI_TRICHOMONIASIS_INCIDENCE_PER1000,STI_TRICHOMONIASIS_INCIDENCE_PER1000,Incident cases of trichomoniasis in individuals (per 1000),,,pending_verification
+trichomoniasis,gho,indicator,legacy,STI_TRICHOMONIASIS_INCIDENTCASES,STI_TRICHOMONIASIS_INCIDENTCASES,Incident cases of trichomoniasis in individuals (in thousands),,,pending_verification
+trichomoniasis,gho,indicator,legacy,STI_TRICHOMONIASIS_PREVALENCE_PER100,STI_TRICHOMONIASIS_PREVALENCE_PER100,Prevalence of trichomoniasis in individuals (%),,,pending_verification
+trichomoniasis,gho,indicator,legacy,STI_TRICHOMONIASIS_PREVALENTCASES,STI_TRICHOMONIASIS_PREVALENTCASES,Prevalent cases of trichomoniasis in individuals (in thousands),,,pending_verification
+trichuriasis,ghe,cause,xmart,350,350,Trichuriasis,,,pending_verification
+trimoxazole,gho,indicator,legacy,TB_hiv_cpt_pct,TB_hiv_cpt_pct,HIV-positive TB patients on CPT (co-trimoxazole preventive therapy) (%),,,pending_verification
+trophic,sdg,series,unsdg,EN_LKW_QLTRST,6.6.1,Lake water quality trophic state (%),,,pending_verification
+tropical,gho,indicator,xmart,NTD_REDUCTION_RATE,NTD_REDUCTION_RATE,Percentage reduction in people requiring interventions against neglected tropical diseases-Neglected tropical diseases,,,pending_verification

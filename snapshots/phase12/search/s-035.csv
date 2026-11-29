@@ -1,0 +1,69 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+size,gho,indicator,xmart,TG_PSE_NUM,TG_PSE_NUM,Transgender: Population size estimate (number),,,pending_verification
+size,gho,indicator,legacy,TG_PSE_NUM,TG_PSE_NUM,Transgender: Population size estimate (number),,,pending_verification
+size,gho,indicator,legacy,TOBACCO_0000000394,TOBACCO_0000000394,"Font style, font size and colour of health warnings are mandated for other smoked tobacco packaging",,,pending_verification
+size,gho,indicator,legacy,W6_font_A,W6_font_A,"Does the law mandate font style, font size and colour of health warnings on cigarette packaging?",,,pending_verification
+size,gho,indicator,legacy,W6_font_B,W6_font_B,"Does the law mandate font style, font size and colour of health warnings on other smoked tobacco packaging?",,,pending_verification
+size,gho,indicator,legacy,W6_font_C,W6_font_C,"Does the law mandate font style, font size and colour of health warnings on smokeless tobacco packaging?",,,pending_verification
+size,sdg,indicator,unsdg,2.3.1,2.3.1,Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size,,,pending_verification
+skill,sdg,indicator,unsdg,4.4.1,4.4.1,"Proportion of youth and adults with information and communications technology (ICT) skills, by type of skill",,,pending_verification
+skill,sdg,series,unsdg,SE_ADT_ACTS,4.4.1,"Proportion of youth and adults with information and communications technology (ICT) skills, by sex and type of skill (%)",,,pending_verification
+skill,sdg,series,unsdg,SE_GPI_ICTS,4.5.1,"Gender parity index for youth/adults with information and communications technology (ICT) skills, by type of skill (ratio)",,,pending_verification
+skilled,gho,indicator,xmart,MDG_0000000025,MDG_0000000025,Proportion of births attended by skilled health personnel (%),,,pending_verification
+skilled,gho,indicator,legacy,MDG_0000000025,MDG_0000000025,Births attended by skilled health personnel (%),,,pending_verification
+skilled,gho,indicator,legacy,MDG_0000000025_AGE1519,MDG_0000000025_AGE1519,"Births attended by skilled health personnel, among girls aged 15-19 (%)",,,pending_verification
+skilled,gho,indicator,legacy,SDGSHP,SDGSHP,Skilled health professionals density (per 10 000 population),,,pending_verification
+skilled,gho,indicator,legacy,sba,sba,Births attended by skilled health personnel (in the two or three years preceding the survey) (%),,,pending_verification
+skilled,gho,indicator,legacy,sba5,sba5,Births attended by skilled health personnel (in the five years preceding the survey) (%),,,pending_verification
+skilled,sdg,indicator,unsdg,3.1.2,3.1.2,Proportion of births attended by skilled health personnel,,,pending_verification
+skilled,sdg,series,unsdg,SH_STA_BRTC,3.1.2,Proportion of births attended by skilled health personnel (%),sba,,published
+skills,gho,indicator,legacy,GOE_Q200,GOE_Q200,Capacity building required for new skills,,,pending_verification
+skills,gho,indicator,legacy,VIOLENCE_EXTENTIMP_YOUTHLIFESKILLS,VIOLENCE_EXTENTIMP_YOUTHLIFESKILLS,Youth violence: Extent of implementation of life-skills and social development programmes,,,pending_verification
+skills,sdg,indicator,unsdg,4.4.1,4.4.1,"Proportion of youth and adults with information and communications technology (ICT) skills, by type of skill",,,pending_verification
+skills,sdg,series,unsdg,SE_ADT_ACTS,4.4.1,"Proportion of youth and adults with information and communications technology (ICT) skills, by sex and type of skill (%)",,,pending_verification
+skills,sdg,series,unsdg,SE_GPI_ICTS,4.5.1,"Gender parity index for youth/adults with information and communications technology (ICT) skills, by type of skill (ratio)",,,pending_verification
+skin,ghe,cause,xmart,1330,1330,Skin diseases,,,pending_verification
+skin,ghe,cause,xmart,1333,1333,Fungal skin diseases,,,pending_verification
+skin,ghe,cause,xmart,1334,1334,Viral skin diseases,,,pending_verification
+skin,ghe,cause,xmart,1337,1337,Other specified skin diseases,,,pending_verification
+skin,ghe,cause,xmart,1339,1339,Other skin and subcutaneous diseases,,,pending_verification
+skin,ghe,cause,xmart,690,690,Melanoma and other skin cancers,,,pending_verification
+skin,ghe,cause,xmart,691,691,Malignant skin melanoma,,,pending_verification
+skin,ghe,cause,xmart,692,692,Non-melanoma skin cancer,,,pending_verification
+sl_cpa_yemp,sdg,series,unsdg,SL_CPA_YEMP,8.b.1,"Existence of a developed and operationalized national strategy for youth employment, as a distinct strategy or as part of a national employment strategy",,,pending_verification
+sl_dom_tspd,sdg,series,unsdg,SL_DOM_TSPD,5.4.1,"Proportion of time spent on unpaid domestic chores and care work, by sex, age and location (%)",,,pending_verification
+sl_dom_tspdcw,sdg,series,unsdg,SL_DOM_TSPDCW,5.4.1,"Proportion of time spent on unpaid care work, by sex, age and location (%)",,,pending_verification
+sl_dom_tspddc,sdg,series,unsdg,SL_DOM_TSPDDC,5.4.1,"Proportion of time spent on unpaid domestic chores, by sex, age and location (%)",,,pending_verification
+sl_emp_earn,sdg,series,unsdg,SL_EMP_EARN,8.5.1,Average hourly earnings of employees by sex and occupation (local currency),,,pending_verification
+sl_emp_ftlinjur,sdg,series,unsdg,SL_EMP_FTLINJUR,8.8.1,"Fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+sl_emp_gtotl,sdg,series,unsdg,SL_EMP_GTOTL,10.4.1,Labour share of GDP (%),,,pending_verification
+sl_emp_injur,sdg,series,unsdg,SL_EMP_INJUR,8.8.1,"Non-fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+sl_emp_pcap,sdg,series,unsdg,SL_EMP_PCAP,8.2.1,Annual growth rate of real GDP per employed person (%),,,pending_verification
+sl_emp_rcost_mo,sdg,series,unsdg,SL_EMP_RCOST_MO,10.7.1,Migrant recruitment costs (number of months of earnings),,,pending_verification
+sl_isv_ifem,sdg,series,unsdg,SL_ISV_IFEM,8.3.1,"Proportion of informal employment, by sector and sex - 13th ICLS (%)",,,pending_verification
+sl_isv_ifem_19icls,sdg,series,unsdg,SL_ISV_IFEM_19ICLS,8.3.1,"Proportion of informal employment, by sector and sex - 19th ICLS (%)",,,pending_verification
+sl_lbr_ntlcpl,sdg,series,unsdg,SL_LBR_NTLCPL,8.8.2,Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation,,,pending_verification
+sl_tlf_chldea,sdg,series,unsdg,SL_TLF_CHLDEA,8.7.1,"Proportion of children engaged in economic activity, by sex and age (%)",,,pending_verification
+sl_tlf_chldec,sdg,series,unsdg,SL_TLF_CHLDEC,8.7.1,"Proportion of children engaged in economic activity and household chores, by sex and age (%)",,,pending_verification
+sl_tlf_manf,sdg,series,unsdg,SL_TLF_MANF,9.2.2,Manufacturing employment as a proportion of total employment - 13th ICLS (%),,,pending_verification
+sl_tlf_manf_19icls,sdg,series,unsdg,SL_TLF_MANF_19ICLS,9.2.2,Manufacturing employment as a proportion of total employment - 19th ICLS(%),,,pending_verification
+sl_tlf_neet,sdg,series,unsdg,SL_TLF_NEET,8.6.1,"Proportion of youth not in education, employment or training, by sex and age - 13th ICLS (%)",,,pending_verification
+sl_tlf_neet_19icls,sdg,series,unsdg,SL_TLF_NEET_19ICLS,8.6.1,"Proportion of youth not in education, employment or training, by sex and age - 19th ICLS (%)",,,pending_verification
+sl_tlf_uem,sdg,series,unsdg,SL_TLF_UEM,8.5.2,"Unemployment rate, by sex and age - 13th ICLS (%)",,,pending_verification
+sl_tlf_uem_19icls,sdg,series,unsdg,SL_TLF_UEM_19ICLS,8.5.2,"Unemployment rate, by sex and age - 19th ICLS (%)",,,pending_verification
+sl_tlf_uemdis,sdg,series,unsdg,SL_TLF_UEMDIS,8.5.2,"Unemployment rate, by sex and disability - 13th ICLS (%)",,,pending_verification
+sl_tlf_uemdis_19icls,sdg,series,unsdg,SL_TLF_UEMDIS_19ICLS,8.5.2,"Unemployment rate, by sex and disability - 19th ICLS (%)",,,pending_verification
+slaughterhouses,gho,indicator,xmart,2022_EV_6.1.10,2022_EV_6.1.10,"Have risk assessments been conducted? [Runoff and solid waste from slaughterhouses (abattoirs), traditional markets and food processing plants.*]",,,pending_verification
+slaughterhouses,gho,indicator,xmart,2022_EV_6.2.10,2022_EV_6.2.10,"Are there legislation and/or regulation and policies to mitigate risks? [Runoff and solid waste from slaughterhouses (abattoirs), traditional markets and food processing plants.*]",,,pending_verification
+slavery,sdg,series,unsdg,VC_HTF_DETVFL,16.2.2,"Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (number)",,,pending_verification
+slavery,sdg,series,unsdg,VC_HTF_DETVFLR,16.2.2,"Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (per 100,000 population)",,,pending_verification
+sld,gho,indicator,xmart,TB_rr_detected_treated_num,TB_rr_detected_treated_num,People diagnosed with rifampicin-resistant and number enrolled into SLD,,,pending_verification
+sleeping,gho,indicator,legacy,MDG_0000000013,MDG_0000000013,Children aged <5 years sleeping under insecticide-treated nets (%),,,pending_verification
+sleeping,gho,indicator,legacy,itnch,itnch,Children aged < 5 years sleeping under insecticide-treated nets (%),,,pending_verification
+sleeping,gho,indicator,legacy,itnwm,itnwm,Pregnant women sleeping under insecticide-treated nets (%),,,pending_verification
+slept,gho,indicator,legacy,MALARIA_ITN_USE,MALARIA_ITN_USE,Malaria ITN use: Population in malaria-endemic areas who slept under an insecticide-treated bed net (ITN) the previous night (%),,,pending_verification
+slept,gho,indicator,xmart,MN_PW_SUIT,MN_PW_SUIT,Proportion of pregnant women aged 15-49 years old who slept under an insecticide-treated net the previous night,,,pending_verification
+slept,gho,indicator,xmart,WCAH_U5ITMN,WCAH_U5ITMN,Proportion of children under five years of age who slept under an insecticide-treated mosquito net,,,pending_verification
+slots,gho,indicator,legacy,RSUD_44,RSUD_44,"Treatment slots for alcohol and drug use disorders, outpatient, per 10 000",,,pending_verification
+sludge,gho,indicator,xmart,2022_EV_6.1.1,2022_EV_6.1.1,"Have risk assessments been conducted? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+sludge,gho,indicator,xmart,2022_EV_6.1.2,2022_EV_6.1.2,Have risk assessments been conducted? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification

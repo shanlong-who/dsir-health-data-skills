@@ -1,0 +1,29 @@
+dataset,product,backend,indicator,series,name,unit,first_year,last_year,areas,rows,status,manifest
+tb,WHO Global Health Observatory,xmart,MDG_0000000020,MDG_0000000020,Tuberculosis incidence,Cases per 100000 population,2000,2024,197,4902,snapshot_available,tb/manifest.json
+dtp3,WHO Global Health Observatory (WHO/UNICEF WUENIC),xmart,WHS4_100,WHS4_100,DTP3 immunization coverage,Percent of one-year-olds,2000,2024,194,4831,snapshot_available,dtp3/manifest.json
+sba,United Nations Global SDG Indicators Database,unsdg,3.1.2,SH_STA_BRTC,Skilled birth attendance,Percent of live births,2000,2024,193,2597,snapshot_available,sba/manifest.json
+ghe,WHO Global Health Estimates,xmart,0,deaths,All-cause deaths by sex,Deaths,2000,2023,183,13176,snapshot_available,ghe/manifest.json
+road,United Nations Global SDG Indicators Database,unsdg,3.6.1,SH_STA_TRAF,Road traffic injury death rate,Deaths per 100000 population,2021,2021,195,195,snapshot_available,road/manifest.json
+road,United Nations Global SDG Indicators Database,unsdg,3.6.1,SH_STA_TRAFN,Road traffic injury deaths,Deaths,2021,2021,195,195,snapshot_available,road/manifest.json
+uhc,WHO Global Health Observatory,xmart,UHC_INDEX_REPORTED,UHC_INDEX_REPORTED,UHC service coverage index,Index (0-100),2000,2023,195,4680,snapshot_available,uhc/manifest.json
+child,United Nations Global SDG Indicators Database,unsdg,3.2.1,SH_DYN_IMRT,Infant mortality rate,Deaths per 1000 live births,2000,2024,200,15000,snapshot_available,child/manifest.json
+child,United Nations Global SDG Indicators Database,unsdg,3.2.1,SH_DYN_IMRTN,Infant deaths,Deaths,2000,2024,200,15000,snapshot_available,child/manifest.json
+child,United Nations Global SDG Indicators Database,unsdg,3.2.1,SH_DYN_MORT,Under-five mortality rate,Deaths per 1000 live births,2000,2024,200,15000,snapshot_available,child/manifest.json
+child,United Nations Global SDG Indicators Database,unsdg,3.2.1,SH_DYN_MORTN,Under-five deaths,Deaths,2000,2024,200,15000,snapshot_available,child/manifest.json
+ghe_extended,WHO Global Health Estimates,xmart,GHE/death_estimates,deaths,Deaths,Deaths,2000,2023,183,52704,snapshot_available,ghe_extended/manifest.json
+ghe_extended,WHO Global Health Estimates,xmart,GHE/death_estimates,death_rate,Death rate,Deaths per 100000 population,2000,2023,183,52704,snapshot_available,ghe_extended/manifest.json
+mcv2,WHO Global Health Observatory,xmart,MCV2,MCV2,Second-dose measles vaccine coverage,Percent,2000,2024,194,4831,snapshot_available,mcv2/manifest.json
+neonatal,United Nations Global SDG Indicators Database,unsdg,3.2.2,SH_DYN_NMRT,Neonatal mortality rate,Deaths per 1000 live births,2000,2024,200,5000,snapshot_available,neonatal/manifest.json
+neonatal,United Nations Global SDG Indicators Database,unsdg,3.2.2,SH_DYN_NMRTN,Neonatal deaths,Deaths,2000,2024,200,5000,snapshot_available,neonatal/manifest.json
+ghe_ihd,WHO Global Health Estimates,xmart,1130,deaths,Ischaemic heart disease deaths,Deaths,2000,2023,183,13176,snapshot_available,ghe_ihd/manifest.json
+ghe_ihd,WHO Global Health Estimates,xmart,1130,death_rate,Ischaemic heart disease crude death rate,Deaths per 100000 population,2000,2023,183,13176,snapshot_available,ghe_ihd/manifest.json
+life_expectancy,WHO Global Health Observatory,xmart,WHOSIS_000001,WHOSIS_000001,Life expectancy at birth,Years,2000,2021,185,12210,snapshot_available,life_expectancy/manifest.json
+maternal,United Nations Global SDG Indicators Database,unsdg,3.1.1,SH_STA_MORT,Maternal mortality ratio,Deaths per 100000 live births,2000,2023,195,4680,snapshot_available,maternal/manifest.json
+ghe_daly,WHO Global Health Estimates,xmart,1140,daly,Stroke disability-adjusted life years,Years of healthy life lost,2000,2023,183,13176,snapshot_available,ghe_daly/manifest.json
+hale,WHO Global Health Observatory,xmart,WHOSIS_000002,WHOSIS_000002,Healthy life expectancy at birth,Years,2000,2021,185,12210,snapshot_available,hale/manifest.json
+sdg_tb,United Nations Global SDG Indicators Database,unsdg,3.3.2,SH_TBS_INCD,Tuberculosis incidence,Cases per 100000 population,2000,2024,217,5347,snapshot_available,sdg_tb/manifest.json
+ghe_diabetes,WHO Global Health Estimates,xmart,800,deaths,Diabetes mellitus deaths,Deaths,2000,2023,183,13176,snapshot_available,ghe_diabetes/manifest.json
+ghe_diabetes,WHO Global Health Estimates,xmart,800,death_rate,Diabetes mellitus crude death rate,Deaths per 100000 population,2000,2023,183,13176,snapshot_available,ghe_diabetes/manifest.json
+pcv3,WHO Global Health Observatory,xmart,PCV3,PCV3,Third-dose pneumococcal conjugate vaccine coverage,Percent,2008,2024,194,3295,snapshot_available,pcv3/manifest.json
+sdg_malaria,United Nations Global SDG Indicators Database,unsdg,3.3.3,SH_STA_MALR,Malaria incidence,Cases per 1000 population at risk,2000,2024,109,2725,snapshot_available,sdg_malaria/manifest.json
+sdg_adolescent_births,United Nations Global SDG Indicators Database,unsdg,3.7.2,SP_DYN_ADKL,Adolescent birth rate,Births per 1000 women,2000,2023,230,7289,snapshot_available,sdg_adolescent_births/manifest.json

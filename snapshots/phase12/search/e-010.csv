@@ -1,0 +1,73 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+en_rsrv_mnwap,sdg,series,unsdg,EN_RSRV_MNWAP,6.6.1,Reservoir minimum water area (% of total land area),,,pending_verification
+en_rsrv_mxwan,sdg,series,unsdg,EN_RSRV_MXWAN,6.6.1,Reservoir maximum water area (square kilometres),,,pending_verification
+en_rsrv_mxwap,sdg,series,unsdg,EN_RSRV_MXWAP,6.6.1,Reservoir maximum water area (% of total land area),,,pending_verification
+en_rvr_mnrvflc,sdg,series,unsdg,EN_RVR_MNRVFLC,6.6.1,Change in minimum river flow (%),,,pending_verification
+en_rvr_mnrvfln,sdg,series,unsdg,EN_RVR_MNRVFLN,6.6.1,River flow minimum (m3/s),,,pending_verification
+en_rvr_mxrvflc,sdg,series,unsdg,EN_RVR_MXRVFLC,6.6.1,Change in maximum river flow (%),,,pending_verification
+en_rvr_mxrvfln,sdg,series,unsdg,EN_RVR_MXRVFLN,6.6.1,River flow maximum (m3/s),,,pending_verification
+en_scp_ecsyba,sdg,series,unsdg,EN_SCP_ECSYBA,14.2.1,Number of countries using ecosystem-based approaches to managing marine areas (1 = YES; 0 = NO),,,pending_verification
+en_scp_frmn,sdg,series,unsdg,EN_SCP_FRMN,12.6.1,"Number of companies publishing sustainability reports with disclosure by dimension, by level of requirement (Number)",,,pending_verification
+en_scp_fshgdp,sdg,series,unsdg,EN_SCP_FSHGDP,14.7.1,Sustainable fisheries as a proportion of GDP,,,pending_verification
+en_twt_genv,sdg,series,unsdg,EN_TWT_GENV,12.4.2,"Total waste generation, by activity (Tonnes)",,,pending_verification
+en_urb_opensp,sdg,series,unsdg,EN_URB_OPENSP,11.7.1,Average share of the built-up area of cities that is open space for public use for all (%),,,pending_verification
+en_wbe_hmwtl,sdg,series,unsdg,EN_WBE_HMWTL,6.6.1,Extent of human made wetlands (square kilometres),,,pending_verification
+en_wbe_inwtl,sdg,series,unsdg,EN_WBE_INWTL,6.6.1,Extent of inland wetlands (square kilometres),,,pending_verification
+en_wbe_mangc,sdg,series,unsdg,EN_WBE_MANGC,6.6.1,Mangrove total area change (%),,,pending_verification
+en_wbe_mangn,sdg,series,unsdg,EN_WBE_MANGN,6.6.1,Mangrove area (square kilometres),,,pending_verification
+en_wbe_ndqtgrw,sdg,series,unsdg,EN_WBE_NDQTGRW,6.6.1,Nationally derived quantity of groundwater (millions of cubic metres per annum),,,pending_verification
+en_wbe_wtln,sdg,series,unsdg,EN_WBE_WTLN,6.6.1,Wetlands area (square kilometres),,,pending_verification
+en_wbe_wtlp,sdg,series,unsdg,EN_WBE_WTLP,6.6.1,Wetlands area (% of total land area),,,pending_verification
+en_wwt_gen,sdg,series,unsdg,EN_WWT_GEN,6.3.1,Total wastewater generated (million m3/year),,,pending_verification
+en_wwt_treat,sdg,series,unsdg,EN_WWT_TREAT,6.3.1,Total wastewater treated (million m3/year),,,pending_verification
+en_wwt_treat_sf,sdg,series,unsdg,EN_WWT_TREAT_SF,6.3.1,Total wastewater safely treated (million m3/year),,,pending_verification
+en_wwt_treatr,sdg,series,unsdg,EN_WWT_TREATR,6.3.1,"Proportion of wastewater treated, by activity and location (%)",,,pending_verification
+en_wwt_treatr_sf,sdg,series,unsdg,EN_WWT_TREATR_SF,6.3.1,"Proportion of wastewater safely treated, by activity and location (%)",,,pending_verification
+en_wwt_wwds,sdg,series,unsdg,EN_WWT_WWDS,6.3.1,Proportion of safely treated domestic wastewater flows (%),,,pending_verification
+enable,gho,indicator,legacy,NCD_CCS_SurvMonRep9NCD,NCD_CCS_SurvMonRep9NCD,Existence of an NCD surveillance and monitoring system in place to enable reporting against the nine global NCD targets,,,pending_verification
+enabling,gho,indicator,legacy,GOE_Q104_3,GOE_Q104_3,Enabling access to education where learning facilities are limited,,,pending_verification
+enabling,gho,indicator,legacy,GOE_Q119_3,GOE_Q119_3,Enabling access to education where learning facilities are limited,,,pending_verification
+enabling,sdg,series,unsdg,ER_H2O_IWRMD_EE,6.5.1,"Degree of integrated water resources management implementation, enabling environment (%)",,,pending_verification
+enacted,gho,indicator,legacy,MH_26,MH_26,Year the law was enacted (latest revision),,,pending_verification
+encephalitis,ghe,cause,xmart,180,180,Encephalitis,,,pending_verification
+encephalitis,gho,indicator,legacy,WHS3_42,WHS3_42,Japanese encephalitis - number of reported cases,,,pending_verification
+end,gho,indicator,legacy,GDO_q3x3b_1,GDO_q3x3b_1,Existence of legislation to end coercieve practices for people with dementia,,,pending_verification
+end,gho,indicator,legacy,GDO_q3x4_2,GDO_q3x4_2,Existence of legislation to end discrimination against people with dementia,,,pending_verification
+end,gho,indicator,legacy,GDO_q3x4_3,GDO_q3x4_3,Existence of legislation to end discrimination against carers of people with dementia,,,pending_verification
+end,gho,indicator,legacy,GDO_q4x3x4_2,GDO_q4x3x4_2,Existence of standards/ guidelines/ protocols for palliative and end-of-life care for people with dementia,,,pending_verification
+end,gho,indicator,legacy,GDO_q8x2_5,GDO_q8x2_5,Availability of palliative and end-of-life care services in community for dementia,,,pending_verification
+end,gho,indicator,legacy,GDO_q8x3_5,GDO_q8x3_5,"Accessibility of palliative and end-of-life care services in community for dementia [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+end,gho,indicator,legacy,GDO_q8x4_5,GDO_q8x4_5,"Majority provider of palliative and end-of-life care services in community for dementia [public, private]",,,pending_verification
+end,gho,indicator,legacy,GDO_q8x5_5,GDO_q8x5_5,Estimated number of people receiving palliative and end-of-life care services in community for dementia,,,pending_verification
+end,gho,indicator,legacy,SE_LSC_MATH,SE_LSC_MATH,Proportion of children at the end of lower secondary achieving at least a minimum proficiency level in mathematics (%),,,pending_verification
+end,gho,indicator,legacy,SE_LSC_RDNG,SE_LSC_RDNG,Proportion of children at the end of lower secondary achieving at least a minimum proficiency level in reading (%),,,pending_verification
+end,gho,indicator,legacy,SE_PRM_MATH,SE_PRM_MATH,Proportion of children at the end of primary achieving at least a minimum proficiency level in mathematics (%),,,pending_verification
+end,gho,indicator,legacy,SE_PRM_RDNG,SE_PRM_RDNG,Proportion of children at the end of primary achieving at least a minimum proficiency level in reading (%),,,pending_verification
+end,sdg,indicator,unsdg,4.1.1,4.1.1,"Proportion of children and young people (a) in grades 2/3; (b) at the end of primary; and (c) at the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex",,,pending_verification
+ended,gho,indicator,xmart,AGE_GS_HUMANOPENEND,AGE_GS_HUMANOPENEND,Percentage of countries contributing to the UN-Open ended working group on ageing,,,pending_verification
+endemic,gho,indicator,legacy,MALARIA_ITN_USE,MALARIA_ITN_USE,Malaria ITN use: Population in malaria-endemic areas who slept under an insecticide-treated bed net (ITN) the previous night (%),,,pending_verification
+endemicity,gho,indicator,legacy,NTD_BEJELSTATUS,NTD_BEJELSTATUS,Status of bejel endemicity,,,pending_verification
+endemicity,gho,indicator,legacy,NTD_BU_END,NTD_BU_END,Buruli ulcer: status of endemicity of Buruli ulcer,,,pending_verification
+endemicity,gho,indicator,legacy,NTD_LEISHCEND,NTD_LEISHCEND,Status of endemicity of cutaneous leishmaniasis,,,pending_verification
+endemicity,gho,indicator,legacy,NTD_LEISHVEND,NTD_LEISHVEND,Status of endemicity of visceral leishmaniasis,,,pending_verification
+endemicity,gho,indicator,legacy,NTD_ONCHSTATUS,NTD_ONCHSTATUS,Status of endemicity of onchocerciasis,,,pending_verification
+endemicity,gho,indicator,legacy,NTD_PINTASTATUS,NTD_PINTASTATUS,Status of pinta endemicity,,,pending_verification
+endemicity,gho,indicator,legacy,NTD_TSOL1,NTD_TSOL1,Status of endemicity of Taenia solium,,,pending_verification
+endemicity,gho,indicator,legacy,NTD_YAWSEND,NTD_YAWSEND,Status of yaws endemicity,,,pending_verification
+endocarditis,ghe,cause,xmart,1150,1150,"Cardiomyopathy, myocarditis, endocarditis",,,pending_verification
+endocrine,ghe,cause,xmart,810,810,"Endocrine, blood, immune disorders",,,pending_verification
+endocrine,ghe,cause,xmart,814,814,"Other endocrine, blood and immune disorders",,,pending_verification
+ends,sdg,series,unsdg,EN_MAR_BEALIT_BP,14.1.1,Beach litter originating from national land-based sources that ends in the beach (%),,,pending_verification
+ends,sdg,series,unsdg,EN_MAR_BEALIT_BV,14.1.1,Beach litter originating from national land-based sources that ends in the beach (Tonnes),,,pending_verification
+ends,sdg,series,unsdg,EN_MAR_BEALIT_OP,14.1.1,Beach litter originating from national land-based sources that ends in the ocean (%),,,pending_verification
+ends,sdg,series,unsdg,EN_MAR_BEALIT_OV,14.1.1,Beach litter originating from national land-based sources that ends in the ocean (Tonnes),,,pending_verification
+energy,ghe,cause,xmart,550,550,Protein-energy malnutrition,,,pending_verification
+energy,sdg,indicator,unsdg,12.a.1,12.a.1,Installed renewable energy-generating capacity in developing and developed countries (in watts per capita),,,pending_verification
+energy,sdg,indicator,unsdg,7.2.1,7.2.1,Renewable energy share in the total final energy consumption,,,pending_verification
+energy,sdg,indicator,unsdg,7.3.1,7.3.1,Energy intensity measured in terms of primary energy and GDP,,,pending_verification
+energy,sdg,indicator,unsdg,7.a.1,7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems",,,pending_verification
+energy,sdg,indicator,unsdg,7.b.1,7.b.1,Installed renewable energy-generating capacity in developing and developed countries (in watts per capita),,,pending_verification
+energy,sdg,series,unsdg,EG_EGY_PRIM,7.3.1,Energy intensity level of primary energy (megajoules per constant 2021 purchasing power parity GDP),,,pending_verification
+energy,sdg,series,unsdg,EG_FEC_RNEW,7.2.1,Renewable energy share in the total final energy consumption (%),,,pending_verification
+energy,sdg,series,unsdg,EG_IFF_RANDN,7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems (millions of constant 2023 United States dollars)",,,pending_verification
+enforce,gho,indicator,legacy,TOBACCO_MPOWER_E1_DIRECTADBANS,TOBACCO_MPOWER_E1_DIRECTADBANS,Tobacco Enforce bans: E1 direct advertising,,,pending_verification

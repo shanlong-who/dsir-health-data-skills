@@ -1,0 +1,68 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+complete,gho,indicator,xmart,COVID_VACCINE_PERSONS_FULLY_VACCINATED,COVID_VACCINE_PERSONS_FULLY_VACCINATED,Persons vaccinated with a complete primary series of a COVID-19 vaccine,,,pending_verification
+complete,gho,indicator,xmart,COVID_VACCINE_PERSONS_FULLY_VACCINATED_PERCENT,COVID_VACCINE_PERSONS_FULLY_VACCINATED_PERCENT,Percentage of total population vaccinated with a complete primary series of a COVID-19 vaccine,,,pending_verification
+complete,gho,indicator,legacy,E15a_sponsorship,E15a_sponsorship,Complete ban on sponsorship,,,pending_verification
+complete,gho,indicator,legacy,E21_vending_machines,E21_vending_machines,Complete ban on tobacco vending machines,,,pending_verification
+complete,sdg,series,unsdg,SG_REG_BRTH90,17.19.2,Proportion of countries with birth registration data that are at least 90 percent complete (%),,,pending_verification
+complete,sdg,series,unsdg,SG_REG_BRTH90N,17.19.2,Countries with birth registration data that are at least 90 percent complete (1 = YES; 0 = NO),,,pending_verification
+complete,sdg,series,unsdg,SG_REG_DETH75,17.19.2,Proportion of countries with death registration data that are at least 75 percent complete (%),,,pending_verification
+complete,sdg,series,unsdg,SG_REG_DETH75N,17.19.2,Countries with death registration data that are at least 75 percent complete (1 = YES; 0 = NO),,,pending_verification
+completed,gho,indicator,legacy,ROTAC,ROTAC,Rotavirus vaccines completed dose (RotaC) immunization coverage among 1-year-olds (%),,,pending_verification
+completed,gho,indicator,xmart,TB_hiv_all_tpt_completed_prct,TB_hiv_all_tpt_completed_prct,Percentage of people living with HIV who completed TB preventive treatment,,,pending_verification
+completed,gho,indicator,xmart,TB_outcome_all_prct,TB_outcome_all_prct,Percentage of all TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+completed,gho,indicator,xmart,TB_outcome_prexdr_prct,TB_outcome_prexdr_prct,Percentage of pre-XDR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+completed,gho,indicator,xmart,TB_outcome_rr_prct,TB_outcome_rr_prct,Percentage of RR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+completed,gho,indicator,xmart,TB_outcome_tbhiv_prct,TB_outcome_tbhiv_prct,Percentage of TB/HIV patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+completed,gho,indicator,xmart,TB_prevtx_cmplt_prct,TB_prevtx_cmplt_prct,Percentage of household contacts (or all close contacts) who completed TB preventive treatment during the reporting period,,,pending_verification
+completely,gho,indicator,legacy,W27_smokeless_prod_ban,W27_smokeless_prod_ban,The sale of all smokeless tobacco products is completely banned,,,pending_verification
+completeness,gho,indicator,legacy,SDGCODCOMPLETENESS,SDGCODCOMPLETENESS,Completeness of cause-of-death data (%),,,pending_verification
+completion,sdg,indicator,unsdg,4.1.2,4.1.2,"Completion rate (primary education, lower secondary education, upper secondary education)",,,pending_verification
+completion,sdg,series,unsdg,SE_AGP_CPRA,4.5.1,"Adjusted gender parity index for completion rate, by location, wealth quintile and education level",,,pending_verification
+completion,sdg,series,unsdg,SE_ALP_CPLR,4.5.1,"Adjusted location parity index for completion rate, by sex, wealth quintile and education level",,,pending_verification
+completion,sdg,series,unsdg,SE_AWP_CPRA,4.5.1,"Adjusted wealth parity index for completion rate, by sex, location and education level",,,pending_verification
+completion,sdg,series,unsdg,SE_TOT_CPLR,4.1.2,"Completion rate, by sex, location, wealth quintile and education level (%)",,,pending_verification
+compliance,gho,indicator,legacy,E10_compliance,E10_compliance,Compliance of ban on promotional discounts,,,pending_verification
+compliance,gho,indicator,legacy,E11_compliance,E11_compliance,Compliance of ban on non-tobacco goods AND services identified with tobacco brand names,,,pending_verification
+compliance,gho,indicator,legacy,E12_compliance,E12_compliance,Compliance of ban on brand name of non-tobacco products used for tobacco product,,,pending_verification
+compliance,gho,indicator,legacy,E13_compliance,E13_compliance,Compliance of ban on appearance of tobacco brands in TV and/or films (product placement),,,pending_verification
+compliance,gho,indicator,legacy,E14_compliance,E14_compliance,Compliance of ban on appearance of tobacco products in TV and/or films,,,pending_verification
+compliance,gho,indicator,legacy,E15_compliance,E15_compliance,Compliance of ban on sponsored events,,,pending_verification
+compliance,gho,indicator,legacy,E1_compliance,E1_compliance,Compliance of ban on advertising on national TV and radio,,,pending_verification
+compliance,gho,indicator,legacy,E3_compliance,E3_compliance,Compliance of ban on advertising on local magazines and newspapers,,,pending_verification
+compliance,gho,indicator,legacy,E5_compliance,E5_compliance,Compliance of ban on advertising on billboards and outdoor advertising,,,pending_verification
+compliance,gho,indicator,legacy,E6_compliance,E6_compliance,Compliance of ban on advertising at point of sale,,,pending_verification
+compliance,gho,indicator,legacy,E9_compliance,E9_compliance,Compliance of ban on free distribution of tobacco products in the mail or through other means,,,pending_verification
+compliance,gho,indicator,legacy,EC_direct_compliance,EC_direct_compliance,Compliance with bans on direct advertising,,,pending_verification
+compliance,gho,indicator,legacy,EC_indirect_compliance,EC_indirect_compliance,Compliance with bans on promotion and sponsorship,,,pending_verification
+compliance,gho,indicator,legacy,E_compl_all_dir,E_compl_all_dir,Overall compliance with bans on direct advertising (score),,,pending_verification
+compliance,gho,indicator,legacy,E_compl_e1,E_compl_e1,Compliance with ban on advertising on national television and radio (score),,,pending_verification
+compliance,gho,indicator,legacy,E_compl_e10,E_compl_e10,Compliance with ban on promotional discounts (score),,,pending_verification
+compliance,gho,indicator,legacy,E_compl_e11,E_compl_e11,Compliance with ban on use of brand name of non-tobacco product for tobacco product (score),,,pending_verification
+compliance,gho,indicator,legacy,E_compl_e12,E_compl_e12,Compliance with ban on indentifying non-tobacco products with tobacco brand names (score),,,pending_verification
+compliance,gho,indicator,legacy,E_compl_e13,E_compl_e13,Compliance with ban on appearance of tobacco brands in TV and/or films (score),,,pending_verification
+compliance,gho,indicator,legacy,E_compl_e14,E_compl_e14,Compliance with ban on appearance of tobacco products in TV and/or films (score),,,pending_verification
+compliance,gho,indicator,legacy,E_compl_e15,E_compl_e15,Compliance with ban on sponsorship (contributions and/or publicity of contributions) (score),,,pending_verification
+compliance,gho,indicator,legacy,E_compl_e3,E_compl_e3,Compliance with ban on advertising in local magazines and newspapers (score),,,pending_verification
+compliance,gho,indicator,legacy,E_compl_e5,E_compl_e5,Compliance with ban on billboard and outdoor advertising (score),,,pending_verification
+compliance,gho,indicator,legacy,E_compl_e6,E_compl_e6,Compliance with ban on advertising at point of sale (score),,,pending_verification
+compliance,gho,indicator,legacy,E_compl_e9,E_compl_e9,Compliance with ban on free distribution in mail or through other means (score),,,pending_verification
+compliance,gho,indicator,legacy,E_compl_e_all_indir,E_compl_e_all_indir,Overall compliance with bans on promotion and sponsorship (score),,,pending_verification
+compliance,gho,indicator,legacy,P1_compliance,P1_compliance,Compliance of ban on smoking in HEALTH-CARE FACILITIES,,,pending_verification
+compliance,gho,indicator,legacy,P2_compliance,P2_compliance,Compliance of ban on smoking in EDUCATIONAL FACILITIES EXCEPT UNIVERSITIES,,,pending_verification
+compliance,gho,indicator,legacy,P3_compliance,P3_compliance,Compliance of ban on smoking in UNIVERSITIES,,,pending_verification
+compliance,gho,indicator,legacy,P4_compliance,P4_compliance,Compliance of ban on smoking in GOVERNMENT FACILITIES,,,pending_verification
+compliance,gho,indicator,legacy,P5_compliance,P5_compliance,Compliance of ban on smoking in INDOOR OFFICES,,,pending_verification
+compliance,gho,indicator,legacy,P6_compliance,P6_compliance,Compliance of ban on smoking in RESTAURANTS,,,pending_verification
+compliance,gho,indicator,legacy,P7_compliance,P7_compliance,Compliance of ban on smoking in PUBS AND BARS,,,pending_verification
+compliance,gho,indicator,legacy,P8_compliance,P8_compliance,Compliance of ban on smoking in PUBLIC TRANSPORT,,,pending_verification
+compliance,gho,indicator,legacy,PC_sfe_compliance,PC_sfe_compliance,Compliance with regulations on smoke-free environments (national legislation),,,pending_verification
+compliance,gho,indicator,legacy,P_compl_all_sfe,P_compl_all_sfe,Overall compliance with regulations on smoke-free environments (score),,,pending_verification
+compliance,gho,indicator,legacy,P_compl_p1,P_compl_p1,Compliance with smoke-free health-care facilities law (score),,,pending_verification
+compliance,gho,indicator,legacy,P_compl_p2,P_compl_p2,Compliance with smoke-free education facilities except universities law (score),,,pending_verification
+compliance,gho,indicator,legacy,P_compl_p3,P_compl_p3,Compliance with smoke-free universities law (score),,,pending_verification
+compliance,gho,indicator,legacy,P_compl_p4,P_compl_p4,Compliance with smoke-free government facilities law (score),,,pending_verification
+compliance,gho,indicator,legacy,P_compl_p5,P_compl_p5,Compliance with smoke-free indoor offices law (score),,,pending_verification
+compliance,gho,indicator,legacy,P_compl_p6,P_compl_p6,Compliance with smoke-free restaurants law (score),,,pending_verification
+compliance,gho,indicator,legacy,P_compl_p7,P_compl_p7,Compliance with smoke-free pubs and bars law (score),,,pending_verification
+compliance,gho,indicator,legacy,P_compl_p8,P_compl_p8,Compliance with smoke-free public transport law (score),,,pending_verification
+compliance,gho,indicator,legacy,SA_0000001721,SA_0000001721,Importance of measures for enhancing compliance with age limits,,,pending_verification

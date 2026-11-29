@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+coli,gho,indicator,xmart,2022_AH_4.7.1.c,2022_AH_4.7.1.c,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Commensal isolates (e.g. E. coli for terrestrial animals)],,,pending_verification
+coli,gho,indicator,xmart,2022_AH_4.7.1.d,2022_AH_4.7.1.d,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Specific resistance phenotypes (e.g. ESBL producing indicator E. coli obtained from healthy animals in key food producing species)],,,pending_verification
+coli,gho,indicator,xmart,2022_FA_5.3.1.d,2022_FA_5.3.1.d,"AMR surveillance is systematically undertaken in food (terrestrial and aquatic animal and plant origin) (B Indicator bacteria (e.g. E.coli, Enterococcus spp.) [Terrestrial animal origin])",,,pending_verification
+coli,gho,indicator,xmart,2022_FA_5.3.1.e,2022_FA_5.3.1.e,"AMR surveillance is systematically undertaken in food (terrestrial and aquatic animal and plant origin) in (B Indicator bacteria (e.g. E.coli, Enterococcus spp.) [Aquatic animal origin])",,,pending_verification
+coli,gho,indicator,xmart,2022_FA_5.3.1.f,2022_FA_5.3.1.f,"AMR surveillance is systematically undertaken in food (terrestrial and aquatic animal and plant origin) in (B Indicator bacteria (e.g. E.coli, Enterococcus spp.) [Plant origin])",,,pending_verification
+coli,gho,indicator,xmart,AMR_INFECT_ECOLI,AMR_INFECT_ECOLI,Proportion of bloodstream infection due to Escherichia coli resistant to third-generation cephalosporins (%),,,pending_verification
+coli,gho,indicator,legacy,AMR_INFECT_ECOLI,AMR_INFECT_ECOLI,Proportion of bloodstream infection due to Escherichia coli resistant to third-generation cephalosporins (%),,,pending_verification
+coli,sdg,series,unsdg,SH_BLD_ECOLI,3.d.2,"Percentage of bloodstream infection due to Escherichia coli resistant to 3rd-generation cephalosporin (e.g., ESBL- E. coli) among patients seeking care and whose blood sample is taken and tested (%)",,,pending_verification
+collaboration,gho,indicator,xmart,2017_OH_Q4.1,2017_OH_Q4.1,Multi-sector and One Health collaboration/coordination,,,pending_verification
+collaboration,gho,indicator,legacy,GDO_q2x4_4,GDO_q2x4_4,Inclusion of multisectoral collaboration as a guiding principles of the dementia plan,,,pending_verification
+collaboration,gho,indicator,legacy,WCO_GOVERNMENTCOLLABORATION,WCO_GOVERNMENTCOLLABORATION,Collaboration with government sectors,,,pending_verification
+collaboration,gho,indicator,xmart,WCO_GOVERNMENTCOLLABORATION_GROUPED_PER100,WCO_GOVERNMENTCOLLABORATION_GROUPED_PER100,Collaboration with government sectors by groups (%),,,pending_verification
+collaboration,gho,indicator,legacy,WCO_GOVERNMENTCOLLABORATION_GROUPED_PER100,WCO_GOVERNMENTCOLLABORATION_GROUPED_PER100,Collaboration with government sectors by groups (%),,,pending_verification
+collaboration,gho,indicator,legacy,WCO_INTERGOVERNMENTALORGANIZATIONS,WCO_INTERGOVERNMENTALORGANIZATIONS,Collaboration with Intergovernmental Organizations,,,pending_verification
+collaboration,gho,indicator,xmart,WCO_INTERGOVERNMENTALORGANIZATIONS_GROUPED_PER100,WCO_INTERGOVERNMENTALORGANIZATIONS_GROUPED_PER100,Collaboration with Intergovernmental Organizations by groups (%),,,pending_verification
+collaboration,gho,indicator,legacy,WCO_INTERGOVERNMENTALORGANIZATIONS_GROUPED_PER100,WCO_INTERGOVERNMENTALORGANIZATIONS_GROUPED_PER100,Collaboration with Intergovernmental Organizations by groups (%),,,pending_verification
+collaboration,gho,indicator,legacy,WCO_UNCOLLABORATION,WCO_UNCOLLABORATION,Collaboration with United Nations System,,,pending_verification
+collaboration,gho,indicator,xmart,WCO_UNCOLLABORATION_GROUPED_PER100,WCO_UNCOLLABORATION_GROUPED_PER100,Collaboration with United Nations System (%),,,pending_verification
+collaboration,gho,indicator,legacy,WCO_UNCOLLABORATION_GROUPED_PER100,WCO_UNCOLLABORATION_GROUPED_PER100,Collaboration with United Nations System (%),,,pending_verification
+collaborations,gho,indicator,xmart,ASSISTIVETECH_Q10,ASSISTIVETECH_Q10,Existence of initiatives/collaborations on assistive technology,,,pending_verification
+collaborations,gho,indicator,legacy,ASSISTIVETECH_Q10,ASSISTIVETECH_Q10,Existence of initiatives/collaborations on assistive technology,,,pending_verification
+collaborations,gho,indicator,xmart,WCO_GOVERNMENTCOLLABORATION,WCO_GOVERNMENTCOLLABORATION,Government Collaborations,,,pending_verification
+collaborations,gho,indicator,xmart,WCO_UNCOLLABORATION,WCO_UNCOLLABORATION,UN Collaborations,,,pending_verification
+collect,gho,indicator,xmart,2022_OH_2.3.e,2022_OH_2.3.e,"Do you have adequate technical capacity, resources and established systems in the country to collect data across all relevant sectors?",,,pending_verification
+collected,gho,indicator,xmart,2022_EV_6.1.1,2022_EV_6.1.1,"Have risk assessments been conducted? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+collected,gho,indicator,xmart,2022_EV_6.1.2,2022_EV_6.1.2,Have risk assessments been conducted? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+collected,gho,indicator,xmart,2022_EV_6.2.1,2022_EV_6.2.1,"Are there legislation and/or regulation and policies to mitigate risks? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+collected,gho,indicator,xmart,2022_EV_6.2.2,2022_EV_6.2.2,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+collected,gho,indicator,xmart,2022_OH_2.3.d,2022_OH_2.3.d,Is data for the indicators as defined in the monitoring and evaluation plan for the national AMR action plan collected regularly across all relevant sectors?,,,pending_verification
+collected,gho,indicator,xmart,AGE_GS_INDDATA,AGE_GS_INDDATA,"Percentage of countries with cross-sectional, nationally representative, publicly available and anonymous individual level data on older persons and their health status and needs collected since 2010",,,pending_verification
+collected,gho,indicator,legacy,SA_0000001777,SA_0000001777,Data collected on harm from alcohol at workplace,,,pending_verification
+collected,gho,indicator,legacy,SA_0000001777_ARCHIVED,SA_0000001777_ARCHIVED,Data collected on harm from alcohol at workplace,,,pending_verification
+collected,sdg,indicator,unsdg,11.6.1,11.6.1,"Proportion of municipal solid waste collected and managed in controlled facilities out of total municipal waste generated, by cities",,,pending_verification
+collected,sdg,series,unsdg,EN_EWT_COLLPCAP,12.4.2,"Electronic waste collected, per capita (KG)",,,pending_verification
+collected,sdg,series,unsdg,EN_EWT_COLLR,12.4.2,Proportion of electronic waste collected (%),,,pending_verification
+collected,sdg,series,unsdg,EN_EWT_COLLV,12.4.2,Electronic waste collected (Tonnes),,,pending_verification
+collected,sdg,series,unsdg,EN_MWT_COLLV,12.4.2,Municipal waste collected (Tonnes),,,pending_verification
+collection,gho,indicator,legacy,RSUD_8,RSUD_8,Epidemiological data collection system for substance use disorders,,,pending_verification
+collection,gho,indicator,legacy,RSUD_820,RSUD_820,Epidemiological data collection for substance use,,,pending_verification
+collection,gho,indicator,legacy,RSUD_830,RSUD_830,Service delivery data collection for substance use,,,pending_verification
+collection,gho,indicator,legacy,RSUD_870,RSUD_870,Epidemiological data collection system for substance use among children and adolescents,,,pending_verification
+collection,gho,indicator,legacy,RSUD_880,RSUD_880,Epidemiological data collection system for substance use among children and adolescents,,,pending_verification
+collection,gho,indicator,legacy,RSUD_9,RSUD_9,Service delivery data collection system for substance use disorders,,,pending_verification
+collection,gho,indicator,legacy,SA_0000001704,SA_0000001704,Data collection on alcohol-related health indicators,,,pending_verification
+collection,gho,indicator,legacy,SA_0000001776,SA_0000001776,Data collection on Foetal Alcohol Syndome,,,pending_verification
+collection,gho,indicator,legacy,SA_0000001776_ARCHIVED,SA_0000001776_ARCHIVED,Data collection on Foetal Alcohol Syndome,,,pending_verification
+collection,gho,indicator,legacy,SA_0000001809,SA_0000001809,National system of epidemiological data collection for alcohol use,,,pending_verification
+collection,gho,indicator,legacy,SA_0000001810,SA_0000001810,National system of data collection based on health service delivery,,,pending_verification
+collection,sdg,series,unsdg,EN_REF_WASCOL,11.6.1,"Municipal Solid Waste collection coverage, by cities (%)",,,pending_verification
+collective,ghe,cause,xmart,1630,1630,Collective violence and legal intervention,,,pending_verification
+collective,sdg,indicator,unsdg,13.a.1,13.a.1,Amounts provided and mobilized in United States dollars per year in relation to the continued existing collective mobilization goal of the $100 billion commitment through to 2025,,,pending_verification
+collective,sdg,indicator,unsdg,8.8.2,8.8.2,"Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation, by sex and migrant status",,,pending_verification
+collective,sdg,series,unsdg,SL_LBR_NTLCPL,8.8.2,Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation,,,pending_verification
+colon,ghe,cause,xmart,650,650,Colon and rectum cancers,,,pending_verification
+colon,gho,indicator,legacy,NCD_CCS_BowelCancer,NCD_CCS_BowelCancer,General availability of colon cancer screening at the primary health care level,,,pending_verification
+colon,gho,indicator,legacy,SA_0000001420,SA_0000001420,"Age-standardized DALYs, colon and rectum cancers, per 100,000",,,pending_verification
+colon,gho,indicator,legacy,SA_0000001439,SA_0000001439,"Age-standardized death rates, colon and rectum cancers, per 100,000",,,pending_verification
+colors,gho,indicator,legacy,W19_colours_numbers_A,W19_colours_numbers_A,Cigarette packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,,,pending_verification

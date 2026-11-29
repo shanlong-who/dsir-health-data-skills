@@ -1,0 +1,61 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+internet,gho,indicator,legacy,GOE_Q017,GOE_Q017,Government-supported health internet sites provide information in multiple languages,,,pending_verification
+internet,gho,indicator,legacy,ITU_ICT_1,ITU_ICT_1,Percentage of individuals using the Internet,,,pending_verification
+internet,gho,indicator,legacy,SA_0000001515,SA_0000001515,Advertising restrictions on the internet,,,pending_verification
+internet,gho,indicator,legacy,SA_0000001515_ARCHIVED,SA_0000001515_ARCHIVED,Advertising restrictions on the internet,,,pending_verification
+internet,sdg,indicator,unsdg,17.8.1,17.8.1,Proportion of individuals using the Internet,,,pending_verification
+internet,sdg,series,unsdg,IT_USE_ii99,17.8.1,Proportion of individuals using the Internet (%),,,pending_verification
+internet,sdg,series,unsdg,SE_ACS_INTNT,4.a.1,"Proportion of schools with access to the internet for pedagogical purposes, by education level (%)",,,pending_verification
+interoperability,gho,indicator,legacy,GOE_Q030_2,GOE_Q030_2,Promoting standards and interoperability,,,pending_verification
+interoperability,gho,indicator,legacy,GOE_Q161,GOE_Q161,Lack of national or international standards for interoperability of EHR,,,pending_verification
+interpersonal,ghe,cause,xmart,1620,1620,Interpersonal violence,,,pending_verification
+interrupted,gho,indicator,xmart,TB_pcs_socialeffect_prct,TB_pcs_socialeffect_prct,"Percent of TB-affected households experiencing social and economic consequences including food insecurity, divorce, job loss, interrupted schooling, social exclusion and any of them.",,,pending_verification
+interval,gho,indicator,legacy,TOBACCO_0000000507,TOBACCO_0000000507,Repeating interval for survey of youth (years),,,pending_verification
+intervention,ghe,cause,xmart,1630,1630,Collective violence and legal intervention,,,pending_verification
+intervention,gho,indicator,legacy,GDO_q16x2_3,GDO_q16x2_3,Availability of routine outpatient intervention and treatment records for people with dementia for monitoring purposes,,,pending_verification
+intervention,gho,indicator,legacy,RSUD_530,RSUD_530,Screening and brief intervention for substance use in primary health care,,,pending_verification
+intervention,gho,indicator,legacy,RSUD_540,RSUD_540,Screening and brief intervention for substance use in antenatal services,,,pending_verification
+interventions,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+interventions,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+interventions,gho,indicator,xmart,NTD_REDUCTION_RATE,NTD_REDUCTION_RATE,Percentage reduction in people requiring interventions against neglected tropical diseases-Neglected tropical diseases,,,pending_verification
+interventions,gho,indicator,legacy,ORALHEALTH_UHC_ADVANCE_CURATIVE,ORALHEALTH_UHC_ADVANCE_CURATIVE,Oral health interventions as part of health benefit packages: Advanced curative oral health care,,,pending_verification
+interventions,gho,indicator,legacy,ORALHEALTH_UHC_ESSENTIAL_CURATIVE,ORALHEALTH_UHC_ESSENTIAL_CURATIVE,Oral health interventions as part of health benefit packages: Essential curative oral health care,,,pending_verification
+interventions,gho,indicator,legacy,ORALHEALTH_UHC_GOVSCHEME,ORALHEALTH_UHC_GOVSCHEME,Oral health interventions as part of health benefit packages: Coverage of the largest government health financing scheme (%),,,pending_verification
+interventions,gho,indicator,legacy,ORALHEALTH_UHC_PREVENTIVE,ORALHEALTH_UHC_PREVENTIVE,Oral health interventions as part of health benefit packages: Routine and preventive oral health care,,,pending_verification
+interventions,gho,indicator,legacy,ORALHEALTH_UHC_REHABILITATION,ORALHEALTH_UHC_REHABILITATION,Oral health interventions as part of health benefit packages: Rehabilitatative oral health care,,,pending_verification
+interventions,gho,indicator,xmart,RH_37,RH_37,National policy/guideline on self-care interventions for sexual and reproductive health,,,pending_verification
+interventions,gho,indicator,legacy,RSUD_550,RSUD_550,Recommendations for screening and brief interventions for substance use in primary health care,,,pending_verification
+interventions,gho,indicator,legacy,RSUD_560,RSUD_560,Recommendations for screening and brief interventions for substance use in antenatal services,,,pending_verification
+interventions,gho,indicator,legacy,RSUD_720,RSUD_720,Open access interventions for alcohol,,,pending_verification
+interventions,gho,indicator,legacy,RSUD_730,RSUD_730,Open access interventions for drugs,,,pending_verification
+interventions,gho,indicator,legacy,RSUD_78,RSUD_78,Screening and brief interventions for substance use and substance use disorders,,,pending_verification
+interventions,gho,indicator,legacy,SA_0000001652,SA_0000001652,"Interventions, projects, training",,,pending_verification
+interventions,gho,indicator,legacy,SA_0000001702,SA_0000001702,Brief interventions as health promotion/disease prevention,,,pending_verification
+interventions,gho,indicator,legacy,SA_0000001712,SA_0000001712,Community-based interventions/projects involving stakeholders,,,pending_verification
+interventions,gho,indicator,legacy,SA_0000001713,SA_0000001713,Interventions/projects actively involving young people and civil society,,,pending_verification
+interventions,gho,indicator,legacy,SA_0000001714,SA_0000001714,Training in screening and brief interventions for alcohol problems,,,pending_verification
+interventions,gho,indicator,legacy,SA_0000001723,SA_0000001723,Community-based interventions involving stakeholders,,,pending_verification
+interventions,gho,indicator,legacy,SA_0000001723_ARCHIVED,SA_0000001723_ARCHIVED,Community-based interventions involving stakeholders,,,pending_verification
+interventions,gho,indicator,legacy,SA_0000001724,SA_0000001724,National guidelines for implementing effective community-based interventions,,,pending_verification
+interventions,gho,indicator,legacy,SA_0000001724_ARCHIVED,SA_0000001724_ARCHIVED,National guidelines for implementing effective community-based interventions,,,pending_verification
+interventions,gho,indicator,legacy,SA_0000001772,SA_0000001772,Clinical guidelines for brief interventions,,,pending_verification
+interventions,gho,indicator,legacy,SA_0000001772_ARCHIVED,SA_0000001772_ARCHIVED,Clinical guidelines for brief interventions,,,pending_verification
+interventions,gho,indicator,legacy,SCSUD_SBI,SCSUD_SBI,"Substance use disorders service coverage, screening and brief interventions",,,pending_verification
+interventions,gho,indicator,legacy,SCSUD_SBIPROGRESS,SCSUD_SBIPROGRESS,"Substance use disorders service coverage, screening and brief interventions progress",,,pending_verification
+interventions,gho,indicator,xmart,SDGNTDTREATMENT,SDGNTDTREATMENT,Reported number of people requiring interventions against Neglected Tropical Diseases (NTDs),,,pending_verification
+interventions,gho,indicator,legacy,SDGNTDTREATMENT,SDGNTDTREATMENT,Reported number of people requiring interventions against NTDs,,,pending_verification
+interventions,sdg,indicator,unsdg,3.3.5,3.3.5,Number of people requiring interventions against neglected tropical diseases,,,pending_verification
+interventions,sdg,indicator,unsdg,3.5.1,3.5.1,"Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders",,,pending_verification
+interventions,sdg,series,unsdg,SG_PLN_PRVNDI,17.15.1,Proportion of project objectives of new development interventions drawn from country-led result frameworks - data by provider (%),,,pending_verification
+interventions,sdg,series,unsdg,SG_PLN_RECNDI,17.15.1,Proportion of project objectives in new development interventions drawn from country-led result frameworks - data by recipient (%),,,pending_verification
+interventions,sdg,series,unsdg,SH_SUD_TREAT,3.5.1,"Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders (%)",,,pending_verification
+interventions,sdg,series,unsdg,SH_TRP_INTVN,3.3.5,Number of people requiring interventions against neglected tropical diseases (number),,,pending_verification
+intestinal,ghe,cause,xmart,1242,1242,Paralytic ileus and intestinal obstruction,,,pending_verification
+intestinal,ghe,cause,xmart,330,330,Intestinal nematode infections,,,pending_verification
+intestinal,sdg,series,unsdg,SH_STA_WASHARI,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene from diarrhoea, intestinal nematode infections, malnutrition and acute respiratory infections (deaths per 100,000 population)",,,pending_verification
+intimate,gho,indicator,legacy,RHR_IPV,RHR_IPV,Intimate partner violence prevalence among ever partnered women (%),,,pending_verification
+intimate,gho,indicator,xmart,SDGIPV,SDGIPV,"Proportion of ever-partnered women and girls aged 15 and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months (SDG 5.2.1)",,,pending_verification
+intimate,gho,indicator,xmart,SDGIPV12M,SDGIPV12M,Proportion of ever-partnered women and girls aged 15– 49 years subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months (%),,,pending_verification
+intimate,gho,indicator,legacy,SDGIPV12M,SDGIPV12M,Proportion of ever-partnered women and girls aged 15 years or older subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months,,,pending_verification
+intimate,gho,indicator,xmart,SDGIPVLT,SDGIPVLT,Proportion of ever- partnered women and girls aged 15– 49 years subjected to physical and/or sexual violence by a current or former intimate partner in their lifetime (%),,,pending_verification
+intimate,gho,indicator,legacy,SDGIPVLT,SDGIPVLT,Proportion of ever-partnered women and girls aged 15–49 years subjected to physical and/or sexual violence by a current or former intimate partner in their lifetime,,,pending_verification

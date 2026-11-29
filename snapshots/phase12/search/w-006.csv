@@ -1,0 +1,68 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+wastewater,sdg,series,unsdg,EN_WWT_WWDS,6.3.1,Proportion of safely treated domestic wastewater flows (%),,,pending_verification
+wasting,gho,indicator,xmart,NUTRITION_WH_2,NUTRITION_WH_2,Prevalence of wasting in children under 5 (%),,,pending_verification
+wasting,gho,indicator,legacy,NUTRITION_WH_2,NUTRITION_WH_2,"Wasting prevalence among children under 5 years of age (% weight-for-height <-2 SD), survey-based estimates",,,pending_verification
+wasting,gho,indicator,legacy,NUTRITION_WH_2_NUM,NUTRITION_WH_2_NUM,"Wasting among children under 5 years of age (weight-for-height <-2 SD), number (in thousands), survey-based estimates",,,pending_verification
+wasting,gho,indicator,legacy,wast3,wast3,Wasting prevalence in children aged < 3 years (%),,,pending_verification
+wasting,gho,indicator,legacy,wast5,wast5,Wasting prevalence in children aged < 5 years (%),,,pending_verification
+wasting,sdg,indicator,unsdg,2.2.2,2.2.2,"Prevalence of malnutrition (weight for height >+2 or <-2 standard deviation from the median of the WHO Child Growth Standards) among children under 5 years of age, by type (wasting and overweight)",,,pending_verification
+water,gho,indicator,xmart,2022_EV_6.3,2022_EV_6.3,Is there a system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or antimicrobial resistance genes (ARGs) in water quality,,,pending_verification
+water,gho,indicator,xmart,2022_EV_6.3.a,2022_EV_6.3.a,[Water used in agriculture] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+water,gho,indicator,xmart,2022_EV_6.3.b,2022_EV_6.3.b,[Water used in aquaculture ] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+water,gho,indicator,xmart,2022_EV_6.3.c,2022_EV_6.3.c,[Drinking water] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+water,gho,indicator,xmart,2022_EV_6.3.d,2022_EV_6.3.d,[Recreational waters] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+water,gho,indicator,xmart,2022_OH_2.6.2,2022_OH_2.6.2,"[Water, Sanitation and Hygiene (WASH)] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+water,gho,indicator,legacy,RADON_Q405,RADON_Q405,Radon in national drinking-water regulations,,,pending_verification
+water,gho,indicator,xmart,SDGODAWS,SDGODAWS,Amount of water and sanitation related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+water,gho,indicator,legacy,SDGODAWS,SDGODAWS,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan (constant 2024 US$ millions),,,pending_verification
+water,gho,indicator,xmart,WAS_IWS,WAS_IWS,Proportion of population using improved water supplies,,,pending_verification
+water,gho,indicator,legacy,WSH_10,WSH_10,"Number of diarrhoea deaths from inadequate water, sanitation and hygiene",,,pending_verification
+water,gho,indicator,legacy,WSH_10_WAT,WSH_10_WAT,Number of diarrhoea deaths from inadequate water,,,pending_verification
+water,gho,indicator,legacy,WSH_2,WSH_2,"Water, sanitation and hygiene attributable deaths ('000) in children under 5 years",,,pending_verification
+water,gho,indicator,legacy,WSH_20,WSH_20,"Attributable fraction of diarrhoea to inadequate water, sanitation and hygiene",,,pending_verification
+water,gho,indicator,legacy,WSH_20_WAT,WSH_20_WAT,Attributable fraction of diarrhoea to inadequate water,,,pending_verification
+water,gho,indicator,legacy,WSH_3,WSH_3,"Water, sanitation and hygiene attributable deaths per 100'000 capita",,,pending_verification
+water,gho,indicator,legacy,WSH_30,WSH_30,"Number of diarrhoea DALYs from inadequate water, sanitation and hygiene",,,pending_verification
+water,gho,indicator,legacy,WSH_30_WAT,WSH_30_WAT,Number of diarrhoea DALYs from inadequate water,,,pending_verification
+water,gho,indicator,legacy,WSH_4,WSH_4,"Water, sanitation and hygiene attributable deaths per 100'000 children under 5 years",,,pending_verification
+water,gho,indicator,legacy,WSH_5,WSH_5,"Water, sanitation and hygiene attributable DALYs ('000)",,,pending_verification
+water,gho,indicator,legacy,WSH_6,WSH_6,"Water, sanitation and hygiene attributable DALYs ('000) in children under 5 years",,,pending_verification
+water,gho,indicator,legacy,WSH_7,WSH_7,"Water, sanitation and hygiene attributable DALYs per 100'000 capita",,,pending_verification
+water,gho,indicator,legacy,WSH_8,WSH_8,"Water, sanitation and hygiene attributable DALYs per 100'000 children under 5 years",,,pending_verification
+water,gho,indicator,xmart,WSH_HYGIENE_BASIC,WSH_HYGIENE_BASIC,Proportion of handwashing facility on premises with soap and water (SDG 6.2.1),,,pending_verification
+water,gho,indicator,xmart,WSH_WATER_BASIC,WSH_WATER_BASIC,Population using at least basic drinking-water services (%) (SDG 6.1.1),,,pending_verification
+water,gho,indicator,legacy,WSH_WATER_BASIC,WSH_WATER_BASIC,Population using at least basic drinking-water services (%),,,pending_verification
+water,gho,indicator,xmart,WSH_WATER_SAFELY_MANAGED,WSH_WATER_SAFELY_MANAGED,Proportion of population using safely managed drinking-water services (%),,,pending_verification
+water,gho,indicator,legacy,WSH_WATER_SAFELY_MANAGED,WSH_WATER_SAFELY_MANAGED,Population using safely managed drinking-water services (%),,,pending_verification
+water,sdg,indicator,unsdg,3.9.2,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (exposure to unsafe Water, Sanitation and Hygiene for All (WASH) services)",,,pending_verification
+water,sdg,indicator,unsdg,6.1.1,6.1.1,Proportion of population using safely managed drinking water services,,,pending_verification
+water,sdg,indicator,unsdg,6.2.1,6.2.1,Proportion of population using (a) safely managed sanitation services and (b) a hand-washing facility with soap and water,,,pending_verification
+water,sdg,indicator,unsdg,6.3.2,6.3.2,Proportion of bodies of water with good ambient water quality,,,pending_verification
+water,sdg,indicator,unsdg,6.4.1,6.4.1,Change in water-use efficiency over time,,,pending_verification
+water,sdg,indicator,unsdg,6.4.2,6.4.2,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources,,,pending_verification
+water,sdg,indicator,unsdg,6.5.1,6.5.1,Degree of integrated water resources management,,,pending_verification
+water,sdg,indicator,unsdg,6.5.2,6.5.2,Proportion of transboundary basin area with an operational arrangement for water cooperation,,,pending_verification
+water,sdg,indicator,unsdg,6.6.1,6.6.1,Change in the extent of water-related ecosystems over time,,,pending_verification
+water,sdg,indicator,unsdg,6.a.1,6.a.1,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+water,sdg,indicator,unsdg,6.b.1,6.b.1,Proportion of local administrative units with established and operational policies and procedures for participation of local communities in water and sanitation management,,,pending_verification
+water,sdg,series,unsdg,AG_LND_H2OAVAIL,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of variation in water availability (%),,,pending_verification
+water,sdg,series,unsdg,DC_TOF_WASHL,6.a.1,"Total official development assistance (gross disbursement) for water supply and sanitation, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+water,sdg,series,unsdg,EG_TBA_H2CO,6.5.2,Proportion of transboundary basins (river and lake basins and aquifers) with an operational arrangement for water cooperation (%),,,pending_verification
+water,sdg,series,unsdg,EG_TBA_H2COAQ,6.5.2,Proportion of transboundary aquifers with an operational arrangement for water cooperation (%),,,pending_verification
+water,sdg,series,unsdg,EG_TBA_H2CORL,6.5.2,Proportion of transboundary river and lake basins with an operational arrangement for water cooperation (%),,,pending_verification
+water,sdg,series,unsdg,EN_H2O_GRAMBQ,6.3.2,Proportion of groundwater bodies with good ambient water quality (%),,,pending_verification
+water,sdg,series,unsdg,EN_H2O_OPAMBQ,6.3.2,Proportion of open water bodies with good ambient water quality (%),,,pending_verification
+water,sdg,series,unsdg,EN_H2O_RVAMBQ,6.3.2,Proportion of river water bodies with good ambient water quality (%),,,pending_verification
+water,sdg,series,unsdg,EN_H2O_WBAMBQ,6.3.2,Proportion of bodies of water with good ambient water quality (%),,,pending_verification
+water,sdg,series,unsdg,EN_LKRV_PWAC,6.6.1,Lakes and rivers permanent water area change (%),,,pending_verification
+water,sdg,series,unsdg,EN_LKRV_PWAN,6.6.1,Lakes and rivers permanent water area (square kilometres),,,pending_verification
+water,sdg,series,unsdg,EN_LKRV_PWAP,6.6.1,Lakes and rivers permanent water area (% of total land area),,,pending_verification
+water,sdg,series,unsdg,EN_LKRV_SWAC,6.6.1,Lakes and rivers seasonal water area change (%),,,pending_verification
+water,sdg,series,unsdg,EN_LKRV_SWAN,6.6.1,Lakes and rivers seasonal water area (square kilometres),,,pending_verification
+water,sdg,series,unsdg,EN_LKRV_SWAP,6.6.1,Lakes and rivers seasonal water area (% of total land area),,,pending_verification
+water,sdg,series,unsdg,EN_LKW_QLTRB,6.6.1,Lake water quality turbidity (%),,,pending_verification
+water,sdg,series,unsdg,EN_LKW_QLTRST,6.6.1,Lake water quality trophic state (%),,,pending_verification
+water,sdg,series,unsdg,EN_RSRV_MNWAC,6.6.1,Reservoir minimum water area change (%),,,pending_verification
+water,sdg,series,unsdg,EN_RSRV_MNWAN,6.6.1,Reservoir minimum water area (square kilometres),,,pending_verification
+water,sdg,series,unsdg,EN_RSRV_MNWAP,6.6.1,Reservoir minimum water area (% of total land area),,,pending_verification
+water,sdg,series,unsdg,EN_RSRV_MXWAN,6.6.1,Reservoir maximum water area (square kilometres),,,pending_verification

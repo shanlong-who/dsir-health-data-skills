@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+reimbursement,gho,indicator,legacy,DEVICES18,DEVICES18,Availability of national list of approved medical devices for procurement or reimbursement,,,pending_verification
+reimbursement,gho,indicator,legacy,GDO_q10x1x2,GDO_q10x1x2,Availability of at least one anti-dementia medication approved for on-label use reimbursement,,,pending_verification
+reimbursement,gho,indicator,legacy,GOE_Q168,GOE_Q168,"To define medical jurisdiction, liability or reimbursement of eHealth services such as telehealth",,,pending_verification
+relaps,gho,indicator,xmart,TB_adm1_newrel_num,TB_adm1_newrel_num,Number new and relaps cases by adm1 area,,,pending_verification
+relapse,gho,indicator,legacy,TB_Notification_agesex_num,TB_Notification_agesex_num,The number of new and relapse cases of tuberculosis detected in a given year by age and sex,,,pending_verification
+relapse,gho,indicator,legacy,TB_c_newinc,TB_c_newinc,Tuberculosis - new and relapse cases,,,pending_verification
+relapse,gho,indicator,xmart,TB_e_tbhiv_prct,TB_e_tbhiv_prct,Estimated HIV percentage among new and relapse TB,,,pending_verification
+relapse,gho,indicator,xmart,TB_notif_num,TB_notif_num,"Number of people diagnosed with TB (All, new and relapse, new and relapse bacteriologically confirmed, new and relapse clinically diagnosed, new and relapse extrapulmonary",,,pending_verification
+relapse,gho,indicator,legacy,TB_ret_nrel,TB_ret_nrel,"Previously treated cases, excluding relapse",,,pending_verification
+relapse,gho,indicator,legacy,TB_ret_rel,TB_ret_rel,Relapse cases (pre-2013 definition),,,pending_verification
+relapse,gho,indicator,legacy,TB_ret_rel_clindx,TB_ret_rel_clindx,"Relapse cases: Pulmonary, clinically diagnosed",,,pending_verification
+relapse,gho,indicator,legacy,TB_ret_rel_ep,TB_ret_rel_ep,Relapse cases: extrapulmonary,,,pending_verification
+relapse,gho,indicator,legacy,TB_ret_rel_labconf,TB_ret_rel_labconf,"Relapse cases: Pulmonary, bacteriologically confirmed",,,pending_verification
+relapse,gho,indicator,xmart,TB_sb_014_prct,TB_sb_014_prct,Percent of children among notified new and relapse TB cases,,,pending_verification
+relapse,gho,indicator,xmart,TB_sb_04to514_rr,TB_sb_04to514_rr,"Rate Ratio 0-4 to 5-14 year olds (new and relapse, all forms TB)",,,pending_verification
+relapse,gho,indicator,xmart,TB_sb_ep_prct,TB_sb_ep_prct,Percent of extrapulmonary among new and relapse TB cases,,,pending_verification
+relapse,gho,indicator,xmart,TB_sb_mf_ratio,TB_sb_mf_ratio,Male to Female ratio among new and relapse TB cases,,,pending_verification
+relapse,gho,indicator,legacy,TB_tot_newrel,TB_tot_newrel,Tuberculosis - new and relapse cases,,,pending_verification
+related,gho,indicator,xmart,ASSISTIVETECH_SATISFACTIONSERVICES,ASSISTIVETECH_SATISFACTIONSERVICES,Satisfaction with assistive products and related services (%),,,pending_verification
+related,gho,indicator,legacy,ASSISTIVETECH_SATISFACTIONSERVICES,ASSISTIVETECH_SATISFACTIONSERVICES,Satisfaction with assistive products and related services (%),,,pending_verification
+related,gho,indicator,legacy,GOE_Q171,GOE_Q171,To protect the privacy of individuals' health-related data held in electronic format as an EHR,,,pending_verification
+related,gho,indicator,legacy,GOE_Q175,GOE_Q175,Which allows individuals electronic access to their own health-related data when held in an EHR,,,pending_verification
+related,gho,indicator,legacy,GOE_Q177,GOE_Q177,Which allows individuals to demand the deletion of health-related data from their EHR,,,pending_verification
+related,gho,indicator,legacy,GOE_Q178,GOE_Q178,Individuals have the legal right to specify which health-related data from their EHR can be shared with health professionals of their choice,,,pending_verification
+related,gho,indicator,legacy,HHS_LAWPOLICY,HHS_LAWPOLICY,"HIV, Hepatitis, and STI-related laws and policies",,,pending_verification
+related,gho,indicator,xmart,HIV_0000000006,HIV_0000000006,Number of people dying from HIV-related causes,,,pending_verification
+related,gho,indicator,legacy,HIV_0000000006,HIV_0000000006,Number of people dying from HIV-related causes,,,pending_verification
+related,gho,indicator,legacy,NCD_CCS_DietPlan,NCD_CCS_DietPlan,Existence of operational policy/strategy/action plan to reduce unhealthy diet related to NCDs,,,pending_verification
+related,gho,indicator,xmart,PHYSICALACTIVITY_REGION,PHYSICALACTIVITY_REGION,Countries in region where physical activity-related law or policy exists(%),,,pending_verification
+related,gho,indicator,legacy,RHR_NPSV12M,RHR_NPSV12M,Proportion of women and girls aged 15 years or older who have been subjected to sexual violence by someone other than a partner in the past 12 months (%) – related to SDG 5.2.2,,,pending_verification
+related,gho,indicator,legacy,SA_0000001465,SA_0000001465,"Hospital discharges, alcohol-related injuries and poisoning, per 100,000",,,pending_verification
+related,gho,indicator,legacy,SA_0000001467,SA_0000001467,Perceived trend in alcohol-related harm and consequences,,,pending_verification
+related,gho,indicator,legacy,SA_0000001470,SA_0000001470,"Alcohol-related road traffic crashes, per 100,000 population",,,pending_verification
+related,gho,indicator,legacy,SA_0000001470_ARCHIVED,SA_0000001470_ARCHIVED,"Alcohol-related road traffic crashes, per 100,000 population",,,pending_verification
+related,gho,indicator,legacy,SA_0000001471,SA_0000001471,Alcohol-related road traffic crashes (% of all traffic crashes),,,pending_verification
+related,gho,indicator,legacy,SA_0000001471_ARCHIVED,SA_0000001471_ARCHIVED,Alcohol-related road traffic crashes (% of all traffic crashes),,,pending_verification
+related,gho,indicator,legacy,SA_0000001472,SA_0000001472,"Alcohol-related injury mortality, per 1,000",,,pending_verification
+related,gho,indicator,legacy,SA_0000001473,SA_0000001473,"Alcohol-related disease mortality, per 100,000 (15+ years)",,,pending_verification
+related,gho,indicator,legacy,SA_0000001696,SA_0000001696,Alcohol-related road traffic crashes with fatalities (% of all road traffic crashes with fatalities),,,pending_verification
+related,gho,indicator,legacy,SA_0000001696_ARCHIVED,SA_0000001696_ARCHIVED,Alcohol-related road traffic crashes with fatalities (% of all road traffic crashes with fatalities),,,pending_verification
+related,gho,indicator,legacy,SA_0000001704,SA_0000001704,Data collection on alcohol-related health indicators,,,pending_verification
+related,gho,indicator,legacy,SA_0000001705,SA_0000001705,System for monitoring alcohol-related harm,,,pending_verification
+related,gho,indicator,legacy,SA_0000001761,SA_0000001761,National guidelines for the prevention and reduction of alcohol-related harm in schools,,,pending_verification
+related,gho,indicator,legacy,SA_0000001761_ARCHIVED,SA_0000001761_ARCHIVED,National guidelines for the prevention and reduction of alcohol-related harm in schools,,,pending_verification
+related,gho,indicator,legacy,SA_0000001763,SA_0000001763,Workplace representatives nationally involved to prevent and address alcohol-related harm,,,pending_verification
+related,gho,indicator,legacy,SA_0000001763_ARCHIVED,SA_0000001763_ARCHIVED,Workplace representatives nationally involved to prevent and address alcohol-related harm,,,pending_verification
+related,gho,indicator,legacy,SA_0000001788,SA_0000001788,"Alcohol-related road traffic crashes with fatalities, per 100,000 population",,,pending_verification
+related,gho,indicator,legacy,SA_0000001788_ARCHIVED,SA_0000001788_ARCHIVED,"Alcohol-related road traffic crashes with fatalities, per 100,000 population",,,pending_verification
+related,gho,indicator,legacy,SA_0000001789,SA_0000001789,Alcohol-related crimes (% of all crimes),,,pending_verification
+related,gho,indicator,legacy,SA_0000001789_ARCHIVED,SA_0000001789_ARCHIVED,Alcohol-related crimes (% of all crimes),,,pending_verification
+related,gho,indicator,legacy,SA_0000001835,SA_0000001835,"Alcohol-related road traffic deaths, per 100,000 population",,,pending_verification
+related,gho,indicator,legacy,SA_0000001836,SA_0000001836,Alcohol-related road traffic deaths (% of all road traffic deaths),,,pending_verification
+related,gho,indicator,legacy,SA_0000001838,SA_0000001838,Alcohol-related cardiomyopathy deaths (% of all cardiomyopathy deaths),,,pending_verification
+related,gho,indicator,xmart,SDGODAWS,SDGODAWS,Amount of water and sanitation related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+related,gho,indicator,legacy,SDGODAWS,SDGODAWS,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan (constant 2024 US$ millions),,,pending_verification
+related,gho,indicator,legacy,WHS10_10,WHS10_10,International Statistical Classification of Diseases and Related Health Problems (ICD),,,pending_verification
+related,sdg,indicator,unsdg,14.c.1,14.c.1,"Number of countries making progress in ratifying, accepting and implementing through legal, policy and institutional frameworks, ocean-related instruments that implement international law, as reflected in the United Nations Convention on the Law of the Sea, for the conservation and sustainable use of the oceans and their resources",,,pending_verification
+related,sdg,indicator,unsdg,16.1.2,16.1.2,"Conflict-related deaths per 100,000 population, by sex, age and cause",,,pending_verification
+related,sdg,indicator,unsdg,6.6.1,6.6.1,Change in the extent of water-related ecosystems over time,,,pending_verification
+related,sdg,indicator,unsdg,6.a.1,6.a.1,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+related,sdg,series,unsdg,ER_IAS_GLOFUN,15.8.1,"Recipient countries of global funding with access to any funding from global financial mechanisms for projects related to invasive alien species  management (1 = YES, 0 = NO)",,,pending_verification
+related,sdg,series,unsdg,ER_IAS_GLOFUNP,15.8.1,Proportion of recipient countries of global funding with access to any funding from global financial mechanisms for projects related to invasive alien species  management (%),,,pending_verification
+related,sdg,series,unsdg,ER_IAS_LEGIS,15.8.1,"Legislation, Regulation, Act related to the prevention of introduction and management of Invasive Alien Species (1 = YES, 0 = NO)",,,pending_verification
+related,sdg,series,unsdg,VC_DTH_TOCVN,16.1.2,"Number of conflict-related deaths (civilians), by sex, age and cause of death (Number)",,,pending_verification
+related,sdg,series,unsdg,VC_DTH_TONCVN,16.1.2,"Number of conflict-related deaths (non-civilians), by sex, age and cause of death (Number)",,,pending_verification

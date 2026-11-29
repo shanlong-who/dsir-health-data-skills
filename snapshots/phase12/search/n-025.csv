@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+number,gho,indicator,legacy,RS_196,RS_196,Estimated number of road traffic deaths,,,pending_verification
+number,gho,indicator,legacy,RS_238,RS_238,Existence of a universal access telephone number for pre-hospital care,,,pending_verification
+number,gho,indicator,legacy,R_admin_duty_free_allowance,R_admin_duty_free_allowance,"Tax administration: If duty free imports are limited, duty free allowance (number of cigarette sticks)",,,pending_verification
+number,gho,indicator,legacy,SA_0000001734,SA_0000001734,Number of standard alcoholic drinks displayed on containers,,,pending_verification
+number,gho,indicator,legacy,SA_0000001734_ARCHIVED,SA_0000001734_ARCHIVED,Number of standard alcoholic drinks displayed on containers,,,pending_verification
+number,gho,indicator,legacy,SA_0000001843,SA_0000001843,"Alcohol-attributable DALYs lost from all causes (all ages), (number)",,,pending_verification
+number,gho,indicator,legacy,SA_0000001844,SA_0000001844,"Alcohol-attributable all-cause deaths (all ages), (number)",,,pending_verification
+number,gho,indicator,legacy,SCSUD_MEDNUM,SCSUD_MEDNUM,"Substance use disorders service coverage, medicine quantitative data on the number of prescriptions/sales is available",,,pending_verification
+number,gho,indicator,xmart,SDGNTDTREATMENT,SDGNTDTREATMENT,Reported number of people requiring interventions against Neglected Tropical Diseases (NTDs),,,pending_verification
+number,gho,indicator,legacy,SDGNTDTREATMENT,SDGNTDTREATMENT,Reported number of people requiring interventions against NTDs,,,pending_verification
+number,gho,indicator,legacy,SDG_SH_DTH_RNCOM,SDG_SH_DTH_RNCOM,"Number of deaths attributed to non-communicable diseases, by type of disease and sex",,,pending_verification
+number,gho,indicator,legacy,SDG_SH_STA_SCIDEN,SDG_SH_STA_SCIDEN,Number of suicide deaths,,,pending_verification
+number,gho,indicator,legacy,SG_REG_CENSUSN,SG_REG_CENSUSN,Number of countries that have conducted at least one population and housing census in the last 10 years,,,pending_verification
+number,gho,indicator,xmart,SPEC_PROCESSED_INF,SPEC_PROCESSED_INF,Number of specimens tested for influenza detection in a week.,,,pending_verification
+number,gho,indicator,legacy,STI_CHLAMYDIA_CASES_NUM,STI_CHLAMYDIA_CASES_NUM,Reported cases of chlamydia (number),,,pending_verification
+number,gho,indicator,legacy,STI_GONORRHEA_CASES_NUM,STI_GONORRHEA_CASES_NUM,Reported cases of gonorrhea (number),,,pending_verification
+number,gho,indicator,legacy,STI_SYPHILIS_CASES_NUM,STI_SYPHILIS_CASES_NUM,Reported cases of syphilis (number),,,pending_verification
+number,gho,indicator,legacy,STI_URETHRAL_CASES_NUM,STI_URETHRAL_CASES_NUM,Reported cases of urethral discharge among men (number),,,pending_verification
+number,gho,indicator,xmart,SW_PSE_NUM,SW_PSE_NUM,Sex workers: Population size estimate (number),,,pending_verification
+number,gho,indicator,legacy,SW_PSE_NUM,SW_PSE_NUM,Sex workers: Population size estimate (number),,,pending_verification
+number,gho,indicator,legacy,TB_Notification_agesex_num,TB_Notification_agesex_num,The number of new and relapse cases of tuberculosis detected in a given year by age and sex,,,pending_verification
+number,gho,indicator,xmart,TB_adm1_newrel_num,TB_adm1_newrel_num,Number new and relaps cases by adm1 area,,,pending_verification
+number,gho,indicator,xmart,TB_adm1_rr_num,TB_adm1_rr_num,Number of people diagnosed with bacteriologically confirmed pulmonary TB that is resistant to rifampicin,,,pending_verification
+number,gho,indicator,xmart,TB_all_100k,TB_all_100k,"Total number of people notified with TB disease per 100,000 population",,,pending_verification
+number,gho,indicator,xmart,TB_all_num,TB_all_num,Total number of people notified with TB disease,,,pending_verification
+number,gho,indicator,legacy,TB_c_notified,TB_c_notified,Total number of notified TB cases,,,pending_verification
+number,gho,indicator,xmart,TB_dno_adm1_os_rdx_num,TB_dno_adm1_os_rdx_num,Number of Admin 1 areas (eg. Province) with at least one mWRD on-site diagnostic testing,,,pending_verification
+number,gho,indicator,xmart,TB_dno_adm2_rdx_num,TB_dno_adm2_rdx_num,Number of Admin 2 areas (eg. District) with at least one mWRD on-site diagnostic testing,,,pending_verification
+number,gho,indicator,xmart,TB_dno_hf_os_dx_num,TB_dno_hf_os_dx_num,Number of districts by coverage of on-site mWRD diagnostic testing in health facilities,,,pending_verification
+number,gho,indicator,xmart,TB_dno_rdx_dist_min,TB_dno_rdx_dist_min,Number of health facilities within [0-15min] travel time of a mWRD testing site,,,pending_verification
+number,gho,indicator,xmart,TB_e_inc_100k,TB_e_inc_100k,Estimated number of incident tuberculosis cases per 100 000 population,,,pending_verification
+number,gho,indicator,xmart,TB_e_inc_num,TB_e_inc_num,Estimated number of incident tuberculosis cases,,,pending_verification
+number,gho,indicator,legacy,TB_e_inc_num,TB_e_inc_num,Number of incident tuberculosis cases,,,pending_verification
+number,gho,indicator,legacy,TB_e_inc_num_014,TB_e_inc_num_014,Number of incident tuberculosis cases in children aged 0 - 14,,,pending_verification
+number,gho,indicator,legacy,TB_e_inc_rr_num,TB_e_inc_rr_num,"Tuberculosis: rifampicin-resistant TB incidence, number",,,pending_verification
+number,gho,indicator,legacy,TB_e_inc_tbhiv_num,TB_e_inc_tbhiv_num,"Number of incident tuberculosis cases, (HIV-positive cases)",,,pending_verification
+number,gho,indicator,xmart,TB_e_mort_agesex_num,TB_e_mort_agesex_num,Number of TB deaths by age and sex excluding TB/HIV deaths,,,pending_verification
+number,gho,indicator,xmart,TB_e_mort_change_1520_prct,TB_e_mort_change_1520_prct,change in number of TB deaths between 2015 and 2024,,,pending_verification
+number,gho,indicator,legacy,TB_e_mort_exc_tbhiv_num,TB_e_mort_exc_tbhiv_num,"Number of deaths due to tuberculosis, excluding HIV",,,pending_verification
+number,gho,indicator,xmart,TB_e_pop_num,TB_e_pop_num,Population number by age and sex,,,pending_verification
+number,gho,indicator,legacy,TB_e_prev_num,TB_e_prev_num,Number of prevalent tuberculosis cases,,,pending_verification
+number,gho,indicator,xmart,TB_e_rr_num,TB_e_rr_num,Estimated number of incident cases of rifampicin-resistant TB,,,pending_verification
+number,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+number,gho,indicator,xmart,TB_is_e_dx_prct,TB_is_e_dx_prct,"Estimated proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP among estimated incident number of TB patients in the same period.Indicator name ​",,,pending_verification
+number,gho,indicator,xmart,TB_is_e_inc_100k,TB_is_e_inc_100k,The estimated number of new and recurrent TB cases arising in a given year per 100 000 population,,,pending_verification
+number,gho,indicator,xmart,TB_newrel_num,TB_newrel_num,number of people diagnosed with new episode of TB,,,pending_verification
+number,gho,indicator,xmart,TB_notif_num,TB_notif_num,"Number of people diagnosed with TB (All, new and relapse, new and relapse bacteriologically confirmed, new and relapse clinically diagnosed, new and relapse extrapulmonary",,,pending_verification
+number,gho,indicator,legacy,TB_notif_num,TB_notif_num,Number of people notified with new episode of TB in a given year,,,pending_verification
+number,gho,indicator,legacy,TB_notif_num_agesex,TB_notif_num_agesex,Number of people diagnosed with new episode TB who by age group and sex.,,,pending_verification
+number,gho,indicator,legacy,TB_notif_num_labconf,TB_notif_num_labconf,Number of people diagnosed with new episode of pulmonary TB who are bacteriologically confirmed.,,,pending_verification
+number,gho,indicator,legacy,TB_notif_num_newrel_clindx,TB_notif_num_newrel_clindx,Number of people diagnosed with new episode of pulmonary TB who are clinically diagnosed.,,,pending_verification
+number,gho,indicator,legacy,TB_notif_num_newrel_ep,TB_notif_num_newrel_ep,Number of people diagnosed with new episode of pulmonary TB who have extrapulmonary TB.,,,pending_verification
+number,gho,indicator,xmart,TB_phcf_num,TB_phcf_num,Number of Primary Health Care facilities,,,pending_verification
+number,gho,indicator,xmart,TB_ppm_pulm_num,TB_ppm_pulm_num,Number of notifications of people diagnosed with a new episode of pulmonary TB,,,pending_verification
+number,gho,indicator,xmart,TB_ppm_tot_providers_num,TB_ppm_tot_providers_num,Total number of provider,,,pending_verification
+number,gho,indicator,xmart,TB_prevtx_num,TB_prevtx_num,Number of people started on TB preventive treatment,,,pending_verification
+number,gho,indicator,xmart,TB_prevtx_short_rifamycin_num,TB_prevtx_short_rifamycin_num,Number of individuals started on shorter TB preventive treatment regimens containing rifampicin or rifapentine,,,pending_verification
+number,gho,indicator,xmart,TB_rdst_num,TB_rdst_num,Testing for drug resistance: Number of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+number,gho,indicator,legacy,TB_rdst_num,TB_rdst_num,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients.,,,pending_verification
+number,gho,indicator,legacy,TB_rdst_num_prct,TB_rdst_num_prct,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients expressed as percentage.,,,pending_verification
+number,gho,indicator,xmart,TB_rr_detected_treated_num,TB_rr_detected_treated_num,People diagnosed with rifampicin-resistant and number enrolled into SLD,,,pending_verification
+number,gho,indicator,xmart,TB_sb_presum_not_ratio,TB_sb_presum_not_ratio,Ratio of the number of people with presumptive TB to total notifications of TB cases,,,pending_verification
+number,gho,indicator,xmart,TB_wrd_test_performed_num,TB_wrd_test_performed_num,Total number of diagnostic tests performed using molecular WHO-recommended rapid diagnostics,,,pending_verification
+number,gho,indicator,xmart,TB_xdr_num,TB_xdr_num,"Number of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+number,gho,indicator,xmart,TG_PSE_NUM,TG_PSE_NUM,Transgender: Population size estimate (number),,,pending_verification
+number,gho,indicator,legacy,TG_PSE_NUM,TG_PSE_NUM,Transgender: Population size estimate (number),,,pending_verification

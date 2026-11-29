@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+indicator,gho,indicator,legacy,HEP_GAM_VOLTRON,HEP_GAM_VOLTRON,Hepatitis GAM-sourced indicator,,,pending_verification
+indicator,gho,indicator,legacy,HEP_OVERVIEW_VOLTRON,HEP_OVERVIEW_VOLTRON,Hepatitis overview voltron indicator,,,pending_verification
+indicator,gho,indicator,legacy,HEP_TEST_TREAT_NUM_VOLTRON,HEP_TEST_TREAT_NUM_VOLTRON,Hepatitis testing and treatment indicator (number),,,pending_verification
+indicator,gho,indicator,legacy,HEP_TEST_TREAT_PCT_VOLTRON,HEP_TEST_TREAT_PCT_VOLTRON,Hepatitis testing and treatment indicator (percent),,,pending_verification
+indicator,gho,indicator,legacy,M_def_1_prev_adult,M_def_1_prev_adult,Adult indicator 1 rate,,,pending_verification
+indicator,gho,indicator,legacy,M_def_1_prev_youth,M_def_1_prev_youth,Youth indicator 1 rate,,,pending_verification
+indicator,gho,indicator,legacy,M_def_1_text_adult,M_def_1_text_adult,Adult indicator 1 definition,,,pending_verification
+indicator,gho,indicator,legacy,M_def_1_text_youth,M_def_1_text_youth,Youth indicator 1 definition,,,pending_verification
+indicator,gho,indicator,legacy,M_def_2_prev_adult,M_def_2_prev_adult,Adult indicator 2 rate,,,pending_verification
+indicator,gho,indicator,legacy,M_def_2_prev_youth,M_def_2_prev_youth,Youth indicator 2 rate,,,pending_verification
+indicator,gho,indicator,legacy,M_def_2_text_adult,M_def_2_text_adult,Adult indicator 2 definition,,,pending_verification
+indicator,gho,indicator,legacy,M_def_2_text_youth,M_def_2_text_youth,Youth indicator 2 definition,,,pending_verification
+indicator,gho,indicator,legacy,M_smkless_def_text_adult,M_smkless_def_text_adult,Adult smokeless tobacco use indicator definition,,,pending_verification
+indicator,gho,indicator,legacy,M_smkless_def_text_youth,M_smkless_def_text_youth,Youth smokeless tobacco use indicator definition,,,pending_verification
+indicator,gho,indicator,legacy,M_smkless_prev_adult,M_smkless_prev_adult,Adult smokeless tobacco use indicator rate,,,pending_verification
+indicator,gho,indicator,legacy,M_smkless_prev_youth,M_smkless_prev_youth,Youth smokeless tobacco use indicator rate,,,pending_verification
+indicator,gho,indicator,legacy,NUTRITION_VOLTRON,NUTRITION_VOLTRON,Chimera voltron indicator to show summary table,,,pending_verification
+indicator,gho,indicator,legacy,PATIENTSAFETY_COREINDICATORAGGREGATE,PATIENTSAFETY_COREINDICATORAGGREGATE,Patient safety core indicator aggregated (%),,,pending_verification
+indicator,gho,indicator,legacy,PATIENTSAFETY_COREINDICATORRESPONSE,PATIENTSAFETY_COREINDICATORRESPONSE,Patient safety core indicator survey response,,,pending_verification
+indicator,gho,indicator,legacy,SA_0000001688,SA_0000001688,"Alcohol, total per capita (15+) consumption (in litres of pure alcohol) (SDG Indicator 3.5.2), three-year average",,,pending_verification
+indicator,gho,indicator,xmart,TB_is_e_dx_prct,TB_is_e_dx_prct,"Estimated proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP among estimated incident number of TB patients in the same period.Indicator name ​",,,pending_verification
+indicator,sdg,indicator,unsdg,2.c.1,2.c.1,Indicator of food price anomalies,,,pending_verification
+indicator,sdg,series,unsdg,AG_FPA_CFPI,2.c.1,"Indicator of Food Price Anomalies (IFPA), by Consumer Food Price Index",,,pending_verification
+indicator,sdg,series,unsdg,AG_FPA_COMM,2.c.1,"Indicator of Food Price Anomalies (IFPA), by type of product",,,pending_verification
+indicator,sdg,series,unsdg,AG_FPA_HMFP,2.c.1,"Proportion of countries recording abnormally high or moderately high food prices, according to the Indicator of Food Price Anomalies (%)",,,pending_verification
+indicator,sdg,series,unsdg,EN_MAR_COEUPO,14.1.1,Indicator for Coastal Eutrophication Potential (ICEP) (kilograms of carbon from algae biomass per sq. km. of river basin area per day),,,pending_verification
+indicators,gho,indicator,xmart,2022_OH_2.3.d,2022_OH_2.3.d,Is data for the indicators as defined in the monitoring and evaluation plan for the national AMR action plan collected regularly across all relevant sectors?,,,pending_verification
+indicators,gho,indicator,xmart,GDHM_SURVEY_CATEGORY_AVG,GDHM_SURVEY_CATEGORY_AVG,An average of the phases for each category of indicators.,,,pending_verification
+indicators,gho,indicator,xmart,GDHM_SURVEY_COUNTRYRESPONSE_SCORE,GDHM_SURVEY_COUNTRYRESPONSE_SCORE,Status of digital maturity phase for each of the indicators in the GDHM survey.,,,pending_verification
+indicators,gho,indicator,xmart,HEP_OVERVIEW_VOLTRON,HEP_OVERVIEW_VOLTRON,Overview of Hepatitis Indicators,,,pending_verification
+indicators,gho,indicator,legacy,NCD_CCS_NCDIndicators,NCD_CCS_NCDIndicators,Existence of a set of national NCD indicators and has set time-bound national targets for these indicators,,,pending_verification
+indicators,gho,indicator,legacy,SA_0000001704,SA_0000001704,Data collection on alcohol-related health indicators,,,pending_verification
+indicators,sdg,indicator,unsdg,10.5.1,10.5.1,Financial Soundness Indicators,,,pending_verification
+indicators,sdg,indicator,unsdg,17.18.1,17.18.1,Statistical capacity indicators,,,pending_verification
+indicators,sdg,indicator,unsdg,4.5.1,4.5.1,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",,,pending_verification
+indicators,sdg,series,unsdg,IQ_SPI_PIL4,17.18.1,Data Sources performance index (Statistical Performance Indicators Pillar 4) (Index),,,pending_verification
+indicators,sdg,series,unsdg,IQ_SPI_PIL5,17.18.1,Data Infrastructure performance index (Statistical Performance Indicators Pillar 5) (Index),,,pending_verification
+indicators,sdg,series,unsdg,SG_PLN_PRVRICTRY,17.15.1,Proportion of results indicators drawn from country-led results frameworks - data by provider (%),,,pending_verification
+indicators,sdg,series,unsdg,SG_PLN_PRVRIMON,17.15.1,Proportion of results indicators which will be monitored using government sources and monitoring systems - data by provider (%),,,pending_verification
+indicators,sdg,series,unsdg,SG_PLN_RECRICTRY,17.15.1,Proportion of results indicators drawn from country-led results frameworks - data by recipient (%),,,pending_verification
+indicators,sdg,series,unsdg,SG_PLN_RECRIMON,17.15.1,Proportion of results indicators which will be monitored using government sources and monitoring systems - data by recipient (%),,,pending_verification
+indices,sdg,indicator,unsdg,4.5.1,4.5.1,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",,,pending_verification
+indigenous,gho,indicator,xmart,MALARIA_INDIG,MALARIA_INDIG,Number of indigenous malaria cases,,,pending_verification
+indigenous,gho,indicator,legacy,MALARIA_INDIG,MALARIA_INDIG,Number of indigenous malaria cases,,,pending_verification
+indigenous,gho,indicator,xmart,MALARIA_INDIG_STATUS,MALARIA_INDIG_STATUS,Status of indigenous malaria cases,,,pending_verification
+indigenous,gho,indicator,legacy,MALARIA_INDIG_STATUS,MALARIA_INDIG_STATUS,Status of indigenous malaria cases,,,pending_verification
+indigenous,gho,indicator,xmart,MALARIA_PF_INDIG,MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,,,pending_verification
+indigenous,gho,indicator,legacy,MALARIA_PF_INDIG,MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,,,pending_verification
+indigenous,gho,indicator,xmart,MALARIA_PV_INDIG,MALARIA_PV_INDIG,Number of indigenous P. vivax malaria cases,,,pending_verification
+indigenous,gho,indicator,legacy,MALARIA_PV_INDIG,MALARIA_PV_INDIG,Number of indigenous P. vivax malaria cases,,,pending_verification
+indigenous,sdg,indicator,unsdg,2.3.2,2.3.2,"Average income of small-scale food producers, by sex and indigenous status",,,pending_verification
+indigenous,sdg,indicator,unsdg,4.5.1,4.5.1,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",,,pending_verification
+indirect,gho,indicator,legacy,E19_indirect_ad_fines,E19_indirect_ad_fines,Law requires fines for violations of indirect advertising bans,,,pending_verification
+indirect,gho,indicator,legacy,E27_indirect_ad_fines,E27_indirect_ad_fines,Law requires fines for violations of indirect advertising bans,,,pending_verification
+indirect,gho,indicator,xmart,TB_pcs_cost_category_indirect_prct ​,TB_pcs_cost_category_indirect_prct ​,TB_pcs_cost_category_indirect_prct ​,,,pending_verification
+indirect,gho,indicator,xmart,TB_pcs_cost_category_prct,TB_pcs_cost_category_prct,Total cost by cost categories (including Direct medical costs for TB care of care expressed as percentage of total cost Direct non-medica costs of care seeking and TB treatment expressed as percentage of total cost Indirect costs of care seeking and TB treatment expressed as percentage of total costs),,,pending_verification
+indirect,gho,indicator,legacy,TOBACCO_MPOWER_E2_INDIRECTADBANS,TOBACCO_MPOWER_E2_INDIRECTADBANS,Tobacco Enforce bans: E2 indirect advertising,,,pending_verification
+indirect,gho,indicator,legacy,TOBACCO_MPOWER_E3_INDIRECTADBANSPLUS,TOBACCO_MPOWER_E3_INDIRECTADBANSPLUS,"Tobacco Enforce bans: E3 indirect advertising, additional bans",,,pending_verification
+individual,gho,indicator,xmart,AGE_GS_INDDATA,AGE_GS_INDDATA,"Percentage of countries with cross-sectional, nationally representative, publicly available and anonymous individual level data on older persons and their health status and needs collected since 2010",,,pending_verification
+individual,gho,indicator,legacy,E15b_sponsor_contribution,E15b_sponsor_contribution,"Ban on any form of contribution (financial or other support) to any event, activity or individual",,,pending_verification
+individuals,gho,indicator,legacy,E15c_sponsor_publicity,E15c_sponsor_publicity,"Banning the publicity of financial or other sponsorship or support by the tobacco industry of events, activities, individuals",,,pending_verification
+individuals,gho,indicator,legacy,GOE_Q170,GOE_Q170,To protect privacy of personally identifiable data of individuals irrespective of whether it is paper or digital format,,,pending_verification
+individuals,gho,indicator,legacy,GOE_Q171,GOE_Q171,To protect the privacy of individuals' health-related data held in electronic format as an EHR,,,pending_verification

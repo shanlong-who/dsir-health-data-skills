@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+day,sdg,series,unsdg,PD_AGR_SSFP,2.3.1,"Productivity of small-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+days,gho,indicator,xmart,CASES_90D,CASES_90D,MERS Cases (Last 90 days),,,pending_verification
+days,gho,indicator,xmart,CM_03,CM_03,Number of neonatal deaths (0 to 27 days),,,pending_verification
+days,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS,Number of New COVID-19 cases (in the previous 28 days),,,pending_verification
+days,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,Number of New COVID-19 cases (in the previous 28 days per 100 000 population),,,pending_verification
+days,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_28DAYS,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_28DAYS,Percentage change in the new COVID-19 cases (in the last 28 days),,,pending_verification
+days,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS,Percentage change in the newly COVID-19 cases (in the last 7 days),,,pending_verification
+days,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,Percentage change in number of COVID-19 cases last 7 days vs previous 7 days (per 100 000),,,pending_verification
+days,gho,indicator,xmart,COVID_DEATHS_NEW_PREVIOUS_28DAYS,COVID_DEATHS_NEW_PREVIOUS_28DAYS,Number of New COVID-19 deaths (in the previous 28 days),,,pending_verification
+days,gho,indicator,xmart,COVID_DEATHS_PERCENT_CHANGE_LAST_28DAYS,COVID_DEATHS_PERCENT_CHANGE_LAST_28DAYS,Percentage change in COVID-19 deaths (in the last 28 days),,,pending_verification
+days,gho,indicator,xmart,COVID_DEATHS_PERCENT_CHANGE_LAST_7DAYS,COVID_DEATHS_PERCENT_CHANGE_LAST_7DAYS,Percentage change in COVID-19 deaths (in the last 7 days),,,pending_verification
+days,gho,indicator,xmart,COVID_HOSP_LAST_28DAYS,COVID_HOSP_LAST_28DAYS,Number of hospitalizations due to SARS-CoV-2 in last 28 days,,,pending_verification
+days,gho,indicator,xmart,COVID_ICU_LAST_28DAYS,COVID_ICU_LAST_28DAYS,Number of ICU admissions due to SARS-CoV-2 in last 28 days,,,pending_verification
+days,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_LAST_28DAYS,COVID_VARIANT_COUNTRIES_LAST_28DAYS,Number of countries where SARS-CoV-2 variant is found (Last 28 days),,,pending_verification
+days,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_CHANGE_LAST_28DAYS,COVID_VARIANT_PREVALENCE_CHANGE_LAST_28DAYS,Percentage change in SARS-CoV-2 variant prevalence (%) (Last 28 days),,,pending_verification
+days,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_LAST_28DAYS,COVID_VARIANT_PREVALENCE_LAST_28DAYS,"Prevalence of SARS-CoV-2, by variant (Last 28 days)",,,pending_verification
+days,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_PREVIOUS_28DAYS,COVID_VARIANT_PREVALENCE_PREVIOUS_28DAYS,"Prevalence of SARS-CoV-2, by variant (Previous 28 days)",,,pending_verification
+days,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_LAST_28DAYS,COVID_VARIANT_SEQUENCES_LAST_28DAYS,"Number of sequences of the SARS-CoV-2, by variant (Last 28 days)",,,pending_verification
+days,gho,indicator,xmart,GSWCAH08?,GSWCAH08?,Proportion of newborns who had postnatal contact with a health provider within 2 days of delivery,,,pending_verification
+days,gho,indicator,xmart,MERS_CASES_LAST_28DAYS,MERS_CASES_LAST_28DAYS,MERS Cases in the Last 28 Days,,,pending_verification
+days,gho,indicator,xmart,MERS_CASES_LAST_7DAYS,MERS_CASES_LAST_7DAYS,MERS Cases in the Last 7 Days,,,pending_verification
+days,gho,indicator,xmart,MERS_DEATHS_LAST_28DAYS,MERS_DEATHS_LAST_28DAYS,MERS Deaths in the Last 28 Days,,,pending_verification
+days,gho,indicator,xmart,MERS_DEATHS_LAST_7DAYS,MERS_DEATHS_LAST_7DAYS,MERS Deaths in the Last 7 Days,,,pending_verification
+days,gho,indicator,xmart,MN_48,MN_48,National policy/guideline for treatment of young infants (0-59 days) with possible serious bacterial infection at primary health care facility when referral is not feasible,,,pending_verification
+days,gho,indicator,legacy,NUT_BF_EBF2D,NUT_BF_EBF2D,Exclusively breastfed for the first two days after birth,,,pending_verification
+days,gho,indicator,legacy,ORALHEALTH_FLUORIDETOOTHPHASTE_LABOURDAYS,ORALHEALTH_FLUORIDETOOTHPHASTE_LABOURDAYS,Number of labour days needed to buy annual supply of fluoride toothpaste per person,,,pending_verification
+days,gho,indicator,xmart,PERC_CHG_TPR,PERC_CHG_TPR,Percentage change in SARS-CoV-2 TPR over the last 7 days,,,pending_verification
+days,gho,indicator,xmart,PHYSICALACTIVITY_ADO_DAY,PHYSICALACTIVITY_ADO_DAY,"Physical activity among adolescents, mean active days per week",,,pending_verification
+days,gho,indicator,legacy,PHYSICALACTIVITY_ADO_DAY,PHYSICALACTIVITY_ADO_DAY,"Physical activity among adolescents, mean active days per week",,,pending_verification
+days,gho,indicator,xmart,PHYSICALACTIVITY_ADO_PREV_0DAY,PHYSICALACTIVITY_ADO_PREV_0DAY,"Physical activity among adolescents, no active days in the past week, prevalence (%)",,,pending_verification
+days,gho,indicator,legacy,PHYSICALACTIVITY_ADO_PREV_0DAY,PHYSICALACTIVITY_ADO_PREV_0DAY,"Physical activity among adolescents, no active days in the past week, prevalence (%)",,,pending_verification
+days,gho,indicator,xmart,PHYSICALACTIVITY_ADO_PREV_7DAY,PHYSICALACTIVITY_ADO_PREV_7DAY,"Physical activity among adolescents, active on all 7 days of the past week, prevalence (%)",,,pending_verification
+days,gho,indicator,legacy,PHYSICALACTIVITY_ADO_PREV_7DAY,PHYSICALACTIVITY_ADO_PREV_7DAY,"Physical activity among adolescents, active on all 7 days of the past week, prevalence (%)",,,pending_verification
+days,gho,indicator,legacy,RSUD_46,RSUD_46,"Length of stay for inpatient detoxification, days",,,pending_verification
+days,gho,indicator,legacy,RSUD_47,RSUD_47,"Length of stay for inpatient short-term treatment, days",,,pending_verification
+days,gho,indicator,legacy,RSUD_48,RSUD_48,"Length of stay for inpatient long-term residential treatment, days",,,pending_verification
+days,gho,indicator,legacy,SA_0000001415_ARCHIVED,SA_0000001415_ARCHIVED,"Alcohol, heavy episodic drinking (population) past 30 days (%)",,,pending_verification
+days,gho,indicator,legacy,SA_0000001416,SA_0000001416,"Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%), age-standardized",,,pending_verification
+days,gho,indicator,legacy,SA_0000001416_ARCHIVED,SA_0000001416_ARCHIVED,"Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%)",,,pending_verification
+days,gho,indicator,legacy,SA_0000001525,SA_0000001525,Off-premise sales restrictions on days,,,pending_verification
+days,gho,indicator,legacy,SA_0000001525_ARCHIVED,SA_0000001525_ARCHIVED,Off-premise sales restrictions on days,,,pending_verification
+days,gho,indicator,legacy,SA_0000001531,SA_0000001531,On-premise sales restrictions on days,,,pending_verification
+days,gho,indicator,legacy,SA_0000001531_ARCHIVED,SA_0000001531_ARCHIVED,On-premise sales restrictions on days,,,pending_verification
+days,gho,indicator,legacy,SA_0000001739,SA_0000001739,"Alcohol, heavy episodic drinking (15+) past 30 days (%), age-standardized",,,pending_verification
+days,gho,indicator,legacy,SA_0000001739_ARCHIVED,SA_0000001739_ARCHIVED,"Alcohol, heavy episodic drinking (15+) past 30 days (%), age-standardized with 95%CI",,,pending_verification
+days,gho,indicator,legacy,SA_0000001783,SA_0000001783,"15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+days,gho,indicator,legacy,SA_0000001783_ARCHIVED,SA_0000001783_ARCHIVED,"15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+days,gho,indicator,legacy,SA_0000001786,SA_0000001786,"13-15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+days,gho,indicator,legacy,SA_0000001786_ARCHIVED,SA_0000001786_ARCHIVED,"13-15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+days,gho,indicator,legacy,SA_0000001819,SA_0000001819,Heavy episodic drinking (youth 15 -19 years) past 30 days (%),,,pending_verification
+days,gho,indicator,legacy,SA_0000001820,SA_0000001820,"Heavy episodic drinking (youth 15 -19 years), drinkers only, past 30 days (%)",,,pending_verification
+days,gho,indicator,legacy,UNICEF_PNCMOTHER,UNICEF_PNCMOTHER,Women age 15-49 years who received a health check within 2 days after delivery of their most recent live birth in the last 2 years (%),,,pending_verification
+days,gho,indicator,xmart,UNICEF_PNCMOTHER?,UNICEF_PNCMOTHER?,Proportion of mothers who had postnatal contact with a health provider within 2 days of delivery,,,pending_verification
+days,gho,indicator,legacy,UNICEF_PNCNEWBORN,UNICEF_PNCNEWBORN,Proportion of newborns who have postnatal contact with a health provider within 2 days of delivery (%),,,pending_verification
+days,gho,indicator,legacy,VIOLENCE_BULLIED,VIOLENCE_BULLIED,"Bullied, past 30 days (%)",,,pending_verification
+days,gho,indicator,xmart,WCAH_SBOMD30D,WCAH_SBOMD30D,Proportion of students who were bullied on one or more days during the past 30 days,,,pending_verification
+days,gho,indicator,legacy,pncall,pncall,Postnatal care visit within two days of birth (in the x years preceding the survey) (%),,,pending_verification
+days,gho,indicator,legacy,pncall3,pncall3,Postnatal care visit within two days of birth (in the three years preceding the survey) (%),,,pending_verification
+days,gho,indicator,legacy,pncall5,pncall5,Postnatal care visit within two days of birth (in the five years preceding the survey) (%),,,pending_verification
+days,gho,indicator,legacy,pnchome,pnchome,Postnatal care visit within two days of birth - born outside a health facility (in the x years preceding the survey) (%),,,pending_verification
+days,gho,indicator,legacy,pnchome3,pnchome3,Postnatal care visit within two days of birth - born outside a health facility (in the three years preceding the survey) (%),,,pending_verification
+days,gho,indicator,legacy,pnchome5,pnchome5,Postnatal care visit within two days of birth - born outside a health facility (in the five years preceding the survey) (%),,,pending_verification
+dbp,gho,indicator,legacy,BP_03,BP_03,Raised blood pressure (SBP>=140 OR DBP>=90) (crude estimate),,,pending_verification
+dbp,gho,indicator,legacy,BP_04,BP_04,Raised blood pressure (SBP>=140 OR DBP>=90) (age-standardized estimate),,,pending_verification
+dc_envtech_exp,sdg,series,unsdg,DC_ENVTECH_EXP,17.7.1,Amount of tracked exported Environmentally Sound Technologies (current United States dollars),,,pending_verification

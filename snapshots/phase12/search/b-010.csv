@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+below,gho,indicator,xmart,NCD_BMI_MINUS2C,NCD_BMI_MINUS2C,"Prevalence of thinness among children and adolescents, BMI < -2 standard deviations below the median (crude estimate) (%)",,,pending_verification
+below,gho,indicator,legacy,NCD_BMI_MINUS2C,NCD_BMI_MINUS2C,"Thinness among children and adolescents, BMI-for-age < -2 standard deviations below the median (%)",,,pending_verification
+below,gho,indicator,legacy,SA_0000001540,SA_0000001540,Restrictions on sales promotion from retailers (sales below cost),,,pending_verification
+below,gho,indicator,legacy,SA_0000001540_ARCHIVED,SA_0000001540_ARCHIVED,Restrictions on sales promotion from retailers (sales below cost),,,pending_verification
+below,gho,indicator,xmart,SI_POV_DAY1,SI_POV_DAY1,Proportion of population below the international poverty line (SDG 1.1.1 ),,,pending_verification
+below,gho,indicator,legacy,SI_POV_DAY1,SI_POV_DAY1,Proportion of population below the international poverty line of US$1.90 per day (%),,,pending_verification
+below,gho,indicator,legacy,SI_POV_EMP1,SI_POV_EMP1,Employed population below the international poverty line of US$1.90 per day (the working poor) (%),,,pending_verification
+below,gho,indicator,xmart,TB_pcs_below_poverty_prct,TB_pcs_below_poverty_prct,Percentage of TB-affected households living below international poverty line - before TB episode and during TB episode,,,pending_verification
+below,gho,indicator,xmart,TB_sdg_pov_int_prct,TB_sdg_pov_int_prct,Percentage of population living below international poverty line,,,pending_verification
+below,gho,indicator,xmart,TB_wb_pov_heacount_nat_prct,TB_wb_pov_heacount_nat_prct,Poverty headcount ratio national: Percentage of population living below the national poverty line.,,,pending_verification
+below,sdg,indicator,unsdg,1.1.1,1.1.1,"Proportion of the population living below the international poverty line by sex, age, employment status and geographic location (urban/rural)",,,pending_verification
+below,sdg,indicator,unsdg,1.2.1,1.2.1,"Proportion of population living below the national poverty line, by sex and age",,,pending_verification
+below,sdg,indicator,unsdg,10.2.1,10.2.1,"Proportion of people living below 50 per cent of median income, by sex, age and persons with disabilities",,,pending_verification
+below,sdg,series,unsdg,SI_POV_50MI,10.2.1,Proportion of people living below 50 percent of median income (%),,,pending_verification
+below,sdg,series,unsdg,SI_POV_DAY1,1.1.1,Proportion of population below international poverty line (%),,,pending_verification
+below,sdg,series,unsdg,SI_POV_EMP1,1.1.1,"Employed population below international poverty line, by sex and age (%)",,,pending_verification
+below,sdg,series,unsdg,SI_POV_NAHC,1.2.1,Proportion of population living below the national poverty line (%),,,pending_verification
+belt,gho,indicator,legacy,RS_209,RS_209,Existence of a national seat-belt law,,,pending_verification
+belt,gho,indicator,legacy,RS_210,RS_210,Applicability of seat-belt law to all occupants,,,pending_verification
+belt,gho,indicator,legacy,RS_212,RS_212,Seat-belt wearing rate (%),,,pending_verification
+benchmarks,gho,indicator,xmart,TB_sb,TB_sb,Standards and benchmarks for TB and vital registration system surveillance,,,pending_verification
+benchmarks,gho,indicator,legacy,TB_sb,TB_sb,Standards and benchmarks for TB and vital registration system surveillance,,,pending_verification
+benefit,gho,indicator,legacy,ORALHEALTH_UHC_ADVANCE_CURATIVE,ORALHEALTH_UHC_ADVANCE_CURATIVE,Oral health interventions as part of health benefit packages: Advanced curative oral health care,,,pending_verification
+benefit,gho,indicator,legacy,ORALHEALTH_UHC_ESSENTIAL_CURATIVE,ORALHEALTH_UHC_ESSENTIAL_CURATIVE,Oral health interventions as part of health benefit packages: Essential curative oral health care,,,pending_verification
+benefit,gho,indicator,legacy,ORALHEALTH_UHC_GOVSCHEME,ORALHEALTH_UHC_GOVSCHEME,Oral health interventions as part of health benefit packages: Coverage of the largest government health financing scheme (%),,,pending_verification
+benefit,gho,indicator,legacy,ORALHEALTH_UHC_PREVENTIVE,ORALHEALTH_UHC_PREVENTIVE,Oral health interventions as part of health benefit packages: Routine and preventive oral health care,,,pending_verification
+benefit,gho,indicator,legacy,ORALHEALTH_UHC_REHABILITATION,ORALHEALTH_UHC_REHABILITATION,Oral health interventions as part of health benefit packages: Rehabilitatative oral health care,,,pending_verification
+benefit,gho,indicator,legacy,POP_COVERED_SOCIAL_PROT_BENEFIT,POP_COVERED_SOCIAL_PROT_BENEFIT,Proportion of population covered by at least one social protection benefit,,,pending_verification
+benefit,gho,indicator,xmart,TB_ilo_socprotbenef_prct,TB_ilo_socprotbenef_prct,Population covered by at least one social protection benefit,,,pending_verification
+benefit,sdg,series,unsdg,ER_CBD_ABSCLRHS,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported to the Access and Benefit-Sharing Clearing-House (1 = YES; 0 = NO)",,,pending_verification
+benefit,sdg,series,unsdg,SG_CPA_OFDI,17.5.1,"Number of countries with an outward investment promotion scheme which can benefit developing countries, including LDCs (1 = YES, 0 = NO)",,,pending_verification
+benefit,sdg,series,unsdg,SI_COV_BENFTS,1.3.1,"[ILO] Proportion of population covered by at least one social protection benefit, by sex (%)",,,pending_verification
+benefit,sdg,series,unsdg,SI_COV_CHLD,1.3.1,"[ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",,,pending_verification
+benefit,sdg,series,unsdg,SI_COV_DISAB,1.3.1,"[ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",,,pending_verification
+benefit,sdg,series,unsdg,SI_COV_MATNL,1.3.1,[ILO] Proportion of mothers with newborns receiving maternity cash benefit (%),,,pending_verification
+benefit,sdg,series,unsdg,SI_COV_POOR,1.3.1,"[ILO] Proportion of poor population receiving social assistance cash benefit, by sex (%)",,,pending_verification
+benefit,sdg,series,unsdg,SI_COV_UEMP,1.3.1,"[ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",,,pending_verification
+benefit,sdg,series,unsdg,SI_COV_VULN,1.3.1,"[ILO] Proportion of vulnerable population receiving social assistance cash benefit, by sex (%)",,,pending_verification
+benefits,gho,indicator,legacy,GDO_q12x2_5,GDO_q12x2_5,Existence of financial benefits/social protection for dementia carers,,,pending_verification
+benefits,gho,indicator,legacy,GDO_q12x2x1x1_5,GDO_q12x2x1x1_5,"Accessibility of financial benefits/social protection for dementia carers [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+benefits,gho,indicator,legacy,GDO_q12x2x1x1_5NGO,GDO_q12x2x1x1_5NGO,Majority provider of information on financial benefits/social protection for dementia carers (NGO),,,pending_verification
+benefits,gho,indicator,legacy,GDO_q12x2x1x1_5PRV,GDO_q12x2x1x1_5PRV,Majority provider of information on financial benefits/social protection for dementia carers (Private sector),,,pending_verification
+benefits,gho,indicator,legacy,GDO_q12x2x1x1_5PUB,GDO_q12x2x1x1_5PUB,Majority provider of information on financial benefits/social protection for dementia carers (Public sector),,,pending_verification
+benefits,gho,indicator,legacy,GDO_q12x2x5x3,GDO_q12x2x5x3,Estimated number of dementia carers receiving financial benefits/social protection,,,pending_verification
+benefits,gho,indicator,legacy,RSUD_26,RSUD_26,Governement benefits for persons with substance use disorders,,,pending_verification
+benefits,gho,indicator,legacy,RSUD_27,RSUD_27,"Government benefits for alcohol use disorders, subsidy or disability pension",,,pending_verification
+benefits,gho,indicator,legacy,RSUD_28,RSUD_28,"Government benefits for drug use disorders, subsidy or disability pension",,,pending_verification
+benefits,gho,indicator,legacy,RSUD_300,RSUD_300,Government benefits for people with alcohol use disorders,,,pending_verification
+benefits,gho,indicator,legacy,RSUD_310,RSUD_310,Government benefits for people with drug use disorders,,,pending_verification
+benefits,sdg,indicator,unsdg,15.6.1,15.6.1,"Number of countries that have adopted legislative, administrative and policy frameworks to ensure fair and equitable sharing of benefits",,,pending_verification
+benefits,sdg,series,unsdg,SG_LGL_GENEQEMP,5.1.1,"Legal frameworks that promote, enforce and monitor gender equality (percentage of achievement, 0 - 100) -- Area 3: employment and economic benefits",,,pending_verification
+benefits,sdg,series,unsdg,SG_XPD_PR,1.b.1,Proportion of government spending which benefits the poorest 20 percent (%),,,pending_verification
+benefits,sdg,series,unsdg,SG_XPD_PR_EDUC,1.b.1,Proportion of government spending on education which benefits the poorest 20 percent (%),,,pending_verification
+benefits,sdg,series,unsdg,SG_XPD_PR_HLTH,1.b.1,Proportion of government spending on health which benefits the poorest 20 percent (%),,,pending_verification
+benefits,sdg,series,unsdg,SG_XPD_PR_SOC,1.b.1,Proportion of government spending on social transfers which benefits the poorest 20 percent (%),,,pending_verification
+benign,ghe,cause,xmart,1280,1280,Benign prostatic hyperplasia,,,pending_verification
+benzodiazepine,gho,indicator,legacy,RSUD_69,RSUD_69,Pharmacotherapy used for the management of benzodiazepine withdrawal,,,pending_verification
+best,gho,indicator,legacy,GOE_Q198,GOE_Q198,Effective standards and best practices for data capture not fully established,,,pending_verification
+best,gho,indicator,legacy,UHCTRANSFATS,UHCTRANSFATS,Best-practice policy implemented for industrially produced trans-fatty acids (TFA) (Y/N),,,pending_verification
+beta,gho,indicator,legacy,NCD_CCS_betablockers,NCD_CCS_betablockers,General availability of beta blockers in the public health sector,,,pending_verification
+between,gho,indicator,legacy,CCH_SURVEY_AGREEMENT_MOH_OTHERSECTORS,CCH_SURVEY_AGREEMENT_MOH_OTHERSECTORS,Agreement in place between the Ministry of Health and other sector(s) in relation to health and climate change policy or programs,,,pending_verification
+between,gho,indicator,xmart,CM_02,CM_02,Number of infant deaths (between birth and 11 months),,,pending_verification
+between,gho,indicator,legacy,GOE_Q172,GOE_Q172,Which governs the sharing of digital data between health professionals in other health services in the same country through the use of an EHR,,,pending_verification
+between,gho,indicator,legacy,GOE_Q173,GOE_Q173,Which governs the sharing of digital data between health professionals in health services in other countries through the use of an EHR,,,pending_verification

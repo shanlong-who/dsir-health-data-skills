@@ -1,0 +1,77 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+methadone,gho,indicator,legacy,RSUD_53,RSUD_53,Methadone formulation used for the treatment of opiod dependence,,,pending_verification
+methadone,gho,indicator,legacy,RSUD_58,RSUD_58,Methadone provision in clinical and community-based settings,,,pending_verification
+methadone,gho,indicator,legacy,RSUD_61,RSUD_61,Supervision requirements for methadone administration,,,pending_verification
+methadone,gho,indicator,legacy,RSUD_64,RSUD_64,Prescription requirements for methadone,,,pending_verification
+methicillin,gho,indicator,xmart,AMR_INFECT_MRSA,AMR_INFECT_MRSA,Proportion of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) (%),,,pending_verification
+methicillin,gho,indicator,legacy,AMR_INFECT_MRSA,AMR_INFECT_MRSA,Proportion of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) (%),,,pending_verification
+methicillin,sdg,series,unsdg,SH_BLD_MRSA,3.d.2,Percentage of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) among patients seeking care and whose blood sample is taken and tested (%),,,pending_verification
+method,gho,indicator,xmart,BC_CPAMM,BC_CPAMM,Contraceptive prevalence - any modern method (among women aged 15-49 years),,,pending_verification
+method,gho,indicator,legacy,NCD_CCS_cervicalcancermethod,NCD_CCS_cervicalcancermethod,Most widely used screening method in national cervical cancer screening program,,,pending_verification
+method,gho,indicator,legacy,RSUD_23,RSUD_23,Financing method for substance use disorder treatment,,,pending_verification
+method,gho,indicator,legacy,RSUD_75,RSUD_75,Funding method for substance use disorder prevention,,,pending_verification
+method,gho,indicator,legacy,RS_576,RS_576,Gross national income per capita (Atlas method),,,pending_verification
+methodology,sdg,series,unsdg,SD_XPD_ESED,1.a.2,"Proportion of total government spending on essential services, education [UIS methodology] (%)",,,pending_verification
+methodology,sdg,series,unsdg,SH_ACS_UNHC_25,3.8.1,"Universal health coverage (UHC) service coverage index, 2025 methodology",,,pending_verification
+methodology,sdg,series,unsdg,SH_HAP_HBSAG_26,3.3.4,"Prevalence of hepatitis B surface antigen (HBsAg), 2026 methodology (%)",,,pending_verification
+methods,gho,indicator,xmart,BC_FPSMM,BC_FPSMM,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (SDG 3.7.1),,,pending_verification
+methods,gho,indicator,legacy,FAMILYPLANNINGUNPDUHC,FAMILYPLANNINGUNPDUHC,Women who have their need for family planning satisfied with modern methods (%) - modelled estimates,,,pending_verification
+methods,gho,indicator,legacy,GOE_Q202,GOE_Q202,Research into new analytical methods needs occur to meet the challenges of working with big data,,,pending_verification
+methods,gho,indicator,legacy,HIV_0000000023,HIV_0000000023,Estimated number of children needing antiretroviral therapy based on WHO methods,,,pending_verification
+methods,gho,indicator,legacy,RSUD_270,RSUD_270,Financing methods for treatment for alcohol use disorders,,,pending_verification
+methods,gho,indicator,legacy,RSUD_280,RSUD_280,Financing methods for treatment for drug use disorders,,,pending_verification
+methods,gho,indicator,xmart,SDGFPALL,SDGFPALL,Proportion of women of reproductive age who have their need for family planning satisfied with modern methods (%),,,pending_verification
+methods,gho,indicator,legacy,SDGFPALL,SDGFPALL,Women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (%),,,pending_verification
+methods,gho,indicator,legacy,cpmo,cpmo,Contraceptive prevalence - modern methods (%),,,pending_verification
+methods,gho,indicator,legacy,cpmt,cpmt,Contraceptive prevalence - modern and traditional methods (%),,,pending_verification
+methods,gho,indicator,legacy,fps,fps,Demand for family planning satisfied - modern and traditional methods (%),,,pending_verification
+methods,gho,indicator,legacy,fpsmo,fpsmo,Demand for family planning satisfied - modern methods (%),,,pending_verification
+methods,sdg,indicator,unsdg,3.7.1,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods,,,pending_verification
+methods,sdg,series,unsdg,SH_FPL_MTMM,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (% of women aged 15-49 years),,,pending_verification
+metres,sdg,series,unsdg,EN_WBE_NDQTGRW,6.6.1,Nationally derived quantity of groundwater (millions of cubic metres per annum),,,pending_verification
+metric,sdg,series,unsdg,IS_RDP_LULFRG,9.1.2,"Freight loaded and unloaded, maritime transport (metric tons)",,,pending_verification
+mg,gho,indicator,legacy,NCD_CCS_Aspirin,NCD_CCS_Aspirin,General availability of aspirin (100 mg) in the public health sector,,,pending_verification
+mh_1,gho,indicator,legacy,MH_1,MH_1,Mental health policy,,,pending_verification
+mh_10,gho,indicator,legacy,MH_10,MH_10,"Mental health outpatient facilities (per 100,000)",,,pending_verification
+mh_11,gho,indicator,legacy,MH_11,MH_11,"Mental health day treatment facilities (per 100,000)",,,pending_verification
+mh_12,gho,indicator,legacy,MH_12,MH_12,Age-standardized suicide rates (per 100 000 population),,,pending_verification
+mh_13,gho,indicator,legacy,MH_13,MH_13,"Beds for mental health in general hospitals (per 100,000)",,,pending_verification
+mh_14,gho,indicator,legacy,MH_14,MH_14,"Community residential facilities (per 100,000)",,,pending_verification
+mh_15,gho,indicator,legacy,MH_15,MH_15,"Beds in community residential facilities (per 100,000)",,,pending_verification
+mh_16,gho,indicator,legacy,MH_16,MH_16,"Beds in mental hospitals (per 100,000)",,,pending_verification
+mh_17,gho,indicator,legacy,MH_17,MH_17,"Mental hospitals (per 100,000)",,,pending_verification
+mh_18,gho,indicator,legacy,MH_18,MH_18,"Mental health units in general hospitals (per 100,000)",,,pending_verification
+mh_19,gho,indicator,legacy,MH_19,MH_19,"Mental hospital admissions (per 100,000)",,,pending_verification
+mh_2,gho,indicator,legacy,MH_2,MH_2,Mental health plan,,,pending_verification
+mh_20,gho,indicator,legacy,MH_20,MH_20,"Outpatient visits (per 100,000)",,,pending_verification
+mh_21,gho,indicator,legacy,MH_21,MH_21,"Total workforce in mental health sector (per 100,000)",,,pending_verification
+mh_22,gho,indicator,legacy,MH_22,MH_22,"Occupational therapists in mental health sector (per 100,000)",,,pending_verification
+mh_23,gho,indicator,legacy,MH_23,MH_23,"Other non-specialized doctors in mental health sector (per 100,000)",,,pending_verification
+mh_24,gho,indicator,legacy,MH_24,MH_24,"Mental health units in general hospitals admissions (per 100,000)",,,pending_verification
+mh_25,gho,indicator,legacy,MH_25,MH_25,Stand-alone policy or plan for mental health,,,pending_verification
+mh_26,gho,indicator,legacy,MH_26,MH_26,Year the law was enacted (latest revision),,,pending_verification
+mh_27,gho,indicator,legacy,MH_27,MH_27,Publication year of the policy or plan (latest revision),,,pending_verification
+mh_3,gho,indicator,legacy,MH_3,MH_3,Stand-alone mental health legislation,,,pending_verification
+mh_4,gho,indicator,legacy,MH_4,MH_4,Government expenditures on mental health as a percentage of total government expenditures on health (%),,,pending_verification
+mh_5,gho,indicator,legacy,MH_5,MH_5,Government expenditures on mental hospitals as a percentage of total government expenditures on mental health (%),,,pending_verification
+mh_6,gho,indicator,legacy,MH_6,MH_6,"Psychiatrists working in mental health sector (per 100,000)",,,pending_verification
+mh_7,gho,indicator,legacy,MH_7,MH_7,"Nurses working in mental health sector (per 100,000)",,,pending_verification
+mh_8,gho,indicator,legacy,MH_8,MH_8,"Social workers working in mental health sector (per 100,000)",,,pending_verification
+mh_9,gho,indicator,legacy,MH_9,MH_9,"Psychologists working in mental health sector (per 100,000)",,,pending_verification
+mhealth,gho,indicator,legacy,GOE_Q028,GOE_Q028,mHealth programmes are sponsored by government,,,pending_verification
+mhealth,gho,indicator,legacy,GOE_Q030_5,GOE_Q030_5,Promoting the development and adoption of mHealth,,,pending_verification
+mhealth,gho,indicator,legacy,GOE_Q047,GOE_Q047,Government-sponsored mHealth programmes are being evaluated,,,pending_verification
+mhz,gho,indicator,legacy,EMFLIMITELECTRIC1800,EMFLIMITELECTRIC1800,Electric field limit at 1800 MHz (V/m),,,pending_verification
+mhz,gho,indicator,legacy,EMFLIMITELECTRIC900,EMFLIMITELECTRIC900,Electric field limit at 900 MHz (V/m),,,pending_verification
+mhz,gho,indicator,legacy,EMFLIMITPOWERDENSITY1800,EMFLIMITPOWERDENSITY1800,Power density limit at 1800 MHz (W/m^2),,,pending_verification
+mhz,gho,indicator,legacy,EMFLIMITPOWERDENSITY900,EMFLIMITPOWERDENSITY900,Power density limit at 900 MHz (W/m^2),,,pending_verification
+micrograms,sdg,series,unsdg,EN_ATM_PM25,11.6.2,"Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",,,pending_verification
+micromole,sdg,series,unsdg,EN_MAR_DSI_MML,14.1.1,Coastal Eutrophication: Total Dissolved Silica (micromole per liter),,,pending_verification
+micromole,sdg,series,unsdg,EN_MAR_TN_MML,14.1.1,Coastal Eutrophication: Total Nitrogen (micromole per liter),,,pending_verification
+micromole,sdg,series,unsdg,EN_MAR_TP_MML,14.1.1,Coastal Eutrophication: Total Phosphorus (micromole per liter),,,pending_verification
+microscopy,gho,indicator,xmart,MALARIA_MICR_POS,MALARIA_MICR_POS,Number of malaria positive cases by microscopy,,,pending_verification
+microscopy,gho,indicator,legacy,MALARIA_MICR_POS,MALARIA_MICR_POS,Number of malaria positive cases by microscopy,,,pending_verification
+microscopy,gho,indicator,xmart,MALARIA_MICR_TEST,MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,,,pending_verification
+microscopy,gho,indicator,legacy,MALARIA_MICR_TEST,MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,,,pending_verification
+microscopy,gho,indicator,legacy,TB_c_lab_sm_100k,TB_c_lab_sm_100k,Laboratories providing tuberculosis diagnostic services using sputum smear microscopy (per 100 000 population),,,pending_verification
+microt,gho,indicator,legacy,EMFLIMITMAGNETIC,EMFLIMITMAGNETIC,Magnetic flux density (microT),,,pending_verification

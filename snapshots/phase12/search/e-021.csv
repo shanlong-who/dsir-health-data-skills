@@ -1,0 +1,70 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+excise,gho,indicator,legacy,Rev_excise,Rev_excise,Annual tax revenues - total excise (specific and ad valorem),,,pending_verification
+excise,gho,indicator,legacy,SA_0000001474,SA_0000001474,Alcoholic excise tax revenue as a per cent of government revenue,,,pending_verification
+excise,gho,indicator,legacy,SA_0000001474_ARCHIVED,SA_0000001474_ARCHIVED,Alcoholic excise tax revenue as a per cent of government revenue,,,pending_verification
+excise,gho,indicator,legacy,SA_0000001475,SA_0000001475,Annual revenues from alcohol excise tax in millions US$,,,pending_verification
+excise,gho,indicator,legacy,SA_0000001475_ARCHIVED,SA_0000001475_ARCHIVED,Annual revenues from alcohol excise tax in millions US$,,,pending_verification
+excise,gho,indicator,legacy,SA_0000001546,SA_0000001546,Excise tax as a per cent of the retail price of alcoholic beverages,,,pending_verification
+excise,gho,indicator,legacy,SA_0000001546_ARCHIVED,SA_0000001546_ARCHIVED,Excise tax as a per cent of the retail price of alcoholic beverages,,,pending_verification
+excise,gho,indicator,legacy,SA_0000001547,SA_0000001547,Excise duty (average) per hectolitre in Euros,,,pending_verification
+excise,gho,indicator,legacy,SA_0000001547_ARCHIVED,SA_0000001547_ARCHIVED,Excise duty (average) per hectolitre in Euros,,,pending_verification
+excise,gho,indicator,legacy,SA_0000001548,SA_0000001548,Excise tax as a per cent of the total retail price for 1 litre of pure alcohol,,,pending_verification
+excise,gho,indicator,legacy,SA_0000001548_ARCHIVED,SA_0000001548_ARCHIVED,Excise tax as a per cent of the total retail price for 1 litre of pure alcohol,,,pending_verification
+excise,gho,indicator,legacy,SA_0000001549,SA_0000001549,Duty paid or excise stamp on alcohol container,,,pending_verification
+excise,gho,indicator,legacy,SA_0000001549_ARCHIVED,SA_0000001549_ARCHIVED,Duty paid or excise stamp on alcohol container,,,pending_verification
+excise,gho,indicator,legacy,SA_0000001550,SA_0000001550,Excise tax on alcoholic beverages,,,pending_verification
+excise,gho,indicator,legacy,SA_0000001550_ARCHIVED,SA_0000001550_ARCHIVED,Excise tax on alcoholic beverages,,,pending_verification
+excise,gho,indicator,legacy,SA_0000001815,SA_0000001815,Ethanol tax deducted from excise tax,,,pending_verification
+excise,gho,indicator,legacy,TAXBEV_ADVALOREMBASE,TAXBEV_ADVALOREMBASE,Base for ad valorem excise tax on beverage,,,pending_verification
+excise,gho,indicator,legacy,TAXBEV_EARMARKEDEXCISETAX,TAXBEV_EARMARKEDEXCISETAX,Use of earmarked excise tax on beverages,,,pending_verification
+excise,gho,indicator,legacy,TAXBEV_EXCISE,TAXBEV_EXCISE,Excise taxes on beverages (%),,,pending_verification
+excise,gho,indicator,legacy,TAXBEV_EXCISE_APPLIED_YN,TAXBEV_EXCISE_APPLIED_YN,Excise taxes are applied on beverages,,,pending_verification
+excise,gho,indicator,legacy,TAXBEV_EXCISE_AUTOADJUST,TAXBEV_EXCISE_AUTOADJUST,Automatic adjustment of specific excise on beverage,,,pending_verification
+excise,gho,indicator,legacy,TAXBEV_EXCISE_TYPE,TAXBEV_EXCISE_TYPE,Type of excise tax applied on beverage,,,pending_verification
+excise,gho,indicator,legacy,TAXBEV_EXCISE_UNIFORMTIERED_ALCOHOLIC,TAXBEV_EXCISE_UNIFORMTIERED_ALCOHOLIC,Uniform or tiered excise tax system applied on alcoholic beverage,,,pending_verification
+excise,gho,indicator,legacy,TAXBEV_EXCISE_UNIFORMTIERED_NONALCOHOLIC,TAXBEV_EXCISE_UNIFORMTIERED_NONALCOHOLIC,Uniform or tiered excise tax system applied on non-alcoholic beverage,,,pending_verification
+excise,gho,indicator,legacy,TAXBEV_MINSPECEXCISETAX,TAXBEV_MINSPECEXCISETAX,Minimum specific excise tax applied on the beverage,,,pending_verification
+excises,gho,indicator,legacy,R_excise_incr,R_excise_incr,Tobacco excises increased over the survey period,,,pending_verification
+excluding,ghe,cause,xmart,40,40,STDs excluding HIV,,,pending_verification
+excluding,gho,indicator,legacy,Rev_imp_other,Rev_imp_other,Annual tax revenues - import duties and all other taxes (excluding corporate taxes on tobacco companies),,,pending_verification
+excluding,gho,indicator,xmart,TB_dno_dist_km,TB_dno_dist_km,80% of samples referred for mWRD diagnostic testing (excluding on-site testing) were transported within a distance of,,,pending_verification
+excluding,gho,indicator,xmart,TB_e_mort_agesex_num,TB_e_mort_agesex_num,Number of TB deaths by age and sex excluding TB/HIV deaths,,,pending_verification
+excluding,gho,indicator,legacy,TB_e_mort_exc_tbhiv_num,TB_e_mort_exc_tbhiv_num,"Number of deaths due to tuberculosis, excluding HIV",,,pending_verification
+excluding,gho,indicator,legacy,TB_ret_nrel,TB_ret_nrel,"Previously treated cases, excluding relapse",,,pending_verification
+excluding,gho,indicator,xmart,WAS_ISF,WAS_ISF,Proportion of population using improved sanitation facilities (excluding shared),,,pending_verification
+exclusion,gho,indicator,xmart,TB_pcs_socialeffect_prct,TB_pcs_socialeffect_prct,"Percent of TB-affected households experiencing social and economic consequences including food insecurity, divorce, job loss, interrupted schooling, social exclusion and any of them.",,,pending_verification
+exclusive,gho,indicator,legacy,NUTRITION_579,NUTRITION_579,Exclusive breastfeeding under 6 months (%),,,pending_verification
+exclusive,gho,indicator,legacy,NUT_BF_EBF,NUT_BF_EBF,Exclusive breastfeeding under six months,,,pending_verification
+exclusive,gho,indicator,legacy,NUT_BF_EBF_NUMTH,NUT_BF_EBF_NUMTH,Exclusive breastfeeding under six months (in thousands),,,pending_verification
+exclusive,gho,indicator,legacy,R_excise_retail_price_base,R_excise_retail_price_base,Tax structure: Retail price used as base of ad valorem component in ad valorem or mixed excise regime (or retail price exclusive of VAT),,,pending_verification
+exclusively,gho,indicator,xmart,CANUT_EBF,CANUT_EBF,Proportion of infants 0–5 months of age who are fed exclusively with breast milk,,,pending_verification
+exclusively,gho,indicator,legacy,NUT_BF_EBF2D,NUT_BF_EBF2D,Exclusively breastfed for the first two days after birth,,,pending_verification
+exclusively,gho,indicator,legacy,WHOSIS_000006,WHOSIS_000006,Infants exclusively breastfed for the first six months of life (%),,,pending_verification
+exemptions,gho,indicator,xmart,CC_24_a,CC_24_a,User fee exemptions for well child visits and growth monitoring for children,,,pending_verification
+exemptions,gho,indicator,xmart,CC_24_c,CC_24_c,User fee exemptions for sick child outpatient care,,,pending_verification
+exemptions,gho,indicator,xmart,CC_24_d,CC_24_d,User fee exemptions for paediatric inpatient care,,,pending_verification
+exemptions,gho,indicator,xmart,CC_25_a,CC_25_a,User fee exemptions for outpatient care visits for adolescents,,,pending_verification
+exemptions,gho,indicator,xmart,CC_25_b,CC_25_b,User fee exemptions for inpatient care visits for adolescents,,,pending_verification
+exemptions,gho,indicator,xmart,CC_25_h,CC_25_h,User fee exemptions for HPV vaccination for adolescents,,,pending_verification
+exercise,gho,indicator,legacy,PRISON_F1_EXERCISE_TOT,PRISON_F1_EXERCISE_TOT,In-prison people who regularly exercise for a minimum of 150 minutes/week (number of prisoners),,,pending_verification
+exercises,gho,indicator,legacy,SIMEX_HEP_AND_RESPONSE_CAP_ASSESS,SIMEX_HEP_AND_RESPONSE_CAP_ASSESS,Functional capability assessment for health emergency preparedness and response using simulation exercises (SimEx) and action reviews,,,pending_verification
+exist,gho,indicator,legacy,E20_subnational_exists,E20_subnational_exists,"Subnational laws or regulations exist banning some or all types of tobacco advertising, promotion and sponsorship",,,pending_verification
+exist,gho,indicator,legacy,NTCP_govt_obj,NTCP_govt_obj,Government objectives on tobacco control exist,,,pending_verification
+existence,gho,indicator,xmart,ASSISTIVETECH_Q01,ASSISTIVETECH_Q01,Existence of legislation on access to assistive technology,,,pending_verification
+existence,gho,indicator,legacy,ASSISTIVETECH_Q01,ASSISTIVETECH_Q01,Existence of legislation on access to assistive technology,,,pending_verification
+existence,gho,indicator,xmart,ASSISTIVETECH_Q04,ASSISTIVETECH_Q04,Existence of responsible ministry/authority on assistive technology,,,pending_verification
+existence,gho,indicator,legacy,ASSISTIVETECH_Q04,ASSISTIVETECH_Q04,Existence of responsible ministry/authority on assistive technology,,,pending_verification
+existence,gho,indicator,xmart,ASSISTIVETECH_Q08,ASSISTIVETECH_Q08,Existence of financial mechanisms for assistive technology,,,pending_verification
+existence,gho,indicator,legacy,ASSISTIVETECH_Q08,ASSISTIVETECH_Q08,Existence of financial mechanisms for assistive technology,,,pending_verification
+existence,gho,indicator,xmart,ASSISTIVETECH_Q09,ASSISTIVETECH_Q09,Existence of regulations/standards/guidelines/protocols on assistive technology,,,pending_verification
+existence,gho,indicator,legacy,ASSISTIVETECH_Q09,ASSISTIVETECH_Q09,Existence of regulations/standards/guidelines/protocols on assistive technology,,,pending_verification
+existence,gho,indicator,xmart,ASSISTIVETECH_Q10,ASSISTIVETECH_Q10,Existence of initiatives/collaborations on assistive technology,,,pending_verification
+existence,gho,indicator,legacy,ASSISTIVETECH_Q10,ASSISTIVETECH_Q10,Existence of initiatives/collaborations on assistive technology,,,pending_verification
+existence,gho,indicator,legacy,CCH_SURVEY_MULTISTAKEHOLDER_MECHANISM_EXISTS,CCH_SURVEY_MULTISTAKEHOLDER_MECHANISM_EXISTS,Existence of a multi-stakeholder mechanism on health and climate change,,,pending_verification
+existence,gho,indicator,legacy,CCH_SURVEY_SURVEILLANCE_SYSTEM_EXISTS,CCH_SURVEY_SURVEILLANCE_SYSTEM_EXISTS,Existence of an health surveillance system,,,pending_verification
+existence,gho,indicator,legacy,CCH_SURVEY_SURVEILLANCE_WHICH_METEOROLOGICAL,CCH_SURVEY_SURVEILLANCE_WHICH_METEOROLOGICAL,Existence of a health surveillance system which includes meteorological information,,,pending_verification
+existence,gho,indicator,legacy,EMFSTANDARD,EMFSTANDARD,Existence of standards,,,pending_verification
+existence,gho,indicator,legacy,GDO_q11x1,GDO_q11x1,Existence of dementia national nongovernmental organization,,,pending_verification
+existence,gho,indicator,legacy,GDO_q12x1,GDO_q12x1,Existence of dementia carer support services,,,pending_verification
+existence,gho,indicator,legacy,GDO_q12x1x2,GDO_q12x1x2,Existence of dedicated resources for dementia carer support services,,,pending_verification
+existence,gho,indicator,legacy,GDO_q12x1x3,GDO_q12x1x3,Existence of implementation plan for dementia carer support services,,,pending_verification

@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+sludge,gho,indicator,xmart,2022_EV_6.2.1,2022_EV_6.2.1,"Are there legislation and/or regulation and policies to mitigate risks? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+sludge,gho,indicator,xmart,2022_EV_6.2.2,2022_EV_6.2.2,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+slums,gho,indicator,xmart,TB_sdg_pop_slum_prct,TB_sdg_pop_slum_prct,Percentage of urban population living in slums,,,pending_verification
+slums,gho,indicator,legacy,URBAN_POP_SLUM,URBAN_POP_SLUM,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+slums,sdg,indicator,unsdg,11.1.1,11.1.1,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+slums,sdg,series,unsdg,EN_LND_SLUM,11.1.1,Proportion of urban population living in slums (%),,,pending_verification
+sm_dth_migr,sdg,series,unsdg,SM_DTH_MIGR,10.7.3,Total deaths and disappearances recorded during migration (number),,,pending_verification
+sm_pop_refg_or,sdg,series,unsdg,SM_POP_REFG_OR,10.7.4,"Number of refugees per 100,000 population, by country of origin (per 100,000 population)",,,pending_verification
+small,sdg,indicator,unsdg,13.b.1,13.b.1,"Number of least developed countries and small island developing States with reports under the Paris Agreement, as submitted to the secretariat of the United Nations Framework Convention on Climate Change",,,pending_verification
+small,sdg,indicator,unsdg,14.7.1,14.7.1,"Sustainable fisheries as a proportion of GDP in small island developing States, least developed countries and all countries",,,pending_verification
+small,sdg,indicator,unsdg,14.b.1,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries,,,pending_verification
+small,sdg,indicator,unsdg,17.12.1,17.12.1,"Weighted average tariffs faced by developing countries, least developed countries and small island developing States",,,pending_verification
+small,sdg,indicator,unsdg,2.3.2,2.3.2,"Average income of small-scale food producers, by sex and indigenous status",,,pending_verification
+small,sdg,indicator,unsdg,9.3.1,9.3.1,"Proportion of small-scale industries in total industry value added, based on (a) international classification and (b) national classifications",,,pending_verification
+small,sdg,indicator,unsdg,9.3.2,9.3.2,Proportion of small-scale industries with a loan or line of credit,,,pending_verification
+small,sdg,series,unsdg,DC_ODA_SIDS,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+small,sdg,series,unsdg,DC_ODA_SIDSG,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+small,sdg,series,unsdg,EN_ADAP_COM_DV,13.b.1,Number of least developed countries and small island developing States with adaptation communications (Number),,,pending_verification
+small,sdg,series,unsdg,EN_BITR_REP_DV,13.b.1,Number of least developed countries and small island developing States with biennial transparency reports (Number),,,pending_verification
+small,sdg,series,unsdg,EN_LGHG_STR_DV,13.b.1,Number of least developed countries and small island developing States with long-term low greenhouse gas emission development strategies (Number),,,pending_verification
+small,sdg,series,unsdg,EN_NAA_PLAN_DV,13.b.1,Number of least developed countries and small island developing States with national adaptation plans (Number),,,pending_verification
+small,sdg,series,unsdg,EN_NAD_CONTR_DV,13.b.1,Number of least developed countries and small island developing States with nationally determined contributions (Number),,,pending_verification
+small,sdg,series,unsdg,ER_REG_SSFRAR,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries (level of implementation: 1 lowest to 5 highest),,,pending_verification
+small,sdg,series,unsdg,FC_ACC_SSID,9.3.2,Proportion of small-scale industries with a loan or line of credit (%),,,pending_verification
+small,sdg,series,unsdg,NV_IND_SSIS,9.3.1,Proportion of small-scale manufacturing industries in total manufacturing value added based on international classification (%),,,pending_verification
+small,sdg,series,unsdg,NV_IND_SSIS_NC,9.3.1,Proportion of small-scale industries in total industry value added based on national classification (%),,,pending_verification
+small,sdg,series,unsdg,PD_AGR_SSFP,2.3.1,"Productivity of small-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+small,sdg,series,unsdg,SI_AGR_SSFP,2.3.2,"Average income of small-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+smaller,gho,indicator,legacy,R_afford_price_dispersion,R_afford_price_dispersion,Tobacco tax structure: Price dispersion: Share of cheapest brand price in premium brand price (%) (the higher the % the smaller the gap),,,pending_verification
+smart,sdg,series,unsdg,SI_RMT_COST_SC,10.c.1,SmaRT average remittance costs of sending $200 in a corridor as a proportion of the amount remitted (%),,,pending_verification
+smear,gho,indicator,legacy,MDG_0000000030,MDG_0000000030,Smear-positive tuberculosis case-detection rate (%),,,pending_verification
+smear,gho,indicator,legacy,MDG_0000000031,MDG_0000000031,Smear-positive tuberculosis treatment-success rate (%),,,pending_verification
+smear,gho,indicator,legacy,TB_c_lab_sm_100k,TB_c_lab_sm_100k,Laboratories providing tuberculosis diagnostic services using sputum smear microscopy (per 100 000 population),,,pending_verification
+smear,gho,indicator,legacy,TB_c_new_snep_tsr,TB_c_new_snep_tsr,Treatment success rate for new pulmonary smear-negative and extrapulmonary tuberculosis cases,,,pending_verification
+smear,gho,indicator,legacy,TB_new_sn,TB_new_sn,New cases: pulmonary smear-negative,,,pending_verification
+smear,gho,indicator,legacy,TB_new_snsuoth,TB_new_snsuoth,"New cases: Pulmonary, smear-negative/unknown/not done and other new cases",,,pending_verification
+smear,gho,indicator,legacy,TB_new_sp,TB_new_sp,"New cases: Pulmonary, smear-positive",,,pending_verification
+smear,gho,indicator,legacy,TB_new_su,TB_new_su,New cases: pulmonary smear unknown/not done,,,pending_verification
+smear,gho,indicator,legacy,TB_ps_prev_bc_100k_byagegroup_sp,TB_ps_prev_bc_100k_byagegroup_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by age group",,,pending_verification
+smear,gho,indicator,legacy,TB_ps_prev_bc_100k_bysex_sp,TB_ps_prev_bc_100k_bysex_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by sex.",,,pending_verification
+smear,gho,indicator,legacy,TB_ps_prev_bc_100k_sp,TB_ps_prev_bc_100k_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+smear,gho,indicator,xmart,TB_ps_prev_sp_100k,TB_ps_prev_sp_100k,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear-positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+smear,gho,indicator,legacy,TB_ret_tad,TB_ret_tad,Retreatment cases: treatment after default (pulmonary smear and/or culture positive),,,pending_verification
+smear,gho,indicator,legacy,TB_ret_taf,TB_ret_taf,Retreatment cases: treatment after failure (pulmonary smear and/or culture positive),,,pending_verification
+smoke,gho,indicator,legacy,PC_sfe_compliance,PC_sfe_compliance,Compliance with regulations on smoke-free environments (national legislation),,,pending_verification
+smoke,gho,indicator,legacy,P_Group,P_Group,Protecting people from tobacco smoke,,,pending_verification
+smoke,gho,indicator,legacy,P_compl_all_sfe,P_compl_all_sfe,Overall compliance with regulations on smoke-free environments (score),,,pending_verification
+smoke,gho,indicator,legacy,P_compl_p1,P_compl_p1,Compliance with smoke-free health-care facilities law (score),,,pending_verification
+smoke,gho,indicator,legacy,P_compl_p2,P_compl_p2,Compliance with smoke-free education facilities except universities law (score),,,pending_verification
+smoke,gho,indicator,legacy,P_compl_p3,P_compl_p3,Compliance with smoke-free universities law (score),,,pending_verification
+smoke,gho,indicator,legacy,P_compl_p4,P_compl_p4,Compliance with smoke-free government facilities law (score),,,pending_verification
+smoke,gho,indicator,legacy,P_compl_p5,P_compl_p5,Compliance with smoke-free indoor offices law (score),,,pending_verification
+smoke,gho,indicator,legacy,P_compl_p6,P_compl_p6,Compliance with smoke-free restaurants law (score),,,pending_verification
+smoke,gho,indicator,legacy,P_compl_p7,P_compl_p7,Compliance with smoke-free pubs and bars law (score),,,pending_verification
+smoke,gho,indicator,legacy,P_compl_p8,P_compl_p8,Compliance with smoke-free public transport law (score),,,pending_verification
+smoke,gho,indicator,legacy,P_count_places_sf,P_count_places_sf,National smoking ban: NUMBER OF PLACES SMOKE-FREE,,,pending_verification
+smoke,gho,indicator,legacy,SHS_1,SHS_1,Percentage of children under 15 years exposed to second-hand smoke,,,pending_verification
+smoke,gho,indicator,legacy,SHS_10,SHS_10,Second-hand smoke attributable DALYs ('000) in children under 5 years,,,pending_verification
+smoke,gho,indicator,legacy,SHS_11,SHS_11,Second-hand smoke attributable DALYs per 100'000 children under 5 years,,,pending_verification
+smoke,gho,indicator,legacy,SHS_2,SHS_2,Percentage of women (15+ years) exposed to second-hand smoke,,,pending_verification
+smoke,gho,indicator,legacy,SHS_3,SHS_3,Percentage of men (15+ years) exposed to second-hand smoke,,,pending_verification
+smoke,gho,indicator,legacy,SHS_4,SHS_4,Second-hand smoke attributable deaths,,,pending_verification
+smoke,gho,indicator,legacy,SHS_5,SHS_5,Second-hand smoke attributable DALYs ('000),,,pending_verification

@@ -1,0 +1,1248 @@
+{
+  "release": "0.12.0",
+  "dataset": "ghe_diabetes",
+  "product": "WHO Global Health Estimates",
+  "indicator": "800",
+  "backend": "xmart",
+  "scope": "global_country_area",
+  "geography": "geography.csv",
+  "retrieved_from": "2026-11-29T03:45:18Z",
+  "retrieved_through": "2026-11-29T03:46:34Z",
+  "area_count": 183,
+  "row_count": 26352,
+  "key_dimensions": [
+    "age",
+    "sex",
+    "cause_code"
+  ],
+  "coverage_by_stratum": [
+    {
+      "series_code": "death_rate",
+      "age": "TOTAL",
+      "sex": "FEMALE",
+      "cause_code": "800",
+      "areas": 183,
+      "first_year": 2000,
+      "last_year": 2023,
+      "rows": 4392,
+      "valid_estimates": 4392
+    },
+    {
+      "series_code": "death_rate",
+      "age": "TOTAL",
+      "sex": "MALE",
+      "cause_code": "800",
+      "areas": 183,
+      "first_year": 2000,
+      "last_year": 2023,
+      "rows": 4392,
+      "valid_estimates": 4392
+    },
+    {
+      "series_code": "death_rate",
+      "age": "TOTAL",
+      "sex": "TOTAL",
+      "cause_code": "800",
+      "areas": 183,
+      "first_year": 2000,
+      "last_year": 2023,
+      "rows": 4392,
+      "valid_estimates": 4392
+    },
+    {
+      "series_code": "deaths",
+      "age": "TOTAL",
+      "sex": "FEMALE",
+      "cause_code": "800",
+      "areas": 183,
+      "first_year": 2000,
+      "last_year": 2023,
+      "rows": 4392,
+      "valid_estimates": 4392
+    },
+    {
+      "series_code": "deaths",
+      "age": "TOTAL",
+      "sex": "MALE",
+      "cause_code": "800",
+      "areas": 183,
+      "first_year": 2000,
+      "last_year": 2023,
+      "rows": 4392,
+      "valid_estimates": 4392
+    },
+    {
+      "series_code": "deaths",
+      "age": "TOTAL",
+      "sex": "TOTAL",
+      "cause_code": "800",
+      "areas": 183,
+      "first_year": 2000,
+      "last_year": 2023,
+      "rows": 4392,
+      "valid_estimates": 4392
+    }
+  ],
+  "series": [
+    {
+      "code": "deaths",
+      "name": "Diabetes mellitus deaths",
+      "unit": "Deaths",
+      "source_unit": "deaths",
+      "denominator": null,
+      "dimensions": {
+        "age": [
+          "TOTAL"
+        ],
+        "sex": [
+          "FEMALE",
+          "MALE",
+          "TOTAL"
+        ],
+        "cause_code": [
+          "800"
+        ]
+      },
+      "first_year": 2000,
+      "last_year": 2023,
+      "areas": 183,
+      "rows": 13176,
+      "value_missing": 0,
+      "lower_missing": 0,
+      "upper_missing": 0
+    },
+    {
+      "code": "death_rate",
+      "name": "Diabetes mellitus crude death rate",
+      "unit": "Deaths per 100000 population",
+      "source_unit": "per 100,000 population",
+      "denominator": "Population",
+      "dimensions": {
+        "age": [
+          "TOTAL"
+        ],
+        "sex": [
+          "FEMALE",
+          "MALE",
+          "TOTAL"
+        ],
+        "cause_code": [
+          "800"
+        ]
+      },
+      "first_year": 2000,
+      "last_year": 2023,
+      "areas": 183,
+      "rows": 13176,
+      "value_missing": 0,
+      "lower_missing": 13176,
+      "upper_missing": 13176
+    }
+  ],
+  "areas": {
+    "AFG": {
+      "path": "ghe_diabetes/areas/AFG.csv",
+      "sha256": "101e9f5e9f1da5f3b32e9096764a36d677ac45a2bcdf348dd32dabf15aac8da2",
+      "bytes": 9733,
+      "rows": 144
+    },
+    "AGO": {
+      "path": "ghe_diabetes/areas/AGO.csv",
+      "sha256": "391c0cfee82e4f7ba98edec6ac68241f409afcb156e7d4c7f3096d12c5277af2",
+      "bytes": 9800,
+      "rows": 144
+    },
+    "ALB": {
+      "path": "ghe_diabetes/areas/ALB.csv",
+      "sha256": "fa58d7c5c6e6614725efd9003e57eccc70c273f3ec8a4f2c10ff4d18dd4a751a",
+      "bytes": 9454,
+      "rows": 144
+    },
+    "ARE": {
+      "path": "ghe_diabetes/areas/ARE.csv",
+      "sha256": "f54ed764c8aa281a8a88e8369c455a1acd4759afedd7a88258e112c205dce768",
+      "bytes": 9413,
+      "rows": 144
+    },
+    "ARG": {
+      "path": "ghe_diabetes/areas/ARG.csv",
+      "sha256": "148b3ade803ee7088c2ffddca1a8eb6d960f9fd15fdc0e65b815ae95c410e4be",
+      "bytes": 9831,
+      "rows": 144
+    },
+    "ARM": {
+      "path": "ghe_diabetes/areas/ARM.csv",
+      "sha256": "27e6e378f92952c233af2ed06a43a87e883f66a3c42eb35f216c181653394d18",
+      "bytes": 9675,
+      "rows": 144
+    },
+    "ATG": {
+      "path": "ghe_diabetes/areas/ATG.csv",
+      "sha256": "f6beccd8fc5718852f3b46e0ee3614fd6456d4ff456a798ebc2cd0c62bb313d7",
+      "bytes": 9390,
+      "rows": 144
+    },
+    "AUS": {
+      "path": "ghe_diabetes/areas/AUS.csv",
+      "sha256": "bfe06e3c85d1489fef3438ce8f7e2c43a084cd82f73530722473cf34d6181861",
+      "bytes": 9825,
+      "rows": 144
+    },
+    "AUT": {
+      "path": "ghe_diabetes/areas/AUT.csv",
+      "sha256": "7d00084692ed3f15449fc639c1f88ee22f661acaa4cfc04212a8d3648fcb9f00",
+      "bytes": 9799,
+      "rows": 144
+    },
+    "AZE": {
+      "path": "ghe_diabetes/areas/AZE.csv",
+      "sha256": "63da1a4424f848da3648e5ff7a9ea3efd016a85d5534c3a71d399992bdc81442",
+      "bytes": 9669,
+      "rows": 144
+    },
+    "BDI": {
+      "path": "ghe_diabetes/areas/BDI.csv",
+      "sha256": "6f0792fdf5b98abf42c8f887eacdf094ee1bf004038b7b4d67a4e6d774226930",
+      "bytes": 9707,
+      "rows": 144
+    },
+    "BEL": {
+      "path": "ghe_diabetes/areas/BEL.csv",
+      "sha256": "4f1fec670240463005f2ba86c01fbd1eff2a9344f422d9b9258d83af173eb071",
+      "bytes": 9700,
+      "rows": 144
+    },
+    "BEN": {
+      "path": "ghe_diabetes/areas/BEN.csv",
+      "sha256": "5ebfbbc5e1ea63f5c1720f3cefb18885532f27462975ce29b592e241e159cfdc",
+      "bytes": 9720,
+      "rows": 144
+    },
+    "BFA": {
+      "path": "ghe_diabetes/areas/BFA.csv",
+      "sha256": "5ea4fe7eb24f550027773ac49bd01f18b052fc8f0728703711501ab0e4826f03",
+      "bytes": 9792,
+      "rows": 144
+    },
+    "BGD": {
+      "path": "ghe_diabetes/areas/BGD.csv",
+      "sha256": "05b2af6da90dcf75b7562076a9106b92a4155a068bb67cb6ab70e6ffb9743fd7",
+      "bytes": 9952,
+      "rows": 144
+    },
+    "BGR": {
+      "path": "ghe_diabetes/areas/BGR.csv",
+      "sha256": "17e6f5fc9f9b3bde8abc059d6eaeb7af91bc4d8cc69e28cf5a4207e81327c897",
+      "bytes": 9718,
+      "rows": 144
+    },
+    "BHR": {
+      "path": "ghe_diabetes/areas/BHR.csv",
+      "sha256": "2032922b6caedae101b089b06401f2b5df0abba9e1e04be3dd665b948bf8b1aa",
+      "bytes": 9567,
+      "rows": 144
+    },
+    "BHS": {
+      "path": "ghe_diabetes/areas/BHS.csv",
+      "sha256": "0d99c3df80b6f4b9c117965ed4675f9fd7af18fbdaa548c2b78e10c035d20fe7",
+      "bytes": 9495,
+      "rows": 144
+    },
+    "BIH": {
+      "path": "ghe_diabetes/areas/BIH.csv",
+      "sha256": "6b448d81c0c143410a6f7753952a3b6006a24c8c546ed9b75032a2501db1b02d",
+      "bytes": 9741,
+      "rows": 144
+    },
+    "BLR": {
+      "path": "ghe_diabetes/areas/BLR.csv",
+      "sha256": "97bc72a960e96e22e0310ce0088309ee9c19d0b4123b924a0cc4a0a40b697b5d",
+      "bytes": 9555,
+      "rows": 144
+    },
+    "BLZ": {
+      "path": "ghe_diabetes/areas/BLZ.csv",
+      "sha256": "c81af3a42e6c5f5f90a84d54f75076e066998ffd1f44d53ba99e955ba5c7cfaf",
+      "bytes": 9471,
+      "rows": 144
+    },
+    "BOL": {
+      "path": "ghe_diabetes/areas/BOL.csv",
+      "sha256": "338c4e6d1d473102a7d093570d59012eaee80be66de80a2ffa947beb790e9d4e",
+      "bytes": 9787,
+      "rows": 144
+    },
+    "BRA": {
+      "path": "ghe_diabetes/areas/BRA.csv",
+      "sha256": "0684ff673313602bdae27a4a117842c50c091fed5f7209a8d87e43185d1d6f5b",
+      "bytes": 10045,
+      "rows": 144
+    },
+    "BRB": {
+      "path": "ghe_diabetes/areas/BRB.csv",
+      "sha256": "ce4c81171a702a58cd66b9211e4cf8865a7303ee43e76a30ef4f4cd98e3cc89d",
+      "bytes": 9595,
+      "rows": 144
+    },
+    "BRN": {
+      "path": "ghe_diabetes/areas/BRN.csv",
+      "sha256": "7a51b5cb1a69c7580bc34ca564ebad7c3a1d502653a8215187b514bf1aa72348",
+      "bytes": 9447,
+      "rows": 144
+    },
+    "BTN": {
+      "path": "ghe_diabetes/areas/BTN.csv",
+      "sha256": "9d7d0c39390b8fecac82b5bc8ae2e0de4de7bf3819db1ab978e32b81572c2e74",
+      "bytes": 9442,
+      "rows": 144
+    },
+    "BWA": {
+      "path": "ghe_diabetes/areas/BWA.csv",
+      "sha256": "c447fc880252f202b13354af613c6f3aa9eb62cc4314edab5ac16d94c4dcffcd",
+      "bytes": 9638,
+      "rows": 144
+    },
+    "CAF": {
+      "path": "ghe_diabetes/areas/CAF.csv",
+      "sha256": "880fde1f9dd9ff2394b572063ec0c2d7fad334d83110d4cda58b9c9460b59f4a",
+      "bytes": 9649,
+      "rows": 144
+    },
+    "CAN": {
+      "path": "ghe_diabetes/areas/CAN.csv",
+      "sha256": "281428c3065c398a358e49bd1266b0b791cee1b9c80eb4c0105e5a76887fd231",
+      "bytes": 9830,
+      "rows": 144
+    },
+    "CHE": {
+      "path": "ghe_diabetes/areas/CHE.csv",
+      "sha256": "ffc781a9dd89bed1338834e1bd9e73410e467898d08375fbad765afe00963afd",
+      "bytes": 9658,
+      "rows": 144
+    },
+    "CHL": {
+      "path": "ghe_diabetes/areas/CHL.csv",
+      "sha256": "a81d4c4dd63cb911651be4936e630eecb1b8600148789c717d7c9afb22b42269",
+      "bytes": 9827,
+      "rows": 144
+    },
+    "CHN": {
+      "path": "ghe_diabetes/areas/CHN.csv",
+      "sha256": "45ae0a59685331b09c3fde873b96398c55a12ef1702895fe1baca4510ed3d5c3",
+      "bytes": 10072,
+      "rows": 144
+    },
+    "CIV": {
+      "path": "ghe_diabetes/areas/CIV.csv",
+      "sha256": "37a8a39ebfc75604266cfee41931f4f1bde8b8469f69ed111dd17d1777ab7f9f",
+      "bytes": 9782,
+      "rows": 144
+    },
+    "CMR": {
+      "path": "ghe_diabetes/areas/CMR.csv",
+      "sha256": "b81fd22e2757fc517c3155dc26151c0ffe879a4f2fb2af687ff5ae184928297e",
+      "bytes": 9806,
+      "rows": 144
+    },
+    "COD": {
+      "path": "ghe_diabetes/areas/COD.csv",
+      "sha256": "b31a4bb69ce0ae8d58e0fc225d6718520f3ff1d5ed7f80c384a1f76395071a7b",
+      "bytes": 9867,
+      "rows": 144
+    },
+    "COG": {
+      "path": "ghe_diabetes/areas/COG.csv",
+      "sha256": "1afbfa19470f3508760f578f03f381ed2817ad1fdffe4cec878d4846dbc3feec",
+      "bytes": 9647,
+      "rows": 144
+    },
+    "COL": {
+      "path": "ghe_diabetes/areas/COL.csv",
+      "sha256": "05e3a478174067b2edac84e2558489fc22990b611f5c988d246ff085ef37f919",
+      "bytes": 9828,
+      "rows": 144
+    },
+    "COM": {
+      "path": "ghe_diabetes/areas/COM.csv",
+      "sha256": "a0dad4183e6cb79b8197541db13c7c94743baf1104d4c565c52439a110f6f230",
+      "bytes": 9545,
+      "rows": 144
+    },
+    "CPV": {
+      "path": "ghe_diabetes/areas/CPV.csv",
+      "sha256": "d5b71900417327769d86a500637f8910261df02fa460d52a68f8c9e819c3e6e0",
+      "bytes": 9440,
+      "rows": 144
+    },
+    "CRI": {
+      "path": "ghe_diabetes/areas/CRI.csv",
+      "sha256": "02c1bc79251b85a1523f0012720ff5fdb259e8922a6ff792cc1e2d4b1268b15e",
+      "bytes": 9621,
+      "rows": 144
+    },
+    "CUB": {
+      "path": "ghe_diabetes/areas/CUB.csv",
+      "sha256": "3435f9fcc1895d5d6924182afd492e728db34f5df8a092bf074610277430fc2d",
+      "bytes": 9673,
+      "rows": 144
+    },
+    "CYP": {
+      "path": "ghe_diabetes/areas/CYP.csv",
+      "sha256": "0e99fb5561661928ae49ecda32b7ce61a9666db483b66064c99509f423addbd4",
+      "bytes": 9612,
+      "rows": 144
+    },
+    "CZE": {
+      "path": "ghe_diabetes/areas/CZE.csv",
+      "sha256": "45aaf3dcc0ebef1961b1b109a9ee755c6d259d076ab1b524b0cd803ac76d2abd",
+      "bytes": 9780,
+      "rows": 144
+    },
+    "DEU": {
+      "path": "ghe_diabetes/areas/DEU.csv",
+      "sha256": "f24642f64e5fa6de292dd9ebb1f333a6ddac27e8d1c90b627331b3ecf70c4465",
+      "bytes": 9982,
+      "rows": 144
+    },
+    "DJI": {
+      "path": "ghe_diabetes/areas/DJI.csv",
+      "sha256": "046107d9b6c08cdbdf26fe7c6dc59d4777583b36cfd7a6ec63b50d80ec11cb2e",
+      "bytes": 9442,
+      "rows": 144
+    },
+    "DNK": {
+      "path": "ghe_diabetes/areas/DNK.csv",
+      "sha256": "41762d6f24837e90f992d096cc0174325a0336cd971aec508a346048b5f0269c",
+      "bytes": 9684,
+      "rows": 144
+    },
+    "DOM": {
+      "path": "ghe_diabetes/areas/DOM.csv",
+      "sha256": "da9b966d7dfd1e9329e0a172c3cc6c75a1eb3954a7aec519aa6bf280a52d0f43",
+      "bytes": 9769,
+      "rows": 144
+    },
+    "DZA": {
+      "path": "ghe_diabetes/areas/DZA.csv",
+      "sha256": "1765a2895841653657c356cc0995627cab91d1cbc230f95a62eda353e36abbf4",
+      "bytes": 9744,
+      "rows": 144
+    },
+    "ECU": {
+      "path": "ghe_diabetes/areas/ECU.csv",
+      "sha256": "69c179cd8ebc553e36e248d1632f73928cbb32af76a9e01c0f281741bc962829",
+      "bytes": 9847,
+      "rows": 144
+    },
+    "EGY": {
+      "path": "ghe_diabetes/areas/EGY.csv",
+      "sha256": "3052d4f14aebd3f6fa932f8915da46da75b8fd7e1200b13a47f0eab7b0f6202f",
+      "bytes": 9955,
+      "rows": 144
+    },
+    "ERI": {
+      "path": "ghe_diabetes/areas/ERI.csv",
+      "sha256": "0b088e2dc0fbd88b34f34327eea701f8f3593d7d1b3a323859ff6c8dea0da244",
+      "bytes": 9643,
+      "rows": 144
+    },
+    "ESP": {
+      "path": "ghe_diabetes/areas/ESP.csv",
+      "sha256": "e4ff6250fb39dbb7bc262c5758834a71fefccecdf8951d9b49fbe157f97f9519",
+      "bytes": 9842,
+      "rows": 144
+    },
+    "EST": {
+      "path": "ghe_diabetes/areas/EST.csv",
+      "sha256": "06aad67877ae3d8f5881e0c3ab478a67b251a4349be10fed7640d0236717b600",
+      "bytes": 9471,
+      "rows": 144
+    },
+    "ETH": {
+      "path": "ghe_diabetes/areas/ETH.csv",
+      "sha256": "4c64f618b44a536deab0d8097a6d8489f812de654e46b74c7075d5ac5ac9cd53",
+      "bytes": 9904,
+      "rows": 144
+    },
+    "FIN": {
+      "path": "ghe_diabetes/areas/FIN.csv",
+      "sha256": "0419f35d16b30acf523cb204ebdf4dadf264eea877e26364b45bde82fc431774",
+      "bytes": 9550,
+      "rows": 144
+    },
+    "FJI": {
+      "path": "ghe_diabetes/areas/FJI.csv",
+      "sha256": "5b980d4b88aaaea26a0dff42c128415da80ac1d16b42c3c9ccf86454c7f1ecf9",
+      "bytes": 9779,
+      "rows": 144
+    },
+    "FRA": {
+      "path": "ghe_diabetes/areas/FRA.csv",
+      "sha256": "883512a90fcb9eea8dc1a7c673dd653218f881d6ec17d22761eb21a6e634f576",
+      "bytes": 9881,
+      "rows": 144
+    },
+    "FSM": {
+      "path": "ghe_diabetes/areas/FSM.csv",
+      "sha256": "897d508dc11cbdbf3538b279db3b64a6a05496f09bddcf60fcf27745394bb086",
+      "bytes": 9431,
+      "rows": 144
+    },
+    "GAB": {
+      "path": "ghe_diabetes/areas/GAB.csv",
+      "sha256": "5eeaf61306cf53499ef4e0daebcbd31aff47a004901fea70e9d20965df76f1ef",
+      "bytes": 9595,
+      "rows": 144
+    },
+    "GBR": {
+      "path": "ghe_diabetes/areas/GBR.csv",
+      "sha256": "9ab7c75044702c59b6540c9b5d1e43fb5af4528c4760c3d18a7e4d3ba6cbcb80",
+      "bytes": 9794,
+      "rows": 144
+    },
+    "GEO": {
+      "path": "ghe_diabetes/areas/GEO.csv",
+      "sha256": "f878bd96bd5b9bce6ee0ea396c4be55ed3ce8c01010af49f67a2d53ae880dcb0",
+      "bytes": 9647,
+      "rows": 144
+    },
+    "GHA": {
+      "path": "ghe_diabetes/areas/GHA.csv",
+      "sha256": "efe67119531dc3c991a0552cf7cfa71a062e33cee4e8fbafc641aabd7c36650b",
+      "bytes": 9835,
+      "rows": 144
+    },
+    "GIN": {
+      "path": "ghe_diabetes/areas/GIN.csv",
+      "sha256": "316e698d4d7e5de406375ff8e8c9a4d45f7dd3e3a65c7e5c301ecc6acf13bf7a",
+      "bytes": 9756,
+      "rows": 144
+    },
+    "GMB": {
+      "path": "ghe_diabetes/areas/GMB.csv",
+      "sha256": "15afd1b2df6054ea5e86584dc839077143d72b315af5cbed744ee4df41003643",
+      "bytes": 9570,
+      "rows": 144
+    },
+    "GNB": {
+      "path": "ghe_diabetes/areas/GNB.csv",
+      "sha256": "e1cb4a80a6388eee41d97072337fa651decae6ddb538b4bd3e316e358740d860",
+      "bytes": 9579,
+      "rows": 144
+    },
+    "GNQ": {
+      "path": "ghe_diabetes/areas/GNQ.csv",
+      "sha256": "7a9d956cc7d1455f5817325b18dcb9e8bc0b82d51acbb110b66d0990748ff564",
+      "bytes": 9532,
+      "rows": 144
+    },
+    "GRC": {
+      "path": "ghe_diabetes/areas/GRC.csv",
+      "sha256": "4f33ab4b70eead3b610659a2d4500db59014b9b4aff0e2012959934afb28f232",
+      "bytes": 9609,
+      "rows": 144
+    },
+    "GRD": {
+      "path": "ghe_diabetes/areas/GRD.csv",
+      "sha256": "2123e12e66a226e89c39fa5b7fa7bc364db37a43155858d61e3a10ca839732af",
+      "bytes": 9411,
+      "rows": 144
+    },
+    "GTM": {
+      "path": "ghe_diabetes/areas/GTM.csv",
+      "sha256": "3d8279a8ae43396f0a67b09372b6f9572eeaacd308fb79c4876ade633d7985f0",
+      "bytes": 9849,
+      "rows": 144
+    },
+    "GUY": {
+      "path": "ghe_diabetes/areas/GUY.csv",
+      "sha256": "a2eb18f7232341805b86f22e1d2dc28cf839b3834a76a689e213906afcca45c4",
+      "bytes": 9651,
+      "rows": 144
+    },
+    "HND": {
+      "path": "ghe_diabetes/areas/HND.csv",
+      "sha256": "bc9469027a8fda9a22e24479689b57658149db99ecf89f117741d8e187e8383a",
+      "bytes": 9613,
+      "rows": 144
+    },
+    "HRV": {
+      "path": "ghe_diabetes/areas/HRV.csv",
+      "sha256": "2c08bf0bed2b833a3f5d989b25b51c41d896e05ef026a7d0258a82f6439e0834",
+      "bytes": 9704,
+      "rows": 144
+    },
+    "HTI": {
+      "path": "ghe_diabetes/areas/HTI.csv",
+      "sha256": "dcc674249833118986e5d84e23ff766f3d4da0db37c520e65069ca6ec4699c99",
+      "bytes": 9788,
+      "rows": 144
+    },
+    "HUN": {
+      "path": "ghe_diabetes/areas/HUN.csv",
+      "sha256": "b0b03bbbc7095d3053c6ea708641c33a659d19e87e023e649771e542fb5d9519",
+      "bytes": 9817,
+      "rows": 144
+    },
+    "IDN": {
+      "path": "ghe_diabetes/areas/IDN.csv",
+      "sha256": "f12b77ddfbc3dcf533b04f5db69bf6b43b42ac9391b344914a2cf12fcaccacd6",
+      "bytes": 10078,
+      "rows": 144
+    },
+    "IND": {
+      "path": "ghe_diabetes/areas/IND.csv",
+      "sha256": "b0556c5b0a1de31ed9161f0c1540a609ec50a910d6869adc35d692c426c34be7",
+      "bytes": 10215,
+      "rows": 144
+    },
+    "IRL": {
+      "path": "ghe_diabetes/areas/IRL.csv",
+      "sha256": "6f1d32045d562e84ea38cdd865b4f50d1f65ed33bb819c1c1e9b594f4f5a68e8",
+      "bytes": 9570,
+      "rows": 144
+    },
+    "IRN": {
+      "path": "ghe_diabetes/areas/IRN.csv",
+      "sha256": "76dbb556b274426b0817b112276c35e5270b1812baa072afd41301db7c4e4bff",
+      "bytes": 9825,
+      "rows": 144
+    },
+    "IRQ": {
+      "path": "ghe_diabetes/areas/IRQ.csv",
+      "sha256": "d97bfc16cb607294c9896c202eb12cc267ab1d9165ac49852a0dcab26872c20c",
+      "bytes": 9853,
+      "rows": 144
+    },
+    "ISL": {
+      "path": "ghe_diabetes/areas/ISL.csv",
+      "sha256": "87f8ee506b0696c3690c07513cfb5a4596e0261cd71d0736fbf8b402f72a7c50",
+      "bytes": 9280,
+      "rows": 144
+    },
+    "ISR": {
+      "path": "ghe_diabetes/areas/ISR.csv",
+      "sha256": "b5cbc56f5be378147f29ed271fe822fb3e13716a193c5ff5d0de72cdd9be01fc",
+      "bytes": 9783,
+      "rows": 144
+    },
+    "ITA": {
+      "path": "ghe_diabetes/areas/ITA.csv",
+      "sha256": "f3af37aede82eb9d9ecc6ea3643f404446900646d4b4c01c4d1fc931a7cc9d9e",
+      "bytes": 9959,
+      "rows": 144
+    },
+    "JAM": {
+      "path": "ghe_diabetes/areas/JAM.csv",
+      "sha256": "a8352ecbd807d332cb5104b3a2196916341f4bb595b685a98a2c71a308a87dbb",
+      "bytes": 9738,
+      "rows": 144
+    },
+    "JOR": {
+      "path": "ghe_diabetes/areas/JOR.csv",
+      "sha256": "a96ac6a3e58926021ebfe7c49cdafe22c5d91c115724d98af9dbd0d479d99d28",
+      "bytes": 9686,
+      "rows": 144
+    },
+    "JPN": {
+      "path": "ghe_diabetes/areas/JPN.csv",
+      "sha256": "85454be80e60db7f9740faa5db004912fe722fd51015ea87340fbefa1aea540f",
+      "bytes": 9752,
+      "rows": 144
+    },
+    "KAZ": {
+      "path": "ghe_diabetes/areas/KAZ.csv",
+      "sha256": "15fcd72b9c4a36fe2b01304eef4380ba92a1fd2f1597e89c361f2dfb906be9f1",
+      "bytes": 9683,
+      "rows": 144
+    },
+    "KEN": {
+      "path": "ghe_diabetes/areas/KEN.csv",
+      "sha256": "cb282becbb36fc074ec1ed692d939211bfe14bf32233d12db2bdf6da6d175396",
+      "bytes": 9838,
+      "rows": 144
+    },
+    "KGZ": {
+      "path": "ghe_diabetes/areas/KGZ.csv",
+      "sha256": "f1d3d2a001dd4c396ade799b4aeee272540c8cab37c1a2060fbfdb36da5faf0f",
+      "bytes": 9518,
+      "rows": 144
+    },
+    "KHM": {
+      "path": "ghe_diabetes/areas/KHM.csv",
+      "sha256": "7401126e8f259e47ad5f81f0755261006ab2672976a19b60beb5badab7ebb81f",
+      "bytes": 9791,
+      "rows": 144
+    },
+    "KIR": {
+      "path": "ghe_diabetes/areas/KIR.csv",
+      "sha256": "7af52cbc004584afa5cadf367db5b33487679a4b9bedc5803551d513ee8ba044",
+      "bytes": 9423,
+      "rows": 144
+    },
+    "KOR": {
+      "path": "ghe_diabetes/areas/KOR.csv",
+      "sha256": "fd88a1b07b4ca82f70e3847ba6acc317237771a80fa6d67bd84feba50f1b21b0",
+      "bytes": 9865,
+      "rows": 144
+    },
+    "KWT": {
+      "path": "ghe_diabetes/areas/KWT.csv",
+      "sha256": "ffd07ca5fd0fb52b80a71e41b3b0f8730c3bd8d2899b9ffbdafa0ee6ea5a8333",
+      "bytes": 9488,
+      "rows": 144
+    },
+    "LAO": {
+      "path": "ghe_diabetes/areas/LAO.csv",
+      "sha256": "c7bd9a188270f08274430f82f2f67ec649dfce2cf94ffbd035eb42f14222751a",
+      "bytes": 9633,
+      "rows": 144
+    },
+    "LBN": {
+      "path": "ghe_diabetes/areas/LBN.csv",
+      "sha256": "312ace9ecd9360fb8f0af4f33bbbba111a6c1aeea294f24009b8b2398093e0d6",
+      "bytes": 9557,
+      "rows": 144
+    },
+    "LBR": {
+      "path": "ghe_diabetes/areas/LBR.csv",
+      "sha256": "7a223315450a9eb47e6d332b861d476c9ce5fbede3940948c39d5a0b47a81118",
+      "bytes": 9621,
+      "rows": 144
+    },
+    "LBY": {
+      "path": "ghe_diabetes/areas/LBY.csv",
+      "sha256": "cac48eea8bb5529a55ebef96ecb3976ac426057582fb4144a075c9d944f685a0",
+      "bytes": 9605,
+      "rows": 144
+    },
+    "LCA": {
+      "path": "ghe_diabetes/areas/LCA.csv",
+      "sha256": "f13d9c1ad4f45592e370ef0f23f48302b980a3ec9e57b69b141679acf7d191b7",
+      "bytes": 9450,
+      "rows": 144
+    },
+    "LKA": {
+      "path": "ghe_diabetes/areas/LKA.csv",
+      "sha256": "1b7be879823f6dfe4c1f406fc81629a77675417689f67ee6a55acaa2fc413f11",
+      "bytes": 9875,
+      "rows": 144
+    },
+    "LSO": {
+      "path": "ghe_diabetes/areas/LSO.csv",
+      "sha256": "4f4672711151b9d297598611299e28369d5300f5465f57d9ceae0c34b8a00441",
+      "bytes": 9687,
+      "rows": 144
+    },
+    "LTU": {
+      "path": "ghe_diabetes/areas/LTU.csv",
+      "sha256": "daa3fd2b792812f0caec5046defafe8a965e53629d38abe9848b6c6269f13636",
+      "bytes": 9554,
+      "rows": 144
+    },
+    "LUX": {
+      "path": "ghe_diabetes/areas/LUX.csv",
+      "sha256": "6553d28607a7c93fbcf5a836cb0348ba84832fe2ee516c30586b78857d81bcfa",
+      "bytes": 9353,
+      "rows": 144
+    },
+    "LVA": {
+      "path": "ghe_diabetes/areas/LVA.csv",
+      "sha256": "ac4076ff03f25754601e8e16e6a90d61eb69a706c5b2752bc6809df9aad0182b",
+      "bytes": 9588,
+      "rows": 144
+    },
+    "MAR": {
+      "path": "ghe_diabetes/areas/MAR.csv",
+      "sha256": "ab8b20bb233eec17cbafe98df3de22923a210da0644b06df2e0b49fa6d67f928",
+      "bytes": 9750,
+      "rows": 144
+    },
+    "MDA": {
+      "path": "ghe_diabetes/areas/MDA.csv",
+      "sha256": "a1cda50e0f10c54be445a745d8383956c4f0035998cdb58cd5bf1eaa75466f2f",
+      "bytes": 9592,
+      "rows": 144
+    },
+    "MDG": {
+      "path": "ghe_diabetes/areas/MDG.csv",
+      "sha256": "645c152a4a3e0b76695e4c503a56a83a33311f5babd37155781b64a4fc1d088f",
+      "bytes": 9822,
+      "rows": 144
+    },
+    "MDV": {
+      "path": "ghe_diabetes/areas/MDV.csv",
+      "sha256": "561751ad32c74d8e8fd6cd48ed46f561fe7229ddbce27c16605f739153b990fa",
+      "bytes": 9401,
+      "rows": 144
+    },
+    "MEX": {
+      "path": "ghe_diabetes/areas/MEX.csv",
+      "sha256": "905ed386bbe5d2afef1e15c9b03c9df9b2ac02bd6758c428daf6a18f1d8b04d2",
+      "bytes": 10049,
+      "rows": 144
+    },
+    "MKD": {
+      "path": "ghe_diabetes/areas/MKD.csv",
+      "sha256": "816bd2e4b3364ea5babcaec8ba4bd13a019e599d57a2ff5112aa38869cbb42d9",
+      "bytes": 9647,
+      "rows": 144
+    },
+    "MLI": {
+      "path": "ghe_diabetes/areas/MLI.csv",
+      "sha256": "e1bd15146baa6e7f48955d461e2ba523c0023872bee6addaa9f8141468b824a9",
+      "bytes": 9759,
+      "rows": 144
+    },
+    "MLT": {
+      "path": "ghe_diabetes/areas/MLT.csv",
+      "sha256": "a6b719cdae569613189ed7ad5bfbd153cd8f4dbe9b0d299e43c8f8ccf97098eb",
+      "bytes": 9471,
+      "rows": 144
+    },
+    "MMR": {
+      "path": "ghe_diabetes/areas/MMR.csv",
+      "sha256": "77f8b96e09f900df518aa26dd7fd3a085289a5078160c5b6d210895e4f23f287",
+      "bytes": 9900,
+      "rows": 144
+    },
+    "MNE": {
+      "path": "ghe_diabetes/areas/MNE.csv",
+      "sha256": "8092353adb80d80412759061d60342be960523b68cf9b3ea3efd6f1b4f6a3df4",
+      "bytes": 9546,
+      "rows": 144
+    },
+    "MNG": {
+      "path": "ghe_diabetes/areas/MNG.csv",
+      "sha256": "36d3784e1bd63baf264cd1038759e15e5a8b8f0e8ed2956e67948ee81ee36735",
+      "bytes": 9455,
+      "rows": 144
+    },
+    "MOZ": {
+      "path": "ghe_diabetes/areas/MOZ.csv",
+      "sha256": "1ca2cf86a0125f836385d142bdd3439e501c51778582cfe5509263d873742521",
+      "bytes": 9821,
+      "rows": 144
+    },
+    "MRT": {
+      "path": "ghe_diabetes/areas/MRT.csv",
+      "sha256": "2836eb53cf083a3a6ff85cca499e4f09ef6e6c821e7e9a1ddb1bbf446691c226",
+      "bytes": 9618,
+      "rows": 144
+    },
+    "MUS": {
+      "path": "ghe_diabetes/areas/MUS.csv",
+      "sha256": "2628939552fa7447fafa4e087219ed44a75f2f8867a8ba6d263b8ddecdd8da24",
+      "bytes": 9788,
+      "rows": 144
+    },
+    "MWI": {
+      "path": "ghe_diabetes/areas/MWI.csv",
+      "sha256": "3744bc830cf91d7277f9d3242e31392c6a6d023a97d8cb61c7a62f3b45222d59",
+      "bytes": 9792,
+      "rows": 144
+    },
+    "MYS": {
+      "path": "ghe_diabetes/areas/MYS.csv",
+      "sha256": "dd4b65096d65d5b1fde4e4193a6cee39747952c32675e25441499b38e52bde50",
+      "bytes": 9844,
+      "rows": 144
+    },
+    "NAM": {
+      "path": "ghe_diabetes/areas/NAM.csv",
+      "sha256": "05c0acebaef07a1c6b576af0c39524c76afff173d8233a760f5a773ccb391fba",
+      "bytes": 9626,
+      "rows": 144
+    },
+    "NER": {
+      "path": "ghe_diabetes/areas/NER.csv",
+      "sha256": "532b9fd5144c17646a45f098dd73ff72d6b2d8d74dd8204ea78dc3f2bbb27363",
+      "bytes": 9760,
+      "rows": 144
+    },
+    "NGA": {
+      "path": "ghe_diabetes/areas/NGA.csv",
+      "sha256": "d35b4cf643421375735413a8ed459b4f09a7bc45905b2575c93879a3a8f9cf9c",
+      "bytes": 9947,
+      "rows": 144
+    },
+    "NIC": {
+      "path": "ghe_diabetes/areas/NIC.csv",
+      "sha256": "70247dc30bcba7a6a9068979d1f9d65a8c366d6d76799b22f75c3ed066c5d4cb",
+      "bytes": 9680,
+      "rows": 144
+    },
+    "NLD": {
+      "path": "ghe_diabetes/areas/NLD.csv",
+      "sha256": "bba1463d491b5b5d5b3813bf6d6d901e46d5df2bfe1605c156e489930b0f931b",
+      "bytes": 9824,
+      "rows": 144
+    },
+    "NOR": {
+      "path": "ghe_diabetes/areas/NOR.csv",
+      "sha256": "906e5554cf7777c1f48ed8ec99b3c160ebb59fdb6519c68b19d33be35274ab27",
+      "bytes": 9620,
+      "rows": 144
+    },
+    "NPL": {
+      "path": "ghe_diabetes/areas/NPL.csv",
+      "sha256": "87a56b3e8853fa2d75300764ef8baca19b81735464ae43ebea4c26d81b91917b",
+      "bytes": 9804,
+      "rows": 144
+    },
+    "NZL": {
+      "path": "ghe_diabetes/areas/NZL.csv",
+      "sha256": "5732ed95aae9f000023201a3c063b74a85f8915fd0c165ed025940412221a1b7",
+      "bytes": 9602,
+      "rows": 144
+    },
+    "OMN": {
+      "path": "ghe_diabetes/areas/OMN.csv",
+      "sha256": "65c490d8ebec22fe05c3708157ef978e5dadb14004ced0896d2d32952058ec1b",
+      "bytes": 9595,
+      "rows": 144
+    },
+    "PAK": {
+      "path": "ghe_diabetes/areas/PAK.csv",
+      "sha256": "1d577ea043cd7bf443c7f5e779656d9fccc7364295894ecc9479dadb24234042",
+      "bytes": 10044,
+      "rows": 144
+    },
+    "PAN": {
+      "path": "ghe_diabetes/areas/PAN.csv",
+      "sha256": "36a944555ddc6482354a6afd10c81689c21029ef436b50582d2e7ae5f6c3513e",
+      "bytes": 9637,
+      "rows": 144
+    },
+    "PER": {
+      "path": "ghe_diabetes/areas/PER.csv",
+      "sha256": "a4c86345560da0587727de70e06ea8785cdd9f861e11134d319010d9a2cac062",
+      "bytes": 9725,
+      "rows": 144
+    },
+    "PHL": {
+      "path": "ghe_diabetes/areas/PHL.csv",
+      "sha256": "e71f526c19e7d311acbd86e54228d08ad5142fa14b6913399f80e5440d4a88d7",
+      "bytes": 9952,
+      "rows": 144
+    },
+    "PNG": {
+      "path": "ghe_diabetes/areas/PNG.csv",
+      "sha256": "2722ea5b47a146be88ec2a07a3110ae433d50b9e1a8bbdb781e1dd309b98e51d",
+      "bytes": 9701,
+      "rows": 144
+    },
+    "POL": {
+      "path": "ghe_diabetes/areas/POL.csv",
+      "sha256": "51792e9a7c57b75ae7ce7f2d0cc18ccb8cae26cb5dcb2b878134da8c79e6d17b",
+      "bytes": 9842,
+      "rows": 144
+    },
+    "PRK": {
+      "path": "ghe_diabetes/areas/PRK.csv",
+      "sha256": "30c55fe013649d864b8d31c02a6c240964eadf22e55ca63d810e3e9a34267ed2",
+      "bytes": 9799,
+      "rows": 144
+    },
+    "PRT": {
+      "path": "ghe_diabetes/areas/PRT.csv",
+      "sha256": "29b521ec6d91a39c3ad09b99459977aa1cde8ecf9f22617d0bce92e7d1cf59a7",
+      "bytes": 9837,
+      "rows": 144
+    },
+    "PRY": {
+      "path": "ghe_diabetes/areas/PRY.csv",
+      "sha256": "e38d7216727fc666ad2a338ef7235320a9c94c4ea7d667b4824429bdfaccc2f9",
+      "bytes": 9760,
+      "rows": 144
+    },
+    "QAT": {
+      "path": "ghe_diabetes/areas/QAT.csv",
+      "sha256": "a325db0e5aabeb5d703055baa052c74a8dac163c68b7240c0c50a6bfdde7ccd7",
+      "bytes": 9399,
+      "rows": 144
+    },
+    "ROU": {
+      "path": "ghe_diabetes/areas/ROU.csv",
+      "sha256": "fc2a63b6bbdb4a904b670ebbc8339fc90e3e4d0385762116abb41e3e48133912",
+      "bytes": 9763,
+      "rows": 144
+    },
+    "RUS": {
+      "path": "ghe_diabetes/areas/RUS.csv",
+      "sha256": "7e6dfffd5f2f92578efedf180f61a030b6a86777584753068a5c1307df8fc484",
+      "bytes": 9893,
+      "rows": 144
+    },
+    "RWA": {
+      "path": "ghe_diabetes/areas/RWA.csv",
+      "sha256": "096a6bbe12107f05436acbf08527ac860b1ae6617ab72cdbb4fa06c8742fc4d7",
+      "bytes": 9748,
+      "rows": 144
+    },
+    "SAU": {
+      "path": "ghe_diabetes/areas/SAU.csv",
+      "sha256": "c3a4c942d02ac165f838e4062326a290f438143a02e287b1bf8891c783960caa",
+      "bytes": 9760,
+      "rows": 144
+    },
+    "SDN": {
+      "path": "ghe_diabetes/areas/SDN.csv",
+      "sha256": "1aed0b17dd748babb41fa5e303cf1db4d149347db5b59f9f3ad9a677297268e2",
+      "bytes": 9665,
+      "rows": 144
+    },
+    "SEN": {
+      "path": "ghe_diabetes/areas/SEN.csv",
+      "sha256": "af4bda807f1149c75725cf06e6e0c42e9facdd49c37cf98ef76cc1b16a5eb7fd",
+      "bytes": 9740,
+      "rows": 144
+    },
+    "SGP": {
+      "path": "ghe_diabetes/areas/SGP.csv",
+      "sha256": "3cb3b502ac745bd1dc4d44ada7f6a327d3c6f1780a990535b2e639a8cc3fe1ea",
+      "bytes": 9441,
+      "rows": 144
+    },
+    "SLB": {
+      "path": "ghe_diabetes/areas/SLB.csv",
+      "sha256": "3e7a9d573f20ccefb1f71f4e1ebf2cb7a2a984f2c09cdad394b65601aa05afdb",
+      "bytes": 9594,
+      "rows": 144
+    },
+    "SLE": {
+      "path": "ghe_diabetes/areas/SLE.csv",
+      "sha256": "9dd8aacdeb4eb72475175f5a49f40edda5137d7603a6ac44d48144ebf83989cb",
+      "bytes": 9655,
+      "rows": 144
+    },
+    "SLV": {
+      "path": "ghe_diabetes/areas/SLV.csv",
+      "sha256": "8a57e1afb23b551e20793115a164faf1d9b9d918cba42b097cf9afd480a9d5ca",
+      "bytes": 9762,
+      "rows": 144
+    },
+    "SOM": {
+      "path": "ghe_diabetes/areas/SOM.csv",
+      "sha256": "76de359eec2d1f9de9f4fa9e1f16c12faf507c44158905c4431f897c198aa416",
+      "bytes": 9777,
+      "rows": 144
+    },
+    "SRB": {
+      "path": "ghe_diabetes/areas/SRB.csv",
+      "sha256": "53fe8d96dfd4f6fd7ae77b8e9ea20fa3a713d13a33fc1c4c1f5bddb60a1ae5ce",
+      "bytes": 9816,
+      "rows": 144
+    },
+    "SSD": {
+      "path": "ghe_diabetes/areas/SSD.csv",
+      "sha256": "69c3301e5938c33c5b5c6f583e41b5a1150dc6f5ed9a6dd7e339c658ffd04736",
+      "bytes": 9637,
+      "rows": 144
+    },
+    "STP": {
+      "path": "ghe_diabetes/areas/STP.csv",
+      "sha256": "394495559d828e1d6e67759c66c6542706f9ed750f21b024f43b047e1680711e",
+      "bytes": 9152,
+      "rows": 144
+    },
+    "SUR": {
+      "path": "ghe_diabetes/areas/SUR.csv",
+      "sha256": "ebd5dcd058269c8a21097c572f398159a7ef651a7b017bd5d582202ba4a52874",
+      "bytes": 9533,
+      "rows": 144
+    },
+    "SVK": {
+      "path": "ghe_diabetes/areas/SVK.csv",
+      "sha256": "b3c424cdecdfd794e275b390b1d0dd3de8694bd0d3a0297c9a2d9c4956c9449c",
+      "bytes": 9620,
+      "rows": 144
+    },
+    "SVN": {
+      "path": "ghe_diabetes/areas/SVN.csv",
+      "sha256": "28c3d731ce535e2f0d94519b03d53a0f899f6131ac2cb77b60f43adec657a63e",
+      "bytes": 9616,
+      "rows": 144
+    },
+    "SWE": {
+      "path": "ghe_diabetes/areas/SWE.csv",
+      "sha256": "53a11fd577f6fe709f227c85872de3f2b466107d02b6b2c3498b1da2bf28139d",
+      "bytes": 9739,
+      "rows": 144
+    },
+    "SWZ": {
+      "path": "ghe_diabetes/areas/SWZ.csv",
+      "sha256": "e620aad0e4acaabd453d06032298c73728593d07c6de359023771698d3ae9541",
+      "bytes": 9641,
+      "rows": 144
+    },
+    "SYC": {
+      "path": "ghe_diabetes/areas/SYC.csv",
+      "sha256": "1048fa414065d1e45922a2b62863e6242797b9d263ca99fb8474fd54ff67dc04",
+      "bytes": 9343,
+      "rows": 144
+    },
+    "SYR": {
+      "path": "ghe_diabetes/areas/SYR.csv",
+      "sha256": "c80f977e8f94ef38deb584520e200078fe4dbadd6ce1f61f90ad97ac368a428c",
+      "bytes": 9673,
+      "rows": 144
+    },
+    "TCD": {
+      "path": "ghe_diabetes/areas/TCD.csv",
+      "sha256": "14a76aaadfa16b03847be499ebdde3cbee14936ff699c5d782ffd7de506b4cd8",
+      "bytes": 9623,
+      "rows": 144
+    },
+    "TGO": {
+      "path": "ghe_diabetes/areas/TGO.csv",
+      "sha256": "8304a3a2b3545d90ef0e7a57799b61a8c834edd854a2432226353103f91f137b",
+      "bytes": 9681,
+      "rows": 144
+    },
+    "THA": {
+      "path": "ghe_diabetes/areas/THA.csv",
+      "sha256": "13f4b24be2609726d18bb4605d742da3315fc16f4eb291c701969f172e2e54fd",
+      "bytes": 9927,
+      "rows": 144
+    },
+    "TJK": {
+      "path": "ghe_diabetes/areas/TJK.csv",
+      "sha256": "70a2287fa80aba778aaad555585fa3050dde11f1ed6b2c00279184f77d7e1181",
+      "bytes": 9633,
+      "rows": 144
+    },
+    "TKM": {
+      "path": "ghe_diabetes/areas/TKM.csv",
+      "sha256": "926b23fedf6f799306a98b4dc498ae77442648d7635107221099337884f09e44",
+      "bytes": 9632,
+      "rows": 144
+    },
+    "TLS": {
+      "path": "ghe_diabetes/areas/TLS.csv",
+      "sha256": "1cd808f1eb24d2ea4a8f1afa7a9cd3c51421d415276cb58414866e3fc4b4b8b1",
+      "bytes": 9418,
+      "rows": 144
+    },
+    "TON": {
+      "path": "ghe_diabetes/areas/TON.csv",
+      "sha256": "0e436d0ca0ebd62b3671d49d8f76e93c6d0090282a93e842f7aa837681d6897c",
+      "bytes": 9404,
+      "rows": 144
+    },
+    "TTO": {
+      "path": "ghe_diabetes/areas/TTO.csv",
+      "sha256": "ba2c0fd253ea3af49e4cb3e425559ef7e0e638aa8927e66a76038f1f6fdad297",
+      "bytes": 9744,
+      "rows": 144
+    },
+    "TUN": {
+      "path": "ghe_diabetes/areas/TUN.csv",
+      "sha256": "7cc7948d122ff05783838a77755e0a5e5bca300a7a19baff7751b9be88d2e4b4",
+      "bytes": 9831,
+      "rows": 144
+    },
+    "TUR": {
+      "path": "ghe_diabetes/areas/TUR.csv",
+      "sha256": "a3e67a3f5046acb5a0b955892bc5f6bbec0fe307e9ac92d2d28fde6febe70505",
+      "bytes": 9830,
+      "rows": 144
+    },
+    "TZA": {
+      "path": "ghe_diabetes/areas/TZA.csv",
+      "sha256": "4cb1085da022d6957ff4b9a363c49d18905b8bfeaf9c2754571204dae02af5f7",
+      "bytes": 9838,
+      "rows": 144
+    },
+    "UGA": {
+      "path": "ghe_diabetes/areas/UGA.csv",
+      "sha256": "5672f02baad2c0cb10dee7969b60132befdf1bc54f99977ae0943c728b29a594",
+      "bytes": 9805,
+      "rows": 144
+    },
+    "UKR": {
+      "path": "ghe_diabetes/areas/UKR.csv",
+      "sha256": "0a16bbc646da708e5918532e2ff11b73230b13fc16641c9222c330be3773d48a",
+      "bytes": 9711,
+      "rows": 144
+    },
+    "URY": {
+      "path": "ghe_diabetes/areas/URY.csv",
+      "sha256": "96b57206b25227af955683bc778d791c2bc4ffdc8ad7475085577892d7ec15a4",
+      "bytes": 9605,
+      "rows": 144
+    },
+    "USA": {
+      "path": "ghe_diabetes/areas/USA.csv",
+      "sha256": "cb8919b06b10207ad5ac943ce8bab99c0b497aacca88ebbe9edcd2a8ddee55b4",
+      "bytes": 10041,
+      "rows": 144
+    },
+    "UZB": {
+      "path": "ghe_diabetes/areas/UZB.csv",
+      "sha256": "16524e84d0c69d0a28a20e0133eb916b811096eaa73e083d66e7a7be1aea7fd9",
+      "bytes": 9834,
+      "rows": 144
+    },
+    "VCT": {
+      "path": "ghe_diabetes/areas/VCT.csv",
+      "sha256": "15263f1dc2c9172dec329a99b92c3a221b8ef7704973f576d4730319b9f6eaab",
+      "bytes": 9403,
+      "rows": 144
+    },
+    "VEN": {
+      "path": "ghe_diabetes/areas/VEN.csv",
+      "sha256": "b9d4d0b28920dca2e975de839f762611c8e395d140977a448f349b3f87a7e5c6",
+      "bytes": 9845,
+      "rows": 144
+    },
+    "VNM": {
+      "path": "ghe_diabetes/areas/VNM.csv",
+      "sha256": "43a23ac07fa39499b8219ff05ac3fb6ba79e4e7be222289ebba7f957ac787ffc",
+      "bytes": 9942,
+      "rows": 144
+    },
+    "VUT": {
+      "path": "ghe_diabetes/areas/VUT.csv",
+      "sha256": "f1f4ed572ccfd240cb4bd9bc5e0d28e18dde4c3a9275a7c72ba04da8fdc249e1",
+      "bytes": 9457,
+      "rows": 144
+    },
+    "WSM": {
+      "path": "ghe_diabetes/areas/WSM.csv",
+      "sha256": "ef8f552b030fd38f151abeb23daa2013528c6b04d93cc50de3d576db238fc4db",
+      "bytes": 9460,
+      "rows": 144
+    },
+    "YEM": {
+      "path": "ghe_diabetes/areas/YEM.csv",
+      "sha256": "7f3a4983c166c472f733e5a3dbe86f00cfc6d596d554336d4609faf0a0575f86",
+      "bytes": 9669,
+      "rows": 144
+    },
+    "ZAF": {
+      "path": "ghe_diabetes/areas/ZAF.csv",
+      "sha256": "ef78da7655b3a18d535fb1163be559bd9965e57f605c5cc9b88ae3683db0342d",
+      "bytes": 10039,
+      "rows": 144
+    },
+    "ZMB": {
+      "path": "ghe_diabetes/areas/ZMB.csv",
+      "sha256": "845eaa59256117f9e84e69a115b0a050d3374db5c1b4506c9246c3dfb591993b",
+      "bytes": 9716,
+      "rows": 144
+    },
+    "ZWE": {
+      "path": "ghe_diabetes/areas/ZWE.csv",
+      "sha256": "676b250d12595e9bd6a3b45d8d0f26d7275fa330b467be53fbea042c80f02829",
+      "bytes": 9739,
+      "rows": 144
+    }
+  },
+  "provenance": {
+    "path": "ghe_diabetes/provenance.json",
+    "sha256": "a0b26771705707925a12359f5d15b0e6454016ac1ab92590da70d13bf5430c37",
+    "bytes": 3911
+  },
+  "origin_release": "0.11.0"
+}

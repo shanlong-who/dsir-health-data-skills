@@ -1,0 +1,58 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+an,sdg,series,unsdg,SP_ROD_R2KM,9.1.1,Proportion of the rural population who live within 2 km of an all-season road,,,pending_verification
+an,sdg,series,unsdg,VC_VAW_NONMARR,5.2.2,Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months (%),,,pending_verification
+anaemia,ghe,cause,xmart,580,580,Iron-deficiency anaemia,,,pending_verification
+anaemia,gho,indicator,xmart,AGE_ANEMIA,AGE_ANEMIA,Prevalence of anaemia in older people (SDG 2.2.3),,,pending_verification
+anaemia,gho,indicator,legacy,NUTRITION_ANAEMIA_CHILDREN_NUM,NUTRITION_ANAEMIA_CHILDREN_NUM,Number of children aged 6-59 months with anaemia (thousands),,,pending_verification
+anaemia,gho,indicator,xmart,NUTRITION_ANAEMIA_CHILDREN_PREV,NUTRITION_ANAEMIA_CHILDREN_PREV,Prevalence of anaemia among children under 5 years (%),,,pending_verification
+anaemia,gho,indicator,legacy,NUTRITION_ANAEMIA_CHILDREN_PREV,NUTRITION_ANAEMIA_CHILDREN_PREV,Prevalence of anaemia in children aged 6-59 months (%),,,pending_verification
+anaemia,gho,indicator,legacy,NUTRITION_ANAEMIA_NONPREGNANT_NUM,NUTRITION_ANAEMIA_NONPREGNANT_NUM,Number of non-pregnant women (aged 15-49 years) with anaemia (thousands),,,pending_verification
+anaemia,gho,indicator,legacy,NUTRITION_ANAEMIA_NONPREGNANT_PREV,NUTRITION_ANAEMIA_NONPREGNANT_PREV,Prevalence of anaemia in non-pregnant women (aged 15-49) (%),,,pending_verification
+anaemia,gho,indicator,legacy,NUTRITION_ANAEMIA_PREGNANT_NUM,NUTRITION_ANAEMIA_PREGNANT_NUM,Number of pregnant women (aged 15-49 years) with anaemia (thousands),,,pending_verification
+anaemia,gho,indicator,legacy,NUTRITION_ANAEMIA_PREGNANT_PREV,NUTRITION_ANAEMIA_PREGNANT_PREV,Prevalence of anaemia in pregnant women (aged 15-49) (%),,,pending_verification
+anaemia,gho,indicator,legacy,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_NUM,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_NUM,Number of women of reproductive age (aged 15-49 years) with anaemia (thousands),,,pending_verification
+anaemia,gho,indicator,xmart,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV,Prevalence of anaemia in women aged 15 to 49 (%),,,pending_verification
+anaemia,gho,indicator,legacy,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV,Prevalence of anaemia in women of reproductive age (aged 15-49) (%),,,pending_verification
+anaemia,sdg,indicator,unsdg,2.2.3,2.2.3,"Prevalence of anaemia in women aged 15 to 49 years, by pregnancy status (percentage)",,,pending_verification
+anaemia,sdg,series,unsdg,SH_STA_ANEM,2.2.3,Proportion of women aged 15-49 years with anaemia (%),,,pending_verification
+anaemia,sdg,series,unsdg,SH_STA_ANEM_NPRG,2.2.3,"Proportion of women aged 15-49 years with anaemia, non-pregnant (%)",,,pending_verification
+anaemia,sdg,series,unsdg,SH_STA_ANEM_PREG,2.2.3,"Proportion of women aged 15-49 years with anaemia, pregnant (%)",,,pending_verification
+anaemias,ghe,cause,xmart,813,813,Other haemoglobinopathies and haemolytic anaemias,,,pending_verification
+anaesthesiologists,gho,indicator,legacy,HRH_43,HRH_43,Number of licensed qualified anaesthesiologists actively working,,,pending_verification
+analysed,gho,indicator,xmart,2022_OH_2.3.g,2022_OH_2.3.g,Is the data analysed and used by the AMR multisector coordination mechanism for decision making across all relevant sectors and to advocate for policy changes and allocation of adequate resources?,,,pending_verification
+analysed,gho,indicator,xmart,MN_61,MN_61,National guideline/policy/law requiring the MPDSR Committee at health facilities or the MoH to develop a response plan on quality improvements based on the analysed death reviews,,,pending_verification
+analysis,gho,indicator,xmart,2022_OH_2.8.5,2022_OH_2.8.5,Country has laws or regulations that prohibits the use of antibiotics for growth promotion in terrestrial animals in the absence of risk analysis.,,,pending_verification
+analytical,gho,indicator,legacy,GOE_Q202,GOE_Q202,Research into new analytical methods needs occur to meet the challenges of working with big data,,,pending_verification
+anc,gho,indicator,xmart,MN_10_summary,MN_10_summary,Recommended timing of first ANC contact as indicated in national policy/guideline,,,pending_verification
+anc,gho,indicator,legacy,PerctestedANC,PerctestedANC,"Women accessing antenatal care (ANC) services who were tested for syphilis (%), reported",,,pending_verification
+anc15,gho,indicator,legacy,anc15,anc15,Antenatal care coverage - at least one visit (in the five years preceding the survey) (%),,,pending_verification
+anc4,gho,indicator,legacy,anc4,anc4,Antenatal care coverage - at least four visits (in the two or three years preceding the survey) (%),,,pending_verification
+anc45,gho,indicator,legacy,anc45,anc45,Antenatal care coverage - at least four visits (in the five years preceding the survey) (%),,,pending_verification
+anc_atleast1visit_percent,gho,indicator,legacy,ANC_ATLEAST1VISIT_PERCENT,ANC_ATLEAST1VISIT_PERCENT,Antenatal care coverage - at least one visit (percent),,,pending_verification
+angiotensin,gho,indicator,legacy,NCD_CCS_ARB,NCD_CCS_ARB,General availability of Angiotensin II receptor blockers (ARBs) in the public health sector,,,pending_verification
+animal,gho,indicator,xmart,2018_FA_6.4,2018_FA_6.4,"Training and professional education on AMR provided to the agriculture (animal and plant), food production, food safety and the environment sectors",,,pending_verification
+animal,gho,indicator,xmart,2019_FA_7.5c,2019_FA_7.5c,National surveillance system for antimicrobial resistance (AMR) in food (animal and plant origin),,,pending_verification
+animal,gho,indicator,xmart,2019_FA_7.7a,2019_FA_7.7a,National AMR Laboratory network in animal health and food safety sectors - Effective integration of laboratories in the AMR surveillance,,,pending_verification
+animal,gho,indicator,xmart,2019_FA_7.7b,2019_FA_7.7b,National AMR Laboratory network in animal health and food safety sectors - Level of the standardization and harmonization of procedures among laboratories included in the AMR surveillance system,,,pending_verification
+animal,gho,indicator,xmart,2019_FA_7.7c,2019_FA_7.7c,National AMR Laboratory network in animal health and food safety sectors - Relevance of diagnostic techniques used by laboratories included in the AMR surveillance system,,,pending_verification
+animal,gho,indicator,xmart,2019_FA_7.7d,2019_FA_7.7d,National AMR Laboratory network in animal health and food safety sectors - Technical level of data management of the laboratory network in the AMR surveillance system,,,pending_verification
+animal,gho,indicator,xmart,2022_AH_4.10,2022_AH_4.10,Biosecurity and good animal husbandry practices to reduce the use of antimicrobials and minimize development and transmission of AMR in aquatic animal production,,,pending_verification
+animal,gho,indicator,xmart,2022_AH_4.11,2022_AH_4.11,Optimizing antimicrobial use in terrestrial animal health,,,pending_verification
+animal,gho,indicator,xmart,2022_AH_4.12,2022_AH_4.12,Optimizing antimicrobial use in aquatic animal health,,,pending_verification
+animal,gho,indicator,xmart,2022_AH_4.2,2022_AH_4.2,Training and professional education on AMR in the aquatic animal health sector,,,pending_verification
+animal,gho,indicator,xmart,2022_AH_4.4,2022_AH_4.4,Progress with strengthening aquatic animal health services,,,pending_verification
+animal,gho,indicator,xmart,2022_AH_4.7.1.a,2022_AH_4.7.1.a,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Terrestrial animal isolates linked to animal disease.],,,pending_verification
+animal,gho,indicator,xmart,2022_AH_4.8.1.a,2022_AH_4.8.1.a,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Aquatic animal isolates linked to animal disease (e.g. Aeromonas spp.).,,,pending_verification
+animal,gho,indicator,xmart,2022_AH_4.9,2022_AH_4.9,Biosecurity and good animal husbandry practices to reduce the use of antimicrobials and minimize development and transmission of AMR in terrestrial animal production,,,pending_verification
+animal,gho,indicator,xmart,2022_EV_6.1.11,2022_EV_6.1.11,Have risk assessments been conducted? [Liquid and solid waste from intensive terrestrial animal production prior to use in agriculture],,,pending_verification
+animal,gho,indicator,xmart,2022_EV_6.1.12,2022_EV_6.1.12,Have risk assessments been conducted? [Liquid and solid waste from intensive aquatic animal production prior to use in agriculture],,,pending_verification
+animal,gho,indicator,xmart,2022_EV_6.1.5,2022_EV_6.1.5,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+animal,gho,indicator,xmart,2022_EV_6.1.6,2022_EV_6.1.6,Have risk assessments been conducted? [Discharges from intensive terrestrial animal production (liquid and/or solid waste)],,,pending_verification
+animal,gho,indicator,xmart,2022_EV_6.1.7,2022_EV_6.1.7,Have risk assessments been conducted? [Discharges from intensive aquatic animal production (liquid and solid waste)],,,pending_verification
+animal,gho,indicator,xmart,2022_EV_6.1.9,2022_EV_6.1.9,"Have risk assessments been conducted? [Disposal of food, plant or animal products contaminated with antimicrobial residues over the MRL (maximum residue limit) ]",,,pending_verification
+animal,gho,indicator,xmart,2022_EV_6.2.11,2022_EV_6.2.11,Are there legislation and/or regulation and policies to mitigate risks? [Liquid and solid waste from intensive terrestrial animal production prior to use in agriculture],,,pending_verification
+animal,gho,indicator,xmart,2022_EV_6.2.12,2022_EV_6.2.12,Are there legislation and/or regulation and policies to mitigate risks? [Liquid and solid waste from intensive aquatic animal production prior to use in agriculture],,,pending_verification
+animal,gho,indicator,xmart,2022_EV_6.2.5,2022_EV_6.2.5,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+animal,gho,indicator,xmart,2022_EV_6.2.6,2022_EV_6.2.6,Are there legislation and/or regulation and policies to mitigate risks? [Discharges from intensive terrestrial animal production (liquid and/or solid waste)],,,pending_verification
+animal,gho,indicator,xmart,2022_EV_6.2.7,2022_EV_6.2.7,Are there legislation and/or regulation and policies to mitigate risks? [Discharges from intensive aquatic animal production (liquid and solid waste)],,,pending_verification
+animal,gho,indicator,xmart,2022_EV_6.2.9,2022_EV_6.2.9,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of food, plant or animal products contaminated with antimicrobial residues over the MRL (maximum residue limit) ]",,,pending_verification

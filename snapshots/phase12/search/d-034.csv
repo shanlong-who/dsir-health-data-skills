@@ -1,0 +1,57 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+disorders,gho,indicator,legacy,SCSUD_HWFDEV,SCSUD_HWFDEV,"Substance use disorders service coverage, health workforce access to professional development and education",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_HWFPROGRESS,SCSUD_HWFPROGRESS,"Substance use disorders service coverage, health workforce progress",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_HWFSUPPORT,SCSUD_HWFSUPPORT,"Substance use disorders service coverage, system of ongoing support for health workforce",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_MEDACCESSPROGRESS,SCSUD_MEDACCESSPROGRESS,"Substance use disorders service coverage, access to medicine progress",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_MEDBIS,SCSUD_MEDBIS,"Substance use disorders service coverage, medicine included in basic insurance package",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_MEDDF,SCSUD_MEDDF,"Substance use disorders service coverage, medicine included in drug formulary",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_MEDNTG,SCSUD_MEDNTG,"Substance use disorders service coverage, medicine included into official manual/ national treatment guidelines",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_MEDNUM,SCSUD_MEDNUM,"Substance use disorders service coverage, medicine quantitative data on the number of prescriptions/sales is available",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_MEDPUBLIC,SCSUD_MEDPUBLIC,"Substance use disorders service coverage, medicine provided for free in public health care",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_MEDREG,SCSUD_MEDREG,"Substance use disorders service coverage, medicine registered in the country",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_NSS,SCSUD_NSS,"Substance use disorders service coverage, non-structured services",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_NSSPROGRESS,SCSUD_NSSPROGRESS,"Substance use disorders service coverage, non-structured services progress",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_PHARM,SCSUD_PHARM,"Substance use disorders service coverage, pharmacological treatment services",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_PHARMPROGRESS,SCSUD_PHARMPROGRESS,"Substance use disorders service coverage, pharmacological treatment services progress",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_PSYCH,SCSUD_PSYCH,"Substance use disorders service coverage, psychosocial treatment services",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_PSYCHPROGRESS,SCSUD_PSYCHPROGRESS,"Substance use disorders service coverage, psychosocial treatment services progress",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_REHAB,SCSUD_REHAB,"Substance use disorders service coverage, rehabilitation programmes",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_REHABPROGRESS,SCSUD_REHABPROGRESS,"Substance use disorders service coverage, rehabilitation programmes progress",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_SBI,SCSUD_SBI,"Substance use disorders service coverage, screening and brief interventions",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_SBIPROGRESS,SCSUD_SBIPROGRESS,"Substance use disorders service coverage, screening and brief interventions progress",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_STS,SCSUD_STS,"Substance use disorders service coverage, specialized treatment services",,,pending_verification
+disorders,gho,indicator,legacy,SCSUD_STSPROGRESS,SCSUD_STSPROGRESS,"Substance use disorders service coverage, specialized treatment services progress",,,pending_verification
+disorders,gho,indicator,legacy,SUD_SERVICECAPACITYINDEX,SUD_SERVICECAPACITYINDEX,Service Capacity Index for Substance Use Disorders (SCI-SUD),,,pending_verification
+disorders,gho,indicator,legacy,SUD_TREATMENTSERVICES_COVERAGE,SUD_TREATMENTSERVICES_COVERAGE,Contact coverage of treatment services for substance use disorders (%),,,pending_verification
+disorders,sdg,indicator,unsdg,3.5.1,3.5.1,"Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders",,,pending_verification
+disorders,sdg,series,unsdg,SH_SUD_ALCOL,3.5.1,"Alcohol use disorders, 12-month prevalence (%)",,,pending_verification
+disorders,sdg,series,unsdg,SH_SUD_TREAT,3.5.1,"Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders (%)",,,pending_verification
+dispersion,gho,indicator,legacy,R_afford_price_dispersion,R_afford_price_dispersion,Tobacco tax structure: Price dispersion: Share of cheapest brand price in premium brand price (%) (the higher the % the smaller the gap),,,pending_verification
+display,gho,indicator,legacy,E25_ban_display_pt_of_sale,E25_ban_display_pt_of_sale,Ban on display of tobacco products at points of sale,,,pending_verification
+display,gho,indicator,legacy,E6b_ban_display_pt_of_sale,E6b_ban_display_pt_of_sale,Ban on display of tobacco products at points of sale,,,pending_verification
+display,gho,indicator,legacy,TOBACCO_0000000386,TOBACCO_0000000386,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,,,pending_verification
+display,gho,indicator,legacy,TOBACCO_0000000387,TOBACCO_0000000387,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,,,pending_verification
+display,gho,indicator,legacy,TOBACCO_0000000391,TOBACCO_0000000391,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,,,pending_verification
+display,gho,indicator,legacy,W21_emissions_A,W21_emissions_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+display,gho,indicator,legacy,W21_emissions_B,W21_emissions_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+display,gho,indicator,legacy,W21_emissions_quant_A,W21_emissions_quant_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+display,gho,indicator,legacy,W21_emissions_quant_B,W21_emissions_quant_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+display,gho,indicator,legacy,W21_emissions_quant_C,W21_emissions_quant_C,Smokeless tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+display,gho,indicator,legacy,W22_emissions_qual_A,W22_emissions_qual_A,Cigarette packaging and labelling must display qualitative information on relevant constituents and emissions,,,pending_verification
+display,gho,indicator,legacy,W22_emissions_qual_B,W22_emissions_qual_B,Other smoked tobacco packaging and labelling must display qualitative information on relevant constituents and emissions,,,pending_verification
+display,gho,indicator,legacy,W22_emissions_qual_C,W22_emissions_qual_C,Smokeless tobacco packaging and labelling must display qualitative information on relevant constituents and emissions,,,pending_verification
+display,gho,indicator,legacy,W23_emissions_front_back_A,W23_emissions_front_back_A,Cigarette packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,,,pending_verification
+display,gho,indicator,legacy,W23_emissions_front_back_B,W23_emissions_front_back_B,Other smoked tobacco packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,,,pending_verification
+display,gho,indicator,legacy,W23_emissions_front_back_C,W23_emissions_front_back_C,Smokeless tobacco packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,,,pending_verification
+display,gho,indicator,legacy,W24_exp_date_A,W24_exp_date_A,Cigarette packaging and labelling must not display expiry dates,,,pending_verification
+display,gho,indicator,legacy,W24_exp_date_B,W24_exp_date_B,Other smoked tobacco packaging and labelling must not display expiry dates,,,pending_verification
+display,gho,indicator,legacy,W24_exp_date_C,W24_exp_date_C,Smokeless tobacco packaging and labelling must not display expiry dates,,,pending_verification
+display,gho,indicator,legacy,W2_pc_front_back_A,W2_pc_front_back_A,Percentage of principal display area mandated to be covered by health warnings - front and back of cigarette packaging,,,pending_verification
+display,gho,indicator,legacy,W2_pc_front_back_B,W2_pc_front_back_B,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,,,pending_verification
+display,gho,indicator,legacy,W2_pc_front_back_C,W2_pc_front_back_C,Percentage of principal display area mandated to be covered by health warnings - front and back of smokeless tobacco packaging,,,pending_verification
+display,gho,indicator,legacy,W3_pc_front_A,W3_pc_front_A,Percentage of principal display area mandated to be covered by health warnings - front of cigarette packaging,,,pending_verification
+display,gho,indicator,legacy,W3_pc_front_B,W3_pc_front_B,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,,,pending_verification
+display,gho,indicator,legacy,W3_pc_front_C,W3_pc_front_C,Percentage of principal display area mandated to be covered by health warnings - front of smokeless tobacco packaging,,,pending_verification
+display,gho,indicator,legacy,W4_pc_back_A,W4_pc_back_A,Percentage of principal display area mandated to be covered by health warnings - back of cigarette packaging,,,pending_verification
+display,gho,indicator,legacy,W4_pc_back_B,W4_pc_back_B,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,,,pending_verification
+display,gho,indicator,legacy,W4_pc_back_C,W4_pc_back_C,Percentage of principal display area mandated to be covered by health warnings - back of smokeless tobacco packaging,,,pending_verification

@@ -1,0 +1,60 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+phe_hhair_pop_polluting_fuels,gho,indicator,legacy,PHE_HHAIR_POP_POLLUTING_FUELS,PHE_HHAIR_POP_POLLUTING_FUELS,Population with primary reliance on polluting fuels and technologies for cooking (in millions),,,pending_verification
+phe_hhair_prop_pop_category_fuels,gho,indicator,xmart,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,"Proportion of population with primary reliance on fuels and technologies for cooking, by fuel type (%)",,,pending_verification
+phe_hhair_prop_pop_category_fuels,gho,indicator,legacy,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,"Proportion of population with primary reliance on fuels and technologies for cooking, by fuel type (%)",,,pending_verification
+phe_hhair_prop_pop_clean_fuels,gho,indicator,xmart,PHE_HHAIR_PROP_POP_CLEAN_FUELS,PHE_HHAIR_PROP_POP_CLEAN_FUELS,Proportion of population with primary reliance on clean fuels (%),,,pending_verification
+phe_hhair_prop_pop_clean_fuels,gho,indicator,legacy,PHE_HHAIR_PROP_POP_CLEAN_FUELS,PHE_HHAIR_PROP_POP_CLEAN_FUELS,Proportion of population with primary reliance on clean fuels and technologies for cooking (%),,,pending_verification
+phe_hhair_prop_pop_polluting_fuels,gho,indicator,xmart,PHE_HHAIR_PROP_POP_POLLUTING_FUELS,PHE_HHAIR_PROP_POP_POLLUTING_FUELS,Proportion of population with primary reliance on polluting fuels and technologies for cooking (%),,,pending_verification
+phe_hhair_prop_pop_polluting_fuels,gho,indicator,legacy,PHE_HHAIR_PROP_POP_POLLUTING_FUELS,PHE_HHAIR_PROP_POP_POLLUTING_FUELS,Proportion of population with primary reliance on polluting fuels and technologies for cooking (%),,,pending_verification
+phenotypes,gho,indicator,xmart,2022_AH_4.7.1.d,2022_AH_4.7.1.d,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Specific resistance phenotypes (e.g. ESBL producing indicator E. coli obtained from healthy animals in key food producing species)],,,pending_verification
+phosphorus,sdg,series,unsdg,EN_MAR_TP,14.1.1,Coastal eutrophication: Total Phosphorus (TP) (kilograms of phosphorus from algae biomass per sq. km. of river basin area per day),,,pending_verification
+phosphorus,sdg,series,unsdg,EN_MAR_TP_MML,14.1.1,Coastal Eutrophication: Total Phosphorus (micromole per liter),,,pending_verification
+photocoagulation,gho,indicator,legacy,NCD_CCS_photocoag,NCD_CCS_photocoag,General availability of retinal photocoagulation in the public health system,,,pending_verification
+photograph,gho,indicator,legacy,TOBACCO_0000000396,TOBACCO_0000000396,Health warnings on other smoked tobacco packaging must include a photograph or graphic,,,pending_verification
+photograph,gho,indicator,legacy,W10_graphic_A,W10_graphic_A,Do the health warnings on cigarette packaging include a photograph or graphic?,,,pending_verification
+photograph,gho,indicator,legacy,W10_graphic_B,W10_graphic_B,Do the health warnings on other smoked tobacco packaging include a photograph or graphic?,,,pending_verification
+photograph,gho,indicator,legacy,W10_graphic_C,W10_graphic_C,Do the health warnings on smokeless tobacco packaging include a photograph or graphic?,,,pending_verification
+physical,gho,indicator,xmart,AGE_INSUFACT,AGE_INSUFACT,Prevalence of insufficient physical activity in older people aged 60 or over,,,pending_verification
+physical,gho,indicator,legacy,CHILDVIOL,CHILDVIOL,Indicator 16.2.1: Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PAPlan,NCD_CCS_PAPlan,Existence of operational policy/strategy/action plan to reduce physical inactivity,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PA_GUIDELINES,NCD_CCS_PA_GUIDELINES,Existence of national guidelines for physical activity,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PA_GUIDELINES_5to19,NCD_CCS_PA_GUIDELINES_5to19,Existence of national guidelines for physical activity for children and adolescents aged 5-19,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PA_GUIDELINES_ADULTS,NCD_CCS_PA_GUIDELINES_ADULTS,Existence of national guidelines for physical activity for adults,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PA_GUIDELINES_OLDADULTS,NCD_CCS_PA_GUIDELINES_OLDADULTS,Existence of national guidelines for physical activity for older adults,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PA_GUIDELINES_UNDER5,NCD_CCS_PA_GUIDELINES_UNDER5,Existence of national guidelines for physical activity for children under 5,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PA_MGMT_GUIDE,NCD_CCS_PA_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of physical inactivity,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PA_POL_AGEING,NCD_CCS_PA_POL_AGEING,Existence of policy promoting physical activity: active ageing,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PA_POL_CHILDCARE,NCD_CCS_PA_POL_CHILDCARE,Existence of policy promoting physical activity: childcare settings,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PA_POL_COMM_BASED,NCD_CCS_PA_POL_COMM_BASED,Existence of policy promoting physical activity: community-based and sports initiatives,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PA_POL_PUBLIC,NCD_CCS_PA_POL_PUBLIC,Existence of policy promoting physical activity: public open spaces,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PA_POL_WALKBIKE,NCD_CCS_PA_POL_WALKBIKE,Existence of policy promoting physical activity: walking and cycling,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PA_POL_WORK,NCD_CCS_PA_POL_WORK,Existence of policy promoting physical activity: workplace initiatives,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PA_SVY,NCD_CCS_PA_SVY,"Has conducted a recent, national adult risk factor survey covering physical inactivity",,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PA_TARGET,NCD_CCS_PA_TARGET,Existence of a national target on physical inactivity,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_PA_TAX,NCD_CCS_PA_TAX,Existence of tax incentives to promote physical activity,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_dietpaaware,NCD_CCS_dietpaaware,Implementation of diet and/or physical activity public awareness program,,,pending_verification
+physical,gho,indicator,legacy,NCD_CCS_paaware,NCD_CCS_paaware,Implementation of physical activity public awareness program,,,pending_verification
+physical,gho,indicator,xmart,NCD_PAA,NCD_PAA,Prevalence of insufficient physical activity among adults aged 18+ years (age-standardized estimate) (%),,,pending_verification
+physical,gho,indicator,legacy,NCD_PAA,NCD_PAA,Prevalence of insufficient physical activity among adults aged 18+ years (age-standardized estimate) (%),,,pending_verification
+physical,gho,indicator,xmart,NCD_PAC,NCD_PAC,Prevalence of insufficient physical activity among adults aged 18+ years (crude) (%),,,pending_verification
+physical,gho,indicator,legacy,NCD_PAC,NCD_PAC,Prevalence of insufficient physical activity among adults aged 18+ years (crude estimate) (%),,,pending_verification
+physical,gho,indicator,xmart,NCD_PAC_ADO,NCD_PAC_ADO,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years (%),,,pending_verification
+physical,gho,indicator,xmart,NCD_PAC_ADO_NULL,NCD_PAC_ADO_NULL,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years,,,pending_verification
+physical,gho,indicator,xmart,PHYSICALACTIVITY_ACTIVEENVIRONMENTS,PHYSICALACTIVITY_ACTIVEENVIRONMENTS,Physical activity active environments,,,pending_verification
+physical,gho,indicator,legacy,PHYSICALACTIVITY_ACTIVEENVIRONMENTS,PHYSICALACTIVITY_ACTIVEENVIRONMENTS,Physical activity active environments,,,pending_verification
+physical,gho,indicator,xmart,PHYSICALACTIVITY_ACTIVEPEOPLE,PHYSICALACTIVITY_ACTIVEPEOPLE,Physical activity active people,,,pending_verification
+physical,gho,indicator,legacy,PHYSICALACTIVITY_ACTIVEPEOPLE,PHYSICALACTIVITY_ACTIVEPEOPLE,Physical activity policies focused on active people,,,pending_verification
+physical,gho,indicator,xmart,PHYSICALACTIVITY_ACTIVESOCIETIES,PHYSICALACTIVITY_ACTIVESOCIETIES,Physical activity active societies,,,pending_verification
+physical,gho,indicator,legacy,PHYSICALACTIVITY_ACTIVESOCIETIES,PHYSICALACTIVITY_ACTIVESOCIETIES,Physical activity policies for activie societies,,,pending_verification
+physical,gho,indicator,xmart,PHYSICALACTIVITY_ACTIVESYSTEMS,PHYSICALACTIVITY_ACTIVESYSTEMS,Physical activity active systems,,,pending_verification
+physical,gho,indicator,legacy,PHYSICALACTIVITY_ACTIVESYSTEMS,PHYSICALACTIVITY_ACTIVESYSTEMS,Physical activity policies focused on active systems,,,pending_verification
+physical,gho,indicator,xmart,PHYSICALACTIVITY_ADO_DAY,PHYSICALACTIVITY_ADO_DAY,"Physical activity among adolescents, mean active days per week",,,pending_verification
+physical,gho,indicator,legacy,PHYSICALACTIVITY_ADO_DAY,PHYSICALACTIVITY_ADO_DAY,"Physical activity among adolescents, mean active days per week",,,pending_verification
+physical,gho,indicator,xmart,PHYSICALACTIVITY_ADO_PREV_0DAY,PHYSICALACTIVITY_ADO_PREV_0DAY,"Physical activity among adolescents, no active days in the past week, prevalence (%)",,,pending_verification
+physical,gho,indicator,legacy,PHYSICALACTIVITY_ADO_PREV_0DAY,PHYSICALACTIVITY_ADO_PREV_0DAY,"Physical activity among adolescents, no active days in the past week, prevalence (%)",,,pending_verification
+physical,gho,indicator,xmart,PHYSICALACTIVITY_ADO_PREV_7DAY,PHYSICALACTIVITY_ADO_PREV_7DAY,"Physical activity among adolescents, active on all 7 days of the past week, prevalence (%)",,,pending_verification
+physical,gho,indicator,legacy,PHYSICALACTIVITY_ADO_PREV_7DAY,PHYSICALACTIVITY_ADO_PREV_7DAY,"Physical activity among adolescents, active on all 7 days of the past week, prevalence (%)",,,pending_verification
+physical,gho,indicator,xmart,PHYSICALACTIVITY_REGION,PHYSICALACTIVITY_REGION,Countries in region where physical activity-related law or policy exists(%),,,pending_verification
+physical,gho,indicator,legacy,PHYSICALACTIVITY_REGION,PHYSICALACTIVITY_REGION,Physical activity regional summary,,,pending_verification
+physical,gho,indicator,xmart,SDGIPV,SDGIPV,"Proportion of ever-partnered women and girls aged 15 and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months (SDG 5.2.1)",,,pending_verification
+physical,gho,indicator,xmart,SDGIPV12M,SDGIPV12M,Proportion of ever-partnered women and girls aged 15– 49 years subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months (%),,,pending_verification

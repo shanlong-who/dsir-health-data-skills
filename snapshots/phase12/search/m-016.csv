@@ -1,0 +1,73 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+mental,gho,indicator,legacy,MH_9,MH_9,"Psychologists working in mental health sector (per 100,000)",,,pending_verification
+mental,gho,indicator,legacy,PRISON_D4_MH_DIAG_TOT,PRISON_D4_MH_DIAG_TOT,In-prison mental disorder diagnosis (number of diagnoses),,,pending_verification
+mental,gho,indicator,legacy,VIOLENCE_EXTENTIMP_ALLTYPES,VIOLENCE_EXTENTIMP_ALLTYPES,Extent of implementation of mental health services for victims of all types of violence,,,pending_verification
+mental_health_service_coverage,gho,indicator,legacy,MENTAL_HEALTH_SERVICE_COVERAGE,MENTAL_HEALTH_SERVICE_COVERAGE,Service coverage for people with mental health and neurological conditions,,,pending_verification
+merchandise,sdg,series,unsdg,TG_VAL_TOTL_GD_ZS,17.13.1,Merchandise trade as a proportion of GDP (%),,,pending_verification
+merchandise,sdg,series,unsdg,TX_EXP_GBMRCH,17.11.1,Developing countries’ and least developed countries’ share of global merchandise exports (%),,,pending_verification
+merchandise,sdg,series,unsdg,TX_IMP_GBMRCH,17.11.1,Developing countries’ and least developed countries’ share of global merchandise imports (%),,,pending_verification
+mers,gho,indicator,xmart,CASES_90D,CASES_90D,MERS Cases (Last 90 days),,,pending_verification
+mers,gho,indicator,xmart,LAST_UPDATE_MERS_CASES,LAST_UPDATE_MERS_CASES,Date of Last Update for MERS Cases,,,pending_verification
+mers,gho,indicator,xmart,LAST_UPDATE_MERS_DEATHS,LAST_UPDATE_MERS_DEATHS,Date of Last Update for MERS Deaths,,,pending_verification
+mers,gho,indicator,xmart,MERS_CASES_AGE,MERS_CASES_AGE,MERS Cases by Age,,,pending_verification
+mers,gho,indicator,xmart,MERS_CASES_AGE_SEX,MERS_CASES_AGE_SEX,MERS Cases by Age and Sex,,,pending_verification
+mers,gho,indicator,xmart,MERS_CASES_CUM,MERS_CASES_CUM,Cumulative MERS Cases,,,pending_verification
+mers,gho,indicator,xmart,MERS_CASES_CUM_ADM,MERS_CASES_CUM_ADM,MERS Cases by admission (Cumulative),,,pending_verification
+mers,gho,indicator,xmart,MERS_CASES_CUM_CASE_TYPE,MERS_CASES_CUM_CASE_TYPE,MERS Cases by case type (Cumulative),,,pending_verification
+mers,gho,indicator,xmart,MERS_CASES_CUM_EXP,MERS_CASES_CUM_EXP,MERS Cases by exposure (Cumulative),,,pending_verification
+mers,gho,indicator,xmart,MERS_CASES_CUM_OCC,MERS_CASES_CUM_OCC,MERS Cases by occupation (Cumulative),,,pending_verification
+mers,gho,indicator,xmart,MERS_CASES_CUM_OUTCOME,MERS_CASES_CUM_OUTCOME,MERS Cases by outcome (Cumulative),,,pending_verification
+mers,gho,indicator,xmart,MERS_CASES_CUM_SYM,MERS_CASES_CUM_SYM,MERS Cases by symptoms (Cumulative),,,pending_verification
+mers,gho,indicator,xmart,MERS_CASES_CUM_TRANS_PLACE,MERS_CASES_CUM_TRANS_PLACE,MERS Cases by trans place (Cumulative),,,pending_verification
+mers,gho,indicator,xmart,MERS_CASES_CUM_UD,MERS_CASES_CUM_UD,MERS Cases by underlying disease (Cumulative),,,pending_verification
+mers,gho,indicator,xmart,MERS_CASES_LAST_28DAYS,MERS_CASES_LAST_28DAYS,MERS Cases in the Last 28 Days,,,pending_verification
+mers,gho,indicator,xmart,MERS_CASES_LAST_7DAYS,MERS_CASES_LAST_7DAYS,MERS Cases in the Last 7 Days,,,pending_verification
+mers,gho,indicator,xmart,MERS_CASES_SEX,MERS_CASES_SEX,MERS Cases by Sex,,,pending_verification
+mers,gho,indicator,xmart,MERS_CASE_CUM_COM,MERS_CASE_CUM_COM,MERS Cases by Comorbidities (Cumulative),,,pending_verification
+mers,gho,indicator,xmart,MERS_CFR,MERS_CFR,MERS Case Fatality Rate,,,pending_verification
+mers,gho,indicator,xmart,MERS_CFR_COM,MERS_CFR_COM,MERS Case Fatality Rate (Comorbidities),,,pending_verification
+mers,gho,indicator,xmart,MERS_CFR_ICU,MERS_CFR_ICU,MERS Case Fatality Rate (ICU),,,pending_verification
+mers,gho,indicator,xmart,MERS_DEATHS_CUM,MERS_DEATHS_CUM,Cumulative MERS Deaths,,,pending_verification
+mers,gho,indicator,xmart,MERS_DEATHS_CUM_AGE_SEX,MERS_DEATHS_CUM_AGE_SEX,MERS Deaths by age and gender (Cumulative),,,pending_verification
+mers,gho,indicator,xmart,MERS_DEATHS_LAST_28DAYS,MERS_DEATHS_LAST_28DAYS,MERS Deaths in the Last 28 Days,,,pending_verification
+mers,gho,indicator,xmart,MERS_DEATHS_LAST_7DAYS,MERS_DEATHS_LAST_7DAYS,MERS Deaths in the Last 7 Days,,,pending_verification
+mers_case_cum_com,gho,indicator,xmart,MERS_CASE_CUM_COM,MERS_CASE_CUM_COM,MERS Cases by Comorbidities (Cumulative),,,pending_verification
+mers_cases_age,gho,indicator,xmart,MERS_CASES_AGE,MERS_CASES_AGE,MERS Cases by Age,,,pending_verification
+mers_cases_age_sex,gho,indicator,xmart,MERS_CASES_AGE_SEX,MERS_CASES_AGE_SEX,MERS Cases by Age and Sex,,,pending_verification
+mers_cases_cum,gho,indicator,xmart,MERS_CASES_CUM,MERS_CASES_CUM,Cumulative MERS Cases,,,pending_verification
+mers_cases_cum_adm,gho,indicator,xmart,MERS_CASES_CUM_ADM,MERS_CASES_CUM_ADM,MERS Cases by admission (Cumulative),,,pending_verification
+mers_cases_cum_case_type,gho,indicator,xmart,MERS_CASES_CUM_CASE_TYPE,MERS_CASES_CUM_CASE_TYPE,MERS Cases by case type (Cumulative),,,pending_verification
+mers_cases_cum_exp,gho,indicator,xmart,MERS_CASES_CUM_EXP,MERS_CASES_CUM_EXP,MERS Cases by exposure (Cumulative),,,pending_verification
+mers_cases_cum_occ,gho,indicator,xmart,MERS_CASES_CUM_OCC,MERS_CASES_CUM_OCC,MERS Cases by occupation (Cumulative),,,pending_verification
+mers_cases_cum_outcome,gho,indicator,xmart,MERS_CASES_CUM_OUTCOME,MERS_CASES_CUM_OUTCOME,MERS Cases by outcome (Cumulative),,,pending_verification
+mers_cases_cum_sym,gho,indicator,xmart,MERS_CASES_CUM_SYM,MERS_CASES_CUM_SYM,MERS Cases by symptoms (Cumulative),,,pending_verification
+mers_cases_cum_trans_place,gho,indicator,xmart,MERS_CASES_CUM_TRANS_PLACE,MERS_CASES_CUM_TRANS_PLACE,MERS Cases by trans place (Cumulative),,,pending_verification
+mers_cases_cum_ud,gho,indicator,xmart,MERS_CASES_CUM_UD,MERS_CASES_CUM_UD,MERS Cases by underlying disease (Cumulative),,,pending_verification
+mers_cases_last_28days,gho,indicator,xmart,MERS_CASES_LAST_28DAYS,MERS_CASES_LAST_28DAYS,MERS Cases in the Last 28 Days,,,pending_verification
+mers_cases_last_7days,gho,indicator,xmart,MERS_CASES_LAST_7DAYS,MERS_CASES_LAST_7DAYS,MERS Cases in the Last 7 Days,,,pending_verification
+mers_cases_sex,gho,indicator,xmart,MERS_CASES_SEX,MERS_CASES_SEX,MERS Cases by Sex,,,pending_verification
+mers_cfr,gho,indicator,xmart,MERS_CFR,MERS_CFR,MERS Case Fatality Rate,,,pending_verification
+mers_cfr_com,gho,indicator,xmart,MERS_CFR_COM,MERS_CFR_COM,MERS Case Fatality Rate (Comorbidities),,,pending_verification
+mers_cfr_icu,gho,indicator,xmart,MERS_CFR_ICU,MERS_CFR_ICU,MERS Case Fatality Rate (ICU),,,pending_verification
+mers_deaths_cum,gho,indicator,xmart,MERS_DEATHS_CUM,MERS_DEATHS_CUM,Cumulative MERS Deaths,,,pending_verification
+mers_deaths_cum_age_sex,gho,indicator,xmart,MERS_DEATHS_CUM_AGE_SEX,MERS_DEATHS_CUM_AGE_SEX,MERS Deaths by age and gender (Cumulative),,,pending_verification
+mers_deaths_last_28days,gho,indicator,xmart,MERS_DEATHS_LAST_28DAYS,MERS_DEATHS_LAST_28DAYS,MERS Deaths in the Last 28 Days,,,pending_verification
+mers_deaths_last_7days,gho,indicator,xmart,MERS_DEATHS_LAST_7DAYS,MERS_DEATHS_LAST_7DAYS,MERS Deaths in the Last 7 Days,,,pending_verification
+mesothelioma,ghe,cause,xmart,755,755,Mesothelioma,,,pending_verification
+met,gho,indicator,xmart,ASSISTIVETECH_METNEED,ASSISTIVETECH_METNEED,Met need of assistive products as proportion of need (%),,,pending_verification
+met,gho,indicator,legacy,ASSISTIVETECH_METNEED,ASSISTIVETECH_METNEED,Prevalence of met need of assistive products (%),,,pending_verification
+met,gho,indicator,legacy,MIN_IPC_REQTS_MET,MIN_IPC_REQTS_MET,"Percentage of WHO’s minimum requirements for IPC met at the national level, particularly to support outbreak preparedness, readiness, and response",,,pending_verification
+metabolites,gho,indicator,xmart,2021_EV_10.b,2021_EV_10.b,Country has legislation and/or regulations to prevent contamination of the environment with antimicrobials- antimicrobial compounds and their metabolites discharged to the environment,,,pending_verification
+metabolites,gho,indicator,xmart,2022_EV_6.3,2022_EV_6.3,Is there a system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or antimicrobial resistance genes (ARGs) in water quality,,,pending_verification
+metabolites,gho,indicator,xmart,2022_EV_6.3.a,2022_EV_6.3.a,[Water used in agriculture] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+metabolites,gho,indicator,xmart,2022_EV_6.3.b,2022_EV_6.3.b,[Water used in aquaculture ] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+metabolites,gho,indicator,xmart,2022_EV_6.3.c,2022_EV_6.3.c,[Drinking water] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+metabolites,gho,indicator,xmart,2022_EV_6.3.d,2022_EV_6.3.d,[Recreational waters] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+meteorological,gho,indicator,legacy,CCH_SURVEY_SURVEILLANCE_WHICH_METEOROLOGICAL,CCH_SURVEY_SURVEILLANCE_WHICH_METEOROLOGICAL,Existence of a health surveillance system which includes meteorological information,,,pending_verification
+meter,sdg,series,unsdg,EN_ATM_PM25,11.6.2,"Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",,,pending_verification
+meter,sdg,series,unsdg,ER_H2O_WUEYST,6.4.1,Water Use Efficiency (United States dollars per cubic meter),,,pending_verification
+meters,sdg,series,unsdg,EN_MAR_BEALIT_PUSA,14.1.1,Beach litter items per unit of surface area (Number of items per 100 square meters),,,pending_verification
+metformin,gho,indicator,legacy,NCD_CCS_Metformin,NCD_CCS_Metformin,General availability of metformin in the public health sector,,,pending_verification
+methadone,gho,indicator,legacy,RSUD_430,RSUD_430,Pharmacotherapy with methadone,,,pending_verification
+methadone,gho,indicator,legacy,RSUD_51,RSUD_51,Methadone used for the treatment of opioid dependence,,,pending_verification
+methadone,gho,indicator,legacy,RSUD_52,RSUD_52,Methadone used for detoxification or maintenance,,,pending_verification

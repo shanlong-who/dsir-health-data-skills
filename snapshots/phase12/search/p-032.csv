@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+pop_perceived_barriers_care_eurostat,gho,indicator,legacy,POP_PERCEIVED_BARRIERS_CARE_EUROSTAT,POP_PERCEIVED_BARRIERS_CARE_EUROSTAT,"Percentage of population reporting perceived barriers to care (geographical, sociocultural, financial) [Eurostat]",,,pending_verification
+pop_srbm,gho,indicator,xmart,POP_SRBM,POP_SRBM,Sex ratio at birth (male births per female births),,,pending_verification
+pop_total_births_num,gho,indicator,legacy,POP_TOTAL_BIRTHS_NUM,POP_TOTAL_BIRTHS_NUM,Total number of live births,,,pending_verification
+pop_u5p,gho,indicator,xmart,POP_U5P,POP_U5P,Under-five population (thousands),,,pending_verification
+pop_wra,gho,indicator,xmart,POP_WRA,POP_WRA,Women of reproductive age (15-49 years) population (thousands),,,pending_verification
+population,gho,indicator,xmart,AGE_AGEIST,AGE_AGEIST,Crude prevalence of ageist attitude in the population,,,pending_verification
+population,gho,indicator,xmart,AGE_FALL,AGE_FALL,Incidence rate of falls in older people (per 100 000 population),,,pending_verification
+population,gho,indicator,xmart,AGE_HEPB,AGE_HEPB,Incidence rate of acute hepatitis B in older people (per 100 000 population) (SDG 3.3.4),,,pending_verification
+population,gho,indicator,xmart,AGE_LTCWORK,AGE_LTCWORK,Formal long-term care workers in institutions per 100 population aged 65 years old and over,,,pending_verification
+population,gho,indicator,xmart,AGE_LTCWORKHOME,AGE_LTCWORKHOME,Formal long-term care workers at home per 100 population aged 65 years old and over,,,pending_verification
+population,gho,indicator,xmart,AGE_MORT_ALL,AGE_MORT_ALL,All-cause mortality rate in older people (per 100 000 population),,,pending_verification
+population,gho,indicator,xmart,AGE_OVER60PCT,AGE_OVER60PCT,Percentage of total population aged 60 years or over,,,pending_verification
+population,gho,indicator,xmart,AGE_OVER80PCT,AGE_OVER80PCT,Percentage of total population aged 80 years or over,,,pending_verification
+population,gho,indicator,xmart,AGE_SUICIDE,AGE_SUICIDE,Suicide mortality rate (per 100 000 population) among older people (SDG 3.4.2),,,pending_verification
+population,gho,indicator,xmart,AGE_TB,AGE_TB,Incidence rate of tuberculosis in older people (per 100 000 population) (SDG 3.3.2),,,pending_verification
+population,gho,indicator,legacy,AIR_17,AIR_17,Household air pollution attributable DALYs (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,AIR_3,AIR_3,Percentage of the total population living in cities > 100'000 inhabitants,,,pending_verification
+population,gho,indicator,xmart,AIR_42,AIR_42,"Ambient air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+population,gho,indicator,legacy,AIR_42,AIR_42,"Ambient air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+population,gho,indicator,legacy,AIR_5,AIR_5,Ambient air pollution attributable death rate (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,AIR_50,AIR_50,"Ambient air pollution attributable deaths (per 100 000 population, age-standardized)",,,pending_verification
+population,gho,indicator,legacy,AIR_51,AIR_51,Household air pollution attributable death rate (per 100 000 population),,,pending_verification
+population,gho,indicator,xmart,AIR_52,AIR_52,"Household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+population,gho,indicator,legacy,AIR_52,AIR_52,"Household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+population,gho,indicator,legacy,AIR_9,AIR_9,Ambient air pollution attributable DALYs (per 100 000 population),,,pending_verification
+population,gho,indicator,xmart,AIR_90,AIR_90,"Ambient air pollution attributable DALYs (per 100 000 population, age-standardized)",,,pending_verification
+population,gho,indicator,legacy,AIR_90,AIR_90,"Ambient air pollution attributable DALYs (per 100 000 population, age-standardized)",,,pending_verification
+population,gho,indicator,xmart,AML036,AML036,Population over time by age,,,pending_verification
+population,gho,indicator,xmart,BD_NOBC,BD_NOBC,Crude birth rate (births per 1000 population),,,pending_verification
+population,gho,indicator,xmart,BD_NODC,BD_NODC,Crude death rate (deaths per 1000 population),,,pending_verification
+population,gho,indicator,xmart,CCO_1,CCO_1,Poverty headcount ratio at $2.15 a day (2017 PPP) (% of population),,,pending_verification
+population,gho,indicator,legacy,CCO_1,CCO_1,Poverty headcount ratio at $1.25 a day (PPP) (% of population),,,pending_verification
+population,gho,indicator,xmart,CC_LR,CC_LR,"Youth literacy rate, population 15-24 years (%)",,,pending_verification
+population,gho,indicator,xmart,COVID_CASES_CONFIRMED_CUMULATIVE_PER_100K,COVID_CASES_CONFIRMED_CUMULATIVE_PER_100K,COVID-19 cases reported to WHO per 100 000 population (cumulative total),,,pending_verification
+population,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_EPIWEEK_PER_100K,COVID_CASES_CONFIRMED_NEW_EPIWEEK_PER_100K,Weekly COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS_PER_100K,COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,Number of New COVID-19 cases (in the previous 28 days per 100 000 population),,,pending_verification
+population,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE_PER_100K,COVID_DEATHS_CUMULATIVE_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population (cumulative total),,,pending_verification
+population,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK_PER_100K,COVID_DEATHS_NEW_EPIWEEK_PER_100K,Weekly COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,Percentage of total population vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+population,gho,indicator,xmart,COVID_VACCINE_PERSONS_FULLY_VACCINATED_PERCENT,COVID_VACCINE_PERSONS_FULLY_VACCINATED_PERCENT,Percentage of total population vaccinated with a complete primary series of a COVID-19 vaccine,,,pending_verification
+population,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,Percentage of total population vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+population,gho,indicator,xmart,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,Total COVID-19 vaccine doses administered per 100 population,,,pending_verification
+population,gho,indicator,legacy,DEVICES00,DEVICES00,Total density per 100 000 population: Hospitals,,,pending_verification
+population,gho,indicator,legacy,DEVICES01,DEVICES01,Total density per 100 000 population: Health posts,,,pending_verification
+population,gho,indicator,legacy,DEVICES02,DEVICES02,Total density per 100 000 population: Health centres,,,pending_verification
+population,gho,indicator,legacy,DEVICES03,DEVICES03,Total density per 100 000 population: District/rural hospitals,,,pending_verification
+population,gho,indicator,legacy,DEVICES04,DEVICES04,Total density per 100 000 population: Provincial hospitals,,,pending_verification
+population,gho,indicator,legacy,DEVICES05,DEVICES05,Total density per 100 000 population: Specialized hospitals,,,pending_verification
+population,gho,indicator,legacy,DEVICES08,DEVICES08,Total density per million population: Magnetic Resonance Imaging,,,pending_verification
+population,gho,indicator,legacy,DEVICES09,DEVICES09,Total density per million population: Computed tomography units,,,pending_verification
+population,gho,indicator,legacy,DEVICES10,DEVICES10,Total density per million population: Positron Emission tomography,,,pending_verification
+population,gho,indicator,legacy,DEVICES11,DEVICES11,Total density per million population: Gamma camera or Nuclear medicine,,,pending_verification
+population,gho,indicator,legacy,DEVICES12,DEVICES12,Total density per million population: Linear Accelerator,,,pending_verification
+population,gho,indicator,legacy,DEVICES21,DEVICES21,Total density per million population: Telecobalt Unit,,,pending_verification
+population,gho,indicator,legacy,DEVICES22,DEVICES22,Total density per million population: Radiotherapy units,,,pending_verification
+population,gho,indicator,legacy,FINANCIALHARDSHIP_MILLIONOFPOP,FINANCIALHARDSHIP_MILLIONOFPOP,"Financial hardship in health and components (SDG 3.8.2, 2025 definition): population (millions)",,,pending_verification
+population,gho,indicator,legacy,FINANCIALHARDSHIP_PROPORTIONOFPOP,FINANCIALHARDSHIP_PROPORTIONOFPOP,"Financial hardship in health and components (SDG 3.8.2, 2025 definition): population (%)",,,pending_verification
+population,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_LEVEL_MILLION,FINPROTECTION_CATA_TOT_10_LEVEL_MILLION,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (millions)",,,pending_verification
+population,gho,indicator,xmart,FINPROTECTION_CATA_TOT_10_LEVEL_SH,FINPROTECTION_CATA_TOT_10_LEVEL_SH,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+population,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_LEVEL_SH,FINPROTECTION_CATA_TOT_10_LEVEL_SH,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification

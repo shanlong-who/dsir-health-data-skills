@@ -1,0 +1,61 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+care,gho,indicator,legacy,O_Avail_hlth_clin,O_Avail_hlth_clin,Treatment for tobacco dependence available in health clinics or other primary care facilities,,,pending_verification
+care,gho,indicator,legacy,O_Ins_hlth_clin,O_Ins_hlth_clin,Treatment for tobacco dependence in health clinics or other primary care facilities cost covered,,,pending_verification
+care,gho,indicator,legacy,P1_compliance,P1_compliance,Compliance of ban on smoking in HEALTH-CARE FACILITIES,,,pending_verification
+care,gho,indicator,legacy,P1_healthcare,P1_healthcare,National smoking ban in HEALTH-CARE FACILITIES,,,pending_verification
+care,gho,indicator,legacy,POP_PERCEIVED_BARRIERS_CARE_DHS,POP_PERCEIVED_BARRIERS_CARE_DHS,"Percentage of population reporting perceived barriers to care (geographical, sociocultural, financial) [DHS]",,,pending_verification
+care,gho,indicator,legacy,POP_PERCEIVED_BARRIERS_CARE_EUROSTAT,POP_PERCEIVED_BARRIERS_CARE_EUROSTAT,"Percentage of population reporting perceived barriers to care (geographical, sociocultural, financial) [Eurostat]",,,pending_verification
+care,gho,indicator,legacy,P_compl_p1,P_compl_p1,Compliance with smoke-free health-care facilities law (score),,,pending_verification
+care,gho,indicator,legacy,PercposANC,PercposANC,"Antenatal care attendees who were positive for syphilis (%), reported",,,pending_verification
+care,gho,indicator,xmart,PerctestedANC,PerctestedANC,Proportion of women accessing antenatal care services who were tested for syphilis,,,pending_verification
+care,gho,indicator,legacy,PerctestedANC,PerctestedANC,"Women accessing antenatal care (ANC) services who were tested for syphilis (%), reported",,,pending_verification
+care,gho,indicator,legacy,PerctreatedANC,PerctreatedANC,"Antenatal care attendees positive for syphilis who received treatment (%), reported",,,pending_verification
+care,gho,indicator,xmart,RH_08,RH_08,National policies/guidelines on sexual and reproductive health care,,,pending_verification
+care,gho,indicator,xmart,RH_11,RH_11,Continuous professional education system in place for primary health-care clinicians and/or nurses to receive specific training for sexual and reproductive health care,,,pending_verification
+care,gho,indicator,xmart,RH_37,RH_37,National policy/guideline on self-care interventions for sexual and reproductive health,,,pending_verification
+care,gho,indicator,legacy,RSUD_530,RSUD_530,Screening and brief intervention for substance use in primary health care,,,pending_verification
+care,gho,indicator,legacy,RSUD_550,RSUD_550,Recommendations for screening and brief interventions for substance use in primary health care,,,pending_verification
+care,gho,indicator,legacy,RSUD_640,RSUD_640,Standards of treatment and care for public specialized treatment facilities,,,pending_verification
+care,gho,indicator,legacy,RSUD_750,RSUD_750,Standards of care for professionals providing treatment for alcohol and drug use disorders,,,pending_verification
+care,gho,indicator,legacy,RSUD_81,RSUD_81,Clinical supervision of health care staff,,,pending_verification
+care,gho,indicator,legacy,RSUD_82,RSUD_82,Standards of care for health professionals,,,pending_verification
+care,gho,indicator,legacy,RSUD_83,RSUD_83,"Standards of care for health professionals, maintenance",,,pending_verification
+care,gho,indicator,legacy,RSUD_84,RSUD_84,"Standards of care for health professionals, human rights",,,pending_verification
+care,gho,indicator,legacy,RS_237,RS_237,Existence of a formal pre-hospital care system,,,pending_verification
+care,gho,indicator,legacy,RS_238,RS_238,Existence of a universal access telephone number for pre-hospital care,,,pending_verification
+care,gho,indicator,legacy,SCSUD_MEDPUBLIC,SCSUD_MEDPUBLIC,"Substance use disorders service coverage, medicine provided for free in public health care",,,pending_verification
+care,gho,indicator,legacy,SG_DMK_SRCR_FN_ZS,SG_DMK_SRCR_FN_ZS,"Proportion of women aged 15-49 years who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care (%)",,,pending_verification
+care,gho,indicator,xmart,TB_pcs_cost_category_prct,TB_pcs_cost_category_prct,Total cost by cost categories (including Direct medical costs for TB care of care expressed as percentage of total cost Direct non-medica costs of care seeking and TB treatment expressed as percentage of total cost Indirect costs of care seeking and TB treatment expressed as percentage of total costs),,,pending_verification
+care,gho,indicator,xmart,TB_phcf_num,TB_phcf_num,Number of Primary Health Care facilities,,,pending_verification
+care,gho,indicator,xmart,TB_ppm_rr_cascade_num,TB_ppm_rr_cascade_num,Cascade of care for RR-TB (PPM),,,pending_verification
+care,gho,indicator,xmart,TB_ps_hs_sympt_pos_noaction_pct,TB_ps_hs_sympt_pos_noaction_pct,Proportion of symptom-screen positive survey participants who did not seek care,,,pending_verification
+care,gho,indicator,xmart,TB_ps_sympt_pos_hs_by_facility_pct,TB_ps_sympt_pos_hs_by_facility_pct,The proportion of symptomatic participants who sought care in a public facility/private facility/other,,,pending_verification
+care,gho,indicator,xmart,TB_rr_care_cascade_num,TB_rr_care_cascade_num,Cascade of care for RR-TB,,,pending_verification
+care,gho,indicator,legacy,TOBACCO_0000000363,TOBACCO_0000000363,Smoking cessation support is available in health clinics or other primary care facilities,,,pending_verification
+care,gho,indicator,legacy,TRAD_MED_CHE_PROVIDER,TRAD_MED_CHE_PROVIDER,"Traditional, Complementary, and Integrative Medicine Current Health Expenditure by health care providers",,,pending_verification
+care,gho,indicator,xmart,WHS4_106,WHS4_106,Care-seeking for children with symptoms of acute respiratory infection (%),,,pending_verification
+care,gho,indicator,legacy,WHS4_106,WHS4_106,Care-seeking for children with symptoms of acute respiratory infection (%),,,pending_verification
+care,gho,indicator,legacy,WHS4_111,WHS4_111,Antenatal care coverage - at least one visit (%),,,pending_verification
+care,gho,indicator,legacy,WHS4_111_AGE1519,WHS4_111_AGE1519,"Antenatal care coverage - at least one visit, among girls aged 15-19 (%)",,,pending_verification
+care,gho,indicator,xmart,WHS4_154,WHS4_154,Antenatal care coverage - at least four visits (%),,,pending_verification
+care,gho,indicator,legacy,WHS4_154,WHS4_154,Antenatal care coverage - at least four visits (%),,,pending_verification
+care,gho,indicator,legacy,anc15,anc15,Antenatal care coverage - at least one visit (in the five years preceding the survey) (%),,,pending_verification
+care,gho,indicator,legacy,anc4,anc4,Antenatal care coverage - at least four visits (in the two or three years preceding the survey) (%),,,pending_verification
+care,gho,indicator,legacy,anc45,anc45,Antenatal care coverage - at least four visits (in the five years preceding the survey) (%),,,pending_verification
+care,gho,indicator,legacy,pncall,pncall,Postnatal care visit within two days of birth (in the x years preceding the survey) (%),,,pending_verification
+care,gho,indicator,legacy,pncall3,pncall3,Postnatal care visit within two days of birth (in the three years preceding the survey) (%),,,pending_verification
+care,gho,indicator,legacy,pncall5,pncall5,Postnatal care visit within two days of birth (in the five years preceding the survey) (%),,,pending_verification
+care,gho,indicator,legacy,pnchome,pnchome,Postnatal care visit within two days of birth - born outside a health facility (in the x years preceding the survey) (%),,,pending_verification
+care,gho,indicator,legacy,pnchome3,pnchome3,Postnatal care visit within two days of birth - born outside a health facility (in the three years preceding the survey) (%),,,pending_verification
+care,gho,indicator,legacy,pnchome5,pnchome5,Postnatal care visit within two days of birth - born outside a health facility (in the five years preceding the survey) (%),,,pending_verification
+care,sdg,indicator,unsdg,5.4.1,5.4.1,"Proportion of time spent on unpaid domestic and care work, by sex, age and location",,,pending_verification
+care,sdg,indicator,unsdg,5.6.1,5.6.1,"Proportion of women aged 15-49 years who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care",,,pending_verification
+care,sdg,indicator,unsdg,5.6.2,5.6.2,"Number of countries with laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education",,,pending_verification
+care,sdg,series,unsdg,SH_BLD_ECOLI,3.d.2,"Percentage of bloodstream infection due to Escherichia coli resistant to 3rd-generation cephalosporin (e.g., ESBL- E. coli) among patients seeking care and whose blood sample is taken and tested (%)",,,pending_verification
+care,sdg,series,unsdg,SH_BLD_MRSA,3.d.2,Percentage of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) among patients seeking care and whose blood sample is taken and tested (%),,,pending_verification
+care,sdg,series,unsdg,SH_FPL_INFM,5.6.1,"Proportion of women who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care (% of women aged 15-49 years)",,,pending_verification
+care,sdg,series,unsdg,SH_FPL_INFMRH,5.6.1,Proportion of women who make their own informed decisions regarding reproductive health care (% of women aged 15-49 years),,,pending_verification
+care,sdg,series,unsdg,SH_LGR_ACSRHE,5.6.2,"Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education (%)",,,pending_verification
+care,sdg,series,unsdg,SH_LGR_ACSRHEC1,5.6.2,"(S.1.C.1) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 1: Maternity Care (%)",,,pending_verification
+care,sdg,series,unsdg,SH_LGR_ACSRHEC10,5.6.2,"(S.4.C.10) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 10: HIV Counselling and Test Services",,,pending_verification
+care,sdg,series,unsdg,SH_LGR_ACSRHEC11,5.6.2,"(S.4.C.11) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 11: HIV Treatment and Care Services (%)",,,pending_verification

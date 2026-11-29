@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+have,sdg,series,unsdg,SH_LGR_ACSRHES2,5.6.2,"(S.2) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Section 2: Contraceptive and Family Planning (%)",,,pending_verification
+have,sdg,series,unsdg,SH_LGR_ACSRHES3,5.6.2,"(S.3) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Section 3: Sexuality Education (%)",,,pending_verification
+have,sdg,series,unsdg,SH_LGR_ACSRHES4,5.6.2,"(S.4) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Section 4: HIV and HPV (%)",,,pending_verification
+have,sdg,series,unsdg,SH_STA_FGMS,5.3.2,"Proportion of girls and women aged 15-49 years who have undergone female genital mutilation, by age (%)",,,pending_verification
+have,sdg,series,unsdg,SP_DISP_RESOL,16.3.3,Proportion of the population who have experienced a dispute in the past two years who accessed a formal or informal dispute resolution mechanism (%),,,pending_verification
+having,sdg,indicator,unsdg,10.3.1,10.3.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+having,sdg,indicator,unsdg,16.b.1,16.b.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+having,sdg,series,unsdg,SG_DSR_SFDRR,1.5.3,Number of countries that reported having a National DRR Strategy which is aligned to the Sendai Framework,,,pending_verification
+having,sdg,series,unsdg,SG_DSR_SFDRR,11.b.1,Number of countries that reported having a National DRR Strategy which is aligned to the Sendai Framework,,,pending_verification
+having,sdg,series,unsdg,SG_DSR_SFDRR,13.1.2,Number of countries that reported having a National DRR Strategy which is aligned to the Sendai Framework,,,pending_verification
+having,sdg,series,unsdg,VC_VOV_GDSD,10.3.1,"Proportion of population reporting having felt discriminated against, by grounds of discrimination, sex and disability (%)",,,pending_verification
+having,sdg,series,unsdg,VC_VOV_GDSD,16.b.1,"Proportion of population reporting having felt discriminated against, by grounds of discrimination, sex and disability (%)",,,pending_verification
+hazard_daly_ge5,gho,indicator,legacy,HAZARD_DALY_GE5,HAZARD_DALY_GE5,"Disability-adjusted life years caused by hazards, aged 5 years and above",,,pending_verification
+hazard_daly_lt5,gho,indicator,legacy,HAZARD_DALY_LT5,HAZARD_DALY_LT5,"Disability-adjusted life years caused by hazards, aged less than 5 years",,,pending_verification
+hazard_daly_total,gho,indicator,legacy,HAZARD_DALY_TOTAL,HAZARD_DALY_TOTAL,"Disability-adjusted life years caused by hazards, all ages",,,pending_verification
+hazard_dth_ge5,gho,indicator,legacy,HAZARD_DTH_GE5,HAZARD_DTH_GE5,"Deaths caused by hazards, aged 5 years and above",,,pending_verification
+hazard_dth_lt5,gho,indicator,legacy,HAZARD_DTH_LT5,HAZARD_DTH_LT5,"Deaths caused by hazards, aged less than 5 years",,,pending_verification
+hazard_dth_total,gho,indicator,legacy,HAZARD_DTH_TOTAL,HAZARD_DTH_TOTAL,"Deaths caused by hazards, all ages",,,pending_verification
+hazard_ill_ge5,gho,indicator,legacy,HAZARD_ILL_GE5,HAZARD_ILL_GE5,"Illnesses caused by hazards, aged 5 years and above",,,pending_verification
+hazard_ill_lt5,gho,indicator,legacy,HAZARD_ILL_LT5,HAZARD_ILL_LT5,"Illnesses caused by hazards, aged less than 5 years",,,pending_verification
+hazard_ill_total,gho,indicator,legacy,HAZARD_ILL_TOTAL,HAZARD_ILL_TOTAL,"Illnesses caused by hazards, all ages",,,pending_verification
+hazard_yld_ge5,gho,indicator,legacy,HAZARD_YLD_GE5,HAZARD_YLD_GE5,"Years lived with disability caused by hazards, aged 5 years and above",,,pending_verification
+hazard_yld_lt5,gho,indicator,legacy,HAZARD_YLD_LT5,HAZARD_YLD_LT5,"Years lived with disability caused by hazards, aged less than 5 years",,,pending_verification
+hazard_yld_total,gho,indicator,legacy,HAZARD_YLD_TOTAL,HAZARD_YLD_TOTAL,"Years lived with disability caused by hazards, all ages",,,pending_verification
+hazard_yll_ge5,gho,indicator,legacy,HAZARD_YLL_GE5,HAZARD_YLL_GE5,"Years of life lost caused by hazards, aged 5 years and above",,,pending_verification
+hazard_yll_lt5,gho,indicator,legacy,HAZARD_YLL_LT5,HAZARD_YLL_LT5,"Years of life lost caused by hazards, aged less than 5 years",,,pending_verification
+hazard_yll_total,gho,indicator,legacy,HAZARD_YLL_TOTAL,HAZARD_YLL_TOTAL,"Years of life lost caused by hazards, all ages",,,pending_verification
+hazardous,sdg,indicator,unsdg,12.4.1,12.4.1,"Number of parties to international multilateral environmental agreements on hazardous waste, and other chemicals that meet their commitments and obligations in transmitting information as required by each relevant agreement",,,pending_verification
+hazardous,sdg,indicator,unsdg,12.4.2,12.4.2,"(a) Hazardous waste generated per capita; and (b) proportion of hazardous waste treated, by type of treatment",,,pending_verification
+hazardous,sdg,series,unsdg,EN_HAZ_EXP,12.4.2,"Hazardous waste exported, (Tonnes)",,,pending_verification
+hazardous,sdg,series,unsdg,EN_HAZ_GENGDP,12.4.2,"Hazardous waste generated, per unit of GDP (kilograms per constant 2015 United States dollars)",,,pending_verification
+hazardous,sdg,series,unsdg,EN_HAZ_GENV,12.4.2,Hazardous waste generated (Tonnes),,,pending_verification
+hazardous,sdg,series,unsdg,EN_HAZ_IMP,12.4.2,"Hazardous waste imported, (Tonnes)",,,pending_verification
+hazardous,sdg,series,unsdg,EN_HAZ_PCAP,12.4.2,"Hazardous waste generated, per capita (Kg)",,,pending_verification
+hazardous,sdg,series,unsdg,EN_HAZ_TREATV,12.4.2,"Hazardous waste treated, by type of treatment (Tonnes)",,,pending_verification
+hazardous,sdg,series,unsdg,EN_HAZ_TRTDISR,12.4.2,Proportion of hazardous waste treated or disposed (%),,,pending_verification
+hazardous,sdg,series,unsdg,EN_HAZ_TRTDISV,12.4.2,Hazardous waste treated or disposed (Tonnes),,,pending_verification
+hazardous,sdg,series,unsdg,SG_HAZ_CMRBASEL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Basel Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+hazardous,sdg,series,unsdg,SG_HAZ_CMRMNMT,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Minamata Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+hazardous,sdg,series,unsdg,SG_HAZ_CMRMNTRL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Montreal Protocol on hazardous waste, and other chemicals (%)",,,pending_verification
+hazardous,sdg,series,unsdg,SG_HAZ_CMRROTDAM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Rotterdam Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+hazardous,sdg,series,unsdg,SG_HAZ_CMRSTHOLM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Stockholm Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+hazards,gho,indicator,legacy,HAZARD_DALY_GE5,HAZARD_DALY_GE5,"Disability-adjusted life years caused by hazards, aged 5 years and above",,,pending_verification
+hazards,gho,indicator,legacy,HAZARD_DALY_LT5,HAZARD_DALY_LT5,"Disability-adjusted life years caused by hazards, aged less than 5 years",,,pending_verification
+hazards,gho,indicator,legacy,HAZARD_DALY_TOTAL,HAZARD_DALY_TOTAL,"Disability-adjusted life years caused by hazards, all ages",,,pending_verification
+hazards,gho,indicator,legacy,HAZARD_DTH_GE5,HAZARD_DTH_GE5,"Deaths caused by hazards, aged 5 years and above",,,pending_verification
+hazards,gho,indicator,legacy,HAZARD_DTH_LT5,HAZARD_DTH_LT5,"Deaths caused by hazards, aged less than 5 years",,,pending_verification
+hazards,gho,indicator,legacy,HAZARD_DTH_TOTAL,HAZARD_DTH_TOTAL,"Deaths caused by hazards, all ages",,,pending_verification
+hazards,gho,indicator,legacy,HAZARD_ILL_GE5,HAZARD_ILL_GE5,"Illnesses caused by hazards, aged 5 years and above",,,pending_verification
+hazards,gho,indicator,legacy,HAZARD_ILL_LT5,HAZARD_ILL_LT5,"Illnesses caused by hazards, aged less than 5 years",,,pending_verification
+hazards,gho,indicator,legacy,HAZARD_ILL_TOTAL,HAZARD_ILL_TOTAL,"Illnesses caused by hazards, all ages",,,pending_verification
+hazards,gho,indicator,legacy,HAZARD_YLD_GE5,HAZARD_YLD_GE5,"Years lived with disability caused by hazards, aged 5 years and above",,,pending_verification
+hazards,gho,indicator,legacy,HAZARD_YLD_LT5,HAZARD_YLD_LT5,"Years lived with disability caused by hazards, aged less than 5 years",,,pending_verification
+hazards,gho,indicator,legacy,HAZARD_YLD_TOTAL,HAZARD_YLD_TOTAL,"Years lived with disability caused by hazards, all ages",,,pending_verification
+hazards,gho,indicator,legacy,HAZARD_YLL_GE5,HAZARD_YLL_GE5,"Years of life lost caused by hazards, aged 5 years and above",,,pending_verification
+hazards,gho,indicator,legacy,HAZARD_YLL_LT5,HAZARD_YLL_LT5,"Years of life lost caused by hazards, aged less than 5 years",,,pending_verification
+hazards,gho,indicator,legacy,HAZARD_YLL_TOTAL,HAZARD_YLL_TOTAL,"Years of life lost caused by hazards, all ages",,,pending_verification
+hba1c,gho,indicator,legacy,NCD_CCS_DiabetesTest,NCD_CCS_DiabetesTest,"General availability of diabetes testing (by blood glucose measurement, OGTT, or HbA1c) at the primary health care level",,,pending_verification
+hba1c,gho,indicator,legacy,NCD_CCS_HbA1c,NCD_CCS_HbA1c,General availability of diabetes testing (by HbA1c) at the primary health care level,,,pending_verification
+hbsag,gho,indicator,legacy,HEPATITIS_HBV_TESTING_ANC_PERCENT,HEPATITIS_HBV_TESTING_ANC_PERCENT,"Pregnant women attending antenatal care, tested for HBsAg (percent)",,,pending_verification
+hbsag,gho,indicator,legacy,HEPATITIS_HBV_TESTPOSITIVE_ANC_PERCENT,HEPATITIS_HBV_TESTPOSITIVE_ANC_PERCENT,"Pregnant women attending antenatal care, tested positive for HBsAg (percent)",,,pending_verification
+hbsag,gho,indicator,legacy,HEPB_HBSAG_CARRIER,HEPB_HBSAG_CARRIER,Hepatitis B surface antigen (HBsAG) carriers (per 100 000 population),,,pending_verification
+hbsag,gho,indicator,xmart,HEP_EMTCT_HBV_VOLTRON,HEP_EMTCT_HBV_VOLTRON,HBV surface antigen (HBsAg) testing among women attending antenatal care services,,,pending_verification

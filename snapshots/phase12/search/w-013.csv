@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+who,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS,Number of COVID-19 cases reported to WHO,,,pending_verification
+who,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+who,gho,indicator,xmart,COVID_CASES_COUNTRIES_REPORTING,COVID_CASES_COUNTRIES_REPORTING,Number of countries reporting COVID-19 case data to WHO (time series),,,pending_verification
+who,gho,indicator,xmart,COVID_DEATHS_COUNTRIES_REPORTING,COVID_DEATHS_COUNTRIES_REPORTING,Number of countries reporting COVID-19 death data to WHO (time series),,,pending_verification
+who,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE,COVID_DEATHS_CUMULATIVE,Number of COVID-19 deaths reported to WHO (cumulative total),,,pending_verification
+who,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE_PER_100K,COVID_DEATHS_CUMULATIVE_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population (cumulative total),,,pending_verification
+who,gho,indicator,xmart,COVID_DEATHS_NEW,COVID_DEATHS_NEW,Number of COVID-19 deaths reported to WHO,,,pending_verification
+who,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK,COVID_DEATHS_NEW_EPIWEEK,Number of weekly COVID-19 deaths reported to WHO,,,pending_verification
+who,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK_PER_100K,COVID_DEATHS_NEW_EPIWEEK_PER_100K,Weekly COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+who,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_28DAYS,COVID_DEATHS_NEW_LAST_28DAYS,Number of COVID-19 deaths reported to WHO,,,pending_verification
+who,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+who,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_7DAYS,COVID_DEATHS_NEW_LAST_7DAYS,Number of COVID-19 deaths reported to WHO,,,pending_verification
+who,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+who,gho,indicator,xmart,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+who,gho,indicator,legacy,EQ_CONDOMUSE,EQ_CONDOMUSE,People who identify the use of condoms as a way to avoid AIDS (%),,,pending_verification
+who,gho,indicator,legacy,FAMILYPLANNINGUNPDUHC,FAMILYPLANNINGUNPDUHC,Women who have their need for family planning satisfied with modern methods (%) - modelled estimates,,,pending_verification
+who,gho,indicator,legacy,FINPROTECTION_CATA_CTPFHU_40_HH,FINPROTECTION_CATA_CTPFHU_40_HH,"Households with out-of-pocket payments greater than 40% of capacity to pay for health care (food, housing and utilities approach - developed by WHO/Europe) (%, national)",,,pending_verification
+who,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,"Households impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+who,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_P_HH,FINPROTECTION_IMP_BNLFHU_P_HH,"Households further impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+who,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_TOT_HH,FINPROTECTION_IMP_BNLFHU_TOT_HH,"Households pushed below or further below a relative poverty line (reflecting basic needs: food, housing, utilities - developed by WHO/Europe) by out-of-pocket payments (%, national)",,,pending_verification
+who,gho,indicator,xmart,GASPRP,GASPRP,Reporting Countries (WHO-GASP),,,pending_verification
+who,gho,indicator,xmart,GASPRSAZM,GASPRSAZM,Proportion of isolates with resistance to azithromycin reported to WHO-GASP,,,pending_verification
+who,gho,indicator,legacy,GASPRSAZM,GASPRSAZM,Proportion of isolates with resistance to azithromycin reported to WHO-GASP,,,pending_verification
+who,gho,indicator,xmart,GASPRSCFM,GASPRSCFM,Proportion of isolates with decreased susceptibility or resistance (DS/R) to cefixime reported to WHO-GASP,,,pending_verification
+who,gho,indicator,legacy,GASPRSCFM,GASPRSCFM,Proportion of isolates with decreased susceptibility or resistance (DS/R) to cefixime reported to WHO-GASP,,,pending_verification
+who,gho,indicator,xmart,GASPRSCIP,GASPRSCIP,Proportion of isolates with resistance to ciprofloxacin reported to WHO-GASP,,,pending_verification
+who,gho,indicator,legacy,GASPRSCIP,GASPRSCIP,Proportion of isolates with resistance to ciprofloxacin reported to WHO-GASP,,,pending_verification
+who,gho,indicator,xmart,GASPRSCRO,GASPRSCRO,Proportion of isolates with decreased susceptibility or resistance (DS/R) to ceftriaxone reported to WHO-GASP,,,pending_verification
+who,gho,indicator,legacy,GASPRSCRO,GASPRSCRO,Proportion of isolates with decreased susceptibility or resistance (DS/R) to ceftriaxone reported to WHO-GASP,,,pending_verification
+who,gho,indicator,xmart,GASPRSESC,GASPRSESC,Proportion of isolates with decreased susceptibility or resistance (DS/R) to extended-spectrum cephalosporins reported to WHO-GASP,,,pending_verification
+who,gho,indicator,legacy,GASPRSESC,GASPRSESC,Proportion of isolates with decreased susceptibility or resistance (DS/R) to extended-spectrum cephalosporins reported to WHO-GASP,,,pending_verification
+who,gho,indicator,legacy,GASP_ISOLATESDSR_PROPORTION,GASP_ISOLATESDSR_PROPORTION,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials in Neisseria gonorrhoea isolates (WHO-GASP) (proportion),,,pending_verification
+who,gho,indicator,legacy,GASP_ISOLATESTESTED_NUMBER,GASP_ISOLATESTESTED_NUMBER,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials testing in Neisseria gonorrhoea isolates (WHO-GASP) (number),,,pending_verification
+who,gho,indicator,legacy,GLASSAMC_GPW13_T4B,GLASSAMC_GPW13_T4B,≥70% of total antibiotic use being from WHO AWaRe Access group antibiotics (70% Access target),,,pending_verification
+who,gho,indicator,xmart,GSWCAH08?,GSWCAH08?,Proportion of newborns who had postnatal contact with a health provider within 2 days of delivery,,,pending_verification
+who,gho,indicator,xmart,GS_POSTRAPECARE,GS_POSTRAPECARE,Availability of post-rape care in accordance with the recommendations of WHO guidelines,,,pending_verification
+who,gho,indicator,xmart,GS_SH_FPL_INFM,GS_SH_FPL_INFM,"Proportion of women aged 15-49 who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care (SDG 5.6.1)",,,pending_verification
+who,gho,indicator,legacy,HEALTH_FACILITIES_POST_RAPE_CARE,HEALTH_FACILITIES_POST_RAPE_CARE,Proportion of health facilities that provide comprehensive post-rape care as per WHO guidelines,,,pending_verification
+who,gho,indicator,legacy,HEPATITIS_HBV_ADDEDTEST_ANC_PERCENT,HEPATITIS_HBV_ADDEDTEST_ANC_PERCENT,Pregnant women attending antenatal care who received additional testing for HBV (percent),,,pending_verification
+who,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_ANC_PERCENT,HEPATITIS_HBV_TREATMENT_ANC_PERCENT,Eligible women attending antenatal care who were treated for HBV,,,pending_verification
+who,gho,indicator,legacy,HEPATITIS_HCV_TESTING_PWID_PERCENT,HEPATITIS_HCV_TESTING_PWID_PERCENT,"People living with HIV who inject drugs, diagnosed with chronic hepatitis C infection (percent)",,,pending_verification
+who,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,"People living with HIV who inject drugs, treated for chronic hepatitis C infection (percent)",,,pending_verification
+who,gho,indicator,legacy,HIV_0000000015,HIV_0000000015,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+who,gho,indicator,legacy,HIV_0000000016,HIV_0000000016,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+who,gho,indicator,legacy,HIV_0000000023,HIV_0000000023,Estimated number of children needing antiretroviral therapy based on WHO methods,,,pending_verification
+who,gho,indicator,legacy,HIV_STATUSKNOWNART,HIV_STATUSKNOWNART,Percentage of people living with HIV who know their status receiving antiretroviral therapy,,,pending_verification
+who,gho,indicator,legacy,HIV_STATUSKNOWNHIV,HIV_STATUSKNOWNHIV,Percentage of people living with HIV who know their HIV status,,,pending_verification
+who,gho,indicator,legacy,HIV_VIRALLOADSUPPRESSED,HIV_VIRALLOADSUPPRESSED,Percentage of people living with HIV who have suppressed viral loads,,,pending_verification
+who,gho,indicator,legacy,HIV_VIRALLOADSUPPRESSEDART,HIV_VIRALLOADSUPPRESSEDART,Percentage of people living with HIV receiving treatment who have suppressed viral loads,,,pending_verification
+who,gho,indicator,xmart,LBW_PREVALENCE,LBW_PREVALENCE,Low birthweight (% newborns who weigh <2.5kg),,,pending_verification
+who,gho,indicator,legacy,MALARIA_ITN_USE,MALARIA_ITN_USE,Malaria ITN use: Population in malaria-endemic areas who slept under an insecticide-treated bed net (ITN) the previous night (%),,,pending_verification
+who,gho,indicator,legacy,MDG_0000000014,MDG_0000000014,Children aged <5 years with fever who received treatment with any antimalarial (%),,,pending_verification
+who,gho,indicator,legacy,MDG_0000000034,MDG_0000000034,"Antiretroviral therapy coverage among people with advanced HIV infection (%), WHO 2006 guidelines",,,pending_verification
+who,gho,indicator,legacy,MIN_IPC_REQTS_MET,MIN_IPC_REQTS_MET,"Percentage of WHO’s minimum requirements for IPC met at the national level, particularly to support outbreak preparedness, readiness, and response",,,pending_verification
+who,gho,indicator,xmart,MN_ARV_PMTCT,MN_ARV_PMTCT,Estimated pregnant women living with HIV who received antiretroviral medicine for preventing mother-to-child transmission (%),,,pending_verification
+who,gho,indicator,xmart,MN_IPT_MDLP,MN_IPT_MDLP,Proportion of women aged 15–49 years who received intermittent preventive treatment for malaria during last pregnancy,,,pending_verification
+who,gho,indicator,xmart,MN_IRTSYR,MN_IRTSYR,Proportion of women with a live birth who received iron tablets or syrup during antenatal care,,,pending_verification
+who,gho,indicator,xmart,MN_PW_SUIT,MN_PW_SUIT,Proportion of pregnant women aged 15-49 years old who slept under an insecticide-treated net the previous night,,,pending_verification

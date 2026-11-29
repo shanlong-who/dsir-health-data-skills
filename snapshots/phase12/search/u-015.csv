@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+using,gho,indicator,xmart,2022_OH_2.11.7,2022_OH_2.11.7,[Environment] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+using,gho,indicator,xmart,2022_OH_2.12,2022_OH_2.12,Is the country using relevant antimicrobial resistance surveillance data to inform operational decision making and amend policies,,,pending_verification
+using,gho,indicator,xmart,2022_OH_2.12.1,2022_OH_2.12.1,[Human Health} Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification
+using,gho,indicator,xmart,2022_OH_2.12.2,2022_OH_2.12.2,[Terrestrial Animal Health] Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification
+using,gho,indicator,xmart,2022_OH_2.12.3,2022_OH_2.12.3,[Aquatic Animal Health] Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification
+using,gho,indicator,xmart,2022_OH_2.12.4,2022_OH_2.12.4,[Plant Health] Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification
+using,gho,indicator,xmart,2022_OH_2.12.5,2022_OH_2.12.5,[Food Production] Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification
+using,gho,indicator,xmart,2022_OH_2.12.6,2022_OH_2.12.6,[Food Safety] Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification
+using,gho,indicator,xmart,2022_OH_2.12.7,2022_OH_2.12.7,[Environment] Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification
+using,gho,indicator,legacy,HWWS_1,HWWS_1,Handwashing with soap after using the toilet (%),,,pending_verification
+using,gho,indicator,legacy,ITU_ICT_1,ITU_ICT_1,Percentage of individuals using the Internet,,,pending_verification
+using,gho,indicator,xmart,MN_15,MN_15,National guideline/policy/law for using a labour monitoring tool (e.g. partograph),,,pending_verification
+using,gho,indicator,legacy,SIMEX_HEP_AND_RESPONSE_CAP_ASSESS,SIMEX_HEP_AND_RESPONSE_CAP_ASSESS,Functional capability assessment for health emergency preparedness and response using simulation exercises (SimEx) and action reviews,,,pending_verification
+using,gho,indicator,legacy,TB_c_lab_cul_5m,TB_c_lab_cul_5m,Laboratories providing tuberculosis diagnostic services using culture (per 5 million population),,,pending_verification
+using,gho,indicator,legacy,TB_c_lab_sm_100k,TB_c_lab_sm_100k,Laboratories providing tuberculosis diagnostic services using sputum smear microscopy (per 100 000 population),,,pending_verification
+using,gho,indicator,xmart,TB_wrd_test_performed_num,TB_wrd_test_performed_num,Total number of diagnostic tests performed using molecular WHO-recommended rapid diagnostics,,,pending_verification
+using,gho,indicator,xmart,TB_wrd_test_pos_num,TB_wrd_test_pos_num,positive results among the diagnostic tests performed using molecular WHO-recommended rapid diagnostic,,,pending_verification
+using,gho,indicator,xmart,TB_wrd_test_pos_prct,TB_wrd_test_pos_prct,Percentage of positive results among diagnostic tests performed using molecular WHO recommended rapid diagnostic tests,,,pending_verification
+using,gho,indicator,xmart,WAS_ISF,WAS_ISF,Proportion of population using improved sanitation facilities (excluding shared),,,pending_verification
+using,gho,indicator,xmart,WAS_IWS,WAS_IWS,Proportion of population using improved water supplies,,,pending_verification
+using,gho,indicator,legacy,WHS5_512,WHS5_512,Population using solid fuels (%),,,pending_verification
+using,gho,indicator,xmart,WSH_SANITATION_BASIC,WSH_SANITATION_BASIC,Population using at least basic sanitation services (%) (SDG 6.2.1),,,pending_verification
+using,gho,indicator,legacy,WSH_SANITATION_BASIC,WSH_SANITATION_BASIC,Population using at least basic sanitation services (%),,,pending_verification
+using,gho,indicator,xmart,WSH_SANITATION_SAFELY_MANAGED,WSH_SANITATION_SAFELY_MANAGED,Proportion of population using safely managed sanitation services (%),,,pending_verification
+using,gho,indicator,legacy,WSH_SANITATION_SAFELY_MANAGED,WSH_SANITATION_SAFELY_MANAGED,Population using safely managed sanitation services (%),,,pending_verification
+using,gho,indicator,xmart,WSH_WATER_BASIC,WSH_WATER_BASIC,Population using at least basic drinking-water services (%) (SDG 6.1.1),,,pending_verification
+using,gho,indicator,legacy,WSH_WATER_BASIC,WSH_WATER_BASIC,Population using at least basic drinking-water services (%),,,pending_verification
+using,gho,indicator,xmart,WSH_WATER_SAFELY_MANAGED,WSH_WATER_SAFELY_MANAGED,Proportion of population using safely managed drinking-water services (%),,,pending_verification
+using,gho,indicator,legacy,WSH_WATER_SAFELY_MANAGED,WSH_WATER_SAFELY_MANAGED,Population using safely managed drinking-water services (%),,,pending_verification
+using,sdg,indicator,unsdg,14.2.1,14.2.1,Number of countries using ecosystem-based approaches to managing marine areas,,,pending_verification
+using,sdg,indicator,unsdg,17.8.1,17.8.1,Proportion of individuals using the Internet,,,pending_verification
+using,sdg,indicator,unsdg,6.1.1,6.1.1,Proportion of population using safely managed drinking water services,,,pending_verification
+using,sdg,indicator,unsdg,6.2.1,6.2.1,Proportion of population using (a) safely managed sanitation services and (b) a hand-washing facility with soap and water,,,pending_verification
+using,sdg,series,unsdg,EN_SCP_ECSYBA,14.2.1,Number of countries using ecosystem-based approaches to managing marine areas (1 = YES; 0 = NO),,,pending_verification
+using,sdg,series,unsdg,IT_USE_ii99,17.8.1,Proportion of individuals using the Internet (%),,,pending_verification
+using,sdg,series,unsdg,SG_PLN_PRVRIMON,17.15.1,Proportion of results indicators which will be monitored using government sources and monitoring systems - data by provider (%),,,pending_verification
+using,sdg,series,unsdg,SG_PLN_RECRIMON,17.15.1,Proportion of results indicators which will be monitored using government sources and monitoring systems - data by recipient (%),,,pending_verification
+using,sdg,series,unsdg,SH_H2O_SAFE,6.1.1,"Proportion of population using safely managed drinking water services, by urban/rural (%)",,,pending_verification
+using,sdg,series,unsdg,SH_SAN_SAFE,6.2.1,"Proportion of population using safely managed sanitation services, by urban/rural (%)",,,pending_verification
+using,sdg,series,unsdg,SP_ACS_BSRVH2O,1.4.1,"Proportion of population using basic drinking water services, by location (%)",,,pending_verification
+using,sdg,series,unsdg,SP_ACS_BSRVSAN,1.4.1,"Proportion of population using basic sanitation services, by location (%)",,,pending_verification
+uteri,ghe,cause,xmart,710,710,Cervix uteri cancer,,,pending_verification
+uteri,ghe,cause,xmart,720,720,Corpus uteri cancer,,,pending_verification
+utilities,gho,indicator,legacy,FINPROTECTION_CATA_CTPFHU_40_HH,FINPROTECTION_CATA_CTPFHU_40_HH,"Households with out-of-pocket payments greater than 40% of capacity to pay for health care (food, housing and utilities approach - developed by WHO/Europe) (%, national)",,,pending_verification
+utilities,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,"Households impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+utilities,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_P_HH,FINPROTECTION_IMP_BNLFHU_P_HH,"Households further impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+utilities,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_TOT_HH,FINPROTECTION_IMP_BNLFHU_TOT_HH,"Households pushed below or further below a relative poverty line (reflecting basic needs: food, housing, utilities - developed by WHO/Europe) by out-of-pocket payments (%, national)",,,pending_verification
+utilization,gho,indicator,legacy,SCSUD_DATASERVUTIL,SCSUD_DATASERVUTIL,"Substance use disorders service coverage, data on service utilization",,,pending_verification
+utilized,gho,indicator,legacy,Camp_media_planning,Camp_media_planning,Campaign utilized media planning,,,pending_verification
+uv,gho,indicator,legacy,UV_1,UV_1,UV radiation,,,pending_verification
+uv,gho,indicator,legacy,UV_2,UV_2,UV radiation attributable deaths,,,pending_verification
+uv,gho,indicator,legacy,UV_3,UV_3,UV radiation attributable DALYs ('000),,,pending_verification
+uv,gho,indicator,legacy,UV_4,UV_4,UV radiation attributable deaths per 100'000 capita,,,pending_verification
+uv,gho,indicator,legacy,UV_5,UV_5,UV radiation attributable DALYs per 100'000 capita,,,pending_verification
+uv_1,gho,indicator,legacy,UV_1,UV_1,UV radiation,,,pending_verification
+uv_2,gho,indicator,legacy,UV_2,UV_2,UV radiation attributable deaths,,,pending_verification
+uv_3,gho,indicator,legacy,UV_3,UV_3,UV radiation attributable DALYs ('000),,,pending_verification
+uv_4,gho,indicator,legacy,UV_4,UV_4,UV radiation attributable deaths per 100'000 capita,,,pending_verification
+uv_5,gho,indicator,legacy,UV_5,UV_5,UV radiation attributable DALYs per 100'000 capita,,,pending_verification
+uweight3,gho,indicator,legacy,uweight3,uweight3,Underweight prevalence in children aged < 3 years (%),,,pending_verification
+uweight5,gho,indicator,legacy,uweight5,uweight5,Underweight prevalence in children aged < 5 years (%),,,pending_verification
+uwgt5,gho,indicator,xmart,uwgt5,uwgt5,Underweight prevalence in children aged < 5 years (%) (Health inequality monitor),,,pending_verification
+uwgt5,gho,indicator,legacy,uwgt5,uwgt5,"Archived, see health inequality website",,,pending_verification

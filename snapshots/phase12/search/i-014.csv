@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+inequality,gho,indicator,legacy,vzdpt,vzdpt,"Archived, see health inequality website",,,pending_verification
+inf_per_pos,gho,indicator,xmart,INF_PER_POS,INF_PER_POS,Influenza percent positivity in a week (Influenza positive proportion per 100 specimen tested cases),,,pending_verification
+infant,ghe,cause,xmart,1505,1505,Sudden infant death syndrome,,,pending_verification
+infant,gho,indicator,xmart,CM_02,CM_02,Number of infant deaths (between birth and 11 months),,,pending_verification
+infant,gho,indicator,legacy,CM_02,CM_02,Number of infant deaths,,,pending_verification
+infant,gho,indicator,xmart,MDG_0000000001,MDG_0000000001,Infant mortality rate (per 1000 live births),,,pending_verification
+infant,gho,indicator,legacy,MDG_0000000001,MDG_0000000001,Infant mortality rate (probability of dying between birth and age 1 per 1000 live births),,,pending_verification
+infant,gho,indicator,legacy,imr,imr,Infant mortality rate (deaths per 1000 live births),,,pending_verification
+infant,sdg,series,unsdg,SH_DYN_IMRT,3.2.1,"Infant mortality rate (deaths per 1,000 live births)",child,,published
+infant,sdg,series,unsdg,SH_DYN_IMRTN,3.2.1,Infant deaths (number),child,,published
+infants,gho,indicator,xmart,CANUT_EBF,CANUT_EBF,Proportion of infants 0–5 months of age who are fed exclusively with breast milk,,,pending_verification
+infants,gho,indicator,xmart,MN_47,MN_47,National policy/guideline for the management of newborn infants with severe illness,,,pending_verification
+infants,gho,indicator,xmart,MN_48,MN_48,National policy/guideline for treatment of young infants (0-59 days) with possible serious bacterial infection at primary health care facility when referral is not feasible,,,pending_verification
+infants,gho,indicator,legacy,NLIS_NU_CA_053,NLIS_NU_CA_053,"NLIS: Introduction to solid, semisolid or soft foods in infants 6-8 months (%)",,,pending_verification
+infants,gho,indicator,legacy,NLIS_NU_CA_114,NLIS_NU_CA_114,NLIS: Continued breastfeeding at 1 year in infants 12-15 months (%),,,pending_verification
+infants,gho,indicator,legacy,NLIS_NU_CA_115,NLIS_NU_CA_115,NLIS: Continued breastfeeding at 2 years in infants 20-23 months (%),,,pending_verification
+infants,gho,indicator,legacy,WHOSIS_000006,WHOSIS_000006,Infants exclusively breastfed for the first six months of life (%),,,pending_verification
+infected,gho,indicator,legacy,HEPATITIS_HBV_DIAGNOSED_NUM,HEPATITIS_HBV_DIAGNOSED_NUM,Chronic hepatitis B (HBV) infected persons diagnosed (number),,,pending_verification
+infected,gho,indicator,legacy,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,Chronic hepatitis B (HBV) diagnosis coverage as a percentage of infected (%),,,pending_verification
+infected,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of total infected (%),,,pending_verification
+infected,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,"Chronic hepatitis C (HCV) infected persons diagnosed, including cured (number)",,,pending_verification
+infected,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSED_NUM,HEPATITIS_HCV_DIAGNOSED_NUM,Chronic hepatitis C (HCV) infected persons diagnosed (number),,,pending_verification
+infected,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) diagnosis coverage as percentage of total HCV infected, including cured (%)",,,pending_verification
+infected,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) cumulative treatment rate as percentage of total infected, including cured  (%)",,,pending_verification
+infected,gho,indicator,legacy,WHS4_99,WHS4_99,Antiretroviral therapy coverage among HIV-infected pregnant women for PMTCT (%),,,pending_verification
+infection,gho,indicator,xmart,2018_HH_8.1,2018_HH_8.1,Infection Prevention and Control (IPC) in human health care,,,pending_verification
+infection,gho,indicator,xmart,AMR_INFECT_ECOLI,AMR_INFECT_ECOLI,Proportion of bloodstream infection due to Escherichia coli resistant to third-generation cephalosporins (%),,,pending_verification
+infection,gho,indicator,legacy,AMR_INFECT_ECOLI,AMR_INFECT_ECOLI,Proportion of bloodstream infection due to Escherichia coli resistant to third-generation cephalosporins (%),,,pending_verification
+infection,gho,indicator,xmart,AMR_INFECT_MRSA,AMR_INFECT_MRSA,Proportion of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) (%),,,pending_verification
+infection,gho,indicator,legacy,AMR_INFECT_MRSA,AMR_INFECT_MRSA,Proportion of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) (%),,,pending_verification
+infection,gho,indicator,legacy,HEPATITIS_HBV_DEATHS_NUM,HEPATITIS_HBV_DEATHS_NUM,Deaths caused by chronic hepatitis B (HBV) infection (number),,,pending_verification
+infection,gho,indicator,legacy,HEPATITIS_HCV_DEATHS_NUM,HEPATITIS_HCV_DEATHS_NUM,Deaths caused by chronic hepatitis C (HCV) infection (number),,,pending_verification
+infection,gho,indicator,legacy,HEPATITIS_HCV_TESTING_HIV_PERCENT,HEPATITIS_HCV_TESTING_HIV_PERCENT,People living with HIV diagnosed with chronic hepatitis C infection (percent),,,pending_verification
+infection,gho,indicator,legacy,HEPATITIS_HCV_TESTING_PWID_PERCENT,HEPATITIS_HCV_TESTING_PWID_PERCENT,"People living with HIV who inject drugs, diagnosed with chronic hepatitis C infection (percent)",,,pending_verification
+infection,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_HIV_PERCENT,HEPATITIS_HCV_TREATMENT_HIV_PERCENT,People living with HIV treated for chronic hepatitis C infection (percent),,,pending_verification
+infection,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,"People living with HIV who inject drugs, treated for chronic hepatitis C infection (percent)",,,pending_verification
+infection,gho,indicator,xmart,HEP_GAM_VOLTRON,HEP_GAM_VOLTRON,"Hepatitis, HIV Co-infection",,,pending_verification
+infection,gho,indicator,legacy,IHRSPAR2_C09,IHRSPAR2_C09,Infection prevention and control (IPC),,,pending_verification
+infection,gho,indicator,legacy,MDG_0000000033,MDG_0000000033,Antiretroviral therapy coverage among people with HIV infection eligible for ART according to 2010 guidelines (%),,,pending_verification
+infection,gho,indicator,legacy,MDG_0000000034,MDG_0000000034,"Antiretroviral therapy coverage among people with advanced HIV infection (%), WHO 2006 guidelines",,,pending_verification
+infection,gho,indicator,xmart,MN_48,MN_48,National policy/guideline for treatment of young infants (0-59 days) with possible serious bacterial infection at primary health care facility when referral is not feasible,,,pending_verification
+infection,gho,indicator,xmart,TB_newinc_con_screen_prct,TB_newinc_con_screen_prct,Percentage of household contacts (or all close contacts) who were evaluated for TB (disease or infection),,,pending_verification
+infection,gho,indicator,xmart,WHS4_106,WHS4_106,Care-seeking for children with symptoms of acute respiratory infection (%),,,pending_verification
+infection,gho,indicator,legacy,WHS4_106,WHS4_106,Care-seeking for children with symptoms of acute respiratory infection (%),,,pending_verification
+infection,sdg,series,unsdg,SH_BLD_ECOLI,3.d.2,"Percentage of bloodstream infection due to Escherichia coli resistant to 3rd-generation cephalosporin (e.g., ESBL- E. coli) among patients seeking care and whose blood sample is taken and tested (%)",,,pending_verification
+infection,sdg,series,unsdg,SH_BLD_MRSA,3.d.2,Percentage of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) among patients seeking care and whose blood sample is taken and tested (%),,,pending_verification
+infections,ghe,cause,xmart,330,330,Intestinal nematode infections,,,pending_verification
+infections,ghe,cause,xmart,380,380,Respiratory infections,,,pending_verification
+infections,ghe,cause,xmart,390,390,Lower respiratory infections,,,pending_verification
+infections,ghe,cause,xmart,400,400,Upper respiratory infections,,,pending_verification
+infections,ghe,cause,xmart,520,520,Neonatal sepsis and infections,,,pending_verification
+infections,gho,indicator,xmart,CC_22_g,CC_22_g,Testing and treatment for sexually transmitted infections provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+infections,gho,indicator,legacy,HEPATITIS_HBV_INFECTIONS_NEW_NUM,HEPATITIS_HBV_INFECTIONS_NEW_NUM,New chronic hepatitis B (HBV) infections (number),,,pending_verification
+infections,gho,indicator,legacy,HEPATITIS_HCV_INFECTIONS_NEW_NUM,HEPATITIS_HCV_INFECTIONS_NEW_NUM,New chronic hepatitis C (HCV) infections (number),,,pending_verification
+infections,gho,indicator,xmart,HIV_0000000026,HIV_0000000026,Number of new HIV infections,,,pending_verification
+infections,gho,indicator,legacy,HIV_0000000026,HIV_0000000026,Number of new HIV infections,,,pending_verification
+infections,gho,indicator,xmart,RH_18,RH_18,"National policies/guidelines on sexually transmitted infections (STIs) diagnoses, treatment and counselling",,,pending_verification
+infections,gho,indicator,xmart,SDGHIV,SDGHIV,New HIV infections (per 1000 uninfected population),,,pending_verification
+infections,gho,indicator,legacy,SDGHIV,SDGHIV,New HIV infections (per 1000 uninfected population),,,pending_verification
+infections,gho,indicator,legacy,SDGHIV1524,SDGHIV1524,New HIV infections among adults 15-24 years old (per 1000 uninfected population),,,pending_verification
+infections,gho,indicator,xmart,WCAH_HIVU14,WCAH_HIVU14,Number of new HIV infections among 0-14 year olds,,,pending_verification
+infections,gho,indicator,xmart,WCAH_NNIHIV,WCAH_NNIHIV,Number of new HIV infections among adolescents aged 10-19 years,,,pending_verification
+infections,sdg,indicator,unsdg,3.3.1,3.3.1,"Number of new HIV infections per 1,000 uninfected population, by sex, age and key populations",,,pending_verification
+infections,sdg,indicator,unsdg,3.d.2,3.d.2,Percentage of bloodstream infections due to selected antimicrobial-resistant organisms,,,pending_verification
+infections,sdg,series,unsdg,SH_HIV_INCD,3.3.1,"Number of new HIV infections per 1,000 uninfected population, by sex and age (per 1,000 uninfected population)",,,pending_verification

@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+technicians,gho,indicator,legacy,HRH_05,HRH_05,Number of pharmaceutical technicians/assistants,,,pending_verification
+technicians,gho,indicator,legacy,HRH_10,HRH_10,Number of dental technicians/assistants,,,pending_verification
+technicians,gho,indicator,legacy,HRH_14,HRH_14,Number of laboratory technicians/assistants,,,pending_verification
+technicians,gho,indicator,legacy,HRH_45,HRH_45,Biomedical technicians density (per 10 000 population),,,pending_verification
+technicians,gho,indicator,legacy,HRH_46,HRH_46,Number of biomedical technicians,,,pending_verification
+technicians,gho,indicator,legacy,HWF_0013,HWF_0013,Dental Prosthetic Technicians (number),,,pending_verification
+technicians,gho,indicator,legacy,HWF_0016,HWF_0016,Pharmaceutical Technicians and Assistants (number),,,pending_verification
+technicians,gho,indicator,legacy,HWF_0020,HWF_0020,Medical and Pathology Laboratory Technicians (number),,,pending_verification
+technicians,gho,indicator,legacy,HWF_0022,HWF_0022,Physiotherapy Technicians and Assistants (number),,,pending_verification
+technicians,gho,indicator,legacy,ORALHEALTH_HWF_DENTALPROSTHETICTECH_10K,ORALHEALTH_HWF_DENTALPROSTHETICTECH_10K,Dental prosthetic technicians (per 10 000 population),,,pending_verification
+techniques,gho,indicator,xmart,2019_FA_7.7c,2019_FA_7.7c,National AMR Laboratory network in animal health and food safety sectors - Relevance of diagnostic techniques used by laboratories included in the AMR surveillance system,,,pending_verification
+technologies,gho,indicator,xmart,AGE_GS_FREEASSISTIVE,AGE_GS_FREEASSISTIVE,Percentage of countries that provide assistive devices and technologies free of charge in the public sector for older persons,,,pending_verification
+technologies,gho,indicator,legacy,NCD_CCS_ESS_MEDS_TECH_TARGET,NCD_CCS_ESS_MEDS_TECH_TARGET,Existence of a national target on essential medicines and technologies,,,pending_verification
+technologies,gho,indicator,xmart,PHE_HHAIR_POP_CATEGORY_FUELS,PHE_HHAIR_POP_CATEGORY_FUELS,"Population with primary reliance on fuels and technologies for cooking, by fuel type (in millions)",,,pending_verification
+technologies,gho,indicator,legacy,PHE_HHAIR_POP_CATEGORY_FUELS,PHE_HHAIR_POP_CATEGORY_FUELS,"Population with primary reliance on fuels and technologies for cooking, by fuel type (in millions)",,,pending_verification
+technologies,gho,indicator,xmart,PHE_HHAIR_POP_CLEAN_FUELS,PHE_HHAIR_POP_CLEAN_FUELS,Population with primary reliance on clean fuels and technologies for cooking (in millions),,,pending_verification
+technologies,gho,indicator,legacy,PHE_HHAIR_POP_CLEAN_FUELS,PHE_HHAIR_POP_CLEAN_FUELS,Population with primary reliance on clean fuels and technologies for cooking (in millions),,,pending_verification
+technologies,gho,indicator,xmart,PHE_HHAIR_POP_POLLUTING_FUELS,PHE_HHAIR_POP_POLLUTING_FUELS,Population with primary reliance on polluting fuels and technologies for cooking (in millions),,,pending_verification
+technologies,gho,indicator,legacy,PHE_HHAIR_POP_POLLUTING_FUELS,PHE_HHAIR_POP_POLLUTING_FUELS,Population with primary reliance on polluting fuels and technologies for cooking (in millions),,,pending_verification
+technologies,gho,indicator,xmart,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,"Proportion of population with primary reliance on fuels and technologies for cooking, by fuel type (%)",,,pending_verification
+technologies,gho,indicator,legacy,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,"Proportion of population with primary reliance on fuels and technologies for cooking, by fuel type (%)",,,pending_verification
+technologies,gho,indicator,legacy,PHE_HHAIR_PROP_POP_CLEAN_FUELS,PHE_HHAIR_PROP_POP_CLEAN_FUELS,Proportion of population with primary reliance on clean fuels and technologies for cooking (%),,,pending_verification
+technologies,gho,indicator,xmart,PHE_HHAIR_PROP_POP_POLLUTING_FUELS,PHE_HHAIR_PROP_POP_POLLUTING_FUELS,Proportion of population with primary reliance on polluting fuels and technologies for cooking (%),,,pending_verification
+technologies,gho,indicator,legacy,PHE_HHAIR_PROP_POP_POLLUTING_FUELS,PHE_HHAIR_PROP_POP_POLLUTING_FUELS,Proportion of population with primary reliance on polluting fuels and technologies for cooking (%),,,pending_verification
+technologies,gho,indicator,xmart,TB_wb_clean_fuel_prct,TB_wb_clean_fuel_prct,Percentage of population with access to clean fuels and technologies for cooking,,,pending_verification
+technologies,sdg,indicator,unsdg,17.7.1,17.7.1,"Total amount of funding for developing and developed countries to promote the development, transfer, dissemination and diffusion of environmentally sound technologies",,,pending_verification
+technologies,sdg,series,unsdg,DC_ENVTECH_EXP,17.7.1,Amount of tracked exported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+technologies,sdg,series,unsdg,DC_ENVTECH_IMP,17.7.1,Amount of tracked imported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+technologies,sdg,series,unsdg,DC_ENVTECH_INV,17.7.1,"Total investment in Environment Sound Technologies, by sector (current United States dollars)",,,pending_verification
+technologies,sdg,series,unsdg,DC_ENVTECH_REXP,17.7.1,Amount of tracked re-exported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+technologies,sdg,series,unsdg,DC_ENVTECH_RIMP,17.7.1,Amount of tracked re-imported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+technologies,sdg,series,unsdg,DC_ENVTECH_TT,17.7.1,Total trade of tracked Environmentally Sound Technologies (current United States dollars),,,pending_verification
+technology,gho,indicator,xmart,ASSISTIVETECH_Q01,ASSISTIVETECH_Q01,Existence of legislation on access to assistive technology,,,pending_verification
+technology,gho,indicator,legacy,ASSISTIVETECH_Q01,ASSISTIVETECH_Q01,Existence of legislation on access to assistive technology,,,pending_verification
+technology,gho,indicator,xmart,ASSISTIVETECH_Q02,ASSISTIVETECH_Q02,Coverage of people in need of assistive technology by legislation,,,pending_verification
+technology,gho,indicator,legacy,ASSISTIVETECH_Q02,ASSISTIVETECH_Q02,Coverage of people in need of assistive technology by legislation,,,pending_verification
+technology,gho,indicator,xmart,ASSISTIVETECH_Q03,ASSISTIVETECH_Q03,Availability of public funding for assistive technology,,,pending_verification
+technology,gho,indicator,legacy,ASSISTIVETECH_Q03,ASSISTIVETECH_Q03,Availability of public funding for assistive technology,,,pending_verification
+technology,gho,indicator,xmart,ASSISTIVETECH_Q04,ASSISTIVETECH_Q04,Existence of responsible ministry/authority on assistive technology,,,pending_verification
+technology,gho,indicator,legacy,ASSISTIVETECH_Q04,ASSISTIVETECH_Q04,Existence of responsible ministry/authority on assistive technology,,,pending_verification
+technology,gho,indicator,xmart,ASSISTIVETECH_Q05,ASSISTIVETECH_Q05,Availability of government/registered services for assistive technology,,,pending_verification
+technology,gho,indicator,legacy,ASSISTIVETECH_Q05,ASSISTIVETECH_Q05,Availability of government/registered services for assistive technology,,,pending_verification
+technology,gho,indicator,xmart,ASSISTIVETECH_Q06,ASSISTIVETECH_Q06,Workforce availability for assistive technology,,,pending_verification
+technology,gho,indicator,legacy,ASSISTIVETECH_Q06,ASSISTIVETECH_Q06,Workforce availability for assistive technology,,,pending_verification
+technology,gho,indicator,xmart,ASSISTIVETECH_Q07,ASSISTIVETECH_Q07,Availability of education/training for assistive technology,,,pending_verification
+technology,gho,indicator,legacy,ASSISTIVETECH_Q07,ASSISTIVETECH_Q07,Availability of education/training for assistive technology,,,pending_verification
+technology,gho,indicator,xmart,ASSISTIVETECH_Q08,ASSISTIVETECH_Q08,Existence of financial mechanisms for assistive technology,,,pending_verification
+technology,gho,indicator,legacy,ASSISTIVETECH_Q08,ASSISTIVETECH_Q08,Existence of financial mechanisms for assistive technology,,,pending_verification
+technology,gho,indicator,xmart,ASSISTIVETECH_Q09,ASSISTIVETECH_Q09,Existence of regulations/standards/guidelines/protocols on assistive technology,,,pending_verification
+technology,gho,indicator,legacy,ASSISTIVETECH_Q09,ASSISTIVETECH_Q09,Existence of regulations/standards/guidelines/protocols on assistive technology,,,pending_verification
+technology,gho,indicator,xmart,ASSISTIVETECH_Q10,ASSISTIVETECH_Q10,Existence of initiatives/collaborations on assistive technology,,,pending_verification
+technology,gho,indicator,legacy,ASSISTIVETECH_Q10,ASSISTIVETECH_Q10,Existence of initiatives/collaborations on assistive technology,,,pending_verification
+technology,gho,indicator,legacy,DEVICES07,DEVICES07,Types of lists recommending health technology for high burden diseases,,,pending_verification
+technology,gho,indicator,legacy,DEVICES15,DEVICES15,Health technology (medical device) national policy,,,pending_verification
+technology,gho,indicator,legacy,DEVICES25,DEVICES25,"National Health Technology Assessment (HTA) unit including the assessment of medical devices, and diagnostics",,,pending_verification
+technology,gho,indicator,legacy,GDO_q10x2_TECH,GDO_q10x2_TECH,Availability of atleast one assistive technology for people with dementia,,,pending_verification
+technology,gho,indicator,legacy,GDO_q14x2_4,GDO_q14x2_4,Existence of dementia-friendly initiative with assistive technology for loss of capacity,,,pending_verification
+technology,sdg,indicator,unsdg,14.a.1,14.a.1,Proportion of total research budget allocated to research in the field of marine technology,,,pending_verification
+technology,sdg,indicator,unsdg,4.4.1,4.4.1,"Proportion of youth and adults with information and communications technology (ICT) skills, by type of skill",,,pending_verification
+technology,sdg,indicator,unsdg,7.1.2,7.1.2,Proportion of population with primary reliance on clean fuels and technology,,,pending_verification
+technology,sdg,indicator,unsdg,9.c.1,9.c.1,"Proportion of population covered by a mobile network, by technology",,,pending_verification
+technology,sdg,series,unsdg,EG_EGY_CLEAN,7.1.2,Proportion of population with primary reliance on clean fuels and technology (%),,,pending_verification
+technology,sdg,series,unsdg,SE_ADT_ACTS,4.4.1,"Proportion of youth and adults with information and communications technology (ICT) skills, by sex and type of skill (%)",,,pending_verification
+technology,sdg,series,unsdg,SE_GPI_ICTS,4.5.1,"Gender parity index for youth/adults with information and communications technology (ICT) skills, by type of skill (ratio)",,,pending_verification

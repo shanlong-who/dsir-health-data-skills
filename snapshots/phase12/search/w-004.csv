@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+warnings,gho,indicator,legacy,W5_top_side_B,W5_top_side_B,Health warnings on other smoked tobacco packaging must be placed at the top of the principal display areas of the package,,,pending_verification
+warnings,gho,indicator,legacy,W5_top_side_C,W5_top_side_C,Health warnings on smokeless tobacco packaging must be placed at the top of the principal display areas of the package,,,pending_verification
+warnings,gho,indicator,legacy,W6_font_A,W6_font_A,"Does the law mandate font style, font size and colour of health warnings on cigarette packaging?",,,pending_verification
+warnings,gho,indicator,legacy,W6_font_B,W6_font_B,"Does the law mandate font style, font size and colour of health warnings on other smoked tobacco packaging?",,,pending_verification
+warnings,gho,indicator,legacy,W6_font_C,W6_font_C,"Does the law mandate font style, font size and colour of health warnings on smokeless tobacco packaging?",,,pending_verification
+warnings,gho,indicator,legacy,W7_rotation_A,W7_rotation_A,Are the health warnings on cigarette packaging rotating?,,,pending_verification
+warnings,gho,indicator,legacy,W7_rotation_B,W7_rotation_B,Are the health warnings on other smoked tobacco packaging rotating?,,,pending_verification
+warnings,gho,indicator,legacy,W7_rotation_C,W7_rotation_C,Are the health warnings on smokeless tobacco packaging rotating?,,,pending_verification
+warnings,gho,indicator,legacy,W8_princ_langs_A,W8_princ_langs_A,Are the health warnings on cigarette packaging written in the principal language(s) of the country?,,,pending_verification
+warnings,gho,indicator,legacy,W8_princ_langs_B,W8_princ_langs_B,Are the health warnings on other smoked tobacco packaging written in the principal language(s) of the country?,,,pending_verification
+warnings,gho,indicator,legacy,W8_princ_langs_C,W8_princ_langs_C,Are the health warnings on smokeless tobacco packaging written in the principal language(s) of the country?,,,pending_verification
+warnings,gho,indicator,legacy,W9_no_obscure_A,W9_no_obscure_A,Health warnings on cigarette packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+warnings,gho,indicator,legacy,W9_no_obscure_B,W9_no_obscure_B,Health warnings on other smoked tobacco packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+warnings,gho,indicator,legacy,W9_no_obscure_C,W9_no_obscure_C,Health warnings on smokeless tobacco packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+warrant,gho,indicator,legacy,NTD_7,NTD_7,"Population in areas that warrant treatment with antibiotics, facial cleanliness and environmental improvement for elimination of trachoma as a public health problem",,,pending_verification
+was,gho,indicator,legacy,Camp_airtime,Camp_airtime,Process evaluation was employed to assess implementation,,,pending_verification
+was,gho,indicator,legacy,Camp_aud_research,Camp_aud_research,Formative research was conducted,,,pending_verification
+was,gho,indicator,legacy,Camp_eval_impact,Camp_eval_impact,Outcome evaluation was employed to assess effectiveness,,,pending_verification
+was,gho,indicator,legacy,Camp_gov_prog,Camp_gov_prog,Campaign was part of a comprehensive tobacco control programme,,,pending_verification
+was,gho,indicator,legacy,Camp_mat_tested,Camp_mat_tested,Campaign was pre-tested,,,pending_verification
+was,gho,indicator,legacy,Camp_media_monitor,Camp_media_monitor,Process evaluation was employed to assess implementation of the campaign,,,pending_verification
+was,gho,indicator,legacy,IR_CARBAMATE_EXTENT,IR_CARBAMATE_EXTENT,Percentage of sites for which carbamate resistance was reported,,,pending_verification
+was,gho,indicator,legacy,IR_INSECTICIDERESISTANCE_PREV,IR_INSECTICIDERESISTANCE_PREV,Number of insecticide classes to which resistance was reported,,,pending_verification
+was,gho,indicator,legacy,IR_ORGANOCHLORINE_EXTENT,IR_ORGANOCHLORINE_EXTENT,Percentage of sites for which organochlorine resistance was reported,,,pending_verification
+was,gho,indicator,legacy,IR_ORGANOPHOSPHATE_EXTENT,IR_ORGANOPHOSPHATE_EXTENT,Percentage of sites for which organophosphate resistance was reported,,,pending_verification
+was,gho,indicator,legacy,IR_PYRETHROID_EXTENT,IR_PYRETHROID_EXTENT,Percentage of sites for which pyrethroid resistance was reported,,,pending_verification
+was,gho,indicator,legacy,M1_adult_recent,M1_adult_recent,Most recent survey among adults was recent (in the past 5 years),,,pending_verification
+was,gho,indicator,legacy,M2_adult_representative,M2_adult_representative,Most recent survey among adults was representative of the national population,,,pending_verification
+was,gho,indicator,legacy,M3_adult_periodic,M3_adult_periodic,Survey previous to the most recent survey among adults was within the 5 years prior,,,pending_verification
+was,gho,indicator,legacy,M4_youth_recent,M4_youth_recent,Most recent school-based survey among adolescents was recent (in the past 5 years),,,pending_verification
+was,gho,indicator,legacy,M5_youth_representative,M5_youth_representative,Most recent school-based survey among adolescents was representative of the national population,,,pending_verification
+was,gho,indicator,legacy,M6_youth_periodic,M6_youth_periodic,Survey previous to the most recent school-based survey among adolescents was within the 5 years prior,,,pending_verification
+was,gho,indicator,legacy,MH_26,MH_26,Year the law was enacted (latest revision),,,pending_verification
+was,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+was,gho,indicator,xmart,TB_hivtest_hivpos_prct,TB_hivtest_hivpos_prct,"Percentage of people diagnosed with a new episode of TB whose HIV status was documented, among them percentage of people who were HIV-positive.",,,pending_verification
+was,gho,indicator,xmart,WCAH_U5FSC,WCAH_U5FSC,Proportion of children under five years of age with fever for whom advice or treatment was sought,,,pending_verification
+was,sdg,indicator,unsdg,15.7.1,15.7.1,Proportion of traded wildlife that was poached or illicitly trafficked,,,pending_verification
+was,sdg,indicator,unsdg,15.c.1,15.c.1,Proportion of traded wildlife that was poached or illicitly trafficked,,,pending_verification
+was,sdg,series,unsdg,ER_WLD_TRPOACH,15.7.1,Proportion of traded wildlife that was poached or illicitly trafficked,,,pending_verification
+was,sdg,series,unsdg,ER_WLD_TRPOACH,15.c.1,Proportion of traded wildlife that was poached or illicitly trafficked,,,pending_verification
+was_isf,gho,indicator,xmart,WAS_ISF,WAS_ISF,Proportion of population using improved sanitation facilities (excluding shared),,,pending_verification
+was_iws,gho,indicator,xmart,WAS_IWS,WAS_IWS,Proportion of population using improved water supplies,,,pending_verification
+wash,gho,indicator,xmart,2022_OH_2.6.2,2022_OH_2.6.2,"[Water, Sanitation and Hygiene (WASH)] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+wash,gho,indicator,xmart,SDGWSHBOD,SDGWSHBOD,Mortality rate attributed to exposure to unsafe WASH services (per 100 000 population),,,pending_verification
+wash,gho,indicator,legacy,SDGWSHBOD,SDGWSHBOD,Mortality rate attributed to exposure to unsafe WASH services (per 100 000 population) (SDG 3.9.2),,,pending_verification
+wash,gho,indicator,legacy,WSH_1,WSH_1,SDG 3.9.2 WASH deaths,,,pending_verification
+wash,sdg,indicator,unsdg,3.9.2,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (exposure to unsafe Water, Sanitation and Hygiene for All (WASH) services)",,,pending_verification
+washing,sdg,indicator,unsdg,6.2.1,6.2.1,Proportion of population using (a) safely managed sanitation services and (b) a hand-washing facility with soap and water,,,pending_verification
+wast3,gho,indicator,legacy,wast3,wast3,Wasting prevalence in children aged < 3 years (%),,,pending_verification
+wast5,gho,indicator,legacy,wast5,wast5,Wasting prevalence in children aged < 5 years (%),,,pending_verification
+waste,gho,indicator,xmart,2022_EV_6.1.10,2022_EV_6.1.10,"Have risk assessments been conducted? [Runoff and solid waste from slaughterhouses (abattoirs), traditional markets and food processing plants.*]",,,pending_verification
+waste,gho,indicator,xmart,2022_EV_6.1.11,2022_EV_6.1.11,Have risk assessments been conducted? [Liquid and solid waste from intensive terrestrial animal production prior to use in agriculture],,,pending_verification
+waste,gho,indicator,xmart,2022_EV_6.1.12,2022_EV_6.1.12,Have risk assessments been conducted? [Liquid and solid waste from intensive aquatic animal production prior to use in agriculture],,,pending_verification
+waste,gho,indicator,xmart,2022_EV_6.1.13,2022_EV_6.1.13,Have risk assessments been conducted? [Human solid waste that may be used for agricultural purposes],,,pending_verification
+waste,gho,indicator,xmart,2022_EV_6.1.3,2022_EV_6.1.3,Have risk assessments been conducted? [Management of solid clinical waste from health facilities to be destroyed by incineration. ],,,pending_verification
+waste,gho,indicator,xmart,2022_EV_6.1.6,2022_EV_6.1.6,Have risk assessments been conducted? [Discharges from intensive terrestrial animal production (liquid and/or solid waste)],,,pending_verification
+waste,gho,indicator,xmart,2022_EV_6.1.7,2022_EV_6.1.7,Have risk assessments been conducted? [Discharges from intensive aquatic animal production (liquid and solid waste)],,,pending_verification
+waste,gho,indicator,xmart,2022_EV_6.2.10,2022_EV_6.2.10,"Are there legislation and/or regulation and policies to mitigate risks? [Runoff and solid waste from slaughterhouses (abattoirs), traditional markets and food processing plants.*]",,,pending_verification
+waste,gho,indicator,xmart,2022_EV_6.2.11,2022_EV_6.2.11,Are there legislation and/or regulation and policies to mitigate risks? [Liquid and solid waste from intensive terrestrial animal production prior to use in agriculture],,,pending_verification
+waste,gho,indicator,xmart,2022_EV_6.2.12,2022_EV_6.2.12,Are there legislation and/or regulation and policies to mitigate risks? [Liquid and solid waste from intensive aquatic animal production prior to use in agriculture],,,pending_verification
+waste,gho,indicator,xmart,2022_EV_6.2.13,2022_EV_6.2.13,Are there legislation and/or regulation and policies to mitigate risks? [Human solid waste that may be used for agricultural purposes],,,pending_verification

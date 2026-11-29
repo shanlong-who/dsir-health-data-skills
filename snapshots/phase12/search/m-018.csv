@@ -1,0 +1,68 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+middle,sdg,series,unsdg,IC_GEN_MGTN,5.5.2,Proportion of women in senior and middle management positions - 13th ICLS (%),,,pending_verification
+middle,sdg,series,unsdg,IC_GEN_MGTN_19ICLS,5.5.2,Proportion of women in senior and middle management positions - 19th ICLS (%),,,pending_verification
+midwifery,gho,indicator,legacy,HRH_03,HRH_03,Number of midwifery personnel,,,pending_verification
+midwifery,gho,indicator,legacy,HRH_24,HRH_24,Number of nursing and midwifery personnel,,,pending_verification
+midwifery,gho,indicator,legacy,HRH_33,HRH_33,Nursing and midwifery personnel density (per 1000 population),,,pending_verification
+midwifery,gho,indicator,xmart,HWF_0006,HWF_0006,Density of nursing and midwifery personnel (per 10 000 population),,,pending_verification
+midwifery,gho,indicator,legacy,HWF_0006,HWF_0006,"Nursing and midwifery personnel (per 10,000)",,,pending_verification
+midwifery,gho,indicator,legacy,HWF_0007,HWF_0007,Nursing and midwifery personnel (number),,,pending_verification
+midwifery,gho,indicator,legacy,HWF_0009,HWF_0009,Midwifery personnel (number),,,pending_verification
+midwifery,gho,indicator,xmart,MIDWIFERY,MIDWIFERY,"Midwifery personnel (per 10,000)",,,pending_verification
+midwifery,gho,indicator,xmart,MN_51,MN_51,"National policy/guideline on education of midwifery care providers that includes competencies in pre-pregnancy and antenatal care, care during labour and birth, and ongoing care of women and newborns",,,pending_verification
+midwifery,gho,indicator,legacy,WHS6_127,WHS6_127,Number of nursing and midwifery personnel,,,pending_verification
+midwifery,gho,indicator,legacy,WHS6_148,WHS6_148,Nursing and midwifery personnel density (per 10 000 population),,,pending_verification
+midwives,gho,indicator,xmart,MN_52,MN_52,National policy recognising a distinct occupational group of midwives separate to nurses,,,pending_verification
+migraine,ghe,cause,xmart,1000,1000,Non-migraine headache,,,pending_verification
+migraine,ghe,cause,xmart,990,990,Migraine,,,pending_verification
+migrant,sdg,indicator,unsdg,8.8.1,8.8.1,"Fatal and non-fatal occupational injuries per 100,000 workers, by sex and migrant status",,,pending_verification
+migrant,sdg,indicator,unsdg,8.8.2,8.8.2,"Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation, by sex and migrant status",,,pending_verification
+migrant,sdg,series,unsdg,SL_EMP_FTLINJUR,8.8.1,"Fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+migrant,sdg,series,unsdg,SL_EMP_INJUR,8.8.1,"Non-fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+migrant,sdg,series,unsdg,SL_EMP_RCOST_MO,10.7.1,Migrant recruitment costs (number of months of earnings),,,pending_verification
+migrants,gho,indicator,legacy,NONNATIONAL_HEALTHCARE_ACCESS,NONNATIONAL_HEALTHCARE_ACCESS,Does the government provide non-national (including refugees and migrants) equal access to (i) essential and/or (ii) emergency health care,,,pending_verification
+migration,sdg,indicator,unsdg,10.7.2,10.7.2,"Proportion of countries with migration policies that facilitate orderly, safe, regular and responsible migration and mobility of people",,,pending_verification
+migration,sdg,indicator,unsdg,10.7.3,10.7.3,Number of people who died or disappeared in the process of migration towards an international destination,,,pending_verification
+migration,sdg,series,unsdg,SG_CPA_MIGRP,10.7.2,"Proportion of countries with migration policies to facilitate orderly, safe, regular and responsible migration and mobility of people, by policy domain (%)",,,pending_verification
+migration,sdg,series,unsdg,SG_CPA_MIGRS,10.7.2,"Countries with migration policies to facilitate orderly, safe, regular and responsible migration and mobility of people, by policy domain (1 = Requires further progress; 2 = Partially meets; 3 = Meets; 4 = Fully meets)",,,pending_verification
+migration,sdg,series,unsdg,SM_DTH_MIGR,10.7.3,Total deaths and disappearances recorded during migration (number),,,pending_verification
+milk,gho,indicator,xmart,CANUT_EBF,CANUT_EBF,Proportion of infants 0–5 months of age who are fed exclusively with breast milk,,,pending_verification
+milligram,sdg,series,unsdg,EN_MAR_CHLCONC,14.1.1,Chlorophyll-a concentration (milligram per liter),,,pending_verification
+million,gho,indicator,legacy,DEVICES08,DEVICES08,Total density per million population: Magnetic Resonance Imaging,,,pending_verification
+million,gho,indicator,legacy,DEVICES09,DEVICES09,Total density per million population: Computed tomography units,,,pending_verification
+million,gho,indicator,legacy,DEVICES10,DEVICES10,Total density per million population: Positron Emission tomography,,,pending_verification
+million,gho,indicator,legacy,DEVICES11,DEVICES11,Total density per million population: Gamma camera or Nuclear medicine,,,pending_verification
+million,gho,indicator,legacy,DEVICES12,DEVICES12,Total density per million population: Linear Accelerator,,,pending_verification
+million,gho,indicator,legacy,DEVICES21,DEVICES21,Total density per million population: Telecobalt Unit,,,pending_verification
+million,gho,indicator,legacy,DEVICES22,DEVICES22,Total density per million population: Radiotherapy units,,,pending_verification
+million,gho,indicator,legacy,DEVICES23,DEVICES23,Total density per million females aged from 50 to 69 years old: Mammography units,,,pending_verification
+million,gho,indicator,legacy,ODA_1,ODA_1,"Donor commitments (Million, constant 2009 US$)",,,pending_verification
+million,gho,indicator,legacy,ODA_2,ODA_2,"Commitments to recipient countries (Million, constant 2009 US$)",,,pending_verification
+million,gho,indicator,legacy,ODA_3,ODA_3,"Donor disbursements (Million, constant 2009 US$)",,,pending_verification
+million,gho,indicator,legacy,ODA_4,ODA_4,"Disbursements to recipient countries (Million, constant 2009 US$)",,,pending_verification
+million,gho,indicator,legacy,ORALHEALTH_DENTALHEALTHCARE_EXP_TOTAL,ORALHEALTH_DENTALHEALTHCARE_EXP_TOTAL,Total expenditure on dental healthcare in million (US$),,,pending_verification
+million,gho,indicator,legacy,ORALHEALTH_PRODLOSS_ORALDISEASES,ORALHEALTH_PRODLOSS_ORALDISEASES,Total productivity losses due to 5 oral diseases in million (US$),,,pending_verification
+million,gho,indicator,legacy,ORGANKIDNEYRATE,ORGANKIDNEYRATE,Kidney transplants (per million),,,pending_verification
+million,gho,indicator,legacy,ORGANLIVERRATE,ORGANLIVERRATE,Liver transplants (per million),,,pending_verification
+million,gho,indicator,legacy,ORGANTOTALDECRATE,ORGANTOTALDECRATE,Total actual deceased donors (per million),,,pending_verification
+million,gho,indicator,legacy,ORGANTOTALRATE,ORGANTOTALRATE,Total organs transplanted (per million),,,pending_verification
+million,gho,indicator,legacy,TB_c_lab_cul_5m,TB_c_lab_cul_5m,Laboratories providing tuberculosis diagnostic services using culture (per 5 million population),,,pending_verification
+million,gho,indicator,legacy,TB_c_lab_dst_5m,TB_c_lab_dst_5m,Laboratories providing drug susceptibility testing (DST) (per 5 million population),,,pending_verification
+million,gho,indicator,legacy,WCO_FUNDING_TYPE,WCO_FUNDING_TYPE,Financing of WHO country offices - MTR (in US$ million),,,pending_verification
+million,gho,indicator,xmart,WCO_PROGRAMBUDGET_NUM,WCO_PROGRAMBUDGET_NUM,Programme budget (in US$ million),,,pending_verification
+million,gho,indicator,legacy,WCO_PROGRAMBUDGET_NUM,WCO_PROGRAMBUDGET_NUM,Programme budget (in US$ million),,,pending_verification
+million,sdg,indicator,unsdg,9.5.2,9.5.2,Researchers (in full-time equivalent) per million inhabitants,,,pending_verification
+million,sdg,series,unsdg,EN_WWT_GEN,6.3.1,Total wastewater generated (million m3/year),,,pending_verification
+million,sdg,series,unsdg,EN_WWT_TREAT,6.3.1,Total wastewater treated (million m3/year),,,pending_verification
+million,sdg,series,unsdg,EN_WWT_TREAT_SF,6.3.1,Total wastewater safely treated (million m3/year),,,pending_verification
+million,sdg,series,unsdg,GB_POP_SCIERD,9.5.2,"Researchers (in full-time equivalent) per million inhabitants (per 1,000,000 population)",,,pending_verification
+million,sdg,series,unsdg,GF_COM_PPPI,17.17.1,"Amount of United States dollars committed to public-private partnerships for infrastructure, million USD nominal",,,pending_verification
+million,sdg,series,unsdg,GF_COM_PPPI_KD,17.17.1,"Amount of United States dollars committed to public-private partnerships for infrastructure, million USD real",,,pending_verification
+millions,gho,indicator,legacy,FINANCIALHARDSHIP_MILLIONOFPOP,FINANCIALHARDSHIP_MILLIONOFPOP,"Financial hardship in health and components (SDG 3.8.2, 2025 definition): population (millions)",,,pending_verification
+millions,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_LEVEL_MILLION,FINPROTECTION_CATA_TOT_10_LEVEL_MILLION,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (millions)",,,pending_verification
+millions,gho,indicator,legacy,FINPROTECTION_CATA_TOT_25_LEVEL_MILLION,FINPROTECTION_CATA_TOT_25_LEVEL_MILLION,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, estimated data) (millions)",,,pending_verification
+millions,gho,indicator,legacy,FINPROTECTION_IMP_NP_190_LEVEL_MILLION,FINPROTECTION_IMP_NP_190_LEVEL_MILLION,Total population pushed below the $1.90 a day poverty line by household health expenditures (millions),,,pending_verification
+millions,gho,indicator,legacy,FINPROTECTION_IMP_NP_215_LEVEL_MILLION,FINPROTECTION_IMP_NP_215_LEVEL_MILLION,"Total population pushed below the $2.15 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+millions,gho,indicator,legacy,FINPROTECTION_IMP_NP_310_LEVEL_MILLION,FINPROTECTION_IMP_NP_310_LEVEL_MILLION,Total population pushed below the $3.20 a day poverty line by household health expenditures (millions),,,pending_verification
+millions,gho,indicator,legacy,FINPROTECTION_IMP_NP_365_LEVEL_MILLION,FINPROTECTION_IMP_NP_365_LEVEL_MILLION,"Total population pushed below the $3.65 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+millions,gho,indicator,legacy,FINPROTECTION_IMP_NP_REL_LEVEL_MILLION,FINPROTECTION_IMP_NP_REL_LEVEL_MILLION,"Total population pushed below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (millions, regional, global)",,,pending_verification

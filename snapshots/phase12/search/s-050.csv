@@ -1,0 +1,58 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+started,gho,indicator,xmart,2022_OH_2.13.7,2022_OH_2.13.7,[Environment] Country has established/started the implementation of an Integrated Surveillance System for AMR,,,pending_verification
+started,gho,indicator,xmart,TB_adm1_enrol_tx_prct,TB_adm1_enrol_tx_prct,Percentage of people diagnosed with TB and registered as a TB case who started on TB treatment,,,pending_verification
+started,gho,indicator,xmart,TB_adm1_newrel_to_prct,TB_adm1_newrel_to_prct,TB treatment outcome among people with episod of TB who started rifampicin-susceptible TB treatment,,,pending_verification
+started,gho,indicator,legacy,TB_c_mdr_tx,TB_c_mdr_tx,Cases started on MDR-TB treatment,,,pending_verification
+started,gho,indicator,legacy,TB_conf_mdr_tx_pct,TB_conf_mdr_tx_pct,Confirmed cases of MDR-TB started treatment for MDR-TB (%),,,pending_verification
+started,gho,indicator,xmart,TB_hiv_art_prct,TB_hiv_art_prct,"Percentage of HIV-positive TB patients started or continued on ART during the reporting period, among new and recurrent TB patients recorded as HIV-positive during the reporting period.",,,pending_verification
+started,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+started,gho,indicator,xmart,TB_ppm_prevtx_prct,TB_ppm_prevtx_prct,"Percentage of household contacts (or all close contacts) of a positive TB case who were started on TB preventive treatment, out of those eligible",,,pending_verification
+started,gho,indicator,xmart,TB_prevtx_hiv_prct,TB_prevtx_hiv_prct,TPT coverage among PLHIV newly started on ART,,,pending_verification
+started,gho,indicator,xmart,TB_prevtx_num,TB_prevtx_num,Number of people started on TB preventive treatment,,,pending_verification
+started,gho,indicator,xmart,TB_prevtx_short_rifamycin_num,TB_prevtx_short_rifamycin_num,Number of individuals started on shorter TB preventive treatment regimens containing rifampicin or rifapentine,,,pending_verification
+starting,gho,indicator,xmart,2022_OH_2.13,2022_OH_2.13,Has the country established or starting the implementation of an Integrated Surveillance System for Antimicrobial Resistance,,,pending_verification
+state,gho,indicator,xmart,IHRSPAR,IHRSPAR,State Parties Self-Assessment Annual Reporting,,,pending_verification
+state,sdg,series,unsdg,EN_LKW_QLTRST,6.6.1,Lake water quality trophic state (%),,,pending_verification
+states,gho,indicator,legacy,R_afford_inflation_adjusted_price_ppp,R_afford_inflation_adjusted_price_ppp,Inflation-adjusted prices for most sold brand of cigarettes: Prices in purchasing power parity adjusted by year on year changes in average consumer prices in the United States of America,,,pending_verification
+states,sdg,indicator,unsdg,13.a.1,13.a.1,Amounts provided and mobilized in United States dollars per year in relation to the continued existing collective mobilization goal of the $100 billion commitment through to 2025,,,pending_verification
+states,sdg,indicator,unsdg,13.b.1,13.b.1,"Number of least developed countries and small island developing States with reports under the Paris Agreement, as submitted to the secretariat of the United Nations Framework Convention on Climate Change",,,pending_verification
+states,sdg,indicator,unsdg,14.7.1,14.7.1,"Sustainable fisheries as a proportion of GDP in small island developing States, least developed countries and all countries",,,pending_verification
+states,sdg,indicator,unsdg,16.4.1,16.4.1,Total value of inward and outward illicit financial flows (in current United States dollars),,,pending_verification
+states,sdg,indicator,unsdg,17.12.1,17.12.1,"Weighted average tariffs faced by developing countries, least developed countries and small island developing States",,,pending_verification
+states,sdg,indicator,unsdg,17.17.1,17.17.1,Amount in United States dollars committed to public-private partnerships for infrastructure,,,pending_verification
+states,sdg,indicator,unsdg,17.3.2,17.3.2,Volume of remittances (in United States dollars) as a proportion of total GDP,,,pending_verification
+states,sdg,series,unsdg,AG_PRD_XSUBDY,2.b.1,Agricultural export subsidies (millions of current United States dollars),,,pending_verification
+states,sdg,series,unsdg,BN_KLT_PTXL_CD,17.13.1,"Portfolio investment, net (Balance of Payments, current United States dollars)",,,pending_verification
+states,sdg,series,unsdg,BX_TRF_PWKR,17.3.2,Volume of remittances (in United States dollars) as a proportion of total GDP (%),,,pending_verification
+states,sdg,series,unsdg,DC_ENVTECH_EXP,17.7.1,Amount of tracked exported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+states,sdg,series,unsdg,DC_ENVTECH_IMP,17.7.1,Amount of tracked imported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+states,sdg,series,unsdg,DC_ENVTECH_INV,17.7.1,"Total investment in Environment Sound Technologies, by sector (current United States dollars)",,,pending_verification
+states,sdg,series,unsdg,DC_ENVTECH_REXP,17.7.1,Amount of tracked re-exported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+states,sdg,series,unsdg,DC_ENVTECH_RIMP,17.7.1,Amount of tracked re-imported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+states,sdg,series,unsdg,DC_ENVTECH_TT,17.7.1,Total trade of tracked Environmentally Sound Technologies (current United States dollars),,,pending_verification
+states,sdg,series,unsdg,DC_FIN_CLIMB,13.a.1,"Climate-specific financial support provided via bilateral, regional and other channels, by type of support (Billions of current United States dollars)",,,pending_verification
+states,sdg,series,unsdg,DC_FIN_CLIMM,13.a.1,"Climate-specific financial support provided via multilateral channels, by type of support (Billions of current United States dollars)",,,pending_verification
+states,sdg,series,unsdg,DC_FIN_CLIMT,13.a.1,Total climate-specific financial support provided (Billions of current United States dollars),,,pending_verification
+states,sdg,series,unsdg,DC_FIN_GEN,13.a.1,Core/general contributions provided to multilateral institutions (Billions of current United States dollars),,,pending_verification
+states,sdg,series,unsdg,DC_FIN_TOT,13.a.1,Total financial support provided (Billions of current United States dollars),,,pending_verification
+states,sdg,series,unsdg,DC_FTA_TOTAL,17.9.1,Total official development assistance (gross disbursement) for technical cooperation (millions of 2024 United States dollars),,,pending_verification
+states,sdg,series,unsdg,DC_ODA_BDVDL,15.a.1,"Total official development assistance for biodiversity, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+states,sdg,series,unsdg,DC_ODA_BDVDL,15.b.1,"Total official development assistance for biodiversity, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+states,sdg,series,unsdg,DC_ODA_BDVL,15.a.1,"Total official development assistance for biodiversity, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+states,sdg,series,unsdg,DC_ODA_BDVL,15.b.1,"Total official development assistance for biodiversity, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+states,sdg,series,unsdg,DC_ODA_LDCS,17.2.1,"Net official development assistance (ODA) to LDCs from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+states,sdg,series,unsdg,DC_ODA_LLDC,17.2.1,"Net official development assistance (ODA) to landlocked developing countries from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+states,sdg,series,unsdg,DC_ODA_SIDS,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+states,sdg,series,unsdg,DC_ODA_SIDSG,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+states,sdg,series,unsdg,DC_ODA_TOTL,17.2.1,"Net official development assistance (ODA) from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+states,sdg,series,unsdg,DC_ODA_TOTLGE,17.2.1,"Official development assistance (ODA) from OECD-DAC countries on grant equivalent basis, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+states,sdg,series,unsdg,DC_OSSD_GRT,17.3.1,Gross receipts by developing countries of official sustainable development grants (millions of United States dollars),,,pending_verification
+states,sdg,series,unsdg,DC_OSSD_GRT_SSC,17.3.1,Gross receipts by developing countries of official sustainable development grants from South-South cooperation providers (millions of United States dollars),,,pending_verification
+states,sdg,series,unsdg,DC_OSSD_MPF,17.3.1,Gross receipts by developing countries of mobilised private finance (MPF) - on an experimental basis (millions of United States dollars),,,pending_verification
+states,sdg,series,unsdg,DC_OSSD_OFFCL,17.3.1,Gross receipts by developing countries of official concessional sustainable development loans (millions of United States dollars),,,pending_verification
+states,sdg,series,unsdg,DC_OSSD_OFFNL,17.3.1,Gross receipts by developing countries of official non-concessional sustainable development loans (millions of United States dollars),,,pending_verification
+states,sdg,series,unsdg,DC_OSSD_PRVGRT,17.3.1,Gross receipts by developing countries of private grants (millions of United States dollars),,,pending_verification
+states,sdg,series,unsdg,DC_TOF_AGRL,2.a.2,"Total official flows (disbursements) for agriculture, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+states,sdg,series,unsdg,DC_TOF_HLTHL,3.b.2,"Total official development assistance to medical research and basic health sectors, gross disbursement, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+states,sdg,series,unsdg,DC_TOF_HLTHNT,3.b.2,"Total official development assistance to medical research and basic health sectors, net disbursement, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+states,sdg,series,unsdg,DC_TOF_INFRAL,9.a.1,"Total official flows for infrastructure, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification

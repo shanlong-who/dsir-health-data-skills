@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+cheapest,gho,indicator,legacy,R_Price_lowest_cost_estimate,R_Price_lowest_cost_estimate,Cheapest brand of cigarettes - price in currency reported,,,pending_verification
+cheapest,gho,indicator,legacy,R_Price_lowest_cost_ppp,R_Price_lowest_cost_ppp,Cheapest brand of cigarettes - price in PPP$,,,pending_verification
+cheapest,gho,indicator,legacy,R_Price_lowest_cost_usd,R_Price_lowest_cost_usd,Cheapest brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+cheapest,gho,indicator,legacy,R_afford_price_dispersion,R_afford_price_dispersion,Tobacco tax structure: Price dispersion: Share of cheapest brand price in premium brand price (%) (the higher the % the smaller the gap),,,pending_verification
+cheapest,gho,indicator,legacy,R_afford_price_gap_decreased,R_afford_price_gap_decreased,Tobacco tax structure: Price gap decreased over the last two years (cheapest brand of cigarettes versus the premium brand),,,pending_verification
+cheapest,gho,indicator,legacy,R_contains_nicotine,R_contains_nicotine,Cheapest breand of e-liquid contains nicotine or not,,,pending_verification
+check,gho,indicator,legacy,UNICEF_PNCMOTHER,UNICEF_PNCMOTHER,Women age 15-49 years who received a health check within 2 days after delivery of their most recent live birth in the last 2 years (%),,,pending_verification
+checkpoints,gho,indicator,legacy,SA_0000001727,SA_0000001727,Sobriety checkpoints,,,pending_verification
+checkpoints,gho,indicator,legacy,SA_0000001727_ARCHIVED,SA_0000001727_ARCHIVED,Sobriety checkpoints,,,pending_verification
+chemical,gho,indicator,legacy,IHR12,IHR12,Chemical,,,pending_verification
+chemical,gho,indicator,legacy,IHRSPAR2_C14,IHRSPAR2_C14,Chemical events,,,pending_verification
+chemical,gho,indicator,legacy,IHRSPAR_CAPACITY12,IHRSPAR_CAPACITY12,Chemical Events,,,pending_verification
+chemicals,sdg,indicator,unsdg,12.4.1,12.4.1,"Number of parties to international multilateral environmental agreements on hazardous waste, and other chemicals that meet their commitments and obligations in transmitting information as required by each relevant agreement",,,pending_verification
+chemicals,sdg,series,unsdg,SG_HAZ_CMRBASEL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Basel Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+chemicals,sdg,series,unsdg,SG_HAZ_CMRMNMT,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Minamata Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+chemicals,sdg,series,unsdg,SG_HAZ_CMRMNTRL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Montreal Protocol on hazardous waste, and other chemicals (%)",,,pending_verification
+chemicals,sdg,series,unsdg,SG_HAZ_CMRROTDAM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Rotterdam Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+chemicals,sdg,series,unsdg,SG_HAZ_CMRSTHOLM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Stockholm Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+chemotherapy,gho,indicator,legacy,NCD_CCS_chemo,NCD_CCS_chemo,General availability of chemotherapy in the public health system,,,pending_verification
+chemotherapy,gho,indicator,legacy,NTD_ONCHEMO,NTD_ONCHEMO,Number of individuals in the country requiring preventive chemotherapy for onchocerciasis,,,pending_verification
+child,gho,indicator,xmart,CC_20_d,CC_20_d,National quality of care standards and protocols for delivery of services in health facilities developed for child health,,,pending_verification
+child,gho,indicator,xmart,CC_24_a,CC_24_a,User fee exemptions for well child visits and growth monitoring for children,,,pending_verification
+child,gho,indicator,xmart,CC_24_c,CC_24_c,User fee exemptions for sick child outpatient care,,,pending_verification
+child,gho,indicator,xmart,CC_29,CC_29,Country has a child rights/child welfare/child protection act/law,,,pending_verification
+child,gho,indicator,xmart,CH_07,CH_07,Strategic plan exists for child health,,,pending_verification
+child,gho,indicator,xmart,CRC,CRC,Country has ratified the Convention on the Rights of the Child<br>(UN Treaty Body Database),,,pending_verification
+child,gho,indicator,legacy,HIV_0000000015,HIV_0000000015,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+child,gho,indicator,legacy,HIV_0000000016,HIV_0000000016,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+child,gho,indicator,legacy,HIV_0000000021,HIV_0000000021,Estimated number of pregnant women living with HIV needing antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+child,gho,indicator,legacy,HWWS_2,HWWS_2,Handwashing with soap after cleaning child's stool (%),,,pending_verification
+child,gho,indicator,xmart,MN_ARV_PMTCT,MN_ARV_PMTCT,Estimated pregnant women living with HIV who received antiretroviral medicine for preventing mother-to-child transmission (%),,,pending_verification
+child,gho,indicator,legacy,NTD_LEPR13,NTD_LEPR13,New leprosy child case detection rate (less than 15 years of age) per 1 000 000 child population,,,pending_verification
+child,gho,indicator,legacy,RS_213,RS_213,Existence of a national child-restraint law,,,pending_verification
+child,gho,indicator,xmart,UHC_SCI_RMNCH,UHC_SCI_RMNCH,"UHC SCI components: Reproductive, maternal, newborn and child health (SDG 3.8.1)",,,pending_verification
+child,gho,indicator,legacy,UHC_SCI_RMNCH,UHC_SCI_RMNCH,"UHC Service Coverage sub-index on reproductive, maternal, newborn and child health",,,pending_verification
+child,gho,indicator,legacy,VIOLENCE_CHILD_EMOTIONAL,VIOLENCE_CHILD_EMOTIONAL,Lifetime prevalence of child emotional abuse (%),,,pending_verification
+child,gho,indicator,legacy,VIOLENCE_CHILD_NEGLECT,VIOLENCE_CHILD_NEGLECT,Lifetime prevalence of child physical neglect (%),,,pending_verification
+child,gho,indicator,legacy,VIOLENCE_CHILD_PHYSICAL,VIOLENCE_CHILD_PHYSICAL,Lifetime prevalence of child physical abuse (%),,,pending_verification
+child,gho,indicator,legacy,VIOLENCE_CHILD_SEXUAL,VIOLENCE_CHILD_SEXUAL,Lifetime prevalence of child sexual abuse (%),,,pending_verification
+child,gho,indicator,legacy,VIOLENCE_EXTENTIMP_CHILDHOMEVISIT,VIOLENCE_EXTENTIMP_CHILDHOMEVISIT,Child maltreatment: Extent of implementation of home-visiting programmes,,,pending_verification
+child,gho,indicator,legacy,VIOLENCE_EXTENTIMP_CHILDPROTECTION,VIOLENCE_EXTENTIMP_CHILDPROTECTION,Extent of implementation of child protection services,,,pending_verification
+child,gho,indicator,legacy,WHS10_3,WHS10_3,Number of national population surveys - child anthropometry,,,pending_verification
+child,gho,indicator,legacy,WHS10_4,WHS10_4,Number of national population surveys - child mortality,,,pending_verification
+child,sdg,indicator,unsdg,2.2.1,2.2.1,Prevalence of stunting (height for age <-2 standard deviation from the median of the World Health Organization (WHO) Child Growth Standards) among children under 5 years of age,,,pending_verification
+child,sdg,indicator,unsdg,2.2.2,2.2.2,"Prevalence of malnutrition (weight for height >+2 or <-2 standard deviation from the median of the WHO Child Growth Standards) among children under 5 years of age, by type (wasting and overweight)",,,pending_verification
+child,sdg,indicator,unsdg,8.7.1,8.7.1,"Proportion and number of children aged 5-17 years engaged in child labour, by sex and age",,,pending_verification
+child,sdg,series,unsdg,SD_MDP_CSMP,1.2.2,Proportion of children living in child-specific multidimensional poverty (%),,,pending_verification
+child,sdg,series,unsdg,SI_COV_CHLD,1.3.1,"[ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",,,pending_verification
+childbirth,gho,indicator,xmart,CC_22_c,CC_22_c,Childbirth (normal delivery) provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+childbirth,gho,indicator,xmart,MN_16,MN_16,National policy/guideline that recommends the presence of a companion of choice during childbirth,,,pending_verification
+childcare,gho,indicator,legacy,NCD_CCS_PA_POL_CHILDCARE,NCD_CCS_PA_POL_CHILDCARE,Existence of policy promoting physical activity: childcare settings,,,pending_verification
+childdeath5to14,gho,indicator,xmart,CHILDDEATH5TO14,CHILDDEATH5TO14,Number of deaths among children 5 to 14 years of age,,,pending_verification
+childdeath5to14,gho,indicator,legacy,CHILDDEATH5TO14,CHILDDEATH5TO14,Number of deaths among children 5 to 14 years of age,,,pending_verification
+childhood,ghe,cause,xmart,120,120,Childhood-cluster diseases,,,pending_verification
+childhood,ghe,cause,xmart,910,910,Childhood behavioural disorders,,,pending_verification
+childhood,gho,indicator,legacy,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,"Childhood cancer survival for lymphoid leukaemia, age-standardized 5-year net survival (%)",,,pending_verification
+childhood,gho,indicator,xmart,CH_16,CH_16,National policy/guideline on the management of childhood diarrhoea,,,pending_verification
+childhood,gho,indicator,xmart,CH_19,CH_19,National policy/guideline on the management of childhood malaria,,,pending_verification
+childhood,gho,indicator,xmart,CH_32,CH_32,National policy/guideline on early childhood development,,,pending_verification
+childhood,gho,indicator,xmart,CH_38,CH_38,National policy/guideline on the integrated management of childhood illness,,,pending_verification
+childmort10to19,gho,indicator,legacy,CHILDMORT10TO19,CHILDMORT10TO19,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+childmort5to14,gho,indicator,xmart,CHILDMORT5TO14,CHILDMORT5TO14,Mortality rate among children ages 5 to 14 years of age,,,pending_verification
+childmort5to14,gho,indicator,legacy,CHILDMORT5TO14,CHILDMORT5TO14,Mortality rate for 5-14 year-olds (probability of dying per 1000 children aged 5-14 years),,,pending_verification
+childmort_deaths_10to14,gho,indicator,legacy,CHILDMORT_DEATHS_10TO14,CHILDMORT_DEATHS_10TO14,Number of deaths among children ages 10 to 14 years,,,pending_verification
+childmort_mortality_10to14,gho,indicator,legacy,CHILDMORT_MORTALITY_10TO14,CHILDMORT_MORTALITY_10TO14,Mortality rate among children ages 10 to 14 years (per 1000 children aged 10),,,pending_verification

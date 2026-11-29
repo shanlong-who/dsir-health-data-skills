@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+aafs,gho,indicator,legacy,SA_0000001825,SA_0000001825,"Regional prevalence, AAFs (15+), liver cirrhosis deaths (%)",,,pending_verification
+aafs,gho,indicator,legacy,SA_0000001826,SA_0000001826,"Regional prevalence, AAFs (15+), road traffic crash deaths (%)",,,pending_verification
+aafs,gho,indicator,legacy,SA_0000001827,SA_0000001827,"Regional prevalence, AAFs (15+), cancer",,,pending_verification
+aafs,gho,indicator,legacy,SA_0000001828,SA_0000001828,"Regional prevalence, AAFs ,all-cause deaths (%)",,,pending_verification
+abattoirs,gho,indicator,xmart,2022_EV_6.1.10,2022_EV_6.1.10,"Have risk assessments been conducted? [Runoff and solid waste from slaughterhouses (abattoirs), traditional markets and food processing plants.*]",,,pending_verification
+abattoirs,gho,indicator,xmart,2022_EV_6.2.10,2022_EV_6.2.10,"Are there legislation and/or regulation and policies to mitigate risks? [Runoff and solid waste from slaughterhouses (abattoirs), traditional markets and food processing plants.*]",,,pending_verification
+abnormalities,gho,indicator,xmart,TB_ps_cxr_abn_pct,TB_ps_cxr_abn_pct,Proportion of survey participants aged ≥15 years with radiological abnormalities from field reading,,,pending_verification
+abnormally,sdg,series,unsdg,AG_FPA_HMFP,2.c.1,"Proportion of countries recording abnormally high or moderately high food prices, according to the Indicator of Food Price Anomalies (%)",,,pending_verification
+abortion,gho,indicator,legacy,ABORTION_ADMISSIONS,ABORTION_ADMISSIONS,Abortion admissions per 1000 women of reproductive age,,,pending_verification
+abortion,gho,indicator,xmart,ABORTION_INDUCED,ABORTION_INDUCED,National guidelines for induced abortion<br>(WHO Global Abortion Policies Database),,,pending_verification
+abortion,gho,indicator,xmart,ABORTION_POSTCARE,ABORTION_POSTCARE,National guidelines for post-abortion care<br>(WHO Global Abortion Policies Database),,,pending_verification
+abortion,gho,indicator,legacy,OBGYN_ADMISSIONS_ABORTION,OBGYN_ADMISSIONS_ABORTION,Obstetric and gynaecological admissions owing to abortion,,,pending_verification
+abortion,gho,indicator,legacy,SRH_ABORTION_RATE,SRH_ABORTION_RATE,Abortion rate (model-estimated),,,pending_verification
+abortion,sdg,series,unsdg,SH_LGR_ACSRHEC3,5.6.2,"(S.1.C.3) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 3: Abortion",,,pending_verification
+abortion,sdg,series,unsdg,SH_LGR_ACSRHEC4,5.6.2,"(S.1.C.4) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 4: Post-Abortion Care (%)",,,pending_verification
+abortion_admissions,gho,indicator,legacy,ABORTION_ADMISSIONS,ABORTION_ADMISSIONS,Abortion admissions per 1000 women of reproductive age,,,pending_verification
+abortion_induced,gho,indicator,xmart,ABORTION_INDUCED,ABORTION_INDUCED,National guidelines for induced abortion<br>(WHO Global Abortion Policies Database),,,pending_verification
+abortion_postcare,gho,indicator,xmart,ABORTION_POSTCARE,ABORTION_POSTCARE,National guidelines for post-abortion care<br>(WHO Global Abortion Policies Database),,,pending_verification
+about,gho,indicator,xmart,2022_OH_2.3.a,2022_OH_2.3.a,"If the national AMR plan has/or is about to expire, is the country in the process of revising the national AMR action plan or developing a new one?",,,pending_verification
+about,gho,indicator,legacy,SA_0000001733,SA_0000001733,"Consumer information about calories, additives, etc on containers",,,pending_verification
+about,gho,indicator,legacy,SA_0000001733_ARCHIVED,SA_0000001733_ARCHIVED,"Consumer information about calories, additives, etc on containers",,,pending_verification
+about,gho,indicator,legacy,W_Group,W_Group,Warning about the dangers of tobacco,,,pending_verification
+above,gho,indicator,xmart,AGE_PENSION,AGE_PENSION,Proportion of persons above retirement age receiving a pension (SDG 1.3.1),,,pending_verification
+above,gho,indicator,legacy,FOODBORNE_DALY_100k_GE5,FOODBORNE_DALY_100k_GE5,"Foodborne disability-adjusted life years per 100 000, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,FOODBORNE_DALY_CASE_GE5,FOODBORNE_DALY_CASE_GE5,"Foodborne disability-adjusted life years per case, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,FOODBORNE_DALY_GE5,FOODBORNE_DALY_GE5,"Foodborne disability-adjusted life years, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,FOODBORNE_DTH_100K_GE5,FOODBORNE_DTH_100K_GE5,"Foodborne deaths per 100 000, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,FOODBORNE_DTH_GE5,FOODBORNE_DTH_GE5,"Foodborne deaths, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,FOODBORNE_ILL_100K_GE5,FOODBORNE_ILL_100K_GE5,"Foodborne illnesses per 100 000, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,FOODBORNE_ILL_GE5,FOODBORNE_ILL_GE5,"Foodborne illnesses, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,FOODBORNE_YLD_100K_GE5,FOODBORNE_YLD_100K_GE5,"Foodborne years lived with disability per 100 000, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,FOODBORNE_YLD_CASE_GE5,FOODBORNE_YLD_CASE_GE5,"Foodborne years lived with disability per case, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,FOODBORNE_YLD_GE5,FOODBORNE_YLD_GE5,"Foodborne years lived with disability, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,FOODBORNE_YLL_100K_GE5,FOODBORNE_YLL_100K_GE5,"Foodborne years of life lost per 100 000, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,FOODBORNE_YLL_CASE_GE5,FOODBORNE_YLL_CASE_GE5,"Foodborne years of life lost per case, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,FOODBORNE_YLL_GE5,FOODBORNE_YLL_GE5,"Foodborne years of life lost, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,HAZARD_DALY_GE5,HAZARD_DALY_GE5,"Disability-adjusted life years caused by hazards, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,HAZARD_DTH_GE5,HAZARD_DTH_GE5,"Deaths caused by hazards, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,HAZARD_ILL_GE5,HAZARD_ILL_GE5,"Illnesses caused by hazards, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,HAZARD_YLD_GE5,HAZARD_YLD_GE5,"Years lived with disability caused by hazards, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,HAZARD_YLL_GE5,HAZARD_YLL_GE5,"Years of life lost caused by hazards, aged 5 years and above",,,pending_verification
+above,gho,indicator,legacy,LEAD_1,LEAD_1,Percentage of the children under 15 years with blood lead levels above 5ug/dl,,,pending_verification
+above,gho,indicator,legacy,LEAD_2,LEAD_2,Percentage of the children under 15 years with blood lead levels above 10ug/dl,,,pending_verification
+above,gho,indicator,legacy,LEAD_3,LEAD_3,Percentage of the adults (15+ years) with blood lead levels above 5ug/dl,,,pending_verification
+above,gho,indicator,legacy,LEAD_4,LEAD_4,Percentage of the adults (15+ years) with blood lead levels above 10ug/dl,,,pending_verification
+above,gho,indicator,legacy,LIFE_0000000034,LIFE_0000000034,Tx - person-years lived above age x,,,pending_verification
+above,gho,indicator,legacy,NCD_BMI_PLUS1A,NCD_BMI_PLUS1A,"Prevalence of overweight among children and adolescents, BMI > +1 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+above,gho,indicator,xmart,NCD_BMI_PLUS1C,NCD_BMI_PLUS1C,Prevalence of overweight among adolescents aged 10-19 years (BMI > +1 standard deviations above the median (crude estimate)),,,pending_verification
+above,gho,indicator,legacy,NCD_BMI_PLUS1C,NCD_BMI_PLUS1C,"Overweight among children and adolescents, BMI-for-age > +1 standard deviations above the median (crude estimate) (%)",,,pending_verification
+above,gho,indicator,legacy,NCD_BMI_PLUS2A,NCD_BMI_PLUS2A,"Prevalence of obesity among children and adolescents, BMI > +2 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+above,gho,indicator,legacy,NCD_BMI_PLUS2C,NCD_BMI_PLUS2C,"Obesity among children and adolescents, BMI-for-age > +2 standard deviations above the median (crude estimate) (%)",,,pending_verification
+above,sdg,series,unsdg,AG_LND_FRSTBIOPHA,15.2.1,Above-ground biomass in forest (tonnes per hectare),,,pending_verification
+above,sdg,series,unsdg,SI_COV_PENSN,1.3.1,"[ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",,,pending_verification
+abroad,gho,indicator,legacy,E2_intl_tv_radio,E2_intl_tv_radio,"Ban on advertising: International TV and radio (broadcast from abroad, including satellite)",,,pending_verification
+absence,gho,indicator,xmart,2022_OH_2.8.5,2022_OH_2.8.5,Country has laws or regulations that prohibits the use of antibiotics for growth promotion in terrestrial animals in the absence of risk analysis.,,,pending_verification
+absence,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+absence,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+absolute,gho,indicator,legacy,ORGANKIDNEYNUM,ORGANKIDNEYNUM,Kidney transplants (absolute number),,,pending_verification
+absolute,gho,indicator,legacy,ORGANLIVERNUM,ORGANLIVERNUM,Liver transplants (absolute number),,,pending_verification
+absolute,gho,indicator,legacy,ORGANTOTALDECNUM,ORGANTOTALDECNUM,Total actual deceased donors (absolute number),,,pending_verification
+absolute,gho,indicator,legacy,ORGANTOTALNUM,ORGANTOTALNUM,Total organs transplanted (absolute number),,,pending_verification

@@ -1,0 +1,61 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+20,gho,indicator,xmart,AD_DALY_TOP20,AD_DALY_TOP20,Adolescent DALYs - top 20 causes (global and regions),,,pending_verification
+20,gho,indicator,xmart,AD_MORT_TOP20,AD_MORT_TOP20,Adolescent mortality rate - top 20 causes (global and regions),,,pending_verification
+20,gho,indicator,xmart,AGE_MORT_TOP20,AGE_MORT_TOP20,Mortality rate in older people - top 20 causes (global and regions),,,pending_verification
+20,gho,indicator,legacy,FINPROTECTION_IMP_NP310_POP,FINPROTECTION_IMP_NP310_POP,"Population pushed below the $3.20 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+20,gho,indicator,legacy,FINPROTECTION_IMP_NP_310_LEVEL_MILLION,FINPROTECTION_IMP_NP_310_LEVEL_MILLION,Total population pushed below the $3.20 a day poverty line by household health expenditures (millions),,,pending_verification
+20,gho,indicator,legacy,FINPROTECTION_IMP_NP_310_LEVEL_SH,FINPROTECTION_IMP_NP_310_LEVEL_SH,"Total population pushed below the $3.20 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+20,gho,indicator,legacy,FINPROTECTION_IMP_P310_LEVEL_MILLION,FINPROTECTION_IMP_P310_LEVEL_MILLION,"Total population pushed further below the $3.20 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+20,gho,indicator,legacy,FINPROTECTION_IMP_P310_LEVEL_SH,FINPROTECTION_IMP_P310_LEVEL_SH,"Total population pushed further below the $3.20 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+20,gho,indicator,legacy,FINPROTECTION_IMP_P310_POP,FINPROTECTION_IMP_P310_POP,"Population pushed further below the $3.20 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+20,gho,indicator,legacy,FINPROTECTION_IMP_PG_310_STD,FINPROTECTION_IMP_PG_310_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $3.20 a-day poverty line (%, national, rural, urban)",,,pending_verification
+20,gho,indicator,xmart,NCD_CCS_CERVICALCANCERPGMCVG,NCD_CCS_CERVICALCANCERPGMCVG,Proportion of women aged 20-49 who report they were screened for cervical cancer,,,pending_verification
+20,gho,indicator,legacy,NLIS_NU_CA_115,NLIS_NU_CA_115,NLIS: Continued breastfeeding at 2 years in infants 20-23 months (%),,,pending_verification
+20,gho,indicator,legacy,ORALHEALTH_EDENTULISM_PREVALENCE,ORALHEALTH_EDENTULISM_PREVALENCE,Prevalence of edentulism in people 20+ years (%),,,pending_verification
+20,gho,indicator,legacy,SP_DYN_MRBF15,SP_DYN_MRBF15,Proportion of women aged 20-24 years who were married or in a union by age 15 (%),,,pending_verification
+20,gho,indicator,legacy,SP_DYN_MRBF18,SP_DYN_MRBF18,Proportion of women aged 20-24 years who were married or in a union by age 18 (%),,,pending_verification
+20,gho,indicator,legacy,TB_cc_prct,TB_cc_prct,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB.,,,pending_verification
+20,gho,indicator,legacy,TB_cc_prct_DRTB,TB_cc_prct_DRTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DR-TB.,,,pending_verification
+20,gho,indicator,legacy,TB_cc_prct_DSTB,TB_cc_prct_DSTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DS-TB.,,,pending_verification
+20,gho,indicator,legacy,TB_cc_prct_Q1,TB_cc_prct_Q1,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q1 (lowest) income or expenditure quantile.,,,pending_verification
+20,gho,indicator,legacy,TB_cc_prct_Q2,TB_cc_prct_Q2,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q2 income or expenditure quantile.,,,pending_verification
+20,gho,indicator,legacy,TB_cc_prct_Q3,TB_cc_prct_Q3,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q3 income or expenditure quantile.,,,pending_verification
+20,gho,indicator,legacy,TB_cc_prct_Q4,TB_cc_prct_Q4,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q4 income or expenditure quantile.,,,pending_verification
+20,gho,indicator,legacy,TB_cc_prct_Q5,TB_cc_prct_Q5,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q5 (highest) income or expenditure quantile.,,,pending_verification
+20,gho,indicator,xmart,TB_pcs_cc_prct,TB_pcs_cc_prct,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB,,,pending_verification
+20,gho,indicator,xmart,TB_pcs_risk_factors_or,TB_pcs_risk_factors_or,Risk factors associated with facing costs >20% of household income or expenditure due to TB,,,pending_verification
+20,gho,indicator,xmart,WCAH_POWMIU,WCAH_POWMIU,Percentage of women aged 20-24 who were married or in a union before age 15 and before age 18 (SDG 5.3.1),,,pending_verification
+20,gho,indicator,xmart,WCAH_POWMIU_15,WCAH_POWMIU_15,Proportion of women aged 20-24 years who were married or in a union before age 15 (SDG 5.3.1),,,pending_verification
+20,gho,indicator,xmart,WCAH_POWMIU_18,WCAH_POWMIU_18,Proportion of women aged 20-24 years who were married or in a union before age 18 (SDG 5.3.1),,,pending_verification
+20,gho,indicator,legacy,WHOSIS_000010,WHOSIS_000010,Adults aged &#8805; 20 years who are obese (%),,,pending_verification
+20,sdg,indicator,unsdg,5.3.1,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 15 and before age 18,,,pending_verification
+20,sdg,series,unsdg,SG_XPD_PR,1.b.1,Proportion of government spending which benefits the poorest 20 percent (%),,,pending_verification
+20,sdg,series,unsdg,SG_XPD_PR_EDUC,1.b.1,Proportion of government spending on education which benefits the poorest 20 percent (%),,,pending_verification
+20,sdg,series,unsdg,SG_XPD_PR_HLTH,1.b.1,Proportion of government spending on health which benefits the poorest 20 percent (%),,,pending_verification
+20,sdg,series,unsdg,SG_XPD_PR_SOC,1.b.1,Proportion of government spending on social transfers which benefits the poorest 20 percent (%),,,pending_verification
+20,sdg,series,unsdg,SP_DYN_MRBF15,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 15 (%),,,pending_verification
+20,sdg,series,unsdg,SP_DYN_MRBF18,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 18 (%),,,pending_verification
+200,ghe,cause,xmart,200,200,Acute hepatitis C,,,pending_verification
+200,sdg,series,unsdg,SI_RMT_COST,10.c.1,Average remittance costs of sending $200 to a receiving country as a proportion of the amount remitted (%),,,pending_verification
+200,sdg,series,unsdg,SI_RMT_COST_BC,10.c.1,Average remittance costs of sending $200 in a corridor as a proportion of the amount remitted (%),,,pending_verification
+200,sdg,series,unsdg,SI_RMT_COST_SC,10.c.1,SmaRT average remittance costs of sending $200 in a corridor as a proportion of the amount remitted (%),,,pending_verification
+200,sdg,series,unsdg,SI_RMT_COST_SND,10.c.1,Average remittance costs of sending $200 for a sending country as a proportion of the amount remitted (%),,,pending_verification
+2000,gho,indicator,xmart,MN_42,MN_42,"National policy/guidelines that recommends Kangaroo Mother Care for clinically stable newborns weighing 2000 g or less at birth, in health facilities",,,pending_verification
+2000,gho,indicator,legacy,R_afford_gdp,R_afford_gdp,Affordability - percentage of GDP per capita required to purchase 2000 cigarettes of the most sold brand,,,pending_verification
+2006,gho,indicator,legacy,MDG_0000000034,MDG_0000000034,"Antiretroviral therapy coverage among people with advanced HIV infection (%), WHO 2006 guidelines",,,pending_verification
+2006,gho,indicator,legacy,SA_0000001402,SA_0000001402,"Alcohol, estimate of five-year change in recorded per capita (15+) consumption 2006-2010",,,pending_verification
+2006,gho,indicator,legacy,SA_0000001402_ARCHIVED,SA_0000001402_ARCHIVED,"Alcohol, estimate of five-year change in recorded per capita (15+) consumption 2006-2010",,,pending_verification
+2009,gho,indicator,legacy,ODA_1,ODA_1,"Donor commitments (Million, constant 2009 US$)",,,pending_verification
+2009,gho,indicator,legacy,ODA_2,ODA_2,"Commitments to recipient countries (Million, constant 2009 US$)",,,pending_verification
+2009,gho,indicator,legacy,ODA_3,ODA_3,"Donor disbursements (Million, constant 2009 US$)",,,pending_verification
+2009,gho,indicator,legacy,ODA_4,ODA_4,"Disbursements to recipient countries (Million, constant 2009 US$)",,,pending_verification
+2010,gho,indicator,xmart,AGE_GS_INDDATA,AGE_GS_INDDATA,"Percentage of countries with cross-sectional, nationally representative, publicly available and anonymous individual level data on older persons and their health status and needs collected since 2010",,,pending_verification
+2010,gho,indicator,legacy,HIV_0000000022,HIV_0000000022,Estimated number of people eligible for antiretroviral therapy according to 2010 guidelines,,,pending_verification
+2010,gho,indicator,legacy,MDG_0000000033,MDG_0000000033,Antiretroviral therapy coverage among people with HIV infection eligible for ART according to 2010 guidelines (%),,,pending_verification
+2010,gho,indicator,legacy,SA_0000001402,SA_0000001402,"Alcohol, estimate of five-year change in recorded per capita (15+) consumption 2006-2010",,,pending_verification
+2010,gho,indicator,legacy,SA_0000001402_ARCHIVED,SA_0000001402_ARCHIVED,"Alcohol, estimate of five-year change in recorded per capita (15+) consumption 2006-2010",,,pending_verification
+2010,gho,indicator,legacy,SA_0000001797,SA_0000001797,"Licenses issued for production, change since 2010",,,pending_verification
+2010,gho,indicator,legacy,SA_0000001798,SA_0000001798,"Licenses issued for retail sale, change since 2010",,,pending_verification
+2010,gho,indicator,legacy,SA_0000001799,SA_0000001799,"Licenses issued for wholesale/distribution, change since 2010",,,pending_verification
+2011,sdg,series,unsdg,ER_BDY_ABT2NP,15.9.1,Countries that established national targets in accordance with Aichi Biodiversity Target 2 of the Strategic Plan for Biodiversity 2011-2020 in their National Biodiversity Strategy and Action Plans (1 = YES; 0 = NO),,,pending_verification
+2011,sdg,series,unsdg,ER_IAS_NBSAP,15.8.1,"National Biodiversity Strategy and Action Plan (NBSAP) targets alignment to Aichi Biodiversity target 9 set out in the Strategic Plan for Biodiversity 2011-2020 (1 = YES, 0 = NO)",,,pending_verification

@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+community,gho,indicator,legacy,HRH_06,HRH_06,Number of community health workers,,,pending_verification
+community,gho,indicator,legacy,HRH_22,HRH_22,Number of community and traditional health workers,,,pending_verification
+community,gho,indicator,legacy,HRH_29,HRH_29,Community and traditional health workers density (per 1000 population),,,pending_verification
+community,gho,indicator,legacy,HWF_0024,HWF_0024,Community Health Workers (number),,,pending_verification
+community,gho,indicator,legacy,IHRSPAR2_C10,IHRSPAR2_C10,Risk communication and community engagement (RCCE),,,pending_verification
+community,gho,indicator,legacy,MH_14,MH_14,"Community residential facilities (per 100,000)",,,pending_verification
+community,gho,indicator,legacy,MH_15,MH_15,"Beds in community residential facilities (per 100,000)",,,pending_verification
+community,gho,indicator,legacy,NCD_CCS_PA_POL_COMM_BASED,NCD_CCS_PA_POL_COMM_BASED,Existence of policy promoting physical activity: community-based and sports initiatives,,,pending_verification
+community,gho,indicator,legacy,NCD_CCS_palliative_home,NCD_CCS_palliative_home,General availability of palliative care in community or home-based care in the public health system,,,pending_verification
+community,gho,indicator,legacy,O_Avail_community,O_Avail_community,Treatment for tobacco dependence available in the community,,,pending_verification
+community,gho,indicator,legacy,O_Ins_community,O_Ins_community,Treatment for tobacco dependence in the community cost covered,,,pending_verification
+community,gho,indicator,legacy,RSUD_58,RSUD_58,Methadone provision in clinical and community-based settings,,,pending_verification
+community,gho,indicator,legacy,RSUD_59,RSUD_59,Buprenorphine provision in clinical and community-based settings,,,pending_verification
+community,gho,indicator,legacy,RSUD_60,RSUD_60,Buprenorphine/naloxone provision in clinical and community-based settings,,,pending_verification
+community,gho,indicator,legacy,SA_0000001712,SA_0000001712,Community-based interventions/projects involving stakeholders,,,pending_verification
+community,gho,indicator,legacy,SA_0000001722,SA_0000001722,Government support for community action,,,pending_verification
+community,gho,indicator,legacy,SA_0000001722_ARCHIVED,SA_0000001722_ARCHIVED,Government support for community action,,,pending_verification
+community,gho,indicator,legacy,SA_0000001723,SA_0000001723,Community-based interventions involving stakeholders,,,pending_verification
+community,gho,indicator,legacy,SA_0000001723_ARCHIVED,SA_0000001723_ARCHIVED,Community-based interventions involving stakeholders,,,pending_verification
+community,gho,indicator,legacy,SA_0000001724,SA_0000001724,National guidelines for implementing effective community-based interventions,,,pending_verification
+community,gho,indicator,legacy,SA_0000001724_ARCHIVED,SA_0000001724_ARCHIVED,National guidelines for implementing effective community-based interventions,,,pending_verification
+community,gho,indicator,legacy,TOBACCO_0000000365,TOBACCO_0000000365,Smoking cessation support is available in the community,,,pending_verification
+community,gho,indicator,legacy,WHS6_140,WHS6_140,Number of community health workers,,,pending_verification
+community,gho,indicator,legacy,WHS6_150,WHS6_150,Community health workers density (per 10 000 population),,,pending_verification
+comorbidities,gho,indicator,xmart,MERS_CASE_CUM_COM,MERS_CASE_CUM_COM,MERS Cases by Comorbidities (Cumulative),,,pending_verification
+comorbidities,gho,indicator,xmart,MERS_CFR_COM,MERS_CFR_COM,MERS Case Fatality Rate (Comorbidities),,,pending_verification
+companies,gho,indicator,legacy,E16_csr_promo_self,E16_csr_promo_self,Ban on tobacco companies/tobacco industry publicizing their “Corporate Social Responsibility” activities,,,pending_verification
+companies,gho,indicator,legacy,E17_csr_promo_others,E17_csr_promo_others,Ban on entities other than tobacco companies/tobacco industry publicizing the Corporate Social Responsibility activities of the tobacco companies,,,pending_verification
+companies,gho,indicator,legacy,E17b_csr_promo_self,E17b_csr_promo_self,Ban on tobacco companies/the tobacco industry publicizing their CSR activities,,,pending_verification
+companies,gho,indicator,legacy,E17c_csr_promo_others,E17c_csr_promo_others,Ban on entities other than tobacco companies/the tobacco industry publicizing the CSR activities of the tobacco companies/industry,,,pending_verification
+companies,gho,indicator,legacy,E18_csr_anti_tobacco_media,E18_csr_anti_tobacco_media,"Ban on tobacco companies funding or making contributions (including in-kind contributions) to smoking prevention media campaigns, including those directed at youth",,,pending_verification
+companies,gho,indicator,legacy,GOE_Q197,GOE_Q197,Country has national policy or strategy regulating the use of big data by private companies,,,pending_verification
+companies,gho,indicator,legacy,Rev_imp_other,Rev_imp_other,Annual tax revenues - import duties and all other taxes (excluding corporate taxes on tobacco companies),,,pending_verification
+companies,sdg,indicator,unsdg,12.6.1,12.6.1,Number of companies publishing sustainability reports,,,pending_verification
+companies,sdg,series,unsdg,EN_SCP_FRMN,12.6.1,"Number of companies publishing sustainability reports with disclosure by dimension, by level of requirement (Number)",,,pending_verification
+companion,gho,indicator,xmart,MN_16,MN_16,National policy/guideline that recommends the presence of a companion of choice during childbirth,,,pending_verification
+compared,sdg,indicator,unsdg,16.7.1,16.7.1,"Proportions of positions in national and local institutions, including (a) the legislatures; (b) the public service; and (c) the judiciary, compared to national distributions, by sex, age, persons with disabilities and population groups",,,pending_verification
+compared,sdg,series,unsdg,SG_DMK_JDC,16.7.1,Proportions of positions in the judiciary compared to national distributions (ratio),,,pending_verification
+compared,sdg,series,unsdg,SG_DMK_JDC_CNS,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Constitutional Court (ratio)",,,pending_verification
+compared,sdg,series,unsdg,SG_DMK_JDC_HGR,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Higher Courts (ratio)",,,pending_verification
+compared,sdg,series,unsdg,SG_DMK_JDC_LWR,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Lower Courts (ratio)",,,pending_verification
+compared,sdg,series,unsdg,SG_DMK_PSRVC,16.7.1,Proportions of positions in the public service compared to national distributions (ratio),,,pending_verification
+competencies,gho,indicator,legacy,GDO_q6x2_1,GDO_q6x2_1,Inclusion of basic dementia competencies in training of physicians,,,pending_verification
+competencies,gho,indicator,legacy,GDO_q6x2_2,GDO_q6x2_2,Inclusion of basic dementia competencies in training of specialists,,,pending_verification
+competencies,gho,indicator,legacy,GDO_q6x2_3,GDO_q6x2_3,Inclusion of basic dementia competencies in training of nurses,,,pending_verification
+competencies,gho,indicator,legacy,GDO_q6x2_4,GDO_q6x2_4,Inclusion of basic dementia competencies in training of pharmaceutical personnel,,,pending_verification
+competencies,gho,indicator,legacy,GDO_q6x2_5,GDO_q6x2_5,Inclusion of basic dementia competencies in training of social workers,,,pending_verification
+competencies,gho,indicator,legacy,GDO_q6x2_6,GDO_q6x2_6,Inclusion of basic dementia competencies in training of personal support workers,,,pending_verification
+competencies,gho,indicator,xmart,MN_51,MN_51,"National policy/guideline on education of midwifery care providers that includes competencies in pre-pregnancy and antenatal care, care during labour and birth, and ongoing care of women and newborns",,,pending_verification
+competency,gho,indicator,xmart,AGE_GS_COMFRAMGERIATRIC,AGE_GS_COMFRAMGERIATRIC,Percentage of countries with national competency frameworks for geriatrics care workers,,,pending_verification
+competency,gho,indicator,legacy,GOE_Q169,GOE_Q169,"To address patient safety and quality of care based on data quality, data transmission standards, or clinical competency criteria",,,pending_verification
+competent,sdg,indicator,unsdg,16.3.1,16.3.1,"Proportion of victims of (a) physical, (b) psychological and/or (c) sexual violence in the previous 12 months who reported their victimization to competent authorities or other officially recognized conflict resolution mechanisms",,,pending_verification
+competent,sdg,indicator,unsdg,16.4.2,16.4.2,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",,,pending_verification
+competent,sdg,series,unsdg,VC_ARM_SZTRACE,16.4.2,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",,,pending_verification
+competing,gho,indicator,legacy,GOE_Q140,GOE_Q140,Competing educational priorities,,,pending_verification
+competing,gho,indicator,legacy,GOE_Q162,GOE_Q162,Competing health system priorities,,,pending_verification
+complaints,gho,indicator,legacy,P15_complaints,P15_complaints,National smoking ban: CITIZEN COMPLAINTS AND INVESTIGATIONS,,,pending_verification
+complaints,gho,indicator,legacy,TOBACCO_0000000213,TOBACCO_0000000213,Citizen complaints and investigations,,,pending_verification
+complementary,gho,indicator,legacy,HWF_0023,HWF_0023,Traditional and Complementary Medicine Professionals (number),,,pending_verification
+complementary,gho,indicator,legacy,TRAD_MED_CHE_PROVIDER,TRAD_MED_CHE_PROVIDER,"Traditional, Complementary, and Integrative Medicine Current Health Expenditure by health care providers",,,pending_verification
+complementary,gho,indicator,legacy,TRAD_MED_CHE_SCHEME,TRAD_MED_CHE_SCHEME,"Traditional, Complementary, and Integrative Medicine Current Health Expenditure by financing schemes",,,pending_verification
+complementary,gho,indicator,legacy,TRAD_MED_HWF_DENSITY,TRAD_MED_HWF_DENSITY,"Traditional, Complementary, and Integrative Medicine Healthworkforce Density (per 10,000 population)",,,pending_verification
+complementary,gho,indicator,legacy,TRAD_MED_HWF_DIST,TRAD_MED_HWF_DIST,"Traditional, Complementary, and Integrative Medicine Healthworkforce Distribution",,,pending_verification
+complementary,gho,indicator,legacy,TRAD_MED_SHARE_CHE,TRAD_MED_SHARE_CHE,"Traditional, Complementary, and Integrative Medicine Share of Current Health Expenditure",,,pending_verification

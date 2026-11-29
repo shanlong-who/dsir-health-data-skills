@@ -1,0 +1,34 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+25,gho,indicator,xmart,FINPROTECTION_CATA_TOT_25_POP,FINPROTECTION_CATA_TOT_25_POP,Population with household expenditures on health > 25% of total household expenditure or income (%),,,pending_verification
+25,gho,indicator,legacy,FINPROTECTION_CATA_TOT_25_POP,FINPROTECTION_CATA_TOT_25_POP,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, reported data) (%)",,,pending_verification
+25,gho,indicator,legacy,NCD_BMI_25A,NCD_BMI_25A,"Overweight among adults, BMI ≥ 25 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+25,gho,indicator,legacy,NCD_BMI_25C,NCD_BMI_25C,"Overweight among adults, BMI ≥ 25 kg/m2 (crude estimate) (%)",,,pending_verification
+25,gho,indicator,legacy,PRISON_F1_BMI25_TOT,PRISON_F1_BMI25_TOT,In-prison people who have BMI >= 25 (number of prisoners who are overweight),,,pending_verification
+250,ghe,cause,xmart,250,250,Schistosomiasis,,,pending_verification
+260,ghe,cause,xmart,260,260,Leishmaniasis,,,pending_verification
+261,ghe,cause,xmart,261,261,Visceral leishmaniasis,,,pending_verification
+262,ghe,cause,xmart,262,262,Cutaneous and mucocutaneous leishmaniasis,,,pending_verification
+27,gho,indicator,xmart,CM_03,CM_03,Number of neonatal deaths (0 to 27 days),,,pending_verification
+270,ghe,cause,xmart,270,270,Lymphatic filariasis,,,pending_verification
+28,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS,Number of New COVID-19 cases (in the previous 28 days),,,pending_verification
+28,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,Number of New COVID-19 cases (in the previous 28 days per 100 000 population),,,pending_verification
+28,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_28DAYS,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_28DAYS,Percentage change in the new COVID-19 cases (in the last 28 days),,,pending_verification
+28,gho,indicator,xmart,COVID_DEATHS_NEW_PREVIOUS_28DAYS,COVID_DEATHS_NEW_PREVIOUS_28DAYS,Number of New COVID-19 deaths (in the previous 28 days),,,pending_verification
+28,gho,indicator,xmart,COVID_DEATHS_PERCENT_CHANGE_LAST_28DAYS,COVID_DEATHS_PERCENT_CHANGE_LAST_28DAYS,Percentage change in COVID-19 deaths (in the last 28 days),,,pending_verification
+28,gho,indicator,xmart,COVID_HOSP_LAST_28DAYS,COVID_HOSP_LAST_28DAYS,Number of hospitalizations due to SARS-CoV-2 in last 28 days,,,pending_verification
+28,gho,indicator,xmart,COVID_ICU_LAST_28DAYS,COVID_ICU_LAST_28DAYS,Number of ICU admissions due to SARS-CoV-2 in last 28 days,,,pending_verification
+28,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_LAST_28DAYS,COVID_VARIANT_COUNTRIES_LAST_28DAYS,Number of countries where SARS-CoV-2 variant is found (Last 28 days),,,pending_verification
+28,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_CHANGE_LAST_28DAYS,COVID_VARIANT_PREVALENCE_CHANGE_LAST_28DAYS,Percentage change in SARS-CoV-2 variant prevalence (%) (Last 28 days),,,pending_verification
+28,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_LAST_28DAYS,COVID_VARIANT_PREVALENCE_LAST_28DAYS,"Prevalence of SARS-CoV-2, by variant (Last 28 days)",,,pending_verification
+28,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_PREVIOUS_28DAYS,COVID_VARIANT_PREVALENCE_PREVIOUS_28DAYS,"Prevalence of SARS-CoV-2, by variant (Previous 28 days)",,,pending_verification
+28,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_LAST_28DAYS,COVID_VARIANT_SEQUENCES_LAST_28DAYS,"Number of sequences of the SARS-CoV-2, by variant (Last 28 days)",,,pending_verification
+28,gho,indicator,xmart,MERS_CASES_LAST_28DAYS,MERS_CASES_LAST_28DAYS,MERS Cases in the Last 28 Days,,,pending_verification
+28,gho,indicator,xmart,MERS_DEATHS_LAST_28DAYS,MERS_DEATHS_LAST_28DAYS,MERS Deaths in the Last 28 Days,,,pending_verification
+280,ghe,cause,xmart,280,280,Onchocerciasis,,,pending_verification
+285,ghe,cause,xmart,285,285,Cysticercosis,,,pending_verification
+29,gho,indicator,xmart,VC_VAW_SXVLN,VC_VAW_SXVLN,Proportion of young women and men aged 18-29 who experienced sexual violence by age 18 (SDG 16.2.3),,,pending_verification
+29,sdg,indicator,unsdg,16.2.3,16.2.3,Proportion of young women and men aged 18-29 years who experienced sexual violence by age 18,,,pending_verification
+29,sdg,series,unsdg,VC_VAW_SXVLN,16.2.3,"Proportion of population aged 18-29 years who experienced sexual violence by age 18, by sex (% of population aged 18-29)",,,pending_verification
+295,ghe,cause,xmart,295,295,Echinococcosis,,,pending_verification
+2g,sdg,series,unsdg,IT_MOB_2GNTWK,9.c.1,Proportion of population covered by at least a 2G mobile network (%),,,pending_verification
+2nd,gho,indicator,legacy,SDGIHR2021,SDGIHR2021,"International Health Regulations core capacity scores, SPAR version, 2nd edition",,,pending_verification

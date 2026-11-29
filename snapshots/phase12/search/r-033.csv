@@ -1,0 +1,56 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+rights,sdg,indicator,unsdg,14.b.1,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries,,,pending_verification
+rights,sdg,indicator,unsdg,16.10.1,16.10.1,"Number of verified cases of killing, kidnapping, enforced disappearance, arbitrary detention and torture of journalists, associated media personnel, trade unionists and human rights advocates in the previous 12 months",,,pending_verification
+rights,sdg,indicator,unsdg,16.8.1,16.8.1,Proportion of members and voting rights of developing countries in international organizations,,,pending_verification
+rights,sdg,indicator,unsdg,16.a.1,16.a.1,Existence of independent national human rights institutions in compliance with the Paris Principles,,,pending_verification
+rights,sdg,indicator,unsdg,16.b.1,16.b.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+rights,sdg,indicator,unsdg,5.a.1,5.a.1,"(a) Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex; and (b) share of women among owners or rights-bearers of agricultural land, by type of tenure",,,pending_verification
+rights,sdg,indicator,unsdg,5.a.2,5.a.2,Proportion of countries where the legal framework (including customary law) guarantees women’s equal rights to land ownership and/or control,,,pending_verification
+rights,sdg,indicator,unsdg,8.8.2,8.8.2,"Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation, by sex and migrant status",,,pending_verification
+rights,sdg,series,unsdg,AG_LND_LNDSTR,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of secure tenure rights to agricultural land (%),,,pending_verification
+rights,sdg,series,unsdg,ER_REG_SSFRAR,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries (level of implementation: 1 lowest to 5 highest),,,pending_verification
+rights,sdg,series,unsdg,SG_INT_VRTDEV,10.6.1,"Proportion of voting rights of developing countries in international organizations, by organization (%)",,,pending_verification
+rights,sdg,series,unsdg,SG_INT_VRTDEV,16.8.1,"Proportion of voting rights of developing countries in international organizations, by organization (%)",,,pending_verification
+rights,sdg,series,unsdg,SG_LGL_LNDFEMOD,5.a.2,Degree to which the legal framework (including customary law) guarantees women’s equal rights to land ownership and/or control (1=No evidence to 6=Highest levels of guarantees),,,pending_verification
+rights,sdg,series,unsdg,SG_NHR_CMPLNC,16.a.1,"Countries with National Human Rights Institutions in compliance with the Paris Principles (0 = No status; 1 = Status B, partially compliant; 2 = Status A, fully compliant)",,,pending_verification
+rights,sdg,series,unsdg,SG_NHR_IMPL,16.a.1,Proportion of countries with independent National Human Rights Institutions in compliance with the Paris Principles (%),,,pending_verification
+rights,sdg,series,unsdg,SL_LBR_NTLCPL,8.8.2,Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation,,,pending_verification
+rights,sdg,series,unsdg,SP_GNP_WNOWNS,5.a.1,"Share of women among owners or rights-bearers of agricultural land, by type of tenure (%)",,,pending_verification
+rights,sdg,series,unsdg,SP_LGL_LNDAGSEC,5.a.1,"Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex (%)",,,pending_verification
+rights,sdg,series,unsdg,SP_LGL_LNDDOC,1.4.2,"Proportion of people with legally recognized documentation of their rights to land out of total adult population, by sex (%)",,,pending_verification
+rights,sdg,series,unsdg,SP_LGL_LNDSEC,1.4.2,"Proportion of people who perceive their rights to land as secure out of total adult population, by sex (%)",,,pending_verification
+rights,sdg,series,unsdg,SP_LGL_LNDSTR,1.4.2,"Proportion of people with secure tenure rights to land out of total adult population, by sex (%)",,,pending_verification
+rights,sdg,series,unsdg,VC_VAW_MTUHRA,16.10.1,"Number of cases of killings of human rights defenders, journalists and trade unionists",,,pending_verification
+rights,sdg,series,unsdg,VC_VAW_MTUHRAN,16.10.1,"Countries with at least one verified case of killings of human rights defenders, journalists, and trade unionists (1 = YES, 0 = NO)",,,pending_verification
+rights,sdg,series,unsdg,VC_VOC_ENFDIS,16.10.1,"Number of cases of enforced disappearance of human rights defenders, journalists and trade unionists (Number)",,,pending_verification
+rights,sdg,series,unsdg,VC_VOC_ENFDISN,16.10.1,"Countries with at least one verified case of enforced disappearance of human rights defenders, journalists, and trade unionists (1 = YES, 0 = NO)",,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.1,2022_EV_6.1.1,"Have risk assessments been conducted? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.10,2022_EV_6.1.10,"Have risk assessments been conducted? [Runoff and solid waste from slaughterhouses (abattoirs), traditional markets and food processing plants.*]",,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.11,2022_EV_6.1.11,Have risk assessments been conducted? [Liquid and solid waste from intensive terrestrial animal production prior to use in agriculture],,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.12,2022_EV_6.1.12,Have risk assessments been conducted? [Liquid and solid waste from intensive aquatic animal production prior to use in agriculture],,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.13,2022_EV_6.1.13,Have risk assessments been conducted? [Human solid waste that may be used for agricultural purposes],,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.14,2022_EV_6.1.14,"Have risk assessments been conducted? [Overspray, drift, and leaching following pesticide applications ]",,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.15,2022_EV_6.1.15,"Have risk assessments been conducted? [Dust, drift, and leaching following fertilizer applications]",,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.16,2022_EV_6.1.16,"Have risk assessments been conducted? [Transnational and intercontinental transport and movement of food, goods, live animals and people ]",,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.17,2022_EV_6.1.17,"Have risk assessments been conducted? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.2,2022_EV_6.1.2,Have risk assessments been conducted? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.3,2022_EV_6.1.3,Have risk assessments been conducted? [Management of solid clinical waste from health facilities to be destroyed by incineration. ],,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.4,2022_EV_6.1.4,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.5,2022_EV_6.1.5,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.6,2022_EV_6.1.6,Have risk assessments been conducted? [Discharges from intensive terrestrial animal production (liquid and/or solid waste)],,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.7,2022_EV_6.1.7,Have risk assessments been conducted? [Discharges from intensive aquatic animal production (liquid and solid waste)],,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.8,2022_EV_6.1.8,Have risk assessments been conducted? [Wastewater discharges from manufacturing sites for antimicrobial agents (either as Active Pharmaceutical Ingredient (API) or finished products). ],,,pending_verification
+risk,gho,indicator,xmart,2022_EV_6.1.9,2022_EV_6.1.9,"Have risk assessments been conducted? [Disposal of food, plant or animal products contaminated with antimicrobial residues over the MRL (maximum residue limit) ]",,,pending_verification
+risk,gho,indicator,xmart,2022_OH_2.8.5,2022_OH_2.8.5,Country has laws or regulations that prohibits the use of antibiotics for growth promotion in terrestrial animals in the absence of risk analysis.,,,pending_verification
+risk,gho,indicator,legacy,GDO_q13x3,GDO_q13x3,Existence of at least one functioning risk reduction campaign,,,pending_verification
+risk,gho,indicator,legacy,GDO_q13x3x1,GDO_q13x3x1,Implementation level [national/subnational] of dementia risk reduction campaign,,,pending_verification
+risk,gho,indicator,legacy,GDO_q2x5_2,GDO_q2x5_2,Inclusion of dementia risk reduction as a specific action of the dementia plan,,,pending_verification
+risk,gho,indicator,legacy,GDO_q4x2_1,GDO_q4x2_1,Existence of standards/ guidelines/ protocols for prevention and risk reduction of dementia,,,pending_verification
+risk,gho,indicator,legacy,HIV_CONDOMUSE_PERCENT,HIV_CONDOMUSE_PERCENT,Condom use at last high-risk sex (percent),,,pending_verification
+risk,gho,indicator,legacy,IHR06,IHR06,Risk communication,,,pending_verification
+risk,gho,indicator,legacy,IHRSPAR2_C10,IHRSPAR2_C10,Risk communication and community engagement (RCCE),,,pending_verification
+risk,gho,indicator,legacy,IHRSPAR_CAPACITY10,IHRSPAR_CAPACITY10,Risk Communication (SPAR),,,pending_verification
+risk,gho,indicator,xmart,MALARIA_EST_INCIDENCE,MALARIA_EST_INCIDENCE,Malaria incidence (per 1000 population at risk),,,pending_verification
+risk,gho,indicator,legacy,MALARIA_EST_INCIDENCE,MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),,,pending_verification
+risk,gho,indicator,legacy,MDG_0000000015,MDG_0000000015,Prevalence of condom use by adults during higher-risk sex (15-49) (%),,,pending_verification
+risk,gho,indicator,legacy,NCD_CCS_ALC_SVY,NCD_CCS_ALC_SVY,"Has conducted a recent, national adult risk factor survey covering harmful alcohol use",,,pending_verification

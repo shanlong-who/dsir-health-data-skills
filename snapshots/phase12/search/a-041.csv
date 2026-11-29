@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+among,gho,indicator,legacy,TB_ps_prev_bc_100k_bysex,TB_ps_prev_bc_100k_bysex,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by sex.",,,pending_verification
+among,gho,indicator,legacy,TB_ps_prev_bc_100k_bysex_sp,TB_ps_prev_bc_100k_bysex_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by sex.",,,pending_verification
+among,gho,indicator,legacy,TB_ps_prev_bc_100k_sp,TB_ps_prev_bc_100k_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+among,gho,indicator,xmart,TB_ps_prev_sp_100k,TB_ps_prev_sp_100k,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear-positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+among,gho,indicator,legacy,TB_rdst_num,TB_rdst_num,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients.,,,pending_verification
+among,gho,indicator,legacy,TB_rdst_num_prct,TB_rdst_num_prct,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients expressed as percentage.,,,pending_verification
+among,gho,indicator,xmart,TB_sb_014_prct,TB_sb_014_prct,Percent of children among notified new and relapse TB cases,,,pending_verification
+among,gho,indicator,xmart,TB_sb_ep_prct,TB_sb_ep_prct,Percent of extrapulmonary among new and relapse TB cases,,,pending_verification
+among,gho,indicator,xmart,TB_sb_mf_ratio,TB_sb_mf_ratio,Male to Female ratio among new and relapse TB cases,,,pending_verification
+among,gho,indicator,xmart,TB_sb_ret_prct,TB_sb_ret_prct,Percent of retreated TB cases among all notified cases,,,pending_verification
+among,gho,indicator,xmart,TB_wrd_test_pos_num,TB_wrd_test_pos_num,positive results among the diagnostic tests performed using molecular WHO-recommended rapid diagnostic,,,pending_verification
+among,gho,indicator,xmart,TB_wrd_test_pos_prct,TB_wrd_test_pos_prct,Percentage of positive results among diagnostic tests performed using molecular WHO recommended rapid diagnostic tests,,,pending_verification
+among,gho,indicator,legacy,TOBACCO_0000000192,TOBACCO_0000000192,Prevalence of smoking any tobacco product among persons aged >= 15 years,,,pending_verification
+among,gho,indicator,legacy,TOBACCO_0000000344,TOBACCO_0000000344,Prevalence of current tobacco use among adolescents aged 13-15 years,,,pending_verification
+among,gho,indicator,legacy,VACCINECOVERAGE_DTP1,VACCINECOVERAGE_DTP1,Diphtheria tetanus toxoid and pertussis first-dose (DTP1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+among,gho,indicator,legacy,VACCINECOVERAGE_IPV1,VACCINECOVERAGE_IPV1,Inactivated first-dose polio vaccine (IPV1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+among,gho,indicator,legacy,VACCINECOVERAGE_YFV,VACCINECOVERAGE_YFV,Yellow fever vaccine (YFV) immunization coverage among 1-year olds (%),,,pending_verification
+among,gho,indicator,xmart,WCAH_HIVU14,WCAH_HIVU14,Number of new HIV infections among 0-14 year olds,,,pending_verification
+among,gho,indicator,xmart,WCAH_NNIHIV,WCAH_NNIHIV,Number of new HIV infections among adolescents aged 10-19 years,,,pending_verification
+among,gho,indicator,xmart,WCAH_SUTB,WCAH_SUTB,Prevalence of current tobacco use among adolescents,,,pending_verification
+among,gho,indicator,legacy,WHOSIS_000012,WHOSIS_000012,Prevalence of smoking any tobacco product among adults (&#8805;15 years) (%),,,pending_verification
+among,gho,indicator,legacy,WHOSIS_000013,WHOSIS_000013,Prevalence of current tobacco use among adolescents (13-15 years) (%),,,pending_verification
+among,gho,indicator,xmart,WHOSIS_000016,WHOSIS_000016,Mortality rate among children ages 5 to 9 years (per 1000 children aged 5),,,pending_verification
+among,gho,indicator,legacy,WHOSIS_000016,WHOSIS_000016,Mortality rate among children ages 5 to 9 years (per 1000 children aged 5),,,pending_verification
+among,gho,indicator,legacy,WHS2_164,WHS2_164,Distribution of causes of death among children aged <5 years (%) - Malaria,,,pending_verification
+among,gho,indicator,legacy,WHS2_165,WHS2_165,Distribution of causes of death among children aged <5 years (%) - Pneumonia,,,pending_verification
+among,gho,indicator,legacy,WHS2_166,WHS2_166,Distribution of causes of death among children aged <5 years (%) - Injuries,,,pending_verification
+among,gho,indicator,legacy,WHS2_167,WHS2_167,Distribution of causes of death among children aged <5 years (%) - Diarrhoea,,,pending_verification
+among,gho,indicator,legacy,WHS2_168,WHS2_168,Distribution of causes of death among children aged <5 years (%) - Measles,,,pending_verification
+among,gho,indicator,legacy,WHS2_170,WHS2_170,Distribution of causes of death among children aged <5 years (%) - HIV/AIDS,,,pending_verification
+among,gho,indicator,legacy,WHS2_171,WHS2_171,Distribution of causes of death among children aged <5 years (%) - Other diseases,,,pending_verification
+among,gho,indicator,legacy,WHS2_514,WHS2_514,Distribution of causes of death among children aged <5 years (%) - Prematurity,,,pending_verification
+among,gho,indicator,legacy,WHS2_515,WHS2_515,Distribution of causes of death among children aged <5 years (%) - Neonatal sepsis,,,pending_verification
+among,gho,indicator,legacy,WHS2_516,WHS2_516,Distribution of causes of death among children aged <5 years (%) - Congenital anomalies,,,pending_verification
+among,gho,indicator,legacy,WHS2_523,WHS2_523,Distribution of causes of death among children aged <5 years (%) - Birth asphyxia,,,pending_verification
+among,gho,indicator,xmart,WHS4_100,WHS4_100,Diphtheria-tetanus-pertussis (DTP3) immunization coverage among 1 year olds (%),dtp3,,published
+among,gho,indicator,legacy,WHS4_100,WHS4_100,Diphtheria tetanus toxoid and pertussis third-dose  (DTP3) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+among,gho,indicator,legacy,WHS4_111_AGE1519,WHS4_111_AGE1519,"Antenatal care coverage - at least one visit, among girls aged 15-19 (%)",,,pending_verification
+among,gho,indicator,xmart,WHS4_117,WHS4_117,Hepatitis B (HepB3) immunization coverage among 1-year-olds (%),,hepb3,no_observations
+among,gho,indicator,legacy,WHS4_117,WHS4_117,Hepatitis B (HepB3) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+among,gho,indicator,legacy,WHS4_129,WHS4_129,Hib (Hib3) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+among,gho,indicator,xmart,WHS4_543,WHS4_543,Baccille Calmette Guérin (BCG) immunization coverage among 1-year-olds (%),,,pending_verification
+among,gho,indicator,legacy,WHS4_543,WHS4_543,BCG immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+among,gho,indicator,legacy,WHS4_99,WHS4_99,Antiretroviral therapy coverage among HIV-infected pregnant women for PMTCT (%),,,pending_verification
+among,gho,indicator,legacy,WHS8_110,WHS8_110,Measles-containing-vaccine first-dose (MCV1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+among,gho,indicator,legacy,WHS9_85,WHS9_85,Literacy rate among adults aged >= 15 years (%),,,pending_verification
+among,gho,indicator,legacy,Yth_curr_cig_smoking,Yth_curr_cig_smoking,Prevalence of current cigarette smoking among adolescents (%),,,pending_verification
+among,gho,indicator,legacy,Yth_curr_e-cig,Yth_curr_e-cig,Prevalence of current e-cigarette use among adolescents (%),,,pending_verification
+among,gho,indicator,legacy,Yth_curr_smokeless,Yth_curr_smokeless,Prevalence of current smokeless tobacco use among adolescents (%),,,pending_verification
+among,gho,indicator,legacy,Yth_curr_tob_smoking,Yth_curr_tob_smoking,Prevalence of current tobacco smoking among adolescents (%),,,pending_verification
+among,gho,indicator,legacy,Yth_curr_tob_use,Yth_curr_tob_use,Prevalence of current tobacco use among adolescents (%),,,pending_verification
+among,gho,indicator,legacy,Yth_daily_cig_smoking,Yth_daily_cig_smoking,Prevalence of daily cigarette smoking among adolescents (%),,,pending_verification
+among,gho,indicator,legacy,Yth_daily_e-cig,Yth_daily_e-cig,Prevalence of daily e-cigarette use among adolescents (%),,,pending_verification
+among,gho,indicator,legacy,Yth_daily_smokeless,Yth_daily_smokeless,Prevalence of daily smokeless tobacco use among adolescents (%),,,pending_verification
+among,gho,indicator,legacy,Yth_daily_tob_smoking,Yth_daily_tob_smoking,Prevalence of daily tobacco smoking among adolescents (%),,,pending_verification
+among,gho,indicator,legacy,Yth_daily_tob_use,Yth_daily_tob_use,Prevalence of daily tobacco use among adolescents (%),,,pending_verification
+among,gho,indicator,legacy,bcgv,bcgv,BCG immunization coverage among one-year-olds (%),,,pending_verification
+among,gho,indicator,legacy,dptv,dptv,DTP3 immunization coverage among one-year-olds (%),,,pending_verification
+among,gho,indicator,legacy,fullv,fullv,Full immunization coverage among one-year-olds (%),,,pending_verification
+among,gho,indicator,legacy,mslv,mslv,Measles immunization coverage among one-year-olds (%),,,pending_verification
+among,gho,indicator,legacy,poliov,poliov,Polio immunization coverage among one-year-olds (%),,,pending_verification
+among,sdg,indicator,unsdg,10.1.1,10.1.1,Growth rates of household expenditure or income per capita among the bottom 40 per cent of the population and the total population,,,pending_verification
+among,sdg,indicator,unsdg,2.2.1,2.2.1,Prevalence of stunting (height for age <-2 standard deviation from the median of the World Health Organization (WHO) Child Growth Standards) among children under 5 years of age,,,pending_verification
+among,sdg,indicator,unsdg,2.2.2,2.2.2,"Prevalence of malnutrition (weight for height >+2 or <-2 standard deviation from the median of the WHO Child Growth Standards) among children under 5 years of age, by type (wasting and overweight)",,,pending_verification
+among,sdg,indicator,unsdg,3.a.1,3.a.1,Age-standardized prevalence of current tobacco use among persons aged 15 years and older,,,pending_verification
+among,sdg,indicator,unsdg,5.a.1,5.a.1,"(a) Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex; and (b) share of women among owners or rights-bearers of agricultural land, by type of tenure",,,pending_verification

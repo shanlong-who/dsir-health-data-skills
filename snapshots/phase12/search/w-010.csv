@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+were,gho,indicator,legacy,SP_DYN_MRBF18,SP_DYN_MRBF18,Proportion of women aged 20-24 years who were married or in a union by age 18 (%),,,pending_verification
+were,gho,indicator,xmart,TB_bacconf_num,TB_bacconf_num,People diagnosed with a new episode of pulmonary TB who were bacteriologically confirmed,,,pending_verification
+were,gho,indicator,xmart,TB_bacconf_prct,TB_bacconf_prct,Percentage of people diagnosed with a new episode of pulmonary TB who were bacteriologically confirmed,,,pending_verification
+were,gho,indicator,xmart,TB_dno_dist_km,TB_dno_dist_km,80% of samples referred for mWRD diagnostic testing (excluding on-site testing) were transported within a distance of,,,pending_verification
+were,gho,indicator,xmart,TB_fqr_num,TB_fqr_num,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+were,gho,indicator,xmart,TB_fqr_prct,TB_fqr_prct,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+were,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+were,gho,indicator,xmart,TB_hivtest_hivpos_prct,TB_hivtest_hivpos_prct,"Percentage of people diagnosed with a new episode of TB whose HIV status was documented, among them percentage of people who were HIV-positive.",,,pending_verification
+were,gho,indicator,xmart,TB_newinc_con_screen_prct,TB_newinc_con_screen_prct,Percentage of household contacts (or all close contacts) who were evaluated for TB (disease or infection),,,pending_verification
+were,gho,indicator,xmart,TB_newinc_rdx_prct,TB_newinc_rdx_prct,Percentage of people with TB who were initially tested with a WHO-recommended rapid test,,,pending_verification
+were,gho,indicator,xmart,TB_pcs_unemployed_prct,TB_pcs_unemployed_prct,Proportion of TB patients who were unemployed before TB and during TB episode,,,pending_verification
+were,gho,indicator,xmart,TB_plhiv_all_screen_prct,TB_plhiv_all_screen_prct,Percentage of people living with HIV who were screened for TB,,,pending_verification
+were,gho,indicator,xmart,TB_ppm_prevtx_prct,TB_ppm_prevtx_prct,"Percentage of household contacts (or all close contacts) of a positive TB case who were started on TB preventive treatment, out of those eligible",,,pending_verification
+were,gho,indicator,xmart,TB_ps_current_tx_bctb_pct,TB_ps_current_tx_bctb_pct,Percentage bacteriologically confirmed TB cases detected by the survey who were currently on TB treatment,,,pending_verification
+were,gho,indicator,xmart,TB_ps_nsympt_tb_pct,TB_ps_nsympt_tb_pct,Percentage of people who were symptom-screen negative among prevalent TB patients,,,pending_verification
+were,gho,indicator,xmart,WCAH_POWMIU,WCAH_POWMIU,Percentage of women aged 20-24 who were married or in a union before age 15 and before age 18 (SDG 5.3.1),,,pending_verification
+were,gho,indicator,xmart,WCAH_POWMIU_15,WCAH_POWMIU_15,Proportion of women aged 20-24 years who were married or in a union before age 15 (SDG 5.3.1),,,pending_verification
+were,gho,indicator,xmart,WCAH_POWMIU_18,WCAH_POWMIU_18,Proportion of women aged 20-24 years who were married or in a union before age 18 (SDG 5.3.1),,,pending_verification
+were,gho,indicator,xmart,WCAH_SBOMD30D,WCAH_SBOMD30D,Proportion of students who were bullied on one or more days during the past 30 days,,,pending_verification
+were,gho,indicator,xmart,WCAH_SPFOM12M,WCAH_SPFOM12M,Proportion of students who were in a physical fight one or more times during the past 12 months,,,pending_verification
+were,sdg,indicator,unsdg,16.5.1,16.5.1,"Proportion of persons who had at least one contact with a public official and who paid a bribe to a public official, or were asked for a bribe by those public officials, during the previous 12 months",,,pending_verification
+were,sdg,indicator,unsdg,16.5.2,16.5.2,"Proportion of businesses that had at least one contact with a public official and that paid a bribe to a public official, or were asked for a bribe by those public officials during the previous 12 months",,,pending_verification
+were,sdg,indicator,unsdg,5.3.1,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 15 and before age 18,,,pending_verification
+were,sdg,series,unsdg,SP_DYN_MRBF15,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 15 (%),,,pending_verification
+were,sdg,series,unsdg,SP_DYN_MRBF18,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 18 (%),,,pending_verification
+were,sdg,series,unsdg,VC_DSR_PDAN,1.5.1,Number of people whose damaged dwellings were attributed to disasters (number),,,pending_verification
+were,sdg,series,unsdg,VC_DSR_PDAN,11.5.1,Number of people whose damaged dwellings were attributed to disasters (number),,,pending_verification
+were,sdg,series,unsdg,VC_DSR_PDAN,13.1.1,Number of people whose damaged dwellings were attributed to disasters (number),,,pending_verification
+were,sdg,series,unsdg,VC_DSR_PDLN,1.5.1,"Number of people whose livelihoods were disrupted or destroyed, attributed to disasters (number)",,,pending_verification
+were,sdg,series,unsdg,VC_DSR_PDLN,11.5.1,"Number of people whose livelihoods were disrupted or destroyed, attributed to disasters (number)",,,pending_verification
+were,sdg,series,unsdg,VC_DSR_PDLN,13.1.1,"Number of people whose livelihoods were disrupted or destroyed, attributed to disasters (number)",,,pending_verification
+were,sdg,series,unsdg,VC_DSR_PDYN,1.5.1,Number of people whose destroyed dwellings were attributed to disasters (number),,,pending_verification
+were,sdg,series,unsdg,VC_DSR_PDYN,11.5.1,Number of people whose destroyed dwellings were attributed to disasters (number),,,pending_verification
+were,sdg,series,unsdg,VC_DSR_PDYN,13.1.1,Number of people whose destroyed dwellings were attributed to disasters (number),,,pending_verification
+wetlands,sdg,series,unsdg,EN_WBE_HMWTL,6.6.1,Extent of human made wetlands (square kilometres),,,pending_verification
+wetlands,sdg,series,unsdg,EN_WBE_INWTL,6.6.1,Extent of inland wetlands (square kilometres),,,pending_verification
+wetlands,sdg,series,unsdg,EN_WBE_WTLN,6.6.1,Wetlands area (square kilometres),,,pending_verification
+wetlands,sdg,series,unsdg,EN_WBE_WTLP,6.6.1,Wetlands area (% of total land area),,,pending_verification
+when,gho,indicator,legacy,GOE_Q175,GOE_Q175,Which allows individuals electronic access to their own health-related data when held in an EHR,,,pending_verification
+when,gho,indicator,legacy,GOE_Q176,GOE_Q176,Which allows individuals to demand that their own data be corrected when held in an EHR if it is known to be inaccurate,,,pending_verification
+when,gho,indicator,xmart,MN_48,MN_48,National policy/guideline for treatment of young infants (0-59 days) with possible serious bacterial infection at primary health care facility when referral is not feasible,,,pending_verification
+when,gho,indicator,legacy,W21_emissions_A,W21_emissions_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+when,gho,indicator,legacy,W21_emissions_B,W21_emissions_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+when,gho,indicator,legacy,W21_emissions_quant_A,W21_emissions_quant_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+when,gho,indicator,legacy,W21_emissions_quant_B,W21_emissions_quant_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+when,gho,indicator,legacy,W21_emissions_quant_C,W21_emissions_quant_C,Smokeless tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+where,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_CUMULATIVE,COVID_VARIANT_COUNTRIES_CUMULATIVE,Number of countries where SARS-CoV-2 variant is found (Cumulative),,,pending_verification
+where,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_LAST_28DAYS,COVID_VARIANT_COUNTRIES_LAST_28DAYS,Number of countries where SARS-CoV-2 variant is found (Last 28 days),,,pending_verification
+where,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_PER_WEEK,COVID_VARIANT_COUNTRIES_PER_WEEK,Number of countries where SARS-CoV-2 variant is found (Per Week),,,pending_verification
+where,gho,indicator,legacy,GDO_q3x3a_4,GDO_q3x3a_4,Existence of legislation to promote monitoring of human rights conditions of people with dementia in facilities where they reside,,,pending_verification
+where,gho,indicator,legacy,GOE_Q104_3,GOE_Q104_3,Enabling access to education where learning facilities are limited,,,pending_verification
+where,gho,indicator,legacy,GOE_Q119_3,GOE_Q119_3,Enabling access to education where learning facilities are limited,,,pending_verification
+where,gho,indicator,legacy,HIV_0000000027,HIV_0000000027,"HIV tests performed where results were received by a person (testing volume), reported number",,,pending_verification
+where,gho,indicator,legacy,HIV_0000000028,HIV_0000000028,"HIV tests performed where results were received by a person (testing volume), estimated number per 1000 population",,,pending_verification
+where,gho,indicator,legacy,HIV_0000000029,HIV_0000000029,"HIV tests performed where results were received by a person (testing volume), reporting period",,,pending_verification
+where,gho,indicator,xmart,PHYSICALACTIVITY_REGION,PHYSICALACTIVITY_REGION,Countries in region where physical activity-related law or policy exists(%),,,pending_verification
+where,sdg,indicator,unsdg,5.a.2,5.a.2,Proportion of countries where the legal framework (including customary law) guarantees women’s equal rights to land ownership and/or control,,,pending_verification
+whether,gho,indicator,legacy,GOE_Q170,GOE_Q170,To protect privacy of personally identifiable data of individuals irrespective of whether it is paper or digital format,,,pending_verification

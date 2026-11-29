@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+clinical,gho,indicator,xmart,2022_EV_6.2.3,2022_EV_6.2.3,Are there legislation and/or regulation and policies to mitigate risks? [Management of solid clinical waste from health facilities to be destroyed by incineration. ],,,pending_verification
+clinical,gho,indicator,xmart,2022_HH_3.4.5,2022_HH_3.4.5,Continuity of services for clinical bacteriology labs - mechanism to report stockouts,,,pending_verification
+clinical,gho,indicator,xmart,2022_HH_3.4.6,2022_HH_3.4.6,Standardized AST guidelines used by the National Reference Bacteriology/AST Laboratory (NRBL) and by clinical bacteriology laboratories at all levels of the public health system,,,pending_verification
+clinical,gho,indicator,xmart,CH_30,CH_30,National clinical standards for the management of children with severe illness in hospitals,,,pending_verification
+clinical,gho,indicator,legacy,GDO_q16x1x1_1,GDO_q16x1x1_1,Data sources used to routinely monitor people with dementia (Clinical records),,,pending_verification
+clinical,gho,indicator,legacy,GDO_q18x2x3_2,GDO_q18x2x3_2,"Total expenditure on dementia clinical/translational research (local currency, self-report)",,,pending_verification
+clinical,gho,indicator,legacy,GOE_Q169,GOE_Q169,"To address patient safety and quality of care based on data quality, data transmission standards, or clinical competency criteria",,,pending_verification
+clinical,gho,indicator,legacy,PRISON_B20_CLINICALREP,PRISON_B20_CLINICALREP,In-prison clinical health records,,,pending_verification
+clinical,gho,indicator,legacy,RSUD_58,RSUD_58,Methadone provision in clinical and community-based settings,,,pending_verification
+clinical,gho,indicator,legacy,RSUD_59,RSUD_59,Buprenorphine provision in clinical and community-based settings,,,pending_verification
+clinical,gho,indicator,legacy,RSUD_60,RSUD_60,Buprenorphine/naloxone provision in clinical and community-based settings,,,pending_verification
+clinical,gho,indicator,legacy,RSUD_81,RSUD_81,Clinical supervision of health care staff,,,pending_verification
+clinical,gho,indicator,legacy,SA_0000001772,SA_0000001772,Clinical guidelines for brief interventions,,,pending_verification
+clinical,gho,indicator,legacy,SA_0000001772_ARCHIVED,SA_0000001772_ARCHIVED,Clinical guidelines for brief interventions,,,pending_verification
+clinical,gho,indicator,xmart,VAW_clinicalguideline,VAW_clinicalguideline,Existence of clinical guidelines or protocols to guide health sector response to VAW,,,pending_verification
+clinically,gho,indicator,xmart,MN_42,MN_42,"National policy/guidelines that recommends Kangaroo Mother Care for clinically stable newborns weighing 2000 g or less at birth, in health facilities",,,pending_verification
+clinically,gho,indicator,legacy,TB_new_clindx,TB_new_clindx,"New or unknown treatment history cases: Pulmonary, clinically diagnosed",,,pending_verification
+clinically,gho,indicator,xmart,TB_notif_num,TB_notif_num,"Number of people diagnosed with TB (All, new and relapse, new and relapse bacteriologically confirmed, new and relapse clinically diagnosed, new and relapse extrapulmonary",,,pending_verification
+clinically,gho,indicator,legacy,TB_notif_num_newrel_clindx,TB_notif_num_newrel_clindx,Number of people diagnosed with new episode of pulmonary TB who are clinically diagnosed.,,,pending_verification
+clinically,gho,indicator,legacy,TB_ret_rel_clindx,TB_ret_rel_clindx,"Relapse cases: Pulmonary, clinically diagnosed",,,pending_verification
+clinicians,gho,indicator,xmart,AD_17,AD_17,Continuous professional education system in place for primary health-care clinicians and/or nurses to receive specific training for adolescent health,,,pending_verification
+clinicians,gho,indicator,xmart,RH_11,RH_11,Continuous professional education system in place for primary health-care clinicians and/or nurses to receive specific training for sexual and reproductive health care,,,pending_verification
+clinics,gho,indicator,legacy,O_Avail_hlthSPACEclin,O_Avail_hlthSPACEclin,Treatment for tobacco dependence available in health clinics or other primary care facilities,,,pending_verification
+clinics,gho,indicator,legacy,O_Avail_hlth_clin,O_Avail_hlth_clin,Treatment for tobacco dependence available in health clinics or other primary care facilities,,,pending_verification
+clinics,gho,indicator,legacy,O_Ins_hlth_clin,O_Ins_hlth_clin,Treatment for tobacco dependence in health clinics or other primary care facilities cost covered,,,pending_verification
+clinics,gho,indicator,legacy,TOBACCO_0000000363,TOBACCO_0000000363,Smoking cessation support is available in health clinics or other primary care facilities,,,pending_verification
+close,gho,indicator,xmart,TB_newinc_con_screen_prct,TB_newinc_con_screen_prct,Percentage of household contacts (or all close contacts) who were evaluated for TB (disease or infection),,,pending_verification
+close,gho,indicator,xmart,TB_ppm_prevtx_prct,TB_ppm_prevtx_prct,"Percentage of household contacts (or all close contacts) of a positive TB case who were started on TB preventive treatment, out of those eligible",,,pending_verification
+close,gho,indicator,xmart,TB_prevtx_cmplt_prct,TB_prevtx_cmplt_prct,Percentage of household contacts (or all close contacts) who completed TB preventive treatment during the reporting period,,,pending_verification
+cluster,ghe,cause,xmart,120,120,Childhood-cluster diseases,,,pending_verification
+cm_01,gho,indicator,xmart,CM_01,CM_01,Number of deaths among children under-five,,,pending_verification
+cm_01,gho,indicator,legacy,CM_01,CM_01,Number of under-five deaths,,,pending_verification
+cm_02,gho,indicator,xmart,CM_02,CM_02,Number of infant deaths (between birth and 11 months),,,pending_verification
+cm_02,gho,indicator,legacy,CM_02,CM_02,Number of infant deaths,,,pending_verification
+cm_03,gho,indicator,xmart,CM_03,CM_03,Number of neonatal deaths (0 to 27 days),,,pending_verification
+cm_03,gho,indicator,legacy,CM_03,CM_03,Number of neonatal deaths,,,pending_verification
+cm_04,gho,indicator,xmart,CM_04,CM_04,Number of deaths among children ages 5 to 9 years,,,pending_verification
+cm_04,gho,indicator,legacy,CM_04,CM_04,Number of deaths among children ages 5 to 9 years,,,pending_verification
+co,gho,indicator,xmart,HEP_GAM_VOLTRON,HEP_GAM_VOLTRON,"Hepatitis, HIV Co-infection",,,pending_verification
+co,gho,indicator,legacy,SOCIETAL_DIALOGUE_HEALTH_AGENDA,SOCIETAL_DIALOGUE_HEALTH_AGENDA,Country uses societal dialogue as a mechanism for prioritizing and co-shaping the health agenda,,,pending_verification
+co,gho,indicator,legacy,TB_hiv_cpt_pct,TB_hiv_cpt_pct,HIV-positive TB patients on CPT (co-trimoxazole preventive therapy) (%),,,pending_verification
+co2,sdg,indicator,unsdg,9.4.1,9.4.1,CO2 emission per unit of value added,,,pending_verification
+co2,sdg,series,unsdg,EN_ATM_CO2GDP,9.4.1,Carbon dioxide emissions per unit of GDP PPP (kilogrammes of CO2 per constant 2021 United States dollars),,,pending_verification
+co2,sdg,series,unsdg,EN_ATM_CO2MVA,9.4.1,Carbon dioxide emissions from manufacturing industries per unit of manufacturing value added (kilogrammes of CO2 per constant 2020 United States dollars),,,pending_verification
+co2,sdg,series,unsdg,EN_ATM_GHGT_WLU,13.2.2,Total greenhouse gas emissions with LULUCF (Mt CO₂ equivalent),,,pending_verification
+co2,sdg,series,unsdg,EN_ATM_GHGT_WOLU,13.2.2,Total greenhouse gas emissions without LULUCF (Mt CO₂ equivalent),,,pending_verification
+coastal,sdg,indicator,unsdg,14.1.1,14.1.1,(a) Index of coastal eutrophication; and (b) plastic debris density,,,pending_verification
+coastal,sdg,series,unsdg,EN_MAR_COEUPO,14.1.1,Indicator for Coastal Eutrophication Potential (ICEP) (kilograms of carbon from algae biomass per sq. km. of river basin area per day),,,pending_verification
+coastal,sdg,series,unsdg,EN_MAR_DSI,14.1.1,Coastal eutrophication: Dissolved silica (DSi) (kilograms of silica from algae biomass per sq. km. of river basin area per day),,,pending_verification
+coastal,sdg,series,unsdg,EN_MAR_DSI_MML,14.1.1,Coastal Eutrophication: Total Dissolved Silica (micromole per liter),,,pending_verification
+coastal,sdg,series,unsdg,EN_MAR_TN,14.1.1,Coastal eutrophication: Total Nitrogen (TN) (kilograms of nitrogen from algae biomass per sq. km. of river basin area per day),,,pending_verification
+coastal,sdg,series,unsdg,EN_MAR_TN_MML,14.1.1,Coastal Eutrophication: Total Nitrogen (micromole per liter),,,pending_verification
+coastal,sdg,series,unsdg,EN_MAR_TP,14.1.1,Coastal eutrophication: Total Phosphorus (TP) (kilograms of phosphorus from algae biomass per sq. km. of river basin area per day),,,pending_verification
+coastal,sdg,series,unsdg,EN_MAR_TP_MML,14.1.1,Coastal Eutrophication: Total Phosphorus (micromole per liter),,,pending_verification
+cocaine,ghe,cause,xmart,872,872,Cocaine use disorders,,,pending_verification
+codes,sdg,indicator,unsdg,16.6.1,16.6.1,"Primary government expenditures as a proportion of original approved budget, by sector (or by budget codes or similar)",,,pending_verification
+coercieve,gho,indicator,legacy,GDO_q3x3b_1,GDO_q3x3b_1,Existence of legislation to end coercieve practices for people with dementia,,,pending_verification
+coherence,sdg,indicator,unsdg,17.14.1,17.14.1,Number of countries with mechanisms in place to enhance policy coherence of sustainable development,,,pending_verification
+coherence,sdg,series,unsdg,SG_CPA_SDEVP,17.14.1,Mechanisms in place to enhance policy coherence for sustainable development (%),,,pending_verification
+cohort,gho,indicator,xmart,AGE_GS_SURVEYDATA,AGE_GS_SURVEYDATA,"Percentage of countries with longitudinal, nationally representative surveys (cohort or panel) on older persons and their health status and needs available in the public domain",,,pending_verification
+cohort,gho,indicator,legacy,CHILDMORT10TO19,CHILDMORT10TO19,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+cohort,gho,indicator,xmart,MORTADO,MORTADO,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+cohort,gho,indicator,legacy,MORTADO,MORTADO,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+cohort,gho,indicator,legacy,SDGHPVRECEIVED,SDGHPVRECEIVED,HPV immunization coverage estimates among primary target cohort (9-14 years old girls) (%),,,pending_verification
+cohort,gho,indicator,legacy,SE_PRM_PRSL_ZS,SE_PRM_PRSL_ZS,Persistence to last grade of primary (% of cohort),,,pending_verification
+cohort,gho,indicator,xmart,TB_sb_not_to_num,TB_sb_not_to_num,TB notification VS treatment outcome cohort,,,pending_verification

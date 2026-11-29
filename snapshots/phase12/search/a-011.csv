@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+administrative,gho,indicator,xmart,AGE_GS_HUMANLEGAL,AGE_GS_HUMANLEGAL,"Percentage of countries with specific legal, administrative, or other effective remedies (anti-discrimination body; national human rights institution) to older persons who have been subject to discrimination",,,pending_verification
+administrative,gho,indicator,legacy,GDO_q16x1x1_3,GDO_q16x1x1_3,Data sources used to routinely monitor people with dementia (Administrative data),,,pending_verification
+administrative,gho,indicator,xmart,TB_dno_hf_num,TB_dno_hf_num,Health facilities and diagnostic testing coverage by administrative areas,,,pending_verification
+administrative,sdg,indicator,unsdg,15.6.1,15.6.1,"Number of countries that have adopted legislative, administrative and policy frameworks to ensure fair and equitable sharing of benefits",,,pending_verification
+administrative,sdg,indicator,unsdg,6.b.1,6.b.1,Proportion of local administrative units with established and operational policies and procedures for participation of local communities in water and sanitation management,,,pending_verification
+administrative,sdg,series,unsdg,ER_CBD_ABSCLRHS,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported to the Access and Benefit-Sharing Clearing-House (1 = YES; 0 = NO)",,,pending_verification
+administrative,sdg,series,unsdg,ER_CBD_ORSPGRFA,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported through the Online Reporting System on Compliance of the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO)",,,pending_verification
+admission,gho,indicator,xmart,MERS_CASES_CUM_ADM,MERS_CASES_CUM_ADM,MERS Cases by admission (Cumulative),,,pending_verification
+admissions,gho,indicator,legacy,ABORTION_ADMISSIONS,ABORTION_ADMISSIONS,Abortion admissions per 1000 women of reproductive age,,,pending_verification
+admissions,gho,indicator,xmart,COVID_ICU_LAST_28DAYS,COVID_ICU_LAST_28DAYS,Number of ICU admissions due to SARS-CoV-2 in last 28 days,,,pending_verification
+admissions,gho,indicator,xmart,COVID_NEW_ICU,COVID_NEW_ICU,Number of new ICU admissions due to SARS-CoV-3,,,pending_verification
+admissions,gho,indicator,legacy,GDO_q16x2_1,GDO_q16x2_1,Availability of routine hospital admissions records for people with dementia for monitoring purposes,,,pending_verification
+admissions,gho,indicator,legacy,GDO_q9x1_5,GDO_q9x1_5,"Total dementia hospital admissions (per 100,000)",,,pending_verification
+admissions,gho,indicator,xmart,ICU_RATE_HOSP_PER1000,ICU_RATE_HOSP_PER1000,Rate of ICU admissions due to SARS-CoV-2 (per 1000),,,pending_verification
+admissions,gho,indicator,legacy,MH_19,MH_19,"Mental hospital admissions (per 100,000)",,,pending_verification
+admissions,gho,indicator,legacy,MH_24,MH_24,"Mental health units in general hospitals admissions (per 100,000)",,,pending_verification
+admissions,gho,indicator,legacy,OBGYN_ADMISSIONS_ABORTION,OBGYN_ADMISSIONS_ABORTION,Obstetric and gynaecological admissions owing to abortion,,,pending_verification
+admissions,gho,indicator,legacy,SA_0000001468,SA_0000001468,"Treatment admissions (inpatient), alcohol dependence, per 100,000",,,pending_verification
+admissions,gho,indicator,legacy,SA_0000001469,SA_0000001469,"Treatment admissions (inpatient), alcoholic psychosis, per 100,000",,,pending_verification
+admitted,gho,indicator,legacy,PRISON_A4_NEWPRISONERS_PER100KPOP,PRISON_A4_NEWPRISONERS_PER100KPOP,Number of people newly-admitted to prison (per 100 000 inhabitants),,,pending_verification
+adolescent,gho,indicator,xmart,AD_07,AD_07,Strategic plan exists for adolescent health and well-being,,,pending_verification
+adolescent,gho,indicator,xmart,AD_15,AD_15,At least one designated full-time person for the national adolescent health/well-being programme,,,pending_verification
+adolescent,gho,indicator,xmart,AD_16,AD_16,Regular government budget allocation to support the national adolescent health/well-being programme,,,pending_verification
+adolescent,gho,indicator,xmart,AD_17,AD_17,Continuous professional education system in place for primary health-care clinicians and/or nurses to receive specific training for adolescent health,,,pending_verification
+adolescent,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+adolescent,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+adolescent,gho,indicator,xmart,AD_DALY_TOP20,AD_DALY_TOP20,Adolescent DALYs - top 20 causes (global and regions),,,pending_verification
+adolescent,gho,indicator,xmart,AD_DALY_TOP5,AD_DALY_TOP5,Adolescent DALYs ranking - top 5 causes (country),,,pending_verification
+adolescent,gho,indicator,xmart,AD_MORT_TOP20,AD_MORT_TOP20,Adolescent mortality rate - top 20 causes (global and regions),,,pending_verification
+adolescent,gho,indicator,xmart,AD_MORT_TOP5,AD_MORT_TOP5,Adolescent mortality ranking - top 5 causes (country),,,pending_verification
+adolescent,gho,indicator,xmart,AD_prog_computed,AD_prog_computed,National adolescent health programme,,,pending_verification
+adolescent,gho,indicator,xmart,CC_20_e,CC_20_e,National quality of care standards and protocols for delivery of services in health facilities developed for adolescent health,,,pending_verification
+adolescent,gho,indicator,legacy,CHILDMORT10TO19,CHILDMORT10TO19,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+adolescent,gho,indicator,xmart,MDG_0000000003,MDG_0000000003,Adolescent birth rate (per 1000 women),,,pending_verification
+adolescent,gho,indicator,legacy,MDG_0000000003,MDG_0000000003,Adolescent birth rate (per 1000 women),,,pending_verification
+adolescent,gho,indicator,xmart,MORTADO,MORTADO,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+adolescent,gho,indicator,legacy,MORTADO,MORTADO,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+adolescent,gho,indicator,xmart,POP_ADL,POP_ADL,Adolescent population (thousands),,,pending_verification
+adolescent,gho,indicator,xmart,POP_ADLPCT,POP_ADLPCT,Adolescent population as percentage of total population,,,pending_verification
+adolescent,gho,indicator,legacy,Youth_survey_title,Youth_survey_title,Title of most recent adolescent survey,,,pending_verification
+adolescent,gho,indicator,legacy,Youth_svy_age_range,Youth_svy_age_range,Age range of most recent adolescent survey,,,pending_verification
+adolescent,gho,indicator,legacy,Youth_svy_national,Youth_svy_national,Representativeness of most recent adolescent survey,,,pending_verification
+adolescent,gho,indicator,legacy,Youth_svy_yr,Youth_svy_yr,Year of most recent adolescent survey,,,pending_verification
+adolescent,gho,indicator,legacy,asfr1,asfr1,Adolescent fertility rate (per 1000 women aged 15-19 years),,,pending_verification
+adolescent,sdg,indicator,unsdg,3.7.2,3.7.2,"Adolescent birth rate (aged 10-14 years; aged 15-19 years) per 1,000 women in that age group",,,pending_verification
+adolescent,sdg,series,unsdg,SP_DYN_ADKL,3.7.2,"Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)",sdg_adolescent_births,sdg_adolescent_births,published
+adolescents,gho,indicator,xmart,AD_09,AD_09,National standards for delivery of health services to adolescents,,,pending_verification
+adolescents,gho,indicator,xmart,AD_10,AD_10,Implementation of national standards for delivery of health services to adolescents is being monitored,,,pending_verification
+adolescents,gho,indicator,xmart,AD_11,AD_11,National standards for delivery of health services to adolescents include clearly defined comprehensive package of health services,,,pending_verification
+adolescents,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+adolescents,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+adolescents,gho,indicator,xmart,AD_23_b,AD_23_b,National policy/law to regulate the marketing of alcohol to adolescents,,,pending_verification
+adolescents,gho,indicator,xmart,AD_CGSM,AD_CGSM,Prevalence of current cigarette smoking among adolescents,,,pending_verification
+adolescents,gho,indicator,xmart,AD_MORT_ALL,AD_MORT_ALL,All-cause mortality rate for adolescents aged 10-19 years,,,pending_verification
+adolescents,gho,indicator,xmart,CC_25_a,CC_25_a,User fee exemptions for outpatient care visits for adolescents,,,pending_verification
+adolescents,gho,indicator,xmart,CC_25_b,CC_25_b,User fee exemptions for inpatient care visits for adolescents,,,pending_verification
+adolescents,gho,indicator,xmart,CC_25_h,CC_25_h,User fee exemptions for HPV vaccination for adolescents,,,pending_verification
+adolescents,gho,indicator,xmart,DEATHADO,DEATHADO,Number of deaths among adolescents (10 to 19 years of age),,,pending_verification
+adolescents,gho,indicator,legacy,DEATHADO,DEATHADO,Number of deaths among adolescents (10 to 19 years of age),,,pending_verification
+adolescents,gho,indicator,legacy,M4_youth_recent,M4_youth_recent,Most recent school-based survey among adolescents was recent (in the past 5 years),,,pending_verification
+adolescents,gho,indicator,legacy,M5_youth_representative,M5_youth_representative,Most recent school-based survey among adolescents was representative of the national population,,,pending_verification

@@ -1,0 +1,69 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+smoking,gho,indicator,legacy,P15_complaints,P15_complaints,National smoking ban: CITIZEN COMPLAINTS AND INVESTIGATIONS,,,pending_verification
+smoking,gho,indicator,legacy,P1_compliance,P1_compliance,Compliance of ban on smoking in HEALTH-CARE FACILITIES,,,pending_verification
+smoking,gho,indicator,legacy,P1_healthcare,P1_healthcare,National smoking ban in HEALTH-CARE FACILITIES,,,pending_verification
+smoking,gho,indicator,legacy,P2_compliance,P2_compliance,Compliance of ban on smoking in EDUCATIONAL FACILITIES EXCEPT UNIVERSITIES,,,pending_verification
+smoking,gho,indicator,legacy,P2_education,P2_education,National smoking ban in EDUCATIONAL FACILITIES EXCEPT UNIVERSITIES,,,pending_verification
+smoking,gho,indicator,legacy,P3_compliance,P3_compliance,Compliance of ban on smoking in UNIVERSITIES,,,pending_verification
+smoking,gho,indicator,legacy,P3_universities,P3_universities,National smoking ban in UNIVERSITIES,,,pending_verification
+smoking,gho,indicator,legacy,P4_compliance,P4_compliance,Compliance of ban on smoking in GOVERNMENT FACILITIES,,,pending_verification
+smoking,gho,indicator,legacy,P4_govt,P4_govt,National smoking ban in GOVERNMENT FACILITIES,,,pending_verification
+smoking,gho,indicator,legacy,P5_compliance,P5_compliance,Compliance of ban on smoking in INDOOR OFFICES,,,pending_verification
+smoking,gho,indicator,legacy,P5_indoor_off,P5_indoor_off,National smoking ban in INDOOR OFFICES,,,pending_verification
+smoking,gho,indicator,legacy,P6_compliance,P6_compliance,Compliance of ban on smoking in RESTAURANTS,,,pending_verification
+smoking,gho,indicator,legacy,P6_restaurants,P6_restaurants,National smoking ban in RESTAURANTS,,,pending_verification
+smoking,gho,indicator,legacy,P7_compliance,P7_compliance,Compliance of ban on smoking in PUBS AND BARS,,,pending_verification
+smoking,gho,indicator,legacy,P7_pubs,P7_pubs,National smoking ban in PUBS AND BARS,,,pending_verification
+smoking,gho,indicator,legacy,P8_compliance,P8_compliance,Compliance of ban on smoking in PUBLIC TRANSPORT,,,pending_verification
+smoking,gho,indicator,legacy,P8_pub_transp,P8_pub_transp,National smoking ban in PUBLIC TRANSPORT,,,pending_verification
+smoking,gho,indicator,legacy,P9_all_other,P9_all_other,National smoking ban in ALL OTHER INDOOR PUBLIC PLACES,,,pending_verification
+smoking,gho,indicator,legacy,P_comprehensive_subnat,P_comprehensive_subnat,Subnational smoking bans - at least one jurisdiction has a comprehensive ban in place,,,pending_verification
+smoking,gho,indicator,legacy,P_count_places_sf,P_count_places_sf,National smoking ban: NUMBER OF PLACES SMOKE-FREE,,,pending_verification
+smoking,gho,indicator,xmart,SDGTOBACCO,SDGTOBACCO,Age-standardized prevalence of current tobacco smoking among persons aged 15 years and older (SDG 3.a.1),,,pending_verification
+smoking,gho,indicator,legacy,SDGTOBACCO,SDGTOBACCO,Age-standardized prevalence of current tobacco smoking among persons aged 15 years and older,,,pending_verification
+smoking,gho,indicator,legacy,TOBACCO_0000000192,TOBACCO_0000000192,Prevalence of smoking any tobacco product among persons aged >= 15 years,,,pending_verification
+smoking,gho,indicator,legacy,TOBACCO_0000000362,TOBACCO_0000000362,Smoking cessation support is available in hospitals,,,pending_verification
+smoking,gho,indicator,legacy,TOBACCO_0000000363,TOBACCO_0000000363,Smoking cessation support is available in health clinics or other primary care facilities,,,pending_verification
+smoking,gho,indicator,legacy,TOBACCO_0000000364,TOBACCO_0000000364,Smoking cessation support is available in offices of health professionals,,,pending_verification
+smoking,gho,indicator,legacy,TOBACCO_0000000365,TOBACCO_0000000365,Smoking cessation support is available in the community,,,pending_verification
+smoking,gho,indicator,legacy,TOBACCO_0000000366,TOBACCO_0000000366,Smoking cessation support is available in other settings,,,pending_verification
+smoking,gho,indicator,legacy,TOBACCO_MPOWER_M1_PREVALENCE,TOBACCO_MPOWER_M1_PREVALENCE,"Tobacco Monitor: population-based national surveys, tobacco use and smoking, prevalence",,,pending_verification
+smoking,gho,indicator,legacy,TOBACCO_MPOWER_M1_TOBACCOUSESMOKING,TOBACCO_MPOWER_M1_TOBACCOUSESMOKING,"Tobacco Monitor: population-based national surveys, tobacco use and smoking",,,pending_verification
+smoking,gho,indicator,legacy,TOBACCO_MPOWER_M3_PREVALENCE,TOBACCO_MPOWER_M3_PREVALENCE,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking, prevalence",,,pending_verification
+smoking,gho,indicator,legacy,TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL,TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking",,,pending_verification
+smoking,gho,indicator,legacy,TOBACCO_MPOWER_O1_TREATMENTSUPPORT,TOBACCO_MPOWER_O1_TREATMENTSUPPORT,Tobacco Offer help: O1 Support for treatment of tobacco dependence / Availability of smoking cessation support,,,pending_verification
+smoking,gho,indicator,legacy,WHOSIS_000012,WHOSIS_000012,Prevalence of smoking any tobacco product among adults (&#8805;15 years) (%),,,pending_verification
+smoking,gho,indicator,legacy,Yth_curr_cig_smoking,Yth_curr_cig_smoking,Prevalence of current cigarette smoking among adolescents (%),,,pending_verification
+smoking,gho,indicator,legacy,Yth_curr_tob_smoking,Yth_curr_tob_smoking,Prevalence of current tobacco smoking among adolescents (%),,,pending_verification
+smoking,gho,indicator,legacy,Yth_daily_cig_smoking,Yth_daily_cig_smoking,Prevalence of daily cigarette smoking among adolescents (%),,,pending_verification
+smoking,gho,indicator,legacy,Yth_daily_tob_smoking,Yth_daily_tob_smoking,Prevalence of daily tobacco smoking among adolescents (%),,,pending_verification
+smtas,sdg,series,unsdg,ER_CBD_SMTA,15.6.1,Total reported number of Standard Material Transfer Agreements (SMTAs) transferring plant genetic resources for food and agriculture to the country (number),,,pending_verification
+sn_itk_defc,sdg,series,unsdg,SN_ITK_DEFC,2.1.1,Prevalence of undernourishment (%),,,pending_verification
+sn_itk_defcn,sdg,series,unsdg,SN_ITK_DEFCN,2.1.1,Number of undernourished people (millions),,,pending_verification
+sn_sta_ovwgt,sdg,series,unsdg,SN_STA_OVWGT,2.2.2,Proportion of children moderately or severely overweight (%),,,pending_verification
+sn_sta_ovwgtn,sdg,series,unsdg,SN_STA_OVWGTN,2.2.2,Children moderately or severely overweight (thousands),,,pending_verification
+snuoth,gho,indicator,legacy,TB_new_snuoth,TB_new_snuoth,TB new snuoth,,,pending_verification
+soap,gho,indicator,legacy,HWWS_1,HWWS_1,Handwashing with soap after using the toilet (%),,,pending_verification
+soap,gho,indicator,legacy,HWWS_2,HWWS_2,Handwashing with soap after cleaning child's stool (%),,,pending_verification
+soap,gho,indicator,xmart,WSH_HYGIENE_BASIC,WSH_HYGIENE_BASIC,Proportion of handwashing facility on premises with soap and water (SDG 6.2.1),,,pending_verification
+soap,sdg,indicator,unsdg,6.2.1,6.2.1,Proportion of population using (a) safely managed sanitation services and (b) a hand-washing facility with soap and water,,,pending_verification
+sobriety,gho,indicator,legacy,SA_0000001727,SA_0000001727,Sobriety checkpoints,,,pending_verification
+sobriety,gho,indicator,legacy,SA_0000001727_ARCHIVED,SA_0000001727_ARCHIVED,Sobriety checkpoints,,,pending_verification
+social,gho,indicator,xmart,AGE_GS_COMPASSESS,AGE_GS_COMPASSESS,Percentage of countries with national policies in place to support comprehensive assessments of the health and social care needs of older people,,,pending_verification
+social,gho,indicator,legacy,E15d_csr_ban,E15d_csr_ban,Ban on Corporate Social Responsibility activities (CSR),,,pending_verification
+social,gho,indicator,legacy,E16_csr_promo_self,E16_csr_promo_self,Ban on tobacco companies/tobacco industry publicizing their “Corporate Social Responsibility” activities,,,pending_verification
+social,gho,indicator,legacy,E17_csr_promo_others,E17_csr_promo_others,Ban on entities other than tobacco companies/tobacco industry publicizing the Corporate Social Responsibility activities of the tobacco companies,,,pending_verification
+social,gho,indicator,legacy,E17a_csr_ban,E17a_csr_ban,Ban on Corporate Social Responsibility activities (CSR),,,pending_verification
+social,gho,indicator,legacy,GDO_q12x2_2,GDO_q12x2_2,Existence of psycho-social supports for dementia carers,,,pending_verification
+social,gho,indicator,legacy,GDO_q12x2_5,GDO_q12x2_5,Existence of financial benefits/social protection for dementia carers,,,pending_verification
+social,gho,indicator,legacy,GDO_q12x2x1x1_2,GDO_q12x2x1x1_2,"Accessibility of psycho-social supports for dementia carers [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+social,gho,indicator,legacy,GDO_q12x2x1x1_2NGO,GDO_q12x2x1x1_2NGO,Majority provider of psycho-social supports for dementia carers (NGO),,,pending_verification
+social,gho,indicator,legacy,GDO_q12x2x1x1_2PRV,GDO_q12x2x1x1_2PRV,Majority provider of psycho-social supports for dementia carers (Private sector),,,pending_verification
+social,gho,indicator,legacy,GDO_q12x2x1x1_2PUB,GDO_q12x2x1x1_2PUB,Majority provider of psycho-social supports for dementia carers (Public sector),,,pending_verification
+social,gho,indicator,legacy,GDO_q12x2x1x1_5,GDO_q12x2x1x1_5,"Accessibility of financial benefits/social protection for dementia carers [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+social,gho,indicator,legacy,GDO_q12x2x1x1_5NGO,GDO_q12x2x1x1_5NGO,Majority provider of information on financial benefits/social protection for dementia carers (NGO),,,pending_verification
+social,gho,indicator,legacy,GDO_q12x2x1x1_5PRV,GDO_q12x2x1x1_5PRV,Majority provider of information on financial benefits/social protection for dementia carers (Private sector),,,pending_verification
+social,gho,indicator,legacy,GDO_q12x2x1x1_5PUB,GDO_q12x2x1x1_5PUB,Majority provider of information on financial benefits/social protection for dementia carers (Public sector),,,pending_verification
+social,gho,indicator,legacy,GDO_q12x2x2x3,GDO_q12x2x2x3,Estimated number of dementia carers receiving psycho-social supports,,,pending_verification
+social,gho,indicator,legacy,GDO_q12x2x5x3,GDO_q12x2x5x3,Estimated number of dementia carers receiving financial benefits/social protection,,,pending_verification
+social,gho,indicator,legacy,GDO_q14x2_6,GDO_q14x2_6,Existence of dementia-friendly initiative supporting social opportunities,,,pending_verification

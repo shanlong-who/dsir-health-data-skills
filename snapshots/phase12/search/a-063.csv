@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+assistivetech_sourcesofat,gho,indicator,legacy,ASSISTIVETECH_SOURCESOFAT,ASSISTIVETECH_SOURCESOFAT,Sources of assistive products (%),,,pending_verification
+assistivetech_totalneed,gho,indicator,xmart,ASSISTIVETECH_TOTALNEED,ASSISTIVETECH_TOTALNEED,Prevalence of need of assistive products (%),,,pending_verification
+assistivetech_totalneed,gho,indicator,legacy,ASSISTIVETECH_TOTALNEED,ASSISTIVETECH_TOTALNEED,Prevalence of need of assistive products (%),,,pending_verification
+assistivetech_traveldistanceat,gho,indicator,xmart,ASSISTIVETECH_TRAVELDISTANCEAT,ASSISTIVETECH_TRAVELDISTANCEAT,Travel distance to obtain assistive products (%),,,pending_verification
+assistivetech_traveldistanceat,gho,indicator,legacy,ASSISTIVETECH_TRAVELDISTANCEAT,ASSISTIVETECH_TRAVELDISTANCEAT,Travel distance to obtain assistive products (%),,,pending_verification
+assistivetech_useprevalence,gho,indicator,xmart,ASSISTIVETECH_USEPREVALENCE,ASSISTIVETECH_USEPREVALENCE,Prevalence of use of assistive products (%),,,pending_verification
+assistivetech_useprevalence,gho,indicator,legacy,ASSISTIVETECH_USEPREVALENCE,ASSISTIVETECH_USEPREVALENCE,Prevalence of use of assistive products (%),,,pending_verification
+associated,gho,indicator,xmart,TB_drs_risk_factors_or,TB_drs_risk_factors_or,"Risk factors associated with RR/MDR-TB, including treatment history, age, HIV status and sex",,,pending_verification
+associated,gho,indicator,xmart,TB_is_risk_factors_or,TB_is_risk_factors_or,"Risk factors associated with under-reporting, including age, HIV status, sex, site of disease, bacteriological confirmation and type of provider",,,pending_verification
+associated,gho,indicator,xmart,TB_pcs_risk_factors_or,TB_pcs_risk_factors_or,Risk factors associated with facing costs >20% of household income or expenditure due to TB,,,pending_verification
+associated,sdg,indicator,unsdg,16.10.1,16.10.1,"Number of verified cases of killing, kidnapping, enforced disappearance, arbitrary detention and torture of journalists, associated media personnel, trade unionists and human rights advocates in the previous 12 months",,,pending_verification
+associates,gho,indicator,legacy,HWF_0018,HWF_0018,Environmental and Occupational Health Inspectors and Associates (number),,,pending_verification
+association,sdg,indicator,unsdg,8.8.2,8.8.2,"Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation, by sex and migrant status",,,pending_verification
+association,sdg,series,unsdg,SL_LBR_NTLCPL,8.8.2,Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation,,,pending_verification
+assured,gho,indicator,xmart,2022_HH_3.4.7,2022_HH_3.4.7,External Quality-assured bacteriology laboratory services,,,pending_verification
+ast,gho,indicator,xmart,2022_HH_3.4.2,2022_HH_3.4.2,Capacity to perform AST for critically important bacteria,,,pending_verification
+ast,gho,indicator,xmart,2022_HH_3.4.3,2022_HH_3.4.3,Capacity to perform AST for critically important fungi,,,pending_verification
+ast,gho,indicator,xmart,2022_HH_3.4.6,2022_HH_3.4.6,Standardized AST guidelines used by the National Reference Bacteriology/AST Laboratory (NRBL) and by clinical bacteriology laboratories at all levels of the public health system,,,pending_verification
+asthma,ghe,cause,xmart,1190,1190,Asthma,,,pending_verification
+atlas,gho,indicator,legacy,RS_576,RS_576,Gross national income per capita (Atlas method),,,pending_verification
+atleast,gho,indicator,legacy,GDO_q10x2_1AVAIL,GDO_q10x2_1AVAIL,Availability of atleast one adult hygiene products for people with dementia,,,pending_verification
+atleast,gho,indicator,legacy,GDO_q10x2_HOSUE,GDO_q10x2_HOSUE,Availability of atleast one housing adjustment for people with dementia,,,pending_verification
+atleast,gho,indicator,legacy,GDO_q10x2_TECH,GDO_q10x2_TECH,Availability of atleast one assistive technology for people with dementia,,,pending_verification
+atms,sdg,indicator,unsdg,8.10.1,8.10.1,"(a) Number of commercial bank branches per 100,000 adults and (b) number of automated teller machines (ATMs) per 100,000 adults",,,pending_verification
+atms,sdg,series,unsdg,FB_ATM_TOTL,8.10.1,"Number of automated teller machines (ATMs) per 100,000 adults",,,pending_verification
+attainment,gho,indicator,legacy,RSUD_760,RSUD_760,Educational attainment in prevention,,,pending_verification
+attainment,gho,indicator,legacy,RSUD_790,RSUD_790,Educational attainment in treatment,,,pending_verification
+attendants,gho,indicator,legacy,HRH_07,HRH_07,Number of traditional birth attendants,,,pending_verification
+attended,gho,indicator,xmart,MDG_0000000025,MDG_0000000025,Proportion of births attended by skilled health personnel (%),,,pending_verification
+attended,gho,indicator,legacy,MDG_0000000025,MDG_0000000025,Births attended by skilled health personnel (%),,,pending_verification
+attended,gho,indicator,legacy,MDG_0000000025_AGE1519,MDG_0000000025_AGE1519,"Births attended by skilled health personnel, among girls aged 15-19 (%)",,,pending_verification
+attended,gho,indicator,legacy,sba,sba,Births attended by skilled health personnel (in the two or three years preceding the survey) (%),,,pending_verification
+attended,gho,indicator,legacy,sba5,sba5,Births attended by skilled health personnel (in the five years preceding the survey) (%),,,pending_verification
+attended,sdg,indicator,unsdg,3.1.2,3.1.2,Proportion of births attended by skilled health personnel,,,pending_verification
+attended,sdg,series,unsdg,SH_STA_BRTC,3.1.2,Proportion of births attended by skilled health personnel (%),sba,,published
+attendees,gho,indicator,legacy,PercposANC,PercposANC,"Antenatal care attendees who were positive for syphilis (%), reported",,,pending_verification
+attendees,gho,indicator,legacy,PerctreatedANC,PerctreatedANC,"Antenatal care attendees positive for syphilis who received treatment (%), reported",,,pending_verification
+attending,gho,indicator,legacy,HEPATITIS_HBV_ADDEDTEST_ANC_PERCENT,HEPATITIS_HBV_ADDEDTEST_ANC_PERCENT,Pregnant women attending antenatal care who received additional testing for HBV (percent),,,pending_verification
+attending,gho,indicator,legacy,HEPATITIS_HBV_TESTING_ANC_PERCENT,HEPATITIS_HBV_TESTING_ANC_PERCENT,"Pregnant women attending antenatal care, tested for HBsAg (percent)",,,pending_verification
+attending,gho,indicator,legacy,HEPATITIS_HBV_TESTPOSITIVE_ANC_PERCENT,HEPATITIS_HBV_TESTPOSITIVE_ANC_PERCENT,"Pregnant women attending antenatal care, tested positive for HBsAg (percent)",,,pending_verification
+attending,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_ANC_PERCENT,HEPATITIS_HBV_TREATMENT_ANC_PERCENT,Eligible women attending antenatal care who were treated for HBV,,,pending_verification
+attending,gho,indicator,xmart,HEP_EMTCT_HBV_VOLTRON,HEP_EMTCT_HBV_VOLTRON,HBV surface antigen (HBsAg) testing among women attending antenatal care services,,,pending_verification
+attending,gho,indicator,xmart,MALARIA_IPTP3_COVERAGE,MALARIA_IPTP3_COVERAGE,Pregnant women attending antenatal careÂ  at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%),,,pending_verification
+attending,gho,indicator,legacy,MALARIA_IPTP3_COVERAGE,MALARIA_IPTP3_COVERAGE,Pregnant women attending antenatal care  at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%),,,pending_verification
+attention,ghe,cause,xmart,911,911,Attention deficit/hyperactivity syndrome,,,pending_verification
+attitude,gho,indicator,xmart,AGE_AGEIST,AGE_AGEIST,Crude prevalence of ageist attitude in the population,,,pending_verification
+attorney,gho,indicator,legacy,GDO_q4x3x4_1,GDO_q4x3x4_1,"Existence of standards/ guidelines/ protocols for advance care directives, power of attorney or guardianship for people with dementia",,,pending_verification
+attr,gho,indicator,xmart,TB_e_attr_risk_num,TB_e_attr_risk_num,TB_e_attr_risk_num,,,pending_verification
+attributable,gho,indicator,legacy,AIR_10,AIR_10,Ambient air pollution attributable DALYs per 100'000 children under 5 years,,,pending_verification
+attributable,gho,indicator,xmart,AIR_11,AIR_11,Household air pollution attributable deaths,,,pending_verification
+attributable,gho,indicator,legacy,AIR_11,AIR_11,Household air pollution attributable deaths,,,pending_verification
+attributable,gho,indicator,legacy,AIR_12,AIR_12,Household air pollution attributable deaths in children under 5 years,,,pending_verification
+attributable,gho,indicator,legacy,AIR_13,AIR_13,Household air pollution attributable deaths per 100'000 capita,,,pending_verification
+attributable,gho,indicator,legacy,AIR_14,AIR_14,Household air pollution attributable deaths per 100'000 children under 5 years,,,pending_verification
+attributable,gho,indicator,xmart,AIR_15,AIR_15,Household air pollution attributable DALYs,,,pending_verification
+attributable,gho,indicator,legacy,AIR_15,AIR_15,Household air pollution attributable DALYs,,,pending_verification
+attributable,gho,indicator,legacy,AIR_16,AIR_16,Household air pollution attributable DALYs in children under 5 years,,,pending_verification
+attributable,gho,indicator,legacy,AIR_17,AIR_17,Household air pollution attributable DALYs (per 100 000 population),,,pending_verification
+attributable,gho,indicator,legacy,AIR_18,AIR_18,Household air pollution attributable DALYs per 100'000 children under 5 years,,,pending_verification
+attributable,gho,indicator,xmart,AIR_35,AIR_35,Household and ambient air pollution attributable deaths,,,pending_verification
+attributable,gho,indicator,legacy,AIR_35,AIR_35,Joint effects of air pollution attributable deaths,,,pending_verification
+attributable,gho,indicator,legacy,AIR_36,AIR_36,Joint effects of air pollution attributable deaths in children under 5 years,,,pending_verification
+attributable,gho,indicator,xmart,AIR_39,AIR_39,"Household air pollution attributable DALYs (per 100 000, age-standardized)",,,pending_verification
+attributable,gho,indicator,legacy,AIR_39,AIR_39,"Household air pollution attributable DALYs (per 100 000, age-standardized)",,,pending_verification
+attributable,gho,indicator,legacy,AIR_4,AIR_4,Ambient air pollution attributable deaths in children under 5 years,,,pending_verification
+attributable,gho,indicator,xmart,AIR_41,AIR_41,Ambient air pollution attributable deaths,,,pending_verification

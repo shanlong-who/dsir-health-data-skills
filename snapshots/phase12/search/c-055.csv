@@ -1,0 +1,56 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+covid,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+covid,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS,Number of New COVID-19 cases (in the previous 28 days),,,pending_verification
+covid,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,Number of New COVID-19 cases (in the previous 28 days per 100 000 population),,,pending_verification
+covid,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_28DAYS,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_28DAYS,Percentage change in the new COVID-19 cases (in the last 28 days),,,pending_verification
+covid,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS,Percentage change in the newly COVID-19 cases (in the last 7 days),,,pending_verification
+covid,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,Percentage change in number of COVID-19 cases last 7 days vs previous 7 days (per 100 000),,,pending_verification
+covid,gho,indicator,xmart,COVID_CASES_COUNTRIES_REPORTING,COVID_CASES_COUNTRIES_REPORTING,Number of countries reporting COVID-19 case data to WHO (time series),,,pending_verification
+covid,gho,indicator,xmart,COVID_DEATHS_COUNTRIES_REPORTING,COVID_DEATHS_COUNTRIES_REPORTING,Number of countries reporting COVID-19 death data to WHO (time series),,,pending_verification
+covid,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE,COVID_DEATHS_CUMULATIVE,Number of COVID-19 deaths reported to WHO (cumulative total),,,pending_verification
+covid,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE_PER_100K,COVID_DEATHS_CUMULATIVE_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population (cumulative total),,,pending_verification
+covid,gho,indicator,xmart,COVID_DEATHS_NEW,COVID_DEATHS_NEW,Number of COVID-19 deaths reported to WHO,,,pending_verification
+covid,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK,COVID_DEATHS_NEW_EPIWEEK,Number of weekly COVID-19 deaths reported to WHO,,,pending_verification
+covid,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK_PER_100K,COVID_DEATHS_NEW_EPIWEEK_PER_100K,Weekly COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+covid,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_28DAYS,COVID_DEATHS_NEW_LAST_28DAYS,Number of COVID-19 deaths reported to WHO,,,pending_verification
+covid,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+covid,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_7DAYS,COVID_DEATHS_NEW_LAST_7DAYS,Number of COVID-19 deaths reported to WHO,,,pending_verification
+covid,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+covid,gho,indicator,xmart,COVID_DEATHS_NEW_PREVIOUS_28DAYS,COVID_DEATHS_NEW_PREVIOUS_28DAYS,Number of New COVID-19 deaths (in the previous 28 days),,,pending_verification
+covid,gho,indicator,xmart,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+covid,gho,indicator,xmart,COVID_DEATHS_PERCENT_CHANGE_LAST_28DAYS,COVID_DEATHS_PERCENT_CHANGE_LAST_28DAYS,Percentage change in COVID-19 deaths (in the last 28 days),,,pending_verification
+covid,gho,indicator,xmart,COVID_DEATHS_PERCENT_CHANGE_LAST_7DAYS,COVID_DEATHS_PERCENT_CHANGE_LAST_7DAYS,Percentage change in COVID-19 deaths (in the last 7 days),,,pending_verification
+covid,gho,indicator,xmart,COVID_VACCINE_FIRST_DATE,COVID_VACCINE_FIRST_DATE,Date of first COVID-19 vaccine product introduction,,,pending_verification
+covid,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,Persons vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+covid,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,Percentage of total population vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+covid,gho,indicator,xmart,COVID_VACCINE_PERSONS_FULLY_VACCINATED,COVID_VACCINE_PERSONS_FULLY_VACCINATED,Persons vaccinated with a complete primary series of a COVID-19 vaccine,,,pending_verification
+covid,gho,indicator,xmart,COVID_VACCINE_PERSONS_FULLY_VACCINATED_PERCENT,COVID_VACCINE_PERSONS_FULLY_VACCINATED_PERCENT,Percentage of total population vaccinated with a complete primary series of a COVID-19 vaccine,,,pending_verification
+covid,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,Persons vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+covid,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,Percentage of total population vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+covid,gho,indicator,xmart,COVID_VACCINE_TOTAL_VACCINATIONS,COVID_VACCINE_TOTAL_VACCINATIONS,Total COVID-19 vaccine doses administered,,,pending_verification
+covid,gho,indicator,xmart,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,Total COVID-19 vaccine doses administered per 100 population,,,pending_verification
+covid,gho,indicator,legacy,PRISON_D3_DEATHS_COVID_MRATE,PRISON_D3_DEATHS_COVID_MRATE,In-prison COVID-19 mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+covid,gho,indicator,legacy,PRISON_D4_COVID_TOT,PRISON_D4_COVID_TOT,In-prison COVID-19 diagnosis (number of diagnoses),,,pending_verification
+covid_cases_confirmed_cumulative,gho,indicator,xmart,COVID_CASES_CONFIRMED_CUMULATIVE,COVID_CASES_CONFIRMED_CUMULATIVE,Number of COVID-19 cases reported to WHO (cumulative total),,,pending_verification
+covid_cases_confirmed_cumulative_per_100k,gho,indicator,xmart,COVID_CASES_CONFIRMED_CUMULATIVE_PER_100K,COVID_CASES_CONFIRMED_CUMULATIVE_PER_100K,COVID-19 cases reported to WHO per 100 000 population (cumulative total),,,pending_verification
+covid_cases_confirmed_new,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW,COVID_CASES_CONFIRMED_NEW,Number of COVID-19 cases reported to WHO,,,pending_verification
+covid_cases_confirmed_new_epiweek,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_EPIWEEK,COVID_CASES_CONFIRMED_NEW_EPIWEEK,Number of weekly COVID-19 cases reported to WHO,,,pending_verification
+covid_cases_confirmed_new_epiweek_per_100k,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_EPIWEEK_PER_100K,COVID_CASES_CONFIRMED_NEW_EPIWEEK_PER_100K,Weekly COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+covid_cases_confirmed_new_last_28days,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS,Number of COVID-19 cases reported to WHO,,,pending_verification
+covid_cases_confirmed_new_last_28days_per_100k,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS_PER_100K,COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+covid_cases_confirmed_new_last_7days,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS,Number of COVID-19 cases reported to WHO,,,pending_verification
+covid_cases_confirmed_new_last_7days_per_100k,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+covid_cases_confirmed_new_previous_28days,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS,Number of New COVID-19 cases (in the previous 28 days),,,pending_verification
+covid_cases_confirmed_new_previous_28days_per_100k,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,Number of New COVID-19 cases (in the previous 28 days per 100 000 population),,,pending_verification
+covid_cases_confirmed_percent_change_last_28days,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_28DAYS,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_28DAYS,Percentage change in the new COVID-19 cases (in the last 28 days),,,pending_verification
+covid_cases_confirmed_percent_change_last_7days,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS,Percentage change in the newly COVID-19 cases (in the last 7 days),,,pending_verification
+covid_cases_confirmed_percent_change_last_7days_per_100k,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,Percentage change in number of COVID-19 cases last 7 days vs previous 7 days (per 100 000),,,pending_verification
+covid_cases_countries_reporting,gho,indicator,xmart,COVID_CASES_COUNTRIES_REPORTING,COVID_CASES_COUNTRIES_REPORTING,Number of countries reporting COVID-19 case data to WHO (time series),,,pending_verification
+covid_cases_last_reported,gho,indicator,xmart,COVID_CASES_LAST_REPORTED,COVID_CASES_LAST_REPORTED,Date of last SARS-CoV-2 cases reported,,,pending_verification
+covid_deaths_countries_reporting,gho,indicator,xmart,COVID_DEATHS_COUNTRIES_REPORTING,COVID_DEATHS_COUNTRIES_REPORTING,Number of countries reporting COVID-19 death data to WHO (time series),,,pending_verification
+covid_deaths_cumulative,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE,COVID_DEATHS_CUMULATIVE,Number of COVID-19 deaths reported to WHO (cumulative total),,,pending_verification
+covid_deaths_cumulative_per_100k,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE_PER_100K,COVID_DEATHS_CUMULATIVE_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population (cumulative total),,,pending_verification
+covid_deaths_last_reported,gho,indicator,xmart,COVID_DEATHS_LAST_REPORTED,COVID_DEATHS_LAST_REPORTED,Date of last SARS-CoV-2 deaths reported,,,pending_verification
+covid_deaths_new,gho,indicator,xmart,COVID_DEATHS_NEW,COVID_DEATHS_NEW,Number of COVID-19 deaths reported to WHO,,,pending_verification
+covid_deaths_new_epiweek,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK,COVID_DEATHS_NEW_EPIWEEK,Number of weekly COVID-19 deaths reported to WHO,,,pending_verification
+covid_deaths_new_epiweek_per_100k,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK_PER_100K,COVID_DEATHS_NEW_EPIWEEK_PER_100K,Weekly COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification

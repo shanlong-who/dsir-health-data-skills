@@ -1,0 +1,83 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+number,gho,indicator,legacy,HRH_17,HRH_17,Number of medical assistants,,,pending_verification
+number,gho,indicator,legacy,HRH_18,HRH_18,Number of personal care workers,,,pending_verification
+number,gho,indicator,legacy,HRH_19,HRH_19,Number of pharmaceutical personnel,,,pending_verification
+number,gho,indicator,legacy,HRH_20,HRH_20,Number of laboratory health workers,,,pending_verification
+number,gho,indicator,legacy,HRH_21,HRH_21,Number of dentistry personnel,,,pending_verification
+number,gho,indicator,legacy,HRH_22,HRH_22,Number of community and traditional health workers,,,pending_verification
+number,gho,indicator,legacy,HRH_23,HRH_23,Number of other health workers,,,pending_verification
+number,gho,indicator,legacy,HRH_24,HRH_24,Number of nursing and midwifery personnel,,,pending_verification
+number,gho,indicator,legacy,HRH_41,HRH_41,Number of licensed qualified surgeons actively working,,,pending_verification
+number,gho,indicator,legacy,HRH_42,HRH_42,Number of licensed qualified obstetricians actively working,,,pending_verification
+number,gho,indicator,legacy,HRH_43,HRH_43,Number of licensed qualified anaesthesiologists actively working,,,pending_verification
+number,gho,indicator,legacy,HRH_44,HRH_44,Number of biomedical engineers,,,pending_verification
+number,gho,indicator,legacy,HRH_46,HRH_46,Number of biomedical technicians,,,pending_verification
+number,gho,indicator,legacy,HWF_0002,HWF_0002,Medical doctors (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0003,HWF_0003,Generalist medical practitioners (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0004,HWF_0004,Specialist medical practitioners (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0005,HWF_0005,Medical doctors not further defined (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0007,HWF_0007,Nursing and midwifery personnel (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0008,HWF_0008,Nursing personnel (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0009,HWF_0009,Midwifery personnel (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0011,HWF_0011,Dentists (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0012,HWF_0012,Dental Assistants and Therapists (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0013,HWF_0013,Dental Prosthetic Technicians (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0015,HWF_0015,Pharmacists (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0016,HWF_0016,Pharmaceutical Technicians and Assistants (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0017,HWF_0017,Environmental and Occupational Health and Hygiene Professionals (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0018,HWF_0018,Environmental and Occupational Health Inspectors and Associates (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0019,HWF_0019,Medical and Pathology Laboratory scientists (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0020,HWF_0020,Medical and Pathology Laboratory Technicians (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0021,HWF_0021,Physiotherapists (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0022,HWF_0022,Physiotherapy Technicians and Assistants (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0023,HWF_0023,Traditional and Complementary Medicine Professionals (number),,,pending_verification
+number,gho,indicator,legacy,HWF_0024,HWF_0024,Community Health Workers (number),,,pending_verification
+number,gho,indicator,legacy,IR_INSECTICIDERESISTANCE_PREV,IR_INSECTICIDERESISTANCE_PREV,Number of insecticide classes to which resistance was reported,,,pending_verification
+number,gho,indicator,legacy,LBW_NUMBER,LBW_NUMBER,Low birth weight number (in thousands),,,pending_verification
+number,gho,indicator,legacy,LIFE_0000000031,LIFE_0000000031,lx - number of people left alive at age x,,,pending_verification
+number,gho,indicator,legacy,LIFE_0000000032,LIFE_0000000032,ndx - number of people dying between ages x and x+n,,,pending_verification
+number,gho,indicator,legacy,MALARIA001,MALARIA001,Malaria - number of reported deaths,,,pending_verification
+number,gho,indicator,legacy,MALARIA002,MALARIA002,Estimated number of malaria cases,,,pending_verification
+number,gho,indicator,legacy,MALARIA003,MALARIA003,Estimated number of malaria deaths,,,pending_verification
+number,gho,indicator,legacy,MALARIA004,MALARIA004,Number of under-five deaths from malaria,,,pending_verification
+number,gho,indicator,xmart,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+number,gho,indicator,legacy,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+number,gho,indicator,xmart,MALARIA_ACT_TREATED,MALARIA_ACT_TREATED,Number of malaria cases treated with artemisinin-based combination therapies (ACTs),,,pending_verification
+number,gho,indicator,legacy,MALARIA_ACT_TREATED,MALARIA_ACT_TREATED,Number of malaria cases treated with artemisinin-based combination therapies (ACTs),,,pending_verification
+number,gho,indicator,xmart,MALARIA_CASES_TYPE,MALARIA_CASES_TYPE,Number of malaria cases,,,pending_verification
+number,gho,indicator,xmart,MALARIA_CONF_CASES,MALARIA_CONF_CASES,Number of confirmed malaria cases,,,pending_verification
+number,gho,indicator,legacy,MALARIA_CONF_CASES,MALARIA_CONF_CASES,Number of confirmed malaria cases,,,pending_verification
+number,gho,indicator,xmart,MALARIA_EST_CASES,MALARIA_EST_CASES,Estimated number of malaria cases,,,pending_verification
+number,gho,indicator,legacy,MALARIA_EST_CASES,MALARIA_EST_CASES,Estimated number of malaria cases,,,pending_verification
+number,gho,indicator,xmart,MALARIA_EST_DEATHS,MALARIA_EST_DEATHS,Estimated number of malaria deaths,,,pending_verification
+number,gho,indicator,legacy,MALARIA_EST_DEATHS,MALARIA_EST_DEATHS,Estimated number of malaria deaths,,,pending_verification
+number,gho,indicator,xmart,MALARIA_IMPORTED,MALARIA_IMPORTED,Number of imported malaria cases,,,pending_verification
+number,gho,indicator,legacy,MALARIA_IMPORTED,MALARIA_IMPORTED,Number of imported malaria cases,,,pending_verification
+number,gho,indicator,xmart,MALARIA_INDIG,MALARIA_INDIG,Number of indigenous malaria cases,,,pending_verification
+number,gho,indicator,legacy,MALARIA_INDIG,MALARIA_INDIG,Number of indigenous malaria cases,,,pending_verification
+number,gho,indicator,xmart,MALARIA_IRS_COVERAGE,MALARIA_IRS_COVERAGE,Number of people protected from malaria by indoor residual spraying (IRS),,,pending_verification
+number,gho,indicator,legacy,MALARIA_IRS_COVERAGE,MALARIA_IRS_COVERAGE,Number of people protected from malaria by indoor residual spraying (IRS),,,pending_verification
+number,gho,indicator,xmart,MALARIA_MICR_POS,MALARIA_MICR_POS,Number of malaria positive cases by microscopy,,,pending_verification
+number,gho,indicator,legacy,MALARIA_MICR_POS,MALARIA_MICR_POS,Number of malaria positive cases by microscopy,,,pending_verification
+number,gho,indicator,xmart,MALARIA_MICR_TEST,MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,,,pending_verification
+number,gho,indicator,legacy,MALARIA_MICR_TEST,MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,,,pending_verification
+number,gho,indicator,xmart,MALARIA_PF_INDIG,MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,,,pending_verification
+number,gho,indicator,legacy,MALARIA_PF_INDIG,MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,,,pending_verification
+number,gho,indicator,xmart,MALARIA_PRES_CASES,MALARIA_PRES_CASES,Number of presumed malaria cases,,,pending_verification
+number,gho,indicator,legacy,MALARIA_PRES_CASES,MALARIA_PRES_CASES,Number of presumed malaria cases,,,pending_verification
+number,gho,indicator,xmart,MALARIA_PV_INDIG,MALARIA_PV_INDIG,Number of indigenous P. vivax malaria cases,,,pending_verification
+number,gho,indicator,legacy,MALARIA_PV_INDIG,MALARIA_PV_INDIG,Number of indigenous P. vivax malaria cases,,,pending_verification
+number,gho,indicator,xmart,MALARIA_RDT_POS,MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),,,pending_verification
+number,gho,indicator,legacy,MALARIA_RDT_POS,MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),,,pending_verification
+number,gho,indicator,xmart,MALARIA_RDT_TEST,MALARIA_RDT_TEST,Number of malaria suspects examined by rapid diagnostic test (RDT),,,pending_verification
+number,gho,indicator,legacy,MALARIA_RDT_TEST,MALARIA_RDT_TEST,Number of malaria suspects examined by rapid diagnostic test (RDT),,,pending_verification
+number,gho,indicator,xmart,MALARIA_SUSPECTS,MALARIA_SUSPECTS,Number of suspected malaria cases,,,pending_verification
+number,gho,indicator,legacy,MALARIA_SUSPECTS,MALARIA_SUSPECTS,Number of suspected malaria cases,,,pending_verification
+number,gho,indicator,xmart,MALARIA_TOTAL_CASES,MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),,,pending_verification
+number,gho,indicator,legacy,MALARIA_TOTAL_CASES,MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),,,pending_verification
+number,gho,indicator,legacy,MENING_1,MENING_1,Number of suspected meningitis deaths reported,,,pending_verification
+number,gho,indicator,legacy,MENING_2,MENING_2,Number of suspected meningitis cases reported,,,pending_verification
+number,gho,indicator,legacy,MENING_3,MENING_3,Number of meningitis epidemic districts,,,pending_verification
+number,gho,indicator,xmart,MN_09_summary,MN_09_summary,Recommended number of antenatal care contacts for a normal pregnancy as indicated in policy/guideline,,,pending_verification
+number,gho,indicator,xmart,MN_29_summary,MN_29_summary,Recommended number of routine postnatal care contacts as indicated in national policy/guideline,,,pending_verification
+number,gho,indicator,xmart,MORT_100,MORT_100,Number of under-five deaths - by cause,,,pending_verification

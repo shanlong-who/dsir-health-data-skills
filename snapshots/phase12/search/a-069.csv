@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+available,gho,indicator,legacy,SCSUD_FINANCINGSUPPORT,SCSUD_FINANCINGSUPPORT,"Substance use disorders service coverage, information on governmental support available",,,pending_verification
+available,gho,indicator,legacy,SCSUD_MEDNUM,SCSUD_MEDNUM,"Substance use disorders service coverage, medicine quantitative data on the number of prescriptions/sales is available",,,pending_verification
+available,gho,indicator,xmart,SDGHEALTHFACILITIESESSENTIALMEDS,SDGHEALTHFACILITIESESSENTIALMEDS,Proportion of health facilities that have a core set of relevant essential medicines available and affordable on a sustainable basis,,,pending_verification
+available,gho,indicator,legacy,SDGHEALTHFACILITIESESSENTIALMEDS,SDGHEALTHFACILITIESESSENTIALMEDS,Proportion of health facilities with a core set of relevant essential medicines available and affordable on a sustainable basis,,,pending_verification
+available,gho,indicator,legacy,TB_sldst_avail,TB_sldst_avail,Second-line drug susceptibility testing (DST) available,,,pending_verification
+available,gho,indicator,legacy,TOBACCO_0000000362,TOBACCO_0000000362,Smoking cessation support is available in hospitals,,,pending_verification
+available,gho,indicator,legacy,TOBACCO_0000000363,TOBACCO_0000000363,Smoking cessation support is available in health clinics or other primary care facilities,,,pending_verification
+available,gho,indicator,legacy,TOBACCO_0000000364,TOBACCO_0000000364,Smoking cessation support is available in offices of health professionals,,,pending_verification
+available,gho,indicator,legacy,TOBACCO_0000000365,TOBACCO_0000000365,Smoking cessation support is available in the community,,,pending_verification
+available,gho,indicator,legacy,TOBACCO_0000000366,TOBACCO_0000000366,Smoking cessation support is available in other settings,,,pending_verification
+available,gho,indicator,legacy,TOBACCO_0000000368,TOBACCO_0000000368,Nicotine replacement therapy - place available,,,pending_verification
+available,gho,indicator,legacy,TOBACCO_0000000370,TOBACCO_0000000370,Bupropion - place available,,,pending_verification
+available,gho,indicator,legacy,TOBACCO_0000000372,TOBACCO_0000000372,Varenicline - place available,,,pending_verification
+available,gho,indicator,legacy,WCO_FUNDING_LEVEL_PER100,WCO_FUNDING_LEVEL_PER100,Funds available per level of the Organization (%),,,pending_verification
+available,gho,indicator,legacy,WCO_FUNDING_TYPE_STRATEGY_PER100,WCO_FUNDING_TYPE_STRATEGY_PER100,Funds available per type of country office by Strategy (%),,,pending_verification
+available,gho,indicator,legacy,WHS10_2,WHS10_2,Number of cause-of-death registration years available,,,pending_verification
+available,sdg,indicator,unsdg,17.19.1,17.19.1,Dollar value of all resources made available to strengthen statistical capacity in developing countries,,,pending_verification
+available,sdg,indicator,unsdg,4.5.1,4.5.1,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",,,pending_verification
+available,sdg,indicator,unsdg,6.4.2,6.4.2,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources,,,pending_verification
+available,sdg,series,unsdg,ER_H2O_STRESS,6.4.2,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources (%),,,pending_verification
+available,sdg,series,unsdg,SG_STT_CAPTY,17.19.1,Dollar value of all resources made available to strengthen statistical capacity in developing countries (current United States dollars),,,pending_verification
+available,sdg,series,unsdg,SH_HLF_EMED,3.b.3,Proportion of health facilities that have a core set of relevant essential medicines available and affordable on a sustainable basis (%),,,pending_verification
+average,gho,indicator,xmart,GDHM_SURVEY_CATEGORY_AVG,GDHM_SURVEY_CATEGORY_AVG,An average of the phases for each category of indicators.,,,pending_verification
+average,gho,indicator,xmart,GDHM_SURVEY_OVERALL_AVG,GDHM_SURVEY_OVERALL_AVG,An average of the digital health maturity phases for all categories.,,,pending_verification
+average,gho,indicator,legacy,R_Ad_val_average,R_Ad_val_average,Average - taxes as a % of cigarette price - ad valorem excise,,,pending_verification
+average,gho,indicator,legacy,R_Other_average,R_Other_average,Average - taxes as a % of cigarette price - other taxes,,,pending_verification
+average,gho,indicator,legacy,R_Sp_excise_average,R_Sp_excise_average,Average - taxes as a % of cigarette price - specific excise,,,pending_verification
+average,gho,indicator,legacy,R_VAT_average,R_VAT_average,Average - taxes as a % of cigarette price - value added tax,,,pending_verification
+average,gho,indicator,legacy,R_afford_inflation_adjusted_price_lcu,R_afford_inflation_adjusted_price_lcu,Inflation-adjusted prices for most sold brand of cigarettes: Price in local currency adjusted by year on year changes in average consumer prices in each country,,,pending_verification
+average,gho,indicator,legacy,R_afford_inflation_adjusted_price_ppp,R_afford_inflation_adjusted_price_ppp,Inflation-adjusted prices for most sold brand of cigarettes: Prices in purchasing power parity adjusted by year on year changes in average consumer prices in the United States of America,,,pending_verification
+average,gho,indicator,legacy,R_imp_duty_average,R_imp_duty_average,Average - taxes as a % of cigarette price - import duties,,,pending_verification
+average,gho,indicator,legacy,R_total_tax_average,R_total_tax_average,Average - taxes as a % of cigarette price - total tax,,,pending_verification
+average,gho,indicator,legacy,SA_0000001401,SA_0000001401,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+average,gho,indicator,legacy,SA_0000001401_ARCHIVED,SA_0000001401_ARCHIVED,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+average,gho,indicator,legacy,SA_0000001403,SA_0000001403,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol)",,,pending_verification
+average,gho,indicator,legacy,SA_0000001403_ARCHIVED,SA_0000001403_ARCHIVED,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol)",,,pending_verification
+average,gho,indicator,legacy,SA_0000001404,SA_0000001404,"Alcohol, drinkers only per capita (15+) consumption in litres of pure alcohol, three-year average",,,pending_verification
+average,gho,indicator,legacy,SA_0000001523,SA_0000001523,"Prices for alcoholic beverages (average, US$)",,,pending_verification
+average,gho,indicator,legacy,SA_0000001523_ARCHIVED,SA_0000001523_ARCHIVED,"Prices for alcoholic beverages (average, US$)",,,pending_verification
+average,gho,indicator,legacy,SA_0000001547,SA_0000001547,Excise duty (average) per hectolitre in Euros,,,pending_verification
+average,gho,indicator,legacy,SA_0000001547_ARCHIVED,SA_0000001547_ARCHIVED,Excise duty (average) per hectolitre in Euros,,,pending_verification
+average,gho,indicator,legacy,SA_0000001688,SA_0000001688,"Alcohol, total per capita (15+) consumption (in litres of pure alcohol) (SDG Indicator 3.5.2), three-year average",,,pending_verification
+average,gho,indicator,legacy,SA_0000001747,SA_0000001747,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+average,gho,indicator,legacy,SA_0000001747_ARCHIVED,SA_0000001747_ARCHIVED,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average with 95%CI",,,pending_verification
+average,gho,indicator,legacy,SA_0000001749,SA_0000001749,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+average,gho,indicator,legacy,SA_0000001749_ARCHIVED,SA_0000001749_ARCHIVED,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+average,gho,indicator,legacy,SA_0000001751,SA_0000001751,"Alcohol, average daily intake in grams among drinkers, three-year average",,,pending_verification
+average,gho,indicator,legacy,SA_0000001751_ARCHIVED,SA_0000001751_ARCHIVED,"Alcohol, average daily intake in grams among drinkers with 95%CI",,,pending_verification
+average,gho,indicator,legacy,SA_0000001821,SA_0000001821,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+average,gho,indicator,legacy,SA_0000001823,SA_0000001823,"Alcohol, tourist consumption (in litres of pure alcohol), three-year average",,,pending_verification
+average,gho,indicator,legacy,SA_0000001829,SA_0000001829,Average price 500 mls Beer in US$,,,pending_verification
+average,gho,indicator,legacy,SA_0000001830,SA_0000001830,Average price 750 mls Wine in US$,,,pending_verification
+average,gho,indicator,legacy,SA_0000001831,SA_0000001831,Average price 500 mls Spirits in US$,,,pending_verification
+average,gho,indicator,legacy,SA_0000001845,SA_0000001845,"Average daily intake in grams of alcohol, population (15+)",,,pending_verification
+average,gho,indicator,legacy,SDGDISASTER,SDGDISASTER,Average death rate due to natural disasters (per 100 000 population),,,pending_verification
+average,gho,indicator,legacy,SDGIHR,SDGIHR,Average of 13 International Health Regulations core capacity scores,,,pending_verification
+average,gho,indicator,legacy,SDGIHR2018,SDGIHR2018,"Average of 13 International Health Regulations core capacity scores, SPAR version, 1st edition",,,pending_verification
+average,gho,indicator,xmart,SDGIHR2021,SDGIHR2021,Average of 15 International Health Regulations core capacity scores,,,pending_verification
+average,gho,indicator,xmart,TB_dno_adm1_avg_km,TB_dno_adm1_avg_km,"Average distance to mWRD testing site, by province",,,pending_verification
+average,gho,indicator,legacy,WHS7_104,WHS7_104,Per capita government expenditure on health at average exchange rate (US$),,,pending_verification
+average,gho,indicator,legacy,WHS7_156,WHS7_156,Per capita total expenditure on health at average exchange rate (US$),,,pending_verification
+average,sdg,indicator,unsdg,11.7.1,11.7.1,"Average share of the built-up area of cities that is open space for public use for all, by sex, age and persons with disabilities",,,pending_verification
+average,sdg,indicator,unsdg,14.3.1,14.3.1,Average marine acidity (pH) measured at agreed suite of representative sampling stations,,,pending_verification

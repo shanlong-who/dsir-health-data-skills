@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+avail,gho,indicator,legacy,NCD_CCS_LIS_HYDRO_COMBO,NCD_CCS_LIS_HYDRO_COMBO,General availability of Fixed dose combination avail (lisinopril + hydrochlorothiazide) in the public health sector,,,pending_verification
+avail,gho,indicator,legacy,NCD_CCS_TEL_AML_COMBO,NCD_CCS_TEL_AML_COMBO,General availability of Fixed dose combination avail (telmisartan + amlodipine) in the public health sector,,,pending_verification
+avail,gho,indicator,legacy,NCD_CCS_TEL_HYDRO_COMBO,NCD_CCS_TEL_HYDRO_COMBO,General availability of Fixed dose combination avail (telmisartan + hydrochlorothiazide) in the public health sector,,,pending_verification
+availability,gho,indicator,xmart,AGE_GS_RESOURCES_AGEFRIENDLY,AGE_GS_RESOURCES_AGEFRIENDLY,Availability of resources (human and finance) to implement actions on age-friendly environment,,,pending_verification
+availability,gho,indicator,xmart,AGE_GS_RESOURCES_AGEISM,AGE_GS_RESOURCES_AGEISM,Availability of resources (human and finance) to implement actions on ageism,,,pending_verification
+availability,gho,indicator,xmart,AGE_GS_RESOURCES_ICOPE,AGE_GS_RESOURCES_ICOPE,Availability of resources (human and finance) to implement actions on integration care for older persons,,,pending_verification
+availability,gho,indicator,xmart,AGE_GS_RESOURCES_LTC,AGE_GS_RESOURCES_LTC,Availability of resources (human and finance) to implement actions on long-term care for older persons,,,pending_verification
+availability,gho,indicator,xmart,ASSISTIVETECH_Q03,ASSISTIVETECH_Q03,Availability of public funding for assistive technology,,,pending_verification
+availability,gho,indicator,legacy,ASSISTIVETECH_Q03,ASSISTIVETECH_Q03,Availability of public funding for assistive technology,,,pending_verification
+availability,gho,indicator,xmart,ASSISTIVETECH_Q05,ASSISTIVETECH_Q05,Availability of government/registered services for assistive technology,,,pending_verification
+availability,gho,indicator,legacy,ASSISTIVETECH_Q05,ASSISTIVETECH_Q05,Availability of government/registered services for assistive technology,,,pending_verification
+availability,gho,indicator,xmart,ASSISTIVETECH_Q06,ASSISTIVETECH_Q06,Workforce availability for assistive technology,,,pending_verification
+availability,gho,indicator,legacy,ASSISTIVETECH_Q06,ASSISTIVETECH_Q06,Workforce availability for assistive technology,,,pending_verification
+availability,gho,indicator,xmart,ASSISTIVETECH_Q07,ASSISTIVETECH_Q07,Availability of education/training for assistive technology,,,pending_verification
+availability,gho,indicator,legacy,ASSISTIVETECH_Q07,ASSISTIVETECH_Q07,Availability of education/training for assistive technology,,,pending_verification
+availability,gho,indicator,legacy,DEVICES06,DEVICES06,Availability of national standards or recommended lists of medical devices,,,pending_verification
+availability,gho,indicator,legacy,DEVICES18,DEVICES18,Availability of national list of approved medical devices for procurement or reimbursement,,,pending_verification
+availability,gho,indicator,legacy,DEVICES20,DEVICES20,Availability of technical specifications of medical devices to support procurement or donations,,,pending_verification
+availability,gho,indicator,legacy,FINPROTECTION_CATA_ESTIMATE_AVAILABLE,FINPROTECTION_CATA_ESTIMATE_AVAILABLE,Availability of estimates on large health expenditures as a share of total expenditure or income,,,pending_verification
+availability,gho,indicator,legacy,FINPROTECTION_IMPOV_ESTIMATE_AVAILABLE,FINPROTECTION_IMPOV_ESTIMATE_AVAILABLE,Availability of estimates on impoverishment due to out-of-pocket health expenditures,,,pending_verification
+availability,gho,indicator,legacy,GDO_q10x1x1,GDO_q10x1x1,Availability of generic anti-dementia medication,,,pending_verification
+availability,gho,indicator,legacy,GDO_q10x1x2,GDO_q10x1x2,Availability of at least one anti-dementia medication approved for on-label use reimbursement,,,pending_verification
+availability,gho,indicator,legacy,GDO_q10x2_1AVAIL,GDO_q10x2_1AVAIL,Availability of atleast one adult hygiene products for people with dementia,,,pending_verification
+availability,gho,indicator,legacy,GDO_q10x2_HOSUE,GDO_q10x2_HOSUE,Availability of atleast one housing adjustment for people with dementia,,,pending_verification
+availability,gho,indicator,legacy,GDO_q10x2_TECH,GDO_q10x2_TECH,Availability of atleast one assistive technology for people with dementia,,,pending_verification
+availability,gho,indicator,legacy,GDO_q14x1,GDO_q14x1,Availability of dementia-friendly initiatives that improve accessibility,,,pending_verification
+availability,gho,indicator,legacy,GDO_q16x1x2_1,GDO_q16x1x2_1,Electronic availability of data sources used to routinely monitor people with dementia,,,pending_verification
+availability,gho,indicator,legacy,GDO_q16x2_1,GDO_q16x2_1,Availability of routine hospital admissions records for people with dementia for monitoring purposes,,,pending_verification
+availability,gho,indicator,legacy,GDO_q16x2_2,GDO_q16x2_2,Availability of routine outpatient visit records for people with dementia for monitoring purposes,,,pending_verification
+availability,gho,indicator,legacy,GDO_q16x2_3,GDO_q16x2_3,Availability of routine outpatient intervention and treatment records for people with dementia for monitoring purposes,,,pending_verification
+availability,gho,indicator,legacy,GDO_q16x2_4,GDO_q16x2_4,Availability of routine pharmaceutical records for people with dementia for monitoring purposes,,,pending_verification
+availability,gho,indicator,legacy,GDO_q16x2_5,GDO_q16x2_5,Availability of routine antipsychotic prescription records for people with dementia for monitoring purposes,,,pending_verification
+availability,gho,indicator,legacy,GDO_q16x3,GDO_q16x3,Availability and status of dementia reporting in the past two years,,,pending_verification
+availability,gho,indicator,legacy,GDO_q18x2,GDO_q18x2,Availability of funding for dementia-specific research plan/programme,,,pending_verification
+availability,gho,indicator,legacy,GDO_q19x3,GDO_q19x3,Availability of investigational pharmaceutical trials for dementia,,,pending_verification
+availability,gho,indicator,legacy,GDO_q2x1x2,GDO_q2x1x2,Availability of funding for dementia national plan,,,pending_verification
+availability,gho,indicator,legacy,GDO_q5x1,GDO_q5x1,Availability of mechanisms to coordinate dementia care across sectors,,,pending_verification
+availability,gho,indicator,legacy,GDO_q5x2,GDO_q5x2,Availability of dementia care coordination standards/ guidelines/ protocols,,,pending_verification
+availability,gho,indicator,legacy,GDO_q7x1_AVAIL,GDO_q7x1_AVAIL,Availability of dementia diagnostic rate,,,pending_verification
+availability,gho,indicator,legacy,GDO_q8x2_1,GDO_q8x2_1,Availability of diagnostic services in community for dementia,,,pending_verification
+availability,gho,indicator,legacy,GDO_q8x2_2,GDO_q8x2_2,Availability of behaviour and psychological management in community for dementia,,,pending_verification
+availability,gho,indicator,legacy,GDO_q8x2_3,GDO_q8x2_3,Availability of psychosocial and rehabilitation services in community for dementia,,,pending_verification
+availability,gho,indicator,legacy,GDO_q8x2_4,GDO_q8x2_4,Availability of activities of daily living support services in community for dementia,,,pending_verification
+availability,gho,indicator,legacy,GDO_q8x2_5,GDO_q8x2_5,Availability of palliative and end-of-life care services in community for dementia,,,pending_verification
+availability,gho,indicator,legacy,GDO_q8x2_6,GDO_q8x2_6,Availability of social and financial protection for dementia,,,pending_verification
+availability,gho,indicator,xmart,GS_POSTRAPECARE,GS_POSTRAPECARE,Availability of post-rape care in accordance with the recommendations of WHO guidelines,,,pending_verification
+availability,gho,indicator,legacy,MDG_0000000010,MDG_0000000010,Median availability of selected generic medicines (%) - Public,,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_ACE,NCD_CCS_ACE,General availability of ACE inhibitors in the public health sector,,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_ARB,NCD_CCS_ARB,General availability of Angiotensin II receptor blockers (ARBs) in the public health sector,,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_Aspirin,NCD_CCS_Aspirin,General availability of aspirin (100 mg) in the public health sector,,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_BPmsmt,NCD_CCS_BPmsmt,General availability of blood pressure measurement at the primary health care level,,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_BowelCancer,NCD_CCS_BowelCancer,General availability of colon cancer screening at the primary health care level,,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_BreastCancer,NCD_CCS_BreastCancer,General availability of breast cancer screening (by palpation or mammogram) at the primary health care level,,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_Bronchodilators,NCD_CCS_Bronchodilators,General availability of bronchodilators in the public health sector,,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_CANCER_DEPT,NCD_CCS_CANCER_DEPT,General availability of cancer centres or cancer departments at tertiary level in the public sector,,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_CCBlkrs,NCD_CCS_CCBlkrs,General availability of CC blockers in the public health sector,,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_CervCy,NCD_CCS_CervCy,General availability of cervical cytology at the primary health care level,,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_CholMsmt,NCD_CCS_CholMsmt,General availability of total cholesterol measurement at the primary health care level,,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_ComboInhaler,NCD_CCS_ComboInhaler,General availability of combination budesonide formoterol inhaler in the public health sector,,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_DiabetesTest,NCD_CCS_DiabetesTest,"General availability of diabetes testing (by blood glucose measurement, OGTT, or HbA1c) at the primary health care level",,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_HbA1c,NCD_CCS_HbA1c,General availability of diabetes testing (by HbA1c) at the primary health care level,,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_Insulin,NCD_CCS_Insulin,General availability of insulin in the public health sector,,,pending_verification
+availability,gho,indicator,legacy,NCD_CCS_LIS_AML_COMBO,NCD_CCS_LIS_AML_COMBO,General availability of Fixed dose combination avail (lisinopril + amlodipine) in the public health sector,,,pending_verification

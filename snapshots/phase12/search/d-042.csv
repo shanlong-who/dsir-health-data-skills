@@ -1,0 +1,68 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+driving,gho,indicator,legacy,RS_205,RS_205,Definition of drink-driving by BAC,,,pending_verification
+driving,gho,indicator,legacy,SA_0000001464,SA_0000001464,"Cautions and arrests for drink-driving, per 100,000 population",,,pending_verification
+driving,gho,indicator,legacy,SA_0000001464_ARCHIVED,SA_0000001464_ARCHIVED,"Cautions and arrests for drink-driving, per 100,000 population",,,pending_verification
+driving,gho,indicator,legacy,SA_0000001709,SA_0000001709,National surveys on drink-driving,,,pending_verification
+driving,gho,indicator,legacy,SA_0000001726,SA_0000001726,Penalties for drink driving,,,pending_verification
+driving,gho,indicator,legacy,SA_0000001726_ARCHIVED,SA_0000001726_ARCHIVED,Penalties for drink driving,,,pending_verification
+driving,gho,indicator,legacy,SA_0000001793,SA_0000001793,"Penalties for drink driving, repeated offense",,,pending_verification
+driving,gho,indicator,legacy,SA_0000001805,SA_0000001805,Health warning labels on drink-driving,,,pending_verification
+drowning,ghe,cause,xmart,1570,1570,Drowning,,,pending_verification
+drownings,gho,indicator,legacy,SA_0000001422,SA_0000001422,"Age-standardized DALYs, drownings, per 100,000",,,pending_verification
+drownings,gho,indicator,legacy,SA_0000001441,SA_0000001441,"Age-standardized death rates, drownings, per 100,000",,,pending_verification
+drr,sdg,series,unsdg,SG_DSR_LGRGSR,1.5.3,Score of adoption and implementation of national DRR strategies in line with the Sendai Framework,,,pending_verification
+drr,sdg,series,unsdg,SG_DSR_LGRGSR,11.b.1,Score of adoption and implementation of national DRR strategies in line with the Sendai Framework,,,pending_verification
+drr,sdg,series,unsdg,SG_DSR_LGRGSR,13.1.2,Score of adoption and implementation of national DRR strategies in line with the Sendai Framework,,,pending_verification
+drr,sdg,series,unsdg,SG_DSR_SFDRR,1.5.3,Number of countries that reported having a National DRR Strategy which is aligned to the Sendai Framework,,,pending_verification
+drr,sdg,series,unsdg,SG_DSR_SFDRR,11.b.1,Number of countries that reported having a National DRR Strategy which is aligned to the Sendai Framework,,,pending_verification
+drr,sdg,series,unsdg,SG_DSR_SFDRR,13.1.2,Number of countries that reported having a National DRR Strategy which is aligned to the Sendai Framework,,,pending_verification
+drr,sdg,series,unsdg,SG_DSR_SILN,1.5.4,Number of local governments that adopt and implement local DRR strategies in line with national strategies (number),,,pending_verification
+drr,sdg,series,unsdg,SG_DSR_SILN,11.b.2,Number of local governments that adopt and implement local DRR strategies in line with national strategies (number),,,pending_verification
+drr,sdg,series,unsdg,SG_DSR_SILN,13.1.3,Number of local governments that adopt and implement local DRR strategies in line with national strategies (number),,,pending_verification
+drug,ghe,cause,xmart,870,870,Drug use disorders,,,pending_verification
+drug,ghe,cause,xmart,875,875,Other drug use disorders,,,pending_verification
+drug,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+drug,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+drug,gho,indicator,legacy,NCD_CCS_DRUG_THERAPY_TARGET,NCD_CCS_DRUG_THERAPY_TARGET,Existence of a national target on drug therapy and counselling,,,pending_verification
+drug,gho,indicator,legacy,PRISON_B15_REPDRUGEVENTS,PRISON_B15_REPDRUGEVENTS,In-prison standardized process for adverse drug events,,,pending_verification
+drug,gho,indicator,legacy,PRISON_D3_DEATHS_DRUG_MRATE,PRISON_D3_DEATHS_DRUG_MRATE,In-prison drug overdose mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+drug,gho,indicator,legacy,PRISON_D4_SUD_DIAG_TOT,PRISON_D4_SUD_DIAG_TOT,In-prison active drug use diagnosis (number of diagnoses),,,pending_verification
+drug,gho,indicator,legacy,RSUD_18,RSUD_18,Drug courts,,,pending_verification
+drug,gho,indicator,legacy,RSUD_2,RSUD_2,"Point prevalence (%), drug use disorders, 15+ years",,,pending_verification
+drug,gho,indicator,legacy,RSUD_220,RSUD_220,Voluntary treatment for people with drug use disorders in the criminal justice system,,,pending_verification
+drug,gho,indicator,legacy,RSUD_240,RSUD_240,Compulsory treatment for people with drug use disorders in the criminal justice system,,,pending_verification
+drug,gho,indicator,legacy,RSUD_28,RSUD_28,"Government benefits for drug use disorders, subsidy or disability pension",,,pending_verification
+drug,gho,indicator,legacy,RSUD_280,RSUD_280,Financing methods for treatment for drug use disorders,,,pending_verification
+drug,gho,indicator,legacy,RSUD_3,RSUD_3,"Age-standardized death rates, alcohol and drug use disorders, per 100 000",,,pending_verification
+drug,gho,indicator,legacy,RSUD_310,RSUD_310,Government benefits for people with drug use disorders,,,pending_verification
+drug,gho,indicator,legacy,RSUD_330,RSUD_330,Main sector for treatment for drug use disorders,,,pending_verification
+drug,gho,indicator,legacy,RSUD_34,RSUD_34,Sector for inpatient detoxification of drug use disorders,,,pending_verification
+drug,gho,indicator,legacy,RSUD_35,RSUD_35,Sector for inpatient treatment of drug dependence,,,pending_verification
+drug,gho,indicator,legacy,RSUD_350,RSUD_350,Treatment programmes for children and adolescents with drug use disorders,,,pending_verification
+drug,gho,indicator,legacy,RSUD_36,RSUD_36,Sector for outpatient treatment of drug dependence,,,pending_verification
+drug,gho,indicator,legacy,RSUD_38,RSUD_38,Sector for residential long-term rehabilitation of drug use disorders,,,pending_verification
+drug,gho,indicator,legacy,RSUD_380,RSUD_380,Specialized treatment facilities for drug use disorders,,,pending_verification
+drug,gho,indicator,legacy,RSUD_41,RSUD_41,Specialized treatment services for drug use disoders and HIV/AIDS,,,pending_verification
+drug,gho,indicator,legacy,RSUD_44,RSUD_44,"Treatment slots for alcohol and drug use disorders, outpatient, per 10 000",,,pending_verification
+drug,gho,indicator,legacy,RSUD_5,RSUD_5,"Age-standardized DALYs, alcohol and drug use disorders, per 100 000",,,pending_verification
+drug,gho,indicator,legacy,RSUD_670,RSUD_670,Treatment programmes for women with drug use disorders,,,pending_verification
+drug,gho,indicator,legacy,RSUD_690,RSUD_690,Special housing services for drug use disorders,,,pending_verification
+drug,gho,indicator,legacy,RSUD_710,RSUD_710,Employment services for drug use disorders,,,pending_verification
+drug,gho,indicator,legacy,RSUD_740,RSUD_740,Health professionals providing treatment for alcohol and drug use disorders,,,pending_verification
+drug,gho,indicator,legacy,RSUD_750,RSUD_750,Standards of care for professionals providing treatment for alcohol and drug use disorders,,,pending_verification
+drug,gho,indicator,legacy,RSUD_86,RSUD_86,NGOs for drug use disorders,,,pending_verification
+drug,gho,indicator,legacy,RSUD_900,RSUD_900,Treatment programmes for children and adolescents with drug use disorders,,,pending_verification
+drug,gho,indicator,legacy,SCSUD_MEDDF,SCSUD_MEDDF,"Substance use disorders service coverage, medicine included in drug formulary",,,pending_verification
+drug,gho,indicator,legacy,TB_c_lab_dst_5m,TB_c_lab_dst_5m,Laboratories providing drug susceptibility testing (DST) (per 5 million population),,,pending_verification
+drug,gho,indicator,xmart,TB_drs_dr_h_nr_oth_r_prct,TB_drs_dr_h_nr_oth_r_prct,"Prevalence additional drug resistance among pulmonary INH-resistant TB cases who are RIF-susceptible, including levofloxacin resistance, moxifloxacin resistance and any fluoroquinolone resistance",,,pending_verification
+drug,gho,indicator,xmart,TB_drs_rr_oth_r_prct,TB_drs_rr_oth_r_prct,"Prevalence additional drug resistance among RR-TB cases, including levofloxacin resistance, moxifloxacin resistance, any fluoroquinolone resistance, bedaquiline resistance and resistance to any fluoroquinolone and at least one other Group A drug.",,,pending_verification
+drug,gho,indicator,xmart,TB_outcome_newrel_prct,TB_outcome_newrel_prct,Treatment success rate among people diagnosed with a new episode of TB and treated for drug-susceptible TB,,,pending_verification
+drug,gho,indicator,xmart,TB_rdst_num,TB_rdst_num,Testing for drug resistance: Number of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+drug,gho,indicator,xmart,TB_rdst_prct,TB_rdst_prct,Testing for drug resistance: Percentage of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+drug,gho,indicator,xmart,TB_sb_drs_year,TB_sb_drs_year,latest nationally representative anti-TB drug resistance survey,,,pending_verification
+drug,gho,indicator,legacy,TB_sldst_avail,TB_sldst_avail,Second-line drug susceptibility testing (DST) available,,,pending_verification
+drug,gho,indicator,xmart,WCAH_ACT,WCAH_ACT,Proportion of children under five with fever receiving ACT (first-line antimalarial drug),,,pending_verification
+drugs,gho,indicator,legacy,HEPATITIS_HCV_TESTING_PWID_PERCENT,HEPATITIS_HCV_TESTING_PWID_PERCENT,"People living with HIV who inject drugs, diagnosed with chronic hepatitis C infection (percent)",,,pending_verification
+drugs,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,"People living with HIV who inject drugs, treated for chronic hepatitis C infection (percent)",,,pending_verification
+drugs,gho,indicator,legacy,PRISON_F1_DRUGUSERS_TOT,PRISON_F1_DRUGUSERS_TOT,"In-prison people who use/have used drugs (number of prisoners, in the last 12 months)",,,pending_verification
+drugs,gho,indicator,legacy,PRISON_F1_INJECTDRUGUSERS_TOT,PRISON_F1_INJECTDRUGUSERS_TOT,"In-prison people who inject/have injected drugs (number of prisoners, over the last 12 months)",,,pending_verification

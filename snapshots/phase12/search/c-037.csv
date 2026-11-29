@@ -1,0 +1,58 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+confirmed,gho,indicator,legacy,TB_rdst_num_prct,TB_rdst_num_prct,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients expressed as percentage.,,,pending_verification
+confirmed,gho,indicator,xmart,TB_rdst_prct,TB_rdst_prct,Testing for drug resistance: Percentage of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+confirmed,gho,indicator,legacy,TB_ret_rel_labconf,TB_ret_rel_labconf,"Relapse cases: Pulmonary, bacteriologically confirmed",,,pending_verification
+confirmed,gho,indicator,legacy,TB_rr_mdr,TB_rr_mdr,Confirmed cases of RR-/MDR-TB,,,pending_verification
+confirmed,gho,indicator,xmart,TB_rr_num,TB_rr_num,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+confirmed,gho,indicator,xmart,TB_rr_prct,TB_rr_prct,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+confirmed,gho,indicator,xmart,TB_sb_5yr_cng_bc_prct,TB_sb_5yr_cng_bc_prct,Overall percentage of decline in proportion of bacteriologically confirmed pulmonary TB,,,pending_verification
+confirmed,gho,indicator,xmart,TB_sb_annual_change_prct,TB_sb_annual_change_prct,Year-to-year change in TB notification rates: all forms vs bacteriologically confirmed pulmonary TB,,,pending_verification
+confirmed,gho,indicator,xmart,TB_sb_cngbcptb_prct,TB_sb_cngbcptb_prct,Year-to-year change in the case notification rate for new bacteriologically confirmed TB,,,pending_verification
+confirmed,gho,indicator,legacy,WHS3_48,WHS3_48,Malaria - number of reported confirmed cases,,,pending_verification
+conflict,sdg,indicator,unsdg,16.1.2,16.1.2,"Conflict-related deaths per 100,000 population, by sex, age and cause",,,pending_verification
+conflict,sdg,indicator,unsdg,16.3.1,16.3.1,"Proportion of victims of (a) physical, (b) psychological and/or (c) sexual violence in the previous 12 months who reported their victimization to competent authorities or other officially recognized conflict resolution mechanisms",,,pending_verification
+conflict,sdg,indicator,unsdg,4.5.1,4.5.1,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",,,pending_verification
+conflict,sdg,series,unsdg,VC_DTH_TOCVN,16.1.2,"Number of conflict-related deaths (civilians), by sex, age and cause of death (Number)",,,pending_verification
+conflict,sdg,series,unsdg,VC_DTH_TONCVN,16.1.2,"Number of conflict-related deaths (non-civilians), by sex, age and cause of death (Number)",,,pending_verification
+conflict,sdg,series,unsdg,VC_DTH_TOTN,16.1.2,"Number of total conflict-related deaths, by sex, age and cause of death (Number)",,,pending_verification
+conflict,sdg,series,unsdg,VC_DTH_TOTPT,16.1.2,"Conflict-related total death rate, by sex, age and cause of death (%)",,,pending_verification
+conflict,sdg,series,unsdg,VC_DTH_TOTR,16.1.2,"Number of total conflict-related deaths per 100,000 population (Per 100,000 population)",,,pending_verification
+conflict,sdg,series,unsdg,VC_DTH_TOUNN,16.1.2,"Number of conflict-related deaths (unknown), by sex, age and cause of death (Number)",,,pending_verification
+conflicts,gho,indicator,legacy,SDGCONFLICT,SDGCONFLICT,Estimated direct deaths from major conflicts (per 100 000 population),,,pending_verification
+congenital,ghe,cause,xmart,1400,1400,Congenital anomalies,,,pending_verification
+congenital,ghe,cause,xmart,1440,1440,Congenital heart anomalies,,,pending_verification
+congenital,ghe,cause,xmart,1460,1460,Other congenital anomalies,,,pending_verification
+congenital,gho,indicator,legacy,CaseCS,CaseCS,"Congenital syphilis number of cases, reported",,,pending_verification
+congenital,gho,indicator,legacy,RateCS,RateCS,"Congenital syphilis rate per 100 000 live births, reported",,,pending_verification
+congenital,gho,indicator,legacy,WHS2_516,WHS2_516,Distribution of causes of death among children aged <5 years (%) - Congenital anomalies,,,pending_verification
+congenital,gho,indicator,legacy,WHS3_55,WHS3_55,Congenital Rubella Syndrome - number of reported cases,,,pending_verification
+conjugate,gho,indicator,xmart,PCV3,PCV3,Pneumococcal conjugate 3rd dose (PCV3) immunization coverage among 1 year olds (%),pcv3,pcv3,published
+conjugate,gho,indicator,legacy,PCV3,PCV3,Pneumococcal conjugate second or third-dose vaccines (PCVc) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+conjugate,gho,indicator,legacy,VACCINECOVERAGE_MENA_C,VACCINECOVERAGE_MENA_C,Meningococcal A conjugate (MENGA) vaccine immunization coverage (%) (WUENIC),,,pending_verification
+conjugate,sdg,series,unsdg,SH_ACS_PCV3,3.b.1,Proportion of the target population who received a 3rd dose of pneumococcal conjugate (PCV3) vaccine (%),,,pending_verification
+consent,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+consent,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+consent,sdg,series,unsdg,SH_LGR_ACSRHEC6,5.6.2,"(S.2.C.6) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 6: Contraceptive Consent (%)",,,pending_verification
+consequences,gho,indicator,legacy,SA_0000001467,SA_0000001467,Perceived trend in alcohol-related harm and consequences,,,pending_verification
+consequences,gho,indicator,xmart,TB_pcs_socialeffect_prct,TB_pcs_socialeffect_prct,"Percent of TB-affected households experiencing social and economic consequences including food insecurity, divorce, job loss, interrupted schooling, social exclusion and any of them.",,,pending_verification
+conservation,sdg,indicator,unsdg,11.4.1,11.4.1,"Total per capita expenditure on the preservation, protection and conservation of all cultural and natural heritage, by source of funding (public, private), type of heritage (cultural, natural) and level of government (national, regional, and local/municipal)",,,pending_verification
+conservation,sdg,indicator,unsdg,14.c.1,14.c.1,"Number of countries making progress in ratifying, accepting and implementing through legal, policy and institutional frameworks, ocean-related instruments that implement international law, as reflected in the United Nations Convention on the Law of the Sea, for the conservation and sustainable use of the oceans and their resources",,,pending_verification
+conservation,sdg,indicator,unsdg,15.a.1,15.a.1,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,,,pending_verification
+conservation,sdg,indicator,unsdg,15.b.1,15.b.1,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,,,pending_verification
+conservation,sdg,indicator,unsdg,2.5.1,2.5.1,Number of (a) plant and (b) animal genetic resources for food and agriculture secured in either medium- or long-term conservation facilities,,,pending_verification
+consider,gho,indicator,xmart,WCAH_BWBM,WCAH_BWBM,Proportion of males 15-49 years who consider a husband to be justified in hitting or beating his wife,,,pending_verification
+consider,gho,indicator,xmart,WCAH_WBGW,WCAH_WBGW,Proportion of females 15-49 years who consider a husband to be justified in hitting or beating his wife,,,pending_verification
+considered,gho,indicator,legacy,WCO_CORESTAFFCPCP_NUM,WCO_CORESTAFFCPCP_NUM,Number of WCO staff considered as core by the CPCP initiative,,,pending_verification
+considered,gho,indicator,legacy,WCO_CORESTAFFCPCP_PER100,WCO_CORESTAFFCPCP_PER100,Number of WCO staff considered as core by the CPCP initiative (%),,,pending_verification
+constant,gho,indicator,xmart,HE_FP_PPP,HE_FP_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+constant,gho,indicator,xmart,HE_MATERNAL_PPP,HE_MATERNAL_PPP,"Health expenditures on Maternal Conditions,in constant (2020) international $ (PPP) per capita",,,pending_verification
+constant,gho,indicator,xmart,HE_RH_PPP,HE_RH_PPP,"Health expenditures on Reproductive Health,in constant (2020) international $ (PPP) per capita",,,pending_verification
+constant,gho,indicator,xmart,HE_UNDER5_PPP,HE_UNDER5_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+constant,gho,indicator,legacy,ODA_1,ODA_1,"Donor commitments (Million, constant 2009 US$)",,,pending_verification
+constant,gho,indicator,legacy,ODA_2,ODA_2,"Commitments to recipient countries (Million, constant 2009 US$)",,,pending_verification
+constant,gho,indicator,legacy,ODA_3,ODA_3,"Donor disbursements (Million, constant 2009 US$)",,,pending_verification
+constant,gho,indicator,legacy,ODA_4,ODA_4,"Disbursements to recipient countries (Million, constant 2009 US$)",,,pending_verification
+constant,gho,indicator,legacy,SDGODA,SDGODA,"Total net official development assistance to medical research and basic health sectors per capita (constant 2014 US$), by recipient",,,pending_verification
+constant,gho,indicator,legacy,SDGODAWS,SDGODAWS,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan (constant 2024 US$ millions),,,pending_verification
+constant,gho,indicator,xmart,TB_wb_gdp_pc_constant_lcu,TB_wb_gdp_pc_constant_lcu,TB_wb_gdp_pc_constant_lcu,,,pending_verification
+constant,gho,indicator,xmart,TB_wb_gdp_pc_ppp_21ci,TB_wb_gdp_pc_ppp_21ci,"GDP per capita, PPP (constant 2021 international $)",,,pending_verification

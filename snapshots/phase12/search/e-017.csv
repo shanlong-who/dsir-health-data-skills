@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+estimate,gho,indicator,legacy,M_Est_tob_curr_users,M_Est_tob_curr_users,"Number of current of tobacco users, estimate",,,pending_verification
+estimate,gho,indicator,legacy,M_Est_tob_daily,M_Est_tob_daily,Estimate of daily tobacco use prevalence (%),,,pending_verification
+estimate,gho,indicator,legacy,M_Est_tob_daily_std,M_Est_tob_daily_std,Estimate of daily tobacco use prevalence (%) (age-standardized),,,pending_verification
+estimate,gho,indicator,xmart,NCD_BMI_18A,NCD_BMI_18A,"Prevalence of underweight among adults, BMI < 18.5 (age-standardized estimate) (%)",,,pending_verification
+estimate,gho,indicator,legacy,NCD_BMI_18A,NCD_BMI_18A,"Underweight among adults, BMI < 18.5 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+estimate,gho,indicator,xmart,NCD_BMI_18C,NCD_BMI_18C,"Prevalence of underweight among adults, BMI < 18 (crude estimate) (%)",,,pending_verification
+estimate,gho,indicator,legacy,NCD_BMI_18C,NCD_BMI_18C,"Underweight among adults, BMI < 18.5 kg/m2 (crude estimate) (%)",,,pending_verification
+estimate,gho,indicator,legacy,NCD_BMI_25A,NCD_BMI_25A,"Overweight among adults, BMI ≥ 25 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+estimate,gho,indicator,legacy,NCD_BMI_25C,NCD_BMI_25C,"Overweight among adults, BMI ≥ 25 kg/m2 (crude estimate) (%)",,,pending_verification
+estimate,gho,indicator,legacy,NCD_BMI_30A,NCD_BMI_30A,"Obesity among adults, BMI ≥ 30 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+estimate,gho,indicator,legacy,NCD_BMI_30C,NCD_BMI_30C,"Obesity among adults, BMI ≥ 30 kg/m2 (crude estimate) (%)",,,pending_verification
+estimate,gho,indicator,legacy,NCD_BMI_MEAN,NCD_BMI_MEAN,Mean BMI (kg/m²) (age-standardized estimate),,,pending_verification
+estimate,gho,indicator,legacy,NCD_BMI_MEANC,NCD_BMI_MEANC,Mean BMI (kg/m&#xb2;) (crude estimate),,,pending_verification
+estimate,gho,indicator,legacy,NCD_BMI_MINUS2A,NCD_BMI_MINUS2A,"Prevalence of thinness among children and adolescents, BMI < -2 standard deviations below the median (age-standardized estimate) (%)",,,pending_verification
+estimate,gho,indicator,xmart,NCD_BMI_MINUS2C,NCD_BMI_MINUS2C,"Prevalence of thinness among children and adolescents, BMI < -2 standard deviations below the median (crude estimate) (%)",,,pending_verification
+estimate,gho,indicator,legacy,NCD_BMI_PLUS1A,NCD_BMI_PLUS1A,"Prevalence of overweight among children and adolescents, BMI > +1 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+estimate,gho,indicator,xmart,NCD_BMI_PLUS1C,NCD_BMI_PLUS1C,Prevalence of overweight among adolescents aged 10-19 years (BMI > +1 standard deviations above the median (crude estimate)),,,pending_verification
+estimate,gho,indicator,legacy,NCD_BMI_PLUS1C,NCD_BMI_PLUS1C,"Overweight among children and adolescents, BMI-for-age > +1 standard deviations above the median (crude estimate) (%)",,,pending_verification
+estimate,gho,indicator,legacy,NCD_BMI_PLUS2A,NCD_BMI_PLUS2A,"Prevalence of obesity among children and adolescents, BMI > +2 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+estimate,gho,indicator,legacy,NCD_BMI_PLUS2C,NCD_BMI_PLUS2C,"Obesity among children and adolescents, BMI-for-age > +2 standard deviations above the median (crude estimate) (%)",,,pending_verification
+estimate,gho,indicator,legacy,NCD_GLUC_01,NCD_GLUC_01,Mean fasting blood glucose (mmol/l) (age-standardized estimate),,,pending_verification
+estimate,gho,indicator,legacy,NCD_GLUC_02,NCD_GLUC_02,Mean fasting blood glucose (mmol/l) (crude estimate),,,pending_verification
+estimate,gho,indicator,xmart,NCD_GLUC_03,NCD_GLUC_03,Raised fasting blood glucose (>= 7.0 mmol/L) (crude estimate),,,pending_verification
+estimate,gho,indicator,legacy,NCD_GLUC_03,NCD_GLUC_03,Raised fasting blood glucose (>= 7.0 mmol/L) (crude estimate),,,pending_verification
+estimate,gho,indicator,xmart,NCD_GLUC_04,NCD_GLUC_04,Raised fasting blood glucose (>=7.0 mmol/L) (age-standardized estimate),,,pending_verification
+estimate,gho,indicator,legacy,NCD_GLUC_04,NCD_GLUC_04,Raised fasting blood glucose (>=7.0 mmol/L) (age-standardized estimate),,,pending_verification
+estimate,gho,indicator,xmart,NCD_PAA,NCD_PAA,Prevalence of insufficient physical activity among adults aged 18+ years (age-standardized estimate) (%),,,pending_verification
+estimate,gho,indicator,legacy,NCD_PAA,NCD_PAA,Prevalence of insufficient physical activity among adults aged 18+ years (age-standardized estimate) (%),,,pending_verification
+estimate,gho,indicator,legacy,NCD_PAC,NCD_PAC,Prevalence of insufficient physical activity among adults aged 18+ years (crude estimate) (%),,,pending_verification
+estimate,gho,indicator,legacy,NCD_PAC_ADO,NCD_PAC_ADO,Insufficiently active (crude estimate),,,pending_verification
+estimate,gho,indicator,legacy,NHABASIS,NHABASIS,Basis for NHA estimate,,,pending_verification
+estimate,gho,indicator,legacy,SA_0000001402,SA_0000001402,"Alcohol, estimate of five-year change in recorded per capita (15+) consumption 2006-2010",,,pending_verification
+estimate,gho,indicator,legacy,SA_0000001402_ARCHIVED,SA_0000001402_ARCHIVED,"Alcohol, estimate of five-year change in recorded per capita (15+) consumption 2006-2010",,,pending_verification
+estimate,gho,indicator,xmart,SW_PSE_NUM,SW_PSE_NUM,Sex workers: Population size estimate (number),,,pending_verification
+estimate,gho,indicator,legacy,SW_PSE_NUM,SW_PSE_NUM,Sex workers: Population size estimate (number),,,pending_verification
+estimate,gho,indicator,xmart,TG_PSE_NUM,TG_PSE_NUM,Transgender: Population size estimate (number),,,pending_verification
+estimate,gho,indicator,legacy,TG_PSE_NUM,TG_PSE_NUM,Transgender: Population size estimate (number),,,pending_verification
+estimated,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_LEVEL_MILLION,FINPROTECTION_CATA_TOT_10_LEVEL_MILLION,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (millions)",,,pending_verification
+estimated,gho,indicator,xmart,FINPROTECTION_CATA_TOT_10_LEVEL_SH,FINPROTECTION_CATA_TOT_10_LEVEL_SH,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+estimated,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_LEVEL_SH,FINPROTECTION_CATA_TOT_10_LEVEL_SH,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+estimated,gho,indicator,legacy,FINPROTECTION_CATA_TOT_25_LEVEL_MILLION,FINPROTECTION_CATA_TOT_25_LEVEL_MILLION,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, estimated data) (millions)",,,pending_verification
+estimated,gho,indicator,xmart,FINPROTECTION_CATA_TOT_25_LEVEL_SH,FINPROTECTION_CATA_TOT_25_LEVEL_SH,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+estimated,gho,indicator,legacy,FINPROTECTION_CATA_TOT_25_LEVEL_SH,FINPROTECTION_CATA_TOT_25_LEVEL_SH,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+estimated,gho,indicator,legacy,GDO_q12x2x1x3,GDO_q12x2x1x3,Estimated number of dementia carers receiving training and education,,,pending_verification
+estimated,gho,indicator,legacy,GDO_q12x2x2x3,GDO_q12x2x2x3,Estimated number of dementia carers receiving psycho-social supports,,,pending_verification
+estimated,gho,indicator,legacy,GDO_q12x2x3x3,GDO_q12x2x3x3,Estimated number of dementia carers receiving respite care,,,pending_verification
+estimated,gho,indicator,legacy,GDO_q12x2x4x3,GDO_q12x2x4x3,Estimated number of dementia carers receiving information on legal rights,,,pending_verification
+estimated,gho,indicator,legacy,GDO_q12x2x5x3,GDO_q12x2x5x3,Estimated number of dementia carers receiving financial benefits/social protection,,,pending_verification
+estimated,gho,indicator,legacy,GDO_q35,GDO_q35,Estimated population-based prevalence of depression,,,pending_verification
+estimated,gho,indicator,legacy,GDO_q8x5_2,GDO_q8x5_2,Estimated number of people receiving behaviour and psychological management services in community for dementia,,,pending_verification
+estimated,gho,indicator,legacy,GDO_q8x5_3,GDO_q8x5_3,Estimated number of people receiving psychosocial and rehabilitation services in community for dementia,,,pending_verification
+estimated,gho,indicator,legacy,GDO_q8x5_4,GDO_q8x5_4,Estimated number of people receiving activities of daily living support services in community for dementia,,,pending_verification
+estimated,gho,indicator,legacy,GDO_q8x5_5,GDO_q8x5_5,Estimated number of people receiving palliative and end-of-life care services in community for dementia,,,pending_verification
+estimated,gho,indicator,legacy,GDO_q8x5_6,GDO_q8x5_6,Estimated number of people with dementia receiving social and financial protection for dementia,,,pending_verification
+estimated,gho,indicator,legacy,GDO_q9x1_7,GDO_q9x1_7,Estimated percentage of hospitals following national dementia standards,,,pending_verification
+estimated,gho,indicator,legacy,GDO_q9x2_4,GDO_q9x2_4,Estimated number of people with dementia living in residential long-term care,,,pending_verification
+estimated,gho,indicator,legacy,GDO_q9x2_5,GDO_q9x2_5,Estimated percentage of residential long-term care facilities following national dementia standards,,,pending_verification
+estimated,gho,indicator,legacy,GDO_q9x5_2,GDO_q9x5_2,Estimated number of people with dementia receiving services at outpatient health centre,,,pending_verification
+estimated,gho,indicator,legacy,GDO_q9x6_2,GDO_q9x6_2,Estimated number of people with dementia receiving services at outpatient social centre,,,pending_verification
+estimated,gho,indicator,xmart,HIV_0000000001,HIV_0000000001,Estimated number of people (all ages) living with HIV,,,pending_verification
+estimated,gho,indicator,legacy,HIV_0000000001,HIV_0000000001,Estimated number of people (all ages) living with HIV,,,pending_verification
+estimated,gho,indicator,legacy,HIV_0000000008,HIV_0000000008,"Testing and counselling facilities, estimated number per 100 000 adult population",,,pending_verification
+estimated,gho,indicator,legacy,HIV_0000000020,HIV_0000000020,Estimated number of pregnant women living with HIV,,,pending_verification
+estimated,gho,indicator,legacy,HIV_0000000021,HIV_0000000021,Estimated number of pregnant women living with HIV needing antiretrovirals for preventing mother-to-child transmission,,,pending_verification

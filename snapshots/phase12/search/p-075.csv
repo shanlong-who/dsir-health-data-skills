@@ -1,0 +1,57 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+psycho,gho,indicator,legacy,GDO_q12x2x1x1_2PUB,GDO_q12x2x1x1_2PUB,Majority provider of psycho-social supports for dementia carers (Public sector),,,pending_verification
+psycho,gho,indicator,legacy,GDO_q12x2x2x3,GDO_q12x2x2x3,Estimated number of dementia carers receiving psycho-social supports,,,pending_verification
+psychoactive,gho,indicator,legacy,RSUD_7,RSUD_7,Psychoactive substance causing entry into treatment,,,pending_verification
+psychogeriatricians,gho,indicator,legacy,GDO_q6x1_3,GDO_q6x1_3,"Number of geriatricians or psychogeriatricians (per 100,000)",,,pending_verification
+psychological,gho,indicator,legacy,CHILDVIOL,CHILDVIOL,Indicator 16.2.1: Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,,,pending_verification
+psychological,gho,indicator,legacy,GDO_q8x2_2,GDO_q8x2_2,Availability of behaviour and psychological management in community for dementia,,,pending_verification
+psychological,gho,indicator,legacy,GDO_q8x3_2,GDO_q8x3_2,"Accessibility of behaviour and psychological management in community for dementia [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+psychological,gho,indicator,legacy,GDO_q8x4_2,GDO_q8x4_2,"Majority provider of behaviour and psychological management in community for dementia [public, private]",,,pending_verification
+psychological,gho,indicator,legacy,GDO_q8x5_2,GDO_q8x5_2,Estimated number of people receiving behaviour and psychological management services in community for dementia,,,pending_verification
+psychological,gho,indicator,xmart,SDGIPV,SDGIPV,"Proportion of ever-partnered women and girls aged 15 and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months (SDG 5.2.1)",,,pending_verification
+psychological,gho,indicator,xmart,WCAH_VD_PAPP,WCAH_VD_PAPP,Proportion of children 1-14 years old who experience any violent discipline (psychological aggression and/or physical punishment),,,pending_verification
+psychological,sdg,indicator,unsdg,16.1.3,16.1.3,"Proportion of population subjected to (a) physical violence, (b) psychological violence and/or (c) sexual violence in the previous 12 months",,,pending_verification
+psychological,sdg,indicator,unsdg,16.2.1,16.2.1,Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,,,pending_verification
+psychological,sdg,indicator,unsdg,16.3.1,16.3.1,"Proportion of victims of (a) physical, (b) psychological and/or (c) sexual violence in the previous 12 months who reported their victimization to competent authorities or other officially recognized conflict resolution mechanisms",,,pending_verification
+psychological,sdg,indicator,unsdg,5.2.1,5.2.1,"Proportion of ever-partnered women and girls aged 15 years and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months, by form of violence and by age",,,pending_verification
+psychological,sdg,series,unsdg,VC_PRR_PSYCHV,16.3.1,"Police reporting rate for psychological violence in the previous 12 months, by sex (%)",,,pending_verification
+psychological,sdg,series,unsdg,VC_VAW_PHYPYV,16.2.1,Proportion of children aged 1-14 years who experienced physical punishment and/or psychological aggression by caregivers in last month (% of children aged 1-14 years),,,pending_verification
+psychological,sdg,series,unsdg,VC_VOV_PSYCHL,16.1.3,"Proportion of population subjected to psychological violence in the previous 12 months, by sex (%)",,,pending_verification
+psychologists,gho,indicator,legacy,MH_9,MH_9,"Psychologists working in mental health sector (per 100,000)",,,pending_verification
+psychoses,gho,indicator,legacy,RSUD_32,RSUD_32,Sector for the treatment of alcohol-induced psychoses and other alcohol-induced psychiatric conditions,,,pending_verification
+psychosis,gho,indicator,legacy,SA_0000001463,SA_0000001463,"Alcoholic psychosis, incidence, per 100,000",,,pending_verification
+psychosis,gho,indicator,legacy,SA_0000001463_ARCHIVED,SA_0000001463_ARCHIVED,"Alcoholic psychosis, incidence, per 100,000",,,pending_verification
+psychosis,gho,indicator,legacy,SA_0000001469,SA_0000001469,"Treatment admissions (inpatient), alcoholic psychosis, per 100,000",,,pending_verification
+psychosocial,gho,indicator,legacy,GDO_q8x2_3,GDO_q8x2_3,Availability of psychosocial and rehabilitation services in community for dementia,,,pending_verification
+psychosocial,gho,indicator,legacy,GDO_q8x3_3,GDO_q8x3_3,"Accessibility of psychosocial and rehabilitation services in community for dementia [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+psychosocial,gho,indicator,legacy,GDO_q8x4_3,GDO_q8x4_3,"Majority provider of psychosocial and rehabilitation services in community for dementia [public, private]",,,pending_verification
+psychosocial,gho,indicator,legacy,GDO_q8x5_3,GDO_q8x5_3,Estimated number of people receiving psychosocial and rehabilitation services in community for dementia,,,pending_verification
+psychosocial,gho,indicator,legacy,SCSUD_PSYCH,SCSUD_PSYCH,"Substance use disorders service coverage, psychosocial treatment services",,,pending_verification
+psychosocial,gho,indicator,legacy,SCSUD_PSYCHPROGRESS,SCSUD_PSYCHPROGRESS,"Substance use disorders service coverage, psychosocial treatment services progress",,,pending_verification
+psychosocial,gho,indicator,xmart,SE_DEV_ONTRK,SE_DEV_ONTRK,"​Proportion of children aged 24 to 59 months who are developmentally on track in health, learning and psychosocial well-being, by sex. (SDG 4.2.1)",,,pending_verification
+psychosocial,sdg,indicator,unsdg,3.5.1,3.5.1,"Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders",,,pending_verification
+psychosocial,sdg,indicator,unsdg,4.2.1,4.2.1,"Proportion of children aged 24-59 months who are developmentally on track in health, learning and psychosocial well-being, by sex",,,pending_verification
+psychosocial,sdg,series,unsdg,SE_DEV_ONTRKWB,4.2.1,"Percentage of children aged 24-59 months of age who are developmentally on track in health, learning and psychosocial well-being (% of children aged 24-59 months)",,,pending_verification
+psychosocial,sdg,series,unsdg,SH_SUD_TREAT,3.5.1,"Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders (%)",,,pending_verification
+public,gho,indicator,xmart,2022_HH_3.4.6,2022_HH_3.4.6,Standardized AST guidelines used by the National Reference Bacteriology/AST Laboratory (NRBL) and by clinical bacteriology laboratories at all levels of the public health system,,,pending_verification
+public,gho,indicator,xmart,AGE_GS_FREEASSISTIVE,AGE_GS_FREEASSISTIVE,Percentage of countries that provide assistive devices and technologies free of charge in the public sector for older persons,,,pending_verification
+public,gho,indicator,xmart,AGE_GS_FREEPHARM,AGE_GS_FREEPHARM,Percentage of countries that provide pharmaceutical products and/or other medical supplies free of charge in the public sector for older persons,,,pending_verification
+public,gho,indicator,xmart,AGE_GS_OUTPATIENT,AGE_GS_OUTPATIENT,Percentage of countries that provide out-patient-service free of charge in the public sector for older persons,,,pending_verification
+public,gho,indicator,xmart,AGE_GS_SURVEYDATA,AGE_GS_SURVEYDATA,"Percentage of countries with longitudinal, nationally representative surveys (cohort or panel) on older persons and their health status and needs available in the public domain",,,pending_verification
+public,gho,indicator,xmart,ASSISTIVETECH_Q03,ASSISTIVETECH_Q03,Availability of public funding for assistive technology,,,pending_verification
+public,gho,indicator,legacy,ASSISTIVETECH_Q03,ASSISTIVETECH_Q03,Availability of public funding for assistive technology,,,pending_verification
+public,gho,indicator,xmart,CC_22_a,CC_22_a,Family planning provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+public,gho,indicator,xmart,CC_22_b,CC_22_b,Antenatal care provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+public,gho,indicator,xmart,CC_22_c,CC_22_c,Childbirth (normal delivery) provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+public,gho,indicator,xmart,CC_22_f,CC_22_f,Postnatal care for women provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+public,gho,indicator,xmart,CC_22_g,CC_22_g,Testing and treatment for sexually transmitted infections provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+public,gho,indicator,xmart,CC_22_i,CC_22_i,Screening for cervical cancer provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+public,gho,indicator,xmart,CC_23_b,CC_23_b,Postnatal care for newborns provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+public,gho,indicator,xmart,CC_23_c,CC_23_c,Care for sick newborns provided free of charge at point of care in public sector,,,pending_verification
+public,gho,indicator,legacy,Camp_news,Camp_news,Earned media/public relations were used to promote the campaign,,,pending_verification
+public,gho,indicator,legacy,GDO_q12x2x1x1_1PUB,GDO_q12x2x1x1_1PUB,Majority provider of dementia carer training and education (Public sector),,,pending_verification
+public,gho,indicator,legacy,GDO_q12x2x1x1_2PUB,GDO_q12x2x1x1_2PUB,Majority provider of psycho-social supports for dementia carers (Public sector),,,pending_verification
+public,gho,indicator,legacy,GDO_q12x2x1x1_3PUB,GDO_q12x2x1x1_3PUB,Majority provider of respite care for dementia carers (Public sector),,,pending_verification
+public,gho,indicator,legacy,GDO_q12x2x1x1_4PUB,GDO_q12x2x1x1_4PUB,Majority provider of information on legal rights for dementia carers (Public sector),,,pending_verification
+public,gho,indicator,legacy,GDO_q12x2x1x1_5PUB,GDO_q12x2x1x1_5PUB,Majority provider of information on financial benefits/social protection for dementia carers (Public sector),,,pending_verification
+public,gho,indicator,legacy,GDO_q14x2_1,GDO_q14x2_1,Existence of dementia-friendly initiative to improve accessibility of public spaces,,,pending_verification

@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+individuals,gho,indicator,legacy,GOE_Q175,GOE_Q175,Which allows individuals electronic access to their own health-related data when held in an EHR,,,pending_verification
+individuals,gho,indicator,legacy,GOE_Q176,GOE_Q176,Which allows individuals to demand that their own data be corrected when held in an EHR if it is known to be inaccurate,,,pending_verification
+individuals,gho,indicator,legacy,GOE_Q177,GOE_Q177,Which allows individuals to demand the deletion of health-related data from their EHR,,,pending_verification
+individuals,gho,indicator,legacy,GOE_Q178,GOE_Q178,Individuals have the legal right to specify which health-related data from their EHR can be shared with health professionals of their choice,,,pending_verification
+individuals,gho,indicator,legacy,ITU_ICT_1,ITU_ICT_1,Percentage of individuals using the Internet,,,pending_verification
+individuals,gho,indicator,legacy,NTD_ONCHEMO,NTD_ONCHEMO,Number of individuals in the country requiring preventive chemotherapy for onchocerciasis,,,pending_verification
+individuals,gho,indicator,legacy,NTD_ONCTREAT,NTD_ONCTREAT,Reported number of individuals treated for onchocerciasis,,,pending_verification
+individuals,gho,indicator,legacy,STI_CHLAMYDIA_INCIDENCE_PER1000,STI_CHLAMYDIA_INCIDENCE_PER1000,Incident cases of chlamydia in individuals (per 1000),,,pending_verification
+individuals,gho,indicator,legacy,STI_CHLAMYDIA_INCIDENTCASES,STI_CHLAMYDIA_INCIDENTCASES,Incident cases of chlamydia in individuals (in thousands),,,pending_verification
+individuals,gho,indicator,legacy,STI_CHLAMYDIA_PREVALENCE_PER100,STI_CHLAMYDIA_PREVALENCE_PER100,Prevalence of chlamydia in individuals (%),,,pending_verification
+individuals,gho,indicator,legacy,STI_CHLAMYDIA_PREVALENTCASES,STI_CHLAMYDIA_PREVALENTCASES,Prevalent cases of chlamydia in individuals (in thousands),,,pending_verification
+individuals,gho,indicator,legacy,STI_GONORRHOEA_INCIDENCE_PER1000,STI_GONORRHOEA_INCIDENCE_PER1000,Incident cases of gonorrhoea in individuals (per 1000),,,pending_verification
+individuals,gho,indicator,legacy,STI_GONORRHOEA_INCIDENTCASES,STI_GONORRHOEA_INCIDENTCASES,Incident cases of gonorrhoea in individuals (in thousands),,,pending_verification
+individuals,gho,indicator,legacy,STI_GONORRHOEA_PREVALENCE_PER100,STI_GONORRHOEA_PREVALENCE_PER100,Prevalence of gonorrhoea in individuals (%),,,pending_verification
+individuals,gho,indicator,legacy,STI_GONORRHOEA_PREVALENTCASES,STI_GONORRHOEA_PREVALENTCASES,Prevalent cases of gonorrhoea in individuals (in thousands),,,pending_verification
+individuals,gho,indicator,legacy,STI_TRICHOMONIASIS_INCIDENCE_PER1000,STI_TRICHOMONIASIS_INCIDENCE_PER1000,Incident cases of trichomoniasis in individuals (per 1000),,,pending_verification
+individuals,gho,indicator,legacy,STI_TRICHOMONIASIS_INCIDENTCASES,STI_TRICHOMONIASIS_INCIDENTCASES,Incident cases of trichomoniasis in individuals (in thousands),,,pending_verification
+individuals,gho,indicator,legacy,STI_TRICHOMONIASIS_PREVALENCE_PER100,STI_TRICHOMONIASIS_PREVALENCE_PER100,Prevalence of trichomoniasis in individuals (%),,,pending_verification
+individuals,gho,indicator,legacy,STI_TRICHOMONIASIS_PREVALENTCASES,STI_TRICHOMONIASIS_PREVALENTCASES,Prevalent cases of trichomoniasis in individuals (in thousands),,,pending_verification
+individuals,gho,indicator,xmart,TB_prevtx_short_rifamycin_num,TB_prevtx_short_rifamycin_num,Number of individuals started on shorter TB preventive treatment regimens containing rifampicin or rifapentine,,,pending_verification
+individuals,sdg,indicator,unsdg,17.8.1,17.8.1,Proportion of individuals using the Internet,,,pending_verification
+individuals,sdg,indicator,unsdg,5.b.1,5.b.1,"Proportion of individuals who own a mobile telephone, by sex",,,pending_verification
+individuals,sdg,series,unsdg,IT_MOB_OWN,5.b.1,"Proportion of individuals who own a mobile telephone, by sex (%)",,,pending_verification
+individuals,sdg,series,unsdg,IT_USE_ii99,17.8.1,Proportion of individuals using the Internet (%),,,pending_verification
+indoor,gho,indicator,xmart,MALARIA_HOUSEHOLDITNIRS,MALARIA_HOUSEHOLDITNIRS,Proportion of households with at least one insecticide-treated net (ITN) for every 2 people and/or sprayed by indoor residual spray (IRS) within the last 12 months,,,pending_verification
+indoor,gho,indicator,xmart,MALARIA_IRS_COVERAGE,MALARIA_IRS_COVERAGE,Number of people protected from malaria by indoor residual spraying (IRS),,,pending_verification
+indoor,gho,indicator,legacy,MALARIA_IRS_COVERAGE,MALARIA_IRS_COVERAGE,Number of people protected from malaria by indoor residual spraying (IRS),,,pending_verification
+indoor,gho,indicator,legacy,P5_compliance,P5_compliance,Compliance of ban on smoking in INDOOR OFFICES,,,pending_verification
+indoor,gho,indicator,legacy,P5_indoor_off,P5_indoor_off,National smoking ban in INDOOR OFFICES,,,pending_verification
+indoor,gho,indicator,legacy,P9_all_other,P9_all_other,National smoking ban in ALL OTHER INDOOR PUBLIC PLACES,,,pending_verification
+indoor,gho,indicator,legacy,P_compl_p5,P_compl_p5,Compliance with smoke-free indoor offices law (score),,,pending_verification
+induced,gho,indicator,xmart,ABORTION_INDUCED,ABORTION_INDUCED,National guidelines for induced abortion<br>(WHO Global Abortion Policies Database),,,pending_verification
+induced,gho,indicator,legacy,RSUD_32,RSUD_32,Sector for the treatment of alcohol-induced psychoses and other alcohol-induced psychiatric conditions,,,pending_verification
+industrial,sdg,indicator,unsdg,6.3.1,6.3.1,Proportion of domestic and industrial wastewater flows safely treated,,,pending_verification
+industrially,gho,indicator,legacy,UHCTRANSFATS,UHCTRANSFATS,Best-practice policy implemented for industrially produced trans-fatty acids (TFA) (Y/N),,,pending_verification
+industries,sdg,indicator,unsdg,8.9.2,8.9.2,Employed persons in the tourism industries,,,pending_verification
+industries,sdg,indicator,unsdg,9.3.1,9.3.1,"Proportion of small-scale industries in total industry value added, based on (a) international classification and (b) national classifications",,,pending_verification
+industries,sdg,indicator,unsdg,9.3.2,9.3.2,Proportion of small-scale industries with a loan or line of credit,,,pending_verification
+industries,sdg,series,unsdg,EN_ATM_CO2MVA,9.4.1,Carbon dioxide emissions from manufacturing industries per unit of manufacturing value added (kilogrammes of CO2 per constant 2020 United States dollars),,,pending_verification
+industries,sdg,series,unsdg,FC_ACC_SSID,9.3.2,Proportion of small-scale industries with a loan or line of credit (%),,,pending_verification
+industries,sdg,series,unsdg,NV_IND_SSIS,9.3.1,Proportion of small-scale manufacturing industries in total manufacturing value added based on international classification (%),,,pending_verification
+industries,sdg,series,unsdg,NV_IND_SSIS_NC,9.3.1,Proportion of small-scale industries in total industry value added based on national classification (%),,,pending_verification
+industries,sdg,series,unsdg,ST_EMP_TRSMN,8.9.2,Employed persons in the tourism industries (number),,,pending_verification
+industry,gho,indicator,legacy,E15c_sponsor_publicity,E15c_sponsor_publicity,"Banning the publicity of financial or other sponsorship or support by the tobacco industry of events, activities, individuals",,,pending_verification
+industry,gho,indicator,legacy,E16_csr_promo_self,E16_csr_promo_self,Ban on tobacco companies/tobacco industry publicizing their “Corporate Social Responsibility” activities,,,pending_verification
+industry,gho,indicator,legacy,E17_csr_promo_others,E17_csr_promo_others,Ban on entities other than tobacco companies/tobacco industry publicizing the Corporate Social Responsibility activities of the tobacco companies,,,pending_verification
+industry,gho,indicator,legacy,E17b_csr_promo_self,E17b_csr_promo_self,Ban on tobacco companies/the tobacco industry publicizing their CSR activities,,,pending_verification
+industry,gho,indicator,legacy,E17c_csr_promo_others,E17c_csr_promo_others,Ban on entities other than tobacco companies/the tobacco industry publicizing the CSR activities of the tobacco companies/industry,,,pending_verification
+industry,gho,indicator,legacy,W13_ind_liability_A,W13_ind_liability_A,Health warnings on cigarette packaging do not remove or diminish the liability of the tobacco industry,,,pending_verification
+industry,gho,indicator,legacy,W13_ind_liability_B,W13_ind_liability_B,Health warnings on other smoked tobacco packaging do not remove or diminish the liability of the tobacco industry,,,pending_verification
+industry,gho,indicator,legacy,W13_ind_liability_C,W13_ind_liability_C,Health warnings on smokeless tobacco packaging do not remove or diminish the liability of the tobacco industry,,,pending_verification
+industry,sdg,indicator,unsdg,9.3.1,9.3.1,"Proportion of small-scale industries in total industry value added, based on (a) international classification and (b) national classifications",,,pending_verification
+industry,sdg,indicator,unsdg,9.b.1,9.b.1,Proportion of medium and high-tech industry value added in total value added,,,pending_verification
+industry,sdg,series,unsdg,NV_IND_SSIS_NC,9.3.1,Proportion of small-scale industries in total industry value added based on national classification (%),,,pending_verification
+inequality,gho,indicator,legacy,CCO_3,CCO_3,Gender inequality index rank,,,pending_verification
+inequality,gho,indicator,legacy,bmi30wm,bmi30wm,"Archived, see health inequality website",,,pending_verification
+inequality,gho,indicator,legacy,cpmowho,cpmowho,"Archived, see health inequality website",,,pending_verification
+inequality,gho,indicator,legacy,fpsmowho,fpsmowho,"Archived, see health inequality website",,,pending_verification
+inequality,gho,indicator,legacy,sevwast5,sevwast5,"Archived, see health inequality website",,,pending_verification
+inequality,gho,indicator,xmart,uwgt5,uwgt5,Underweight prevalence in children aged < 5 years (%) (Health inequality monitor),,,pending_verification
+inequality,gho,indicator,legacy,uwgt5,uwgt5,"Archived, see health inequality website",,,pending_verification
+inequality,gho,indicator,legacy,vbcg,vbcg,"Archived, see health inequality website",,,pending_verification
+inequality,gho,indicator,legacy,vdpt,vdpt,"Archived, see health inequality website",,,pending_verification
+inequality,gho,indicator,legacy,vfull,vfull,"Archived, see health inequality website",,,pending_verification
+inequality,gho,indicator,legacy,vmsl,vmsl,"Archived, see health inequality website",,,pending_verification
+inequality,gho,indicator,legacy,vpolio,vpolio,"Archived, see health inequality website",,,pending_verification

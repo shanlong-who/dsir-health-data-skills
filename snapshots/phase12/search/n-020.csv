@@ -1,0 +1,75 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+notifications,gho,indicator,xmart,TB_ppm_pfp_prct,TB_ppm_pfp_prct,percentage of contribution to TB notifications by the private for-profit sector,,,pending_verification
+notifications,gho,indicator,xmart,TB_ppm_pnfp_prct,TB_ppm_pnfp_prct,percentage of contribution to TB notifications by private non-for-profit sector,,,pending_verification
+notifications,gho,indicator,xmart,TB_ppm_prct,TB_ppm_prct,Contribution of public-private mix and public-public mix initiatives to case notifications of people diagnosed with TB (%),,,pending_verification
+notifications,gho,indicator,xmart,TB_ppm_pulm_num,TB_ppm_pulm_num,Number of notifications of people diagnosed with a new episode of pulmonary TB,,,pending_verification
+notifications,gho,indicator,xmart,TB_sb_presum_not_ratio,TB_sb_presum_not_ratio,Ratio of the number of people with presumptive TB to total notifications of TB cases,,,pending_verification
+notified,gho,indicator,xmart,TB_all_100k,TB_all_100k,"Total number of people notified with TB disease per 100,000 population",,,pending_verification
+notified,gho,indicator,xmart,TB_all_num,TB_all_num,Total number of people notified with TB disease,,,pending_verification
+notified,gho,indicator,legacy,TB_c_notified,TB_c_notified,Total number of notified TB cases,,,pending_verification
+notified,gho,indicator,legacy,TB_e_mdr_num,TB_e_mdr_num,Estimated MDR-TB cases among notified pulmonary TB cases,,,pending_verification
+notified,gho,indicator,xmart,TB_is_e_dx_prct,TB_is_e_dx_prct,"Estimated proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP among estimated incident number of TB patients in the same period.Indicator name ​",,,pending_verification
+notified,gho,indicator,xmart,TB_is_nrep_prct,TB_is_nrep_prct,"Proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP",,,pending_verification
+notified,gho,indicator,xmart,TB_newrel_est_rr,TB_newrel_est_rr,Rate ratio of estimated TB incident cases to notified,,,pending_verification
+notified,gho,indicator,legacy,TB_notif_num,TB_notif_num,Number of people notified with new episode of TB in a given year,,,pending_verification
+notified,gho,indicator,xmart,TB_ps_pn_rr,TB_ps_pn_rr,Rate Ratio of prevalent TB cases to notified TB patients,,,pending_verification
+notified,gho,indicator,xmart,TB_ps_prev_not_rr,TB_ps_prev_not_rr,Rate ratio of prevalent TB cases to notified TB patients by age group,,,pending_verification
+notified,gho,indicator,xmart,TB_sb_014_prct,TB_sb_014_prct,Percent of children among notified new and relapse TB cases,,,pending_verification
+notified,gho,indicator,xmart,TB_sb_ret_prct,TB_sb_ret_prct,Percent of retreated TB cases among all notified cases,,,pending_verification
+novice,gho,indicator,xmart,AD_23_a,AD_23_a,National policy/law to provide graduated licensing for novice drivers,,,pending_verification
+npishs,sdg,series,unsdg,NE_CON_PRVT_KD_ZG,17.13.1,Annual growth of households and NPISHs final consumption expenditure (%),,,pending_verification
+nqx,gho,indicator,legacy,LIFE_0000000030,LIFE_0000000030,nqx - probability of dying between ages x and x+n,,,pending_verification
+nrbl,gho,indicator,xmart,2022_HH_3.4.6,2022_HH_3.4.6,Standardized AST guidelines used by the National Reference Bacteriology/AST Laboratory (NRBL) and by clinical bacteriology laboratories at all levels of the public health system,,,pending_verification
+nsp,gho,indicator,legacy,HIV_NSP_COVERAGE_RATE,HIV_NSP_COVERAGE_RATE,NSP coverage among PWID per year (rate),,,pending_verification
+ntcp,gho,indicator,legacy,TOBACCO_MPOWER_NTCP,TOBACCO_MPOWER_NTCP,Tobacco MPOWER: National tobacco control programmes (NTCP),,,pending_verification
+ntcp_agcy,gho,indicator,legacy,NTCP_agcy,NTCP_agcy,National agency for tobacco control exists,,,pending_verification
+ntcp_budget_year,gho,indicator,legacy,NTCP_budget_year,NTCP_budget_year,Budget year,,,pending_verification
+ntcp_curr,gho,indicator,legacy,NTCP_curr,NTCP_curr,Reported currency,,,pending_verification
+ntcp_fte,gho,indicator,legacy,NTCP_FTE,NTCP_FTE,Number of full-time equivalent staff in national agency,,,pending_verification
+ntcp_govt_exp,gho,indicator,legacy,NTCP_govt_exp,NTCP_govt_exp,Annual budget for tobacco control in currency reported,,,pending_verification
+ntcp_govt_obj,gho,indicator,legacy,NTCP_govt_obj,NTCP_govt_obj,Government objectives on tobacco control exist,,,pending_verification
+ntd_1,gho,indicator,legacy,NTD_1,NTD_1,Number of new reported cases of Buruli ulcer,,,pending_verification
+ntd_2,gho,indicator,legacy,NTD_2,NTD_2,Dracunculiasis certification status of countries at the beginning of the year,,,pending_verification
+ntd_3,gho,indicator,legacy,NTD_3,NTD_3,Annual incidence of dracunculiasis cases,,,pending_verification
+ntd_4,gho,indicator,legacy,NTD_4,NTD_4,Number of new reported cases of human African trypanosomiasis (T.b. gambiense),,,pending_verification
+ntd_5,gho,indicator,legacy,NTD_5,NTD_5,Number of new reported cases of human African trypanosomiasis (T.b. rhodesiense),,,pending_verification
+ntd_6,gho,indicator,legacy,NTD_6,NTD_6,Status of elimination of trachoma as a public health problem,,,pending_verification
+ntd_7,gho,indicator,legacy,NTD_7,NTD_7,"Population in areas that warrant treatment with antibiotics, facial cleanliness and environmental improvement for elimination of trachoma as a public health problem",,,pending_verification
+ntd_8,gho,indicator,legacy,NTD_8,NTD_8,Number of people who received treatment with antibiotics for trachoma,,,pending_verification
+ntd_bejelstatus,gho,indicator,legacy,NTD_BEJELSTATUS,NTD_BEJELSTATUS,Status of bejel endemicity,,,pending_verification
+ntd_bu_conf,gho,indicator,legacy,NTD_BU_CONF,NTD_BU_CONF,"Buruli ulcer: reported confirmed cases of Buruli ulcer, number",,,pending_verification
+ntd_bu_end,gho,indicator,legacy,NTD_BU_END,NTD_BU_END,Buruli ulcer: status of endemicity of Buruli ulcer,,,pending_verification
+ntd_bu_susp,gho,indicator,legacy,NTD_BU_SUSP,NTD_BU_SUSP,"Buruli ulcer: reported suspected cases of Buruli ulcer, number",,,pending_verification
+ntd_dracases,gho,indicator,legacy,NTD_DRACASES,NTD_DRACASES,Dracunculiasis cases,,,pending_verification
+ntd_leishcend,gho,indicator,legacy,NTD_LEISHCEND,NTD_LEISHCEND,Status of endemicity of cutaneous leishmaniasis,,,pending_verification
+ntd_leishcnum,gho,indicator,legacy,NTD_LEISHCNUM,NTD_LEISHCNUM,Number of cases of cutaneous leishmaniasis reported,,,pending_verification
+ntd_leishcnum_im,gho,indicator,legacy,NTD_LEISHCNUM_IM,NTD_LEISHCNUM_IM,Number of imported cases of cutaneous leishmaniasis reported,,,pending_verification
+ntd_leishvend,gho,indicator,legacy,NTD_LEISHVEND,NTD_LEISHVEND,Status of endemicity of visceral leishmaniasis,,,pending_verification
+ntd_leishvnum,gho,indicator,legacy,NTD_LEISHVNUM,NTD_LEISHVNUM,Number of cases of visceral leishmaniasis reported,,,pending_verification
+ntd_leishvnum_im,gho,indicator,legacy,NTD_LEISHVNUM_IM,NTD_LEISHVNUM_IM,Number of imported cases of visceral leishmaniasis reported,,,pending_verification
+ntd_lepr11,gho,indicator,legacy,NTD_LEPR11,NTD_LEPR11,Number of female leprosy new cases,,,pending_verification
+ntd_lepr13,gho,indicator,legacy,NTD_LEPR13,NTD_LEPR13,New leprosy child case detection rate (less than 15 years of age) per 1 000 000 child population,,,pending_verification
+ntd_lepr14,gho,indicator,legacy,NTD_LEPR14,NTD_LEPR14,Number of non-autochthonous leprosy cases,,,pending_verification
+ntd_lepr2,gho,indicator,legacy,NTD_LEPR2,NTD_LEPR2,New leprosy case detection rate per 1 000 000 population,,,pending_verification
+ntd_lepr3,gho,indicator,legacy,NTD_LEPR3,NTD_LEPR3,Leprosy - Number of cases registered for treatment,,,pending_verification
+ntd_lepr4,gho,indicator,legacy,NTD_LEPR4,NTD_LEPR4,Leprosy registered prevalence rate per 1 000 000 population,,,pending_verification
+ntd_lepr5,gho,indicator,legacy,NTD_LEPR5,NTD_LEPR5,Number of new G2D leprosy cases,,,pending_verification
+ntd_lepr7,gho,indicator,legacy,NTD_LEPR7,NTD_LEPR7,Leprosy - New leprosy cases with G2D rate per 1 000 000 population,,,pending_verification
+ntd_lepr8,gho,indicator,legacy,NTD_LEPR8,NTD_LEPR8,Leprosy - Number of new leprosy cases among children (less than 15 years of age),,,pending_verification
+ntd_lepr9,gho,indicator,legacy,NTD_LEPR9,NTD_LEPR9,Number of new leprosy cases with G2D among children (less than 15 years of age),,,pending_verification
+ntd_onchemo,gho,indicator,legacy,NTD_ONCHEMO,NTD_ONCHEMO,Number of individuals in the country requiring preventive chemotherapy for onchocerciasis,,,pending_verification
+ntd_onchstatus,gho,indicator,legacy,NTD_ONCHSTATUS,NTD_ONCHSTATUS,Status of endemicity of onchocerciasis,,,pending_verification
+ntd_onctreat,gho,indicator,legacy,NTD_ONCTREAT,NTD_ONCTREAT,Reported number of individuals treated for onchocerciasis,,,pending_verification
+ntd_pintastatus,gho,indicator,legacy,NTD_PINTASTATUS,NTD_PINTASTATUS,Status of pinta endemicity,,,pending_verification
+ntd_rab2,gho,indicator,legacy,NTD_RAB2,NTD_RAB2,Reported number of human rabies deaths,,,pending_verification
+ntd_reduction_rate,gho,indicator,xmart,NTD_REDUCTION_RATE,NTD_REDUCTION_RATE,Percentage reduction in people requiring interventions against neglected tropical diseases-Neglected tropical diseases,,,pending_verification
+ntd_tra5,gho,indicator,legacy,NTD_TRA5,NTD_TRA5,Number of people operated for trachomatous trichiasis,,,pending_verification
+ntd_tsol1,gho,indicator,legacy,NTD_TSOL1,NTD_TSOL1,Status of endemicity of Taenia solium,,,pending_verification
+ntd_tsol2,gho,indicator,legacy,NTD_TSOL2,NTD_TSOL2,Presence of porcine cysticercosis,,,pending_verification
+ntd_tsol3,gho,indicator,legacy,NTD_TSOL3,NTD_TSOL3,Number of pigs in the country,,,pending_verification
+ntd_tsol4,gho,indicator,legacy,NTD_TSOL4,NTD_TSOL4,Practice of backyard pig production,,,pending_verification
+ntd_yawsend,gho,indicator,legacy,NTD_YAWSEND,NTD_YAWSEND,Status of yaws endemicity,,,pending_verification
+ntd_yawsnum,gho,indicator,legacy,NTD_YAWSNUM,NTD_YAWSNUM,Number of cases of yaws reported,,,pending_verification
+ntd_yawsnum_conf,gho,indicator,legacy,NTD_YAWSNUM_CONF,NTD_YAWSNUM_CONF,Number of confirmed yaws cases reported,,,pending_verification
+ntd_yawsnum_susp,gho,indicator,legacy,NTD_YAWSNUM_SUSP,NTD_YAWSNUM_SUSP,Number of suspected yaws cases reported,,,pending_verification
+ntds,gho,indicator,xmart,SDGNTDTREATMENT,SDGNTDTREATMENT,Reported number of people requiring interventions against Neglected Tropical Diseases (NTDs),,,pending_verification

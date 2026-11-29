@@ -1,0 +1,57 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+based,gho,indicator,legacy,NUTUNDERWEIGHTNUM,NUTUNDERWEIGHTNUM,"Underweight numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+based,gho,indicator,xmart,NUTUNDERWEIGHTPREV,NUTUNDERWEIGHTPREV,"Underweight prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+based,gho,indicator,legacy,NUTUNDERWEIGHTPREV,NUTUNDERWEIGHTPREV,"Underweight prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+based,gho,indicator,legacy,NUTWASTINGNUM,NUTWASTINGNUM,"Wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+based,gho,indicator,legacy,NUTWASTINGPREV,NUTWASTINGPREV,"Wasted prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+based,gho,indicator,legacy,RSUD_58,RSUD_58,Methadone provision in clinical and community-based settings,,,pending_verification
+based,gho,indicator,legacy,RSUD_59,RSUD_59,Buprenorphine provision in clinical and community-based settings,,,pending_verification
+based,gho,indicator,legacy,RSUD_60,RSUD_60,Buprenorphine/naloxone provision in clinical and community-based settings,,,pending_verification
+based,gho,indicator,legacy,SA_0000001712,SA_0000001712,Community-based interventions/projects involving stakeholders,,,pending_verification
+based,gho,indicator,legacy,SA_0000001723,SA_0000001723,Community-based interventions involving stakeholders,,,pending_verification
+based,gho,indicator,legacy,SA_0000001723_ARCHIVED,SA_0000001723_ARCHIVED,Community-based interventions involving stakeholders,,,pending_verification
+based,gho,indicator,legacy,SA_0000001724,SA_0000001724,National guidelines for implementing effective community-based interventions,,,pending_verification
+based,gho,indicator,legacy,SA_0000001724_ARCHIVED,SA_0000001724_ARCHIVED,National guidelines for implementing effective community-based interventions,,,pending_verification
+based,gho,indicator,legacy,SA_0000001810,SA_0000001810,National system of data collection based on health service delivery,,,pending_verification
+based,gho,indicator,legacy,TAXBEV_ALCOHOLBASEDTIERED,TAXBEV_ALCOHOLBASEDTIERED,"If tiered on the beverage, the tiers are alcohol-based",,,pending_verification
+based,gho,indicator,legacy,TAXBEV_SUGARBASEDTIERED,TAXBEV_SUGARBASEDTIERED,"If tiered on the beverage, the tiers are sugar-content-based",,,pending_verification
+based,gho,indicator,legacy,TOBACCO_MPOWER_M1_PREVALENCE,TOBACCO_MPOWER_M1_PREVALENCE,"Tobacco Monitor: population-based national surveys, tobacco use and smoking, prevalence",,,pending_verification
+based,gho,indicator,legacy,TOBACCO_MPOWER_M1_TOBACCOUSESMOKING,TOBACCO_MPOWER_M1_TOBACCOUSESMOKING,"Tobacco Monitor: population-based national surveys, tobacco use and smoking",,,pending_verification
+based,gho,indicator,legacy,TOBACCO_MPOWER_M2_PREVALENCE,TOBACCO_MPOWER_M2_PREVALENCE,"Tobacco Monitor: population-based national surveys, smokeless tobacco or e-cigarettes, prevalence",,,pending_verification
+based,gho,indicator,legacy,TOBACCO_MPOWER_M2_SMOKELESSECIGARETTES,TOBACCO_MPOWER_M2_SMOKELESSECIGARETTES,"Tobacco Monitor: population-based national surveys, smokeless tobacco or e-cigarettes",,,pending_verification
+based,gho,indicator,legacy,TOBACCO_MPOWER_M3_PREVALENCE,TOBACCO_MPOWER_M3_PREVALENCE,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking, prevalence",,,pending_verification
+based,gho,indicator,legacy,TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL,TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking",,,pending_verification
+based,gho,indicator,legacy,TOBACCO_MPOWER_M4_PREVALENCE,TOBACCO_MPOWER_M4_PREVALENCE,"Tobacco Monitor: school-based national surveys, smokeless tobacco or e-cigarettes, prevalence",,,pending_verification
+based,gho,indicator,legacy,TOBACCO_MPOWER_M4_SMOKELESSECIGARETTESSCHOOL,TOBACCO_MPOWER_M4_SMOKELESSECIGARETTESSCHOOL,"Tobacco Monitor: school-based national surveys, smokeless tobacco or e-cigarettes",,,pending_verification
+based,sdg,indicator,unsdg,14.2.1,14.2.1,Number of countries using ecosystem-based approaches to managing marine areas,,,pending_verification
+based,sdg,indicator,unsdg,2.1.2,2.1.2,"Prevalence of moderate or severe food insecurity in the population, based on the Food Insecurity Experience Scale (FIES)",,,pending_verification
+based,sdg,indicator,unsdg,8.8.2,8.8.2,"Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation, by sex and migrant status",,,pending_verification
+based,sdg,indicator,unsdg,9.3.1,9.3.1,"Proportion of small-scale industries in total industry value added, based on (a) international classification and (b) national classifications",,,pending_verification
+based,sdg,series,unsdg,EN_MAR_BEALIT_BP,14.1.1,Beach litter originating from national land-based sources that ends in the beach (%),,,pending_verification
+based,sdg,series,unsdg,EN_MAR_BEALIT_BV,14.1.1,Beach litter originating from national land-based sources that ends in the beach (Tonnes),,,pending_verification
+based,sdg,series,unsdg,EN_MAR_BEALIT_EXP,14.1.1,Exported beach litter originating from national land-based sources (Tonnes),,,pending_verification
+based,sdg,series,unsdg,EN_MAR_BEALIT_OP,14.1.1,Beach litter originating from national land-based sources that ends in the ocean (%),,,pending_verification
+based,sdg,series,unsdg,EN_MAR_BEALIT_OV,14.1.1,Beach litter originating from national land-based sources that ends in the ocean (Tonnes),,,pending_verification
+based,sdg,series,unsdg,EN_SCP_ECSYBA,14.2.1,Number of countries using ecosystem-based approaches to managing marine areas (1 = YES; 0 = NO),,,pending_verification
+based,sdg,series,unsdg,NV_IND_SSIS,9.3.1,Proportion of small-scale manufacturing industries in total manufacturing value added based on international classification (%),,,pending_verification
+based,sdg,series,unsdg,NV_IND_SSIS_NC,9.3.1,Proportion of small-scale industries in total industry value added based on national classification (%),,,pending_verification
+based,sdg,series,unsdg,SL_LBR_NTLCPL,8.8.2,Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation,,,pending_verification
+basel,sdg,series,unsdg,SG_HAZ_CMRBASEL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Basel Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+basic,gho,indicator,xmart,2022_EV_6.1.1,2022_EV_6.1.1,"Have risk assessments been conducted? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+basic,gho,indicator,xmart,2022_EV_6.1.2,2022_EV_6.1.2,Have risk assessments been conducted? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+basic,gho,indicator,xmart,2022_EV_6.2.1,2022_EV_6.2.1,"Are there legislation and/or regulation and policies to mitigate risks? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+basic,gho,indicator,xmart,2022_EV_6.2.2,2022_EV_6.2.2,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+basic,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,"Households impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+basic,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_P_HH,FINPROTECTION_IMP_BNLFHU_P_HH,"Households further impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+basic,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_TOT_HH,FINPROTECTION_IMP_BNLFHU_TOT_HH,"Households pushed below or further below a relative poverty line (reflecting basic needs: food, housing, utilities - developed by WHO/Europe) by out-of-pocket payments (%, national)",,,pending_verification
+basic,gho,indicator,legacy,GDO_q18x2x3_1,GDO_q18x2x3_1,"Total expenditure on dementia basic research (local currency, self-report)",,,pending_verification
+basic,gho,indicator,legacy,GDO_q6x2_1,GDO_q6x2_1,Inclusion of basic dementia competencies in training of physicians,,,pending_verification
+basic,gho,indicator,legacy,GDO_q6x2_2,GDO_q6x2_2,Inclusion of basic dementia competencies in training of specialists,,,pending_verification
+basic,gho,indicator,legacy,GDO_q6x2_3,GDO_q6x2_3,Inclusion of basic dementia competencies in training of nurses,,,pending_verification
+basic,gho,indicator,legacy,GDO_q6x2_4,GDO_q6x2_4,Inclusion of basic dementia competencies in training of pharmaceutical personnel,,,pending_verification
+basic,gho,indicator,legacy,GDO_q6x2_5,GDO_q6x2_5,Inclusion of basic dementia competencies in training of social workers,,,pending_verification
+basic,gho,indicator,legacy,GDO_q6x2_6,GDO_q6x2_6,Inclusion of basic dementia competencies in training of personal support workers,,,pending_verification
+basic,gho,indicator,legacy,ORALHEALTH_AVAILABILITY_RESTORATIVE,ORALHEALTH_AVAILABILITY_RESTORATIVE,Oral health: Basic restorative dental procedures to treat existing dental decay,,,pending_verification
+basic,gho,indicator,legacy,SCSUD_MEDBIS,SCSUD_MEDBIS,"Substance use disorders service coverage, medicine included in basic insurance package",,,pending_verification
+basic,gho,indicator,legacy,SDGODA,SDGODA,"Total net official development assistance to medical research and basic health sectors per capita (constant 2014 US$), by recipient",,,pending_verification
+basic,gho,indicator,xmart,SDGODA01,SDGODA01,"Total net official development assistance to medical research and basic health per capita (US$), by recipient country",,,pending_verification

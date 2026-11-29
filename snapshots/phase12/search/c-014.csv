@@ -1,0 +1,75 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+cause,gho,indicator,legacy,SA_0000001743,SA_0000001743,"Alcohol-attributable fractions, all-cause deaths (%)",,,pending_verification
+cause,gho,indicator,legacy,SA_0000001743_ARCHIVED,SA_0000001743_ARCHIVED,"Alcohol-attributable fractions, all-cause deaths (%)",,,pending_verification
+cause,gho,indicator,legacy,SA_0000001828,SA_0000001828,"Regional prevalence, AAFs ,all-cause deaths (%)",,,pending_verification
+cause,gho,indicator,legacy,SA_0000001832,SA_0000001832,"Alcohol-attributable all-cause deaths per 100,000, age standardized",,,pending_verification
+cause,gho,indicator,legacy,SA_0000001844,SA_0000001844,"Alcohol-attributable all-cause deaths (all ages), (number)",,,pending_verification
+cause,gho,indicator,legacy,SDGCODCOMPLETENESS,SDGCODCOMPLETENESS,Completeness of cause-of-death data (%),,,pending_verification
+cause,gho,indicator,legacy,WHS10_2,WHS10_2,Number of cause-of-death registration years available,,,pending_verification
+cause,gho,indicator,legacy,WHS10_8,WHS10_8,Civil registration coverage of cause-of-death (%),,,pending_verification
+cause,gho,indicator,legacy,WHS10_9,WHS10_9,Ill-defined causes in cause-of-death registration (%),,,pending_verification
+cause,gho,indicator,legacy,WHS2_126,WHS2_126,Distribution of years of life lost by major cause group,,,pending_verification
+cause,gho,indicator,legacy,WHS2_160,WHS2_160,Age-standardized mortality rate by cause (per 100 000 population) - Cancer,,,pending_verification
+cause,gho,indicator,legacy,WHS2_161,WHS2_161,Age-standardized mortality rate by cause (per 100 000 population) - Cardiovascular,,,pending_verification
+cause,sdg,indicator,unsdg,16.1.2,16.1.2,"Conflict-related deaths per 100,000 population, by sex, age and cause",,,pending_verification
+cause,sdg,series,unsdg,VC_DTH_TOCVN,16.1.2,"Number of conflict-related deaths (civilians), by sex, age and cause of death (Number)",,,pending_verification
+cause,sdg,series,unsdg,VC_DTH_TONCVN,16.1.2,"Number of conflict-related deaths (non-civilians), by sex, age and cause of death (Number)",,,pending_verification
+cause,sdg,series,unsdg,VC_DTH_TOTN,16.1.2,"Number of total conflict-related deaths, by sex, age and cause of death (Number)",,,pending_verification
+cause,sdg,series,unsdg,VC_DTH_TOTPT,16.1.2,"Conflict-related total death rate, by sex, age and cause of death (%)",,,pending_verification
+cause,sdg,series,unsdg,VC_DTH_TOUNN,16.1.2,"Number of conflict-related deaths (unknown), by sex, age and cause of death (Number)",,,pending_verification
+caused,gho,indicator,legacy,HAZARD_DALY_GE5,HAZARD_DALY_GE5,"Disability-adjusted life years caused by hazards, aged 5 years and above",,,pending_verification
+caused,gho,indicator,legacy,HAZARD_DALY_LT5,HAZARD_DALY_LT5,"Disability-adjusted life years caused by hazards, aged less than 5 years",,,pending_verification
+caused,gho,indicator,legacy,HAZARD_DALY_TOTAL,HAZARD_DALY_TOTAL,"Disability-adjusted life years caused by hazards, all ages",,,pending_verification
+caused,gho,indicator,legacy,HAZARD_DTH_GE5,HAZARD_DTH_GE5,"Deaths caused by hazards, aged 5 years and above",,,pending_verification
+caused,gho,indicator,legacy,HAZARD_DTH_LT5,HAZARD_DTH_LT5,"Deaths caused by hazards, aged less than 5 years",,,pending_verification
+caused,gho,indicator,legacy,HAZARD_DTH_TOTAL,HAZARD_DTH_TOTAL,"Deaths caused by hazards, all ages",,,pending_verification
+caused,gho,indicator,legacy,HAZARD_ILL_GE5,HAZARD_ILL_GE5,"Illnesses caused by hazards, aged 5 years and above",,,pending_verification
+caused,gho,indicator,legacy,HAZARD_ILL_LT5,HAZARD_ILL_LT5,"Illnesses caused by hazards, aged less than 5 years",,,pending_verification
+caused,gho,indicator,legacy,HAZARD_ILL_TOTAL,HAZARD_ILL_TOTAL,"Illnesses caused by hazards, all ages",,,pending_verification
+caused,gho,indicator,legacy,HAZARD_YLD_GE5,HAZARD_YLD_GE5,"Years lived with disability caused by hazards, aged 5 years and above",,,pending_verification
+caused,gho,indicator,legacy,HAZARD_YLD_LT5,HAZARD_YLD_LT5,"Years lived with disability caused by hazards, aged less than 5 years",,,pending_verification
+caused,gho,indicator,legacy,HAZARD_YLD_TOTAL,HAZARD_YLD_TOTAL,"Years lived with disability caused by hazards, all ages",,,pending_verification
+caused,gho,indicator,legacy,HAZARD_YLL_GE5,HAZARD_YLL_GE5,"Years of life lost caused by hazards, aged 5 years and above",,,pending_verification
+caused,gho,indicator,legacy,HAZARD_YLL_LT5,HAZARD_YLL_LT5,"Years of life lost caused by hazards, aged less than 5 years",,,pending_verification
+caused,gho,indicator,legacy,HAZARD_YLL_TOTAL,HAZARD_YLL_TOTAL,"Years of life lost caused by hazards, all ages",,,pending_verification
+caused,gho,indicator,legacy,HEPATITIS_DEATHS_NUM,HEPATITIS_DEATHS_NUM,Hepatitis - Deaths caused by chronic hepatitis B and C,,,pending_verification
+caused,gho,indicator,legacy,HEPATITIS_DEATHS_RATE,HEPATITIS_DEATHS_RATE,Hepatitis - Deaths caused by chronic hepatitis B and C (per 100 000 population),,,pending_verification
+caused,gho,indicator,legacy,HEPATITIS_HBV_DEATHS_NUM,HEPATITIS_HBV_DEATHS_NUM,Deaths caused by chronic hepatitis B (HBV) infection (number),,,pending_verification
+caused,gho,indicator,legacy,HEPATITIS_HCV_DEATHS_NUM,HEPATITIS_HCV_DEATHS_NUM,Deaths caused by chronic hepatitis C (HCV) infection (number),,,pending_verification
+caused,gho,indicator,xmart,VACCINEPREVENTABLE_WILDPOLIO,VACCINEPREVENTABLE_WILDPOLIO,Number of cases of poliomyelitis caused by wild poliovirus (WPV),,,pending_verification
+causes,ghe,cause,xmart,0,0,All Causes,,,pending_verification
+causes,gho,indicator,xmart,AD_DALY_TOP20,AD_DALY_TOP20,Adolescent DALYs - top 20 causes (global and regions),,,pending_verification
+causes,gho,indicator,xmart,AD_DALY_TOP5,AD_DALY_TOP5,Adolescent DALYs ranking - top 5 causes (country),,,pending_verification
+causes,gho,indicator,xmart,AD_MORT_TOP20,AD_MORT_TOP20,Adolescent mortality rate - top 20 causes (global and regions),,,pending_verification
+causes,gho,indicator,xmart,AD_MORT_TOP5,AD_MORT_TOP5,Adolescent mortality ranking - top 5 causes (country),,,pending_verification
+causes,gho,indicator,xmart,AGE_MORT_TOP10,AGE_MORT_TOP10,Mortality ranking in older people - top 10 causes (country),,,pending_verification
+causes,gho,indicator,xmart,AGE_MORT_TOP20,AGE_MORT_TOP20,Mortality rate in older people - top 20 causes (global and regions),,,pending_verification
+causes,gho,indicator,xmart,HIV_0000000006,HIV_0000000006,Number of people dying from HIV-related causes,,,pending_verification
+causes,gho,indicator,legacy,HIV_0000000006,HIV_0000000006,Number of people dying from HIV-related causes,,,pending_verification
+causes,gho,indicator,legacy,MORT_300,MORT_300,Distribution of causes of death among children aged < 5 years (%),,,pending_verification
+causes,gho,indicator,legacy,SA_0000001843,SA_0000001843,"Alcohol-attributable DALYs lost from all causes (all ages), (number)",,,pending_verification
+causes,gho,indicator,legacy,WHS10_9,WHS10_9,Ill-defined causes in cause-of-death registration (%),,,pending_verification
+causes,gho,indicator,legacy,WHS2_164,WHS2_164,Distribution of causes of death among children aged <5 years (%) - Malaria,,,pending_verification
+causes,gho,indicator,legacy,WHS2_165,WHS2_165,Distribution of causes of death among children aged <5 years (%) - Pneumonia,,,pending_verification
+causes,gho,indicator,legacy,WHS2_166,WHS2_166,Distribution of causes of death among children aged <5 years (%) - Injuries,,,pending_verification
+causes,gho,indicator,legacy,WHS2_167,WHS2_167,Distribution of causes of death among children aged <5 years (%) - Diarrhoea,,,pending_verification
+causes,gho,indicator,legacy,WHS2_168,WHS2_168,Distribution of causes of death among children aged <5 years (%) - Measles,,,pending_verification
+causes,gho,indicator,legacy,WHS2_170,WHS2_170,Distribution of causes of death among children aged <5 years (%) - HIV/AIDS,,,pending_verification
+causes,gho,indicator,legacy,WHS2_171,WHS2_171,Distribution of causes of death among children aged <5 years (%) - Other diseases,,,pending_verification
+causes,gho,indicator,legacy,WHS2_174,WHS2_174,Distribution of years of life lost by broader causes (%) - Injuries,,,pending_verification
+causes,gho,indicator,legacy,WHS2_514,WHS2_514,Distribution of causes of death among children aged <5 years (%) - Prematurity,,,pending_verification
+causes,gho,indicator,legacy,WHS2_515,WHS2_515,Distribution of causes of death among children aged <5 years (%) - Neonatal sepsis,,,pending_verification
+causes,gho,indicator,legacy,WHS2_516,WHS2_516,Distribution of causes of death among children aged <5 years (%) - Congenital anomalies,,,pending_verification
+causes,gho,indicator,legacy,WHS2_523,WHS2_523,Distribution of causes of death among children aged <5 years (%) - Birth asphyxia,,,pending_verification
+causes,gho,indicator,legacy,WHS9_94,WHS9_94,Civil registration coverage of causes of deaths (%),,,pending_verification
+causing,gho,indicator,legacy,RSUD_7,RSUD_7,Psychoactive substance causing entry into treatment,,,pending_verification
+cautions,gho,indicator,legacy,SA_0000001464,SA_0000001464,"Cautions and arrests for drink-driving, per 100,000 population",,,pending_verification
+cautions,gho,indicator,legacy,SA_0000001464_ARCHIVED,SA_0000001464_ARCHIVED,"Cautions and arrests for drink-driving, per 100,000 population",,,pending_verification
+cautions,gho,indicator,legacy,SA_0000001695,SA_0000001695,"Cautions and arrests for public drunkenness, per 100,000 population",,,pending_verification
+cautions,gho,indicator,legacy,SA_0000001695_ARCHIVED,SA_0000001695_ARCHIVED,"Cautions and arrests for public drunkenness, per 100,000 population",,,pending_verification
+cavity,ghe,cause,xmart,621,621,Lip and oral cavity,,,pending_verification
+cavity,gho,indicator,legacy,ORAL_HEALTH_CANCER_LIPORALCAVITY_100K,ORAL_HEALTH_CANCER_LIPORALCAVITY_100K,Incidence rate of lip and oral cavity cancer (per 100 000 population),,,pending_verification
+cavity,gho,indicator,legacy,ORAL_HEALTH_CANCER_LIPORALCAVITY_NEWCASE_NUMBER,ORAL_HEALTH_CANCER_LIPORALCAVITY_NEWCASE_NUMBER,Number of new cases of lip and oral cavity cancer,,,pending_verification
+cc,gho,indicator,legacy,NCD_CCS_CCBlkrs,NCD_CCS_CCBlkrs,General availability of CC blockers in the public health sector,,,pending_verification
+cc_1,gho,indicator,legacy,CC_1,CC_1,Climate change attributable deaths,,,pending_verification
+cc_10,gho,indicator,xmart,CC_10,CC_10,"National coordinating body that is responsible for developing, implementing or oversight of any SRMNCAH strategy, policy or plans",,,pending_verification

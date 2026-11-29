@@ -1,0 +1,68 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+tb,gho,indicator,xmart,TB_sb_5yr_cng_bc_prct,TB_sb_5yr_cng_bc_prct,Overall percentage of decline in proportion of bacteriologically confirmed pulmonary TB,,,pending_verification
+tb,gho,indicator,xmart,TB_sb_annual_change_prct,TB_sb_annual_change_prct,Year-to-year change in TB notification rates: all forms vs bacteriologically confirmed pulmonary TB,,,pending_verification
+tb,gho,indicator,xmart,TB_sb_cngbcptb_prct,TB_sb_cngbcptb_prct,Year-to-year change in the case notification rate for new bacteriologically confirmed TB,,,pending_verification
+tb,gho,indicator,xmart,TB_sb_cngtbrate_prct,TB_sb_cngtbrate_prct,Year-to-year change in the case notification rate for all forms of TB (new episode: new and recurrent),,,pending_verification
+tb,gho,indicator,xmart,TB_sb_drs_year,TB_sb_drs_year,latest nationally representative anti-TB drug resistance survey,,,pending_verification
+tb,gho,indicator,xmart,TB_sb_ep_prct,TB_sb_ep_prct,Percent of extrapulmonary among new and relapse TB cases,,,pending_verification
+tb,gho,indicator,xmart,TB_sb_mf_ratio,TB_sb_mf_ratio,Male to Female ratio among new and relapse TB cases,,,pending_verification
+tb,gho,indicator,xmart,TB_sb_not_to_num,TB_sb_not_to_num,TB notification VS treatment outcome cohort,,,pending_verification
+tb,gho,indicator,xmart,TB_sb_presum_not_ratio,TB_sb_presum_not_ratio,Ratio of the number of people with presumptive TB to total notifications of TB cases,,,pending_verification
+tb,gho,indicator,xmart,TB_sb_ret_prct,TB_sb_ret_prct,Percent of retreated TB cases among all notified cases,,,pending_verification
+tb,gho,indicator,xmart,TB_wb_gdp_pc_constant_lcu,TB_wb_gdp_pc_constant_lcu,TB_wb_gdp_pc_constant_lcu,,,pending_verification
+tb,gho,indicator,xmart,TB_wb_gdp_pc_current_lcu,TB_wb_gdp_pc_current_lcu,TB_wb_gdp_pc_current_lcu,,,pending_verification
+tb,gho,indicator,xmart,TB_xdr_num,TB_xdr_num,"Number of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+tb,gho,indicator,xmart,TB_xdr_prct,TB_xdr_prct,"P of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+tb_1,gho,indicator,legacy,TB_1,TB_1,Tuberculosis treatment coverage (%),,,pending_verification
+tb_adm1_bacconf_num,gho,indicator,xmart,TB_adm1_bacconf_num,TB_adm1_bacconf_num,TB_adm1_bacconf_num,,,pending_verification
+tb_adm1_bacconf_prct,gho,indicator,xmart,TB_adm1_bacconf_prct,TB_adm1_bacconf_prct,Per cent (%),,,pending_verification
+tb_adm1_dst_rlt_prct,gho,indicator,xmart,TB_adm1_dst_rlt_prct,TB_adm1_dst_rlt_prct,Subnational testing for both rifampicin and isoniazid susceptibility,,,pending_verification
+tb_adm1_enrol_tx_prct,gho,indicator,xmart,TB_adm1_enrol_tx_prct,TB_adm1_enrol_tx_prct,Percentage of people diagnosed with TB and registered as a TB case who started on TB treatment,,,pending_verification
+tb_adm1_hivart_num,gho,indicator,xmart,TB_adm1_hivart_num,TB_adm1_hivart_num,TB_adm1_hivart_num,,,pending_verification
+tb_adm1_hivart_prct,gho,indicator,xmart,TB_adm1_hivart_prct,TB_adm1_hivart_prct,Per cent (%),,,pending_verification
+tb_adm1_hivpos_num,gho,indicator,xmart,TB_adm1_hivpos_num,TB_adm1_hivpos_num,TB_adm1_hivpos_num,,,pending_verification
+tb_adm1_hivpos_prct,gho,indicator,xmart,TB_adm1_hivpos_prct,TB_adm1_hivpos_prct,Per cent (%),,,pending_verification
+tb_adm1_hivtest_num,gho,indicator,xmart,TB_adm1_hivtest_num,TB_adm1_hivtest_num,TB_adm1_hivtest_num,,,pending_verification
+tb_adm1_hivtest_prct,gho,indicator,xmart,TB_adm1_hivtest_prct,TB_adm1_hivtest_prct,Per cent (%),,,pending_verification
+tb_adm1_newrel_100k,gho,indicator,xmart,TB_adm1_newrel_100k,TB_adm1_newrel_100k,Rate per 100 000,,,pending_verification
+tb_adm1_newrel_num,gho,indicator,xmart,TB_adm1_newrel_num,TB_adm1_newrel_num,Number new and relaps cases by adm1 area,,,pending_verification
+tb_adm1_newrel_to_prct,gho,indicator,xmart,TB_adm1_newrel_to_prct,TB_adm1_newrel_to_prct,TB treatment outcome among people with episod of TB who started rifampicin-susceptible TB treatment,,,pending_verification
+tb_adm1_rdst_num,gho,indicator,xmart,TB_adm1_rdst_num,TB_adm1_rdst_num,TB_adm1_rdst_num,,,pending_verification
+tb_adm1_rdst_prct,gho,indicator,xmart,TB_adm1_rdst_prct,TB_adm1_rdst_prct,Per cent (%),,,pending_verification
+tb_adm1_rr_num,gho,indicator,xmart,TB_adm1_rr_num,TB_adm1_rr_num,Number of people diagnosed with bacteriologically confirmed pulmonary TB that is resistant to rifampicin,,,pending_verification
+tb_all_100k,gho,indicator,xmart,TB_all_100k,TB_all_100k,"Total number of people notified with TB disease per 100,000 population",,,pending_verification
+tb_all_num,gho,indicator,xmart,TB_all_num,TB_all_num,Total number of people notified with TB disease,,,pending_verification
+tb_bacconf_num,gho,indicator,xmart,TB_bacconf_num,TB_bacconf_num,People diagnosed with a new episode of pulmonary TB who were bacteriologically confirmed,,,pending_verification
+tb_bacconf_prct,gho,indicator,xmart,TB_bacconf_prct,TB_bacconf_prct,Percentage of people diagnosed with a new episode of pulmonary TB who were bacteriologically confirmed,,,pending_verification
+tb_budget_gap_money,gho,indicator,xmart,TB_budget_gap_money,TB_budget_gap_money,TB_budget_gap_money,,,pending_verification
+tb_budget_source_money,gho,indicator,xmart,TB_budget_source_money,TB_budget_source_money,TB_budget_source_money,,,pending_verification
+tb_budget_source_prct,gho,indicator,xmart,TB_budget_source_prct,TB_budget_source_prct,TB_budget_source_prct,,,pending_verification
+tb_c_dst_rlt_new_pct,gho,indicator,legacy,TB_c_dst_rlt_new_pct,TB_c_dst_rlt_new_pct,New cases tested for RR-/MDR-TB (%),,,pending_verification
+tb_c_dst_rlt_ret_pct,gho,indicator,legacy,TB_c_dst_rlt_ret_pct,TB_c_dst_rlt_ret_pct,Previously treated cases tested for RR-/MDR-TB (%),,,pending_verification
+tb_c_lab_cul_5m,gho,indicator,legacy,TB_c_lab_cul_5m,TB_c_lab_cul_5m,Laboratories providing tuberculosis diagnostic services using culture (per 5 million population),,,pending_verification
+tb_c_lab_dst_5m,gho,indicator,legacy,TB_c_lab_dst_5m,TB_c_lab_dst_5m,Laboratories providing drug susceptibility testing (DST) (per 5 million population),,,pending_verification
+tb_c_lab_sm_100k,gho,indicator,legacy,TB_c_lab_sm_100k,TB_c_lab_sm_100k,Laboratories providing tuberculosis diagnostic services using sputum smear microscopy (per 100 000 population),,,pending_verification
+tb_c_mdr_tsr,gho,indicator,legacy,TB_c_mdr_tsr,TB_c_mdr_tsr,Tuberculosis treatment success rate: RR-TB treatment (%),,,pending_verification
+tb_c_mdr_tx,gho,indicator,legacy,TB_c_mdr_tx,TB_c_mdr_tx,Cases started on MDR-TB treatment,,,pending_verification
+tb_c_new_snep_tsr,gho,indicator,legacy,TB_c_new_snep_tsr,TB_c_new_snep_tsr,Treatment success rate for new pulmonary smear-negative and extrapulmonary tuberculosis cases,,,pending_verification
+tb_c_new_tsr,gho,indicator,legacy,TB_c_new_tsr,TB_c_new_tsr,Tuberculosis treatment success rate: new TB cases (%),,,pending_verification
+tb_c_newinc,gho,indicator,legacy,TB_c_newinc,TB_c_newinc,Tuberculosis - new and relapse cases,,,pending_verification
+tb_c_notified,gho,indicator,legacy,TB_c_notified,TB_c_notified,Total number of notified TB cases,,,pending_verification
+tb_c_nrr_tsr,gho,indicator,legacy,TB_c_nrr_tsr,TB_c_nrr_tsr,Tuberculosis treatment success rate: rifampicin-susceptible TB treatment (%),,,pending_verification
+tb_c_ret_tsr,gho,indicator,legacy,TB_c_ret_tsr,TB_c_ret_tsr,Tuberculosis treatment success rate: previously treated TB cases (%),,,pending_verification
+tb_c_tbhiv_tsr,gho,indicator,legacy,TB_c_tbhiv_tsr,TB_c_tbhiv_tsr,Tuberculosis treatment success rate: HIV-positive TB cases (%),,,pending_verification
+tb_c_xdr_tsr,gho,indicator,legacy,TB_c_xdr_tsr,TB_c_xdr_tsr,Tuberculosis treatment success rate: XDR-TB cases (%),,,pending_verification
+tb_cc_prct,gho,indicator,legacy,TB_cc_prct,TB_cc_prct,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB.,,,pending_verification
+tb_cc_prct_drtb,gho,indicator,legacy,TB_cc_prct_DRTB,TB_cc_prct_DRTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DR-TB.,,,pending_verification
+tb_cc_prct_dstb,gho,indicator,legacy,TB_cc_prct_DSTB,TB_cc_prct_DSTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DS-TB.,,,pending_verification
+tb_cc_prct_q1,gho,indicator,legacy,TB_cc_prct_Q1,TB_cc_prct_Q1,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q1 (lowest) income or expenditure quantile.,,,pending_verification
+tb_cc_prct_q2,gho,indicator,legacy,TB_cc_prct_Q2,TB_cc_prct_Q2,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q2 income or expenditure quantile.,,,pending_verification
+tb_cc_prct_q3,gho,indicator,legacy,TB_cc_prct_Q3,TB_cc_prct_Q3,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q3 income or expenditure quantile.,,,pending_verification
+tb_cc_prct_q4,gho,indicator,legacy,TB_cc_prct_Q4,TB_cc_prct_Q4,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q4 income or expenditure quantile.,,,pending_verification
+tb_cc_prct_q5,gho,indicator,legacy,TB_cc_prct_Q5,TB_cc_prct_Q5,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q5 (highest) income or expenditure quantile.,,,pending_verification
+tb_conf_mdr_tx_pct,gho,indicator,legacy,TB_conf_mdr_tx_pct,TB_conf_mdr_tx_pct,Confirmed cases of MDR-TB started treatment for MDR-TB (%),,,pending_verification
+tb_dno_adm1_avg_km,gho,indicator,xmart,TB_dno_adm1_avg_km,TB_dno_adm1_avg_km,"Average distance to mWRD testing site, by province",,,pending_verification
+tb_dno_adm1_hf_os_dx_prct,gho,indicator,xmart,TB_dno_adm1_hf_os_dx_prct,TB_dno_adm1_hf_os_dx_prct,Percentage of health facilities with on-site mWRD diagnostic testing by province,,,pending_verification
+tb_dno_adm1_os_rdx_num,gho,indicator,xmart,TB_dno_adm1_os_rdx_num,TB_dno_adm1_os_rdx_num,Number of Admin 1 areas (eg. Province) with at least one mWRD on-site diagnostic testing,,,pending_verification
+tb_dno_adm1_os_rdx_prct,gho,indicator,xmart,TB_dno_adm1_os_rdx_prct,TB_dno_adm1_os_rdx_prct,% of Admin 1 areas (eg. Province) with at least one mWRD on-site diagnostic testing,,,pending_verification
+tb_dno_adm2_num,gho,indicator,xmart,TB_dno_adm2_num,TB_dno_adm2_num,Total admin 2 areas (eg. District),,,pending_verification

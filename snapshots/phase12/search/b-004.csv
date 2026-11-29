@@ -1,0 +1,60 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+bans,gho,indicator,legacy,TOBACCO_MPOWER_E1_DIRECTADBANS,TOBACCO_MPOWER_E1_DIRECTADBANS,Tobacco Enforce bans: E1 direct advertising,,,pending_verification
+bans,gho,indicator,legacy,TOBACCO_MPOWER_E2_INDIRECTADBANS,TOBACCO_MPOWER_E2_INDIRECTADBANS,Tobacco Enforce bans: E2 indirect advertising,,,pending_verification
+bans,gho,indicator,legacy,TOBACCO_MPOWER_E3_INDIRECTADBANSPLUS,TOBACCO_MPOWER_E3_INDIRECTADBANSPLUS,"Tobacco Enforce bans: E3 indirect advertising, additional bans",,,pending_verification
+bans,gho,indicator,legacy,TOBACCO_MPOWER_OVERVIEW,TOBACCO_MPOWER_OVERVIEW,"Tobacco MPOWER overview: Monitor, Protect people, Offer help, Warn of dangers, Enforce bans, Raise taxes",,,pending_verification
+bargaining,sdg,indicator,unsdg,8.8.2,8.8.2,"Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation, by sex and migrant status",,,pending_verification
+bargaining,sdg,series,unsdg,SL_LBR_NTLCPL,8.8.2,Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation,,,pending_verification
+barley,gho,indicator,legacy,SA_0000001679,SA_0000001679,Exports of beer (barley) in 1000s hectolitres,,,pending_verification
+barriers,gho,indicator,xmart,ASSISTIVETECH_BARRIERAT,ASSISTIVETECH_BARRIERAT,Barriers to accessing assistive products (%),,,pending_verification
+barriers,gho,indicator,legacy,ASSISTIVETECH_BARRIERAT,ASSISTIVETECH_BARRIERAT,Barriers to accessing assistive products (%),,,pending_verification
+barriers,gho,indicator,legacy,POP_PERCEIVED_BARRIERS_CARE_DHS,POP_PERCEIVED_BARRIERS_CARE_DHS,"Percentage of population reporting perceived barriers to care (geographical, sociocultural, financial) [DHS]",,,pending_verification
+barriers,gho,indicator,legacy,POP_PERCEIVED_BARRIERS_CARE_EUROSTAT,POP_PERCEIVED_BARRIERS_CARE_EUROSTAT,"Percentage of population reporting perceived barriers to care (geographical, sociocultural, financial) [Eurostat]",,,pending_verification
+bars,gho,indicator,legacy,P7_compliance,P7_compliance,Compliance of ban on smoking in PUBS AND BARS,,,pending_verification
+bars,gho,indicator,legacy,P7_pubs,P7_pubs,National smoking ban in PUBS AND BARS,,,pending_verification
+bars,gho,indicator,legacy,P_compl_p7,P_compl_p7,Compliance with smoke-free pubs and bars law (score),,,pending_verification
+bars,gho,indicator,legacy,SA_0000001541,SA_0000001541,Restrictions on sales promotion from owners of pubs and bars (alcohol for free),,,pending_verification
+bars,gho,indicator,legacy,SA_0000001541_ARCHIVED,SA_0000001541_ARCHIVED,Restrictions on sales promotion from owners of pubs and bars (alcohol for free),,,pending_verification
+base,gho,indicator,legacy,R_excise_retail_price_base,R_excise_retail_price_base,Tax structure: Retail price used as base of ad valorem component in ad valorem or mixed excise regime (or retail price exclusive of VAT),,,pending_verification
+base,gho,indicator,legacy,TAXBEV_ADVALOREMBASE,TAXBEV_ADVALOREMBASE,Base for ad valorem excise tax on beverage,,,pending_verification
+based,gho,indicator,xmart,AGE_GS_ANTIDISC,AGE_GS_ANTIDISC,Percentage of countries with national legislation and enforcement strategies against age-based discrimination,,,pending_verification
+based,gho,indicator,legacy,GDO_q35,GDO_q35,Estimated population-based prevalence of depression,,,pending_verification
+based,gho,indicator,legacy,GDO_q3x3a_3,GDO_q3x3a_3,Existence of legislation to promote community-based services for people with dementia,,,pending_verification
+based,gho,indicator,legacy,GDO_q8x1,GDO_q8x1,Existence of community-based health or social care services for dementia,,,pending_verification
+based,gho,indicator,legacy,GOE_Q169,GOE_Q169,"To address patient safety and quality of care based on data quality, data transmission standards, or clinical competency criteria",,,pending_verification
+based,gho,indicator,legacy,HIV_0000000023,HIV_0000000023,Estimated number of children needing antiretroviral therapy based on WHO methods,,,pending_verification
+based,gho,indicator,legacy,M4_youth_recent,M4_youth_recent,Most recent school-based survey among adolescents was recent (in the past 5 years),,,pending_verification
+based,gho,indicator,legacy,M5_youth_representative,M5_youth_representative,Most recent school-based survey among adolescents was representative of the national population,,,pending_verification
+based,gho,indicator,legacy,M6_youth_periodic,M6_youth_periodic,Survey previous to the most recent school-based survey among adolescents was within the 5 years prior,,,pending_verification
+based,gho,indicator,xmart,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+based,gho,indicator,legacy,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+based,gho,indicator,xmart,MALARIA_ACT_TREATED,MALARIA_ACT_TREATED,Number of malaria cases treated with artemisinin-based combination therapies (ACTs),,,pending_verification
+based,gho,indicator,legacy,MALARIA_ACT_TREATED,MALARIA_ACT_TREATED,Number of malaria cases treated with artemisinin-based combination therapies (ACTs),,,pending_verification
+based,gho,indicator,xmart,MN_61,MN_61,National guideline/policy/law requiring the MPDSR Committee at health facilities or the MoH to develop a response plan on quality improvements based on the analysed death reviews,,,pending_verification
+based,gho,indicator,legacy,NCD_CCS_ALC_MGMT_GUIDE,NCD_CCS_ALC_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of alcohol use disorders,,,pending_verification
+based,gho,indicator,legacy,NCD_CCS_CANCER_GUIDE,NCD_CCS_CANCER_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of cancer,,,pending_verification
+based,gho,indicator,legacy,NCD_CCS_CRD_GUIDE,NCD_CCS_CRD_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of chronic respiratory diseases,,,pending_verification
+based,gho,indicator,legacy,NCD_CCS_CVD_GUIDE,NCD_CCS_CVD_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of cardiovascular diseases,,,pending_verification
+based,gho,indicator,legacy,NCD_CCS_CancerRegNational,NCD_CCS_CancerRegNational,Existence of population-based cancer registry,,,pending_verification
+based,gho,indicator,legacy,NCD_CCS_DIAB_GUIDE,NCD_CCS_DIAB_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of diabetes,,,pending_verification
+based,gho,indicator,legacy,NCD_CCS_NCDGuide,NCD_CCS_NCDGuide,Existence of evidence-based national guidelines/protocols/standards for the management of major NCDs through a primary care approach,,,pending_verification
+based,gho,indicator,legacy,NCD_CCS_OBES_MGMT_GUIDE,NCD_CCS_OBES_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of overweight/obesity,,,pending_verification
+based,gho,indicator,legacy,NCD_CCS_PA_MGMT_GUIDE,NCD_CCS_PA_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of physical inactivity,,,pending_verification
+based,gho,indicator,legacy,NCD_CCS_PA_POL_COMM_BASED,NCD_CCS_PA_POL_COMM_BASED,Existence of policy promoting physical activity: community-based and sports initiatives,,,pending_verification
+based,gho,indicator,legacy,NCD_CCS_PBCR,NCD_CCS_PBCR,Existence of population-based cancer registry,,,pending_verification
+based,gho,indicator,legacy,NCD_CCS_TOB_MGMT_GUIDE,NCD_CCS_TOB_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of tobacco dependence,,,pending_verification
+based,gho,indicator,legacy,NCD_CCS_palliative_home,NCD_CCS_palliative_home,General availability of palliative care in community or home-based care in the public health system,,,pending_verification
+based,gho,indicator,legacy,NCD_CCS_targets,NCD_CCS_targets,Existence of a set of time-bound national targets based on WHO guidance,,,pending_verification
+based,gho,indicator,legacy,NUTOVERWEIGHTNUM,NUTOVERWEIGHTNUM,"Overweight numbers among children under 5 years of age (thousands), model-based estimates",,,pending_verification
+based,gho,indicator,legacy,NUTOVERWEIGHTPREV,NUTOVERWEIGHTPREV,"Overweight prevalence among children under 5 years of age (% weight-for-height >+2 SD), model-based estimates",,,pending_verification
+based,gho,indicator,legacy,NUTRITION_ANT_HAZ_NE2,NUTRITION_ANT_HAZ_NE2,"Stunting prevalence among children under 5 years of age (% height-for-age <-2 SD), survey-based estimates",,,pending_verification
+based,gho,indicator,legacy,NUTRITION_ANT_WHZ_NE2,NUTRITION_ANT_WHZ_NE2,"Overweight prevalence among children under 5 years of age (% weight-for-height >+2 SD), survey-based estimates",,,pending_verification
+based,gho,indicator,xmart,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+based,gho,indicator,legacy,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+based,gho,indicator,legacy,NUTRITION_WH_2,NUTRITION_WH_2,"Wasting prevalence among children under 5 years of age (% weight-for-height <-2 SD), survey-based estimates",,,pending_verification
+based,gho,indicator,legacy,NUTRITION_WH_2_NUM,NUTRITION_WH_2_NUM,"Wasting among children under 5 years of age (weight-for-height <-2 SD), number (in thousands), survey-based estimates",,,pending_verification
+based,gho,indicator,legacy,NUTRITION_WH_3,NUTRITION_WH_3,"Severe wasted prevalence among children under 5 years of age (% weight-for-height <-3 SD), survey-based estimates",,,pending_verification
+based,gho,indicator,legacy,NUTSEVWASTINGNUM,NUTSEVWASTINGNUM,"Severe wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+based,gho,indicator,legacy,NUTSEVWASTINGPREV,NUTSEVWASTINGPREV,"Severe wasted prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+based,gho,indicator,legacy,NUTSTUNTINGNUM,NUTSTUNTINGNUM,"Stunting numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+based,gho,indicator,legacy,NUTSTUNTINGPREV,NUTSTUNTINGPREV,"Stunting prevalence among children under 5 years of age (% height-for-age <-2 SD), model-based estimates",,,pending_verification

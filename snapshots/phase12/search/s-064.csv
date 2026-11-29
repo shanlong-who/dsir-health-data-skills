@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+survey,gho,indicator,legacy,sba5,sba5,Births attended by skilled health personnel (in the five years preceding the survey) (%),,,pending_verification
+surveys,gho,indicator,xmart,AGE_GS_SURVEYDATA,AGE_GS_SURVEYDATA,"Percentage of countries with longitudinal, nationally representative surveys (cohort or panel) on older persons and their health status and needs available in the public domain",,,pending_verification
+surveys,gho,indicator,legacy,GDO_q16x1x1_2,GDO_q16x1x1_2,Data sources used to routinely monitor people with dementia (Household surveys),,,pending_verification
+surveys,gho,indicator,legacy,SA_0000001654,SA_0000001654,"Surveys, research",,,pending_verification
+surveys,gho,indicator,legacy,SA_0000001709,SA_0000001709,National surveys on drink-driving,,,pending_verification
+surveys,gho,indicator,legacy,SA_0000001773,SA_0000001773,National surveys on adult alcohol consumption,,,pending_verification
+surveys,gho,indicator,legacy,SA_0000001773_ARCHIVED,SA_0000001773_ARCHIVED,National surveys on adult alcohol consumption,,,pending_verification
+surveys,gho,indicator,legacy,SA_0000001774,SA_0000001774,National surveys on youth alcohol consumption,,,pending_verification
+surveys,gho,indicator,legacy,SA_0000001774_ARCHIVED,SA_0000001774_ARCHIVED,National surveys on youth alcohol consumption,,,pending_verification
+surveys,gho,indicator,legacy,SA_0000001775,SA_0000001775,National surveys on heavy espisodic drinking,,,pending_verification
+surveys,gho,indicator,legacy,SA_0000001775_ARCHIVED,SA_0000001775_ARCHIVED,National surveys on heavy espisodic drinking,,,pending_verification
+surveys,gho,indicator,legacy,TOBACCO_MPOWER_M1_PREVALENCE,TOBACCO_MPOWER_M1_PREVALENCE,"Tobacco Monitor: population-based national surveys, tobacco use and smoking, prevalence",,,pending_verification
+surveys,gho,indicator,legacy,TOBACCO_MPOWER_M1_TOBACCOUSESMOKING,TOBACCO_MPOWER_M1_TOBACCOUSESMOKING,"Tobacco Monitor: population-based national surveys, tobacco use and smoking",,,pending_verification
+surveys,gho,indicator,legacy,TOBACCO_MPOWER_M2_PREVALENCE,TOBACCO_MPOWER_M2_PREVALENCE,"Tobacco Monitor: population-based national surveys, smokeless tobacco or e-cigarettes, prevalence",,,pending_verification
+surveys,gho,indicator,legacy,TOBACCO_MPOWER_M2_SMOKELESSECIGARETTES,TOBACCO_MPOWER_M2_SMOKELESSECIGARETTES,"Tobacco Monitor: population-based national surveys, smokeless tobacco or e-cigarettes",,,pending_verification
+surveys,gho,indicator,legacy,TOBACCO_MPOWER_M3_PREVALENCE,TOBACCO_MPOWER_M3_PREVALENCE,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking, prevalence",,,pending_verification
+surveys,gho,indicator,legacy,TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL,TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking",,,pending_verification
+surveys,gho,indicator,legacy,TOBACCO_MPOWER_M4_PREVALENCE,TOBACCO_MPOWER_M4_PREVALENCE,"Tobacco Monitor: school-based national surveys, smokeless tobacco or e-cigarettes, prevalence",,,pending_verification
+surveys,gho,indicator,legacy,TOBACCO_MPOWER_M4_SMOKELESSECIGARETTESSCHOOL,TOBACCO_MPOWER_M4_SMOKELESSECIGARETTESSCHOOL,"Tobacco Monitor: school-based national surveys, smokeless tobacco or e-cigarettes",,,pending_verification
+surveys,gho,indicator,legacy,WHS10_3,WHS10_3,Number of national population surveys - child anthropometry,,,pending_verification
+surveys,gho,indicator,legacy,WHS10_4,WHS10_4,Number of national population surveys - child mortality,,,pending_verification
+surveys,gho,indicator,legacy,WHS10_5,WHS10_5,Number of national population surveys - maternal mortality,,,pending_verification
+surveys,gho,indicator,legacy,WHS10_6,WHS10_6,Number of national population surveys - HIV prevalence,,,pending_verification
+surveys,gho,indicator,legacy,WHS10_7,WHS10_7,Number of national population surveys - adult health,,,pending_verification
+survival,gho,indicator,legacy,CANCERSURVIVAL_BREASTCANCER,CANCERSURVIVAL_BREASTCANCER,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",,,pending_verification
+survival,gho,indicator,legacy,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,"Childhood cancer survival for lymphoid leukaemia, age-standardized 5-year net survival (%)",,,pending_verification
+susceptibiity,gho,indicator,legacy,GASP_ISOLATESDSR_PROPORTION,GASP_ISOLATESDSR_PROPORTION,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials in Neisseria gonorrhoea isolates (WHO-GASP) (proportion),,,pending_verification
+susceptibiity,gho,indicator,legacy,GASP_ISOLATESTESTED_NUMBER,GASP_ISOLATESTESTED_NUMBER,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials testing in Neisseria gonorrhoea isolates (WHO-GASP) (number),,,pending_verification
+susceptibility,gho,indicator,xmart,GASPRSCFM,GASPRSCFM,Proportion of isolates with decreased susceptibility or resistance (DS/R) to cefixime reported to WHO-GASP,,,pending_verification
+susceptibility,gho,indicator,legacy,GASPRSCFM,GASPRSCFM,Proportion of isolates with decreased susceptibility or resistance (DS/R) to cefixime reported to WHO-GASP,,,pending_verification
+susceptibility,gho,indicator,xmart,GASPRSCRO,GASPRSCRO,Proportion of isolates with decreased susceptibility or resistance (DS/R) to ceftriaxone reported to WHO-GASP,,,pending_verification
+susceptibility,gho,indicator,legacy,GASPRSCRO,GASPRSCRO,Proportion of isolates with decreased susceptibility or resistance (DS/R) to ceftriaxone reported to WHO-GASP,,,pending_verification
+susceptibility,gho,indicator,xmart,GASPRSESC,GASPRSESC,Proportion of isolates with decreased susceptibility or resistance (DS/R) to extended-spectrum cephalosporins reported to WHO-GASP,,,pending_verification
+susceptibility,gho,indicator,legacy,GASPRSESC,GASPRSESC,Proportion of isolates with decreased susceptibility or resistance (DS/R) to extended-spectrum cephalosporins reported to WHO-GASP,,,pending_verification
+susceptibility,gho,indicator,xmart,TB_adm1_dst_rlt_prct,TB_adm1_dst_rlt_prct,Subnational testing for both rifampicin and isoniazid susceptibility,,,pending_verification
+susceptibility,gho,indicator,legacy,TB_c_lab_dst_5m,TB_c_lab_dst_5m,Laboratories providing drug susceptibility testing (DST) (per 5 million population),,,pending_verification
+susceptibility,gho,indicator,xmart,TB_fqr_num,TB_fqr_num,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+susceptibility,gho,indicator,xmart,TB_fqr_prct,TB_fqr_prct,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+susceptibility,gho,indicator,xmart,TB_hdst_prct,TB_hdst_prct,People diagnosed with bacteriologically confirmed pulmonary TB who had isoniazid susceptibility testing performed,,,pending_verification
+susceptibility,gho,indicator,xmart,TB_rdst_num,TB_rdst_num,Testing for drug resistance: Number of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+susceptibility,gho,indicator,legacy,TB_rdst_num,TB_rdst_num,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients.,,,pending_verification
+susceptibility,gho,indicator,legacy,TB_rdst_num_prct,TB_rdst_num_prct,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients expressed as percentage.,,,pending_verification
+susceptibility,gho,indicator,xmart,TB_rdst_prct,TB_rdst_prct,Testing for drug resistance: Percentage of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+susceptibility,gho,indicator,xmart,TB_rr_num,TB_rr_num,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+susceptibility,gho,indicator,xmart,TB_rr_prct,TB_rr_prct,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+susceptibility,gho,indicator,legacy,TB_sldst_avail,TB_sldst_avail,Second-line drug susceptibility testing (DST) available,,,pending_verification
+susceptibility,gho,indicator,xmart,TB_xdr_num,TB_xdr_num,"Number of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+susceptibility,gho,indicator,xmart,TB_xdr_prct,TB_xdr_prct,"P of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+susceptible,gho,indicator,xmart,TB_adm1_newrel_to_prct,TB_adm1_newrel_to_prct,TB treatment outcome among people with episod of TB who started rifampicin-susceptible TB treatment,,,pending_verification
+susceptible,gho,indicator,legacy,TB_c_nrr_tsr,TB_c_nrr_tsr,Tuberculosis treatment success rate: rifampicin-susceptible TB treatment (%),,,pending_verification
+susceptible,gho,indicator,xmart,TB_drs_dr_h_nr_oth_r_prct,TB_drs_dr_h_nr_oth_r_prct,"Prevalence additional drug resistance among pulmonary INH-resistant TB cases who are RIF-susceptible, including levofloxacin resistance, moxifloxacin resistance and any fluoroquinolone resistance",,,pending_verification
+susceptible,gho,indicator,xmart,TB_drs_dr_h_nr_prct,TB_drs_dr_h_nr_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases (95%CI)",,,pending_verification
+susceptible,gho,indicator,xmart,TB_hr_rs_num,TB_hr_rs_num,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+susceptible,gho,indicator,xmart,TB_hr_rs_prct,TB_hr_rs_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+susceptible,gho,indicator,xmart,TB_outcome_newrel_prct,TB_outcome_newrel_prct,Treatment success rate among people diagnosed with a new episode of TB and treated for drug-susceptible TB,,,pending_verification
+suspected,gho,indicator,xmart,MALARIA_SUSPECTS,MALARIA_SUSPECTS,Number of suspected malaria cases,,,pending_verification
+suspected,gho,indicator,legacy,MALARIA_SUSPECTS,MALARIA_SUSPECTS,Number of suspected malaria cases,,,pending_verification
+suspected,gho,indicator,legacy,MENING_1,MENING_1,Number of suspected meningitis deaths reported,,,pending_verification

@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+point,gho,indicator,legacy,E_compl_e6,E_compl_e6,Compliance with ban on advertising at point of sale (score),,,pending_verification
+point,gho,indicator,legacy,IHRSPAR2_C02,IHRSPAR2_C02,"IHR Coordination, National IHR Focal Point functions and advocacy",,,pending_verification
+point,gho,indicator,legacy,IHRSPAR_CAPACITY02,IHRSPAR_CAPACITY02,IHR Coordination and National IHR Focal Point Functions,,,pending_verification
+point,gho,indicator,legacy,RSUD_1,RSUD_1,"Point prevalence (%), alcohol use disorders, 15+ years",,,pending_verification
+point,gho,indicator,legacy,RSUD_2,RSUD_2,"Point prevalence (%), drug use disorders, 15+ years",,,pending_verification
+point,gho,indicator,legacy,SA_0000001514,SA_0000001514,Advertising restrictions at point-of-sale,,,pending_verification
+point,gho,indicator,legacy,SA_0000001514_ARCHIVED,SA_0000001514_ARCHIVED,Advertising restrictions at point-of-sale,,,pending_verification
+points,gho,indicator,legacy,E25_ban_display_pt_of_sale,E25_ban_display_pt_of_sale,Ban on display of tobacco products at points of sale,,,pending_verification
+points,gho,indicator,legacy,E6b_ban_display_pt_of_sale,E6b_ban_display_pt_of_sale,Ban on display of tobacco products at points of sale,,,pending_verification
+points,gho,indicator,legacy,IHR09,IHR09,Points of entry,,,pending_verification
+points,gho,indicator,legacy,IHRSPAR2_C11,IHRSPAR2_C11,Points of entry (PoEs) and border health,,,pending_verification
+points,gho,indicator,legacy,IHRSPAR_CAPACITY11,IHRSPAR_CAPACITY11,Points of Entry (SPAR),,,pending_verification
+points,gho,indicator,legacy,SA_0000001700,SA_0000001700,Consumer information on alcohol and health at points of sale,,,pending_verification
+poisoning,gho,indicator,legacy,SA_0000001431,SA_0000001431,"Age-standardized DALYs, poisoning, per 100,000",,,pending_verification
+poisoning,gho,indicator,legacy,SA_0000001450,SA_0000001450,"Age-standardized death rates, poisoning, per 100,000",,,pending_verification
+poisoning,gho,indicator,legacy,SA_0000001458,SA_0000001458,"Age-standardized death rates (15+ years), poisoning, per 100,000",,,pending_verification
+poisoning,gho,indicator,legacy,SA_0000001465,SA_0000001465,"Hospital discharges, alcohol-related injuries and poisoning, per 100,000",,,pending_verification
+poisoning,gho,indicator,legacy,SA_0000001837,SA_0000001837,"Alcohol poisoning deaths, per 100,000 population",,,pending_verification
+poisoning,gho,indicator,xmart,SDGPOISON,SDGPOISON,Mortality rate from unintentional poisoning (per 100 000 population),,,pending_verification
+poisoning,gho,indicator,legacy,SDGPOISON,SDGPOISON,Mortality rate attributed to unintentional poisoning (per 100 000 population),,,pending_verification
+poisoning,sdg,indicator,unsdg,3.9.3,3.9.3,Mortality rate attributed to unintentional poisoning,,,pending_verification
+poisonings,ghe,cause,xmart,1540,1540,Poisonings,,,pending_verification
+poisonings,sdg,series,unsdg,SH_STA_POISN,3.9.3,"Mortality rate attributed to unintentional poisonings, by sex (deaths per 100,000 population)",,,pending_verification
+police,gho,indicator,legacy,GDO_q15x2_2,GDO_q15x2_2,Existence of dementia training for police and fire services,,,pending_verification
+police,sdg,series,unsdg,VC_PRR_PHYV,16.3.1,"Police reporting rate for physical assault in the previous 12 months, by sex (%)",,,pending_verification
+police,sdg,series,unsdg,VC_PRR_PHY_VIO,16.3.1,"Police reporting rate for physical violence in the previous 12 months, by sex (%)",,,pending_verification
+police,sdg,series,unsdg,VC_PRR_PSYCHV,16.3.1,"Police reporting rate for psychological violence in the previous 12 months, by sex (%)",,,pending_verification
+police,sdg,series,unsdg,VC_PRR_ROBB,16.3.1,"Police reporting rate for robbery in the previous 12 months, by sex (%)",,,pending_verification
+police,sdg,series,unsdg,VC_PRR_SEXV,16.3.1,"Police reporting rate for sexual assault in the previous 12 months, by sex (%)",,,pending_verification
+police,sdg,series,unsdg,VC_PRR_SEX_VIO,16.3.1,"Police reporting rate for sexual violence in the previous 12 months, by sex (%)",,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.1,2022_EV_6.2.1,"Are there legislation and/or regulation and policies to mitigate risks? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.10,2022_EV_6.2.10,"Are there legislation and/or regulation and policies to mitigate risks? [Runoff and solid waste from slaughterhouses (abattoirs), traditional markets and food processing plants.*]",,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.11,2022_EV_6.2.11,Are there legislation and/or regulation and policies to mitigate risks? [Liquid and solid waste from intensive terrestrial animal production prior to use in agriculture],,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.12,2022_EV_6.2.12,Are there legislation and/or regulation and policies to mitigate risks? [Liquid and solid waste from intensive aquatic animal production prior to use in agriculture],,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.13,2022_EV_6.2.13,Are there legislation and/or regulation and policies to mitigate risks? [Human solid waste that may be used for agricultural purposes],,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.14,2022_EV_6.2.14,"Are there legislation and/or regulation and policies to mitigate risks? [Overspray, drift, and leaching following pesticide applications ]",,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.15,2022_EV_6.2.15,"Are there legislation and/or regulation and policies to mitigate risks? [Dust, drift, and leaching following fertilizer applications]",,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.16,2022_EV_6.2.16,"Are there legislation and/or regulation and policies to mitigate risks? [Transnational and intercontinental transport and movement of food, goods, live animals and people ]",,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.17,2022_EV_6.2.17,"Are there legislation and/or regulation and policies to mitigate risks? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.2,2022_EV_6.2.2,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.3,2022_EV_6.2.3,Are there legislation and/or regulation and policies to mitigate risks? [Management of solid clinical waste from health facilities to be destroyed by incineration. ],,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.4,2022_EV_6.2.4,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.5,2022_EV_6.2.5,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.6,2022_EV_6.2.6,Are there legislation and/or regulation and policies to mitigate risks? [Discharges from intensive terrestrial animal production (liquid and/or solid waste)],,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.7,2022_EV_6.2.7,Are there legislation and/or regulation and policies to mitigate risks? [Discharges from intensive aquatic animal production (liquid and solid waste)],,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.8,2022_EV_6.2.8,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from manufacturing sites for antimicrobial agents (either as Active Pharmaceutical Ingredient (API) or finished products). ],,,pending_verification
+policies,gho,indicator,xmart,2022_EV_6.2.9,2022_EV_6.2.9,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of food, plant or animal products contaminated with antimicrobial residues over the MRL (maximum residue limit) ]",,,pending_verification
+policies,gho,indicator,xmart,2022_OH_2.11,2022_OH_2.11,Is the country using relevant antimicrobial consumption/use data to inform operational decision making and amend policies?,,,pending_verification
+policies,gho,indicator,xmart,2022_OH_2.11.1,2022_OH_2.11.1,[Human Health] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+policies,gho,indicator,xmart,2022_OH_2.11.2,2022_OH_2.11.2,[Terrestrial animal health] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+policies,gho,indicator,xmart,2022_OH_2.11.3,2022_OH_2.11.3,[Aquatic animal health]Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+policies,gho,indicator,xmart,2022_OH_2.11.4,2022_OH_2.11.4,[Plant health] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+policies,gho,indicator,xmart,2022_OH_2.11.5,2022_OH_2.11.5,[Food Production] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+policies,gho,indicator,xmart,2022_OH_2.11.6,2022_OH_2.11.6,[Food Safety] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+policies,gho,indicator,xmart,2022_OH_2.11.7,2022_OH_2.11.7,[Environment] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+policies,gho,indicator,xmart,2022_OH_2.12,2022_OH_2.12,Is the country using relevant antimicrobial resistance surveillance data to inform operational decision making and amend policies,,,pending_verification
+policies,gho,indicator,xmart,2022_OH_2.12.1,2022_OH_2.12.1,[Human Health} Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification
+policies,gho,indicator,xmart,2022_OH_2.12.2,2022_OH_2.12.2,[Terrestrial Animal Health] Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification

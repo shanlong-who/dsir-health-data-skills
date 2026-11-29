@@ -1,0 +1,69 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+years,gho,indicator,legacy,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+years,gho,indicator,legacy,NUTRITION_WH_2,NUTRITION_WH_2,"Wasting prevalence among children under 5 years of age (% weight-for-height <-2 SD), survey-based estimates",,,pending_verification
+years,gho,indicator,legacy,NUTRITION_WH_2_NUM,NUTRITION_WH_2_NUM,"Wasting among children under 5 years of age (weight-for-height <-2 SD), number (in thousands), survey-based estimates",,,pending_verification
+years,gho,indicator,legacy,NUTRITION_WH_3,NUTRITION_WH_3,"Severe wasted prevalence among children under 5 years of age (% weight-for-height <-3 SD), survey-based estimates",,,pending_verification
+years,gho,indicator,legacy,NUTSEVWASTINGNUM,NUTSEVWASTINGNUM,"Severe wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+years,gho,indicator,legacy,NUTSEVWASTINGPREV,NUTSEVWASTINGPREV,"Severe wasted prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+years,gho,indicator,legacy,NUTSTUNTINGNUM,NUTSTUNTINGNUM,"Stunting numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+years,gho,indicator,legacy,NUTSTUNTINGPREV,NUTSTUNTINGPREV,"Stunting prevalence among children under 5 years of age (% height-for-age <-2 SD), model-based estimates",,,pending_verification
+years,gho,indicator,legacy,NUTUNDERWEIGHTNUM,NUTUNDERWEIGHTNUM,"Underweight numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+years,gho,indicator,xmart,NUTUNDERWEIGHTPREV,NUTUNDERWEIGHTPREV,"Underweight prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+years,gho,indicator,legacy,NUTUNDERWEIGHTPREV,NUTUNDERWEIGHTPREV,"Underweight prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+years,gho,indicator,legacy,NUTWASTINGNUM,NUTWASTINGNUM,"Wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+years,gho,indicator,legacy,NUTWASTINGPREV,NUTWASTINGPREV,"Wasted prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+years,gho,indicator,legacy,ORALHEALTH_EDENTULISM_PREVALENCE,ORALHEALTH_EDENTULISM_PREVALENCE,Prevalence of edentulism in people 20+ years (%),,,pending_verification
+years,gho,indicator,legacy,ORALHEALTH_UNTREATEDCARIESDECIDUOUS,ORALHEALTH_UNTREATEDCARIESDECIDUOUS,Prevalence of untreated caries of deciduous teeth in children 1-9 years (%),,,pending_verification
+years,gho,indicator,legacy,ORALHEALTH_UNTREATEDCARIESPERMANENT,ORALHEALTH_UNTREATEDCARIESPERMANENT,Prevalence of untreated caries of permanent teeth in people 5+ years (%),,,pending_verification
+years,gho,indicator,xmart,POP2040ALL?,POP2040ALL?,Median age (years),,,pending_verification
+years,gho,indicator,xmart,POP_WRA,POP_WRA,Women of reproductive age (15-49 years) population (thousands),,,pending_verification
+years,gho,indicator,legacy,RADON_Q401_1,RADON_Q401_1,Existence of national radon action plan - Years covered,,,pending_verification
+years,gho,indicator,xmart,RC_BRU5,RC_BRU5,Proportion of children under 5 years of age whose births are registered (SDG 16.9.1),,,pending_verification
+years,gho,indicator,legacy,RHR_NPSV,RHR_NPSV,Proportion of women and girls aged 15 years and older who have been subjected to sexual violence by someone other than a partner in their lifetime since age 15 (%),,,pending_verification
+years,gho,indicator,legacy,RHR_NPSV12M,RHR_NPSV12M,Proportion of women and girls aged 15 years or older who have been subjected to sexual violence by someone other than a partner in the past 12 months (%) – related to SDG 5.2.2,,,pending_verification
+years,gho,indicator,legacy,RSUD_1,RSUD_1,"Point prevalence (%), alcohol use disorders, 15+ years",,,pending_verification
+years,gho,indicator,legacy,RSUD_120,RSUD_120,Five years change in international cooperation for prevention for substance use,,,pending_verification
+years,gho,indicator,legacy,RSUD_190,RSUD_190,Five years change in international cooperation for treatment of substance use disorders,,,pending_verification
+years,gho,indicator,legacy,RSUD_2,RSUD_2,"Point prevalence (%), drug use disorders, 15+ years",,,pending_verification
+years,gho,indicator,legacy,R_afford_cat,R_afford_cat,"Affordability of cigarettes: category of change in the last 10 years (Yes (less affordable), No (more affordable), No change)",,,pending_verification
+years,gho,indicator,legacy,R_afford_cat_2,R_afford_cat_2,Affordability of cigarettes: category of change over past 2 years,,,pending_verification
+years,gho,indicator,legacy,R_afford_price_gap_decreased,R_afford_price_gap_decreased,Tobacco tax structure: Price gap decreased over the last two years (cheapest brand of cigarettes versus the premium brand),,,pending_verification
+years,gho,indicator,legacy,SA_0000001410,SA_0000001410,"Abstainers (15-19 years), lifetime (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001412,SA_0000001412,"Abstainers (15-19 years), past 12 months (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001456,SA_0000001456,"Age-standardized death rates (15+ years), alcoholic liver disease, per 100,000",,,pending_verification
+years,gho,indicator,legacy,SA_0000001458,SA_0000001458,"Age-standardized death rates (15+ years), poisoning, per 100,000",,,pending_verification
+years,gho,indicator,legacy,SA_0000001460,SA_0000001460,"Age-standardized death rates (15+ years), violence, per 100,000",,,pending_verification
+years,gho,indicator,legacy,SA_0000001473,SA_0000001473,"Alcohol-related disease mortality, per 100,000 (15+ years)",,,pending_verification
+years,gho,indicator,xmart,SA_0000001688,SA_0000001688,Total alcohol per capita (>= 15 years of age) consumption (litres of pure alcohol),,,pending_verification
+years,gho,indicator,legacy,SA_0000001740,SA_0000001740,Alcohol-attributable Years of Life Lost (YLL) score,,,pending_verification
+years,gho,indicator,legacy,SA_0000001740_ARCHIVED,SA_0000001740_ARCHIVED,Alcohol-attributable Years of Life Lost (YLL) score,,,pending_verification
+years,gho,indicator,legacy,SA_0000001755,SA_0000001755,"15-19 years old heavy episodic drinkers (population), % with 95%CI",,,pending_verification
+years,gho,indicator,legacy,SA_0000001755_ARCHIVED,SA_0000001755_ARCHIVED,"15-19 years old heavy episodic drinkers (population), % with 95%CI",,,pending_verification
+years,gho,indicator,legacy,SA_0000001756,SA_0000001756,"15-19 years old heavy episodic drinkers (drinkers only), %",,,pending_verification
+years,gho,indicator,legacy,SA_0000001756_ARCHIVED,SA_0000001756_ARCHIVED,"15-19 years old heavy episodic drinkers (drinkers only), %",,,pending_verification
+years,gho,indicator,legacy,SA_0000001757,SA_0000001757,"15-19 years old abstainers, lifetime (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001757_ARCHIVED,SA_0000001757_ARCHIVED,"15-19 years old abstainers, lifetime (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001758,SA_0000001758,15-19 years old former drinkers (%),,,pending_verification
+years,gho,indicator,legacy,SA_0000001758_ARCHIVED,SA_0000001758_ARCHIVED,15-19 years old former drinkers (%),,,pending_verification
+years,gho,indicator,legacy,SA_0000001759,SA_0000001759,"15-19 years old, current drinkers (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001759_ARCHIVED,SA_0000001759_ARCHIVED,"15-19 years old, current drinkers (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001760,SA_0000001760,15-19 years old total alcohol consumption in litres of pure alcohol,,,pending_verification
+years,gho,indicator,legacy,SA_0000001760_ARCHIVED,SA_0000001760_ARCHIVED,15-19 years old total alcohol consumption in litres of pure alcohol,,,pending_verification
+years,gho,indicator,legacy,SA_0000001781,SA_0000001781,"15-years old any alcoholic beverage consumed in past 12 months, (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001781_ARCHIVED,SA_0000001781_ARCHIVED,"15-years old any alcoholic beverage consumed in past 12 months, (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001782,SA_0000001782,"15-years old first drink at 13 years or younger, (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001782_ARCHIVED,SA_0000001782_ARCHIVED,"15-years old first drink at 13 years or younger, (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001783,SA_0000001783,"15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001783_ARCHIVED,SA_0000001783_ARCHIVED,"15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001784,SA_0000001784,"15-years old, any alcoholic beverage consumed at least once a week, (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001784_ARCHIVED,SA_0000001784_ARCHIVED,"15-years old, any alcoholic beverage consumed at least once a week, (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001786,SA_0000001786,"13-15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001786_ARCHIVED,SA_0000001786_ARCHIVED,"13-15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001787,SA_0000001787,"13-15-years old first drink before age 14, (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001787_ARCHIVED,SA_0000001787_ARCHIVED,"13-15-years old first drink before age 14, (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001819,SA_0000001819,Heavy episodic drinking (youth 15 -19 years) past 30 days (%),,,pending_verification
+years,gho,indicator,legacy,SA_0000001820,SA_0000001820,"Heavy episodic drinking (youth 15 -19 years), drinkers only, past 30 days (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001841,SA_0000001841,"Alcohol, 15-19 years heavy continuous drinkers past year (%)",,,pending_verification
+years,gho,indicator,legacy,SA_0000001842,SA_0000001842,"Alcohol, 15-19 years heavy continuous drinkers, drinkers only, past year (%)",,,pending_verification
+years,gho,indicator,legacy,SDGFPALL,SDGFPALL,Women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (%),,,pending_verification
+years,gho,indicator,legacy,SDGHIV1524,SDGHIV1524,New HIV infections among adults 15-24 years old (per 1000 uninfected population),,,pending_verification

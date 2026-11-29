@@ -1,0 +1,68 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+last,gho,indicator,xmart,MERS_CASES_LAST_28DAYS,MERS_CASES_LAST_28DAYS,MERS Cases in the Last 28 Days,,,pending_verification
+last,gho,indicator,xmart,MERS_CASES_LAST_7DAYS,MERS_CASES_LAST_7DAYS,MERS Cases in the Last 7 Days,,,pending_verification
+last,gho,indicator,xmart,MERS_DEATHS_LAST_28DAYS,MERS_DEATHS_LAST_28DAYS,MERS Deaths in the Last 28 Days,,,pending_verification
+last,gho,indicator,xmart,MERS_DEATHS_LAST_7DAYS,MERS_DEATHS_LAST_7DAYS,MERS Deaths in the Last 7 Days,,,pending_verification
+last,gho,indicator,xmart,MN_IPT_MDLP,MN_IPT_MDLP,Proportion of women aged 15–49 years who received intermittent preventive treatment for malaria during last pregnancy,,,pending_verification
+last,gho,indicator,legacy,NUT_BF_EIBF,NUT_BF_EIBF,"Early Initiation of Breastfeeding, Children born in the last 24 months",,,pending_verification
+last,gho,indicator,xmart,PERC_CHG_TPR,PERC_CHG_TPR,Percentage change in SARS-CoV-2 TPR over the last 7 days,,,pending_verification
+last,gho,indicator,legacy,PRISON_F1_ALCOHOL_TOT,PRISON_F1_ALCOHOL_TOT,"In-prison people who drink/drank alcohol (number of prisoners, in the last 12 months)",,,pending_verification
+last,gho,indicator,legacy,PRISON_F1_DRUGUSERS_TOT,PRISON_F1_DRUGUSERS_TOT,"In-prison people who use/have used drugs (number of prisoners, in the last 12 months)",,,pending_verification
+last,gho,indicator,legacy,PRISON_F1_INJECTDRUGUSERS_TOT,PRISON_F1_INJECTDRUGUSERS_TOT,"In-prison people who inject/have injected drugs (number of prisoners, over the last 12 months)",,,pending_verification
+last,gho,indicator,legacy,R_afford_cat,R_afford_cat,"Affordability of cigarettes: category of change in the last 10 years (Yes (less affordable), No (more affordable), No change)",,,pending_verification
+last,gho,indicator,legacy,R_afford_price_gap_decreased,R_afford_price_gap_decreased,Tobacco tax structure: Price gap decreased over the last two years (cheapest brand of cigarettes versus the premium brand),,,pending_verification
+last,gho,indicator,legacy,SE_PRM_PRSL_ZS,SE_PRM_PRSL_ZS,Persistence to last grade of primary (% of cohort),,,pending_verification
+last,gho,indicator,xmart,SG_REG_CENSUS,SG_REG_CENSUS,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100% birth registration and 80% death registration (SDG 17.19.2),,,pending_verification
+last,gho,indicator,legacy,SG_REG_CENSUS,SG_REG_CENSUS,Proportion of countries that have conducted at least one population and housing census in the last 10 years (%),,,pending_verification
+last,gho,indicator,legacy,SG_REG_CENSUSN,SG_REG_CENSUSN,Number of countries that have conducted at least one population and housing census in the last 10 years,,,pending_verification
+last,gho,indicator,legacy,TAXBEV_AFFORD_LESS,TAXBEV_AFFORD_LESS,Beverage has become less affordable since last survey year,,,pending_verification
+last,gho,indicator,legacy,UNICEF_PNCMOTHER,UNICEF_PNCMOTHER,Women age 15-49 years who received a health check within 2 days after delivery of their most recent live birth in the last 2 years (%),,,pending_verification
+last,sdg,indicator,unsdg,16.6.2,16.6.2,Proportion of population satisfied with their last experience of public services,,,pending_verification
+last,sdg,indicator,unsdg,17.19.2,17.19.2,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100 per cent birth registration and 80 per cent death registration,,,pending_verification
+last,sdg,series,unsdg,SG_REG_CENSUS,17.19.2,Proportion of countries that have conducted at least one population and housing census in the last 10 years (%),,,pending_verification
+last,sdg,series,unsdg,SG_REG_CENSUSN,17.19.2,Countries that have conducted at least one population and housing census in the last 10 years (1 = YES; 0 = NO),,,pending_verification
+last,sdg,series,unsdg,SP_PSR_SATIS_GOV,16.6.2,"Proportion of population satisfied with their last experience of public services, government services (%)",,,pending_verification
+last,sdg,series,unsdg,SP_PSR_SATIS_HLTH,16.6.2,"Proportion of population satisfied with their last experience of public services, healthcare services (%)",,,pending_verification
+last,sdg,series,unsdg,SP_PSR_SATIS_PRM,16.6.2,"Proportion of population satisfied with their last experience of public services, primary education services (%)",,,pending_verification
+last,sdg,series,unsdg,SP_PSR_SATIS_SEC,16.6.2,"Proportion of population satisfied with their last experience of public services, secondary education services (%)",,,pending_verification
+last,sdg,series,unsdg,VC_VAW_PHYPYV,16.2.1,Proportion of children aged 1-14 years who experienced physical punishment and/or psychological aggression by caregivers in last month (% of children aged 1-14 years),,,pending_verification
+last_update_mers_cases,gho,indicator,xmart,LAST_UPDATE_MERS_CASES,LAST_UPDATE_MERS_CASES,Date of Last Update for MERS Cases,,,pending_verification
+last_update_mers_deaths,gho,indicator,xmart,LAST_UPDATE_MERS_DEATHS,LAST_UPDATE_MERS_DEATHS,Date of Last Update for MERS Deaths,,,pending_verification
+latest,gho,indicator,legacy,MH_26,MH_26,Year the law was enacted (latest revision),,,pending_verification
+latest,gho,indicator,legacy,MH_27,MH_27,Publication year of the policy or plan (latest revision),,,pending_verification
+latest,gho,indicator,legacy,M_svy_yr_adult,M_svy_yr_adult,Year of latest adult prevalence survey,,,pending_verification
+latest,gho,indicator,xmart,TB_sb_drs_year,TB_sb_drs_year,latest nationally representative anti-TB drug resistance survey,,,pending_verification
+latest,gho,indicator,legacy,TOBACCO_MPOWER_R_TAXREVENUELATEST,TOBACCO_MPOWER_R_TAXREVENUELATEST,"Tobacco Raise taxes: Annual tax revenues from tobacco products, latest reporting period",,,pending_verification
+latest,gho,indicator,legacy,Yth_nonsmoked_age_grp,Yth_nonsmoked_age_grp,Age range of latest youth prevalence survey (nonsmoked),,,pending_verification
+latest,gho,indicator,legacy,Yth_nonsmoked_national,Yth_nonsmoked_national,Representation of latest youth prevalence survey (nonsmoked),,,pending_verification
+latest,gho,indicator,legacy,Yth_nonsmoked_svy_title,Yth_nonsmoked_svy_title,Name of latest youth prevalence survey (nonsmoked),,,pending_verification
+latest,gho,indicator,legacy,Yth_nonsmoked_svy_yr,Yth_nonsmoked_svy_yr,Year of latest youth prevalence survey (nonsmoked),,,pending_verification
+law,gho,indicator,xmart,AD_23_a,AD_23_a,National policy/law to provide graduated licensing for novice drivers,,,pending_verification
+law,gho,indicator,xmart,AD_23_b,AD_23_b,National policy/law to regulate the marketing of alcohol to adolescents,,,pending_verification
+law,gho,indicator,xmart,AD_23_c,AD_23_c,National policy/law designating an appropriate minimum age for purchase or consumption of alcoholic beverages,,,pending_verification
+law,gho,indicator,xmart,CC_27,CC_27,National law guarantees universal access to primary health care,,,pending_verification
+law,gho,indicator,xmart,CC_29,CC_29,Country has a child rights/child welfare/child protection act/law,,,pending_verification
+law,gho,indicator,xmart,CC_32,CC_32,National guideline/policy/law requires every birth to be registered,,,pending_verification
+law,gho,indicator,xmart,CC_40,CC_40,National guideline/policy/law requires proof of a birth certificate as a precondition for access to health services,,,pending_verification
+law,gho,indicator,legacy,E19_indirect_ad_fines,E19_indirect_ad_fines,Law requires fines for violations of indirect advertising bans,,,pending_verification
+law,gho,indicator,legacy,E21a_direct_ad_fines,E21a_direct_ad_fines,Law requires fines for violations of advertising bans,,,pending_verification
+law,gho,indicator,legacy,E21b_indirect_ad_fines,E21b_indirect_ad_fines,Law requires fines for violations of promotion and sponsorship bans,,,pending_verification
+law,gho,indicator,legacy,E26_direct_ad_fines,E26_direct_ad_fines,Law requires fines for violations of direct advertising bans,,,pending_verification
+law,gho,indicator,legacy,E27_indirect_ad_fines,E27_indirect_ad_fines,Law requires fines for violations of indirect advertising bans,,,pending_verification
+law,gho,indicator,legacy,E8_direct_ad_fines,E8_direct_ad_fines,Law requires fines for violations of direct advertising bans,,,pending_verification
+law,gho,indicator,legacy,MH_26,MH_26,Year the law was enacted (latest revision),,,pending_verification
+law,gho,indicator,xmart,MN_15,MN_15,National guideline/policy/law for using a labour monitoring tool (e.g. partograph),,,pending_verification
+law,gho,indicator,xmart,MN_54,MN_54,National guideline/policy/law that requires audit and/or review of maternal or perinatal death,,,pending_verification
+law,gho,indicator,xmart,MN_61,MN_61,National guideline/policy/law requiring the MPDSR Committee at health facilities or the MoH to develop a response plan on quality improvements based on the analysed death reviews,,,pending_verification
+law,gho,indicator,xmart,PHYSICALACTIVITY_REGION,PHYSICALACTIVITY_REGION,Countries in region where physical activity-related law or policy exists(%),,,pending_verification
+law,gho,indicator,legacy,P_compl_p1,P_compl_p1,Compliance with smoke-free health-care facilities law (score),,,pending_verification
+law,gho,indicator,legacy,P_compl_p2,P_compl_p2,Compliance with smoke-free education facilities except universities law (score),,,pending_verification
+law,gho,indicator,legacy,P_compl_p3,P_compl_p3,Compliance with smoke-free universities law (score),,,pending_verification
+law,gho,indicator,legacy,P_compl_p4,P_compl_p4,Compliance with smoke-free government facilities law (score),,,pending_verification
+law,gho,indicator,legacy,P_compl_p5,P_compl_p5,Compliance with smoke-free indoor offices law (score),,,pending_verification
+law,gho,indicator,legacy,P_compl_p6,P_compl_p6,Compliance with smoke-free restaurants law (score),,,pending_verification
+law,gho,indicator,legacy,P_compl_p7,P_compl_p7,Compliance with smoke-free pubs and bars law (score),,,pending_verification
+law,gho,indicator,legacy,P_compl_p8,P_compl_p8,Compliance with smoke-free public transport law (score),,,pending_verification
+law,gho,indicator,legacy,RSUD_20,RSUD_20,Confidentiality of health records on substance use disorders protected by law,,,pending_verification
+law,gho,indicator,legacy,RS_204,RS_204,Existence of a national drink-driving law,,,pending_verification
+law,gho,indicator,legacy,RS_209,RS_209,Existence of a national seat-belt law,,,pending_verification

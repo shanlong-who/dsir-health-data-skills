@@ -1,0 +1,68 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+country,gho,indicator,legacy,W8_princ_langs_C,W8_princ_langs_C,Are the health warnings on smokeless tobacco packaging written in the principal language(s) of the country?,,,pending_verification
+country,gho,indicator,legacy,WCO_COLINKS,WCO_COLINKS,Relevants Country Offices links,,,pending_verification
+country,gho,indicator,legacy,WCO_CSSPRIORITIES,WCO_CSSPRIORITIES,Country Cooperation Strategy Priorities,,,pending_verification
+country,gho,indicator,xmart,WCO_CSSPRIORITIES_GROUP_PER100,WCO_CSSPRIORITIES_GROUP_PER100,Country Cooperation Strategy Priorities by groups (%),,,pending_verification
+country,gho,indicator,legacy,WCO_CSSPRIORITIES_GROUP_PER100,WCO_CSSPRIORITIES_GROUP_PER100,Country Cooperation Strategy Priorities by groups (%),,,pending_verification
+country,gho,indicator,legacy,WCO_FUNDING_TYPE,WCO_FUNDING_TYPE,Financing of WHO country offices - MTR (in US$ million),,,pending_verification
+country,gho,indicator,legacy,WCO_FUNDING_TYPE_STRATEGY_PER100,WCO_FUNDING_TYPE_STRATEGY_PER100,Funds available per type of country office by Strategy (%),,,pending_verification
+country,gho,indicator,legacy,WCO_HEADSWHO_WRS_NUM,WCO_HEADSWHO_WRS_NUM,Number of Heads of WHO Country Offices/WRs,,,pending_verification
+country,gho,indicator,legacy,WCO_HEADSWHO_WRS_OUTSIDEREGIONS_PER100,WCO_HEADSWHO_WRS_OUTSIDEREGIONS_PER100,Percentage of Heads of WHO Country Offices/WRs from outside the region,,,pending_verification
+country,gho,indicator,legacy,WCO_TOTALCO_NUM,WCO_TOTALCO_NUM,"Total number country offices, by region",,,pending_verification
+country,gho,indicator,legacy,WCO_TOTALSTAFFCO_NUM,WCO_TOTALSTAFFCO_NUM,"Total number of staff in country offices, by region",,,pending_verification
+country,gho,indicator,legacy,WCO_TOTALSTAFFCO_PER100,WCO_TOTALSTAFFCO_PER100,"Total number of staff in country offices, by region (%)",,,pending_verification
+country,gho,indicator,legacy,WCO_TYPEOFSTAFF_CO_PER100,WCO_TYPEOFSTAFF_CO_PER100,"Type of staff in country office, according to WCO typology (%)",,,pending_verification
+country,sdg,indicator,unsdg,1.a.1,1.a.1,Total official development assistance grants that focus on poverty reduction as a share of the recipient country’s gross national income,,,pending_verification
+country,sdg,indicator,unsdg,10.7.1,10.7.1,Recruitment cost borne by employee as a proportion of monthly income earned in country of destination,,,pending_verification
+country,sdg,indicator,unsdg,10.7.4,10.7.4,"Proportion of the population who are refugees, by country of origin",,,pending_verification
+country,sdg,indicator,unsdg,17.15.1,17.15.1,Extent of use of country-owned results frameworks and planning tools by providers of development cooperation,,,pending_verification
+country,sdg,series,unsdg,ER_CBD_SMTA,15.6.1,Total reported number of Standard Material Transfer Agreements (SMTAs) transferring plant genetic resources for food and agriculture to the country (number),,,pending_verification
+country,sdg,series,unsdg,ER_GRF_ANIMKPT,2.5.1,Number of local breeds kept in the country,,,pending_verification
+country,sdg,series,unsdg,SG_PLN_PRPOLRES,17.15.1,Extent of use of country-owned results frameworks and planning tools by providers of development cooperation - data by provider (%),,,pending_verification
+country,sdg,series,unsdg,SG_PLN_PRVNDI,17.15.1,Proportion of project objectives of new development interventions drawn from country-led result frameworks - data by provider (%),,,pending_verification
+country,sdg,series,unsdg,SG_PLN_PRVRICTRY,17.15.1,Proportion of results indicators drawn from country-led results frameworks - data by provider (%),,,pending_verification
+country,sdg,series,unsdg,SG_PLN_RECNDI,17.15.1,Proportion of project objectives in new development interventions drawn from country-led result frameworks - data by recipient (%),,,pending_verification
+country,sdg,series,unsdg,SG_PLN_RECRICTRY,17.15.1,Proportion of results indicators drawn from country-led results frameworks - data by recipient (%),,,pending_verification
+country,sdg,series,unsdg,SG_PLN_REPOLRES,17.15.1,Extent of use of country-owned results frameworks and planning tools by providers of development cooperation - data by recipient (%),,,pending_verification
+country,sdg,series,unsdg,SI_RMT_COST,10.c.1,Average remittance costs of sending $200 to a receiving country as a proportion of the amount remitted (%),,,pending_verification
+country,sdg,series,unsdg,SI_RMT_COST_SND,10.c.1,Average remittance costs of sending $200 for a sending country as a proportion of the amount remitted (%),,,pending_verification
+country,sdg,series,unsdg,SM_POP_REFG_OR,10.7.4,"Number of refugees per 100,000 population, by country of origin (per 100,000 population)",,,pending_verification
+courses,gho,indicator,legacy,GOE_Q120,GOE_Q120,eLearning courses accredited by continuing medical education or professional licensing bodies,,,pending_verification
+courses,gho,indicator,legacy,GOE_Q138,GOE_Q138,Lack of suitable courses available,,,pending_verification
+courses,gho,indicator,xmart,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+courses,gho,indicator,legacy,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+court,sdg,series,unsdg,SG_DMK_JDC_CNS,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Constitutional Court (ratio)",,,pending_verification
+courts,gho,indicator,legacy,RSUD_18,RSUD_18,Drug courts,,,pending_verification
+courts,sdg,series,unsdg,SG_DMK_JDC_HGR,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Higher Courts (ratio)",,,pending_verification
+courts,sdg,series,unsdg,SG_DMK_JDC_LWR,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Lower Courts (ratio)",,,pending_verification
+cov,gho,indicator,xmart,COVID_CASES_LAST_REPORTED,COVID_CASES_LAST_REPORTED,Date of last SARS-CoV-2 cases reported,,,pending_verification
+cov,gho,indicator,xmart,COVID_DEATHS_LAST_REPORTED,COVID_DEATHS_LAST_REPORTED,Date of last SARS-CoV-2 deaths reported,,,pending_verification
+cov,gho,indicator,xmart,COVID_HOSP_LAST_28DAYS,COVID_HOSP_LAST_28DAYS,Number of hospitalizations due to SARS-CoV-2 in last 28 days,,,pending_verification
+cov,gho,indicator,xmart,COVID_ICU_LAST_28DAYS,COVID_ICU_LAST_28DAYS,Number of ICU admissions due to SARS-CoV-2 in last 28 days,,,pending_verification
+cov,gho,indicator,xmart,COVID_NEW_HOSP,COVID_NEW_HOSP,Number of new hospitalizations due to SARS-CoV-2,,,pending_verification
+cov,gho,indicator,xmart,COVID_NEW_ICU,COVID_NEW_ICU,Number of new ICU admissions due to SARS-CoV-3,,,pending_verification
+cov,gho,indicator,xmart,COVID_SC2_NEGATIVE,COVID_SC2_NEGATIVE,Number of SARS-CoV-2 negative samples,,,pending_verification
+cov,gho,indicator,xmart,COVID_SC2_POSITIVE,COVID_SC2_POSITIVE,Number of SARS-CoV-2 positive samples,,,pending_verification
+cov,gho,indicator,xmart,COVID_SC2_PROCESSED,COVID_SC2_PROCESSED,Number of SARS-CoV-2 processed samples,,,pending_verification
+cov,gho,indicator,xmart,COVID_SC2_TPR,COVID_SC2_TPR,SARS-CoV-2 test positivity rate,,,pending_verification
+cov,gho,indicator,xmart,COVID_TPR_LAST_UPDATE,COVID_TPR_LAST_UPDATE,Date of last update of SARS-CoV-2 test positivity rate,,,pending_verification
+cov,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_CUMULATIVE,COVID_VARIANT_COUNTRIES_CUMULATIVE,Number of countries where SARS-CoV-2 variant is found (Cumulative),,,pending_verification
+cov,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_LAST_28DAYS,COVID_VARIANT_COUNTRIES_LAST_28DAYS,Number of countries where SARS-CoV-2 variant is found (Last 28 days),,,pending_verification
+cov,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_PER_WEEK,COVID_VARIANT_COUNTRIES_PER_WEEK,Number of countries where SARS-CoV-2 variant is found (Per Week),,,pending_verification
+cov,gho,indicator,xmart,COVID_VARIANT_PREVALENCE,COVID_VARIANT_PREVALENCE,"Prevalence of SARS-CoV-2, by variant",,,pending_verification
+cov,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_CHANGE,COVID_VARIANT_PREVALENCE_CHANGE,Percentage change in SARS-CoV-2 variant prevalence (%),,,pending_verification
+cov,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_CHANGE_LAST_28DAYS,COVID_VARIANT_PREVALENCE_CHANGE_LAST_28DAYS,Percentage change in SARS-CoV-2 variant prevalence (%) (Last 28 days),,,pending_verification
+cov,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_LAST_28DAYS,COVID_VARIANT_PREVALENCE_LAST_28DAYS,"Prevalence of SARS-CoV-2, by variant (Last 28 days)",,,pending_verification
+cov,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_PREVIOUS_28DAYS,COVID_VARIANT_PREVALENCE_PREVIOUS_28DAYS,"Prevalence of SARS-CoV-2, by variant (Previous 28 days)",,,pending_verification
+cov,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_CUMULATIVE,COVID_VARIANT_SEQUENCES_CUMULATIVE,"Number of sequences of the SARS-CoV-2, by variant (Cumulative)",,,pending_verification
+cov,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_LAST_28DAYS,COVID_VARIANT_SEQUENCES_LAST_28DAYS,"Number of sequences of the SARS-CoV-2, by variant (Last 28 days)",,,pending_verification
+cov,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_PER_WEEK,COVID_VARIANT_SEQUENCES_PER_WEEK,"Number of sequences of the SARS-CoV-2, by variant (Per Week)",,,pending_verification
+cov,gho,indicator,xmart,DEATH_RATE_HOSP_PER1000,DEATH_RATE_HOSP_PER1000,Rate of deaths due to SARS-CoV-2 (per 1000),,,pending_verification
+cov,gho,indicator,xmart,ICU_RATE_HOSP_PER1000,ICU_RATE_HOSP_PER1000,Rate of ICU admissions due to SARS-CoV-2 (per 1000),,,pending_verification
+cov,gho,indicator,xmart,PERC_CHG_TPR,PERC_CHG_TPR,Percentage change in SARS-CoV-2 TPR over the last 7 days,,,pending_verification
+cover,sdg,indicator,unsdg,15.4.2,15.4.2,(a) Mountain Green Cover Index and (b) proportion of degraded mountain land,,,pending_verification
+cover,sdg,series,unsdg,ER_MTN_GRNCOV,15.4.2,Mountain green cover area (square kilometres),,,pending_verification
+cover,sdg,series,unsdg,ER_MTN_GRNCVI,15.4.2,Mountain Green Cover Index,,,pending_verification
+coverage,gho,indicator,legacy,ANC_ATLEAST1VISIT_PERCENT,ANC_ATLEAST1VISIT_PERCENT,Antenatal care coverage - at least one visit (percent),,,pending_verification
+coverage,gho,indicator,xmart,ASSISTIVETECH_Q02,ASSISTIVETECH_Q02,Coverage of people in need of assistive technology by legislation,,,pending_verification
+coverage,gho,indicator,legacy,ASSISTIVETECH_Q02,ASSISTIVETECH_Q02,Coverage of people in need of assistive technology by legislation,,,pending_verification

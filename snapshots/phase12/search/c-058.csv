@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+cultural,sdg,series,unsdg,VC_DSR_CHLN,1.5.2,Direct economic loss to cultural heritage damaged or destroyed attributed to disasters (millions of current United States dollars),,,pending_verification
+cultural,sdg,series,unsdg,VC_DSR_CHLN,11.5.2,Direct economic loss to cultural heritage damaged or destroyed attributed to disasters (millions of current United States dollars),,,pending_verification
+culture,gho,indicator,legacy,TB_c_lab_cul_5m,TB_c_lab_cul_5m,Laboratories providing tuberculosis diagnostic services using culture (per 5 million population),,,pending_verification
+culture,gho,indicator,legacy,TB_ret_tad,TB_ret_tad,Retreatment cases: treatment after default (pulmonary smear and/or culture positive),,,pending_verification
+culture,gho,indicator,legacy,TB_ret_taf,TB_ret_taf,Retreatment cases: treatment after failure (pulmonary smear and/or culture positive),,,pending_verification
+cumulative,gho,indicator,xmart,COVID_CASES_CONFIRMED_CUMULATIVE,COVID_CASES_CONFIRMED_CUMULATIVE,Number of COVID-19 cases reported to WHO (cumulative total),,,pending_verification
+cumulative,gho,indicator,xmart,COVID_CASES_CONFIRMED_CUMULATIVE_PER_100K,COVID_CASES_CONFIRMED_CUMULATIVE_PER_100K,COVID-19 cases reported to WHO per 100 000 population (cumulative total),,,pending_verification
+cumulative,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE,COVID_DEATHS_CUMULATIVE,Number of COVID-19 deaths reported to WHO (cumulative total),,,pending_verification
+cumulative,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE_PER_100K,COVID_DEATHS_CUMULATIVE_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population (cumulative total),,,pending_verification
+cumulative,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_CUMULATIVE,COVID_VARIANT_COUNTRIES_CUMULATIVE,Number of countries where SARS-CoV-2 variant is found (Cumulative),,,pending_verification
+cumulative,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_CUMULATIVE,COVID_VARIANT_SEQUENCES_CUMULATIVE,"Number of sequences of the SARS-CoV-2, by variant (Cumulative)",,,pending_verification
+cumulative,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_NUM,HEPATITIS_HCV_TREATMENT_CUM_NUM,"Persons on chronic hepatitis C (HCV) treatment, cumulative (number)",,,pending_verification
+cumulative,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) cumulative treatment rate as percentage of total infected, including cured  (%)",,,pending_verification
+cumulative,gho,indicator,xmart,MERS_CASES_CUM,MERS_CASES_CUM,Cumulative MERS Cases,,,pending_verification
+cumulative,gho,indicator,xmart,MERS_CASES_CUM_ADM,MERS_CASES_CUM_ADM,MERS Cases by admission (Cumulative),,,pending_verification
+cumulative,gho,indicator,xmart,MERS_CASES_CUM_CASE_TYPE,MERS_CASES_CUM_CASE_TYPE,MERS Cases by case type (Cumulative),,,pending_verification
+cumulative,gho,indicator,xmart,MERS_CASES_CUM_EXP,MERS_CASES_CUM_EXP,MERS Cases by exposure (Cumulative),,,pending_verification
+cumulative,gho,indicator,xmart,MERS_CASES_CUM_OCC,MERS_CASES_CUM_OCC,MERS Cases by occupation (Cumulative),,,pending_verification
+cumulative,gho,indicator,xmart,MERS_CASES_CUM_OUTCOME,MERS_CASES_CUM_OUTCOME,MERS Cases by outcome (Cumulative),,,pending_verification
+cumulative,gho,indicator,xmart,MERS_CASES_CUM_SYM,MERS_CASES_CUM_SYM,MERS Cases by symptoms (Cumulative),,,pending_verification
+cumulative,gho,indicator,xmart,MERS_CASES_CUM_TRANS_PLACE,MERS_CASES_CUM_TRANS_PLACE,MERS Cases by trans place (Cumulative),,,pending_verification
+cumulative,gho,indicator,xmart,MERS_CASES_CUM_UD,MERS_CASES_CUM_UD,MERS Cases by underlying disease (Cumulative),,,pending_verification
+cumulative,gho,indicator,xmart,MERS_CASE_CUM_COM,MERS_CASE_CUM_COM,MERS Cases by Comorbidities (Cumulative),,,pending_verification
+cumulative,gho,indicator,xmart,MERS_DEATHS_CUM,MERS_DEATHS_CUM,Cumulative MERS Deaths,,,pending_verification
+cumulative,gho,indicator,xmart,MERS_DEATHS_CUM_AGE_SEX,MERS_DEATHS_CUM_AGE_SEX,MERS Deaths by age and gender (Cumulative),,,pending_verification
+curative,gho,indicator,legacy,ORALHEALTH_UHC_ADVANCE_CURATIVE,ORALHEALTH_UHC_ADVANCE_CURATIVE,Oral health interventions as part of health benefit packages: Advanced curative oral health care,,,pending_verification
+curative,gho,indicator,legacy,ORALHEALTH_UHC_ESSENTIAL_CURATIVE,ORALHEALTH_UHC_ESSENTIAL_CURATIVE,Oral health interventions as part of health benefit packages: Essential curative oral health care,,,pending_verification
+cured,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,"Chronic hepatitis C (HCV) infected persons diagnosed, including cured (number)",,,pending_verification
+cured,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) diagnosis coverage as percentage of total HCV infected, including cured (%)",,,pending_verification
+cured,gho,indicator,legacy,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,People living with chronic hepatitis C (HCV) including cured (all ages) (adjusted number),,,pending_verification
+cured,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) cumulative treatment rate as percentage of total infected, including cured  (%)",,,pending_verification
+cured,gho,indicator,xmart,TB_outcome_all_prct,TB_outcome_all_prct,Percentage of all TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+cured,gho,indicator,xmart,TB_outcome_prexdr_prct,TB_outcome_prexdr_prct,Percentage of pre-XDR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+cured,gho,indicator,xmart,TB_outcome_rr_prct,TB_outcome_rr_prct,Percentage of RR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+cured,gho,indicator,xmart,TB_outcome_tbhiv_prct,TB_outcome_tbhiv_prct,Percentage of TB/HIV patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+currency,gho,indicator,legacy,GDO_q18x2x1_1,GDO_q18x2x1_1,"Total expenditure on dementia research (local currency, self-report)",,,pending_verification
+currency,gho,indicator,legacy,GDO_q18x2x3_1,GDO_q18x2x3_1,"Total expenditure on dementia basic research (local currency, self-report)",,,pending_verification
+currency,gho,indicator,legacy,GDO_q18x2x3_2,GDO_q18x2x3_2,"Total expenditure on dementia clinical/translational research (local currency, self-report)",,,pending_verification
+currency,gho,indicator,legacy,GDO_q18x2x3_3,GDO_q18x2x3_3,"Total expenditure on dementia implementation research (local currency, self-report)",,,pending_verification
+currency,gho,indicator,legacy,NTCP_curr,NTCP_curr,Reported currency,,,pending_verification
+currency,gho,indicator,legacy,NTCP_govt_exp,NTCP_govt_exp,Annual budget for tobacco control in currency reported,,,pending_verification
+currency,gho,indicator,legacy,R_Curr_lowest_cost,R_Curr_lowest_cost,Cheapest brand of cigarettes - currency reported,,,pending_verification
+currency,gho,indicator,legacy,R_Curr_mp,R_Curr_mp,Most sold brand of cigarettes - currency reported,,,pending_verification
+currency,gho,indicator,legacy,R_Curr_premium_cost,R_Curr_premium_cost,Premium brand of cigarettes - currency reported,,,pending_verification
+currency,gho,indicator,legacy,R_Price_lowest_cost_estimate,R_Price_lowest_cost_estimate,Cheapest brand of cigarettes - price in currency reported,,,pending_verification
+currency,gho,indicator,legacy,R_Price_mp_estimate,R_Price_mp_estimate,Most sold brand of cigarettes - price in currency reported,,,pending_verification
+currency,gho,indicator,legacy,R_Price_premium_estimate,R_Price_premium_estimate,Premium brand of cigarettes - price in currency reported,,,pending_verification
+currency,gho,indicator,legacy,R_afford_inflation_adjusted_price_lcu,R_afford_inflation_adjusted_price_lcu,Inflation-adjusted prices for most sold brand of cigarettes: Price in local currency adjusted by year on year changes in average consumer prices in each country,,,pending_verification
+currency,gho,indicator,legacy,Rev_curr,Rev_curr,Annual tax revenues - currency,,,pending_verification
+currency,sdg,series,unsdg,GR_G14_XDC,17.1.1,"Total government revenue, in local currency",,,pending_verification
+currency,sdg,series,unsdg,PA_NUS_ATLS,17.13.1,DEC alternative conversion factor (in local currency unit per United States dollar),,,pending_verification
+currency,sdg,series,unsdg,SL_EMP_EARN,8.5.1,Average hourly earnings of employees by sex and occupation (local currency),,,pending_verification
+currenlty,gho,indicator,xmart,TB_ps_current_tx_bysector_pct,TB_ps_current_tx_bysector_pct,"Percent of survey participants currently on TB treatment by public, private and other sectors among all who participants currenlty on TB treatment",,,pending_verification
+current,gho,indicator,xmart,2022_OH_2.4.b,2022_OH_2.4.b,Does the multisector coordination mechanism review current and previous year data from TrACSS as a way to monitor progress of AMR national action plan implementation?,,,pending_verification
+current,gho,indicator,xmart,AD_CGSM,AD_CGSM,Prevalence of current cigarette smoking among adolescents,,,pending_verification
+current,gho,indicator,legacy,GDO_q17x1,GDO_q17x1,Existence of a current dementia research plan/programme,,,pending_verification
+current,gho,indicator,legacy,GHED_CHEGDP_SHA2011,GHED_CHEGDP_SHA2011,Current health expenditure (CHE) as percentage of gross domestic product (GDP) (%),,,pending_verification
+current,gho,indicator,legacy,GHED_CHE_pc_PPP_SHA2011,GHED_CHE_pc_PPP_SHA2011,Current health expenditure (CHE) per capita in PPP int$,,,pending_verification
+current,gho,indicator,legacy,GHED_CHE_pc_US_SHA2011,GHED_CHE_pc_US_SHA2011,Current health expenditure (CHE) per capita in US$,,,pending_verification
+current,gho,indicator,legacy,GHED_EXTCHE_SHA2011,GHED_EXTCHE_SHA2011,External health expenditure (EXT) as percentage of current health expenditure (CHE) (%),,,pending_verification
+current,gho,indicator,legacy,GHED_GGHE-DCHE_SHA2011,GHED_GGHE-DCHE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of current health expenditure (CHE) (%),,,pending_verification
+current,gho,indicator,xmart,GHED_OOPSCHE_SHA2011,GHED_OOPSCHE_SHA2011,Out-of-pocket expenditure as percentage of current health expenditure (CHE) (%),,,pending_verification

@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+billboard,gho,indicator,legacy,E_compl_e5,E_compl_e5,Compliance with ban on billboard and outdoor advertising (score),,,pending_verification
+billboards,gho,indicator,legacy,E5_billboards,E5_billboards,Ban on advertising: Billboards and outdoor advertising,,,pending_verification
+billboards,gho,indicator,legacy,E5_compliance,E5_compliance,Compliance of ban on advertising on billboards and outdoor advertising,,,pending_verification
+billboards,gho,indicator,legacy,SA_0000001513,SA_0000001513,Advertising restrictions on billboards,,,pending_verification
+billboards,gho,indicator,legacy,SA_0000001513_ARCHIVED,SA_0000001513_ARCHIVED,Advertising restrictions on billboards,,,pending_verification
+billion,gho,indicator,xmart,OVERALL_BILLION,OVERALL_BILLION,Overall billion,,,pending_verification
+billion,gho,indicator,xmart,OVERALL_BILLION_CONTRIBUTION,OVERALL_BILLION_CONTRIBUTION,Overall billion contribution,,,pending_verification
+billion,gho,indicator,xmart,OVERALL_BILLION_PERCENT,OVERALL_BILLION_PERCENT,Overall billion (Percent),,,pending_verification
+billion,gho,indicator,xmart,OVERALL_UHC_BILLION,OVERALL_UHC_BILLION,Overall UHC Billion,,,pending_verification
+billion,gho,indicator,xmart,OVERALL_UHC_BILLION_CONTRIBUTION,OVERALL_UHC_BILLION_CONTRIBUTION,Overall UHC Billion,,,pending_verification
+billion,gho,indicator,xmart,OVERALL_UHC_BILLION_PERCENT,OVERALL_UHC_BILLION_PERCENT,Overall UHC Billion (Percent),,,pending_verification
+billion,gho,indicator,xmart,UHC_BILLION,UHC_BILLION,Overall UHC billion contribution.,,,pending_verification
+billion,gho,indicator,xmart,UHC_BILLION_CONTRIBUTION,UHC_BILLION_CONTRIBUTION,Overall UHC billion contribution.,,,pending_verification
+billion,gho,indicator,xmart,UHC_BILLION_PERCENT,UHC_BILLION_PERCENT,UHC billion (Percent),,,pending_verification
+billion,sdg,indicator,unsdg,13.a.1,13.a.1,Amounts provided and mobilized in United States dollars per year in relation to the continued existing collective mobilization goal of the $100 billion commitment through to 2025,,,pending_verification
+billions,sdg,series,unsdg,DC_FIN_CLIMB,13.a.1,"Climate-specific financial support provided via bilateral, regional and other channels, by type of support (Billions of current United States dollars)",,,pending_verification
+billions,sdg,series,unsdg,DC_FIN_CLIMM,13.a.1,"Climate-specific financial support provided via multilateral channels, by type of support (Billions of current United States dollars)",,,pending_verification
+billions,sdg,series,unsdg,DC_FIN_CLIMT,13.a.1,Total climate-specific financial support provided (Billions of current United States dollars),,,pending_verification
+billions,sdg,series,unsdg,DC_FIN_GEN,13.a.1,Core/general contributions provided to multilateral institutions (Billions of current United States dollars),,,pending_verification
+billions,sdg,series,unsdg,DC_FIN_TOT,13.a.1,Total financial support provided (Billions of current United States dollars),,,pending_verification
+billions,sdg,series,unsdg,ER_FFS_CMPT_CD,12.c.1,Fossil-fuel subsidies (consumption and production) (billions of nominal United States dollars),,,pending_verification
+binding,gho,indicator,legacy,LEADCONTROL,LEADCONTROL,Legally-binding controls on lead paint,,,pending_verification
+biodiversity,sdg,indicator,unsdg,15.1.2,15.1.2,"Proportion of important sites for terrestrial and freshwater biodiversity that are covered by protected areas, by ecosystem type",,,pending_verification
+biodiversity,sdg,indicator,unsdg,15.4.1,15.4.1,Coverage by protected areas of important sites for mountain biodiversity,,,pending_verification
+biodiversity,sdg,indicator,unsdg,15.9.1,15.9.1,"(a) Number of countries that have established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans and the progress reported towards these targets; and (b) integration of biodiversity into national accounting and reporting systems, defined as implementation of the System of Environmental-Economic Accounting",,,pending_verification
+biodiversity,sdg,indicator,unsdg,15.a.1,15.a.1,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,,,pending_verification
+biodiversity,sdg,indicator,unsdg,15.b.1,15.b.1,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,,,pending_verification
+biodiversity,sdg,series,unsdg,AG_LND_AGRBIO,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of use of agro-biodiversity supportive practices (%),,,pending_verification
+biodiversity,sdg,series,unsdg,DC_ODA_BDVDL,15.a.1,"Total official development assistance for biodiversity, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+biodiversity,sdg,series,unsdg,DC_ODA_BDVDL,15.b.1,"Total official development assistance for biodiversity, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+biodiversity,sdg,series,unsdg,DC_ODA_BDVL,15.a.1,"Total official development assistance for biodiversity, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+biodiversity,sdg,series,unsdg,DC_ODA_BDVL,15.b.1,"Total official development assistance for biodiversity, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+biodiversity,sdg,series,unsdg,ER_BDY_ABT2NP,15.9.1,Countries that established national targets in accordance with Aichi Biodiversity Target 2 of the Strategic Plan for Biodiversity 2011-2020 in their National Biodiversity Strategy and Action Plans (1 = YES; 0 = NO),,,pending_verification
+biodiversity,sdg,series,unsdg,ER_BDY_KMGBFT14,15.9.1,Countries that established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans (1 = YES; 0 = NO),,,pending_verification
+biodiversity,sdg,series,unsdg,ER_BDY_SEEA,15.9.1,"Countries with integrated biodiversity values into national accounting and reporting systems, defined as implementation of the System of Environmental-Economic Accounting (1 = YES; 0 = NO)",,,pending_verification
+biodiversity,sdg,series,unsdg,ER_IAS_NBSAP,15.8.1,"National Biodiversity Strategy and Action Plan (NBSAP) targets alignment to Aichi Biodiversity target 9 set out in the Strategic Plan for Biodiversity 2011-2020 (1 = YES, 0 = NO)",,,pending_verification
+biodiversity,sdg,series,unsdg,ER_IAS_NBSAPP,15.8.1,Proportion of countries with National Biodiversity Strategy and Action Plan (NBSAP) targets alignment to Aichi Biodiversity target 9 set out in the Strategic Plan for Biodiversity 2011-2020 (%),,,pending_verification
+biodiversity,sdg,series,unsdg,ER_MRN_MPA,14.5.1,Average proportion of Marine Key Biodiversity Areas (KBAs) covered by protected areas (%),,,pending_verification
+biodiversity,sdg,series,unsdg,ER_PTD_FRHWTR,15.1.2,Average proportion of Freshwater Key Biodiversity Areas (KBAs) covered by protected areas (%),,,pending_verification
+biodiversity,sdg,series,unsdg,ER_PTD_MTN,15.4.1,Average proportion of Mountain Key Biodiversity Areas (KBAs) covered by protected areas (%),,,pending_verification
+biodiversity,sdg,series,unsdg,ER_PTD_TERR,15.1.2,Average proportion of Terrestrial Key Biodiversity Areas (KBAs) covered by protected areas (%),,,pending_verification
+biodiversity,sdg,series,unsdg,SE_SGE_BIODIV,4.7.1,Score on greening education in biodiversity (%),,,pending_verification
+biodiversity,sdg,series,unsdg,SE_SGE_BIODIV,12.8.1,Score on greening education in biodiversity (%),,,pending_verification
+biodiversity,sdg,series,unsdg,SE_SGE_BIODIV,13.3.1,Score on greening education in biodiversity (%),,,pending_verification
+biodiversity,sdg,series,unsdg,SE_SGE_OVERALL,4.7.1,"Score on greening education in environment and sustainability, climate change, and biodiversity (%)",,,pending_verification
+biodiversity,sdg,series,unsdg,SE_SGE_OVERALL,12.8.1,"Score on greening education in environment and sustainability, climate change, and biodiversity (%)",,,pending_verification
+biodiversity,sdg,series,unsdg,SE_SGE_OVERALL,13.3.1,"Score on greening education in environment and sustainability, climate change, and biodiversity (%)",,,pending_verification
+biologically,sdg,indicator,unsdg,14.4.1,14.4.1,Proportion of fish stocks within biologically sustainable levels,,,pending_verification
+biologically,sdg,series,unsdg,ER_H2O_FWTL,14.4.1,Proportion of fish stocks within biologically sustainable levels (not overexploited) (%),,,pending_verification
+biomass,sdg,series,unsdg,AG_LND_FRSTBIOPHA,15.2.1,Above-ground biomass in forest (tonnes per hectare),,,pending_verification
+biomass,sdg,series,unsdg,EN_MAR_COEUPO,14.1.1,Indicator for Coastal Eutrophication Potential (ICEP) (kilograms of carbon from algae biomass per sq. km. of river basin area per day),,,pending_verification
+biomass,sdg,series,unsdg,EN_MAR_DSI,14.1.1,Coastal eutrophication: Dissolved silica (DSi) (kilograms of silica from algae biomass per sq. km. of river basin area per day),,,pending_verification
+biomass,sdg,series,unsdg,EN_MAR_TN,14.1.1,Coastal eutrophication: Total Nitrogen (TN) (kilograms of nitrogen from algae biomass per sq. km. of river basin area per day),,,pending_verification
+biomass,sdg,series,unsdg,EN_MAR_TP,14.1.1,Coastal eutrophication: Total Phosphorus (TP) (kilograms of phosphorus from algae biomass per sq. km. of river basin area per day),,,pending_verification
+biomedical,gho,indicator,legacy,HRH_40,HRH_40,Biomedical engineers density (per 10 000 population),,,pending_verification
+biomedical,gho,indicator,legacy,HRH_44,HRH_44,Number of biomedical engineers,,,pending_verification
+biomedical,gho,indicator,legacy,HRH_45,HRH_45,Biomedical technicians density (per 10 000 population),,,pending_verification
+biomedical,gho,indicator,legacy,HRH_46,HRH_46,Number of biomedical technicians,,,pending_verification
+biosecurity,gho,indicator,xmart,2022_AH_4.10,2022_AH_4.10,Biosecurity and good animal husbandry practices to reduce the use of antimicrobials and minimize development and transmission of AMR in aquatic animal production,,,pending_verification
+biosecurity,gho,indicator,xmart,2022_AH_4.9,2022_AH_4.9,Biosecurity and good animal husbandry practices to reduce the use of antimicrobials and minimize development and transmission of AMR in terrestrial animal production,,,pending_verification
+bipolar,ghe,cause,xmart,840,840,Bipolar disorder,,,pending_verification
+birth,ghe,cause,xmart,500,500,Preterm birth complications,,,pending_verification

@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+sanitation,gho,indicator,legacy,WSH_SANITATION_SAFELY_MANAGED,WSH_SANITATION_SAFELY_MANAGED,Population using safely managed sanitation services (%),,,pending_verification
+sanitation,sdg,indicator,unsdg,3.9.2,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (exposure to unsafe Water, Sanitation and Hygiene for All (WASH) services)",,,pending_verification
+sanitation,sdg,indicator,unsdg,6.2.1,6.2.1,Proportion of population using (a) safely managed sanitation services and (b) a hand-washing facility with soap and water,,,pending_verification
+sanitation,sdg,indicator,unsdg,6.a.1,6.a.1,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+sanitation,sdg,indicator,unsdg,6.b.1,6.b.1,Proportion of local administrative units with established and operational policies and procedures for participation of local communities in water and sanitation management,,,pending_verification
+sanitation,sdg,series,unsdg,DC_TOF_WASHL,6.a.1,"Total official development assistance (gross disbursement) for water supply and sanitation, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+sanitation,sdg,series,unsdg,SE_ACS_SANIT,4.a.1,"Proportion of schools with access to single-sex basic sanitation, by education level (%)",,,pending_verification
+sanitation,sdg,series,unsdg,SH_SAN_SAFE,6.2.1,"Proportion of population using safely managed sanitation services, by urban/rural (%)",,,pending_verification
+sanitation,sdg,series,unsdg,SH_STA_WASHARI,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene from diarrhoea, intestinal nematode infections, malnutrition and acute respiratory infections (deaths per 100,000 population)",,,pending_verification
+sanitation,sdg,series,unsdg,SP_ACS_BSRVSAN,1.4.1,"Proportion of population using basic sanitation services, by location (%)",,,pending_verification
+sar,gho,indicator,legacy,EMFSAR,EMFSAR,Specific absorption rate (SAR) (W/kg),,,pending_verification
+sars,gho,indicator,xmart,COVID_CASES_LAST_REPORTED,COVID_CASES_LAST_REPORTED,Date of last SARS-CoV-2 cases reported,,,pending_verification
+sars,gho,indicator,xmart,COVID_DEATHS_LAST_REPORTED,COVID_DEATHS_LAST_REPORTED,Date of last SARS-CoV-2 deaths reported,,,pending_verification
+sars,gho,indicator,xmart,COVID_HOSP_LAST_28DAYS,COVID_HOSP_LAST_28DAYS,Number of hospitalizations due to SARS-CoV-2 in last 28 days,,,pending_verification
+sars,gho,indicator,xmart,COVID_ICU_LAST_28DAYS,COVID_ICU_LAST_28DAYS,Number of ICU admissions due to SARS-CoV-2 in last 28 days,,,pending_verification
+sars,gho,indicator,xmart,COVID_NEW_HOSP,COVID_NEW_HOSP,Number of new hospitalizations due to SARS-CoV-2,,,pending_verification
+sars,gho,indicator,xmart,COVID_NEW_ICU,COVID_NEW_ICU,Number of new ICU admissions due to SARS-CoV-3,,,pending_verification
+sars,gho,indicator,xmart,COVID_SC2_NEGATIVE,COVID_SC2_NEGATIVE,Number of SARS-CoV-2 negative samples,,,pending_verification
+sars,gho,indicator,xmart,COVID_SC2_POSITIVE,COVID_SC2_POSITIVE,Number of SARS-CoV-2 positive samples,,,pending_verification
+sars,gho,indicator,xmart,COVID_SC2_PROCESSED,COVID_SC2_PROCESSED,Number of SARS-CoV-2 processed samples,,,pending_verification
+sars,gho,indicator,xmart,COVID_SC2_TPR,COVID_SC2_TPR,SARS-CoV-2 test positivity rate,,,pending_verification
+sars,gho,indicator,xmart,COVID_TPR_LAST_UPDATE,COVID_TPR_LAST_UPDATE,Date of last update of SARS-CoV-2 test positivity rate,,,pending_verification
+sars,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_CUMULATIVE,COVID_VARIANT_COUNTRIES_CUMULATIVE,Number of countries where SARS-CoV-2 variant is found (Cumulative),,,pending_verification
+sars,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_LAST_28DAYS,COVID_VARIANT_COUNTRIES_LAST_28DAYS,Number of countries where SARS-CoV-2 variant is found (Last 28 days),,,pending_verification
+sars,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_PER_WEEK,COVID_VARIANT_COUNTRIES_PER_WEEK,Number of countries where SARS-CoV-2 variant is found (Per Week),,,pending_verification
+sars,gho,indicator,xmart,COVID_VARIANT_PREVALENCE,COVID_VARIANT_PREVALENCE,"Prevalence of SARS-CoV-2, by variant",,,pending_verification
+sars,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_CHANGE,COVID_VARIANT_PREVALENCE_CHANGE,Percentage change in SARS-CoV-2 variant prevalence (%),,,pending_verification
+sars,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_CHANGE_LAST_28DAYS,COVID_VARIANT_PREVALENCE_CHANGE_LAST_28DAYS,Percentage change in SARS-CoV-2 variant prevalence (%) (Last 28 days),,,pending_verification
+sars,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_LAST_28DAYS,COVID_VARIANT_PREVALENCE_LAST_28DAYS,"Prevalence of SARS-CoV-2, by variant (Last 28 days)",,,pending_verification
+sars,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_PREVIOUS_28DAYS,COVID_VARIANT_PREVALENCE_PREVIOUS_28DAYS,"Prevalence of SARS-CoV-2, by variant (Previous 28 days)",,,pending_verification
+sars,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_CUMULATIVE,COVID_VARIANT_SEQUENCES_CUMULATIVE,"Number of sequences of the SARS-CoV-2, by variant (Cumulative)",,,pending_verification
+sars,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_LAST_28DAYS,COVID_VARIANT_SEQUENCES_LAST_28DAYS,"Number of sequences of the SARS-CoV-2, by variant (Last 28 days)",,,pending_verification
+sars,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_PER_WEEK,COVID_VARIANT_SEQUENCES_PER_WEEK,"Number of sequences of the SARS-CoV-2, by variant (Per Week)",,,pending_verification
+sars,gho,indicator,xmart,DEATH_RATE_HOSP_PER1000,DEATH_RATE_HOSP_PER1000,Rate of deaths due to SARS-CoV-2 (per 1000),,,pending_verification
+sars,gho,indicator,xmart,ICU_RATE_HOSP_PER1000,ICU_RATE_HOSP_PER1000,Rate of ICU admissions due to SARS-CoV-2 (per 1000),,,pending_verification
+sars,gho,indicator,xmart,PERC_CHG_TPR,PERC_CHG_TPR,Percentage change in SARS-CoV-2 TPR over the last 7 days,,,pending_verification
+satellite,gho,indicator,legacy,E2_intl_tv_radio,E2_intl_tv_radio,"Ban on advertising: International TV and radio (broadcast from abroad, including satellite)",,,pending_verification
+satellite,sdg,series,unsdg,ST_EEV_ACCTSA,12.b.1,Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism (Tourism Satellite Account tables),,,pending_verification
+satisfaction,gho,indicator,xmart,ASSISTIVETECH_SATISFACTIONACTIVITIES,ASSISTIVETECH_SATISFACTIONACTIVITIES,Satisfaction with assistive products for different environments and activities (%),,,pending_verification
+satisfaction,gho,indicator,legacy,ASSISTIVETECH_SATISFACTIONACTIVITIES,ASSISTIVETECH_SATISFACTIONACTIVITIES,Satisfaction with assistive products for different environments and activities (%),,,pending_verification
+satisfaction,gho,indicator,xmart,ASSISTIVETECH_SATISFACTIONSERVICES,ASSISTIVETECH_SATISFACTIONSERVICES,Satisfaction with assistive products and related services (%),,,pending_verification
+satisfaction,gho,indicator,legacy,ASSISTIVETECH_SATISFACTIONSERVICES,ASSISTIVETECH_SATISFACTIONSERVICES,Satisfaction with assistive products and related services (%),,,pending_verification
+satisfied,gho,indicator,xmart,BC_FPSMM,BC_FPSMM,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (SDG 3.7.1),,,pending_verification
+satisfied,gho,indicator,legacy,FAMILYPLANNINGUNPDUHC,FAMILYPLANNINGUNPDUHC,Women who have their need for family planning satisfied with modern methods (%) - modelled estimates,,,pending_verification
+satisfied,gho,indicator,xmart,SDGFPALL,SDGFPALL,Proportion of women of reproductive age who have their need for family planning satisfied with modern methods (%),,,pending_verification
+satisfied,gho,indicator,legacy,SDGFPALL,SDGFPALL,Women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (%),,,pending_verification
+satisfied,gho,indicator,legacy,fps,fps,Demand for family planning satisfied - modern and traditional methods (%),,,pending_verification
+satisfied,gho,indicator,legacy,fpsmo,fpsmo,Demand for family planning satisfied - modern methods (%),,,pending_verification
+satisfied,sdg,indicator,unsdg,16.6.2,16.6.2,Proportion of population satisfied with their last experience of public services,,,pending_verification
+satisfied,sdg,indicator,unsdg,3.7.1,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods,,,pending_verification
+satisfied,sdg,series,unsdg,SH_FPL_MTMM,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (% of women aged 15-49 years),,,pending_verification
+satisfied,sdg,series,unsdg,SP_PSR_OSATIS_GOV,16.6.2,Proportion of population who say that overall they are satisfied with the quality of government services (%),,,pending_verification
+satisfied,sdg,series,unsdg,SP_PSR_OSATIS_HLTH,16.6.2,Proportion of population who say that overall they are satisfied with the quality of healthcare services (%),,,pending_verification
+satisfied,sdg,series,unsdg,SP_PSR_OSATIS_PRM,16.6.2,Proportion of population who say that overall they are satisfied with the quality of primary education services (%),,,pending_verification
+satisfied,sdg,series,unsdg,SP_PSR_OSATIS_SEC,16.6.2,Proportion of population who say that overall they are satisfied with the quality of secondary education services (%),,,pending_verification
+satisfied,sdg,series,unsdg,SP_PSR_SATIS_GOV,16.6.2,"Proportion of population satisfied with their last experience of public services, government services (%)",,,pending_verification
+satisfied,sdg,series,unsdg,SP_PSR_SATIS_HLTH,16.6.2,"Proportion of population satisfied with their last experience of public services, healthcare services (%)",,,pending_verification
+satisfied,sdg,series,unsdg,SP_PSR_SATIS_PRM,16.6.2,"Proportion of population satisfied with their last experience of public services, primary education services (%)",,,pending_verification
+satisfied,sdg,series,unsdg,SP_PSR_SATIS_SEC,16.6.2,"Proportion of population satisfied with their last experience of public services, secondary education services (%)",,,pending_verification
+saturated,gho,indicator,legacy,NCD_CCS_SatFat,NCD_CCS_SatFat,Existence of national policies on saturated fatty acids / trans-fats,,,pending_verification
+saturated,gho,indicator,legacy,NCD_CCS_SatTransFat,NCD_CCS_SatTransFat,Existence of national policies on saturated fatty acids / trans-fats,,,pending_verification

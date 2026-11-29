@@ -1,0 +1,56 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+display,gho,indicator,legacy,W5_top_side_A,W5_top_side_A,Health warnings on cigarette packaging must be placed at the top of the principal display areas of the package,,,pending_verification
+display,gho,indicator,legacy,W5_top_side_B,W5_top_side_B,Health warnings on other smoked tobacco packaging must be placed at the top of the principal display areas of the package,,,pending_verification
+display,gho,indicator,legacy,W5_top_side_C,W5_top_side_C,Health warnings on smokeless tobacco packaging must be placed at the top of the principal display areas of the package,,,pending_verification
+displayed,gho,indicator,legacy,SA_0000001734,SA_0000001734,Number of standard alcoholic drinks displayed on containers,,,pending_verification
+displayed,gho,indicator,legacy,SA_0000001734_ARCHIVED,SA_0000001734_ARCHIVED,Number of standard alcoholic drinks displayed on containers,,,pending_verification
+displayed,gho,indicator,legacy,SA_0000001735,SA_0000001735,Alcohol content displayed on containers,,,pending_verification
+displayed,gho,indicator,legacy,SA_0000001735_ARCHIVED,SA_0000001735_ARCHIVED,Alcohol content displayed on containers,,,pending_verification
+displayed,gho,indicator,legacy,W26_plainSPACEpackaging_A,W26_plainSPACEpackaging_A,Plain packaging of cigarettes is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+displayed,gho,indicator,legacy,W26_plain_packaging_A,W26_plain_packaging_A,Plain packaging of cigarettes is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+displayed,gho,indicator,legacy,W26_plain_packaging_B,W26_plain_packaging_B,Plain packaging of other smoked tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+displayed,gho,indicator,legacy,W26_plain_packaging_C,W26_plain_packaging_C,Plain packaging of smokeless tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+disposal,gho,indicator,xmart,2022_EV_6.1.2,2022_EV_6.1.2,Have risk assessments been conducted? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+disposal,gho,indicator,xmart,2022_EV_6.1.4,2022_EV_6.1.4,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+disposal,gho,indicator,xmart,2022_EV_6.1.5,2022_EV_6.1.5,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+disposal,gho,indicator,xmart,2022_EV_6.1.9,2022_EV_6.1.9,"Have risk assessments been conducted? [Disposal of food, plant or animal products contaminated with antimicrobial residues over the MRL (maximum residue limit) ]",,,pending_verification
+disposal,gho,indicator,xmart,2022_EV_6.2.2,2022_EV_6.2.2,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+disposal,gho,indicator,xmart,2022_EV_6.2.4,2022_EV_6.2.4,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+disposal,gho,indicator,xmart,2022_EV_6.2.5,2022_EV_6.2.5,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+disposal,gho,indicator,xmart,2022_EV_6.2.9,2022_EV_6.2.9,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of food, plant or animal products contaminated with antimicrobial residues over the MRL (maximum residue limit) ]",,,pending_verification
+disposed,sdg,series,unsdg,EN_HAZ_TRTDISR,12.4.2,Proportion of hazardous waste treated or disposed (%),,,pending_verification
+disposed,sdg,series,unsdg,EN_HAZ_TRTDISV,12.4.2,Hazardous waste treated or disposed (Tonnes),,,pending_verification
+dispute,sdg,indicator,unsdg,16.3.3,16.3.3,"Proportion of the population who have experienced a dispute in the past two years and who accessed a formal or informal dispute resolution mechanism, by type of mechanism",,,pending_verification
+dispute,sdg,series,unsdg,SP_DISP_RESOL,16.3.3,Proportion of the population who have experienced a dispute in the past two years who accessed a formal or informal dispute resolution mechanism (%),,,pending_verification
+disrupted,sdg,series,unsdg,VC_DSR_PDLN,1.5.1,"Number of people whose livelihoods were disrupted or destroyed, attributed to disasters (number)",,,pending_verification
+disrupted,sdg,series,unsdg,VC_DSR_PDLN,11.5.1,"Number of people whose livelihoods were disrupted or destroyed, attributed to disasters (number)",,,pending_verification
+disrupted,sdg,series,unsdg,VC_DSR_PDLN,13.1.1,"Number of people whose livelihoods were disrupted or destroyed, attributed to disasters (number)",,,pending_verification
+disruptions,sdg,indicator,unsdg,11.5.3,11.5.3,"(a) Damage to critical infrastructure and (b) number of disruptions to basic services, attributed to disasters",,,pending_verification
+disruptions,sdg,series,unsdg,VC_DSR_BSDN,11.5.3,Number of disruptions to basic services attributed to disasters (number),,,pending_verification
+disruptions,sdg,series,unsdg,VC_DSR_ESDN,11.5.3,Number of disruptions to educational services attributed to disasters (number),,,pending_verification
+disruptions,sdg,series,unsdg,VC_DSR_HSDN,11.5.3,Number of disruptions to health services attributed to disasters (number),,,pending_verification
+disruptions,sdg,series,unsdg,VC_DSR_OBDN,11.5.3,Number of disruptions to other basic services attributed to disasters (number),,,pending_verification
+dissaving,gho,indicator,xmart,TB_pcs_coping_prct,TB_pcs_coping_prct,"Percent of TB-affected household that adopted coping mechanisms including dissaving, taking loans, selling household assets, and any coping mechanism",,,pending_verification
+disseminated,gho,indicator,legacy,RSUD_11,RSUD_11,Data on substance use disorders disseminated in national annual reports,,,pending_verification
+dissemination,sdg,indicator,unsdg,17.7.1,17.7.1,"Total amount of funding for developing and developed countries to promote the development, transfer, dissemination and diffusion of environmentally sound technologies",,,pending_verification
+dissolved,sdg,series,unsdg,EN_MAR_DSI,14.1.1,Coastal eutrophication: Dissolved silica (DSi) (kilograms of silica from algae biomass per sq. km. of river basin area per day),,,pending_verification
+dissolved,sdg,series,unsdg,EN_MAR_DSI_MML,14.1.1,Coastal Eutrophication: Total Dissolved Silica (micromole per liter),,,pending_verification
+distance,gho,indicator,xmart,ASSISTIVETECH_TRAVELDISTANCEAT,ASSISTIVETECH_TRAVELDISTANCEAT,Travel distance to obtain assistive products (%),,,pending_verification
+distance,gho,indicator,legacy,ASSISTIVETECH_TRAVELDISTANCEAT,ASSISTIVETECH_TRAVELDISTANCEAT,Travel distance to obtain assistive products (%),,,pending_verification
+distance,gho,indicator,xmart,TB_dno_adm1_avg_km,TB_dno_adm1_avg_km,"Average distance to mWRD testing site, by province",,,pending_verification
+distance,gho,indicator,xmart,TB_dno_dist_km,TB_dno_dist_km,80% of samples referred for mWRD diagnostic testing (excluding on-site testing) were transported within a distance of,,,pending_verification
+distinct,gho,indicator,xmart,MN_52,MN_52,National policy recognising a distinct occupational group of midwives separate to nurses,,,pending_verification
+distinct,sdg,indicator,unsdg,8.b.1,8.b.1,"Existence of a developed and operationalized national strategy for youth employment, as a distinct strategy or as part of a national employment strategy",,,pending_verification
+distinct,sdg,series,unsdg,SL_CPA_YEMP,8.b.1,"Existence of a developed and operationalized national strategy for youth employment, as a distinct strategy or as part of a national employment strategy",,,pending_verification
+distinguishing,sdg,indicator,unsdg,1.3.1,1.3.1,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",,,pending_verification
+distributed,gho,indicator,legacy,HIV_CONDOMSDIST_NUM,HIV_CONDOMSDIST_NUM,Annual number of condoms distributed,,,pending_verification
+distribution,gho,indicator,legacy,E9_compliance,E9_compliance,Compliance of ban on free distribution of tobacco products in the mail or through other means,,,pending_verification
+distribution,gho,indicator,legacy,E9_free_distrib,E9_free_distrib,Ban on free distribution of tobacco products in the mail or through other means,,,pending_verification
+distribution,gho,indicator,legacy,E_compl_e9,E_compl_e9,Compliance with ban on free distribution in mail or through other means (score),,,pending_verification
+distribution,gho,indicator,xmart,HA_HIVP_HIV,HA_HIVP_HIV,Age distribution of population,,,pending_verification
+distribution,gho,indicator,legacy,MORT_300,MORT_300,Distribution of causes of death among children aged < 5 years (%),,,pending_verification
+distribution,gho,indicator,legacy,RS_246,RS_246,Distribution of road traffic deaths by type of road user (%),,,pending_verification
+distribution,gho,indicator,legacy,SA_0000001796,SA_0000001796,Licensing required for wholesale/distribution of alcoholic beverages,,,pending_verification
+distribution,gho,indicator,legacy,SA_0000001799,SA_0000001799,"Licenses issued for wholesale/distribution, change since 2010",,,pending_verification
+distribution,gho,indicator,legacy,SA_0000001802,SA_0000001802,Monopoly on wholesale /distribution of alcoholic beverages,,,pending_verification
+distribution,gho,indicator,legacy,TRAD_MED_HWF_DIST,TRAD_MED_HWF_DIST,"Traditional, Complementary, and Integrative Medicine Healthworkforce Distribution",,,pending_verification

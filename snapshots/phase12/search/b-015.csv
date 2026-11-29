@@ -1,0 +1,60 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+bmi,gho,indicator,legacy,NCD_BMI_MINUS2A,NCD_BMI_MINUS2A,"Prevalence of thinness among children and adolescents, BMI < -2 standard deviations below the median (age-standardized estimate) (%)",,,pending_verification
+bmi,gho,indicator,xmart,NCD_BMI_MINUS2C,NCD_BMI_MINUS2C,"Prevalence of thinness among children and adolescents, BMI < -2 standard deviations below the median (crude estimate) (%)",,,pending_verification
+bmi,gho,indicator,legacy,NCD_BMI_MINUS2C,NCD_BMI_MINUS2C,"Thinness among children and adolescents, BMI-for-age < -2 standard deviations below the median (%)",,,pending_verification
+bmi,gho,indicator,legacy,NCD_BMI_PLUS1A,NCD_BMI_PLUS1A,"Prevalence of overweight among children and adolescents, BMI > +1 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+bmi,gho,indicator,xmart,NCD_BMI_PLUS1C,NCD_BMI_PLUS1C,Prevalence of overweight among adolescents aged 10-19 years (BMI > +1 standard deviations above the median (crude estimate)),,,pending_verification
+bmi,gho,indicator,legacy,NCD_BMI_PLUS1C,NCD_BMI_PLUS1C,"Overweight among children and adolescents, BMI-for-age > +1 standard deviations above the median (crude estimate) (%)",,,pending_verification
+bmi,gho,indicator,legacy,NCD_BMI_PLUS2A,NCD_BMI_PLUS2A,"Prevalence of obesity among children and adolescents, BMI > +2 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+bmi,gho,indicator,legacy,NCD_BMI_PLUS2C,NCD_BMI_PLUS2C,"Obesity among children and adolescents, BMI-for-age > +2 standard deviations above the median (crude estimate) (%)",,,pending_verification
+bmi,gho,indicator,legacy,PRISON_F1_BMI25_TOT,PRISON_F1_BMI25_TOT,In-prison people who have BMI >= 25 (number of prisoners who are overweight),,,pending_verification
+bmi,gho,indicator,legacy,PRISON_F1_BMI30_TOT,PRISON_F1_BMI30_TOT,In-prison people who have BMI >= 30 (number of prisoners who are obese),,,pending_verification
+bmi,gho,indicator,legacy,obesewm,obesewm,"Obesity prevalence in non-pregnant women aged 15-49 years, BMI >= 30 (%)",,,pending_verification
+bmi30wm,gho,indicator,legacy,bmi30wm,bmi30wm,"Archived, see health inequality website",,,pending_verification
+bn_cab_xoka_gd_zs,sdg,series,unsdg,BN_CAB_XOKA_GD_ZS,17.13.1,Current account balance as a proportion of GDP (%),,,pending_verification
+bn_klt_ptxl_cd,sdg,series,unsdg,BN_KLT_PTXL_CD,17.13.1,"Portfolio investment, net (Balance of Payments, current United States dollars)",,,pending_verification
+bod,gho,indicator,legacy,AIR_71,AIR_71,"Archived, see AP_BOD_HIST mart",,,pending_verification
+bod,gho,indicator,legacy,AIR_72,AIR_72,"Archived, see AP_BOD_HIST mart",,,pending_verification
+bod,gho,indicator,legacy,AIR_73,AIR_73,"Archived, see AP_BOD_HIST mart",,,pending_verification
+bod,gho,indicator,legacy,AIR_74,AIR_74,"Archived, see AP_BOD_HIST mart",,,pending_verification
+bod,gho,indicator,legacy,AIR_75,AIR_75,"Archived, see AP_BOD_HIST mart",,,pending_verification
+bodies,gho,indicator,legacy,GOE_Q120,GOE_Q120,eLearning courses accredited by continuing medical education or professional licensing bodies,,,pending_verification
+bodies,sdg,indicator,unsdg,6.3.2,6.3.2,Proportion of bodies of water with good ambient water quality,,,pending_verification
+bodies,sdg,series,unsdg,EN_H2O_GRAMBQ,6.3.2,Proportion of groundwater bodies with good ambient water quality (%),,,pending_verification
+bodies,sdg,series,unsdg,EN_H2O_OPAMBQ,6.3.2,Proportion of open water bodies with good ambient water quality (%),,,pending_verification
+bodies,sdg,series,unsdg,EN_H2O_RVAMBQ,6.3.2,Proportion of river water bodies with good ambient water quality (%),,,pending_verification
+bodies,sdg,series,unsdg,EN_H2O_WBAMBQ,6.3.2,Proportion of bodies of water with good ambient water quality (%),,,pending_verification
+bodies,sdg,series,unsdg,SG_GEN_LOCGELS,5.5.1,Proportion of elected seats held by women in deliberative bodies of local government (%),,,pending_verification
+body,gho,indicator,xmart,AGE_GS_HUMANLEGAL,AGE_GS_HUMANLEGAL,"Percentage of countries with specific legal, administrative, or other effective remedies (anti-discrimination body; national human rights institution) to older persons who have been subject to discrimination",,,pending_verification
+body,gho,indicator,xmart,AGE_OBESITY,AGE_OBESITY,Mean Body Mass Index,,,pending_verification
+body,gho,indicator,xmart,CC_10,CC_10,"National coordinating body that is responsible for developing, implementing or oversight of any SRMNCAH strategy, policy or plans",,,pending_verification
+body,gho,indicator,xmart,CRC,CRC,Country has ratified the Convention on the Rights of the Child<br>(UN Treaty Body Database),,,pending_verification
+bone,gho,indicator,legacy,NCD_CCS_bone_marrow,NCD_CCS_bone_marrow,General availability of bone marrow transplantation in the public health system,,,pending_verification
+booster,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,Persons vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+booster,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,Percentage of total population vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+border,gho,indicator,legacy,IHRSPAR2_C11,IHRSPAR2_C11,Points of entry (PoEs) and border health,,,pending_verification
+born,gho,indicator,legacy,NUT_BF_EIBF,NUT_BF_EIBF,"Early Initiation of Breastfeeding, Children born in the last 24 months",,,pending_verification
+born,gho,indicator,legacy,pnchome,pnchome,Postnatal care visit within two days of birth - born outside a health facility (in the x years preceding the survey) (%),,,pending_verification
+born,gho,indicator,legacy,pnchome3,pnchome3,Postnatal care visit within two days of birth - born outside a health facility (in the three years preceding the survey) (%),,,pending_verification
+born,gho,indicator,legacy,pnchome5,pnchome5,Postnatal care visit within two days of birth - born outside a health facility (in the five years preceding the survey) (%),,,pending_verification
+borne,gho,indicator,xmart,2022_FA_5.3.1.a,2022_FA_5.3.1.a,AMR surveillance is systematically undertaken in food (terrestrial and aquatic animal and plant origin) in (A Food borne pathogenic bacteria [Terrestrial animal origin]),,,pending_verification
+borne,gho,indicator,xmart,2022_FA_5.3.1.b,2022_FA_5.3.1.b,AMR surveillance is systematically undertaken in food (terrestrial and aquatic animal and plant origin) in (A Food borne pathogenic bacteria [Aquatic animal origin]),,,pending_verification
+borne,gho,indicator,xmart,2022_FA_5.3.1.c,2022_FA_5.3.1.c,AMR surveillance is systematically undertaken in food (terrestrial and aquatic animal and plant origin) in (A Food borne pathogenic bacteria [Plant origin]),,,pending_verification
+borne,sdg,indicator,unsdg,10.7.1,10.7.1,Recruitment cost borne by employee as a proportion of monthly income earned in country of destination,,,pending_verification
+both,gho,indicator,xmart,TB_adm1_dst_rlt_prct,TB_adm1_dst_rlt_prct,Subnational testing for both rifampicin and isoniazid susceptibility,,,pending_verification
+bottom,sdg,indicator,unsdg,10.1.1,10.1.1,Growth rates of household expenditure or income per capita among the bottom 40 per cent of the population and the total population,,,pending_verification
+bottom,sdg,indicator,unsdg,4.5.1,4.5.1,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",,,pending_verification
+bound,gho,indicator,legacy,NCD_CCS_NCDIndicators,NCD_CCS_NCDIndicators,Existence of a set of national NCD indicators and has set time-bound national targets for these indicators,,,pending_verification
+bound,gho,indicator,legacy,NCD_CCS_targets,NCD_CCS_targets,Existence of a set of time-bound national targets based on WHO guidance,,,pending_verification
+bound,sdg,series,unsdg,SG_DMK_PARLMP_LC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+bound,sdg,series,unsdg,SG_DMK_PARLMP_UC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+bound,sdg,series,unsdg,SG_DMK_PARLYTHR_LC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+bound,sdg,series,unsdg,SG_DMK_PARLYTHR_UC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+boundary,sdg,series,unsdg,SG_DMK_PARLMP_LC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+boundary,sdg,series,unsdg,SG_DMK_PARLMP_UC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+boundary,sdg,series,unsdg,SG_DMK_PARLYTHR_LC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+boundary,sdg,series,unsdg,SG_DMK_PARLYTHR_UC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+bourne,ghe,cause,xmart,362,362,Food-bourne trematodes,,,pending_verification
+bowel,ghe,cause,xmart,1244,1244,Inflammatory bowel disease,,,pending_verification
+bp_03,gho,indicator,legacy,BP_03,BP_03,Raised blood pressure (SBP>=140 OR DBP>=90) (crude estimate),,,pending_verification
+bp_04,gho,indicator,legacy,BP_04,BP_04,Raised blood pressure (SBP>=140 OR DBP>=90) (age-standardized estimate),,,pending_verification

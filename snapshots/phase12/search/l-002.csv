@@ -1,0 +1,69 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+laboratory,gho,indicator,legacy,HRH_13,HRH_13,Number of laboratory scientists,,,pending_verification
+laboratory,gho,indicator,legacy,HRH_14,HRH_14,Number of laboratory technicians/assistants,,,pending_verification
+laboratory,gho,indicator,legacy,HRH_20,HRH_20,Number of laboratory health workers,,,pending_verification
+laboratory,gho,indicator,legacy,HRH_27,HRH_27,Laboratory health workers density (per 1000 population),,,pending_verification
+laboratory,gho,indicator,legacy,HWF_0019,HWF_0019,Medical and Pathology Laboratory scientists (number),,,pending_verification
+laboratory,gho,indicator,legacy,HWF_0020,HWF_0020,Medical and Pathology Laboratory Technicians (number),,,pending_verification
+laboratory,gho,indicator,legacy,IHR08,IHR08,Laboratory,,,pending_verification
+laboratory,gho,indicator,legacy,IHRSPAR2_C04,IHRSPAR2_C04,Laboratory,,,pending_verification
+laboratory,gho,indicator,legacy,IHRSPAR_CAPACITY05,IHRSPAR_CAPACITY05,Laboratory (SPAR),,,pending_verification
+laboratory,gho,indicator,legacy,PRISON_C16_LABTESTS,PRISON_C16_LABTESTS,In-prison laboratory tests,,,pending_verification
+labour,gho,indicator,xmart,AGE_LABOUR,AGE_LABOUR,Labour force participation rate by older people (65+ years) (SDG 8.5),,,pending_verification
+labour,gho,indicator,xmart,MN_15,MN_15,National guideline/policy/law for using a labour monitoring tool (e.g. partograph),,,pending_verification
+labour,gho,indicator,xmart,MN_51,MN_51,"National policy/guideline on education of midwifery care providers that includes competencies in pre-pregnancy and antenatal care, care during labour and birth, and ongoing care of women and newborns",,,pending_verification
+labour,gho,indicator,legacy,ORALHEALTH_FLUORIDETOOTHPHASTE_LABOURDAYS,ORALHEALTH_FLUORIDETOOTHPHASTE_LABOURDAYS,Number of labour days needed to buy annual supply of fluoride toothpaste per person,,,pending_verification
+labour,sdg,indicator,unsdg,10.4.1,10.4.1,Labour share of GDP,,,pending_verification
+labour,sdg,indicator,unsdg,2.3.1,2.3.1,Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size,,,pending_verification
+labour,sdg,indicator,unsdg,8.7.1,8.7.1,"Proportion and number of children aged 5-17 years engaged in child labour, by sex and age",,,pending_verification
+labour,sdg,indicator,unsdg,8.8.2,8.8.2,"Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation, by sex and migrant status",,,pending_verification
+labour,sdg,series,unsdg,PD_AGR_LSFP,2.3.1,"Productivity of large-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+labour,sdg,series,unsdg,PD_AGR_SSFP,2.3.1,"Productivity of small-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+labour,sdg,series,unsdg,SI_COV_LMKT,1.3.1,[World Bank] Proportion of population covered by labour market programs (%),,,pending_verification
+labour,sdg,series,unsdg,SL_EMP_GTOTL,10.4.1,Labour share of GDP (%),,,pending_verification
+labour,sdg,series,unsdg,SL_LBR_NTLCPL,8.8.2,Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation,,,pending_verification
+labour,sdg,series,unsdg,VC_HTF_DETVFL,16.2.2,"Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (number)",,,pending_verification
+labour,sdg,series,unsdg,VC_HTF_DETVFLR,16.2.2,"Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (per 100,000 population)",,,pending_verification
+labs,gho,indicator,xmart,2022_HH_3.4.5,2022_HH_3.4.5,Continuity of services for clinical bacteriology labs - mechanism to report stockouts,,,pending_verification
+lack,gho,indicator,xmart,2022_EV_6.1.1,2022_EV_6.1.1,"Have risk assessments been conducted? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+lack,gho,indicator,xmart,2022_EV_6.1.2,2022_EV_6.1.2,Have risk assessments been conducted? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+lack,gho,indicator,xmart,2022_EV_6.2.1,2022_EV_6.2.1,"Are there legislation and/or regulation and policies to mitigate risks? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+lack,gho,indicator,xmart,2022_EV_6.2.2,2022_EV_6.2.2,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+lack,gho,indicator,legacy,GOE_Q131,GOE_Q131,Lack of capacity,,,pending_verification
+lack,gho,indicator,legacy,GOE_Q132,GOE_Q132,Lack of infrastructure,,,pending_verification
+lack,gho,indicator,legacy,GOE_Q133,GOE_Q133,Lack of funding,,,pending_verification
+lack,gho,indicator,legacy,GOE_Q135,GOE_Q135,Lack of evidence that eLearning is effective,,,pending_verification
+lack,gho,indicator,legacy,GOE_Q136,GOE_Q136,Lack of evidence over cost-effectiveness,,,pending_verification
+lack,gho,indicator,legacy,GOE_Q137,GOE_Q137,Lack of demand for eLearning programmes,,,pending_verification
+lack,gho,indicator,legacy,GOE_Q138,GOE_Q138,Lack of suitable courses available,,,pending_verification
+lack,gho,indicator,legacy,GOE_Q153,GOE_Q153,Lack of capacity,,,pending_verification
+lack,gho,indicator,legacy,GOE_Q154,GOE_Q154,Lack of infrastructure,,,pending_verification
+lack,gho,indicator,legacy,GOE_Q155,GOE_Q155,Lack of funding,,,pending_verification
+lack,gho,indicator,legacy,GOE_Q156,GOE_Q156,lack of evidence showing effectiveness of EHR,,,pending_verification
+lack,gho,indicator,legacy,GOE_Q157,GOE_Q157,Lack of evidence showing cost-effectiveness or EHR,,,pending_verification
+lack,gho,indicator,legacy,GOE_Q158,GOE_Q158,Lack of demand by health professionals and patients,,,pending_verification
+lack,gho,indicator,legacy,GOE_Q159,GOE_Q159,Lack of legislation or regulations covering use of EHR,,,pending_verification
+lack,gho,indicator,legacy,GOE_Q161,GOE_Q161,Lack of national or international standards for interoperability of EHR,,,pending_verification
+lack,gho,indicator,legacy,GOE_Q203,GOE_Q203,Lack of integration between various health services,,,pending_verification
+lack,sdg,indicator,unsdg,3.9.2,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (exposure to unsafe Water, Sanitation and Hygiene for All (WASH) services)",,,pending_verification
+lack,sdg,series,unsdg,SH_STA_WASHARI,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene from diarrhoea, intestinal nematode infections, malnutrition and acute respiratory infections (deaths per 100,000 population)",,,pending_verification
+lake,sdg,series,unsdg,EG_TBA_H2CO,6.5.2,Proportion of transboundary basins (river and lake basins and aquifers) with an operational arrangement for water cooperation (%),,,pending_verification
+lake,sdg,series,unsdg,EG_TBA_H2CORL,6.5.2,Proportion of transboundary river and lake basins with an operational arrangement for water cooperation (%),,,pending_verification
+lake,sdg,series,unsdg,EN_LKW_QLTRB,6.6.1,Lake water quality turbidity (%),,,pending_verification
+lake,sdg,series,unsdg,EN_LKW_QLTRST,6.6.1,Lake water quality trophic state (%),,,pending_verification
+lakes,sdg,series,unsdg,EN_LKRV_PWAC,6.6.1,Lakes and rivers permanent water area change (%),,,pending_verification
+lakes,sdg,series,unsdg,EN_LKRV_PWAN,6.6.1,Lakes and rivers permanent water area (square kilometres),,,pending_verification
+lakes,sdg,series,unsdg,EN_LKRV_PWAP,6.6.1,Lakes and rivers permanent water area (% of total land area),,,pending_verification
+lakes,sdg,series,unsdg,EN_LKRV_SWAC,6.6.1,Lakes and rivers seasonal water area change (%),,,pending_verification
+lakes,sdg,series,unsdg,EN_LKRV_SWAN,6.6.1,Lakes and rivers seasonal water area (square kilometres),,,pending_verification
+lakes,sdg,series,unsdg,EN_LKRV_SWAP,6.6.1,Lakes and rivers seasonal water area (% of total land area),,,pending_verification
+land,sdg,indicator,unsdg,1.4.2,1.4.2,"Proportion of total adult population with secure tenure rights to land, (a) with legally recognized documentation, and (b) who perceive their rights to land as secure, by sex and type of tenure",,,pending_verification
+land,sdg,indicator,unsdg,11.3.1,11.3.1,Ratio of land consumption rate to population growth rate,,,pending_verification
+land,sdg,indicator,unsdg,15.1.1,15.1.1,Forest area as a proportion of total land area,,,pending_verification
+land,sdg,indicator,unsdg,15.3.1,15.3.1,Proportion of land that is degraded over total land area,,,pending_verification
+land,sdg,indicator,unsdg,15.4.2,15.4.2,(a) Mountain Green Cover Index and (b) proportion of degraded mountain land,,,pending_verification
+land,sdg,indicator,unsdg,5.a.1,5.a.1,"(a) Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex; and (b) share of women among owners or rights-bearers of agricultural land, by type of tenure",,,pending_verification
+land,sdg,indicator,unsdg,5.a.2,5.a.2,Proportion of countries where the legal framework (including customary law) guarantees women’s equal rights to land ownership and/or control,,,pending_verification
+land,sdg,series,unsdg,AG_LND_AGRBIO,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of use of agro-biodiversity supportive practices (%),,,pending_verification
+land,sdg,series,unsdg,AG_LND_AGRWAG,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of wage rate in agriculture (%),,,pending_verification
+land,sdg,series,unsdg,AG_LND_DGRD,15.3.1,Proportion of land that is degraded over total land area (%),,,pending_verification

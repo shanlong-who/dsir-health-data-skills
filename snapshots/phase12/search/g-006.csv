@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+gdp,sdg,series,unsdg,EN_ATM_CO2GDP,9.4.1,Carbon dioxide emissions per unit of GDP PPP (kilogrammes of CO2 per constant 2021 United States dollars),,,pending_verification
+gdp,sdg,series,unsdg,EN_HAZ_GENGDP,12.4.2,"Hazardous waste generated, per unit of GDP (kilograms per constant 2015 United States dollars)",,,pending_verification
+gdp,sdg,series,unsdg,EN_MAT_DOMCMPG,8.4.2,"Domestic material consumption per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollars)",,,pending_verification
+gdp,sdg,series,unsdg,EN_MAT_DOMCMPG,12.2.2,"Domestic material consumption per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollars)",,,pending_verification
+gdp,sdg,series,unsdg,EN_MAT_FTPRPG,8.4.1,"Material footprint per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollar)",,,pending_verification
+gdp,sdg,series,unsdg,EN_MAT_FTPRPG,12.2.1,"Material footprint per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollar)",,,pending_verification
+gdp,sdg,series,unsdg,EN_SCP_FSHGDP,14.7.1,Sustainable fisheries as a proportion of GDP,,,pending_verification
+gdp,sdg,series,unsdg,ER_FFS_CMPT_GDP,12.c.1,Fossil-fuel subsidies (consumption and production) as a proportion of total GDP (%),,,pending_verification
+gdp,sdg,series,unsdg,GB_XPD_RSDV,9.5.1,Research and development expenditure as a proportion of GDP (%),,,pending_verification
+gdp,sdg,series,unsdg,GC_BAL_CASH_GD_ZS,17.13.1,Cash surplus/deficit as a proportion of GDP (%),,,pending_verification
+gdp,sdg,series,unsdg,GC_TAX_TOTL_GD_ZS,17.13.1,Tax revenue as a proportion of GDP (%),,,pending_verification
+gdp,sdg,series,unsdg,GR_G14_GDP,17.1.1,Total government revenue (budgetary central government) as a proportion of GDP (%),,,pending_verification
+gdp,sdg,series,unsdg,NV_IND_MANF,9.2.1,Manufacturing value added (constant 2020 United States dollars) as a proportion of GDP (%),,,pending_verification
+gdp,sdg,series,unsdg,NV_IND_MANF_CD,9.2.1,Manufacturing value added (current United States dollars) as a proportion of GDP (%),,,pending_verification
+gdp,sdg,series,unsdg,NY_GDP_MKTP_KD_ZG,17.13.1,Annual GDP growth (%),,,pending_verification
+gdp,sdg,series,unsdg,NY_GDP_PCAP,8.1.1,Annual growth rate of real GDP per capita (%),,,pending_verification
+gdp,sdg,series,unsdg,SL_EMP_GTOTL,10.4.1,Labour share of GDP (%),,,pending_verification
+gdp,sdg,series,unsdg,SL_EMP_PCAP,8.2.1,Annual growth rate of real GDP per employed person (%),,,pending_verification
+gdp,sdg,series,unsdg,ST_GDP_ZS,8.9.1,Tourism direct GDP as a proportion of total GDP (%),,,pending_verification
+gdp,sdg,series,unsdg,TG_VAL_TOTL_GD_ZS,17.13.1,Merchandise trade as a proportion of GDP (%),,,pending_verification
+gdp,sdg,series,unsdg,VC_DSR_LSGP,1.5.2,Direct economic loss attributed to disasters relative to GDP (%),,,pending_verification
+gdp,sdg,series,unsdg,VC_DSR_LSGP,11.5.2,Direct economic loss attributed to disasters relative to GDP (%),,,pending_verification
+gender,gho,indicator,legacy,CCO_3,CCO_3,Gender inequality index rank,,,pending_verification
+gender,gho,indicator,xmart,MERS_DEATHS_CUM_AGE_SEX,MERS_DEATHS_CUM_AGE_SEX,MERS Deaths by age and gender (Cumulative),,,pending_verification
+gender,gho,indicator,legacy,WCO_DISTRIBUTION_INTANDLOC_PER100,WCO_DISTRIBUTION_INTANDLOC_PER100,Gender distribution between international and local WCO staff,,,pending_verification
+gender,sdg,indicator,unsdg,5.c.1,5.c.1,Proportion of countries with systems to track and make public allocations for gender equality and women’s empowerment,,,pending_verification
+gender,sdg,series,unsdg,SE_ADT_AGP_LITR,4.5.1,Adjusted gender parity index for youth/adult literacy rate (ratio),,,pending_verification
+gender,sdg,series,unsdg,SE_AGP_CPRA,4.5.1,"Adjusted gender parity index for completion rate, by location, wealth quintile and education level",,,pending_verification
+gender,sdg,series,unsdg,SE_GPI_ICTS,4.5.1,"Gender parity index for youth/adults with information and communications technology (ICT) skills, by type of skill (ratio)",,,pending_verification
+gender,sdg,series,unsdg,SE_GPI_PART,4.5.1,Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),,,pending_verification
+gender,sdg,series,unsdg,SE_GPI_PTNPRE,4.5.1,"Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",,,pending_verification
+gender,sdg,series,unsdg,SE_GPI_TCAQ,4.5.1,"Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",,,pending_verification
+gender,sdg,series,unsdg,SE_TOT_GPI,4.5.1,Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+gender,sdg,series,unsdg,SG_GEN_EQPWN,5.c.1,Proportion of countries with systems to track and make public allocations for gender equality and women's empowerment (%),,,pending_verification
+gender,sdg,series,unsdg,SG_GEN_EQPWNN,5.c.1,Countries with systems to track and make public allocations for gender equality and women's empowerment (0 = does not meet the requirement; 1 = approached the requirement; 2 = Fully meets requirement),,,pending_verification
+gender,sdg,series,unsdg,SG_LGL_GENEQEMP,5.1.1,"Legal frameworks that promote, enforce and monitor gender equality (percentage of achievement, 0 - 100) -- Area 3: employment and economic benefits",,,pending_verification
+gender,sdg,series,unsdg,SG_LGL_GENEQLFP,5.1.1,"Legal frameworks that promote, enforce and monitor gender equality (percentage of achievement, 0 - 100) -- Area 1: overarching legal frameworks and public life",,,pending_verification
+gender,sdg,series,unsdg,SG_LGL_GENEQMAR,5.1.1,"Legal frameworks that promote, enforce and monitor gender equality (percentage of achievement, 0 - 100) -- Area 4: marriage and family",,,pending_verification
+gender,sdg,series,unsdg,SG_LGL_GENEQVAW,5.1.1,"Legal frameworks that promote, enforce and monitor gender equality (percentage of achievement, 0 - 100) -- Area 2: violence against women",,,pending_verification
+general,gho,indicator,legacy,GHED_GGHE-DCHE_SHA2011,GHED_GGHE-DCHE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of current health expenditure (CHE) (%),,,pending_verification
+general,gho,indicator,legacy,GHED_GGHE-DGDP_SHA2011,GHED_GGHE-DGDP_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of gross domestic product (GDP) (%),,,pending_verification
+general,gho,indicator,xmart,GHED_GGHE-DGGE_SHA2011,GHED_GGHE-DGGE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of general government expenditure (GGE) (%),,,pending_verification
+general,gho,indicator,legacy,GHED_GGHE-DGGE_SHA2011,GHED_GGHE-DGGE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of general government expenditure (GGE) (%),,,pending_verification
+general,gho,indicator,legacy,GHED_GGHE-D_pc_PPP_SHA2011,GHED_GGHE-D_pc_PPP_SHA2011,Domestic general government health expenditure (GGHE-D) per capita in PPP int$,,,pending_verification
+general,gho,indicator,xmart,GHED_GGHE-D_pc_US_SHA2011,GHED_GGHE-D_pc_US_SHA2011,Domestic General Government Health Expenditure (including RMNCAH),,,pending_verification
+general,gho,indicator,legacy,GHED_GGHE-D_pc_US_SHA2011,GHED_GGHE-D_pc_US_SHA2011,Domestic general government health expenditure (GGHE-D) per capita in US$,,,pending_verification
+general,gho,indicator,legacy,GHED_PHC_GGHE-D_PHC_SHA2011,GHED_PHC_GGHE-D_PHC_SHA2011,Domestic general government expenditure on PHC as % of primary health care expenditure (PHCE) (%),,,pending_verification
+general,gho,indicator,legacy,HEPATITIS_HBV_PREVALENCE_PER100,HEPATITIS_HBV_PREVALENCE_PER100,Prevalence of chronic hepatitis B (HBV) in the general population (%),,,pending_verification
+general,gho,indicator,legacy,HEPATITIS_HCV_PREVALENCE_PER100,HEPATITIS_HCV_PREVALENCE_PER100,Prevalence of chronic hepatitis C (HCV) ) in the general population (%),,,pending_verification
+general,gho,indicator,legacy,MH_13,MH_13,"Beds for mental health in general hospitals (per 100,000)",,,pending_verification
+general,gho,indicator,legacy,MH_18,MH_18,"Mental health units in general hospitals (per 100,000)",,,pending_verification
+general,gho,indicator,legacy,MH_24,MH_24,"Mental health units in general hospitals admissions (per 100,000)",,,pending_verification
+general,gho,indicator,legacy,NCD_CCS_ACE,NCD_CCS_ACE,General availability of ACE inhibitors in the public health sector,,,pending_verification
+general,gho,indicator,legacy,NCD_CCS_ARB,NCD_CCS_ARB,General availability of Angiotensin II receptor blockers (ARBs) in the public health sector,,,pending_verification
+general,gho,indicator,legacy,NCD_CCS_Aspirin,NCD_CCS_Aspirin,General availability of aspirin (100 mg) in the public health sector,,,pending_verification
+general,gho,indicator,legacy,NCD_CCS_BPmsmt,NCD_CCS_BPmsmt,General availability of blood pressure measurement at the primary health care level,,,pending_verification
+general,gho,indicator,legacy,NCD_CCS_BowelCancer,NCD_CCS_BowelCancer,General availability of colon cancer screening at the primary health care level,,,pending_verification
+general,gho,indicator,legacy,NCD_CCS_BreastCancer,NCD_CCS_BreastCancer,General availability of breast cancer screening (by palpation or mammogram) at the primary health care level,,,pending_verification
+general,gho,indicator,legacy,NCD_CCS_Bronchodilators,NCD_CCS_Bronchodilators,General availability of bronchodilators in the public health sector,,,pending_verification
+general,gho,indicator,legacy,NCD_CCS_CANCER_DEPT,NCD_CCS_CANCER_DEPT,General availability of cancer centres or cancer departments at tertiary level in the public sector,,,pending_verification
+general,gho,indicator,legacy,NCD_CCS_CCBlkrs,NCD_CCS_CCBlkrs,General availability of CC blockers in the public health sector,,,pending_verification
+general,gho,indicator,legacy,NCD_CCS_CervCy,NCD_CCS_CervCy,General availability of cervical cytology at the primary health care level,,,pending_verification
+general,gho,indicator,legacy,NCD_CCS_CholMsmt,NCD_CCS_CholMsmt,General availability of total cholesterol measurement at the primary health care level,,,pending_verification
+general,gho,indicator,legacy,NCD_CCS_ComboInhaler,NCD_CCS_ComboInhaler,General availability of combination budesonide formoterol inhaler in the public health sector,,,pending_verification

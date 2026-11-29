@@ -1,0 +1,85 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+diseases,ghe,cause,xmart,1210,1210,Digestive diseases,,,pending_verification
+diseases,ghe,cause,xmart,1246,1246,Gallbladder and biliary diseases,,,pending_verification
+diseases,ghe,cause,xmart,1250,1250,Other digestive diseases,,,pending_verification
+diseases,ghe,cause,xmart,1260,1260,Genitourinary diseases,,,pending_verification
+diseases,ghe,cause,xmart,1270,1270,Kidney diseases,,,pending_verification
+diseases,ghe,cause,xmart,1300,1300,Other urinary diseases,,,pending_verification
+diseases,ghe,cause,xmart,1320,1320,Gynecological diseases,,,pending_verification
+diseases,ghe,cause,xmart,1330,1330,Skin diseases,,,pending_verification
+diseases,ghe,cause,xmart,1333,1333,Fungal skin diseases,,,pending_verification
+diseases,ghe,cause,xmart,1334,1334,Viral skin diseases,,,pending_verification
+diseases,ghe,cause,xmart,1337,1337,Other specified skin diseases,,,pending_verification
+diseases,ghe,cause,xmart,1339,1339,Other skin and subcutaneous diseases,,,pending_verification
+diseases,ghe,cause,xmart,1340,1340,Musculoskeletal diseases,,,pending_verification
+diseases,ghe,cause,xmart,20,20,Infectious and parasitic diseases,,,pending_verification
+diseases,ghe,cause,xmart,210,210,Parasitic and vector diseases,,,pending_verification
+diseases,ghe,cause,xmart,370,370,Other infectious diseases,,,pending_verification
+diseases,ghe,cause,xmart,600,600,Noncommunicable diseases,,,pending_verification
+diseases,gho,indicator,legacy,DEVICES07,DEVICES07,Types of lists recommending health technology for high burden diseases,,,pending_verification
+diseases,gho,indicator,legacy,IHRSPAR2_C12,IHRSPAR2_C12,Zoonotic diseases,,,pending_verification
+diseases,gho,indicator,legacy,NCD_CCS_CRDPlan,NCD_CCS_CRDPlan,Existence of operational policy/strategy/action plan for chronic respiratory diseases,,,pending_verification
+diseases,gho,indicator,legacy,NCD_CCS_CRD_GUIDE,NCD_CCS_CRD_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of chronic respiratory diseases,,,pending_verification
+diseases,gho,indicator,legacy,NCD_CCS_CVDPlan,NCD_CCS_CVDPlan,Existence of operational policy/strategy/action plan for cardiovascular diseases,,,pending_verification
+diseases,gho,indicator,legacy,NCD_CCS_CVD_GUIDE,NCD_CCS_CVD_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of cardiovascular diseases,,,pending_verification
+diseases,gho,indicator,legacy,NCD_UNDER70,NCD_UNDER70,Premature deaths due to noncommunicable diseases (NCD) as a proportion of all NCD deaths,,,pending_verification
+diseases,gho,indicator,xmart,NTD_REDUCTION_RATE,NTD_REDUCTION_RATE,Percentage reduction in people requiring interventions against neglected tropical diseases-Neglected tropical diseases,,,pending_verification
+diseases,gho,indicator,legacy,ORALHEALTH_AVAILABILITY_SCREENING,ORALHEALTH_AVAILABILITY_SCREENING,Oral health screening for early detection of oral diseases,,,pending_verification
+diseases,gho,indicator,legacy,ORALHEALTH_ORALDISEASES,ORALHEALTH_ORALDISEASES,Oral diseases prevalence (%),,,pending_verification
+diseases,gho,indicator,legacy,ORALHEALTH_PRODLOSS_ORALDISEASES,ORALHEALTH_PRODLOSS_ORALDISEASES,Total productivity losses due to 5 oral diseases in million (US$),,,pending_verification
+diseases,gho,indicator,xmart,SDGNTDTREATMENT,SDGNTDTREATMENT,Reported number of people requiring interventions against Neglected Tropical Diseases (NTDs),,,pending_verification
+diseases,gho,indicator,legacy,SDG_SH_DTH_RNCOM,SDG_SH_DTH_RNCOM,"Number of deaths attributed to non-communicable diseases, by type of disease and sex",,,pending_verification
+diseases,gho,indicator,legacy,UHC_SCI_INFECT,UHC_SCI_INFECT,UHC Service Coverage sub-index on infectious diseases,,,pending_verification
+diseases,gho,indicator,legacy,UHC_SCI_NCD,UHC_SCI_NCD,UHC Service Coverage sub-index on noncommunicable diseases,,,pending_verification
+diseases,gho,indicator,legacy,WHS10_10,WHS10_10,International Statistical Classification of Diseases and Related Health Problems (ICD),,,pending_verification
+diseases,gho,indicator,legacy,WHS2_171,WHS2_171,Distribution of causes of death among children aged <5 years (%) - Other diseases,,,pending_verification
+diseases,gho,indicator,legacy,ZOONOTIC_DISEASES_SPILLOVER,ZOONOTIC_DISEASES_SPILLOVER,Probability of spillover of zoonotic diseases,,,pending_verification
+diseases,sdg,indicator,unsdg,3.3.5,3.3.5,Number of people requiring interventions against neglected tropical diseases,,,pending_verification
+diseases,sdg,series,unsdg,SH_TRP_INTVN,3.3.5,Number of people requiring interventions against neglected tropical diseases (number),,,pending_verification
+disoders,gho,indicator,legacy,RSUD_41,RSUD_41,Specialized treatment services for drug use disoders and HIV/AIDS,,,pending_verification
+disorder,ghe,cause,xmart,831,831,Major depressive disorder,,,pending_verification
+disorder,ghe,cause,xmart,840,840,Bipolar disorder,,,pending_verification
+disorder,ghe,cause,xmart,912,912,Conduct disorder,,,pending_verification
+disorder,gho,indicator,legacy,PRISON_D4_MH_DIAG_TOT,PRISON_D4_MH_DIAG_TOT,In-prison mental disorder diagnosis (number of diagnoses),,,pending_verification
+disorder,gho,indicator,legacy,RSUD_21,RSUD_21,Government unit for substance use disorder treatment,,,pending_verification
+disorder,gho,indicator,legacy,RSUD_22,RSUD_22,Budget line for substance use disorder treatment,,,pending_verification
+disorder,gho,indicator,legacy,RSUD_23,RSUD_23,Financing method for substance use disorder treatment,,,pending_verification
+disorder,gho,indicator,legacy,RSUD_650,RSUD_650,Special treatment programmes for gambling disorder,,,pending_verification
+disorder,gho,indicator,legacy,RSUD_73,RSUD_73,Government unit for substance use disorder prevention,,,pending_verification
+disorder,gho,indicator,legacy,RSUD_74,RSUD_74,Budget line for substance use disorder prevention,,,pending_verification
+disorder,gho,indicator,legacy,RSUD_75,RSUD_75,Funding method for substance use disorder prevention,,,pending_verification
+disorders,ghe,cause,xmart,1090,1090,Other sense organ disorders,,,pending_verification
+disorders,ghe,cause,xmart,1390,1390,Other musculoskeletal disorders,,,pending_verification
+disorders,ghe,cause,xmart,1502,1502,Other oral disorders,,,pending_verification
+disorders,ghe,cause,xmart,810,810,"Endocrine, blood, immune disorders",,,pending_verification
+disorders,ghe,cause,xmart,812,812,Sickle cell disorders and trait,,,pending_verification
+disorders,ghe,cause,xmart,814,814,"Other endocrine, blood and immune disorders",,,pending_verification
+disorders,ghe,cause,xmart,820,820,Mental and substance use disorders,,,pending_verification
+disorders,ghe,cause,xmart,830,830,Depressive disorders,,,pending_verification
+disorders,ghe,cause,xmart,860,860,Alcohol use disorders,,,pending_verification
+disorders,ghe,cause,xmart,870,870,Drug use disorders,,,pending_verification
+disorders,ghe,cause,xmart,871,871,Opioid use disorders,,,pending_verification
+disorders,ghe,cause,xmart,872,872,Cocaine use disorders,,,pending_verification
+disorders,ghe,cause,xmart,873,873,Amphetamine use disorders,,,pending_verification
+disorders,ghe,cause,xmart,874,874,Cannabis use disorders,,,pending_verification
+disorders,ghe,cause,xmart,875,875,Other drug use disorders,,,pending_verification
+disorders,ghe,cause,xmart,880,880,Anxiety disorders,,,pending_verification
+disorders,ghe,cause,xmart,890,890,Eating disorders,,,pending_verification
+disorders,ghe,cause,xmart,910,910,Childhood behavioural disorders,,,pending_verification
+disorders,ghe,cause,xmart,930,930,Other mental and behavioural disorders,,,pending_verification
+disorders,gho,indicator,legacy,NCD_CCS_ALC_MGMT_GUIDE,NCD_CCS_ALC_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of alcohol use disorders,,,pending_verification
+disorders,gho,indicator,legacy,RSUD_1,RSUD_1,"Point prevalence (%), alcohol use disorders, 15+ years",,,pending_verification
+disorders,gho,indicator,legacy,RSUD_11,RSUD_11,Data on substance use disorders disseminated in national annual reports,,,pending_verification
+disorders,gho,indicator,legacy,RSUD_130,RSUD_130,Government unit/official responsible for treatment of substance use disorders,,,pending_verification
+disorders,gho,indicator,legacy,RSUD_14,RSUD_14,Policy documents on the pharmacological treatment of substance use disorders,,,pending_verification
+disorders,gho,indicator,legacy,RSUD_140,RSUD_140,Ministry/office that takes primary responsibility for treatment of substance use disorders,,,pending_verification
+disorders,gho,indicator,legacy,RSUD_15,RSUD_15,Guidelines on the pharmacological treatment of substance use disorders,,,pending_verification
+disorders,gho,indicator,legacy,RSUD_150,RSUD_150,Involvement of representatives of affected or targeted populations in the development and formulation of policies and strategies for treatment of substance use disorders,,,pending_verification
+disorders,gho,indicator,legacy,RSUD_16,RSUD_16,Legislative provision for treatment and rehabilitation of substance use disorders,,,pending_verification
+disorders,gho,indicator,legacy,RSUD_160,RSUD_160,Involvement of representatives of affected or targeted populations in the development and implementation of national programmes for treatment of substance use disorders,,,pending_verification
+disorders,gho,indicator,legacy,RSUD_190,RSUD_190,Five years change in international cooperation for treatment of substance use disorders,,,pending_verification
+disorders,gho,indicator,legacy,RSUD_2,RSUD_2,"Point prevalence (%), drug use disorders, 15+ years",,,pending_verification
+disorders,gho,indicator,legacy,RSUD_20,RSUD_20,Confidentiality of health records on substance use disorders protected by law,,,pending_verification
+disorders,gho,indicator,legacy,RSUD_200,RSUD_200,Confidentiality of people in treatment for substance use disorders,,,pending_verification
+disorders,gho,indicator,legacy,RSUD_210,RSUD_210,Voluntary treatment for people with alcohol use disorders in the criminal justice system,,,pending_verification
+disorders,gho,indicator,legacy,RSUD_220,RSUD_220,Voluntary treatment for people with drug use disorders in the criminal justice system,,,pending_verification

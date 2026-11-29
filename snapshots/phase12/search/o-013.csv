@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+on,gho,indicator,legacy,SA_0000001801,SA_0000001801,Monopoly on imports of alcoholic beverages,,,pending_verification
+on,gho,indicator,legacy,SA_0000001802,SA_0000001802,Monopoly on wholesale /distribution of alcoholic beverages,,,pending_verification
+on,gho,indicator,legacy,SA_0000001803,SA_0000001803,Health warning labels on pregnancy,,,pending_verification
+on,gho,indicator,legacy,SA_0000001804,SA_0000001804,Health warning labels on under-age drinking,,,pending_verification
+on,gho,indicator,legacy,SA_0000001805,SA_0000001805,Health warning labels on drink-driving,,,pending_verification
+on,gho,indicator,legacy,SA_0000001810,SA_0000001810,National system of data collection based on health service delivery,,,pending_verification
+on,gho,indicator,legacy,SA_0000001811,SA_0000001811,Report with epidemiological data on lcohol use and AUDs,,,pending_verification
+on,gho,indicator,legacy,SA_0000001812,SA_0000001812,Report with data from health services on alcohol use and AUDs,,,pending_verification
+on,gho,indicator,legacy,SCSUD_DATAPREV,SCSUD_DATAPREV,"Substance use disorders service coverage, data on prevalence of substance use/ substance use disorders",,,pending_verification
+on,gho,indicator,legacy,SCSUD_DATASERVPROV,SCSUD_DATASERVPROV,"Substance use disorders service coverage, data on service provision",,,pending_verification
+on,gho,indicator,legacy,SCSUD_DATASERVUTIL,SCSUD_DATASERVUTIL,"Substance use disorders service coverage, data on service utilization",,,pending_verification
+on,gho,indicator,legacy,SCSUD_FINANCINGEXP,SCSUD_FINANCINGEXP,"Substance use disorders service coverage, information on governmental expenditures",,,pending_verification
+on,gho,indicator,legacy,SCSUD_FINANCINGSUPPORT,SCSUD_FINANCINGSUPPORT,"Substance use disorders service coverage, information on governmental support available",,,pending_verification
+on,gho,indicator,legacy,SCSUD_MEDNUM,SCSUD_MEDNUM,"Substance use disorders service coverage, medicine quantitative data on the number of prescriptions/sales is available",,,pending_verification
+on,gho,indicator,xmart,SDGHEALTHFACILITIESESSENTIALMEDS,SDGHEALTHFACILITIESESSENTIALMEDS,Proportion of health facilities that have a core set of relevant essential medicines available and affordable on a sustainable basis,,,pending_verification
+on,gho,indicator,legacy,SDGHEALTHFACILITIESESSENTIALMEDS,SDGHEALTHFACILITIESESSENTIALMEDS,Proportion of health facilities with a core set of relevant essential medicines available and affordable on a sustainable basis,,,pending_verification
+on,gho,indicator,legacy,SDGOOP,SDGOOP,Out-of-pocket expenditure as a percentage of total expenditure on health,,,pending_verification
+on,gho,indicator,xmart,SE_DEV_ONTRK,SE_DEV_ONTRK,"​Proportion of children aged 24 to 59 months who are developmentally on track in health, learning and psychosocial well-being, by sex. (SDG 4.2.1)",,,pending_verification
+on,gho,indicator,legacy,SE_DEV_ONTRK,SE_DEV_ONTRK,"Children aged 36-59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development and learning (%)",,,pending_verification
+on,gho,indicator,legacy,TAXBEV_ADVALOREMBASE,TAXBEV_ADVALOREMBASE,Base for ad valorem excise tax on beverage,,,pending_verification
+on,gho,indicator,legacy,TAXBEV_ALCOHOLBASEDTIERED,TAXBEV_ALCOHOLBASEDTIERED,"If tiered on the beverage, the tiers are alcohol-based",,,pending_verification
+on,gho,indicator,legacy,TAXBEV_EARMARKEDEXCISETAX,TAXBEV_EARMARKEDEXCISETAX,Use of earmarked excise tax on beverages,,,pending_verification
+on,gho,indicator,legacy,TAXBEV_EXCISE,TAXBEV_EXCISE,Excise taxes on beverages (%),,,pending_verification
+on,gho,indicator,legacy,TAXBEV_EXCISE_APPLIED_YN,TAXBEV_EXCISE_APPLIED_YN,Excise taxes are applied on beverages,,,pending_verification
+on,gho,indicator,legacy,TAXBEV_EXCISE_AUTOADJUST,TAXBEV_EXCISE_AUTOADJUST,Automatic adjustment of specific excise on beverage,,,pending_verification
+on,gho,indicator,legacy,TAXBEV_EXCISE_TYPE,TAXBEV_EXCISE_TYPE,Type of excise tax applied on beverage,,,pending_verification
+on,gho,indicator,legacy,TAXBEV_EXCISE_UNIFORMTIERED_ALCOHOLIC,TAXBEV_EXCISE_UNIFORMTIERED_ALCOHOLIC,Uniform or tiered excise tax system applied on alcoholic beverage,,,pending_verification
+on,gho,indicator,legacy,TAXBEV_EXCISE_UNIFORMTIERED_NONALCOHOLIC,TAXBEV_EXCISE_UNIFORMTIERED_NONALCOHOLIC,Uniform or tiered excise tax system applied on non-alcoholic beverage,,,pending_verification
+on,gho,indicator,legacy,TAXBEV_IMPORTDUTIES,TAXBEV_IMPORTDUTIES,Import duties on beverages (%),,,pending_verification
+on,gho,indicator,legacy,TAXBEV_MINSPECEXCISETAX,TAXBEV_MINSPECEXCISETAX,Minimum specific excise tax applied on the beverage,,,pending_verification
+on,gho,indicator,legacy,TAXBEV_OTHERTAXES,TAXBEV_OTHERTAXES,Other taxes on beverages (%),,,pending_verification
+on,gho,indicator,legacy,TAXBEV_SUGARBASEDTIERED,TAXBEV_SUGARBASEDTIERED,"If tiered on the beverage, the tiers are sugar-content-based",,,pending_verification
+on,gho,indicator,legacy,TAXBEV_TOTALTAXES,TAXBEV_TOTALTAXES,Total taxes on beverages (%),,,pending_verification
+on,gho,indicator,legacy,TAXBEV_VATSALES,TAXBEV_VATSALES,Value-added/sales tax on beverages (%),,,pending_verification
+on,gho,indicator,legacy,TAXBEV_VATSPECIAL_YN,TAXBEV_VATSPECIAL_YN,Special VAT (or sales tax) rate on non-alcoholic beverages (different from the standard VAT rate),,,pending_verification
+on,gho,indicator,xmart,TB_adm1_enrol_tx_prct,TB_adm1_enrol_tx_prct,Percentage of people diagnosed with TB and registered as a TB case who started on TB treatment,,,pending_verification
+on,gho,indicator,legacy,TB_c_mdr_tx,TB_c_mdr_tx,Cases started on MDR-TB treatment,,,pending_verification
+on,gho,indicator,xmart,TB_dno_adm1_hf_os_dx_prct,TB_dno_adm1_hf_os_dx_prct,Percentage of health facilities with on-site mWRD diagnostic testing by province,,,pending_verification
+on,gho,indicator,xmart,TB_dno_adm1_os_rdx_num,TB_dno_adm1_os_rdx_num,Number of Admin 1 areas (eg. Province) with at least one mWRD on-site diagnostic testing,,,pending_verification
+on,gho,indicator,xmart,TB_dno_adm1_os_rdx_prct,TB_dno_adm1_os_rdx_prct,% of Admin 1 areas (eg. Province) with at least one mWRD on-site diagnostic testing,,,pending_verification
+on,gho,indicator,xmart,TB_dno_adm2_rdx_num,TB_dno_adm2_rdx_num,Number of Admin 2 areas (eg. District) with at least one mWRD on-site diagnostic testing,,,pending_verification
+on,gho,indicator,xmart,TB_dno_dist_km,TB_dno_dist_km,80% of samples referred for mWRD diagnostic testing (excluding on-site testing) were transported within a distance of,,,pending_verification
+on,gho,indicator,xmart,TB_dno_hf_os_dx_num,TB_dno_hf_os_dx_num,Number of districts by coverage of on-site mWRD diagnostic testing in health facilities,,,pending_verification
+on,gho,indicator,xmart,TB_dno_pop_os_dx_1h_prct,TB_dno_pop_os_dx_1h_prct,% pop within 1 hour travel time from HF on-site dx,,,pending_verification
+on,gho,indicator,xmart,TB_dno_pop_ref_dx_1h_prct,TB_dno_pop_ref_dx_1h_prct,% of Admin 2 areas (eg. District) with at least one mWRD on-site diagnostic testing,,,pending_verification
+on,gho,indicator,legacy,TB_hiv_art_pct,TB_hiv_art_pct,HIV-positive TB patients on ART (antiretroviral therapy) (%),,,pending_verification
+on,gho,indicator,xmart,TB_hiv_art_prct,TB_hiv_art_prct,"Percentage of HIV-positive TB patients started or continued on ART during the reporting period, among new and recurrent TB patients recorded as HIV-positive during the reporting period.",,,pending_verification
+on,gho,indicator,legacy,TB_hiv_cpt_pct,TB_hiv_cpt_pct,HIV-positive TB patients on CPT (co-trimoxazole preventive therapy) (%),,,pending_verification
+on,gho,indicator,xmart,TB_ppm_prevtx_prct,TB_ppm_prevtx_prct,"Percentage of household contacts (or all close contacts) of a positive TB case who were started on TB preventive treatment, out of those eligible",,,pending_verification
+on,gho,indicator,xmart,TB_prevtx_hiv_prct,TB_prevtx_hiv_prct,TPT coverage among PLHIV newly started on ART,,,pending_verification
+on,gho,indicator,xmart,TB_prevtx_num,TB_prevtx_num,Number of people started on TB preventive treatment,,,pending_verification
+on,gho,indicator,xmart,TB_prevtx_short_rifamycin_num,TB_prevtx_short_rifamycin_num,Number of individuals started on shorter TB preventive treatment regimens containing rifampicin or rifapentine,,,pending_verification
+on,gho,indicator,xmart,TB_ps_current_tx_bctb_pct,TB_ps_current_tx_bctb_pct,Percentage bacteriologically confirmed TB cases detected by the survey who were currently on TB treatment,,,pending_verification
+on,gho,indicator,xmart,TB_ps_current_tx_bysector_pct,TB_ps_current_tx_bysector_pct,"Percent of survey participants currently on TB treatment by public, private and other sectors among all who participants currenlty on TB treatment",,,pending_verification
+on,gho,indicator,legacy,TOBACCO_0000000210,TOBACCO_0000000210,Fines on the establishment,,,pending_verification
+on,gho,indicator,legacy,TOBACCO_0000000211,TOBACCO_0000000211,Fines on the patron,,,pending_verification
+on,gho,indicator,legacy,TOBACCO_0000000390,TOBACCO_0000000390,Health warnings on other smoked tobacco packaging must be rotated,,,pending_verification
+on,gho,indicator,legacy,TOBACCO_0000000392,TOBACCO_0000000392,Health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale,,,pending_verification
+on,gho,indicator,legacy,TOBACCO_0000000393,TOBACCO_0000000393,Health warnings on other smoked tobacco packaging describe the harmful effects of tobacco use on health,,,pending_verification
+on,gho,indicator,legacy,TOBACCO_0000000395,TOBACCO_0000000395,Health warnings on other smoked tobacco packaging must be written in the principal language(s) of the country,,,pending_verification
+on,gho,indicator,legacy,TOBACCO_0000000396,TOBACCO_0000000396,Health warnings on other smoked tobacco packaging must include a photograph or graphic,,,pending_verification
+on,gho,indicator,legacy,UHC_SCI_CAPACITY,UHC_SCI_CAPACITY,UHC Service Coverage sub-index on service capacity and access,,,pending_verification
+on,gho,indicator,legacy,UHC_SCI_INFECT,UHC_SCI_INFECT,UHC Service Coverage sub-index on infectious diseases,,,pending_verification
+on,gho,indicator,legacy,UHC_SCI_NCD,UHC_SCI_NCD,UHC Service Coverage sub-index on noncommunicable diseases,,,pending_verification
+on,gho,indicator,legacy,UHC_SCI_RMNCH,UHC_SCI_RMNCH,"UHC Service Coverage sub-index on reproductive, maternal, newborn and child health",,,pending_verification
+on,gho,indicator,legacy,W10_graphic_A,W10_graphic_A,Do the health warnings on cigarette packaging include a photograph or graphic?,,,pending_verification

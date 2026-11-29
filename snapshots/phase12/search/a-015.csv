@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+adverse,gho,indicator,legacy,PRISON_B15_REPDRUGEVENTS,PRISON_B15_REPDRUGEVENTS,In-prison standardized process for adverse drug events,,,pending_verification
+advertising,gho,indicator,legacy,E19_indirect_ad_fines,E19_indirect_ad_fines,Law requires fines for violations of indirect advertising bans,,,pending_verification
+advertising,gho,indicator,legacy,E1_compliance,E1_compliance,Compliance of ban on advertising on national TV and radio,,,pending_verification
+advertising,gho,indicator,legacy,E1_nat_tv_radio,E1_nat_tv_radio,Ban on advertising: National TV and radio,,,pending_verification
+advertising,gho,indicator,legacy,E20_subnational_exists,E20_subnational_exists,"Subnational laws or regulations exist banning some or all types of tobacco advertising, promotion and sponsorship",,,pending_verification
+advertising,gho,indicator,legacy,E21a_direct_ad_fines,E21a_direct_ad_fines,Law requires fines for violations of advertising bans,,,pending_verification
+advertising,gho,indicator,legacy,E22_subnational_authority_exists,E22_subnational_authority_exists,"Subnational bans on tobacco advertising, promotion and sponsorship authority exists",,,pending_verification
+advertising,gho,indicator,legacy,E22_subnational_exists,E22_subnational_exists,"Subnational bans on tobacco advertising, promotion and sponsorship",,,pending_verification
+advertising,gho,indicator,legacy,E23_subnat_complete_bans_exist,E23_subnat_complete_bans_exist,"Subnational advertising, promotion and sponsorship bans - at least one jurisdiction has a comprehensive ban in place",,,pending_verification
+advertising,gho,indicator,legacy,E26_direct_ad_fines,E26_direct_ad_fines,Law requires fines for violations of direct advertising bans,,,pending_verification
+advertising,gho,indicator,legacy,E27_indirect_ad_fines,E27_indirect_ad_fines,Law requires fines for violations of indirect advertising bans,,,pending_verification
+advertising,gho,indicator,legacy,E2_intl_tv_radio,E2_intl_tv_radio,"Ban on advertising: International TV and radio (broadcast from abroad, including satellite)",,,pending_verification
+advertising,gho,indicator,legacy,E3_compliance,E3_compliance,Compliance of ban on advertising on local magazines and newspapers,,,pending_verification
+advertising,gho,indicator,legacy,E3_nat_print,E3_nat_print,Ban on advertising: Local magazines and newspapers,,,pending_verification
+advertising,gho,indicator,legacy,E4_intl_print,E4_intl_print,Ban on advertising: International magazines and newspapers,,,pending_verification
+advertising,gho,indicator,legacy,E5_billboards,E5_billboards,Ban on advertising: Billboards and outdoor advertising,,,pending_verification
+advertising,gho,indicator,legacy,E5_compliance,E5_compliance,Compliance of ban on advertising on billboards and outdoor advertising,,,pending_verification
+advertising,gho,indicator,legacy,E6_compliance,E6_compliance,Compliance of ban on advertising at point of sale,,,pending_verification
+advertising,gho,indicator,legacy,E6_pt_of_sale,E6_pt_of_sale,Ban on advertising: Point of sale,,,pending_verification
+advertising,gho,indicator,legacy,E6a_pt_of_sale,E6a_pt_of_sale,Ban on advertising at point of sale,,,pending_verification
+advertising,gho,indicator,legacy,E7_internet,E7_internet,Ban on advertising: Internet,,,pending_verification
+advertising,gho,indicator,legacy,E8_direct_ad_fines,E8_direct_ad_fines,Law requires fines for violations of direct advertising bans,,,pending_verification
+advertising,gho,indicator,legacy,EC_direct_compliance,EC_direct_compliance,Compliance with bans on direct advertising,,,pending_verification
+advertising,gho,indicator,legacy,E_Group,E_Group,"Enforcing bans on tobacco advertising, promotion and sponsorship",,,pending_verification
+advertising,gho,indicator,legacy,E_compl_all_dir,E_compl_all_dir,Overall compliance with bans on direct advertising (score),,,pending_verification
+advertising,gho,indicator,legacy,E_compl_e1,E_compl_e1,Compliance with ban on advertising on national television and radio (score),,,pending_verification
+advertising,gho,indicator,legacy,E_compl_e3,E_compl_e3,Compliance with ban on advertising in local magazines and newspapers (score),,,pending_verification
+advertising,gho,indicator,legacy,E_compl_e5,E_compl_e5,Compliance with ban on billboard and outdoor advertising (score),,,pending_verification
+advertising,gho,indicator,legacy,E_compl_e6,E_compl_e6,Compliance with ban on advertising at point of sale (score),,,pending_verification
+advertising,gho,indicator,legacy,E_comprehensive_subnat,E_comprehensive_subnat,"Subnational bans on advertising, promotion and sponsorship - at least one jurisdiction has a comprehensive ban in place",,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001507,SA_0000001507,Advertising restrictions on national television,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001507_ARCHIVED,SA_0000001507_ARCHIVED,Advertising restrictions on national television,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001508,SA_0000001508,Advertising restrictions on cable television,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001508_ARCHIVED,SA_0000001508_ARCHIVED,Advertising restrictions on cable television,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001509,SA_0000001509,Advertising restrictions on national radio,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001509_ARCHIVED,SA_0000001509_ARCHIVED,Advertising restrictions on national radio,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001510,SA_0000001510,Advertising restrictions on local radio,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001510_ARCHIVED,SA_0000001510_ARCHIVED,Advertising restrictions on local radio,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001511,SA_0000001511,Advertising restrictions in print media,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001511_ARCHIVED,SA_0000001511_ARCHIVED,Advertising restrictions in print media,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001512,SA_0000001512,Advertising restrictions at cinemas,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001512_ARCHIVED,SA_0000001512_ARCHIVED,Advertising restrictions at cinemas,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001513,SA_0000001513,Advertising restrictions on billboards,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001513_ARCHIVED,SA_0000001513_ARCHIVED,Advertising restrictions on billboards,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001514,SA_0000001514,Advertising restrictions at point-of-sale,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001514_ARCHIVED,SA_0000001514_ARCHIVED,Advertising restrictions at point-of-sale,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001515,SA_0000001515,Advertising restrictions on the internet,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001515_ARCHIVED,SA_0000001515_ARCHIVED,Advertising restrictions on the internet,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001554,SA_0000001554,Health warning labels on alcohol advertising,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001554_ARCHIVED,SA_0000001554_ARCHIVED,Health warning labels on alcohol advertising,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001719,SA_0000001719,Advertising restrictions on social media,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001719_ARCHIVED,SA_0000001719_ARCHIVED,Advertising restrictions on social media,,,pending_verification
+advertising,gho,indicator,legacy,SA_0000001846,SA_0000001846,Advertising restrictions in e-sports,,,pending_verification
+advertising,gho,indicator,legacy,TOBACCO_MPOWER_E1_DIRECTADBANS,TOBACCO_MPOWER_E1_DIRECTADBANS,Tobacco Enforce bans: E1 direct advertising,,,pending_verification
+advertising,gho,indicator,legacy,TOBACCO_MPOWER_E2_INDIRECTADBANS,TOBACCO_MPOWER_E2_INDIRECTADBANS,Tobacco Enforce bans: E2 indirect advertising,,,pending_verification
+advertising,gho,indicator,legacy,TOBACCO_MPOWER_E3_INDIRECTADBANSPLUS,TOBACCO_MPOWER_E3_INDIRECTADBANSPLUS,"Tobacco Enforce bans: E3 indirect advertising, additional bans",,,pending_verification
+advice,gho,indicator,xmart,WCAH_U5FSC,WCAH_U5FSC,Proportion of children under five years of age with fever for whom advice or treatment was sought,,,pending_verification
+advocacy,gho,indicator,legacy,IHRSPAR2_C02,IHRSPAR2_C02,"IHR Coordination, National IHR Focal Point functions and advocacy",,,pending_verification
+advocate,gho,indicator,xmart,2022_OH_2.3.g,2022_OH_2.3.g,Is the data analysed and used by the AMR multisector coordination mechanism for decision making across all relevant sectors and to advocate for policy changes and allocation of adequate resources?,,,pending_verification
+advocates,sdg,indicator,unsdg,16.10.1,16.10.1,"Number of verified cases of killing, kidnapping, enforced disappearance, arbitrary detention and torture of journalists, associated media personnel, trade unionists and human rights advocates in the previous 12 months",,,pending_verification
+aeromonas,gho,indicator,xmart,2022_AH_4.8.1.a,2022_AH_4.8.1.a,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Aquatic animal isolates linked to animal disease (e.g. Aeromonas spp.).,,,pending_verification
+aeromonas,gho,indicator,xmart,2022_AH_4.8.1.c,2022_AH_4.8.1.c,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Commensal isolates (e.g. non-pathogenic Aeromonas hydrophila),,,pending_verification
+affected,gho,indicator,legacy,RSUD_150,RSUD_150,Involvement of representatives of affected or targeted populations in the development and formulation of policies and strategies for treatment of substance use disorders,,,pending_verification
+affected,gho,indicator,legacy,RSUD_160,RSUD_160,Involvement of representatives of affected or targeted populations in the development and implementation of national programmes for treatment of substance use disorders,,,pending_verification
+affected,gho,indicator,legacy,RSUD_170,RSUD_170,Involvement of representatives of affected or targeted populations in the development and formulation of policies and strategies for prevention for alcohol and drugs,,,pending_verification
+affected,gho,indicator,legacy,RSUD_180,RSUD_180,Involvement of representatives of affected or targeted populations in the development and implementation of national programmes for prevention for alcohol and drugs,,,pending_verification

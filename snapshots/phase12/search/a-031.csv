@@ -1,0 +1,78 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+air_44,gho,indicator,legacy,AIR_44,AIR_44,DALYs attributable to ambient air pollution (age-standardized),,,pending_verification
+air_45,gho,indicator,legacy,AIR_45,AIR_45,Ambient air pollution attributable YLLs,,,pending_verification
+air_46,gho,indicator,legacy,AIR_46,AIR_46,YLLs attributable to ambient air pollution (age-standardized),,,pending_verification
+air_5,gho,indicator,legacy,AIR_5,AIR_5,Ambient air pollution attributable death rate (per 100 000 population),,,pending_verification
+air_50,gho,indicator,legacy,AIR_50,AIR_50,"Ambient air pollution attributable deaths (per 100 000 population, age-standardized)",,,pending_verification
+air_51,gho,indicator,legacy,AIR_51,AIR_51,Household air pollution attributable death rate (per 100 000 population),,,pending_verification
+air_52,gho,indicator,xmart,AIR_52,AIR_52,"Household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+air_52,gho,indicator,legacy,AIR_52,AIR_52,"Household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+air_6,gho,indicator,legacy,AIR_6,AIR_6,Ambient air pollution attributable deaths per 100'000 children under 5 years,,,pending_verification
+air_60,gho,indicator,xmart,AIR_60,AIR_60,Household and ambient air pollution attributable DALYs,,,pending_verification
+air_60,gho,indicator,legacy,AIR_60,AIR_60,Household and ambient air pollution attributable DALYs,,,pending_verification
+air_61,gho,indicator,legacy,AIR_61,AIR_61,Household and ambient air pollution attributable DALYs (per 100 000 capita),,,pending_verification
+air_62,gho,indicator,xmart,AIR_62,AIR_62,"Household and ambient air pollution attributable DALYs (per 100 000 capita, age-standardized)",,,pending_verification
+air_62,gho,indicator,legacy,AIR_62,AIR_62,"Household and ambient air pollution attributable DALYs (per 100 000 capita, age-standardized)",,,pending_verification
+air_63,gho,indicator,legacy,AIR_63,AIR_63,Household and ambient air pollution attributable DALYs in children under 5 years ('000),,,pending_verification
+air_7,gho,indicator,xmart,AIR_7,AIR_7,Ambient air pollution attributable DALYs,,,pending_verification
+air_7,gho,indicator,legacy,AIR_7,AIR_7,Ambient air pollution attributable DALYs,,,pending_verification
+air_71,gho,indicator,legacy,AIR_71,AIR_71,"Archived, see AP_BOD_HIST mart",,,pending_verification
+air_72,gho,indicator,legacy,AIR_72,AIR_72,"Archived, see AP_BOD_HIST mart",,,pending_verification
+air_73,gho,indicator,legacy,AIR_73,AIR_73,"Archived, see AP_BOD_HIST mart",,,pending_verification
+air_74,gho,indicator,legacy,AIR_74,AIR_74,"Archived, see AP_BOD_HIST mart",,,pending_verification
+air_75,gho,indicator,legacy,AIR_75,AIR_75,"Archived, see AP_BOD_HIST mart",,,pending_verification
+air_8,gho,indicator,legacy,AIR_8,AIR_8,Ambient air pollution attributable DALYs in children under 5 years,,,pending_verification
+air_9,gho,indicator,legacy,AIR_9,AIR_9,Ambient air pollution attributable DALYs (per 100 000 population),,,pending_verification
+air_90,gho,indicator,xmart,AIR_90,AIR_90,"Ambient air pollution attributable DALYs (per 100 000 population, age-standardized)",,,pending_verification
+air_90,gho,indicator,legacy,AIR_90,AIR_90,"Ambient air pollution attributable DALYs (per 100 000 population, age-standardized)",,,pending_verification
+airborne,gho,indicator,legacy,OCC_5,OCC_5,Occupational airborne particulates attributable deaths,,,pending_verification
+airborne,gho,indicator,legacy,OCC_6,OCC_6,Occupational airborne particulates attributable DALYs ('000),,,pending_verification
+airborne,gho,indicator,legacy,OCC_7,OCC_7,Occupational airborne particulates attributable deaths per 100'000 capita,,,pending_verification
+airborne,gho,indicator,legacy,OCC_8,OCC_8,Occupational airborne particulates attributable DALYs per 100'000 capita,,,pending_verification
+aired,gho,indicator,legacy,Camp_tv_radio,Camp_tv_radio,Campaign aired on television and/or radio,,,pending_verification
+albumin,gho,indicator,legacy,NCD_CCS_UrineAlbumin,NCD_CCS_UrineAlbumin,General availability of urine testing for albumin,,,pending_verification
+alcohol,ghe,cause,xmart,1233,1233,Cirrhosis due to alcohol use,,,pending_verification
+alcohol,ghe,cause,xmart,663,663,Liver cancer secondary to alcohol use,,,pending_verification
+alcohol,ghe,cause,xmart,860,860,Alcohol use disorders,,,pending_verification
+alcohol,gho,indicator,xmart,AD_23_b,AD_23_b,National policy/law to regulate the marketing of alcohol to adolescents,,,pending_verification
+alcohol,gho,indicator,legacy,NCD_CCS_ALC_MGMT_GUIDE,NCD_CCS_ALC_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of alcohol use disorders,,,pending_verification
+alcohol,gho,indicator,legacy,NCD_CCS_ALC_SVY,NCD_CCS_ALC_SVY,"Has conducted a recent, national adult risk factor survey covering harmful alcohol use",,,pending_verification
+alcohol,gho,indicator,legacy,NCD_CCS_ALC_TARGET,NCD_CCS_ALC_TARGET,Existence of a national target on alcohol,,,pending_verification
+alcohol,gho,indicator,legacy,NCD_CCS_AlcPlan,NCD_CCS_AlcPlan,Existence of operational policy/strategy/action plan to reduce the harmful use of alcohol,,,pending_verification
+alcohol,gho,indicator,legacy,PRISON_F1_ALCOHOL_TOT,PRISON_F1_ALCOHOL_TOT,"In-prison people who drink/drank alcohol (number of prisoners, in the last 12 months)",,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_1,RSUD_1,"Point prevalence (%), alcohol use disorders, 15+ years",,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_170,RSUD_170,Involvement of representatives of affected or targeted populations in the development and formulation of policies and strategies for prevention for alcohol and drugs,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_180,RSUD_180,Involvement of representatives of affected or targeted populations in the development and implementation of national programmes for prevention for alcohol and drugs,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_210,RSUD_210,Voluntary treatment for people with alcohol use disorders in the criminal justice system,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_230,RSUD_230,Compulsory treatment for people with alcohol use disorders in the criminal justice system,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_27,RSUD_27,"Government benefits for alcohol use disorders, subsidy or disability pension",,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_270,RSUD_270,Financing methods for treatment for alcohol use disorders,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_29,RSUD_29,Sector for inpatient detoxification of alcohol use disorders,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_3,RSUD_3,"Age-standardized death rates, alcohol and drug use disorders, per 100 000",,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_30,RSUD_30,Sector for inpatient treatment of alcohol dependence,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_300,RSUD_300,Government benefits for people with alcohol use disorders,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_31,RSUD_31,Sector for outpatient treatment of alcohol dependence,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_32,RSUD_32,Sector for the treatment of alcohol-induced psychoses and other alcohol-induced psychiatric conditions,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_320,RSUD_320,Main sector for treatment for alcohol use disorders,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_33,RSUD_33,Sector for residential long-term rehabilitation of alcohol use disorders,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_340,RSUD_340,Treatment programmes for children and adolescents with alcohol use disorders,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_370,RSUD_370,Specialized treatment facilities for alcohol use disorders,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_44,RSUD_44,"Treatment slots for alcohol and drug use disorders, outpatient, per 10 000",,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_480,RSUD_480,Registration of medications for alcohol dependence and withdrawal,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_5,RSUD_5,"Age-standardized DALYs, alcohol and drug use disorders, per 100 000",,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_580,RSUD_580,Prevention programmes for alcohol,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_590,RSUD_590,Prevention programmes for specific populations for alcohol,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_660,RSUD_660,Treatment programmes for women with alcohol use disorders,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_68,RSUD_68,Pharmacotherapy used for the management of alcohol withdrawal,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_680,RSUD_680,Special housing services for alcohol use disorders,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_700,RSUD_700,Employment services for alcohol use disorders,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_720,RSUD_720,Open access interventions for alcohol,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_740,RSUD_740,Health professionals providing treatment for alcohol and drug use disorders,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_750,RSUD_750,Standards of care for professionals providing treatment for alcohol and drug use disorders,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_85,RSUD_85,NGOs for alcohol use disorders,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_850,RSUD_850,System of monitoring alcohol involvement in forensic pathology,,,pending_verification
+alcohol,gho,indicator,legacy,RSUD_890,RSUD_890,Treatment programmes for children and adolescents with alcohol use disorders,,,pending_verification
+alcohol,gho,indicator,legacy,RS_207,RS_207,Blood Alcohol Concentration (BAC) limit for drivers,,,pending_verification
+alcohol,gho,indicator,legacy,RS_208,RS_208,Attribution of road traffic deaths to alcohol (%),,,pending_verification
+alcohol,gho,indicator,legacy,SA_0000001398,SA_0000001398,"Alcohol, consumption of pure alcohol by type of beverage (%)",,,pending_verification
+alcohol,gho,indicator,legacy,SA_0000001398_ARCHIVED,SA_0000001398_ARCHIVED,"Alcohol, consumption of pure alcohol by type of beverage (%)",,,pending_verification

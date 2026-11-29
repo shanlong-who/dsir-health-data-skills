@@ -1,0 +1,61 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+strategy,gho,indicator,legacy,NCD_CCS_OvwtPlan,NCD_CCS_OvwtPlan,Existence of operational policy/strategy/action plan to reduce overweight/obesity,,,pending_verification
+strategy,gho,indicator,legacy,NCD_CCS_PAPlan,NCD_CCS_PAPlan,Existence of operational policy/strategy/action plan to reduce physical inactivity,,,pending_verification
+strategy,gho,indicator,legacy,NCD_CCS_TobPlan,NCD_CCS_TobPlan,Existence of operational policy/strategy/action plan to decrease tobacco use,,,pending_verification
+strategy,gho,indicator,legacy,NCD_CCS_integNCDplan,NCD_CCS_integNCDplan,"Existence of an operational, multisectoral national NCD policy, strategy or action plan that integrates several NCDs and their risk factors",,,pending_verification
+strategy,gho,indicator,legacy,NCD_CCS_oralhealthplan,NCD_CCS_oralhealthplan,Existence of operational policy/strategy/action plan for oral health,,,pending_verification
+strategy,gho,indicator,legacy,PATIENTSAFETY_STRATEGYSCORE,PATIENTSAFETY_STRATEGYSCORE,Patient safety strategy score,,,pending_verification
+strategy,gho,indicator,legacy,RADON_Q801,RADON_Q801,Existence of national radon risk communication strategy,,,pending_verification
+strategy,gho,indicator,legacy,RADON_Q803,RADON_Q803,Inclusion of radon in national cancer control strategy,,,pending_verification
+strategy,gho,indicator,legacy,RS_228,RS_228,Existence of a national road safety strategy,,,pending_verification
+strategy,gho,indicator,legacy,RS_229,RS_229,Availability of funding for national road safety strategy,,,pending_verification
+strategy,gho,indicator,legacy,WCO_CSSPRIORITIES,WCO_CSSPRIORITIES,Country Cooperation Strategy Priorities,,,pending_verification
+strategy,gho,indicator,xmart,WCO_CSSPRIORITIES_GROUP_PER100,WCO_CSSPRIORITIES_GROUP_PER100,Country Cooperation Strategy Priorities by groups (%),,,pending_verification
+strategy,gho,indicator,legacy,WCO_CSSPRIORITIES_GROUP_PER100,WCO_CSSPRIORITIES_GROUP_PER100,Country Cooperation Strategy Priorities by groups (%),,,pending_verification
+strategy,gho,indicator,legacy,WCO_FUNDING_TYPE_STRATEGY_PER100,WCO_FUNDING_TYPE_STRATEGY_PER100,Funds available per type of country office by Strategy (%),,,pending_verification
+strategy,sdg,indicator,unsdg,15.9.1,15.9.1,"(a) Number of countries that have established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans and the progress reported towards these targets; and (b) integration of biodiversity into national accounting and reporting systems, defined as implementation of the System of Environmental-Economic Accounting",,,pending_verification
+strategy,sdg,indicator,unsdg,8.b.1,8.b.1,"Existence of a developed and operationalized national strategy for youth employment, as a distinct strategy or as part of a national employment strategy",,,pending_verification
+strategy,sdg,series,unsdg,ER_BDY_ABT2NP,15.9.1,Countries that established national targets in accordance with Aichi Biodiversity Target 2 of the Strategic Plan for Biodiversity 2011-2020 in their National Biodiversity Strategy and Action Plans (1 = YES; 0 = NO),,,pending_verification
+strategy,sdg,series,unsdg,ER_BDY_KMGBFT14,15.9.1,Countries that established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans (1 = YES; 0 = NO),,,pending_verification
+strategy,sdg,series,unsdg,ER_IAS_NBSAP,15.8.1,"National Biodiversity Strategy and Action Plan (NBSAP) targets alignment to Aichi Biodiversity target 9 set out in the Strategic Plan for Biodiversity 2011-2020 (1 = YES, 0 = NO)",,,pending_verification
+strategy,sdg,series,unsdg,ER_IAS_NBSAPP,15.8.1,Proportion of countries with National Biodiversity Strategy and Action Plan (NBSAP) targets alignment to Aichi Biodiversity target 9 set out in the Strategic Plan for Biodiversity 2011-2020 (%),,,pending_verification
+strategy,sdg,series,unsdg,SG_DSR_SFDRR,1.5.3,Number of countries that reported having a National DRR Strategy which is aligned to the Sendai Framework,,,pending_verification
+strategy,sdg,series,unsdg,SG_DSR_SFDRR,11.b.1,Number of countries that reported having a National DRR Strategy which is aligned to the Sendai Framework,,,pending_verification
+strategy,sdg,series,unsdg,SG_DSR_SFDRR,13.1.2,Number of countries that reported having a National DRR Strategy which is aligned to the Sendai Framework,,,pending_verification
+strategy,sdg,series,unsdg,SL_CPA_YEMP,8.b.1,"Existence of a developed and operationalized national strategy for youth employment, as a distinct strategy or as part of a national employment strategy",,,pending_verification
+stratification,gho,indicator,legacy,NCD_CCS_riskstrat,NCD_CCS_riskstrat,Availability of cardiovascular risk stratification in 50% or more primary health care facilities,,,pending_verification
+strengthen,gho,indicator,xmart,AGE_GS_CAPBUILGERIC,AGE_GS_CAPBUILGERIC,Percentage of countries with capacity-building plans to strengthen the geriatric and gerontology workforce,,,pending_verification
+strengthen,gho,indicator,legacy,AMR_GI_003,AMR_GI_003,Status of National plans to implement and strengthen antimicrobial surveillance,,,pending_verification
+strengthen,sdg,indicator,unsdg,17.19.1,17.19.1,Dollar value of all resources made available to strengthen statistical capacity in developing countries,,,pending_verification
+strengthen,sdg,series,unsdg,SG_STT_CAPTY,17.19.1,Dollar value of all resources made available to strengthen statistical capacity in developing countries (current United States dollars),,,pending_verification
+strengthening,gho,indicator,xmart,2017_AH_6.5,2017_AH_6.5,Progress with strengthening veterinary services,,,pending_verification
+strengthening,gho,indicator,xmart,2022_AH_4.4,2022_AH_4.4,Progress with strengthening aquatic animal health services,,,pending_verification
+stress,sdg,indicator,unsdg,6.4.2,6.4.2,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources,,,pending_verification
+stress,sdg,series,unsdg,ER_H2O_STRESS,6.4.2,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources (%),,,pending_verification
+stressors,gho,indicator,legacy,OCC_15,OCC_15,Occupational ergonomic stressors attributable deaths,,,pending_verification
+stressors,gho,indicator,legacy,OCC_16,OCC_16,Occupational ergonomic stressors attributable DALYs ('000),,,pending_verification
+stressors,gho,indicator,legacy,OCC_17,OCC_17,Occupational ergonomic stressors attributable deaths per 100'000 capita,,,pending_verification
+stressors,gho,indicator,legacy,OCC_18,OCC_18,Occupational ergonomic stressors attributable DALYs per 100'000 capita,,,pending_verification
+strips,gho,indicator,legacy,NCD_CCS_urine_strips_gluc_ketone,NCD_CCS_urine_strips_gluc_ketone,General availability of urine strips for glucose and ketone measurement at the primary health care level,,,pending_verification
+stroke,ghe,cause,xmart,1140,1140,Stroke,,,pending_verification
+stroke,ghe,cause,xmart,1141,1141,Ischaemic stroke,,,pending_verification
+stroke,ghe,cause,xmart,1142,1142,Haemorrhagic stroke,,,pending_verification
+stroke,ghe,selection,xmart,daly,1140,Stroke disability-adjusted life years,ghe_daly,,published
+stroke,gho,indicator,legacy,NCD_CCS_alteplase,NCD_CCS_alteplase,General availability of alteplase for acute stroke management in the public health system,,,pending_verification
+stroke,gho,indicator,legacy,NCD_CCS_stroke,NCD_CCS_stroke,Provision for care of acute stroke and rehabilitation in more than 50% of public sector health facilities,,,pending_verification
+structure,gho,indicator,xmart,AGE_GS_PALLIATIVE,AGE_GS_PALLIATIVE,"Percentage of countries with policy, legislation, strategy, or programme to support the integration of palliative care services into the structure and financing of national healthcare systems at all levels of care",,,pending_verification
+structure,gho,indicator,legacy,R_afford_price_dispersion,R_afford_price_dispersion,Tobacco tax structure: Price dispersion: Share of cheapest brand price in premium brand price (%) (the higher the % the smaller the gap),,,pending_verification
+structure,gho,indicator,legacy,R_afford_price_gap_decreased,R_afford_price_gap_decreased,Tobacco tax structure: Price gap decreased over the last two years (cheapest brand of cigarettes versus the premium brand),,,pending_verification
+structure,gho,indicator,legacy,R_afford_tax_auto_adjust,R_afford_tax_auto_adjust,Tobacco tax structure: Specific tax component automatically adjusted for inflation (or other),,,pending_verification
+structure,gho,indicator,legacy,R_excise_min_specific,R_excise_min_specific,Tax structure: Minimum specific tax applied in ad valorem or mixed excise regime,,,pending_verification
+structure,gho,indicator,legacy,R_excise_proportion,R_excise_proportion,Tax structure: Excise tax proportion of price,,,pending_verification
+structure,gho,indicator,legacy,R_excise_retail_price_base,R_excise_retail_price_base,Tax structure: Retail price used as base of ad valorem component in ad valorem or mixed excise regime (or retail price exclusive of VAT),,,pending_verification
+structure,gho,indicator,legacy,R_excise_specific_reliance,R_excise_specific_reliance,Tax structure: Greater reliance on specific tax in mixed excise regime,,,pending_verification
+structure,gho,indicator,legacy,R_excise_type,R_excise_type,Tax structure: Type of excise tax applied,,,pending_verification
+structure,gho,indicator,legacy,R_excise_uniform_varied,R_excise_uniform_varied,Tax structure: Uniform excise tax,,,pending_verification
+structure,gho,indicator,legacy,R_min_price_policy,R_min_price_policy,Tobacco tax structure: A minimum price policy is implemented,,,pending_verification
+structure,gho,indicator,legacy,TOBACCO_MPOWER_R_TAXSTRUCTURE,TOBACCO_MPOWER_R_TAXSTRUCTURE,Tobacco Raise taxes: Tobacco tax structure,,,pending_verification
+structure,sdg,indicator,unsdg,11.3.2,11.3.2,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,,,pending_verification
+structure,sdg,series,unsdg,SG_URB_CSPART,11.3.2,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,,,pending_verification
+structured,gho,indicator,legacy,SCSUD_NSS,SCSUD_NSS,"Substance use disorders service coverage, non-structured services",,,pending_verification
+structured,gho,indicator,legacy,SCSUD_NSSPROGRESS,SCSUD_NSSPROGRESS,"Substance use disorders service coverage, non-structured services progress",,,pending_verification

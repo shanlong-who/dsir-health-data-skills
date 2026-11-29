@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+prison_b20_clinicalrep,gho,indicator,legacy,PRISON_B20_CLINICALREP,PRISON_B20_CLINICALREP,In-prison clinical health records,,,pending_verification
+prison_b3_delivhealthcare,gho,indicator,legacy,PRISON_B3_DELIVHEALTHCARE,PRISON_B3_DELIVHEALTHCARE,Agencies responsible for delivering prison healthcare,,,pending_verification
+prison_b9_1_dentists_ratio,gho,indicator,legacy,PRISON_B9_1_DENTISTS_RATIO,PRISON_B9_1_DENTISTS_RATIO,Dentists in prisons (FTEs per 1000 prisoners),,,pending_verification
+prison_b9_1_nurses_ratio,gho,indicator,legacy,PRISON_B9_1_NURSES_RATIO,PRISON_B9_1_NURSES_RATIO,Nurses in prisons (FTEs per 1000 prisoners),,,pending_verification
+prison_b9_1_phychiatrists_ratio,gho,indicator,legacy,PRISON_B9_1_PHYCHIATRISTS_RATIO,PRISON_B9_1_PHYCHIATRISTS_RATIO,Psychiatrists in prisons (FTEs per 1000 prisoners),,,pending_verification
+prison_b9_1_physicians_ratio,gho,indicator,legacy,PRISON_B9_1_PHYSICIANS_RATIO,PRISON_B9_1_PHYSICIANS_RATIO,Physicians in prisons (FTEs per 1000 prisoners),,,pending_verification
+prison_b9_staff_ratio,gho,indicator,legacy,PRISON_B9_STAFF_RATIO,PRISON_B9_STAFF_RATIO,Healthcare staff in prisons (FTEs per 1000 prisoners),,,pending_verification
+prison_c16_labtests,gho,indicator,legacy,PRISON_C16_LABTESTS,PRISON_C16_LABTESTS,In-prison laboratory tests,,,pending_verification
+prison_c8_condoms,gho,indicator,legacy,PRISON_C8_CONDOMS,PRISON_C8_CONDOMS,In-prison condoms free of charge,,,pending_verification
+prison_c8_needles,gho,indicator,legacy,PRISON_C8_NEEDLES,PRISON_C8_NEEDLES,In-prison needles free of charge,,,pending_verification
+prison_d3_deaths_covid_mrate,gho,indicator,legacy,PRISON_D3_DEATHS_COVID_MRATE,PRISON_D3_DEATHS_COVID_MRATE,In-prison COVID-19 mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+prison_d3_deaths_drug_mrate,gho,indicator,legacy,PRISON_D3_DEATHS_DRUG_MRATE,PRISON_D3_DEATHS_DRUG_MRATE,In-prison drug overdose mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+prison_d3_deaths_suicide_mrate,gho,indicator,legacy,PRISON_D3_DEATHS_SUICIDE_MRATE,PRISON_D3_DEATHS_SUICIDE_MRATE,In-prison suicide mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+prison_d3_deaths_tot,gho,indicator,legacy,PRISON_D3_DEATHS_TOT,PRISON_D3_DEATHS_TOT,In-prison total deaths,,,pending_verification
+prison_d4_cancer_diag_tot,gho,indicator,legacy,PRISON_D4_CANCER_DIAG_TOT,PRISON_D4_CANCER_DIAG_TOT,In-prison cancer diagnosis (number of diagnoses),,,pending_verification
+prison_d4_cardiovasc_diag_tot,gho,indicator,legacy,PRISON_D4_CARDIOVASC_DIAG_TOT,PRISON_D4_CARDIOVASC_DIAG_TOT,In-prison cardiovascular disease diagnosis (number of diagnoses),,,pending_verification
+prison_d4_covid_tot,gho,indicator,legacy,PRISON_D4_COVID_TOT,PRISON_D4_COVID_TOT,In-prison COVID-19 diagnosis (number of diagnoses),,,pending_verification
+prison_d4_diabetes_diag_tot,gho,indicator,legacy,PRISON_D4_DIABETES_DIAG_TOT,PRISON_D4_DIABETES_DIAG_TOT,In-prison diabetes mellitus diagnosis (number of diagnoses),,,pending_verification
+prison_d4_hepb_diag_tot,gho,indicator,legacy,PRISON_D4_HEPB_DIAG_TOT,PRISON_D4_HEPB_DIAG_TOT,In-prison Hepatitis B diagnosis (number of diagnoses),,,pending_verification
+prison_d4_hepc_diag_tot,gho,indicator,legacy,PRISON_D4_HEPC_DIAG_TOT,PRISON_D4_HEPC_DIAG_TOT,In-prison Hepatitis C diagnosis (number of diagnoses),,,pending_verification
+prison_d4_hiv_diag_tot,gho,indicator,legacy,PRISON_D4_HIV_DIAG_TOT,PRISON_D4_HIV_DIAG_TOT,In-prison HIV diagnosis (number of diagnoses),,,pending_verification
+prison_d4_mdrtb_diag_tot,gho,indicator,legacy,PRISON_D4_MDRTB_DIAG_TOT,PRISON_D4_MDRTB_DIAG_TOT,In-prison MDR-TB diagnosis (number of diagnoses),,,pending_verification
+prison_d4_mh_diag_tot,gho,indicator,legacy,PRISON_D4_MH_DIAG_TOT,PRISON_D4_MH_DIAG_TOT,In-prison mental disorder diagnosis (number of diagnoses),,,pending_verification
+prison_d4_sti_diag_tot,gho,indicator,legacy,PRISON_D4_STI_DIAG_TOT,PRISON_D4_STI_DIAG_TOT,In-prison STIs diagnosis (number of diagnoses),,,pending_verification
+prison_d4_sud_diag_tot,gho,indicator,legacy,PRISON_D4_SUD_DIAG_TOT,PRISON_D4_SUD_DIAG_TOT,In-prison active drug use diagnosis (number of diagnoses),,,pending_verification
+prison_d4_tb_diag_tot,gho,indicator,legacy,PRISON_D4_TB_DIAG_TOT,PRISON_D4_TB_DIAG_TOT,In-prison TB diagnosis (number of diagnoses),,,pending_verification
+prison_f1_alcohol_tot,gho,indicator,legacy,PRISON_F1_ALCOHOL_TOT,PRISON_F1_ALCOHOL_TOT,"In-prison people who drink/drank alcohol (number of prisoners, in the last 12 months)",,,pending_verification
+prison_f1_bmi25_tot,gho,indicator,legacy,PRISON_F1_BMI25_TOT,PRISON_F1_BMI25_TOT,In-prison people who have BMI >= 25 (number of prisoners who are overweight),,,pending_verification
+prison_f1_bmi30_tot,gho,indicator,legacy,PRISON_F1_BMI30_TOT,PRISON_F1_BMI30_TOT,In-prison people who have BMI >= 30 (number of prisoners who are obese),,,pending_verification
+prison_f1_drugusers_tot,gho,indicator,legacy,PRISON_F1_DRUGUSERS_TOT,PRISON_F1_DRUGUSERS_TOT,"In-prison people who use/have used drugs (number of prisoners, in the last 12 months)",,,pending_verification
+prison_f1_exercise_tot,gho,indicator,legacy,PRISON_F1_EXERCISE_TOT,PRISON_F1_EXERCISE_TOT,In-prison people who regularly exercise for a minimum of 150 minutes/week (number of prisoners),,,pending_verification
+prison_f1_injectdrugusers_tot,gho,indicator,legacy,PRISON_F1_INJECTDRUGUSERS_TOT,PRISON_F1_INJECTDRUGUSERS_TOT,"In-prison people who inject/have injected drugs (number of prisoners, over the last 12 months)",,,pending_verification
+prison_f1_tobacco_tot,gho,indicator,legacy,PRISON_F1_TOBACCO_TOT,PRISON_F1_TOBACCO_TOT,In-prison people who currently use tobacco (number of prisoners),,,pending_verification
+prisoners,gho,indicator,legacy,PRISON_A2_PRISIONERS_N,PRISON_A2_PRISIONERS_N,Number of prisoners,,,pending_verification
+prisoners,gho,indicator,legacy,PRISON_A2_PRISIONERS_PER100KPOP,PRISON_A2_PRISIONERS_PER100KPOP,Number of prisoners (per 100 000 inhabitants),,,pending_verification
+prisoners,gho,indicator,legacy,PRISON_B9_1_DENTISTS_RATIO,PRISON_B9_1_DENTISTS_RATIO,Dentists in prisons (FTEs per 1000 prisoners),,,pending_verification
+prisoners,gho,indicator,legacy,PRISON_B9_1_NURSES_RATIO,PRISON_B9_1_NURSES_RATIO,Nurses in prisons (FTEs per 1000 prisoners),,,pending_verification
+prisoners,gho,indicator,legacy,PRISON_B9_1_PHYCHIATRISTS_RATIO,PRISON_B9_1_PHYCHIATRISTS_RATIO,Psychiatrists in prisons (FTEs per 1000 prisoners),,,pending_verification
+prisoners,gho,indicator,legacy,PRISON_B9_1_PHYSICIANS_RATIO,PRISON_B9_1_PHYSICIANS_RATIO,Physicians in prisons (FTEs per 1000 prisoners),,,pending_verification
+prisoners,gho,indicator,legacy,PRISON_B9_STAFF_RATIO,PRISON_B9_STAFF_RATIO,Healthcare staff in prisons (FTEs per 1000 prisoners),,,pending_verification
+prisoners,gho,indicator,legacy,PRISON_F1_ALCOHOL_TOT,PRISON_F1_ALCOHOL_TOT,"In-prison people who drink/drank alcohol (number of prisoners, in the last 12 months)",,,pending_verification
+prisoners,gho,indicator,legacy,PRISON_F1_BMI25_TOT,PRISON_F1_BMI25_TOT,In-prison people who have BMI >= 25 (number of prisoners who are overweight),,,pending_verification
+prisoners,gho,indicator,legacy,PRISON_F1_BMI30_TOT,PRISON_F1_BMI30_TOT,In-prison people who have BMI >= 30 (number of prisoners who are obese),,,pending_verification
+prisoners,gho,indicator,legacy,PRISON_F1_DRUGUSERS_TOT,PRISON_F1_DRUGUSERS_TOT,"In-prison people who use/have used drugs (number of prisoners, in the last 12 months)",,,pending_verification
+prisoners,gho,indicator,legacy,PRISON_F1_EXERCISE_TOT,PRISON_F1_EXERCISE_TOT,In-prison people who regularly exercise for a minimum of 150 minutes/week (number of prisoners),,,pending_verification
+prisoners,gho,indicator,legacy,PRISON_F1_INJECTDRUGUSERS_TOT,PRISON_F1_INJECTDRUGUSERS_TOT,"In-prison people who inject/have injected drugs (number of prisoners, over the last 12 months)",,,pending_verification
+prisoners,gho,indicator,legacy,PRISON_F1_TOBACCO_TOT,PRISON_F1_TOBACCO_TOT,In-prison people who currently use tobacco (number of prisoners),,,pending_verification
+prisons,gho,indicator,legacy,PRISON_B9_1_DENTISTS_RATIO,PRISON_B9_1_DENTISTS_RATIO,Dentists in prisons (FTEs per 1000 prisoners),,,pending_verification
+prisons,gho,indicator,legacy,PRISON_B9_1_NURSES_RATIO,PRISON_B9_1_NURSES_RATIO,Nurses in prisons (FTEs per 1000 prisoners),,,pending_verification
+prisons,gho,indicator,legacy,PRISON_B9_1_PHYCHIATRISTS_RATIO,PRISON_B9_1_PHYCHIATRISTS_RATIO,Psychiatrists in prisons (FTEs per 1000 prisoners),,,pending_verification
+prisons,gho,indicator,legacy,PRISON_B9_1_PHYSICIANS_RATIO,PRISON_B9_1_PHYSICIANS_RATIO,Physicians in prisons (FTEs per 1000 prisoners),,,pending_verification
+prisons,gho,indicator,legacy,PRISON_B9_STAFF_RATIO,PRISON_B9_STAFF_RATIO,Healthcare staff in prisons (FTEs per 1000 prisoners),,,pending_verification
+privacy,gho,indicator,legacy,GOE_Q030_3,GOE_Q030_3,Providing guidance on privacy and security,,,pending_verification
+privacy,gho,indicator,legacy,GOE_Q170,GOE_Q170,To protect privacy of personally identifiable data of individuals irrespective of whether it is paper or digital format,,,pending_verification
+privacy,gho,indicator,legacy,GOE_Q171,GOE_Q171,To protect the privacy of individuals' health-related data held in electronic format as an EHR,,,pending_verification
+privacy,gho,indicator,legacy,GOE_Q201,GOE_Q201,Privacy and security laws need to be in place,,,pending_verification
+private,gho,indicator,legacy,GDO_q12x2x1x1_1PRV,GDO_q12x2x1x1_1PRV,Majority provider of dementia carer training and education (Private sector),,,pending_verification
+private,gho,indicator,legacy,GDO_q12x2x1x1_2PRV,GDO_q12x2x1x1_2PRV,Majority provider of psycho-social supports for dementia carers (Private sector),,,pending_verification
+private,gho,indicator,legacy,GDO_q12x2x1x1_3PRV,GDO_q12x2x1x1_3PRV,Majority provider of respite care for dementia carers (Private sector),,,pending_verification
+private,gho,indicator,legacy,GDO_q12x2x1x1_4PRV,GDO_q12x2x1x1_4PRV,Majority provider of information on legal rights for dementia carers (Private sector),,,pending_verification
+private,gho,indicator,legacy,GDO_q12x2x1x1_5PRV,GDO_q12x2x1x1_5PRV,Majority provider of information on financial benefits/social protection for dementia carers (Private sector),,,pending_verification
+private,gho,indicator,legacy,GDO_q5x1x1_8,GDO_q5x1x1_8,Identification of different sectors in dementia care coordination (Private sector),,,pending_verification
+private,gho,indicator,legacy,GDO_q8x4_1,GDO_q8x4_1,"Majority provider of diagnostic services in community for dementia [public, private]",,,pending_verification

@@ -1,0 +1,74 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+making,sdg,indicator,unsdg,14.c.1,14.c.1,"Number of countries making progress in ratifying, accepting and implementing through legal, policy and institutional frameworks, ocean-related instruments that implement international law, as reflected in the United Nations Convention on the Law of the Sea, for the conservation and sustainable use of the oceans and their resources",,,pending_verification
+making,sdg,indicator,unsdg,16.7.2,16.7.2,"Proportion of population who believe decision-making is inclusive and responsive, by sex, age, disability and population group",,,pending_verification
+making,sdg,series,unsdg,IU_DMK_ICRS,16.7.2,Proportion of population who believe decision-making is inclusive and responsive (%),,,pending_verification
+making,sdg,series,unsdg,IU_DMK_INCL,16.7.2,Proportion of population who believe decision-making is inclusive (%),,,pending_verification
+making,sdg,series,unsdg,IU_DMK_RESP,16.7.2,Proportion of population who believe decision-making is responsive (%),,,pending_verification
+malaria,ghe,cause,xmart,220,220,Malaria,,,pending_verification
+malaria,gho,indicator,xmart,CH_19,CH_19,National policy/guideline on the management of childhood malaria,,,pending_verification
+malaria,gho,indicator,xmart,CH_20,CH_20,National policy/guidelines recommends parasitological confirmation of malaria before treatment,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA001,MALARIA001,Malaria - number of reported deaths,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA002,MALARIA002,Estimated number of malaria cases,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA003,MALARIA003,Estimated number of malaria deaths,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA004,MALARIA004,Number of under-five deaths from malaria,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA005,MALARIA005,Malaria incidence per 100 000 population,,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_ACT_TREATED,MALARIA_ACT_TREATED,Number of malaria cases treated with artemisinin-based combination therapies (ACTs),,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_ACT_TREATED,MALARIA_ACT_TREATED,Number of malaria cases treated with artemisinin-based combination therapies (ACTs),,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_CASES_TYPE,MALARIA_CASES_TYPE,Number of malaria cases,,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_CONF_CASES,MALARIA_CONF_CASES,Number of confirmed malaria cases,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_CONF_CASES,MALARIA_CONF_CASES,Number of confirmed malaria cases,,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_EST_CASES,MALARIA_EST_CASES,Estimated number of malaria cases,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_EST_CASES,MALARIA_EST_CASES,Estimated number of malaria cases,,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_EST_DEATHS,MALARIA_EST_DEATHS,Estimated number of malaria deaths,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_EST_DEATHS,MALARIA_EST_DEATHS,Estimated number of malaria deaths,,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_EST_INCIDENCE,MALARIA_EST_INCIDENCE,Malaria incidence (per 1000 population at risk),,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_EST_INCIDENCE,MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_EST_MORTALITY,MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_EST_MORTALITY,MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_IMPORTED,MALARIA_IMPORTED,Number of imported malaria cases,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_IMPORTED,MALARIA_IMPORTED,Number of imported malaria cases,,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_INDIG,MALARIA_INDIG,Number of indigenous malaria cases,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_INDIG,MALARIA_INDIG,Number of indigenous malaria cases,,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_INDIG_STATUS,MALARIA_INDIG_STATUS,Status of indigenous malaria cases,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_INDIG_STATUS,MALARIA_INDIG_STATUS,Status of indigenous malaria cases,,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_IPTP3_COVERAGE,MALARIA_IPTP3_COVERAGE,Pregnant women attending antenatal careÂ  at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%),,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_IPTP3_COVERAGE,MALARIA_IPTP3_COVERAGE,Pregnant women attending antenatal care  at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%),,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_IRS_COVERAGE,MALARIA_IRS_COVERAGE,Number of people protected from malaria by indoor residual spraying (IRS),,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_IRS_COVERAGE,MALARIA_IRS_COVERAGE,Number of people protected from malaria by indoor residual spraying (IRS),,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_ITN_USE,MALARIA_ITN_USE,Malaria ITN use: Population in malaria-endemic areas who slept under an insecticide-treated bed net (ITN) the previous night (%),,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_MICR_POS,MALARIA_MICR_POS,Number of malaria positive cases by microscopy,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_MICR_POS,MALARIA_MICR_POS,Number of malaria positive cases by microscopy,,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_MICR_TEST,MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_MICR_TEST,MALARIA_MICR_TEST,Number of malaria suspects examined by microscopy,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_NMCP_CALCULATIONS,MALARIA_NMCP_CALCULATIONS,Domestic Expenditure on Malaria,,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_PF_INDIG,MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_PF_INDIG,MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_PRES_CASES,MALARIA_PRES_CASES,Number of presumed malaria cases,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_PRES_CASES,MALARIA_PRES_CASES,Number of presumed malaria cases,,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_PV_INDIG,MALARIA_PV_INDIG,Number of indigenous P. vivax malaria cases,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_PV_INDIG,MALARIA_PV_INDIG,Number of indigenous P. vivax malaria cases,,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_RDT_POS,MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_RDT_POS,MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_RDT_TEST,MALARIA_RDT_TEST,Number of malaria suspects examined by rapid diagnostic test (RDT),,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_RDT_TEST,MALARIA_RDT_TEST,Number of malaria suspects examined by rapid diagnostic test (RDT),,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_SUSPECTS,MALARIA_SUSPECTS,Number of suspected malaria cases,,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_SUSPECTS,MALARIA_SUSPECTS,Number of suspected malaria cases,,,pending_verification
+malaria,gho,indicator,xmart,MALARIA_TOTAL_CASES,MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_TOTAL_CASES,MALARIA_TOTAL_CASES,Total number of  malaria cases (presumed + confirmed cases),,,pending_verification
+malaria,gho,indicator,legacy,MALARIA_TREATMENT_COVERAGE,MALARIA_TREATMENT_COVERAGE,Malaria treatment coverage (%),,,pending_verification
+malaria,gho,indicator,legacy,MDG_0000000016,MDG_0000000016,Deaths due to malaria (per 100 000 population),,,pending_verification
+malaria,gho,indicator,xmart,MN_IPT_MDLP,MN_IPT_MDLP,Proportion of women aged 15–49 years who received intermittent preventive treatment for malaria during last pregnancy,,,pending_verification
+malaria,gho,indicator,xmart,SDGMALARIA,SDGMALARIA,Malaria incident cases per 1000 persons per year (SDG 3.3.3),,,pending_verification
+malaria,gho,indicator,legacy,SDGMALARIA,SDGMALARIA,Malaria incidence (per 1 000 population at risk),,,pending_verification
+malaria,gho,indicator,xmart,WCAH_U5FHSM,WCAH_U5FHSM,Proportion of children under five years of age who had a fever and who had a finger or heel stick for malaria testing,,,pending_verification
+malaria,gho,indicator,legacy,WHS2_152,WHS2_152,Deaths due to malaria (per 100 000 population),,,pending_verification
+malaria,gho,indicator,legacy,WHS2_164,WHS2_164,Distribution of causes of death among children aged <5 years (%) - Malaria,,,pending_verification
+malaria,gho,indicator,legacy,WHS3_48,WHS3_48,Malaria - number of reported confirmed cases,,,pending_verification
+malaria,sdg,indicator,unsdg,3.3.3,3.3.3,"Malaria incidence per 1,000 population",,,pending_verification
+malaria,sdg,series,unsdg,SH_STA_MALR,3.3.3,"Malaria incidence per 1,000 population at risk (per 1,000 population)",sdg_malaria,sdg_malaria,published
+malaria001,gho,indicator,legacy,MALARIA001,MALARIA001,Malaria - number of reported deaths,,,pending_verification
+malaria002,gho,indicator,legacy,MALARIA002,MALARIA002,Estimated number of malaria cases,,,pending_verification

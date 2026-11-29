@@ -1,0 +1,60 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+stds,ghe,cause,xmart,40,40,STDs excluding HIV,,,pending_verification
+stds,ghe,cause,xmart,90,90,Other STDs,,,pending_verification
+stenting,gho,indicator,legacy,NCD_CCS_coronary,NCD_CCS_coronary,General availability of coronary bypass or stenting in the public health system,,,pending_verification
+steps,gho,indicator,legacy,NCD_CCS_PM3_Surv,NCD_CCS_PM3_Surv,Has a STEPS survey or a comprehensive health examination survey every 5 years,,,pending_verification
+sterilization,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+sterilization,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+steroid,gho,indicator,legacy,NCD_CCS_Steroid,NCD_CCS_Steroid,General availability of steroid inhalers in the public health sector,,,pending_verification
+sti,gho,indicator,legacy,HHS_LAWPOLICY,HHS_LAWPOLICY,"HIV, Hepatitis, and STI-related laws and policies",,,pending_verification
+sti_chlamydia_cases_num,gho,indicator,legacy,STI_CHLAMYDIA_CASES_NUM,STI_CHLAMYDIA_CASES_NUM,Reported cases of chlamydia (number),,,pending_verification
+sti_chlamydia_incidence_per1000,gho,indicator,legacy,STI_CHLAMYDIA_INCIDENCE_PER1000,STI_CHLAMYDIA_INCIDENCE_PER1000,Incident cases of chlamydia in individuals (per 1000),,,pending_verification
+sti_chlamydia_incidentcases,gho,indicator,legacy,STI_CHLAMYDIA_INCIDENTCASES,STI_CHLAMYDIA_INCIDENTCASES,Incident cases of chlamydia in individuals (in thousands),,,pending_verification
+sti_chlamydia_prevalence_per100,gho,indicator,legacy,STI_CHLAMYDIA_PREVALENCE_PER100,STI_CHLAMYDIA_PREVALENCE_PER100,Prevalence of chlamydia in individuals (%),,,pending_verification
+sti_chlamydia_prevalentcases,gho,indicator,legacy,STI_CHLAMYDIA_PREVALENTCASES,STI_CHLAMYDIA_PREVALENTCASES,Prevalent cases of chlamydia in individuals (in thousands),,,pending_verification
+sti_gonorrhea_cases_num,gho,indicator,legacy,STI_GONORRHEA_CASES_NUM,STI_GONORRHEA_CASES_NUM,Reported cases of gonorrhea (number),,,pending_verification
+sti_gonorrhoea_incidence_per1000,gho,indicator,legacy,STI_GONORRHOEA_INCIDENCE_PER1000,STI_GONORRHOEA_INCIDENCE_PER1000,Incident cases of gonorrhoea in individuals (per 1000),,,pending_verification
+sti_gonorrhoea_incidentcases,gho,indicator,legacy,STI_GONORRHOEA_INCIDENTCASES,STI_GONORRHOEA_INCIDENTCASES,Incident cases of gonorrhoea in individuals (in thousands),,,pending_verification
+sti_gonorrhoea_prevalence_per100,gho,indicator,legacy,STI_GONORRHOEA_PREVALENCE_PER100,STI_GONORRHOEA_PREVALENCE_PER100,Prevalence of gonorrhoea in individuals (%),,,pending_verification
+sti_gonorrhoea_prevalentcases,gho,indicator,legacy,STI_GONORRHOEA_PREVALENTCASES,STI_GONORRHOEA_PREVALENTCASES,Prevalent cases of gonorrhoea in individuals (in thousands),,,pending_verification
+sti_syphilis_cases_num,gho,indicator,legacy,STI_SYPHILIS_CASES_NUM,STI_SYPHILIS_CASES_NUM,Reported cases of syphilis (number),,,pending_verification
+sti_syphilis_incidence_per1000,gho,indicator,legacy,STI_SYPHILIS_INCIDENCE_PER1000,STI_SYPHILIS_INCIDENCE_PER1000,Incident rate of active syphilis (per 1000),,,pending_verification
+sti_syphilis_incidentcases,gho,indicator,legacy,STI_SYPHILIS_INCIDENTCASES,STI_SYPHILIS_INCIDENTCASES,Incident cases of active syphilis in 15-49 year olds (in thousands),,,pending_verification
+sti_syphilis_prevalence_per100,gho,indicator,legacy,STI_SYPHILIS_PREVALENCE_PER100,STI_SYPHILIS_PREVALENCE_PER100,Prevalence of active syphilis in 15-49 year olds (%),,,pending_verification
+sti_syphilis_prevalentcases,gho,indicator,legacy,STI_SYPHILIS_PREVALENTCASES,STI_SYPHILIS_PREVALENTCASES,Prevalent cases of active syphilis (in thousands),,,pending_verification
+sti_trichomoniasis_incidence_per1000,gho,indicator,legacy,STI_TRICHOMONIASIS_INCIDENCE_PER1000,STI_TRICHOMONIASIS_INCIDENCE_PER1000,Incident cases of trichomoniasis in individuals (per 1000),,,pending_verification
+sti_trichomoniasis_incidentcases,gho,indicator,legacy,STI_TRICHOMONIASIS_INCIDENTCASES,STI_TRICHOMONIASIS_INCIDENTCASES,Incident cases of trichomoniasis in individuals (in thousands),,,pending_verification
+sti_trichomoniasis_prevalence_per100,gho,indicator,legacy,STI_TRICHOMONIASIS_PREVALENCE_PER100,STI_TRICHOMONIASIS_PREVALENCE_PER100,Prevalence of trichomoniasis in individuals (%),,,pending_verification
+sti_trichomoniasis_prevalentcases,gho,indicator,legacy,STI_TRICHOMONIASIS_PREVALENTCASES,STI_TRICHOMONIASIS_PREVALENTCASES,Prevalent cases of trichomoniasis in individuals (in thousands),,,pending_verification
+sti_urethral_cases_num,gho,indicator,legacy,STI_URETHRAL_CASES_NUM,STI_URETHRAL_CASES_NUM,Reported cases of urethral discharge among men (number),,,pending_verification
+stick,gho,indicator,xmart,WCAH_U5FHSM,WCAH_U5FHSM,Proportion of children under five years of age who had a fever and who had a finger or heel stick for malaria testing,,,pending_verification
+sticks,gho,indicator,legacy,R_admin_duty_free_allowance,R_admin_duty_free_allowance,"Tax administration: If duty free imports are limited, duty free allowance (number of cigarette sticks)",,,pending_verification
+stillbirth,gho,indicator,xmart,WHOSIS_000014,WHOSIS_000014,Stillbirth rate (per 1000 total births),,,pending_verification
+stillbirth,gho,indicator,legacy,WHOSIS_000014,WHOSIS_000014,Stillbirth rate (per 1000 total births),,,pending_verification
+stis,gho,indicator,legacy,PRISON_D4_STI_DIAG_TOT,PRISON_D4_STI_DIAG_TOT,In-prison STIs diagnosis (number of diagnoses),,,pending_verification
+stis,gho,indicator,xmart,RH_18,RH_18,"National policies/guidelines on sexually transmitted infections (STIs) diagnoses, treatment and counselling",,,pending_verification
+stockholm,sdg,series,unsdg,SG_HAZ_CMRSTHOLM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Stockholm Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+stockouts,gho,indicator,xmart,2022_HH_3.4.5,2022_HH_3.4.5,Continuity of services for clinical bacteriology labs - mechanism to report stockouts,,,pending_verification
+stocks,sdg,indicator,unsdg,14.4.1,14.4.1,Proportion of fish stocks within biologically sustainable levels,,,pending_verification
+stocks,sdg,series,unsdg,DT_DOD_DECT_GN_ZS,17.13.1,External debt stocks as a proportion of GNI (%),,,pending_verification
+stocks,sdg,series,unsdg,ER_H2O_FWTL,14.4.1,Proportion of fish stocks within biologically sustainable levels (not overexploited) (%),,,pending_verification
+stomach,ghe,cause,xmart,640,640,Stomach cancer,,,pending_verification
+stool,gho,indicator,legacy,HWWS_2,HWWS_2,Handwashing with soap after cleaning child's stool (%),,,pending_verification
+stored,sdg,series,unsdg,ER_GRF_ANIMRCNTN,2.5.1,Number of local breeds for which sufficient genetic resources are stored for reconstitution,,,pending_verification
+stored,sdg,series,unsdg,ER_GRF_ANIMRCNTN_TRB,2.5.1,Number of transboundary breeds for which sufficient genetic resources are stored for reconstitution,,,pending_verification
+stored,sdg,series,unsdg,ER_GRF_PLNTSTOR,2.5.1,Plant genetic resources accessions stored ex situ (number),,,pending_verification
+storm,gho,indicator,xmart,2022_EV_6.1.17,2022_EV_6.1.17,"Have risk assessments been conducted? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+storm,gho,indicator,xmart,2022_EV_6.2.17,2022_EV_6.2.17,"Are there legislation and/or regulation and policies to mitigate risks? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+strategic,gho,indicator,xmart,AD_07,AD_07,Strategic plan exists for adolescent health and well-being,,,pending_verification
+strategic,gho,indicator,xmart,CH_07,CH_07,Strategic plan exists for child health,,,pending_verification
+strategic,gho,indicator,xmart,MN_07,MN_07,Strategic plan exists for maternal and newborn health,,,pending_verification
+strategic,gho,indicator,legacy,PATIENTSAFETY_STRATEGICOBJECTIVEAGGREGATE,PATIENTSAFETY_STRATEGICOBJECTIVEAGGREGATE,Patient safety strategic objective (%),,,pending_verification
+strategic,gho,indicator,xmart,RH_07,RH_07,Strategic plan exists for sexual and reproductive health,,,pending_verification
+strategic,gho,indicator,xmart,VAW_inhealthpolicy,VAW_inhealthpolicy,Existence of a national health sector plan or policy that includes VAW as a strategic priority,,,pending_verification
+strategic,gho,indicator,legacy,WCO_STAFFING_GPW13_NUM,WCO_STAFFING_GPW13_NUM,WCO staffing under each GPW13 strategic priority,,,pending_verification
+strategic,sdg,series,unsdg,ER_BDY_ABT2NP,15.9.1,Countries that established national targets in accordance with Aichi Biodiversity Target 2 of the Strategic Plan for Biodiversity 2011-2020 in their National Biodiversity Strategy and Action Plans (1 = YES; 0 = NO),,,pending_verification
+strategic,sdg,series,unsdg,ER_IAS_NBSAP,15.8.1,"National Biodiversity Strategy and Action Plan (NBSAP) targets alignment to Aichi Biodiversity target 9 set out in the Strategic Plan for Biodiversity 2011-2020 (1 = YES, 0 = NO)",,,pending_verification
+strategic,sdg,series,unsdg,ER_IAS_NBSAPP,15.8.1,Proportion of countries with National Biodiversity Strategy and Action Plan (NBSAP) targets alignment to Aichi Biodiversity target 9 set out in the Strategic Plan for Biodiversity 2011-2020 (%),,,pending_verification
+strategies,gho,indicator,xmart,2022_OH_2.6,2022_OH_2.6,"Is your country’s national planning on AMR integrated with other existing action plans or, strategies?",,,pending_verification
+strategies,gho,indicator,xmart,2022_OH_2.6.1,2022_OH_2.6.1,"[One Health Strategy or One Health mechanism] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+strategies,gho,indicator,xmart,2022_OH_2.6.2,2022_OH_2.6.2,"[Water, Sanitation and Hygiene (WASH)] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification

@@ -1,0 +1,73 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+between,gho,indicator,legacy,GOE_Q174,GOE_Q174,Which allows for the sharing of personal and health data between research entities,,,pending_verification
+between,gho,indicator,legacy,GOE_Q203,GOE_Q203,Lack of integration between various health services,,,pending_verification
+between,gho,indicator,legacy,LIFE_0000000029,LIFE_0000000029,nMx - age-specific death rate between ages x and x+n,,,pending_verification
+between,gho,indicator,legacy,LIFE_0000000030,LIFE_0000000030,nqx - probability of dying between ages x and x+n,,,pending_verification
+between,gho,indicator,legacy,LIFE_0000000032,LIFE_0000000032,ndx - number of people dying between ages x and x+n,,,pending_verification
+between,gho,indicator,legacy,LIFE_0000000033,LIFE_0000000033,nLx - person-years lived between ages x and x+n,,,pending_verification
+between,gho,indicator,legacy,MDG_0000000001,MDG_0000000001,Infant mortality rate (probability of dying between birth and age 1 per 1000 live births),,,pending_verification
+between,gho,indicator,legacy,NCDMORT3070,NCDMORT3070,"Probability (%) of dying between age 30 and exact age 70 from any of cardiovascular disease, cancer, diabetes, or chronic respiratory disease",,,pending_verification
+between,gho,indicator,xmart,TB_e_inc_change_1520_prct,TB_e_inc_change_1520_prct,Percent of change in incidence rate between 2015 and 2024,,,pending_verification
+between,gho,indicator,xmart,TB_e_mort_change_1520_prct,TB_e_mort_change_1520_prct,change in number of TB deaths between 2015 and 2024,,,pending_verification
+between,gho,indicator,legacy,WCO_DISTRIBUTION_INTANDLOC_PER100,WCO_DISTRIBUTION_INTANDLOC_PER100,Gender distribution between international and local WCO staff,,,pending_verification
+between,gho,indicator,legacy,WHOSIS_000004,WHOSIS_000004,Adult mortality rate (probability of dying between 15 and 60 years per 1000 population),,,pending_verification
+beverage,gho,indicator,legacy,SA_0000001398,SA_0000001398,"Alcohol, consumption of pure alcohol by type of beverage (%)",,,pending_verification
+beverage,gho,indicator,legacy,SA_0000001398_ARCHIVED,SA_0000001398_ARCHIVED,"Alcohol, consumption of pure alcohol by type of beverage (%)",,,pending_verification
+beverage,gho,indicator,legacy,SA_0000001400,SA_0000001400,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), by beverage type",,,pending_verification
+beverage,gho,indicator,legacy,SA_0000001503,SA_0000001503,Alcoholic beverage legally defined,,,pending_verification
+beverage,gho,indicator,legacy,SA_0000001503_ARCHIVED,SA_0000001503_ARCHIVED,Alcoholic beverage legally defined,,,pending_verification
+beverage,gho,indicator,legacy,SA_0000001781,SA_0000001781,"15-years old any alcoholic beverage consumed in past 12 months, (%)",,,pending_verification
+beverage,gho,indicator,legacy,SA_0000001781_ARCHIVED,SA_0000001781_ARCHIVED,"15-years old any alcoholic beverage consumed in past 12 months, (%)",,,pending_verification
+beverage,gho,indicator,legacy,SA_0000001783,SA_0000001783,"15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+beverage,gho,indicator,legacy,SA_0000001783_ARCHIVED,SA_0000001783_ARCHIVED,"15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+beverage,gho,indicator,legacy,SA_0000001784,SA_0000001784,"15-years old, any alcoholic beverage consumed at least once a week, (%)",,,pending_verification
+beverage,gho,indicator,legacy,SA_0000001784_ARCHIVED,SA_0000001784_ARCHIVED,"15-years old, any alcoholic beverage consumed at least once a week, (%)",,,pending_verification
+beverage,gho,indicator,legacy,SA_0000001786,SA_0000001786,"13-15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+beverage,gho,indicator,legacy,SA_0000001786_ARCHIVED,SA_0000001786_ARCHIVED,"13-15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+beverage,gho,indicator,legacy,TAXBEV_ABV,TAXBEV_ABV,"Alcohol content in beverage in percent of volume, (alcohol by volume) (ABV %)",,,pending_verification
+beverage,gho,indicator,legacy,TAXBEV_ADVALOREMBASE,TAXBEV_ADVALOREMBASE,Base for ad valorem excise tax on beverage,,,pending_verification
+beverage,gho,indicator,legacy,TAXBEV_AFFORD_GDP,TAXBEV_AFFORD_GDP,GDP per capita to purchase a volume of beverage (%),,,pending_verification
+beverage,gho,indicator,legacy,TAXBEV_AFFORD_LESS,TAXBEV_AFFORD_LESS,Beverage has become less affordable since last survey year,,,pending_verification
+beverage,gho,indicator,legacy,TAXBEV_ALCOHOLBASEDTIERED,TAXBEV_ALCOHOLBASEDTIERED,"If tiered on the beverage, the tiers are alcohol-based",,,pending_verification
+beverage,gho,indicator,legacy,TAXBEV_EXCISE_AUTOADJUST,TAXBEV_EXCISE_AUTOADJUST,Automatic adjustment of specific excise on beverage,,,pending_verification
+beverage,gho,indicator,legacy,TAXBEV_EXCISE_TYPE,TAXBEV_EXCISE_TYPE,Type of excise tax applied on beverage,,,pending_verification
+beverage,gho,indicator,legacy,TAXBEV_EXCISE_UNIFORMTIERED_ALCOHOLIC,TAXBEV_EXCISE_UNIFORMTIERED_ALCOHOLIC,Uniform or tiered excise tax system applied on alcoholic beverage,,,pending_verification
+beverage,gho,indicator,legacy,TAXBEV_EXCISE_UNIFORMTIERED_NONALCOHOLIC,TAXBEV_EXCISE_UNIFORMTIERED_NONALCOHOLIC,Uniform or tiered excise tax system applied on non-alcoholic beverage,,,pending_verification
+beverage,gho,indicator,legacy,TAXBEV_MINSPECEXCISETAX,TAXBEV_MINSPECEXCISETAX,Minimum specific excise tax applied on the beverage,,,pending_verification
+beverage,gho,indicator,legacy,TAXBEV_PRICE,TAXBEV_PRICE,Beverage price,,,pending_verification
+beverage,gho,indicator,legacy,TAXBEV_SUGARBASEDTIERED,TAXBEV_SUGARBASEDTIERED,"If tiered on the beverage, the tiers are sugar-content-based",,,pending_verification
+beverage,gho,indicator,legacy,TAXBEV_SUGARCONTENT,TAXBEV_SUGARCONTENT,Sugar-content of beverage (g/100ml),,,pending_verification
+beverages,gho,indicator,xmart,AD_23_c,AD_23_c,National policy/law designating an appropriate minimum age for purchase or consumption of alcoholic beverages,,,pending_verification
+beverages,gho,indicator,legacy,NCD_CCS_SSBTAX,NCD_CCS_SSBTAX,Existence of tax on sugar-sweetened beverages,,,pending_verification
+beverages,gho,indicator,legacy,SA_0000001523,SA_0000001523,"Prices for alcoholic beverages (average, US$)",,,pending_verification
+beverages,gho,indicator,legacy,SA_0000001523_ARCHIVED,SA_0000001523_ARCHIVED,"Prices for alcoholic beverages (average, US$)",,,pending_verification
+beverages,gho,indicator,legacy,SA_0000001546,SA_0000001546,Excise tax as a per cent of the retail price of alcoholic beverages,,,pending_verification
+beverages,gho,indicator,legacy,SA_0000001546_ARCHIVED,SA_0000001546_ARCHIVED,Excise tax as a per cent of the retail price of alcoholic beverages,,,pending_verification
+beverages,gho,indicator,legacy,SA_0000001550,SA_0000001550,Excise tax on alcoholic beverages,,,pending_verification
+beverages,gho,indicator,legacy,SA_0000001550_ARCHIVED,SA_0000001550_ARCHIVED,Excise tax on alcoholic beverages,,,pending_verification
+beverages,gho,indicator,legacy,SA_0000001732,SA_0000001732,New types of alcoholic beverages emerging,,,pending_verification
+beverages,gho,indicator,legacy,SA_0000001732_ARCHIVED,SA_0000001732_ARCHIVED,New types of alcoholic beverages emerging,,,pending_verification
+beverages,gho,indicator,legacy,SA_0000001794,SA_0000001794,Licensing required for exports of alcoholic beverages,,,pending_verification
+beverages,gho,indicator,legacy,SA_0000001795,SA_0000001795,Licensing required for imports of alcoholic beverages,,,pending_verification
+beverages,gho,indicator,legacy,SA_0000001796,SA_0000001796,Licensing required for wholesale/distribution of alcoholic beverages,,,pending_verification
+beverages,gho,indicator,legacy,SA_0000001800,SA_0000001800,Monopoly on exports of alcoholic beverages,,,pending_verification
+beverages,gho,indicator,legacy,SA_0000001801,SA_0000001801,Monopoly on imports of alcoholic beverages,,,pending_verification
+beverages,gho,indicator,legacy,SA_0000001802,SA_0000001802,Monopoly on wholesale /distribution of alcoholic beverages,,,pending_verification
+beverages,gho,indicator,legacy,SA_0000001817,SA_0000001817,Tax incentives for production of other alcoholic beverages,,,pending_verification
+beverages,gho,indicator,legacy,TAXBEV_EARMARKEDEXCISETAX,TAXBEV_EARMARKEDEXCISETAX,Use of earmarked excise tax on beverages,,,pending_verification
+beverages,gho,indicator,legacy,TAXBEV_EXCISE,TAXBEV_EXCISE,Excise taxes on beverages (%),,,pending_verification
+beverages,gho,indicator,legacy,TAXBEV_EXCISE_APPLIED_YN,TAXBEV_EXCISE_APPLIED_YN,Excise taxes are applied on beverages,,,pending_verification
+beverages,gho,indicator,legacy,TAXBEV_IMPORTDUTIES,TAXBEV_IMPORTDUTIES,Import duties on beverages (%),,,pending_verification
+beverages,gho,indicator,legacy,TAXBEV_OTHERTAXES,TAXBEV_OTHERTAXES,Other taxes on beverages (%),,,pending_verification
+beverages,gho,indicator,legacy,TAXBEV_TOTALTAXES,TAXBEV_TOTALTAXES,Total taxes on beverages (%),,,pending_verification
+beverages,gho,indicator,legacy,TAXBEV_VATSALES,TAXBEV_VATSALES,Value-added/sales tax on beverages (%),,,pending_verification
+beverages,gho,indicator,legacy,TAXBEV_VATSPECIAL_YN,TAXBEV_VATSPECIAL_YN,Special VAT (or sales tax) rate on non-alcoholic beverages (different from the standard VAT rate),,,pending_verification
+bfearly,gho,indicator,legacy,bfearly,bfearly,to be retired,,,pending_verification
+biennial,sdg,series,unsdg,EN_BITR_REP,13.2.1,Number of countries with biennial transparency reports (Number),,,pending_verification
+biennial,sdg,series,unsdg,EN_BITR_REP_DV,13.b.1,Number of least developed countries and small island developing States with biennial transparency reports (Number),,,pending_verification
+big,gho,indicator,legacy,GOE_Q196,GOE_Q196,Country has national policy or strategy regulating the use of big data in the health sector,,,pending_verification
+big,gho,indicator,legacy,GOE_Q197,GOE_Q197,Country has national policy or strategy regulating the use of big data by private companies,,,pending_verification
+big,gho,indicator,legacy,GOE_Q202,GOE_Q202,Research into new analytical methods needs occur to meet the challenges of working with big data,,,pending_verification
+bilateral,sdg,series,unsdg,DC_FIN_CLIMB,13.a.1,"Climate-specific financial support provided via bilateral, regional and other channels, by type of support (Billions of current United States dollars)",,,pending_verification
+biliary,ghe,cause,xmart,1246,1246,Gallbladder and biliary diseases,,,pending_verification
+biliary,ghe,cause,xmart,752,752,Gallbladder and biliary tract cancer,,,pending_verification

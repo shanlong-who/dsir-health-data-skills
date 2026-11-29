@@ -1,0 +1,77 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+cable,gho,indicator,legacy,SA_0000001508,SA_0000001508,Advertising restrictions on cable television,,,pending_verification
+cable,gho,indicator,legacy,SA_0000001508_ARCHIVED,SA_0000001508_ARCHIVED,Advertising restrictions on cable television,,,pending_verification
+cable,gho,indicator,legacy,SA_0000001517,SA_0000001517,Restrictions on product placement on cable television,,,pending_verification
+cable,gho,indicator,legacy,SA_0000001517_ARCHIVED,SA_0000001517_ARCHIVED,Restrictions on product placement on cable television,,,pending_verification
+caesarean,gho,indicator,xmart,MN_20,MN_20,National policy/guideline on caesarean section,,,pending_verification
+caesarean,gho,indicator,xmart,WHS4_115,WHS4_115,Births by caesarean section (%),,,pending_verification
+caesarean,gho,indicator,legacy,WHS4_115,WHS4_115,Births by caesarean section (%),,,pending_verification
+caesarean,gho,indicator,legacy,csection,csection,Births by caesarean section (in the two or three years preceding the survey) (%),,,pending_verification
+caesarean,gho,indicator,legacy,csection5,csection5,Births by caesarean section (in the five years preceding the survey) (%),,,pending_verification
+calendar,gho,indicator,legacy,HIV_POSITIVITY,HIV_POSITIVITY,Percentage of HIV-positive results returned to people in the calendar year,,,pending_verification
+calendar,sdg,indicator,unsdg,3.5.2,3.5.2,Alcohol per capita consumption (aged 15 years and older) within a calendar year in litres of pure alcohol,,,pending_verification
+calendar,sdg,series,unsdg,SH_ALC_CONSPT,3.5.2,Alcohol consumption per capita (aged 15 years and older) within a calendar year (litres of pure alcohol),,,pending_verification
+calmette,gho,indicator,xmart,WHS4_543,WHS4_543,Baccille Calmette Guérin (BCG) immunization coverage among 1-year-olds (%),,,pending_verification
+calories,gho,indicator,legacy,SA_0000001733,SA_0000001733,"Consumer information about calories, additives, etc on containers",,,pending_verification
+calories,gho,indicator,legacy,SA_0000001733_ARCHIVED,SA_0000001733_ARCHIVED,"Consumer information about calories, additives, etc on containers",,,pending_verification
+camera,gho,indicator,legacy,DEVICES11,DEVICES11,Total density per million population: Gamma camera or Nuclear medicine,,,pending_verification
+camp_airtime,gho,indicator,legacy,Camp_airtime,Camp_airtime,Process evaluation was employed to assess implementation,,,pending_verification
+camp_aud_research,gho,indicator,legacy,Camp_aud_research,Camp_aud_research,Formative research was conducted,,,pending_verification
+camp_eval_impact,gho,indicator,legacy,Camp_eval_impact,Camp_eval_impact,Outcome evaluation was employed to assess effectiveness,,,pending_verification
+camp_gov_prog,gho,indicator,legacy,Camp_gov_prog,Camp_gov_prog,Campaign was part of a comprehensive tobacco control programme,,,pending_verification
+camp_mat_tested,gho,indicator,legacy,Camp_mat_tested,Camp_mat_tested,Campaign was pre-tested,,,pending_verification
+camp_media_monitor,gho,indicator,legacy,Camp_media_monitor,Camp_media_monitor,Process evaluation was employed to assess implementation of the campaign,,,pending_verification
+camp_media_planning,gho,indicator,legacy,Camp_media_planning,Camp_media_planning,Campaign utilized media planning,,,pending_verification
+camp_nat,gho,indicator,legacy,Camp_nat,Camp_nat,At least one national mass media campaign ran during the survey period,,,pending_verification
+camp_news,gho,indicator,legacy,Camp_news,Camp_news,Earned media/public relations were used to promote the campaign,,,pending_verification
+camp_tv_radio,gho,indicator,legacy,Camp_tv_radio,Camp_tv_radio,Campaign aired on television and/or radio,,,pending_verification
+campaign,gho,indicator,legacy,Camp_gov_prog,Camp_gov_prog,Campaign was part of a comprehensive tobacco control programme,,,pending_verification
+campaign,gho,indicator,legacy,Camp_mat_tested,Camp_mat_tested,Campaign was pre-tested,,,pending_verification
+campaign,gho,indicator,legacy,Camp_media_monitor,Camp_media_monitor,Process evaluation was employed to assess implementation of the campaign,,,pending_verification
+campaign,gho,indicator,legacy,Camp_media_planning,Camp_media_planning,Campaign utilized media planning,,,pending_verification
+campaign,gho,indicator,legacy,Camp_nat,Camp_nat,At least one national mass media campaign ran during the survey period,,,pending_verification
+campaign,gho,indicator,legacy,Camp_news,Camp_news,Earned media/public relations were used to promote the campaign,,,pending_verification
+campaign,gho,indicator,legacy,Camp_tv_radio,Camp_tv_radio,Campaign aired on television and/or radio,,,pending_verification
+campaign,gho,indicator,legacy,GDO_q13x1,GDO_q13x1,Existence of at least one functioning dementia awareness campaign,,,pending_verification
+campaign,gho,indicator,legacy,GDO_q13x1x1,GDO_q13x1x1,Implementation level [national/subnational] of dementia awareness campaign,,,pending_verification
+campaign,gho,indicator,legacy,GDO_q13x3,GDO_q13x3,Existence of at least one functioning risk reduction campaign,,,pending_verification
+campaign,gho,indicator,legacy,GDO_q13x3x1,GDO_q13x3x1,Implementation level [national/subnational] of dementia risk reduction campaign,,,pending_verification
+campaigns,gho,indicator,legacy,E18_csr_anti_tobacco_media,E18_csr_anti_tobacco_media,"Ban on tobacco companies funding or making contributions (including in-kind contributions) to smoking prevention media campaigns, including those directed at youth",,,pending_verification
+campaigns,gho,indicator,legacy,TOBACCO_MPOWER_W3_MASSMEDIA,TOBACCO_MPOWER_W3_MASSMEDIA,Tobacco Warning: W3 anti-tobacco mass-media campaigns,,,pending_verification
+campaigns,gho,indicator,legacy,W-MM_Group,W-MM_Group,Anti-tobacco mass media campaigns,,,pending_verification
+can,gho,indicator,legacy,GDO_q16x1x2_2,GDO_q16x1x2_2,Data used to routinely monitor people with dementia can be disaggregated,,,pending_verification
+can,gho,indicator,legacy,GOE_Q178,GOE_Q178,Individuals have the legal right to specify which health-related data from their EHR can be shared with health professionals of their choice,,,pending_verification
+can,sdg,indicator,unsdg,4.5.1,4.5.1,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",,,pending_verification
+can,sdg,series,unsdg,SG_CPA_OFDI,17.5.1,"Number of countries with an outward investment promotion scheme which can benefit developing countries, including LDCs (1 = YES, 0 = NO)",,,pending_verification
+cancer,ghe,cause,xmart,630,630,Oesophagus cancer,,,pending_verification
+cancer,ghe,cause,xmart,640,640,Stomach cancer,,,pending_verification
+cancer,ghe,cause,xmart,660,660,Liver cancer,,,pending_verification
+cancer,ghe,cause,xmart,661,661,Liver cancer secondary to hepatitis B,,,pending_verification
+cancer,ghe,cause,xmart,662,662,Liver cancer secondary to hepatitis C,,,pending_verification
+cancer,ghe,cause,xmart,663,663,Liver cancer secondary to alcohol use,,,pending_verification
+cancer,ghe,cause,xmart,664,664,Other liver cancer,,,pending_verification
+cancer,ghe,cause,xmart,670,670,Pancreas cancer,,,pending_verification
+cancer,ghe,cause,xmart,692,692,Non-melanoma skin cancer,,,pending_verification
+cancer,ghe,cause,xmart,700,700,Breast cancer,,,pending_verification
+cancer,ghe,cause,xmart,710,710,Cervix uteri cancer,,,pending_verification
+cancer,ghe,cause,xmart,720,720,Corpus uteri cancer,,,pending_verification
+cancer,ghe,cause,xmart,730,730,Ovary cancer,,,pending_verification
+cancer,ghe,cause,xmart,740,740,Prostate cancer,,,pending_verification
+cancer,ghe,cause,xmart,742,742,Testicular cancer,,,pending_verification
+cancer,ghe,cause,xmart,745,745,Kidney cancer,,,pending_verification
+cancer,ghe,cause,xmart,750,750,Bladder cancer,,,pending_verification
+cancer,ghe,cause,xmart,752,752,Gallbladder and biliary tract cancer,,,pending_verification
+cancer,ghe,cause,xmart,753,753,Larynx cancer,,,pending_verification
+cancer,ghe,cause,xmart,754,754,Thyroid cancer,,,pending_verification
+cancer,gho,indicator,legacy,CANCERSURVIVAL_BREASTCANCER,CANCERSURVIVAL_BREASTCANCER,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",,,pending_verification
+cancer,gho,indicator,legacy,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,"Childhood cancer survival for lymphoid leukaemia, age-standardized 5-year net survival (%)",,,pending_verification
+cancer,gho,indicator,xmart,CC_22_i,CC_22_i,Screening for cervical cancer provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+cancer,gho,indicator,legacy,NCDMORT3070,NCDMORT3070,"Probability (%) of dying between age 30 and exact age 70 from any of cardiovascular disease, cancer, diabetes, or chronic respiratory disease",,,pending_verification
+cancer,gho,indicator,legacy,NCD_CCS_BowelCancer,NCD_CCS_BowelCancer,General availability of colon cancer screening at the primary health care level,,,pending_verification
+cancer,gho,indicator,legacy,NCD_CCS_BreastCancer,NCD_CCS_BreastCancer,General availability of breast cancer screening (by palpation or mammogram) at the primary health care level,,,pending_verification
+cancer,gho,indicator,legacy,NCD_CCS_CANCER_DEPT,NCD_CCS_CANCER_DEPT,General availability of cancer centres or cancer departments at tertiary level in the public sector,,,pending_verification
+cancer,gho,indicator,legacy,NCD_CCS_CANCER_GUIDE,NCD_CCS_CANCER_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of cancer,,,pending_verification
+cancer,gho,indicator,xmart,NCD_CCS_CERVICALCANCERPGMCVG,NCD_CCS_CERVICALCANCERPGMCVG,Proportion of women aged 20-49 who report they were screened for cervical cancer,,,pending_verification
+cancer,gho,indicator,legacy,NCD_CCS_CancerPlan,NCD_CCS_CancerPlan,Existence of operational policy/strategy/action plan for cancer,,,pending_verification
+cancer,gho,indicator,legacy,NCD_CCS_CancerRegNational,NCD_CCS_CancerRegNational,Existence of population-based cancer registry,,,pending_verification
+cancer,gho,indicator,legacy,NCD_CCS_PBCR,NCD_CCS_PBCR,Existence of population-based cancer registry,,,pending_verification

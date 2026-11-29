@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+health,sdg,series,unsdg,SH_LGR_ACSRHEC7,5.6.2,"(S.2.C.7) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 7: Emergency Contraception (%)",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHEC8,5.6.2,"(S.3.C.8) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 8: Sexuality Education Curriculum Laws (%)",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHEC9,5.6.2,"(S.3.C.9) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 9: Sexuality Education Curriculum Topics (%)",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHES1,5.6.2,"(S.1) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Section 1: Maternity Care (%)",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHES2,5.6.2,"(S.2) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Section 2: Contraceptive and Family Planning (%)",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHES3,5.6.2,"(S.3) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Section 3: Sexuality Education (%)",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHES4,5.6.2,"(S.4) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Section 4: HIV and HPV (%)",,,pending_verification
+health,sdg,series,unsdg,SH_MED_DEN,3.c.1,"Health worker density, by type of occupation (per 10,000 population)",,,pending_verification
+health,sdg,series,unsdg,SH_MED_HWRKDIS,3.c.1,"Health worker distribution, by sex and type of occupation (%)",,,pending_verification
+health,sdg,series,unsdg,SH_OOP_XPD_EARNNET40,3.8.2,"Proportion of the population with positive out-of-pocket household expenditure on health exceeding 40% of household discretionary budget, by location, quintile, type of household and characteristics of the head of household (%)",,,pending_verification
+health,sdg,series,unsdg,SH_STA_BRTC,3.1.2,Proportion of births attended by skilled health personnel (%),sba,,published
+health,sdg,series,unsdg,VC_DSR_HFDN,11.5.3,Number of destroyed or damaged health facilities attributed to disasters (number),,,pending_verification
+health,sdg,series,unsdg,VC_DSR_HSDN,11.5.3,Number of disruptions to health services attributed to disasters (number),,,pending_verification
+health_facilities_post_rape_care,gho,indicator,legacy,HEALTH_FACILITIES_POST_RAPE_CARE,HEALTH_FACILITIES_POST_RAPE_CARE,Proportion of health facilities that provide comprehensive post-rape care as per WHO guidelines,,,pending_verification
+health_promoting_cities,gho,indicator,legacy,HEALTH_PROMOTING_CITIES,HEALTH_PROMOTING_CITIES,"Proportion of cities, municipalities and localities in regional Healthy City networks that are health-promoting",,,pending_verification
+healthcare,gho,indicator,xmart,AGE_GS_PALLIATIVE,AGE_GS_PALLIATIVE,"Percentage of countries with policy, legislation, strategy, or programme to support the integration of palliative care services into the structure and financing of national healthcare systems at all levels of care",,,pending_verification
+healthcare,gho,indicator,legacy,HEALTHCARE_GREENHOUSE_GAS_EMISSION,HEALTHCARE_GREENHOUSE_GAS_EMISSION,Healthcare sector greenhouse gas emissions,,,pending_verification
+healthcare,gho,indicator,legacy,ORALHEALTH_DENTALHEALTHCARE_EXP_PERCAP,ORALHEALTH_DENTALHEALTHCARE_EXP_PERCAP,Per capita expenditure on dental healthcare (US$),,,pending_verification
+healthcare,gho,indicator,legacy,ORALHEALTH_DENTALHEALTHCARE_EXP_TOTAL,ORALHEALTH_DENTALHEALTHCARE_EXP_TOTAL,Total expenditure on dental healthcare in million (US$),,,pending_verification
+healthcare,gho,indicator,legacy,PRISON_B17_INVOLVEMENT,PRISON_B17_INVOLVEMENT,In-prison patient involvement in healthcare planning and reform,,,pending_verification
+healthcare,gho,indicator,legacy,PRISON_B3_DELIVHEALTHCARE,PRISON_B3_DELIVHEALTHCARE,Agencies responsible for delivering prison healthcare,,,pending_verification
+healthcare,gho,indicator,legacy,PRISON_B9_STAFF_RATIO,PRISON_B9_STAFF_RATIO,Healthcare staff in prisons (FTEs per 1000 prisoners),,,pending_verification
+healthcare,sdg,series,unsdg,SP_PSR_OSATIS_HLTH,16.6.2,Proportion of population who say that overall they are satisfied with the quality of healthcare services (%),,,pending_verification
+healthcare,sdg,series,unsdg,SP_PSR_SATIS_HLTH,16.6.2,"Proportion of population satisfied with their last experience of public services, healthcare services (%)",,,pending_verification
+healthcare_greenhouse_gas_emission,gho,indicator,legacy,HEALTHCARE_GREENHOUSE_GAS_EMISSION,HEALTHCARE_GREENHOUSE_GAS_EMISSION,Healthcare sector greenhouse gas emissions,,,pending_verification
+healthier,gho,indicator,xmart,HPOP_HEALTHIER,HPOP_HEALTHIER,Overall HPOP Population healthier,,,pending_verification
+healthier,gho,indicator,xmart,HPOP_HEALTHIER_CONTRIBUTION,HPOP_HEALTHIER_CONTRIBUTION,Overall HPOP Population healthier,,,pending_verification
+healthier,gho,indicator,xmart,HPOP_HEALTHIER_PERCENT,HPOP_HEALTHIER_PERCENT,Population healthier (Percent),,,pending_verification
+healthier,gho,indicator,xmart,OVERALL_HPOP_HEALTHIER,OVERALL_HPOP_HEALTHIER,Overall Population healthier,,,pending_verification
+healthier,gho,indicator,xmart,OVERALL_HPOP_HEALTHIER_CONTRIBUTION,OVERALL_HPOP_HEALTHIER_CONTRIBUTION,Overall Population healthier,,,pending_verification
+healthier,gho,indicator,xmart,OVERALL_HPOP_HEALTHIER_PERCENT,OVERALL_HPOP_HEALTHIER_PERCENT,Overall Population healthier (Percent),,,pending_verification
+healthworkforce,gho,indicator,legacy,TRAD_MED_HWF_DENSITY,TRAD_MED_HWF_DENSITY,"Traditional, Complementary, and Integrative Medicine Healthworkforce Density (per 10,000 population)",,,pending_verification
+healthworkforce,gho,indicator,legacy,TRAD_MED_HWF_DIST,TRAD_MED_HWF_DIST,"Traditional, Complementary, and Integrative Medicine Healthworkforce Distribution",,,pending_verification
+healthy,gho,indicator,xmart,2022_AH_4.7.1.d,2022_AH_4.7.1.d,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Specific resistance phenotypes (e.g. ESBL producing indicator E. coli obtained from healthy animals in key food producing species)],,,pending_verification
+healthy,gho,indicator,xmart,AGE_YLD,AGE_YLD,Years of healthy life lost due to disability (YLD),,,pending_verification
+healthy,gho,indicator,legacy,GHE_YLDNUM,GHE_YLDNUM,Years of healthy life lost due to disability (YLDs),,,pending_verification
+healthy,gho,indicator,legacy,GHE_YLDRATE,GHE_YLDRATE,Years of healthy life lost due to disability (YLDs) (per 100 000 population),,,pending_verification
+healthy,gho,indicator,legacy,HEALTH_PROMOTING_CITIES,HEALTH_PROMOTING_CITIES,"Proportion of cities, municipalities and localities in regional Healthy City networks that are health-promoting",,,pending_verification
+healthy,gho,indicator,legacy,LEPTO_YLD,LEPTO_YLD,Years of healthy life lost to disability (YLDs) due to leptospirosis,,,pending_verification
+healthy,gho,indicator,legacy,LEPTO_YLD100K,LEPTO_YLD100K,Years of healthy life lost to disability (YLDs) (per 100 000 population) due to leptospirosis,,,pending_verification
+healthy,gho,indicator,legacy,NCD_CCS_PRICE_SUBS,NCD_CCS_PRICE_SUBS,Existence of price subsidies for healthy foods,,,pending_verification
+healthy,gho,indicator,xmart,WHOSIS_000002,WHOSIS_000002,Healthy life expectancy at birth (years),hale,,published
+healthy,gho,indicator,legacy,WHOSIS_000002,WHOSIS_000002,Healthy life expectancy (HALE) at birth (years),,,pending_verification
+healthy,gho,indicator,xmart,WHOSIS_000007,WHOSIS_000007,Healthy life expectancy (HALE) at age 60 (years),,,pending_verification
+healthy,gho,indicator,legacy,WHOSIS_000007,WHOSIS_000007,Healthy life expectancy (HALE) at age 60 (years),,,pending_verification
+hearing,ghe,cause,xmart,1080,1080,Other hearing loss,,,pending_verification
+hearing,gho,indicator,xmart,AGE_HEARING,AGE_HEARING,Prevalence of hearing impairments in older people,,,pending_verification
+hearing,gho,indicator,legacy,NCD_CCS_HearingPlan,NCD_CCS_HearingPlan,Existence of operational policy/strategy/action plan for hearing health,,,pending_verification
+heart,ghe,cause,xmart,1110,1110,Rheumatic heart disease,,,pending_verification
+heart,ghe,cause,xmart,1120,1120,Hypertensive heart disease,,,pending_verification
+heart,ghe,cause,xmart,1130,1130,Ischaemic heart disease,,,pending_verification
+heart,ghe,cause,xmart,1440,1440,Congenital heart anomalies,,,pending_verification
+heart,ghe,selection,xmart,death_rate,1130,Ischaemic heart disease crude death rate,ghe_ihd,,published
+heart,ghe,selection,xmart,deaths,1130,Ischaemic heart disease deaths,ghe_ihd,,published
+heart,gho,indicator,legacy,NCD_CCS_rheum,NCD_CCS_rheum,Provision for secondary prevention of rheumatic fever and rheumatic heart disease in more than 50% of public sector health facilities,,,pending_verification
+heart,gho,indicator,legacy,NCD_CCS_rheumfollowup,NCD_CCS_rheumfollowup,Has systems for follow-up/recall to deliver long-term penicillin prophylaxis to patients with rheumatic fever and rheumatic heart disease,,,pending_verification
+heart,gho,indicator,legacy,NCD_CCS_rheumreg,NCD_CCS_rheumreg,Existence of a register of patients who had rheumatic fever and rheumatic heart disease,,,pending_verification
+heart,gho,indicator,legacy,SA_0000001425,SA_0000001425,"Age-standardized DALYs, ischaemic heart disease, per 100,000",,,pending_verification
+heart,gho,indicator,legacy,SA_0000001444,SA_0000001444,"Age-standardized death rates, ischaemic heart disease, per 100,000",,,pending_verification
+heat,ghe,cause,xmart,1560,1560,"Fire, heat and hot substances",,,pending_verification
+heavy,gho,indicator,legacy,SA_0000001415_ARCHIVED,SA_0000001415_ARCHIVED,"Alcohol, heavy episodic drinking (population) past 30 days (%)",,,pending_verification
+heavy,gho,indicator,legacy,SA_0000001416,SA_0000001416,"Alcohol, heavy episodic drinking (15+), drinkers only, past 30 days (%), age-standardized",,,pending_verification

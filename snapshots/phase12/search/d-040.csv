@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+donors,sdg,indicator,unsdg,17.2.1,17.2.1,"Net official development assistance, total and to least developed countries, as a proportion of the Organization for Economic Cooperation and Development (OECD) Development Assistance Committee donors’ gross national income (GNI)",,,pending_verification
+donors,sdg,series,unsdg,DC_ODA_LDCG,17.2.1,"Net official development assistance (ODA) to LDCs as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+donors,sdg,series,unsdg,DC_ODA_LLDCG,17.2.1,"Net official development assistance (ODA) to landlocked developing countries as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+donors,sdg,series,unsdg,DC_ODA_SIDSG,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+donors,sdg,series,unsdg,DC_ODA_TOTG,17.2.1,"Net official development assistance (ODA) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+donors,sdg,series,unsdg,DC_ODA_TOTGGE,17.2.1,"Official development assistance (ODA) as a percentage of OECD-DAC donors' GNI on grant equivalent basis, by donor countries (%)",,,pending_verification
+donors,sdg,series,unsdg,SG_STT_NSDSFDDNR,17.18.3,Countries with national statistical plans with funding from donors (1 = YES; 0 = NO),,,pending_verification
+dose,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,Persons vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+dose,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,Percentage of total population vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+dose,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,Persons vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+dose,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,Percentage of total population vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+dose,gho,indicator,xmart,HEP_HBV_BIRTH_DOSE_COVERAGE,HEP_HBV_BIRTH_DOSE_COVERAGE,Hepatitis B birth dose vaccination coverage,,,pending_verification
+dose,gho,indicator,xmart,MCV2,MCV2,Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%),mcv2,,published
+dose,gho,indicator,legacy,MCV2,MCV2,Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+dose,gho,indicator,xmart,MN_HEPB_BD,MN_HEPB_BD,Hepatitis B first dose vaccine given within 24 hours after birth (%),,,pending_verification
+dose,gho,indicator,legacy,NCD_CCS_LIS_AML_COMBO,NCD_CCS_LIS_AML_COMBO,General availability of Fixed dose combination avail (lisinopril + amlodipine) in the public health sector,,,pending_verification
+dose,gho,indicator,legacy,NCD_CCS_LIS_HYDRO_COMBO,NCD_CCS_LIS_HYDRO_COMBO,General availability of Fixed dose combination avail (lisinopril + hydrochlorothiazide) in the public health sector,,,pending_verification
+dose,gho,indicator,legacy,NCD_CCS_TEL_AML_COMBO,NCD_CCS_TEL_AML_COMBO,General availability of Fixed dose combination avail (telmisartan + amlodipine) in the public health sector,,,pending_verification
+dose,gho,indicator,legacy,NCD_CCS_TEL_HYDRO_COMBO,NCD_CCS_TEL_HYDRO_COMBO,General availability of Fixed dose combination avail (telmisartan + hydrochlorothiazide) in the public health sector,,,pending_verification
+dose,gho,indicator,xmart,PCV3,PCV3,Pneumococcal conjugate 3rd dose (PCV3) immunization coverage among 1 year olds (%),pcv3,pcv3,published
+dose,gho,indicator,legacy,PCV3,PCV3,Pneumococcal conjugate second or third-dose vaccines (PCVc) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+dose,gho,indicator,legacy,ROTAC,ROTAC,Rotavirus vaccines completed dose (RotaC) immunization coverage among 1-year-olds (%),,,pending_verification
+dose,gho,indicator,legacy,VACCINECOVERAGE_DTP1,VACCINECOVERAGE_DTP1,Diphtheria tetanus toxoid and pertussis first-dose (DTP1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+dose,gho,indicator,legacy,VACCINECOVERAGE_IPV1,VACCINECOVERAGE_IPV1,Inactivated first-dose polio vaccine (IPV1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+dose,gho,indicator,legacy,WHS4_100,WHS4_100,Diphtheria tetanus toxoid and pertussis third-dose  (DTP3) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+dose,gho,indicator,legacy,WHS4_544,WHS4_544,Polio vaccine: inactivated second or third-dose polio vaccine (IPVc) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+dose,gho,indicator,legacy,WHS8_110,WHS8_110,Measles-containing-vaccine first-dose (MCV1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+dose,sdg,series,unsdg,SH_ACS_HPV,3.b.1,Proportion of the target population who received the final dose of human papillomavirus (HPV) vaccine (%),,,pending_verification
+dose,sdg,series,unsdg,SH_ACS_MCV2,3.b.1,Proportion of the target population who received measles-containing-vaccine second-dose (MCV2) (%),,,pending_verification
+dose,sdg,series,unsdg,SH_ACS_PCV3,3.b.1,Proportion of the target population who received a 3rd dose of pneumococcal conjugate (PCV3) vaccine (%),,,pending_verification
+doses,gho,indicator,xmart,CANUT_TDC_VitA,CANUT_TDC_VitA,Proportion of 6 to 59 month-olds receiving two doses of vitamin A,,,pending_verification
+doses,gho,indicator,xmart,COVID_VACCINE_TOTAL_VACCINATIONS,COVID_VACCINE_TOTAL_VACCINATIONS,Total COVID-19 vaccine doses administered,,,pending_verification
+doses,gho,indicator,xmart,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,Total COVID-19 vaccine doses administered per 100 population,,,pending_verification
+doses,gho,indicator,xmart,MALARIA_IPTP3_COVERAGE,MALARIA_IPTP3_COVERAGE,Pregnant women attending antenatal careÂ  at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%),,,pending_verification
+doses,gho,indicator,legacy,MALARIA_IPTP3_COVERAGE,MALARIA_IPTP3_COVERAGE,Pregnant women attending antenatal care  at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%),,,pending_verification
+doses,gho,indicator,xmart,SDGHPVRECEIVED,SDGHPVRECEIVED,Percentage of 15 years old girls received the recommended doses of HPV vaccine,,,pending_verification
+doses,sdg,series,unsdg,SH_ACS_DTP3,3.b.1,Proportion of the target population who received 3 doses of diphtheria-tetanus-pertussis (DTP3) vaccine (%),,,pending_verification
+dots,gho,indicator,legacy,MDG_0000000022,MDG_0000000022,Tuberculosis detection rate under DOTS (%),,,pending_verification
+dots,gho,indicator,legacy,MDG_0000000024,MDG_0000000024,Tuberculosis treatment success under DOTS (%),,,pending_verification
+dots,gho,indicator,legacy,WHS3_54,WHS3_54,Number of reported cases of tuberculosis (DOTS),,,pending_verification
+down,ghe,cause,xmart,1430,1430,Down syndrome,,,pending_verification
+down,gho,indicator,legacy,ORALHEALTH_DENTALAMALGAMPHASEDOWN,ORALHEALTH_DENTALAMALGAMPHASEDOWN,Measures to phase down the use of dental amalgam,,,pending_verification
+dp_dod_dld2_cr_cg_z1,sdg,series,unsdg,DP_DOD_DLD2_CR_CG_Z1,17.13.1,"Gross public sector debt, Central Government, as a proportion of GDP (%)",,,pending_verification
+dptv,gho,indicator,legacy,dptv,dptv,DTP3 immunization coverage among one-year-olds (%),,,pending_verification
+dr,gho,indicator,legacy,TB_cc_prct_DRTB,TB_cc_prct_DRTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DR-TB.,,,pending_verification
+dracunculiasis,gho,indicator,legacy,NTD_2,NTD_2,Dracunculiasis certification status of countries at the beginning of the year,,,pending_verification
+dracunculiasis,gho,indicator,legacy,NTD_3,NTD_3,Annual incidence of dracunculiasis cases,,,pending_verification
+dracunculiasis,gho,indicator,legacy,NTD_DRACASES,NTD_DRACASES,Dracunculiasis cases,,,pending_verification
+drank,gho,indicator,legacy,PRISON_F1_ALCOHOL_TOT,PRISON_F1_ALCOHOL_TOT,"In-prison people who drink/drank alcohol (number of prisoners, in the last 12 months)",,,pending_verification
+drawn,sdg,series,unsdg,SG_PLN_PRVNDI,17.15.1,Proportion of project objectives of new development interventions drawn from country-led result frameworks - data by provider (%),,,pending_verification
+drawn,sdg,series,unsdg,SG_PLN_PRVRICTRY,17.15.1,Proportion of results indicators drawn from country-led results frameworks - data by provider (%),,,pending_verification
+drawn,sdg,series,unsdg,SG_PLN_RECNDI,17.15.1,Proportion of project objectives in new development interventions drawn from country-led result frameworks - data by recipient (%),,,pending_verification
+drawn,sdg,series,unsdg,SG_PLN_RECRICTRY,17.15.1,Proportion of results indicators drawn from country-led results frameworks - data by recipient (%),,,pending_verification
+drift,gho,indicator,xmart,2022_EV_6.1.14,2022_EV_6.1.14,"Have risk assessments been conducted? [Overspray, drift, and leaching following pesticide applications ]",,,pending_verification
+drift,gho,indicator,xmart,2022_EV_6.1.15,2022_EV_6.1.15,"Have risk assessments been conducted? [Dust, drift, and leaching following fertilizer applications]",,,pending_verification
+drift,gho,indicator,xmart,2022_EV_6.2.14,2022_EV_6.2.14,"Are there legislation and/or regulation and policies to mitigate risks? [Overspray, drift, and leaching following pesticide applications ]",,,pending_verification
+drift,gho,indicator,xmart,2022_EV_6.2.15,2022_EV_6.2.15,"Are there legislation and/or regulation and policies to mitigate risks? [Dust, drift, and leaching following fertilizer applications]",,,pending_verification
+drink,gho,indicator,legacy,PRISON_F1_ALCOHOL_TOT,PRISON_F1_ALCOHOL_TOT,"In-prison people who drink/drank alcohol (number of prisoners, in the last 12 months)",,,pending_verification
+drink,gho,indicator,legacy,RS_204,RS_204,Existence of a national drink-driving law,,,pending_verification
+drink,gho,indicator,legacy,RS_205,RS_205,Definition of drink-driving by BAC,,,pending_verification
+drink,gho,indicator,legacy,SA_0000001464,SA_0000001464,"Cautions and arrests for drink-driving, per 100,000 population",,,pending_verification

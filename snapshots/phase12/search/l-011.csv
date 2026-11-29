@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+lepto_daly100k,gho,indicator,legacy,LEPTO_DALY100K,LEPTO_DALY100K,Disability-adjusted life years (DALYs) (per 100 000 population) due to leptospirosis,,,pending_verification
+lepto_morbidity,gho,indicator,legacy,LEPTO_MORBIDITY,LEPTO_MORBIDITY,Estimated leptospirosis incidence (per 100 000 population),,,pending_verification
+lepto_mortality,gho,indicator,legacy,LEPTO_MORTALITY,LEPTO_MORTALITY,Estimated leptospirosis deaths (per 100 000 population),,,pending_verification
+lepto_yld,gho,indicator,legacy,LEPTO_YLD,LEPTO_YLD,Years of healthy life lost to disability (YLDs) due to leptospirosis,,,pending_verification
+lepto_yld100k,gho,indicator,legacy,LEPTO_YLD100K,LEPTO_YLD100K,Years of healthy life lost to disability (YLDs) (per 100 000 population) due to leptospirosis,,,pending_verification
+lepto_yll,gho,indicator,legacy,LEPTO_YLL,LEPTO_YLL,Years of life lost (YLLs) due to leptospirosis,,,pending_verification
+lepto_yll100k,gho,indicator,legacy,LEPTO_YLL100K,LEPTO_YLL100K,Years of life lost (YLLs) (per 100 000 population) due to leptospirosis,,,pending_verification
+leptospirosis,gho,indicator,legacy,LEPTO_DALY,LEPTO_DALY,Disability-adjusted life years (DALYs) due to leptospirosis,,,pending_verification
+leptospirosis,gho,indicator,legacy,LEPTO_DALY100K,LEPTO_DALY100K,Disability-adjusted life years (DALYs) (per 100 000 population) due to leptospirosis,,,pending_verification
+leptospirosis,gho,indicator,legacy,LEPTO_MORBIDITY,LEPTO_MORBIDITY,Estimated leptospirosis incidence (per 100 000 population),,,pending_verification
+leptospirosis,gho,indicator,legacy,LEPTO_MORTALITY,LEPTO_MORTALITY,Estimated leptospirosis deaths (per 100 000 population),,,pending_verification
+leptospirosis,gho,indicator,legacy,LEPTO_YLD,LEPTO_YLD,Years of healthy life lost to disability (YLDs) due to leptospirosis,,,pending_verification
+leptospirosis,gho,indicator,legacy,LEPTO_YLD100K,LEPTO_YLD100K,Years of healthy life lost to disability (YLDs) (per 100 000 population) due to leptospirosis,,,pending_verification
+leptospirosis,gho,indicator,legacy,LEPTO_YLL,LEPTO_YLL,Years of life lost (YLLs) due to leptospirosis,,,pending_verification
+leptospirosis,gho,indicator,legacy,LEPTO_YLL100K,LEPTO_YLL100K,Years of life lost (YLLs) (per 100 000 population) due to leptospirosis,,,pending_verification
+lesions,gho,indicator,xmart,RH_24_b,RH_24_b,National policy/guideline on cervical cancer prevention and control recommends provision of screening for cervical pre-cancer lesions,,,pending_verification
+less,gho,indicator,legacy,FOODBORNE_DALY_100k_LT5,FOODBORNE_DALY_100k_LT5,"Foodborne disability-adjusted life years per 100 000, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,FOODBORNE_DALY_CASE_LT5,FOODBORNE_DALY_CASE_LT5,"Foodborne disability-adjusted life years per case, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,FOODBORNE_DALY_LT5,FOODBORNE_DALY_LT5,"Foodborne disability-adjusted life years, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,FOODBORNE_DTH_100K_LT5,FOODBORNE_DTH_100K_LT5,"Foodborne deaths per 100 000, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,FOODBORNE_DTH_LT5,FOODBORNE_DTH_LT5,"Foodborne deaths, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,FOODBORNE_ILL_100K_LT5,FOODBORNE_ILL_100K_LT5,"Foodborne illnesses per 100 000, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,FOODBORNE_ILL_LT5,FOODBORNE_ILL_LT5,"Foodborne illnesses, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,FOODBORNE_YLD_100K_LT5,FOODBORNE_YLD_100K_LT5,"Foodborne years lived with disability per 100 000, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,FOODBORNE_YLD_CASE_LT5,FOODBORNE_YLD_CASE_LT5,"Foodborne years lived with disability per case, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,FOODBORNE_YLD_LT5,FOODBORNE_YLD_LT5,"Foodborne years lived with disability, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,FOODBORNE_YLL_100K_LT5,FOODBORNE_YLL_100K_LT5,"Foodborne years of life lost per 100 000, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,FOODBORNE_YLL_CASE_LT5,FOODBORNE_YLL_CASE_LT5,"Foodborne years of life lost per case, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,FOODBORNE_YLL_LT5,FOODBORNE_YLL_LT5,"Foodborne years of life lost, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,HAZARD_DALY_LT5,HAZARD_DALY_LT5,"Disability-adjusted life years caused by hazards, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,HAZARD_DTH_LT5,HAZARD_DTH_LT5,"Deaths caused by hazards, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,HAZARD_ILL_LT5,HAZARD_ILL_LT5,"Illnesses caused by hazards, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,HAZARD_YLD_LT5,HAZARD_YLD_LT5,"Years lived with disability caused by hazards, aged less than 5 years",,,pending_verification
+less,gho,indicator,legacy,HAZARD_YLL_LT5,HAZARD_YLL_LT5,"Years of life lost caused by hazards, aged less than 5 years",,,pending_verification
+less,gho,indicator,xmart,HE_FP_CHE,HE_FP_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+less,gho,indicator,xmart,HE_FP_PPP,HE_FP_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+less,gho,indicator,xmart,HE_UNDER5_CHE,HE_UNDER5_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+less,gho,indicator,xmart,HE_UNDER5_PPP,HE_UNDER5_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+less,gho,indicator,xmart,MN_42,MN_42,"National policy/guidelines that recommends Kangaroo Mother Care for clinically stable newborns weighing 2000 g or less at birth, in health facilities",,,pending_verification
+less,gho,indicator,legacy,NTD_LEPR13,NTD_LEPR13,New leprosy child case detection rate (less than 15 years of age) per 1 000 000 child population,,,pending_verification
+less,gho,indicator,legacy,NTD_LEPR8,NTD_LEPR8,Leprosy - Number of new leprosy cases among children (less than 15 years of age),,,pending_verification
+less,gho,indicator,legacy,NTD_LEPR9,NTD_LEPR9,Number of new leprosy cases with G2D among children (less than 15 years of age),,,pending_verification
+less,gho,indicator,legacy,R_afford_cat,R_afford_cat,"Affordability of cigarettes: category of change in the last 10 years (Yes (less affordable), No (more affordable), No change)",,,pending_verification
+less,gho,indicator,legacy,TAXBEV_AFFORD_LESS,TAXBEV_AFFORD_LESS,Beverage has become less affordable since last survey year,,,pending_verification
+leukaemia,ghe,cause,xmart,770,770,Leukaemia,,,pending_verification
+leukaemia,gho,indicator,legacy,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,"Childhood cancer survival for lymphoid leukaemia, age-standardized 5-year net survival (%)",,,pending_verification
+level,gho,indicator,xmart,2019_FA_7.7b,2019_FA_7.7b,National AMR Laboratory network in animal health and food safety sectors - Level of the standardization and harmonization of procedures among laboratories included in the AMR surveillance system,,,pending_verification
+level,gho,indicator,xmart,2019_FA_7.7d,2019_FA_7.7d,National AMR Laboratory network in animal health and food safety sectors - Technical level of data management of the laboratory network in the AMR surveillance system,,,pending_verification
+level,gho,indicator,xmart,AGE_GS_INDDATA,AGE_GS_INDDATA,"Percentage of countries with cross-sectional, nationally representative, publicly available and anonymous individual level data on older persons and their health status and needs collected since 2010",,,pending_verification
+level,gho,indicator,legacy,DEVICES17,DEVICES17,Procurement of medical devices carried out at the national level,,,pending_verification
+level,gho,indicator,legacy,GDO_q12x1x1,GDO_q12x1x1,Implementation level [national/subnational] of dementia carer support services,,,pending_verification
+level,gho,indicator,legacy,GDO_q13x1x1,GDO_q13x1x1,Implementation level [national/subnational] of dementia awareness campaign,,,pending_verification
+level,gho,indicator,legacy,GDO_q13x3x1,GDO_q13x3x1,Implementation level [national/subnational] of dementia risk reduction campaign,,,pending_verification
+level,gho,indicator,legacy,GDO_q17x1x1,GDO_q17x1x1,Implementation level [national/subnational] of dementia research plan/programme,,,pending_verification
+level,gho,indicator,legacy,GDO_q17x2x2,GDO_q17x2x2,Implementation level [national/subnational] of research plan in which dementia is integrated,,,pending_verification
+level,gho,indicator,legacy,GDO_q3x1x1_1,GDO_q3x1x1_1,Implementation level [national/subnational] of dementia legislation,,,pending_verification
+level,gho,indicator,legacy,GDO_q4x1x1_SQ001,GDO_q4x1x1_SQ001,Implementation level of dementia standards/ guidelines/ protocols (National),,,pending_verification
+level,gho,indicator,legacy,GDO_q4x1x1_SQ002,GDO_q4x1x1_SQ002,Implementation level of dementia standards/ guidelines/ protocols (Sub-national),,,pending_verification
+level,gho,indicator,legacy,GDO_q5x1x2,GDO_q5x1x2,Implementation level [national/subnational] of dementia care coordination,,,pending_verification
+level,gho,indicator,xmart,GLASSAMC_AWARE,GLASSAMC_AWARE,Pattern of antibiotic consumption at national level (relative consumption by AWaRe classification),,,pending_verification
+level,gho,indicator,legacy,GLASSAMC_AWARE,GLASSAMC_AWARE,Pattern of antibiotic consumption at national level (relative use by AWaRe classification),,,pending_verification
+level,gho,indicator,legacy,HEMOGLOBINLEVEL_CHILDREN_MEAN,HEMOGLOBINLEVEL_CHILDREN_MEAN,Mean hemoglobin level of children aged 6-59 months,,,pending_verification
+level,gho,indicator,legacy,HEMOGLOBINLEVEL_NONPREGNANT_MEAN,HEMOGLOBINLEVEL_NONPREGNANT_MEAN,Mean hemoglobin level of non-pregnant women (aged 15-49 years),,,pending_verification
+level,gho,indicator,legacy,HEMOGLOBINLEVEL_PREGNANT_MEAN,HEMOGLOBINLEVEL_PREGNANT_MEAN,Mean hemoglobin level of pregnant women (aged 15-49 years),,,pending_verification
+level,gho,indicator,legacy,HEMOGLOBINLEVEL_REPRODUCTIVEAGE_MEAN,HEMOGLOBINLEVEL_REPRODUCTIVEAGE_MEAN,Mean hemoglobin level of women of reproductive age (aged 15-49 years),,,pending_verification
+level,gho,indicator,legacy,ICD11_IMPL_LVL,ICD11_IMPL_LVL,ICD-11 implementation progress level,,,pending_verification

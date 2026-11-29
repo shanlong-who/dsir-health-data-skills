@@ -1,0 +1,70 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+devices,gho,indicator,legacy,DEVICES16,DEVICES16,Unit in the Ministry of Health responsible for the management of medical devices,,,pending_verification
+devices,gho,indicator,legacy,DEVICES17,DEVICES17,Procurement of medical devices carried out at the national level,,,pending_verification
+devices,gho,indicator,legacy,DEVICES18,DEVICES18,Availability of national list of approved medical devices for procurement or reimbursement,,,pending_verification
+devices,gho,indicator,legacy,DEVICES19,DEVICES19,"National guidelines, policies or recommendations on the procurement of medical devices",,,pending_verification
+devices,gho,indicator,legacy,DEVICES20,DEVICES20,Availability of technical specifications of medical devices to support procurement or donations,,,pending_verification
+devices,gho,indicator,legacy,DEVICES24,DEVICES24,National authority responsible for regulating medical devices,,,pending_verification
+devices,gho,indicator,legacy,DEVICES25,DEVICES25,"National Health Technology Assessment (HTA) unit including the assessment of medical devices, and diagnostics",,,pending_verification
+devices,gho,indicator,legacy,GOE_Q030_1,GOE_Q030_1,Regulating mobile devices and software,,,pending_verification
+devices00,gho,indicator,legacy,DEVICES00,DEVICES00,Total density per 100 000 population: Hospitals,,,pending_verification
+devices01,gho,indicator,legacy,DEVICES01,DEVICES01,Total density per 100 000 population: Health posts,,,pending_verification
+devices02,gho,indicator,legacy,DEVICES02,DEVICES02,Total density per 100 000 population: Health centres,,,pending_verification
+devices03,gho,indicator,legacy,DEVICES03,DEVICES03,Total density per 100 000 population: District/rural hospitals,,,pending_verification
+devices04,gho,indicator,legacy,DEVICES04,DEVICES04,Total density per 100 000 population: Provincial hospitals,,,pending_verification
+devices05,gho,indicator,legacy,DEVICES05,DEVICES05,Total density per 100 000 population: Specialized hospitals,,,pending_verification
+devices06,gho,indicator,legacy,DEVICES06,DEVICES06,Availability of national standards or recommended lists of medical devices,,,pending_verification
+devices07,gho,indicator,legacy,DEVICES07,DEVICES07,Types of lists recommending health technology for high burden diseases,,,pending_verification
+devices08,gho,indicator,legacy,DEVICES08,DEVICES08,Total density per million population: Magnetic Resonance Imaging,,,pending_verification
+devices09,gho,indicator,legacy,DEVICES09,DEVICES09,Total density per million population: Computed tomography units,,,pending_verification
+devices10,gho,indicator,legacy,DEVICES10,DEVICES10,Total density per million population: Positron Emission tomography,,,pending_verification
+devices11,gho,indicator,legacy,DEVICES11,DEVICES11,Total density per million population: Gamma camera or Nuclear medicine,,,pending_verification
+devices12,gho,indicator,legacy,DEVICES12,DEVICES12,Total density per million population: Linear Accelerator,,,pending_verification
+devices13,gho,indicator,legacy,DEVICES13,DEVICES13,Type of nomenclature system,,,pending_verification
+devices14,gho,indicator,legacy,DEVICES14,DEVICES14,Use of nomenclature system,,,pending_verification
+devices15,gho,indicator,legacy,DEVICES15,DEVICES15,Health technology (medical device) national policy,,,pending_verification
+devices16,gho,indicator,legacy,DEVICES16,DEVICES16,Unit in the Ministry of Health responsible for the management of medical devices,,,pending_verification
+devices17,gho,indicator,legacy,DEVICES17,DEVICES17,Procurement of medical devices carried out at the national level,,,pending_verification
+devices18,gho,indicator,legacy,DEVICES18,DEVICES18,Availability of national list of approved medical devices for procurement or reimbursement,,,pending_verification
+devices19,gho,indicator,legacy,DEVICES19,DEVICES19,"National guidelines, policies or recommendations on the procurement of medical devices",,,pending_verification
+devices20,gho,indicator,legacy,DEVICES20,DEVICES20,Availability of technical specifications of medical devices to support procurement or donations,,,pending_verification
+devices21,gho,indicator,legacy,DEVICES21,DEVICES21,Total density per million population: Telecobalt Unit,,,pending_verification
+devices22,gho,indicator,legacy,DEVICES22,DEVICES22,Total density per million population: Radiotherapy units,,,pending_verification
+devices23,gho,indicator,legacy,DEVICES23,DEVICES23,Total density per million females aged from 50 to 69 years old: Mammography units,,,pending_verification
+devices24,gho,indicator,legacy,DEVICES24,DEVICES24,National authority responsible for regulating medical devices,,,pending_verification
+devices25,gho,indicator,legacy,DEVICES25,DEVICES25,"National Health Technology Assessment (HTA) unit including the assessment of medical devices, and diagnostics",,,pending_verification
+dhs,gho,indicator,legacy,POP_PERCEIVED_BARRIERS_CARE_DHS,POP_PERCEIVED_BARRIERS_CARE_DHS,"Percentage of population reporting perceived barriers to care (geographical, sociocultural, financial) [DHS]",,,pending_verification
+di_ill_in,sdg,series,unsdg,DI_ILL_IN,16.4.1,Total value of inward illicit financial flows,,,pending_verification
+di_ill_out,sdg,series,unsdg,DI_ILL_OUT,16.4.1,Total value of outward illicit financial flows,,,pending_verification
+diabetes,ghe,cause,xmart,1272,1272,Chronic kidney disease due to diabetes,,,pending_verification
+diabetes,ghe,cause,xmart,800,800,Diabetes mellitus,,,pending_verification
+diabetes,ghe,selection,xmart,death_rate,800,Diabetes mellitus crude death rate,ghe_diabetes,,published
+diabetes,ghe,selection,xmart,deaths,800,Diabetes mellitus deaths,ghe_diabetes,,published
+diabetes,gho,indicator,legacy,NCDMORT3070,NCDMORT3070,"Probability (%) of dying between age 30 and exact age 70 from any of cardiovascular disease, cancer, diabetes, or chronic respiratory disease",,,pending_verification
+diabetes,gho,indicator,legacy,NCD_CCS_DIAB_GUIDE,NCD_CCS_DIAB_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of diabetes,,,pending_verification
+diabetes,gho,indicator,legacy,NCD_CCS_DIAB_SVY,NCD_CCS_DIAB_SVY,"Has conducted a recent, national adult risk factor survey covering raised blood glucose/diabetes",,,pending_verification
+diabetes,gho,indicator,legacy,NCD_CCS_DIAB_TARGET,NCD_CCS_DIAB_TARGET,Existence of a national target on diabetes,,,pending_verification
+diabetes,gho,indicator,legacy,NCD_CCS_DiabPlan,NCD_CCS_DiabPlan,Existence of operational policy/strategy/action plan for diabetes,,,pending_verification
+diabetes,gho,indicator,legacy,NCD_CCS_DiabetesReg,NCD_CCS_DiabetesReg,Existence of a diabetes registry,,,pending_verification
+diabetes,gho,indicator,legacy,NCD_CCS_DiabetesTest,NCD_CCS_DiabetesTest,"General availability of diabetes testing (by blood glucose measurement, OGTT, or HbA1c) at the primary health care level",,,pending_verification
+diabetes,gho,indicator,legacy,NCD_CCS_HbA1c,NCD_CCS_HbA1c,General availability of diabetes testing (by HbA1c) at the primary health care level,,,pending_verification
+diabetes,gho,indicator,legacy,NCD_CCS_diabtest,NCD_CCS_diabtest,"General availability of diabetes testing (by blood glucose measurement, OGTT) at the primary health care level",,,pending_verification
+diabetes,gho,indicator,legacy,NCD_DIABETES_PREVALENCE_AGESTD,NCD_DIABETES_PREVALENCE_AGESTD,"Prevalence of diabetes, age-standardized",,,pending_verification
+diabetes,gho,indicator,legacy,NCD_DIABETES_PREVALENCE_CRUDE,NCD_DIABETES_PREVALENCE_CRUDE,"Prevalence of diabetes, crude",,,pending_verification
+diabetes,gho,indicator,legacy,NCD_DIABETES_TREATMENT_AGESTD,NCD_DIABETES_TREATMENT_AGESTD,"Diabetes treatment coverage, age-standardized",,,pending_verification
+diabetes,gho,indicator,legacy,NCD_DIABETES_TREATMENT_CRUDE,NCD_DIABETES_TREATMENT_CRUDE,"Diabetes treatment coverage, crude",,,pending_verification
+diabetes,gho,indicator,legacy,PRISON_D4_DIABETES_DIAG_TOT,PRISON_D4_DIABETES_DIAG_TOT,In-prison diabetes mellitus diagnosis (number of diagnoses),,,pending_verification
+diabetes,gho,indicator,legacy,SA_0000001421,SA_0000001421,"Age-standardized DALYs, diabetes mellitus, per 100,000",,,pending_verification
+diabetes,gho,indicator,legacy,SA_0000001440,SA_0000001440,"Age-standardized death rates, diabetes mellitus, per 100,000",,,pending_verification
+diabetes,sdg,indicator,unsdg,3.4.1,3.4.1,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease",,,pending_verification
+diabetes,sdg,series,unsdg,SH_DTH_NCOM,3.4.1,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease (probability)",,,pending_verification
+diabetic,gho,indicator,legacy,NCD_CCS_diab_retin,NCD_CCS_diab_retin,General availability of diabetic retinopathy screening in the public health system,,,pending_verification
+diagnosed,gho,indicator,legacy,CANCERSURVIVAL_BREASTCANCER,CANCERSURVIVAL_BREASTCANCER,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",,,pending_verification
+diagnosed,gho,indicator,legacy,HEPATITIS_HBV_DIAGNOSED_NUM,HEPATITIS_HBV_DIAGNOSED_NUM,Chronic hepatitis B (HBV) infected persons diagnosed (number),,,pending_verification
+diagnosed,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of diagnosed (%),,,pending_verification
+diagnosed,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,"Chronic hepatitis C (HCV) infected persons diagnosed, including cured (number)",,,pending_verification
+diagnosed,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSED_NUM,HEPATITIS_HCV_DIAGNOSED_NUM,Chronic hepatitis C (HCV) infected persons diagnosed (number),,,pending_verification
+diagnosed,gho,indicator,legacy,HEPATITIS_HCV_TESTING_HIV_PERCENT,HEPATITIS_HCV_TESTING_HIV_PERCENT,People living with HIV diagnosed with chronic hepatitis C infection (percent),,,pending_verification
+diagnosed,gho,indicator,legacy,HEPATITIS_HCV_TESTING_PWID_PERCENT,HEPATITIS_HCV_TESTING_PWID_PERCENT,"People living with HIV who inject drugs, diagnosed with chronic hepatitis C infection (percent)",,,pending_verification
+diagnosed,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100,HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100,Chronic hepatitis C (HCV) treatment rate as percentage of diagnosed (%),,,pending_verification
+diagnosed,gho,indicator,xmart,TB_adm1_enrol_tx_prct,TB_adm1_enrol_tx_prct,Percentage of people diagnosed with TB and registered as a TB case who started on TB treatment,,,pending_verification

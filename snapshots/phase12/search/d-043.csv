@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+drugs,gho,indicator,legacy,PWID_PSE_NUM,PWID_PSE_NUM,People who inject drugs: Population size estimates (number),,,pending_verification
+drugs,gho,indicator,legacy,RSUD_170,RSUD_170,Involvement of representatives of affected or targeted populations in the development and formulation of policies and strategies for prevention for alcohol and drugs,,,pending_verification
+drugs,gho,indicator,legacy,RSUD_180,RSUD_180,Involvement of representatives of affected or targeted populations in the development and implementation of national programmes for prevention for alcohol and drugs,,,pending_verification
+drugs,gho,indicator,legacy,RSUD_600,RSUD_600,Prevention programmes for drugs,,,pending_verification
+drugs,gho,indicator,legacy,RSUD_610,RSUD_610,Prevention programmes for specific populations for drugs,,,pending_verification
+drugs,gho,indicator,legacy,RSUD_730,RSUD_730,Open access interventions for drugs,,,pending_verification
+drugs,gho,indicator,legacy,RSUD_860,RSUD_860,System of monitoring drugs involvement in forensic pathology,,,pending_verification
+drugs,gho,indicator,xmart,TB_xdr_num,TB_xdr_num,"Number of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+drugs,gho,indicator,xmart,TB_xdr_prct,TB_xdr_prct,"P of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+drunkenness,gho,indicator,legacy,SA_0000001695,SA_0000001695,"Cautions and arrests for public drunkenness, per 100,000 population",,,pending_verification
+drunkenness,gho,indicator,legacy,SA_0000001695_ARCHIVED,SA_0000001695_ARCHIVED,"Cautions and arrests for public drunkenness, per 100,000 population",,,pending_verification
+ds,gho,indicator,xmart,GASPRSCFM,GASPRSCFM,Proportion of isolates with decreased susceptibility or resistance (DS/R) to cefixime reported to WHO-GASP,,,pending_verification
+ds,gho,indicator,legacy,GASPRSCFM,GASPRSCFM,Proportion of isolates with decreased susceptibility or resistance (DS/R) to cefixime reported to WHO-GASP,,,pending_verification
+ds,gho,indicator,xmart,GASPRSCRO,GASPRSCRO,Proportion of isolates with decreased susceptibility or resistance (DS/R) to ceftriaxone reported to WHO-GASP,,,pending_verification
+ds,gho,indicator,legacy,GASPRSCRO,GASPRSCRO,Proportion of isolates with decreased susceptibility or resistance (DS/R) to ceftriaxone reported to WHO-GASP,,,pending_verification
+ds,gho,indicator,xmart,GASPRSESC,GASPRSESC,Proportion of isolates with decreased susceptibility or resistance (DS/R) to extended-spectrum cephalosporins reported to WHO-GASP,,,pending_verification
+ds,gho,indicator,legacy,GASPRSESC,GASPRSESC,Proportion of isolates with decreased susceptibility or resistance (DS/R) to extended-spectrum cephalosporins reported to WHO-GASP,,,pending_verification
+ds,gho,indicator,legacy,GASP_ISOLATESDSR_PROPORTION,GASP_ISOLATESDSR_PROPORTION,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials in Neisseria gonorrhoea isolates (WHO-GASP) (proportion),,,pending_verification
+ds,gho,indicator,legacy,GASP_ISOLATESTESTED_NUMBER,GASP_ISOLATESTESTED_NUMBER,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials testing in Neisseria gonorrhoea isolates (WHO-GASP) (number),,,pending_verification
+ds,gho,indicator,legacy,TB_cc_prct_DSTB,TB_cc_prct_DSTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DS-TB.,,,pending_verification
+dsi,sdg,series,unsdg,EN_MAR_DSI,14.1.1,Coastal eutrophication: Dissolved silica (DSi) (kilograms of silica from algae biomass per sq. km. of river basin area per day),,,pending_verification
+dst,gho,indicator,legacy,TB_c_lab_dst_5m,TB_c_lab_dst_5m,Laboratories providing drug susceptibility testing (DST) (per 5 million population),,,pending_verification
+dst,gho,indicator,xmart,TB_dst_rlt_num,TB_dst_rlt_num,TB_dst_rlt_num,,,pending_verification
+dst,gho,indicator,xmart,TB_dst_rlt_prct,TB_dst_rlt_prct,TB_dst_rlt_prct,,,pending_verification
+dst,gho,indicator,xmart,TB_rr_dst_rlt_prct,TB_rr_dst_rlt_prct,TB_rr_dst_rlt_prct,,,pending_verification
+dst,gho,indicator,legacy,TB_sldst_avail,TB_sldst_avail,Second-line drug susceptibility testing (DST) available,,,pending_verification
+dt_dod_dect_gn_zs,sdg,series,unsdg,DT_DOD_DECT_GN_ZS,17.13.1,External debt stocks as a proportion of GNI (%),,,pending_verification
+dt_tds_dect,sdg,series,unsdg,DT_TDS_DECT,17.4.1,"Debt service as a proportion of exports of goods, services and primary income (%)",,,pending_verification
+dtp,gho,indicator,legacy,PRISON_B11_VACPREV_DTP,PRISON_B11_VACPREV_DTP,In-prison vaccination for DTP,,,pending_verification
+dtp1,gho,indicator,legacy,VACCINECOVERAGE_DTP1,VACCINECOVERAGE_DTP1,Diphtheria tetanus toxoid and pertussis first-dose (DTP1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+dtp3,gho,indicator,xmart,WHS4_100,WHS4_100,Diphtheria-tetanus-pertussis (DTP3) immunization coverage among 1 year olds (%),dtp3,,published
+dtp3,gho,indicator,legacy,WHS4_100,WHS4_100,Diphtheria tetanus toxoid and pertussis third-dose  (DTP3) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+dtp3,gho,indicator,legacy,dptv,dptv,DTP3 immunization coverage among one-year-olds (%),,,pending_verification
+dtp3,sdg,series,unsdg,SH_ACS_DTP3,3.b.1,Proportion of the target population who received 3 doses of diphtheria-tetanus-pertussis (DTP3) vaccine (%),,,pending_verification
+due,ghe,cause,xmart,1231,1231,Cirrhosis due to hepatitis B,,,pending_verification
+due,ghe,cause,xmart,1232,1232,Cirrhosis due to hepatitis C,,,pending_verification
+due,ghe,cause,xmart,1233,1233,Cirrhosis due to alcohol use,,,pending_verification
+due,ghe,cause,xmart,1272,1272,Chronic kidney disease due to diabetes,,,pending_verification
+due,gho,indicator,xmart,AGE_YLD,AGE_YLD,Years of healthy life lost due to disability (YLD),,,pending_verification
+due,gho,indicator,xmart,AMR_INFECT_ECOLI,AMR_INFECT_ECOLI,Proportion of bloodstream infection due to Escherichia coli resistant to third-generation cephalosporins (%),,,pending_verification
+due,gho,indicator,legacy,AMR_INFECT_ECOLI,AMR_INFECT_ECOLI,Proportion of bloodstream infection due to Escherichia coli resistant to third-generation cephalosporins (%),,,pending_verification
+due,gho,indicator,xmart,AMR_INFECT_MRSA,AMR_INFECT_MRSA,Proportion of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) (%),,,pending_verification
+due,gho,indicator,legacy,AMR_INFECT_MRSA,AMR_INFECT_MRSA,Proportion of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) (%),,,pending_verification
+due,gho,indicator,xmart,COVID_HOSP_LAST_28DAYS,COVID_HOSP_LAST_28DAYS,Number of hospitalizations due to SARS-CoV-2 in last 28 days,,,pending_verification
+due,gho,indicator,xmart,COVID_ICU_LAST_28DAYS,COVID_ICU_LAST_28DAYS,Number of ICU admissions due to SARS-CoV-2 in last 28 days,,,pending_verification
+due,gho,indicator,xmart,COVID_NEW_HOSP,COVID_NEW_HOSP,Number of new hospitalizations due to SARS-CoV-2,,,pending_verification
+due,gho,indicator,xmart,COVID_NEW_ICU,COVID_NEW_ICU,Number of new ICU admissions due to SARS-CoV-3,,,pending_verification
+due,gho,indicator,xmart,DEATH_RATE_HOSP_PER1000,DEATH_RATE_HOSP_PER1000,Rate of deaths due to SARS-CoV-2 (per 1000),,,pending_verification
+due,gho,indicator,legacy,FINPROTECTION_IMPOV_ESTIMATE_AVAILABLE,FINPROTECTION_IMPOV_ESTIMATE_AVAILABLE,Availability of estimates on impoverishment due to out-of-pocket health expenditures,,,pending_verification
+due,gho,indicator,legacy,FINPROTECTION_IMP_PG_190,FINPROTECTION_IMP_PG_190,"Increase in poverty gap due to household health expenditures at the $1.90 a day poverty line, in cents of international dollars",,,pending_verification
+due,gho,indicator,legacy,FINPROTECTION_IMP_PG_190_STD,FINPROTECTION_IMP_PG_190_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $1.90 a-day poverty line (%)",,,pending_verification
+due,gho,indicator,legacy,FINPROTECTION_IMP_PG_215_STD,FINPROTECTION_IMP_PG_215_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $2.15 a-day poverty line (%, national, rural, urban)",,,pending_verification
+due,gho,indicator,legacy,FINPROTECTION_IMP_PG_310,FINPROTECTION_IMP_PG_310,"Increase in poverty gap due to household health expenditures at the $3.10a day poverty line, in cents of international dollars",,,pending_verification
+due,gho,indicator,legacy,FINPROTECTION_IMP_PG_310_STD,FINPROTECTION_IMP_PG_310_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $3.20 a-day poverty line (%, national, rural, urban)",,,pending_verification
+due,gho,indicator,legacy,FINPROTECTION_IMP_PG_365_STD,FINPROTECTION_IMP_PG_365_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $3.65 a-day poverty line (%, national, rural, urban)",,,pending_verification
+due,gho,indicator,legacy,FINPROTECTION_IMP_PG_RELPL_STD,FINPROTECTION_IMP_PG_RELPL_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of a relative poverty line - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+due,gho,indicator,legacy,GHE_YLDNUM,GHE_YLDNUM,Years of healthy life lost due to disability (YLDs),,,pending_verification
+due,gho,indicator,legacy,GHE_YLDRATE,GHE_YLDRATE,Years of healthy life lost due to disability (YLDs) (per 100 000 population),,,pending_verification
+due,gho,indicator,xmart,ICU_RATE_HOSP_PER1000,ICU_RATE_HOSP_PER1000,Rate of ICU admissions due to SARS-CoV-2 (per 1000),,,pending_verification
+due,gho,indicator,legacy,LEPTO_DALY,LEPTO_DALY,Disability-adjusted life years (DALYs) due to leptospirosis,,,pending_verification
+due,gho,indicator,legacy,LEPTO_DALY100K,LEPTO_DALY100K,Disability-adjusted life years (DALYs) (per 100 000 population) due to leptospirosis,,,pending_verification
+due,gho,indicator,legacy,LEPTO_YLD,LEPTO_YLD,Years of healthy life lost to disability (YLDs) due to leptospirosis,,,pending_verification
+due,gho,indicator,legacy,LEPTO_YLD100K,LEPTO_YLD100K,Years of healthy life lost to disability (YLDs) (per 100 000 population) due to leptospirosis,,,pending_verification
+due,gho,indicator,legacy,LEPTO_YLL,LEPTO_YLL,Years of life lost (YLLs) due to leptospirosis,,,pending_verification
+due,gho,indicator,legacy,LEPTO_YLL100K,LEPTO_YLL100K,Years of life lost (YLLs) (per 100 000 population) due to leptospirosis,,,pending_verification

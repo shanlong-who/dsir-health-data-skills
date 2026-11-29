@@ -1,0 +1,60 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+patients,gho,indicator,legacy,TB_hiv_art_pct,TB_hiv_art_pct,HIV-positive TB patients on ART (antiretroviral therapy) (%),,,pending_verification
+patients,gho,indicator,xmart,TB_hiv_art_prct,TB_hiv_art_prct,"Percentage of HIV-positive TB patients started or continued on ART during the reporting period, among new and recurrent TB patients recorded as HIV-positive during the reporting period.",,,pending_verification
+patients,gho,indicator,legacy,TB_hiv_cpt_pct,TB_hiv_cpt_pct,HIV-positive TB patients on CPT (co-trimoxazole preventive therapy) (%),,,pending_verification
+patients,gho,indicator,legacy,TB_hivtest_pct,TB_hivtest_pct,TB patients with known HIV status (%),,,pending_verification
+patients,gho,indicator,legacy,TB_hivtest_pos_pct,TB_hivtest_pos_pct,Tested TB patients HIV-positive (%),,,pending_verification
+patients,gho,indicator,xmart,TB_is_e_dx_prct,TB_is_e_dx_prct,"Estimated proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP among estimated incident number of TB patients in the same period.Indicator name ​",,,pending_verification
+patients,gho,indicator,xmart,TB_outcome_all_prct,TB_outcome_all_prct,Percentage of all TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+patients,gho,indicator,xmart,TB_outcome_prexdr_prct,TB_outcome_prexdr_prct,Percentage of pre-XDR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+patients,gho,indicator,xmart,TB_outcome_rr_prct,TB_outcome_rr_prct,Percentage of RR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+patients,gho,indicator,xmart,TB_outcome_tbhiv_prct,TB_outcome_tbhiv_prct,Percentage of TB/HIV patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+patients,gho,indicator,xmart,TB_pcs_delay_prct,TB_pcs_delay_prct,Percentage of TB patients with diagnostic delay over 4 weeks,,,pending_verification
+patients,gho,indicator,xmart,TB_pcs_unemployed_prct,TB_pcs_unemployed_prct,Proportion of TB patients who were unemployed before TB and during TB episode,,,pending_verification
+patients,gho,indicator,xmart,TB_ps_nsympt_tb_pct,TB_ps_nsympt_tb_pct,Percentage of people who were symptom-screen negative among prevalent TB patients,,,pending_verification
+patients,gho,indicator,xmart,TB_ps_pn_rr,TB_ps_pn_rr,Rate Ratio of prevalent TB cases to notified TB patients,,,pending_verification
+patients,gho,indicator,xmart,TB_ps_prev_not_rr,TB_ps_prev_not_rr,Rate ratio of prevalent TB cases to notified TB patients by age group,,,pending_verification
+patients,gho,indicator,legacy,TB_rdst_num,TB_rdst_num,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients.,,,pending_verification
+patients,gho,indicator,legacy,TB_rdst_num_prct,TB_rdst_num_prct,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients expressed as percentage.,,,pending_verification
+patients,sdg,series,unsdg,SH_BLD_ECOLI,3.d.2,"Percentage of bloodstream infection due to Escherichia coli resistant to 3rd-generation cephalosporin (e.g., ESBL- E. coli) among patients seeking care and whose blood sample is taken and tested (%)",,,pending_verification
+patients,sdg,series,unsdg,SH_BLD_MRSA,3.d.2,Percentage of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) among patients seeking care and whose blood sample is taken and tested (%),,,pending_verification
+patientsafety_coreindicatoraggregate,gho,indicator,legacy,PATIENTSAFETY_COREINDICATORAGGREGATE,PATIENTSAFETY_COREINDICATORAGGREGATE,Patient safety core indicator aggregated (%),,,pending_verification
+patientsafety_coreindicatorresponse,gho,indicator,legacy,PATIENTSAFETY_COREINDICATORRESPONSE,PATIENTSAFETY_COREINDICATORRESPONSE,Patient safety core indicator survey response,,,pending_verification
+patientsafety_strategicobjectiveaggregate,gho,indicator,legacy,PATIENTSAFETY_STRATEGICOBJECTIVEAGGREGATE,PATIENTSAFETY_STRATEGICOBJECTIVEAGGREGATE,Patient safety strategic objective (%),,,pending_verification
+patientsafety_strategyscore,gho,indicator,legacy,PATIENTSAFETY_STRATEGYSCORE,PATIENTSAFETY_STRATEGYSCORE,Patient safety strategy score,,,pending_verification
+patron,gho,indicator,legacy,P13_fines_smoker,P13_fines_smoker,National smoking ban: FINES ON THE PATRON,,,pending_verification
+patron,gho,indicator,legacy,TOBACCO_0000000211,TOBACCO_0000000211,Fines on the patron,,,pending_verification
+pattern,gho,indicator,xmart,GLASSAMC_AWARE,GLASSAMC_AWARE,Pattern of antibiotic consumption at national level (relative consumption by AWaRe classification),,,pending_verification
+pattern,gho,indicator,legacy,GLASSAMC_AWARE,GLASSAMC_AWARE,Pattern of antibiotic consumption at national level (relative use by AWaRe classification),,,pending_verification
+patterns,gho,indicator,legacy,SA_0000001417,SA_0000001417,"Alcohol, patterns of drinking score",,,pending_verification
+patterns,gho,indicator,legacy,SA_0000001417_ARCHIVED,SA_0000001417_ARCHIVED,"Alcohol, patterns of drinking score",,,pending_verification
+pay,gho,indicator,legacy,FINPROTECTION_CATA_CTPFHU_40_HH,FINPROTECTION_CATA_CTPFHU_40_HH,"Households with out-of-pocket payments greater than 40% of capacity to pay for health care (food, housing and utilities approach - developed by WHO/Europe) (%, national)",,,pending_verification
+payment,sdg,series,unsdg,IC_FRM_BRIB,16.5.2,Bribery incidence (% of firms experiencing at least one bribe payment request),,,pending_verification
+payments,gho,indicator,legacy,FINPROTECTION_CATA_CTPFHU_40_HH,FINPROTECTION_CATA_CTPFHU_40_HH,"Households with out-of-pocket payments greater than 40% of capacity to pay for health care (food, housing and utilities approach - developed by WHO/Europe) (%, national)",,,pending_verification
+payments,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,"Households impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+payments,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_P_HH,FINPROTECTION_IMP_BNLFHU_P_HH,"Households further impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+payments,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_TOT_HH,FINPROTECTION_IMP_BNLFHU_TOT_HH,"Households pushed below or further below a relative poverty line (reflecting basic needs: food, housing, utilities - developed by WHO/Europe) by out-of-pocket payments (%, national)",,,pending_verification
+payments,sdg,series,unsdg,BN_KLT_PTXL_CD,17.13.1,"Portfolio investment, net (Balance of Payments, current United States dollars)",,,pending_verification
+pc,gho,indicator,xmart,TB_wb_gdp_pc_constant_lcu,TB_wb_gdp_pc_constant_lcu,TB_wb_gdp_pc_constant_lcu,,,pending_verification
+pc,gho,indicator,xmart,TB_wb_gdp_pc_current_lcu,TB_wb_gdp_pc_current_lcu,TB_wb_gdp_pc_current_lcu,,,pending_verification
+pc_sfe_compliance,gho,indicator,legacy,PC_sfe_compliance,PC_sfe_compliance,Compliance with regulations on smoke-free environments (national legislation),,,pending_verification
+pcs,gho,indicator,xmart,TB_pcs_cost_category_indirect_prct ​,TB_pcs_cost_category_indirect_prct ​,TB_pcs_cost_category_indirect_prct ​,,,pending_verification
+pcs,gho,indicator,xmart,TB_pcs_cost_category_nonmedical_prct ​,TB_pcs_cost_category_nonmedical_prct ​,TB_pcs_cost_category_nonmedical_prct ​,,,pending_verification
+pcv3,gho,indicator,xmart,PCV3,PCV3,Pneumococcal conjugate 3rd dose (PCV3) immunization coverage among 1 year olds (%),pcv3,pcv3,published
+pcv3,gho,indicator,legacy,PCV3,PCV3,Pneumococcal conjugate second or third-dose vaccines (PCVc) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+pcv3,sdg,series,unsdg,SH_ACS_PCV3,3.b.1,Proportion of the target population who received a 3rd dose of pneumococcal conjugate (PCV3) vaccine (%),,,pending_verification
+pcvc,gho,indicator,legacy,PCV3,PCV3,Pneumococcal conjugate second or third-dose vaccines (PCVc) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+pd_agr_lsfp,sdg,series,unsdg,PD_AGR_LSFP,2.3.1,"Productivity of large-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+pd_agr_ssfp,sdg,series,unsdg,PD_AGR_SSFP,2.3.1,"Productivity of small-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+pdm09,gho,indicator,xmart,AH1N12009,AH1N12009,Confirmed detection of Influenza A (H1N1)pdm09 virus in a week.,,,pending_verification
+peak,gho,indicator,legacy,NCD_CCS_PeakFlow,NCD_CCS_PeakFlow,General availability of peak flow measurement at the primary health care level,,,pending_verification
+pedagogical,sdg,series,unsdg,SE_ACS_CMPTR,4.a.1,"Proportion of schools with access to computers for pedagogical purposes, by education level (%)",,,pending_verification
+pedagogical,sdg,series,unsdg,SE_ACS_INTNT,4.a.1,"Proportion of schools with access to the internet for pedagogical purposes, by education level (%)",,,pending_verification
+penalties,gho,indicator,legacy,SA_0000001726,SA_0000001726,Penalties for drink driving,,,pending_verification
+penalties,gho,indicator,legacy,SA_0000001726_ARCHIVED,SA_0000001726_ARCHIVED,Penalties for drink driving,,,pending_verification
+penalties,gho,indicator,legacy,SA_0000001729,SA_0000001729,Penalties for marketing infringements,,,pending_verification
+penalties,gho,indicator,legacy,SA_0000001729_ARCHIVED,SA_0000001729_ARCHIVED,Penalties for marketing infringements,,,pending_verification
+penalties,gho,indicator,legacy,SA_0000001793,SA_0000001793,"Penalties for drink driving, repeated offense",,,pending_verification
+penicillin,gho,indicator,legacy,NCD_CCS_rheumfollowup,NCD_CCS_rheumfollowup,Has systems for follow-up/recall to deliver long-term penicillin prophylaxis to patients with rheumatic fever and rheumatic heart disease,,,pending_verification
+pension,gho,indicator,xmart,AGE_PENSION,AGE_PENSION,Proportion of persons above retirement age receiving a pension (SDG 1.3.1),,,pending_verification
+pension,gho,indicator,legacy,RSUD_27,RSUD_27,"Government benefits for alcohol use disorders, subsidy or disability pension",,,pending_verification

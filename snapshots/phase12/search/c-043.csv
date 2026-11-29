@@ -1,0 +1,57 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+convention,sdg,series,unsdg,SG_HAZ_CMRBASEL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Basel Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+convention,sdg,series,unsdg,SG_HAZ_CMRMNMT,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Minamata Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+convention,sdg,series,unsdg,SG_HAZ_CMRROTDAM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Rotterdam Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+convention,sdg,series,unsdg,SG_HAZ_CMRSTHOLM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Stockholm Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+conversion,sdg,series,unsdg,PA_NUS_ATLS,17.13.1,DEC alternative conversion factor (in local currency unit per United States dollar),,,pending_verification
+cooking,gho,indicator,xmart,PHE_HHAIR_POP_CATEGORY_FUELS,PHE_HHAIR_POP_CATEGORY_FUELS,"Population with primary reliance on fuels and technologies for cooking, by fuel type (in millions)",,,pending_verification
+cooking,gho,indicator,legacy,PHE_HHAIR_POP_CATEGORY_FUELS,PHE_HHAIR_POP_CATEGORY_FUELS,"Population with primary reliance on fuels and technologies for cooking, by fuel type (in millions)",,,pending_verification
+cooking,gho,indicator,xmart,PHE_HHAIR_POP_CLEAN_FUELS,PHE_HHAIR_POP_CLEAN_FUELS,Population with primary reliance on clean fuels and technologies for cooking (in millions),,,pending_verification
+cooking,gho,indicator,legacy,PHE_HHAIR_POP_CLEAN_FUELS,PHE_HHAIR_POP_CLEAN_FUELS,Population with primary reliance on clean fuels and technologies for cooking (in millions),,,pending_verification
+cooking,gho,indicator,xmart,PHE_HHAIR_POP_POLLUTING_FUELS,PHE_HHAIR_POP_POLLUTING_FUELS,Population with primary reliance on polluting fuels and technologies for cooking (in millions),,,pending_verification
+cooking,gho,indicator,legacy,PHE_HHAIR_POP_POLLUTING_FUELS,PHE_HHAIR_POP_POLLUTING_FUELS,Population with primary reliance on polluting fuels and technologies for cooking (in millions),,,pending_verification
+cooking,gho,indicator,xmart,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,"Proportion of population with primary reliance on fuels and technologies for cooking, by fuel type (%)",,,pending_verification
+cooking,gho,indicator,legacy,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,"Proportion of population with primary reliance on fuels and technologies for cooking, by fuel type (%)",,,pending_verification
+cooking,gho,indicator,legacy,PHE_HHAIR_PROP_POP_CLEAN_FUELS,PHE_HHAIR_PROP_POP_CLEAN_FUELS,Proportion of population with primary reliance on clean fuels and technologies for cooking (%),,,pending_verification
+cooking,gho,indicator,xmart,PHE_HHAIR_PROP_POP_POLLUTING_FUELS,PHE_HHAIR_PROP_POP_POLLUTING_FUELS,Proportion of population with primary reliance on polluting fuels and technologies for cooking (%),,,pending_verification
+cooking,gho,indicator,legacy,PHE_HHAIR_PROP_POP_POLLUTING_FUELS,PHE_HHAIR_PROP_POP_POLLUTING_FUELS,Proportion of population with primary reliance on polluting fuels and technologies for cooking (%),,,pending_verification
+cooking,gho,indicator,xmart,TB_wb_clean_fuel_prct,TB_wb_clean_fuel_prct,Percentage of population with access to clean fuels and technologies for cooking,,,pending_verification
+cooperation,gho,indicator,legacy,RSUD_120,RSUD_120,Five years change in international cooperation for prevention for substance use,,,pending_verification
+cooperation,gho,indicator,legacy,RSUD_190,RSUD_190,Five years change in international cooperation for treatment of substance use disorders,,,pending_verification
+cooperation,gho,indicator,legacy,WCO_CSSPRIORITIES,WCO_CSSPRIORITIES,Country Cooperation Strategy Priorities,,,pending_verification
+cooperation,gho,indicator,xmart,WCO_CSSPRIORITIES_GROUP_PER100,WCO_CSSPRIORITIES_GROUP_PER100,Country Cooperation Strategy Priorities by groups (%),,,pending_verification
+cooperation,gho,indicator,legacy,WCO_CSSPRIORITIES_GROUP_PER100,WCO_CSSPRIORITIES_GROUP_PER100,Country Cooperation Strategy Priorities by groups (%),,,pending_verification
+cooperation,sdg,indicator,unsdg,17.15.1,17.15.1,Extent of use of country-owned results frameworks and planning tools by providers of development cooperation,,,pending_verification
+cooperation,sdg,indicator,unsdg,17.2.1,17.2.1,"Net official development assistance, total and to least developed countries, as a proportion of the Organization for Economic Cooperation and Development (OECD) Development Assistance Committee donors’ gross national income (GNI)",,,pending_verification
+cooperation,sdg,indicator,unsdg,6.5.2,6.5.2,Proportion of transboundary basin area with an operational arrangement for water cooperation,,,pending_verification
+cooperation,sdg,series,unsdg,DC_FTA_TOTAL,17.9.1,Total official development assistance (gross disbursement) for technical cooperation (millions of 2024 United States dollars),,,pending_verification
+cooperation,sdg,series,unsdg,DC_OSSD_GRT_SSC,17.3.1,Gross receipts by developing countries of official sustainable development grants from South-South cooperation providers (millions of United States dollars),,,pending_verification
+cooperation,sdg,series,unsdg,EG_TBA_H2CO,6.5.2,Proportion of transboundary basins (river and lake basins and aquifers) with an operational arrangement for water cooperation (%),,,pending_verification
+cooperation,sdg,series,unsdg,EG_TBA_H2COAQ,6.5.2,Proportion of transboundary aquifers with an operational arrangement for water cooperation (%),,,pending_verification
+cooperation,sdg,series,unsdg,EG_TBA_H2CORL,6.5.2,Proportion of transboundary river and lake basins with an operational arrangement for water cooperation (%),,,pending_verification
+cooperation,sdg,series,unsdg,SG_PLN_PRPOLRES,17.15.1,Extent of use of country-owned results frameworks and planning tools by providers of development cooperation - data by provider (%),,,pending_verification
+cooperation,sdg,series,unsdg,SG_PLN_REPOLRES,17.15.1,Extent of use of country-owned results frameworks and planning tools by providers of development cooperation - data by recipient (%),,,pending_verification
+coordinate,gho,indicator,legacy,GDO_q5x1,GDO_q5x1,Availability of mechanisms to coordinate dementia care across sectors,,,pending_verification
+coordinated,gho,indicator,xmart,SDGODAWS,SDGODAWS,Amount of water and sanitation related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+coordinated,gho,indicator,legacy,SDGODAWS,SDGODAWS,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan (constant 2024 US$ millions),,,pending_verification
+coordinated,sdg,indicator,unsdg,6.a.1,6.a.1,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+coordinating,gho,indicator,xmart,CC_10,CC_10,"National coordinating body that is responsible for developing, implementing or oversight of any SRMNCAH strategy, policy or plans",,,pending_verification
+coordinating,gho,indicator,legacy,SA_0000001691,SA_0000001691,Central coordinating entity for alcohol policy implementation,,,pending_verification
+coordinating,gho,indicator,legacy,SA_0000001691_ARCHIVED,SA_0000001691_ARCHIVED,Central coordinating entity for alcohol policy implementation,,,pending_verification
+coordination,gho,indicator,xmart,2017_OH_Q4.1,2017_OH_Q4.1,Multi-sector and One Health collaboration/coordination,,,pending_verification
+coordination,gho,indicator,xmart,2022_OH_2.3.g,2022_OH_2.3.g,Is the data analysed and used by the AMR multisector coordination mechanism for decision making across all relevant sectors and to advocate for policy changes and allocation of adequate resources?,,,pending_verification
+coordination,gho,indicator,xmart,2022_OH_2.4.a,2022_OH_2.4.a,Does the multisector coordination mechanism meet to discuss the response to the TrACSS questionnaire before submission?,,,pending_verification
+coordination,gho,indicator,xmart,2022_OH_2.4.b,2022_OH_2.4.b,Does the multisector coordination mechanism review current and previous year data from TrACSS as a way to monitor progress of AMR national action plan implementation?,,,pending_verification
+coordination,gho,indicator,xmart,2022_OH_Q2.2.1,2022_OH_Q2.2.1,[Human Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+coordination,gho,indicator,xmart,2022_OH_Q2.2.2,2022_OH_Q2.2.2,[Terrestrial Animal Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+coordination,gho,indicator,xmart,2022_OH_Q2.2.3,2022_OH_Q2.2.3,[Aquatic Animal Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+coordination,gho,indicator,xmart,2022_OH_Q2.2.4,2022_OH_Q2.2.4,[Plant Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+coordination,gho,indicator,xmart,2022_OH_Q2.2.5,2022_OH_Q2.2.5,[Food Production] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+coordination,gho,indicator,xmart,2022_OH_Q2.2.6,2022_OH_Q2.2.6,[Food Safety] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+coordination,gho,indicator,xmart,2022_OH_Q2.2.7,2022_OH_Q2.2.7,[Environment] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+coordination,gho,indicator,legacy,AMR_GI_002,AMR_GI_002,Status of National coordination center establishment,,,pending_verification
+coordination,gho,indicator,legacy,GDO_q5x1x1_1,GDO_q5x1x1_1,Identification of different sectors in dementia care coordination (Health),,,pending_verification
+coordination,gho,indicator,legacy,GDO_q5x1x1_2,GDO_q5x1x1_2,Identification of different sectors in dementia care coordination (Social),,,pending_verification
+coordination,gho,indicator,legacy,GDO_q5x1x1_3,GDO_q5x1x1_3,Identification of different sectors in dementia care coordination (Education),,,pending_verification
+coordination,gho,indicator,legacy,GDO_q5x1x1_4,GDO_q5x1x1_4,Identification of different sectors in dementia care coordination (Employment),,,pending_verification
+coordination,gho,indicator,legacy,GDO_q5x1x1_5,GDO_q5x1x1_5,Identification of different sectors in dementia care coordination (Justice),,,pending_verification

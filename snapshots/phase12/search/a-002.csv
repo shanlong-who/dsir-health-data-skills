@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+absorption,gho,indicator,legacy,EMFSAR,EMFSAR,Specific absorption rate (SAR) (W/kg),,,pending_verification
+abstainers,gho,indicator,legacy,SA_0000001409,SA_0000001409,"Alcohol, abstainers lifetime (%), age-standardized",,,pending_verification
+abstainers,gho,indicator,legacy,SA_0000001409_ARCHIVED,SA_0000001409_ARCHIVED,"Alcohol, abstainers lifetime (%)",,,pending_verification
+abstainers,gho,indicator,legacy,SA_0000001410,SA_0000001410,"Abstainers (15-19 years), lifetime (%)",,,pending_verification
+abstainers,gho,indicator,legacy,SA_0000001411,SA_0000001411,"Alcohol, abstainers past 12 months (%), age-standardized",,,pending_verification
+abstainers,gho,indicator,legacy,SA_0000001411_ARCHIVED,SA_0000001411_ARCHIVED,"Alcohol, abstainers past 12 months (%)",,,pending_verification
+abstainers,gho,indicator,legacy,SA_0000001412,SA_0000001412,"Abstainers (15-19 years), past 12 months (%)",,,pending_verification
+abstainers,gho,indicator,legacy,SA_0000001757,SA_0000001757,"15-19 years old abstainers, lifetime (%)",,,pending_verification
+abstainers,gho,indicator,legacy,SA_0000001757_ARCHIVED,SA_0000001757_ARCHIVED,"15-19 years old abstainers, lifetime (%)",,,pending_verification
+abuse,gho,indicator,xmart,AGE_ABUSE,AGE_ABUSE,Proportion of older people who experienced any type of abuse (SDG 16.1.3),,,pending_verification
+abuse,gho,indicator,xmart,AGE_ABUSEPREVENT,AGE_ABUSEPREVENT,Proportion of countries implementing different types of programmes on a larger scale to prevent elder abuse,,,pending_verification
+abuse,gho,indicator,legacy,VIOLENCE_CHILD_EMOTIONAL,VIOLENCE_CHILD_EMOTIONAL,Lifetime prevalence of child emotional abuse (%),,,pending_verification
+abuse,gho,indicator,legacy,VIOLENCE_CHILD_PHYSICAL,VIOLENCE_CHILD_PHYSICAL,Lifetime prevalence of child physical abuse (%),,,pending_verification
+abuse,gho,indicator,legacy,VIOLENCE_CHILD_SEXUAL,VIOLENCE_CHILD_SEXUAL,Lifetime prevalence of child sexual abuse (%),,,pending_verification
+abuse,gho,indicator,legacy,VIOLENCE_EXTENTIMP_ELDERCAREGIVER,VIOLENCE_EXTENTIMP_ELDERCAREGIVER,Elder abuse: Extent of implementation of caregiver-support programmes,,,pending_verification
+abuse,gho,indicator,legacy,WCO_SEAHPRTRAINING,WCO_SEAHPRTRAINING,"Sexual exploitation, abuse and harassment prevention and response training",,,pending_verification
+abuse,gho,indicator,xmart,WCO_SEAHPRTRAINING_GROUPED_PER100,WCO_SEAHPRTRAINING_GROUPED_PER100,"Sexual exploitation, abuse and harassment prevention and response training by groups (%)",,,pending_verification
+abuse,gho,indicator,legacy,WCO_SEAHPRTRAINING_GROUPED_PER100,WCO_SEAHPRTRAINING_GROUPED_PER100,"Sexual exploitation, abuse and harassment prevention and response training by groups (%)",,,pending_verification
+abv,gho,indicator,legacy,TAXBEV_ABV,TAXBEV_ABV,"Alcohol content in beverage in percent of volume, (alcohol by volume) (ABV %)",,,pending_verification
+accelerator,gho,indicator,legacy,DEVICES12,DEVICES12,Total density per million population: Linear Accelerator,,,pending_verification
+acceptable,gho,indicator,xmart,CANUT_MAD,CANUT_MAD,Proportion of children 6-23 months of age who received a minimum acceptable diet,,,pending_verification
+acceptable,gho,indicator,legacy,NLIS_NU_CA_095,NLIS_NU_CA_095,NLIS: Minimum acceptable diet (MAD) in children 6-23 months (%),,,pending_verification
+acceptable,gho,indicator,legacy,NUTRITION_2005,NUTRITION_2005,Proportion of children aged 6-23 months who receive a minimum acceptable diet,,,pending_verification
+acceptable,gho,indicator,legacy,NUT_CF_MAD,NUT_CF_MAD,Minimum Acceptable Diet 6-23 months,,,pending_verification
+acceptable,sdg,series,unsdg,AG_LND_AGRBIO,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of use of agro-biodiversity supportive practices (%),,,pending_verification
+acceptable,sdg,series,unsdg,AG_LND_AGRWAG,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of wage rate in agriculture (%),,,pending_verification
+acceptable,sdg,series,unsdg,AG_LND_FERTMG,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of management of fertilizers (%),,,pending_verification
+acceptable,sdg,series,unsdg,AG_LND_FIES,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of food security (%),,,pending_verification
+acceptable,sdg,series,unsdg,AG_LND_FOVH,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of farm output value per hectare (%),,,pending_verification
+acceptable,sdg,series,unsdg,AG_LND_H2OAVAIL,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of variation in water availability (%),,,pending_verification
+acceptable,sdg,series,unsdg,AG_LND_LNDSTR,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of secure tenure rights to agricultural land (%),,,pending_verification
+acceptable,sdg,series,unsdg,AG_LND_NFI,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of net farm income (%),,,pending_verification
+acceptable,sdg,series,unsdg,AG_LND_PSTCDSMG,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of management of pesticides (%),,,pending_verification
+acceptable,sdg,series,unsdg,AG_LND_RMM,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of risk mitigation mechanisms (%),,,pending_verification
+acceptable,sdg,series,unsdg,AG_LND_SDGRD,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of soil degradation (%),,,pending_verification
+accepting,sdg,indicator,unsdg,14.c.1,14.c.1,"Number of countries making progress in ratifying, accepting and implementing through legal, policy and institutional frameworks, ocean-related instruments that implement international law, as reflected in the United Nations Convention on the Law of the Sea, for the conservation and sustainable use of the oceans and their resources",,,pending_verification
+access,gho,indicator,xmart,AGE_GS_ASSISTDEV,AGE_GS_ASSISTDEV,Percentage of countries with legislation / regulations that provide older adults with access to assistive devices from the WHO Priority Assistive Products List,,,pending_verification
+access,gho,indicator,xmart,ASSISTIVETECH_Q01,ASSISTIVETECH_Q01,Existence of legislation on access to assistive technology,,,pending_verification
+access,gho,indicator,legacy,ASSISTIVETECH_Q01,ASSISTIVETECH_Q01,Existence of legislation on access to assistive technology,,,pending_verification
+access,gho,indicator,xmart,CC_27,CC_27,National law guarantees universal access to primary health care,,,pending_verification
+access,gho,indicator,xmart,CC_40,CC_40,National guideline/policy/law requires proof of a birth certificate as a precondition for access to health services,,,pending_verification
+access,gho,indicator,legacy,FULL_EQUAL_ACCESS_SRHC,FULL_EQUAL_ACCESS_SRHC,"Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education (%)",,,pending_verification
+access,gho,indicator,legacy,GLASSAMC_GPW13_T4B,GLASSAMC_GPW13_T4B,≥70% of total antibiotic use being from WHO AWaRe Access group antibiotics (70% Access target),,,pending_verification
+access,gho,indicator,xmart,GLASSAMC_GPW13_t4b,GLASSAMC_GPW13_t4b,Antibacterial consumption: Target ≥60% of total antibiotic consumption being Access group antibiotics (GPW13 target 4b),,,pending_verification
+access,gho,indicator,legacy,GOE_Q104_2,GOE_Q104_2,Improving access to content and experts,,,pending_verification
+access,gho,indicator,legacy,GOE_Q104_3,GOE_Q104_3,Enabling access to education where learning facilities are limited,,,pending_verification
+access,gho,indicator,legacy,GOE_Q119_2,GOE_Q119_2,Improving access to content and experts,,,pending_verification
+access,gho,indicator,legacy,GOE_Q119_3,GOE_Q119_3,Enabling access to education where learning facilities are limited,,,pending_verification
+access,gho,indicator,legacy,GOE_Q175,GOE_Q175,Which allows individuals electronic access to their own health-related data when held in an EHR,,,pending_verification
+access,gho,indicator,xmart,GS_SH_LGR_ACSRHE,GS_SH_LGR_ACSRHE,"Extent to which countries have laws and regulations that guarantee women aged 15-49 access to sexual and reproductive health care, information and education (SDG 5.6.2)",,,pending_verification
+access,gho,indicator,legacy,HCF_NO_ELECTRICITY,HCF_NO_ELECTRICITY,Percentage of health-care facilities with no access to any electricity supply (%),,,pending_verification
+access,gho,indicator,xmart,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+access,gho,indicator,legacy,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+access,gho,indicator,legacy,NONNATIONAL_HEALTHCARE_ACCESS,NONNATIONAL_HEALTHCARE_ACCESS,Does the government provide non-national (including refugees and migrants) equal access to (i) essential and/or (ii) emergency health care,,,pending_verification
+access,gho,indicator,legacy,O_Quitline,O_Quitline,Access to a toll-free quit line,,,pending_verification
+access,gho,indicator,legacy,RSUD_43,RSUD_43,Open access services for substance use disorders,,,pending_verification
+access,gho,indicator,legacy,RSUD_460,RSUD_460,Access restrictions to maintenance treatment,,,pending_verification
+access,gho,indicator,legacy,RSUD_720,RSUD_720,Open access interventions for alcohol,,,pending_verification
+access,gho,indicator,legacy,RSUD_730,RSUD_730,Open access interventions for drugs,,,pending_verification
+access,gho,indicator,legacy,RS_238,RS_238,Existence of a universal access telephone number for pre-hospital care,,,pending_verification
+access,gho,indicator,legacy,SCSUD_HWFDEV,SCSUD_HWFDEV,"Substance use disorders service coverage, health workforce access to professional development and education",,,pending_verification
+access,gho,indicator,legacy,SCSUD_MEDACCESSPROGRESS,SCSUD_MEDACCESSPROGRESS,"Substance use disorders service coverage, access to medicine progress",,,pending_verification
+access,gho,indicator,legacy,SUNBEDREG_ACCESS,SUNBEDREG_ACCESS,Access restrictions,,,pending_verification
+access,gho,indicator,xmart,TB_wb_clean_fuel_prct,TB_wb_clean_fuel_prct,Percentage of population with access to clean fuels and technologies for cooking,,,pending_verification

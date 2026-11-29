@@ -1,0 +1,58 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+among,gho,indicator,xmart,NUTUNDERWEIGHTPREV,NUTUNDERWEIGHTPREV,"Underweight prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+among,gho,indicator,legacy,NUTUNDERWEIGHTPREV,NUTUNDERWEIGHTPREV,"Underweight prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+among,gho,indicator,legacy,NUTWASTINGNUM,NUTWASTINGNUM,"Wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+among,gho,indicator,legacy,NUTWASTINGPREV,NUTWASTINGPREV,"Wasted prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+among,gho,indicator,xmart,PCV3,PCV3,Pneumococcal conjugate 3rd dose (PCV3) immunization coverage among 1 year olds (%),pcv3,pcv3,published
+among,gho,indicator,xmart,PHYSICALACTIVITY_ADO_DAY,PHYSICALACTIVITY_ADO_DAY,"Physical activity among adolescents, mean active days per week",,,pending_verification
+among,gho,indicator,legacy,PHYSICALACTIVITY_ADO_DAY,PHYSICALACTIVITY_ADO_DAY,"Physical activity among adolescents, mean active days per week",,,pending_verification
+among,gho,indicator,xmart,PHYSICALACTIVITY_ADO_PREV_0DAY,PHYSICALACTIVITY_ADO_PREV_0DAY,"Physical activity among adolescents, no active days in the past week, prevalence (%)",,,pending_verification
+among,gho,indicator,legacy,PHYSICALACTIVITY_ADO_PREV_0DAY,PHYSICALACTIVITY_ADO_PREV_0DAY,"Physical activity among adolescents, no active days in the past week, prevalence (%)",,,pending_verification
+among,gho,indicator,xmart,PHYSICALACTIVITY_ADO_PREV_7DAY,PHYSICALACTIVITY_ADO_PREV_7DAY,"Physical activity among adolescents, active on all 7 days of the past week, prevalence (%)",,,pending_verification
+among,gho,indicator,legacy,PHYSICALACTIVITY_ADO_PREV_7DAY,PHYSICALACTIVITY_ADO_PREV_7DAY,"Physical activity among adolescents, active on all 7 days of the past week, prevalence (%)",,,pending_verification
+among,gho,indicator,legacy,RHR_IPV,RHR_IPV,Intimate partner violence prevalence among ever partnered women (%),,,pending_verification
+among,gho,indicator,legacy,ROTAC,ROTAC,Rotavirus vaccines completed dose (RotaC) immunization coverage among 1-year-olds (%),,,pending_verification
+among,gho,indicator,legacy,RSUD_10,RSUD_10,National survey on substance use among children and adolescents,,,pending_verification
+among,gho,indicator,legacy,RSUD_870,RSUD_870,Epidemiological data collection system for substance use among children and adolescents,,,pending_verification
+among,gho,indicator,legacy,RSUD_880,RSUD_880,Epidemiological data collection system for substance use among children and adolescents,,,pending_verification
+among,gho,indicator,legacy,SA_0000001751,SA_0000001751,"Alcohol, average daily intake in grams among drinkers, three-year average",,,pending_verification
+among,gho,indicator,legacy,SA_0000001751_ARCHIVED,SA_0000001751_ARCHIVED,"Alcohol, average daily intake in grams among drinkers with 95%CI",,,pending_verification
+among,gho,indicator,xmart,SA_0000001759,SA_0000001759,Prevalence of current drinking among 15-19 year old adolescents,,,pending_verification
+among,gho,indicator,xmart,SA_0000001819,SA_0000001819,Prevalence of heavy episodic drinking among 15-19 year old adolescents (%),,,pending_verification
+among,gho,indicator,legacy,SDGHIV1524,SDGHIV1524,New HIV infections among adults 15-24 years old (per 1000 uninfected population),,,pending_verification
+among,gho,indicator,legacy,SDGHPVRECEIVED,SDGHPVRECEIVED,HPV immunization coverage estimates among primary target cohort (9-14 years old girls) (%),,,pending_verification
+among,gho,indicator,xmart,SDGTOBACCO,SDGTOBACCO,Age-standardized prevalence of current tobacco smoking among persons aged 15 years and older (SDG 3.a.1),,,pending_verification
+among,gho,indicator,legacy,SDGTOBACCO,SDGTOBACCO,Age-standardized prevalence of current tobacco smoking among persons aged 15 years and older,,,pending_verification
+among,gho,indicator,legacy,STI_URETHRAL_CASES_NUM,STI_URETHRAL_CASES_NUM,Reported cases of urethral discharge among men (number),,,pending_verification
+among,gho,indicator,xmart,TB_adm1_newrel_to_prct,TB_adm1_newrel_to_prct,TB treatment outcome among people with episod of TB who started rifampicin-susceptible TB treatment,,,pending_verification
+among,gho,indicator,legacy,TB_cc_prct_Q1,TB_cc_prct_Q1,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q1 (lowest) income or expenditure quantile.,,,pending_verification
+among,gho,indicator,legacy,TB_cc_prct_Q2,TB_cc_prct_Q2,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q2 income or expenditure quantile.,,,pending_verification
+among,gho,indicator,legacy,TB_cc_prct_Q3,TB_cc_prct_Q3,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q3 income or expenditure quantile.,,,pending_verification
+among,gho,indicator,legacy,TB_cc_prct_Q4,TB_cc_prct_Q4,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q4 income or expenditure quantile.,,,pending_verification
+among,gho,indicator,legacy,TB_cc_prct_Q5,TB_cc_prct_Q5,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q5 (highest) income or expenditure quantile.,,,pending_verification
+among,gho,indicator,xmart,TB_drs_dr_h_nr_oth_r_prct,TB_drs_dr_h_nr_oth_r_prct,"Prevalence additional drug resistance among pulmonary INH-resistant TB cases who are RIF-susceptible, including levofloxacin resistance, moxifloxacin resistance and any fluoroquinolone resistance",,,pending_verification
+among,gho,indicator,xmart,TB_drs_dr_h_nr_prct,TB_drs_dr_h_nr_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases (95%CI)",,,pending_verification
+among,gho,indicator,xmart,TB_drs_fqr_prct,TB_drs_fqr_prct,Prevalence of resistance to any fluoroquinolone among all pulmonary TB patients (95%CI),,,pending_verification
+among,gho,indicator,xmart,TB_drs_hr_prct,TB_drs_hr_prct,Prevalence of isoniazid-resistant TB among new and retreated pulmonary TB cases (95%CI),,,pending_verification
+among,gho,indicator,xmart,TB_drs_mdr_prct,TB_drs_mdr_prct,Prevalence of MDR-TB among new and retreated pulmonary TB cases (95%CI),,,pending_verification
+among,gho,indicator,xmart,TB_drs_rr_oth_r_prct,TB_drs_rr_oth_r_prct,"Prevalence additional drug resistance among RR-TB cases, including levofloxacin resistance, moxifloxacin resistance, any fluoroquinolone resistance, bedaquiline resistance and resistance to any fluoroquinolone and at least one other Group A drug.",,,pending_verification
+among,gho,indicator,xmart,TB_drs_rr_prct,TB_drs_rr_prct,Prevalence of rifampicin resistance among new and retreated treated pulmonary TB cases (95%CI),,,pending_verification
+among,gho,indicator,legacy,TB_drs_rr_prct,TB_drs_rr_prct,Prevalence of rifampicin resistance among pulmonary TB cases.,,,pending_verification
+among,gho,indicator,legacy,TB_e_mdr_num,TB_e_mdr_num,Estimated MDR-TB cases among notified pulmonary TB cases,,,pending_verification
+among,gho,indicator,xmart,TB_e_prevtx_hh_contacts_prct,TB_e_prevtx_hh_contacts_prct,TPT coverage among household contacts,,,pending_verification
+among,gho,indicator,xmart,TB_e_tbhiv_prct,TB_e_tbhiv_prct,Estimated HIV percentage among new and relapse TB,,,pending_verification
+among,gho,indicator,xmart,TB_hiv_art_prct,TB_hiv_art_prct,"Percentage of HIV-positive TB patients started or continued on ART during the reporting period, among new and recurrent TB patients recorded as HIV-positive during the reporting period.",,,pending_verification
+among,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+among,gho,indicator,xmart,TB_hivtest_hivpos_prct,TB_hivtest_hivpos_prct,"Percentage of people diagnosed with a new episode of TB whose HIV status was documented, among them percentage of people who were HIV-positive.",,,pending_verification
+among,gho,indicator,xmart,TB_hr_rs_num,TB_hr_rs_num,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+among,gho,indicator,xmart,TB_hr_rs_prct,TB_hr_rs_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+among,gho,indicator,xmart,TB_is_e_dx_prct,TB_is_e_dx_prct,"Estimated proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP among estimated incident number of TB patients in the same period.Indicator name ​",,,pending_verification
+among,gho,indicator,xmart,TB_outcome_newrel_prct,TB_outcome_newrel_prct,Treatment success rate among people diagnosed with a new episode of TB and treated for drug-susceptible TB,,,pending_verification
+among,gho,indicator,xmart,TB_prevtx_hiv_prct,TB_prevtx_hiv_prct,TPT coverage among PLHIV newly started on ART,,,pending_verification
+among,gho,indicator,xmart,TB_ps_current_tx_bysector_pct,TB_ps_current_tx_bysector_pct,"Percent of survey participants currently on TB treatment by public, private and other sectors among all who participants currenlty on TB treatment",,,pending_verification
+among,gho,indicator,xmart,TB_ps_nsympt_tb_pct,TB_ps_nsympt_tb_pct,Percentage of people who were symptom-screen negative among prevalent TB patients,,,pending_verification
+among,gho,indicator,xmart,TB_ps_prev_agegrp_casetype_100k,TB_ps_prev_agegrp_casetype_100k,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by sex and casetype",,,pending_verification
+among,gho,indicator,xmart,TB_ps_prev_bc_100k,TB_ps_prev_bc_100k,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population",,,pending_verification
+among,gho,indicator,legacy,TB_ps_prev_bc_100k,TB_ps_prev_bc_100k,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population",,,pending_verification
+among,gho,indicator,legacy,TB_ps_prev_bc_100k_byagegroup,TB_ps_prev_bc_100k_byagegroup,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by age group",,,pending_verification
+among,gho,indicator,legacy,TB_ps_prev_bc_100k_byagegroup_sp,TB_ps_prev_bc_100k_byagegroup_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by age group",,,pending_verification

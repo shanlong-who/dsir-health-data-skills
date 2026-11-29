@@ -1,0 +1,69 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+new,gho,indicator,legacy,RADON_Q701,RADON_Q701,Mandatory preventive measures (new buildings),,,pending_verification
+new,gho,indicator,legacy,SA_0000001732,SA_0000001732,New types of alcoholic beverages emerging,,,pending_verification
+new,gho,indicator,legacy,SA_0000001732_ARCHIVED,SA_0000001732_ARCHIVED,New types of alcoholic beverages emerging,,,pending_verification
+new,gho,indicator,xmart,SDGHIV,SDGHIV,New HIV infections (per 1000 uninfected population),,,pending_verification
+new,gho,indicator,legacy,SDGHIV,SDGHIV,New HIV infections (per 1000 uninfected population),,,pending_verification
+new,gho,indicator,legacy,SDGHIV1524,SDGHIV1524,New HIV infections among adults 15-24 years old (per 1000 uninfected population),,,pending_verification
+new,gho,indicator,legacy,TB_Notification_agesex_num,TB_Notification_agesex_num,The number of new and relapse cases of tuberculosis detected in a given year by age and sex,,,pending_verification
+new,gho,indicator,xmart,TB_adm1_newrel_num,TB_adm1_newrel_num,Number new and relaps cases by adm1 area,,,pending_verification
+new,gho,indicator,xmart,TB_bacconf_num,TB_bacconf_num,People diagnosed with a new episode of pulmonary TB who were bacteriologically confirmed,,,pending_verification
+new,gho,indicator,xmart,TB_bacconf_prct,TB_bacconf_prct,Percentage of people diagnosed with a new episode of pulmonary TB who were bacteriologically confirmed,,,pending_verification
+new,gho,indicator,legacy,TB_c_dst_rlt_new_pct,TB_c_dst_rlt_new_pct,New cases tested for RR-/MDR-TB (%),,,pending_verification
+new,gho,indicator,legacy,TB_c_new_snep_tsr,TB_c_new_snep_tsr,Treatment success rate for new pulmonary smear-negative and extrapulmonary tuberculosis cases,,,pending_verification
+new,gho,indicator,legacy,TB_c_new_tsr,TB_c_new_tsr,Tuberculosis treatment success rate: new TB cases (%),,,pending_verification
+new,gho,indicator,legacy,TB_c_newinc,TB_c_newinc,Tuberculosis - new and relapse cases,,,pending_verification
+new,gho,indicator,xmart,TB_drs_dr_h_nr_prct,TB_drs_dr_h_nr_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases (95%CI)",,,pending_verification
+new,gho,indicator,xmart,TB_drs_hr_prct,TB_drs_hr_prct,Prevalence of isoniazid-resistant TB among new and retreated pulmonary TB cases (95%CI),,,pending_verification
+new,gho,indicator,xmart,TB_drs_mdr_prct,TB_drs_mdr_prct,Prevalence of MDR-TB among new and retreated pulmonary TB cases (95%CI),,,pending_verification
+new,gho,indicator,xmart,TB_drs_rr_prct,TB_drs_rr_prct,Prevalence of rifampicin resistance among new and retreated treated pulmonary TB cases (95%CI),,,pending_verification
+new,gho,indicator,xmart,TB_e_tbhiv_prct,TB_e_tbhiv_prct,Estimated HIV percentage among new and relapse TB,,,pending_verification
+new,gho,indicator,xmart,TB_hiv_art_prct,TB_hiv_art_prct,"Percentage of HIV-positive TB patients started or continued on ART during the reporting period, among new and recurrent TB patients recorded as HIV-positive during the reporting period.",,,pending_verification
+new,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+new,gho,indicator,xmart,TB_hivtest_hivpos_prct,TB_hivtest_hivpos_prct,"Percentage of people diagnosed with a new episode of TB whose HIV status was documented, among them percentage of people who were HIV-positive.",,,pending_verification
+new,gho,indicator,xmart,TB_hr_rs_num,TB_hr_rs_num,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+new,gho,indicator,xmart,TB_hr_rs_prct,TB_hr_rs_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+new,gho,indicator,xmart,TB_is_e_inc_100k,TB_is_e_inc_100k,The estimated number of new and recurrent TB cases arising in a given year per 100 000 population,,,pending_verification
+new,gho,indicator,legacy,TB_new_clindx,TB_new_clindx,"New or unknown treatment history cases: Pulmonary, clinically diagnosed",,,pending_verification
+new,gho,indicator,legacy,TB_new_ep,TB_new_ep,New cases: extrapulmonary,,,pending_verification
+new,gho,indicator,legacy,TB_new_labconf,TB_new_labconf,"New or unknown treatment history cases: Pulmonary, bacteriologically confirmed",,,pending_verification
+new,gho,indicator,legacy,TB_new_oth,TB_new_oth,New cases: other,,,pending_verification
+new,gho,indicator,legacy,TB_new_sn,TB_new_sn,New cases: pulmonary smear-negative,,,pending_verification
+new,gho,indicator,legacy,TB_new_snsuoth,TB_new_snsuoth,"New cases: Pulmonary, smear-negative/unknown/not done and other new cases",,,pending_verification
+new,gho,indicator,legacy,TB_new_snuoth,TB_new_snuoth,TB new snuoth,,,pending_verification
+new,gho,indicator,legacy,TB_new_sp,TB_new_sp,"New cases: Pulmonary, smear-positive",,,pending_verification
+new,gho,indicator,legacy,TB_new_su,TB_new_su,New cases: pulmonary smear unknown/not done,,,pending_verification
+new,gho,indicator,xmart,TB_newrel_100k,TB_newrel_100k,People diagnosed with a new episode of TB per 100 000 population,,,pending_verification
+new,gho,indicator,xmart,TB_newrel_agesex_100k,TB_newrel_agesex_100k,People diagnosed with a new episode of TB by age and sex per 100 000 population,,,pending_verification
+new,gho,indicator,xmart,TB_newrel_num,TB_newrel_num,number of people diagnosed with new episode of TB,,,pending_verification
+new,gho,indicator,xmart,TB_notif_num,TB_notif_num,"Number of people diagnosed with TB (All, new and relapse, new and relapse bacteriologically confirmed, new and relapse clinically diagnosed, new and relapse extrapulmonary",,,pending_verification
+new,gho,indicator,legacy,TB_notif_num,TB_notif_num,Number of people notified with new episode of TB in a given year,,,pending_verification
+new,gho,indicator,legacy,TB_notif_num_agesex,TB_notif_num_agesex,Number of people diagnosed with new episode TB who by age group and sex.,,,pending_verification
+new,gho,indicator,legacy,TB_notif_num_labconf,TB_notif_num_labconf,Number of people diagnosed with new episode of pulmonary TB who are bacteriologically confirmed.,,,pending_verification
+new,gho,indicator,legacy,TB_notif_num_newrel_clindx,TB_notif_num_newrel_clindx,Number of people diagnosed with new episode of pulmonary TB who are clinically diagnosed.,,,pending_verification
+new,gho,indicator,legacy,TB_notif_num_newrel_ep,TB_notif_num_newrel_ep,Number of people diagnosed with new episode of pulmonary TB who have extrapulmonary TB.,,,pending_verification
+new,gho,indicator,xmart,TB_outcome_newrel_prct,TB_outcome_newrel_prct,Treatment success rate among people diagnosed with a new episode of TB and treated for drug-susceptible TB,,,pending_verification
+new,gho,indicator,xmart,TB_ppm_pulm_num,TB_ppm_pulm_num,Number of notifications of people diagnosed with a new episode of pulmonary TB,,,pending_verification
+new,gho,indicator,xmart,TB_sb_014_prct,TB_sb_014_prct,Percent of children among notified new and relapse TB cases,,,pending_verification
+new,gho,indicator,xmart,TB_sb_04to514_rr,TB_sb_04to514_rr,"Rate Ratio 0-4 to 5-14 year olds (new and relapse, all forms TB)",,,pending_verification
+new,gho,indicator,xmart,TB_sb_cngbcptb_prct,TB_sb_cngbcptb_prct,Year-to-year change in the case notification rate for new bacteriologically confirmed TB,,,pending_verification
+new,gho,indicator,xmart,TB_sb_cngtbrate_prct,TB_sb_cngtbrate_prct,Year-to-year change in the case notification rate for all forms of TB (new episode: new and recurrent),,,pending_verification
+new,gho,indicator,xmart,TB_sb_ep_prct,TB_sb_ep_prct,Percent of extrapulmonary among new and relapse TB cases,,,pending_verification
+new,gho,indicator,xmart,TB_sb_mf_ratio,TB_sb_mf_ratio,Male to Female ratio among new and relapse TB cases,,,pending_verification
+new,gho,indicator,legacy,TB_tot_newrel,TB_tot_newrel,Tuberculosis - new and relapse cases,,,pending_verification
+new,gho,indicator,xmart,WCAH_HIVU14,WCAH_HIVU14,Number of new HIV infections among 0-14 year olds,,,pending_verification
+new,gho,indicator,xmart,WCAH_NNIHIV,WCAH_NNIHIV,Number of new HIV infections among adolescents aged 10-19 years,,,pending_verification
+new,gho,indicator,legacy,WHS3_45,WHS3_45,Number of new leprosy cases,,,pending_verification
+new,sdg,indicator,unsdg,3.3.1,3.3.1,"Number of new HIV infections per 1,000 uninfected population, by sex, age and key populations",,,pending_verification
+new,sdg,series,unsdg,SG_PLN_PRVNDI,17.15.1,Proportion of project objectives of new development interventions drawn from country-led result frameworks - data by provider (%),,,pending_verification
+new,sdg,series,unsdg,SG_PLN_RECNDI,17.15.1,Proportion of project objectives in new development interventions drawn from country-led result frameworks - data by recipient (%),,,pending_verification
+new,sdg,series,unsdg,SH_HIV_INCD,3.3.1,"Number of new HIV infections per 1,000 uninfected population, by sex and age (per 1,000 uninfected population)",,,pending_verification
+newborn,gho,indicator,xmart,CC_20_c,CC_20_c,National quality of care standards and protocols for delivery of services in health facilities developed for newborn health,,,pending_verification
+newborn,gho,indicator,xmart,MN_07,MN_07,Strategic plan exists for maternal and newborn health,,,pending_verification
+newborn,gho,indicator,xmart,MN_47,MN_47,National policy/guideline for the management of newborn infants with severe illness,,,pending_verification
+newborn,gho,indicator,xmart,UHC_SCI_RMNCH,UHC_SCI_RMNCH,"UHC SCI components: Reproductive, maternal, newborn and child health (SDG 3.8.1)",,,pending_verification
+newborn,gho,indicator,legacy,UHC_SCI_RMNCH,UHC_SCI_RMNCH,"UHC Service Coverage sub-index on reproductive, maternal, newborn and child health",,,pending_verification
+newborns,gho,indicator,xmart,CANUT_EIBF,CANUT_EIBF,Proportion of newborns put to the breast within one hour of birth,,,pending_verification
+newborns,gho,indicator,xmart,CC_23_b,CC_23_b,Postnatal care for newborns provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+newborns,gho,indicator,xmart,CC_23_c,CC_23_c,Care for sick newborns provided free of charge at point of care in public sector,,,pending_verification
+newborns,gho,indicator,xmart,GSWCAH08?,GSWCAH08?,Proportion of newborns who had postnatal contact with a health provider within 2 days of delivery,,,pending_verification

@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+bacteriologically,gho,indicator,legacy,TB_ps_prev_bc_100k_sp,TB_ps_prev_bc_100k_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+bacteriologically,gho,indicator,xmart,TB_ps_prev_mf_rr,TB_ps_prev_mf_rr,"Male: Female prevalence rate ratio (bacteriologically confirmed, ≥15 years)",,,pending_verification
+bacteriologically,gho,indicator,xmart,TB_ps_prev_sp_100k,TB_ps_prev_sp_100k,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear-positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+bacteriologically,gho,indicator,xmart,TB_rdst_num,TB_rdst_num,Testing for drug resistance: Number of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+bacteriologically,gho,indicator,legacy,TB_rdst_num,TB_rdst_num,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients.,,,pending_verification
+bacteriologically,gho,indicator,legacy,TB_rdst_num_prct,TB_rdst_num_prct,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients expressed as percentage.,,,pending_verification
+bacteriologically,gho,indicator,xmart,TB_rdst_prct,TB_rdst_prct,Testing for drug resistance: Percentage of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+bacteriologically,gho,indicator,legacy,TB_ret_rel_labconf,TB_ret_rel_labconf,"Relapse cases: Pulmonary, bacteriologically confirmed",,,pending_verification
+bacteriologically,gho,indicator,xmart,TB_rr_num,TB_rr_num,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+bacteriologically,gho,indicator,xmart,TB_rr_prct,TB_rr_prct,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+bacteriologically,gho,indicator,xmart,TB_sb_5yr_cng_bc_prct,TB_sb_5yr_cng_bc_prct,Overall percentage of decline in proportion of bacteriologically confirmed pulmonary TB,,,pending_verification
+bacteriologically,gho,indicator,xmart,TB_sb_annual_change_prct,TB_sb_annual_change_prct,Year-to-year change in TB notification rates: all forms vs bacteriologically confirmed pulmonary TB,,,pending_verification
+bacteriologically,gho,indicator,xmart,TB_sb_cngbcptb_prct,TB_sb_cngbcptb_prct,Year-to-year change in the case notification rate for new bacteriologically confirmed TB,,,pending_verification
+bacteriology,gho,indicator,xmart,2022_HH_3.4.5,2022_HH_3.4.5,Continuity of services for clinical bacteriology labs - mechanism to report stockouts,,,pending_verification
+bacteriology,gho,indicator,xmart,2022_HH_3.4.6,2022_HH_3.4.6,Standardized AST guidelines used by the National Reference Bacteriology/AST Laboratory (NRBL) and by clinical bacteriology laboratories at all levels of the public health system,,,pending_verification
+bacteriology,gho,indicator,xmart,2022_HH_3.4.7,2022_HH_3.4.7,External Quality-assured bacteriology laboratory services,,,pending_verification
+balance,sdg,series,unsdg,BN_CAB_XOKA_GD_ZS,17.13.1,Current account balance as a proportion of GDP (%),,,pending_verification
+balance,sdg,series,unsdg,BN_KLT_PTXL_CD,17.13.1,"Portfolio investment, net (Balance of Payments, current United States dollars)",,,pending_verification
+balanced,sdg,indicator,unsdg,11.a.1,11.a.1,Number of countries that have national urban policies or regional development plans that (a) respond to population dynamics; (b) ensure balanced territorial development; and (c) increase local fiscal space,,,pending_verification
+balanced,sdg,series,unsdg,SD_CPA_UPRDP,11.a.1,Countries that have national urban policies or regional development plans that respond to population dynamics; ensure balanced territorial development; and increase local fiscal space (1 = YES; 0 = NO),,,pending_verification
+ban,gho,indicator,legacy,E10_compliance,E10_compliance,Compliance of ban on promotional discounts,,,pending_verification
+ban,gho,indicator,legacy,E10_promo_discounts,E10_promo_discounts,Ban on promotional discounts,,,pending_verification
+ban,gho,indicator,legacy,E11_brand_stretching,E11_brand_stretching,Ban on non-tobacco goods AND services identified with tobacco brand names,,,pending_verification
+ban,gho,indicator,legacy,E11_compliance,E11_compliance,Compliance of ban on non-tobacco goods AND services identified with tobacco brand names,,,pending_verification
+ban,gho,indicator,legacy,E12_brand_sharing,E12_brand_sharing,Ban on brand name of non-tobacco products used for tobacco product,,,pending_verification
+ban,gho,indicator,legacy,E12_compliance,E12_compliance,Compliance of ban on brand name of non-tobacco products used for tobacco product,,,pending_verification
+ban,gho,indicator,legacy,E13_brand_placement,E13_brand_placement,Ban on appearance of tobacco brands in TV and/or films (product placement),,,pending_verification
+ban,gho,indicator,legacy,E13_compliance,E13_compliance,Compliance of ban on appearance of tobacco brands in TV and/or films (product placement),,,pending_verification
+ban,gho,indicator,legacy,E14_compliance,E14_compliance,Compliance of ban on appearance of tobacco products in TV and/or films,,,pending_verification
+ban,gho,indicator,legacy,E14a_prod_tv_films,E14a_prod_tv_films,Ban on appearance of tobacco products in TV and/or films,,,pending_verification
+ban,gho,indicator,legacy,E15_compliance,E15_compliance,Compliance of ban on sponsored events,,,pending_verification
+ban,gho,indicator,legacy,E15a_sponsorship,E15a_sponsorship,Complete ban on sponsorship,,,pending_verification
+ban,gho,indicator,legacy,E15b_sponsor_contribution,E15b_sponsor_contribution,"Ban on any form of contribution (financial or other support) to any event, activity or individual",,,pending_verification
+ban,gho,indicator,legacy,E15d_csr_ban,E15d_csr_ban,Ban on Corporate Social Responsibility activities (CSR),,,pending_verification
+ban,gho,indicator,legacy,E16_csr_promo_self,E16_csr_promo_self,Ban on tobacco companies/tobacco industry publicizing their “Corporate Social Responsibility” activities,,,pending_verification
+ban,gho,indicator,legacy,E17_csr_promo_others,E17_csr_promo_others,Ban on entities other than tobacco companies/tobacco industry publicizing the Corporate Social Responsibility activities of the tobacco companies,,,pending_verification
+ban,gho,indicator,legacy,E17a_csr_ban,E17a_csr_ban,Ban on Corporate Social Responsibility activities (CSR),,,pending_verification
+ban,gho,indicator,legacy,E17b_csr_promo_self,E17b_csr_promo_self,Ban on tobacco companies/the tobacco industry publicizing their CSR activities,,,pending_verification
+ban,gho,indicator,legacy,E17c_csr_promo_others,E17c_csr_promo_others,Ban on entities other than tobacco companies/the tobacco industry publicizing the CSR activities of the tobacco companies/industry,,,pending_verification
+ban,gho,indicator,legacy,E18_csr_anti_tobacco_media,E18_csr_anti_tobacco_media,"Ban on tobacco companies funding or making contributions (including in-kind contributions) to smoking prevention media campaigns, including those directed at youth",,,pending_verification
+ban,gho,indicator,legacy,E1_compliance,E1_compliance,Compliance of ban on advertising on national TV and radio,,,pending_verification
+ban,gho,indicator,legacy,E1_nat_tv_radio,E1_nat_tv_radio,Ban on advertising: National TV and radio,,,pending_verification
+ban,gho,indicator,legacy,E21_vending_machines,E21_vending_machines,Complete ban on tobacco vending machines,,,pending_verification
+ban,gho,indicator,legacy,E23_subnat_complete_bans_exist,E23_subnat_complete_bans_exist,"Subnational advertising, promotion and sponsorship bans - at least one jurisdiction has a comprehensive ban in place",,,pending_verification
+ban,gho,indicator,legacy,E23_vending_machines,E23_vending_machines,Ban on tobacco vending machines,,,pending_verification
+ban,gho,indicator,legacy,E24_internet_sales_ban,E24_internet_sales_ban,Ban on internet sales of tobacco products,,,pending_verification
+ban,gho,indicator,legacy,E25_ban_display_pt_of_sale,E25_ban_display_pt_of_sale,Ban on display of tobacco products at points of sale,,,pending_verification
+ban,gho,indicator,legacy,E2_intl_tv_radio,E2_intl_tv_radio,"Ban on advertising: International TV and radio (broadcast from abroad, including satellite)",,,pending_verification
+ban,gho,indicator,legacy,E3_compliance,E3_compliance,Compliance of ban on advertising on local magazines and newspapers,,,pending_verification
+ban,gho,indicator,legacy,E3_nat_print,E3_nat_print,Ban on advertising: Local magazines and newspapers,,,pending_verification
+ban,gho,indicator,legacy,E4_intl_print,E4_intl_print,Ban on advertising: International magazines and newspapers,,,pending_verification
+ban,gho,indicator,legacy,E5_billboards,E5_billboards,Ban on advertising: Billboards and outdoor advertising,,,pending_verification
+ban,gho,indicator,legacy,E5_compliance,E5_compliance,Compliance of ban on advertising on billboards and outdoor advertising,,,pending_verification
+ban,gho,indicator,legacy,E6_compliance,E6_compliance,Compliance of ban on advertising at point of sale,,,pending_verification
+ban,gho,indicator,legacy,E6_pt_of_sale,E6_pt_of_sale,Ban on advertising: Point of sale,,,pending_verification
+ban,gho,indicator,legacy,E6a_pt_of_sale,E6a_pt_of_sale,Ban on advertising at point of sale,,,pending_verification
+ban,gho,indicator,legacy,E6b_ban_display_pt_of_sale,E6b_ban_display_pt_of_sale,Ban on display of tobacco products at points of sale,,,pending_verification
+ban,gho,indicator,legacy,E7_internet,E7_internet,Ban on advertising: Internet,,,pending_verification
+ban,gho,indicator,legacy,E9_compliance,E9_compliance,Compliance of ban on free distribution of tobacco products in the mail or through other means,,,pending_verification
+ban,gho,indicator,legacy,E9_free_distrib,E9_free_distrib,Ban on free distribution of tobacco products in the mail or through other means,,,pending_verification
+ban,gho,indicator,legacy,E_compl_e1,E_compl_e1,Compliance with ban on advertising on national television and radio (score),,,pending_verification
+ban,gho,indicator,legacy,E_compl_e10,E_compl_e10,Compliance with ban on promotional discounts (score),,,pending_verification
+ban,gho,indicator,legacy,E_compl_e11,E_compl_e11,Compliance with ban on use of brand name of non-tobacco product for tobacco product (score),,,pending_verification

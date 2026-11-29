@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+agents,gho,indicator,xmart,2022_EV_6.2.5,2022_EV_6.2.5,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+agents,gho,indicator,xmart,2022_EV_6.2.8,2022_EV_6.2.8,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from manufacturing sites for antimicrobial agents (either as Active Pharmaceutical Ingredient (API) or finished products). ],,,pending_verification
+ages,gho,indicator,xmart,CHILDMORT5TO14,CHILDMORT5TO14,Mortality rate among children ages 5 to 14 years of age,,,pending_verification
+ages,gho,indicator,legacy,CHILDMORT_DEATHS_10TO14,CHILDMORT_DEATHS_10TO14,Number of deaths among children ages 10 to 14 years,,,pending_verification
+ages,gho,indicator,legacy,CHILDMORT_MORTALITY_10TO14,CHILDMORT_MORTALITY_10TO14,Mortality rate among children ages 10 to 14 years (per 1000 children aged 10),,,pending_verification
+ages,gho,indicator,xmart,CM_04,CM_04,Number of deaths among children ages 5 to 9 years,,,pending_verification
+ages,gho,indicator,legacy,CM_04,CM_04,Number of deaths among children ages 5 to 9 years,,,pending_verification
+ages,gho,indicator,legacy,FOODBORNE_DALY_100k_TOTAL,FOODBORNE_DALY_100k_TOTAL,"Foodborne disability-adjusted life years per 100 000, all ages",,,pending_verification
+ages,gho,indicator,legacy,FOODBORNE_DALY_CASE_TOTAL,FOODBORNE_DALY_CASE_TOTAL,"Foodborne disability-adjusted life years per case, all ages",,,pending_verification
+ages,gho,indicator,legacy,FOODBORNE_DALY_TOTAL,FOODBORNE_DALY_TOTAL,"Foodborne disability-adjusted life years, all ages",,,pending_verification
+ages,gho,indicator,legacy,FOODBORNE_DTH_100K_TOTAL,FOODBORNE_DTH_100K_TOTAL,"Foodborne deaths per 100 000, all ages",,,pending_verification
+ages,gho,indicator,legacy,FOODBORNE_DTH_TOTAL,FOODBORNE_DTH_TOTAL,"Foodborne deaths, all ages",,,pending_verification
+ages,gho,indicator,legacy,FOODBORNE_ILL_100K_TOTAL,FOODBORNE_ILL_100K_TOTAL,"Foodborne illnesses per 100 000, all ages",,,pending_verification
+ages,gho,indicator,legacy,FOODBORNE_ILL_TOTAL,FOODBORNE_ILL_TOTAL,"Foodborne illnesses, all ages",,,pending_verification
+ages,gho,indicator,legacy,FOODBORNE_YLD_100K_TOTAL,FOODBORNE_YLD_100K_TOTAL,"Foodborne years lived with disability per 100 000, all ages",,,pending_verification
+ages,gho,indicator,legacy,FOODBORNE_YLD_CASE_TOTAL,FOODBORNE_YLD_CASE_TOTAL,"Foodborne years lived with disability per case, all ages",,,pending_verification
+ages,gho,indicator,legacy,FOODBORNE_YLD_TOTAL,FOODBORNE_YLD_TOTAL,"Foodborne years lived with disability, all ages",,,pending_verification
+ages,gho,indicator,legacy,FOODBORNE_YLL_100K_TOTAL,FOODBORNE_YLL_100K_TOTAL,"Foodborne years of life lost per 100 000, all ages",,,pending_verification
+ages,gho,indicator,legacy,FOODBORNE_YLL_CASE_TOTAL,FOODBORNE_YLL_CASE_TOTAL,"Foodborne years of life lost per case, all ages",,,pending_verification
+ages,gho,indicator,legacy,FOODBORNE_YLL_TOTAL,FOODBORNE_YLL_TOTAL,"Foodborne years of life lost, all ages",,,pending_verification
+ages,gho,indicator,legacy,HAZARD_DALY_TOTAL,HAZARD_DALY_TOTAL,"Disability-adjusted life years caused by hazards, all ages",,,pending_verification
+ages,gho,indicator,legacy,HAZARD_DTH_TOTAL,HAZARD_DTH_TOTAL,"Deaths caused by hazards, all ages",,,pending_verification
+ages,gho,indicator,legacy,HAZARD_ILL_TOTAL,HAZARD_ILL_TOTAL,"Illnesses caused by hazards, all ages",,,pending_verification
+ages,gho,indicator,legacy,HAZARD_YLD_TOTAL,HAZARD_YLD_TOTAL,"Years lived with disability caused by hazards, all ages",,,pending_verification
+ages,gho,indicator,legacy,HAZARD_YLL_TOTAL,HAZARD_YLL_TOTAL,"Years of life lost caused by hazards, all ages",,,pending_verification
+ages,gho,indicator,legacy,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,People living with chronic hepatitis C (HCV) including cured (all ages) (adjusted number),,,pending_verification
+ages,gho,indicator,xmart,HIV_0000000001,HIV_0000000001,Estimated number of people (all ages) living with HIV,,,pending_verification
+ages,gho,indicator,legacy,HIV_0000000001,HIV_0000000001,Estimated number of people (all ages) living with HIV,,,pending_verification
+ages,gho,indicator,legacy,LIFE_0000000029,LIFE_0000000029,nMx - age-specific death rate between ages x and x+n,,,pending_verification
+ages,gho,indicator,legacy,LIFE_0000000030,LIFE_0000000030,nqx - probability of dying between ages x and x+n,,,pending_verification
+ages,gho,indicator,legacy,LIFE_0000000032,LIFE_0000000032,ndx - number of people dying between ages x and x+n,,,pending_verification
+ages,gho,indicator,legacy,LIFE_0000000033,LIFE_0000000033,nLx - person-years lived between ages x and x+n,,,pending_verification
+ages,gho,indicator,legacy,SA_0000001843,SA_0000001843,"Alcohol-attributable DALYs lost from all causes (all ages), (number)",,,pending_verification
+ages,gho,indicator,legacy,SA_0000001844,SA_0000001844,"Alcohol-attributable all-cause deaths (all ages), (number)",,,pending_verification
+ages,gho,indicator,xmart,WHOSIS_000016,WHOSIS_000016,Mortality rate among children ages 5 to 9 years (per 1000 children aged 5),,,pending_verification
+ages,gho,indicator,legacy,WHOSIS_000016,WHOSIS_000016,Mortality rate among children ages 5 to 9 years (per 1000 children aged 5),,,pending_verification
+ages,sdg,indicator,unsdg,1.2.2,1.2.2,"Proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions",,,pending_verification
+aggregated,gho,indicator,legacy,PATIENTSAFETY_COREINDICATORAGGREGATE,PATIENTSAFETY_COREINDICATORAGGREGATE,Patient safety core indicator aggregated (%),,,pending_verification
+aggression,gho,indicator,legacy,CHILDVIOL,CHILDVIOL,Indicator 16.2.1: Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,,,pending_verification
+aggression,gho,indicator,xmart,WCAH_VD_PAPP,WCAH_VD_PAPP,Proportion of children 1-14 years old who experience any violent discipline (psychological aggression and/or physical punishment),,,pending_verification
+aggression,sdg,indicator,unsdg,16.2.1,16.2.1,Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,,,pending_verification
+aggression,sdg,series,unsdg,VC_VAW_PHYPYV,16.2.1,Proportion of children aged 1-14 years who experienced physical punishment and/or psychological aggression by caregivers in last month (% of children aged 1-14 years),,,pending_verification
+agonist,gho,indicator,legacy,HIV_OAMT_COVERAGE_PERCENT,HIV_OAMT_COVERAGE_PERCENT,Coverage of opioid agonist maintenance therapy (percent),,,pending_verification
+agonist,gho,indicator,legacy,RSUD_49,RSUD_49,Opioid agonist pharmacotherapy for the treatment of opioid dependence (detoxification or maintenance),,,pending_verification
+agonist,gho,indicator,legacy,RSUD_50,RSUD_50,Timeframe of opioid agonist treatment,,,pending_verification
+agonist,gho,indicator,legacy,RSUD_89,RSUD_89,Opioid agonist pharmacotherapy for the treatment of opioid dependence (maintenance),,,pending_verification
+agonists,gho,indicator,legacy,RSUD_67,RSUD_67,Commencement of treatment with opioid agonists,,,pending_verification
+agreed,sdg,indicator,unsdg,14.3.1,14.3.1,Average marine acidity (pH) measured at agreed suite of representative sampling stations,,,pending_verification
+agreed,sdg,series,unsdg,ER_OAW_MNACD,14.3.1,Average marine acidity (pH) measured at agreed suite of representative sampling stations,,,pending_verification
+agreement,gho,indicator,legacy,CCH_SURVEY_AGREEMENT_MOH_OTHERSECTORS,CCH_SURVEY_AGREEMENT_MOH_OTHERSECTORS,Agreement in place between the Ministry of Health and other sector(s) in relation to health and climate change policy or programs,,,pending_verification
+agreement,gho,indicator,legacy,GDO_q5x1x3,GDO_q5x1x3,Presence of formal agreement/joint plan for dementia care coordination,,,pending_verification
+agreement,sdg,indicator,unsdg,12.4.1,12.4.1,"Number of parties to international multilateral environmental agreements on hazardous waste, and other chemicals that meet their commitments and obligations in transmitting information as required by each relevant agreement",,,pending_verification
+agreement,sdg,indicator,unsdg,13.2.1,13.2.1,"Number of countries with reports under the Paris Agreement, as submitted to the secretariat of the United Nations Framework Convention on Climate Change",,,pending_verification
+agreement,sdg,indicator,unsdg,13.b.1,13.b.1,"Number of least developed countries and small island developing States with reports under the Paris Agreement, as submitted to the secretariat of the United Nations Framework Convention on Climate Change",,,pending_verification
+agreements,sdg,indicator,unsdg,12.4.1,12.4.1,"Number of parties to international multilateral environmental agreements on hazardous waste, and other chemicals that meet their commitments and obligations in transmitting information as required by each relevant agreement",,,pending_verification
+agreements,sdg,series,unsdg,ER_CBD_SMTA,15.6.1,Total reported number of Standard Material Transfer Agreements (SMTAs) transferring plant genetic resources for food and agriculture to the country (number),,,pending_verification
+agreements,sdg,series,unsdg,ER_UNCLOS_IMPLE,14.c.1,Score for the implementation of UNCLOS and its two implementing agreements (%),,,pending_verification
+agreements,sdg,series,unsdg,ER_UNCLOS_RATACC,14.c.1,Score for the ratification of and accession to UNCLOS and its two implementing agreements (%),,,pending_verification
+agricultural,gho,indicator,xmart,2022_EV_6.1.13,2022_EV_6.1.13,Have risk assessments been conducted? [Human solid waste that may be used for agricultural purposes],,,pending_verification
+agricultural,gho,indicator,xmart,2022_EV_6.2.13,2022_EV_6.2.13,Are there legislation and/or regulation and policies to mitigate risks? [Human solid waste that may be used for agricultural purposes],,,pending_verification
+agricultural,sdg,indicator,unsdg,2.4.1,2.4.1,Proportion of agricultural area under productive and sustainable agriculture,,,pending_verification
+agricultural,sdg,indicator,unsdg,2.b.1,2.b.1,Agricultural export subsidies,,,pending_verification
+agricultural,sdg,indicator,unsdg,5.a.1,5.a.1,"(a) Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex; and (b) share of women among owners or rights-bearers of agricultural land, by type of tenure",,,pending_verification

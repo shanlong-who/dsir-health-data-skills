@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+targets,gho,indicator,legacy,GDO_q2x1x3,GDO_q2x1x3,Targets for monitoring implementation of dementia national plan,,,pending_verification
+targets,gho,indicator,legacy,HSS_COMPREHENSIVEHEALTHPOLICY,HSS_COMPREHENSIVEHEALTHPOLICY,Countries that have a comprehensive national health sector policy/ strategy/ plan with goals and targets updated within the last 5 years,,,pending_verification
+targets,gho,indicator,legacy,NCD_CCS_NCDIndicators,NCD_CCS_NCDIndicators,Existence of a set of national NCD indicators and has set time-bound national targets for these indicators,,,pending_verification
+targets,gho,indicator,legacy,NCD_CCS_SurvMonRep9NCD,NCD_CCS_SurvMonRep9NCD,Existence of an NCD surveillance and monitoring system in place to enable reporting against the nine global NCD targets,,,pending_verification
+targets,gho,indicator,legacy,NCD_CCS_targets,NCD_CCS_targets,Existence of a set of time-bound national targets based on WHO guidance,,,pending_verification
+targets,sdg,indicator,unsdg,15.9.1,15.9.1,"(a) Number of countries that have established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans and the progress reported towards these targets; and (b) integration of biodiversity into national accounting and reporting systems, defined as implementation of the System of Environmental-Economic Accounting",,,pending_verification
+targets,sdg,series,unsdg,ER_BDY_ABT2NP,15.9.1,Countries that established national targets in accordance with Aichi Biodiversity Target 2 of the Strategic Plan for Biodiversity 2011-2020 in their National Biodiversity Strategy and Action Plans (1 = YES; 0 = NO),,,pending_verification
+targets,sdg,series,unsdg,ER_BDY_KMGBFT14,15.9.1,Countries that established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans (1 = YES; 0 = NO),,,pending_verification
+targets,sdg,series,unsdg,ER_IAS_NBSAP,15.8.1,"National Biodiversity Strategy and Action Plan (NBSAP) targets alignment to Aichi Biodiversity target 9 set out in the Strategic Plan for Biodiversity 2011-2020 (1 = YES, 0 = NO)",,,pending_verification
+targets,sdg,series,unsdg,ER_IAS_NBSAPP,15.8.1,Proportion of countries with National Biodiversity Strategy and Action Plan (NBSAP) targets alignment to Aichi Biodiversity target 9 set out in the Strategic Plan for Biodiversity 2011-2020 (%),,,pending_verification
+tariff,sdg,indicator,unsdg,10.a.1,10.a.1,Proportion of tariff lines applied to imports from least developed countries and developing countries with zero-tariff,,,pending_verification
+tariff,sdg,indicator,unsdg,17.10.1,17.10.1,Worldwide weighted tariff-average,,,pending_verification
+tariff,sdg,series,unsdg,TM_TAX_DMFN,17.12.1,"Average tariff applied by developed countries, most-favored nation status, by type of product (%)",,,pending_verification
+tariff,sdg,series,unsdg,TM_TAX_DPRF,17.12.1,"Average tariff applied by developed countries, preferential status, by type of product (%)",,,pending_verification
+tariff,sdg,series,unsdg,TM_TAX_WMFN,17.10.1,"Worldwide weighted tariff-average, most-favoured-nation status, by type of product (%)",,,pending_verification
+tariff,sdg,series,unsdg,TM_TAX_WMPS,17.10.1,"Worldwide weighted tariff-average, preferential status, by type of product (%)",,,pending_verification
+tariff,sdg,series,unsdg,TM_TRF_ZERO,10.a.1,Proportion of tariff lines applied to imports with zero-tariff (%),,,pending_verification
+tariffs,sdg,indicator,unsdg,17.12.1,17.12.1,"Weighted average tariffs faced by developing countries, least developed countries and small island developing States",,,pending_verification
+tax,gho,indicator,legacy,NCD_CCS_FOOD_TAX,NCD_CCS_FOOD_TAX,"Existence of tax on foods high in fat, sugars or salt",,,pending_verification
+tax,gho,indicator,legacy,NCD_CCS_PA_TAX,NCD_CCS_PA_TAX,Existence of tax incentives to promote physical activity,,,pending_verification
+tax,gho,indicator,legacy,NCD_CCS_SSBTAX,NCD_CCS_SSBTAX,Existence of tax on sugar-sweetened beverages,,,pending_verification
+tax,gho,indicator,legacy,R_Total_tax,R_Total_tax,Taxes as a % of price: total tax,,,pending_verification
+tax,gho,indicator,legacy,R_VAT,R_VAT,Taxes as a % of price: value added tax,,,pending_verification
+tax,gho,indicator,legacy,R_VAT_average,R_VAT_average,Average - taxes as a % of cigarette price - value added tax,,,pending_verification
+tax,gho,indicator,legacy,R_VAT_estimate,R_VAT_estimate,Most sold brand of cigarettes - taxes as a % of price - value added tax,,,pending_verification
+tax,gho,indicator,legacy,R_admin_covert_marking,R_admin_covert_marking,Tobacco tax administration: Marking is covert,,,pending_verification
+tax,gho,indicator,legacy,R_admin_duty_free_allowance,R_admin_duty_free_allowance,"Tax administration: If duty free imports are limited, duty free allowance (number of cigarette sticks)",,,pending_verification
+tax,gho,indicator,legacy,R_admin_duty_free_banned,R_admin_duty_free_banned,Tobacco tax administration: Sales of duty (or excise) free cigarettes banned,,,pending_verification
+tax,gho,indicator,legacy,R_admin_duty_free_limited,R_admin_duty_free_limited,Tax administration: Bans or limits on duty free imports by travellers,,,pending_verification
+tax,gho,indicator,legacy,R_admin_identifier_track_and_trace,R_admin_identifier_track_and_trace,Tobacco tax administration: Marking/unique identifier contains data for track and tracing purposes,,,pending_verification
+tax,gho,indicator,legacy,R_admin_overt_marking,R_admin_overt_marking,Tobacco tax administration: Marking is overt,,,pending_verification
+tax,gho,indicator,legacy,R_admin_tax_stamps,R_admin_tax_stamps,Tax administration: Tax stamps applied on tobacco products,,,pending_verification
+tax,gho,indicator,legacy,R_admin_tax_stamps_cig,R_admin_tax_stamps_cig,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on cigarettes",,,pending_verification
+tax,gho,indicator,legacy,R_admin_tax_stamps_other,R_admin_tax_stamps_other,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on other tobacco products",,,pending_verification
+tax,gho,indicator,legacy,R_admin_unique_identifier,R_admin_unique_identifier,Tobacco tax administration: Unique identifier,,,pending_verification
+tax,gho,indicator,legacy,R_afford_price_dispersion,R_afford_price_dispersion,Tobacco tax structure: Price dispersion: Share of cheapest brand price in premium brand price (%) (the higher the % the smaller the gap),,,pending_verification
+tax,gho,indicator,legacy,R_afford_price_gap_decreased,R_afford_price_gap_decreased,Tobacco tax structure: Price gap decreased over the last two years (cheapest brand of cigarettes versus the premium brand),,,pending_verification
+tax,gho,indicator,legacy,R_afford_tax_auto_adjust,R_afford_tax_auto_adjust,Tobacco tax structure: Specific tax component automatically adjusted for inflation (or other),,,pending_verification
+tax,gho,indicator,legacy,R_excise_min_specific,R_excise_min_specific,Tax structure: Minimum specific tax applied in ad valorem or mixed excise regime,,,pending_verification
+tax,gho,indicator,legacy,R_excise_proportion,R_excise_proportion,Tax structure: Excise tax proportion of price,,,pending_verification
+tax,gho,indicator,legacy,R_excise_retail_price_base,R_excise_retail_price_base,Tax structure: Retail price used as base of ad valorem component in ad valorem or mixed excise regime (or retail price exclusive of VAT),,,pending_verification
+tax,gho,indicator,legacy,R_excise_specific_reliance,R_excise_specific_reliance,Tax structure: Greater reliance on specific tax in mixed excise regime,,,pending_verification
+tax,gho,indicator,legacy,R_excise_type,R_excise_type,Tax structure: Type of excise tax applied,,,pending_verification
+tax,gho,indicator,legacy,R_excise_uniform_varied,R_excise_uniform_varied,Tax structure: Uniform excise tax,,,pending_verification
+tax,gho,indicator,legacy,R_min_price_policy,R_min_price_policy,Tobacco tax structure: A minimum price policy is implemented,,,pending_verification
+tax,gho,indicator,legacy,R_total_tax_average,R_total_tax_average,Average - taxes as a % of cigarette price - total tax,,,pending_verification
+tax,gho,indicator,legacy,R_total_tax_estimate,R_total_tax_estimate,Most sold brand of cigarettes - taxes as a % of price - total tax,,,pending_verification
+tax,gho,indicator,legacy,Rev_VAT,Rev_VAT,Annual tax revenues - value added tax (vat) and other sales taxes,,,pending_verification
+tax,gho,indicator,legacy,Rev_curr,Rev_curr,Annual tax revenues - currency,,,pending_verification
+tax,gho,indicator,legacy,Rev_excise,Rev_excise,Annual tax revenues - total excise (specific and ad valorem),,,pending_verification
+tax,gho,indicator,legacy,Rev_govt_total,Rev_govt_total,Annual tax revenues - total revenues,,,pending_verification
+tax,gho,indicator,legacy,Rev_imp_other,Rev_imp_other,Annual tax revenues - import duties and all other taxes (excluding corporate taxes on tobacco companies),,,pending_verification
+tax,gho,indicator,legacy,Rev_import,Rev_import,Tobacco tax revenues - import duties,,,pending_verification
+tax,gho,indicator,legacy,Rev_other,Rev_other,Tobacco tax revenues - other,,,pending_verification
+tax,gho,indicator,legacy,Rev_type,Rev_type,Annual tax revenues - tobacco products included,,,pending_verification
+tax,gho,indicator,legacy,Rev_year,Rev_year,Annual tax revenues - year,,,pending_verification
+tax,gho,indicator,legacy,SA_0000001474,SA_0000001474,Alcoholic excise tax revenue as a per cent of government revenue,,,pending_verification
+tax,gho,indicator,legacy,SA_0000001474_ARCHIVED,SA_0000001474_ARCHIVED,Alcoholic excise tax revenue as a per cent of government revenue,,,pending_verification
+tax,gho,indicator,legacy,SA_0000001475,SA_0000001475,Annual revenues from alcohol excise tax in millions US$,,,pending_verification
+tax,gho,indicator,legacy,SA_0000001475_ARCHIVED,SA_0000001475_ARCHIVED,Annual revenues from alcohol excise tax in millions US$,,,pending_verification
+tax,gho,indicator,legacy,SA_0000001546,SA_0000001546,Excise tax as a per cent of the retail price of alcoholic beverages,,,pending_verification
+tax,gho,indicator,legacy,SA_0000001546_ARCHIVED,SA_0000001546_ARCHIVED,Excise tax as a per cent of the retail price of alcoholic beverages,,,pending_verification
+tax,gho,indicator,legacy,SA_0000001548,SA_0000001548,Excise tax as a per cent of the total retail price for 1 litre of pure alcohol,,,pending_verification

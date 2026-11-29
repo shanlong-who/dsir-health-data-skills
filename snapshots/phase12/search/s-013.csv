@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+screening,gho,indicator,legacy,NCD_CCS_cervicalcancerpgmtype,NCD_CCS_cervicalcancerpgmtype,Type of national cervical cancer screening program,,,pending_verification
+screening,gho,indicator,legacy,NCD_CCS_cervicalcancerscreening,NCD_CCS_cervicalcancerscreening,Existence of national screening program for cervical cancer,,,pending_verification
+screening,gho,indicator,legacy,NCD_CCS_diab_retin,NCD_CCS_diab_retin,General availability of diabetic retinopathy screening in the public health system,,,pending_verification
+screening,gho,indicator,legacy,NCD_CXCA_SCREENED_WITHIN_TIMEPERIOD,NCD_CXCA_SCREENED_WITHIN_TIMEPERIOD,Prevalence of cervical cancer screening among women aged 30-49 years (%),,,pending_verification
+screening,gho,indicator,legacy,ORALHEALTH_AVAILABILITY_SCREENING,ORALHEALTH_AVAILABILITY_SCREENING,Oral health screening for early detection of oral diseases,,,pending_verification
+screening,gho,indicator,xmart,RH_24_b,RH_24_b,National policy/guideline on cervical cancer prevention and control recommends provision of screening for cervical pre-cancer lesions,,,pending_verification
+screening,gho,indicator,legacy,RSUD_530,RSUD_530,Screening and brief intervention for substance use in primary health care,,,pending_verification
+screening,gho,indicator,legacy,RSUD_540,RSUD_540,Screening and brief intervention for substance use in antenatal services,,,pending_verification
+screening,gho,indicator,legacy,RSUD_550,RSUD_550,Recommendations for screening and brief interventions for substance use in primary health care,,,pending_verification
+screening,gho,indicator,legacy,RSUD_560,RSUD_560,Recommendations for screening and brief interventions for substance use in antenatal services,,,pending_verification
+screening,gho,indicator,legacy,RSUD_78,RSUD_78,Screening and brief interventions for substance use and substance use disorders,,,pending_verification
+screening,gho,indicator,legacy,SA_0000001714,SA_0000001714,Training in screening and brief interventions for alcohol problems,,,pending_verification
+screening,gho,indicator,legacy,SCSUD_SBI,SCSUD_SBI,"Substance use disorders service coverage, screening and brief interventions",,,pending_verification
+screening,gho,indicator,legacy,SCSUD_SBIPROGRESS,SCSUD_SBIPROGRESS,"Substance use disorders service coverage, screening and brief interventions progress",,,pending_verification
+scsud_dataprev,gho,indicator,legacy,SCSUD_DATAPREV,SCSUD_DATAPREV,"Substance use disorders service coverage, data on prevalence of substance use/ substance use disorders",,,pending_verification
+scsud_dataservprov,gho,indicator,legacy,SCSUD_DATASERVPROV,SCSUD_DATASERVPROV,"Substance use disorders service coverage, data on service provision",,,pending_verification
+scsud_dataservutil,gho,indicator,legacy,SCSUD_DATASERVUTIL,SCSUD_DATASERVUTIL,"Substance use disorders service coverage, data on service utilization",,,pending_verification
+scsud_financingexp,gho,indicator,legacy,SCSUD_FINANCINGEXP,SCSUD_FINANCINGEXP,"Substance use disorders service coverage, information on governmental expenditures",,,pending_verification
+scsud_financingprogress,gho,indicator,legacy,SCSUD_FINANCINGPROGRESS,SCSUD_FINANCINGPROGRESS,"Substance use disorders service coverage, financing progress",,,pending_verification
+scsud_financingsupport,gho,indicator,legacy,SCSUD_FINANCINGSUPPORT,SCSUD_FINANCINGSUPPORT,"Substance use disorders service coverage, information on governmental support available",,,pending_verification
+scsud_govguidelines,gho,indicator,legacy,SCSUD_GOVGUIDELINES,SCSUD_GOVGUIDELINES,"Substance use disorders service coverage, national guidelines",,,pending_verification
+scsud_govpal,gho,indicator,legacy,SCSUD_GOVPAL,SCSUD_GOVPAL,"Substance use disorders service coverage, availability of policy, action plan and legislation",,,pending_verification
+scsud_govprogress,gho,indicator,legacy,SCSUD_GOVPROGRESS,SCSUD_GOVPROGRESS,"Substance use disorders service coverage, governance progress",,,pending_verification
+scsud_healthinfoprogress,gho,indicator,legacy,SCSUD_HEALTHINFOPROGRESS,SCSUD_HEALTHINFOPROGRESS,"Substance use disorders service coverage, health information system progress",,,pending_verification
+scsud_hwfavailability,gho,indicator,legacy,SCSUD_HWFAVAILABILITY,SCSUD_HWFAVAILABILITY,"Substance use disorders service coverage, availability and quantity of specialized human workforce",,,pending_verification
+scsud_hwfdev,gho,indicator,legacy,SCSUD_HWFDEV,SCSUD_HWFDEV,"Substance use disorders service coverage, health workforce access to professional development and education",,,pending_verification
+scsud_hwfprogress,gho,indicator,legacy,SCSUD_HWFPROGRESS,SCSUD_HWFPROGRESS,"Substance use disorders service coverage, health workforce progress",,,pending_verification
+scsud_hwfsupport,gho,indicator,legacy,SCSUD_HWFSUPPORT,SCSUD_HWFSUPPORT,"Substance use disorders service coverage, system of ongoing support for health workforce",,,pending_verification
+scsud_medaccessprogress,gho,indicator,legacy,SCSUD_MEDACCESSPROGRESS,SCSUD_MEDACCESSPROGRESS,"Substance use disorders service coverage, access to medicine progress",,,pending_verification
+scsud_medbis,gho,indicator,legacy,SCSUD_MEDBIS,SCSUD_MEDBIS,"Substance use disorders service coverage, medicine included in basic insurance package",,,pending_verification
+scsud_meddf,gho,indicator,legacy,SCSUD_MEDDF,SCSUD_MEDDF,"Substance use disorders service coverage, medicine included in drug formulary",,,pending_verification
+scsud_medntg,gho,indicator,legacy,SCSUD_MEDNTG,SCSUD_MEDNTG,"Substance use disorders service coverage, medicine included into official manual/ national treatment guidelines",,,pending_verification
+scsud_mednum,gho,indicator,legacy,SCSUD_MEDNUM,SCSUD_MEDNUM,"Substance use disorders service coverage, medicine quantitative data on the number of prescriptions/sales is available",,,pending_verification
+scsud_medpublic,gho,indicator,legacy,SCSUD_MEDPUBLIC,SCSUD_MEDPUBLIC,"Substance use disorders service coverage, medicine provided for free in public health care",,,pending_verification
+scsud_medreg,gho,indicator,legacy,SCSUD_MEDREG,SCSUD_MEDREG,"Substance use disorders service coverage, medicine registered in the country",,,pending_verification
+scsud_nss,gho,indicator,legacy,SCSUD_NSS,SCSUD_NSS,"Substance use disorders service coverage, non-structured services",,,pending_verification
+scsud_nssprogress,gho,indicator,legacy,SCSUD_NSSPROGRESS,SCSUD_NSSPROGRESS,"Substance use disorders service coverage, non-structured services progress",,,pending_verification
+scsud_pharm,gho,indicator,legacy,SCSUD_PHARM,SCSUD_PHARM,"Substance use disorders service coverage, pharmacological treatment services",,,pending_verification
+scsud_pharmprogress,gho,indicator,legacy,SCSUD_PHARMPROGRESS,SCSUD_PHARMPROGRESS,"Substance use disorders service coverage, pharmacological treatment services progress",,,pending_verification
+scsud_psych,gho,indicator,legacy,SCSUD_PSYCH,SCSUD_PSYCH,"Substance use disorders service coverage, psychosocial treatment services",,,pending_verification
+scsud_psychprogress,gho,indicator,legacy,SCSUD_PSYCHPROGRESS,SCSUD_PSYCHPROGRESS,"Substance use disorders service coverage, psychosocial treatment services progress",,,pending_verification
+scsud_rehab,gho,indicator,legacy,SCSUD_REHAB,SCSUD_REHAB,"Substance use disorders service coverage, rehabilitation programmes",,,pending_verification
+scsud_rehabprogress,gho,indicator,legacy,SCSUD_REHABPROGRESS,SCSUD_REHABPROGRESS,"Substance use disorders service coverage, rehabilitation programmes progress",,,pending_verification
+scsud_sbi,gho,indicator,legacy,SCSUD_SBI,SCSUD_SBI,"Substance use disorders service coverage, screening and brief interventions",,,pending_verification
+scsud_sbiprogress,gho,indicator,legacy,SCSUD_SBIPROGRESS,SCSUD_SBIPROGRESS,"Substance use disorders service coverage, screening and brief interventions progress",,,pending_verification
+scsud_sts,gho,indicator,legacy,SCSUD_STS,SCSUD_STS,"Substance use disorders service coverage, specialized treatment services",,,pending_verification
+scsud_stsprogress,gho,indicator,legacy,SCSUD_STSPROGRESS,SCSUD_STSPROGRESS,"Substance use disorders service coverage, specialized treatment services progress",,,pending_verification
+sd,gho,indicator,legacy,NUTOVERWEIGHTPREV,NUTOVERWEIGHTPREV,"Overweight prevalence among children under 5 years of age (% weight-for-height >+2 SD), model-based estimates",,,pending_verification
+sd,gho,indicator,legacy,NUTRITION_ANT_HAZ_NE2,NUTRITION_ANT_HAZ_NE2,"Stunting prevalence among children under 5 years of age (% height-for-age <-2 SD), survey-based estimates",,,pending_verification
+sd,gho,indicator,legacy,NUTRITION_ANT_WHZ_NE2,NUTRITION_ANT_WHZ_NE2,"Overweight prevalence among children under 5 years of age (% weight-for-height >+2 SD), survey-based estimates",,,pending_verification
+sd,gho,indicator,xmart,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+sd,gho,indicator,legacy,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+sd,gho,indicator,legacy,NUTRITION_WH_2,NUTRITION_WH_2,"Wasting prevalence among children under 5 years of age (% weight-for-height <-2 SD), survey-based estimates",,,pending_verification
+sd,gho,indicator,legacy,NUTRITION_WH_2_NUM,NUTRITION_WH_2_NUM,"Wasting among children under 5 years of age (weight-for-height <-2 SD), number (in thousands), survey-based estimates",,,pending_verification
+sd,gho,indicator,legacy,NUTRITION_WH_3,NUTRITION_WH_3,"Severe wasted prevalence among children under 5 years of age (% weight-for-height <-3 SD), survey-based estimates",,,pending_verification
+sd,gho,indicator,legacy,NUTSTUNTINGPREV,NUTSTUNTINGPREV,"Stunting prevalence among children under 5 years of age (% height-for-age <-2 SD), model-based estimates",,,pending_verification
+sd_cpa_uprdp,sdg,series,unsdg,SD_CPA_UPRDP,11.a.1,Countries that have national urban policies or regional development plans that respond to population dynamics; ensure balanced territorial development; and increase local fiscal space (1 = YES; 0 = NO),,,pending_verification
+sd_mdp_andi,sdg,series,unsdg,SD_MDP_ANDI,1.2.2,Average proportion of deprivations for people multidimensionally poor (%),,,pending_verification
+sd_mdp_andihh,sdg,series,unsdg,SD_MDP_ANDIHH,1.2.2,Average share of weighted deprivations of total households (intensity) (%),,,pending_verification
+sd_mdp_csmp,sdg,series,unsdg,SD_MDP_CSMP,1.2.2,Proportion of children living in child-specific multidimensional poverty (%),,,pending_verification
+sd_mdp_muhc,sdg,series,unsdg,SD_MDP_MUHC,1.2.2,Proportion of population living in multidimensional poverty (%),,,pending_verification

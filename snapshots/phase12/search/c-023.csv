@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+childviol,gho,indicator,legacy,CHILDVIOL,CHILDVIOL,Indicator 16.2.1: Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,,,pending_verification
+chimera,gho,indicator,legacy,NUTRITION_VOLTRON,NUTRITION_VOLTRON,Chimera voltron indicator to show summary table,,,pending_verification
+chlamydia,ghe,cause,xmart,60,60,Chlamydia,,,pending_verification
+chlamydia,gho,indicator,legacy,STI_CHLAMYDIA_CASES_NUM,STI_CHLAMYDIA_CASES_NUM,Reported cases of chlamydia (number),,,pending_verification
+chlamydia,gho,indicator,legacy,STI_CHLAMYDIA_INCIDENCE_PER1000,STI_CHLAMYDIA_INCIDENCE_PER1000,Incident cases of chlamydia in individuals (per 1000),,,pending_verification
+chlamydia,gho,indicator,legacy,STI_CHLAMYDIA_INCIDENTCASES,STI_CHLAMYDIA_INCIDENTCASES,Incident cases of chlamydia in individuals (in thousands),,,pending_verification
+chlamydia,gho,indicator,legacy,STI_CHLAMYDIA_PREVALENCE_PER100,STI_CHLAMYDIA_PREVALENCE_PER100,Prevalence of chlamydia in individuals (%),,,pending_verification
+chlamydia,gho,indicator,legacy,STI_CHLAMYDIA_PREVALENTCASES,STI_CHLAMYDIA_PREVALENTCASES,Prevalent cases of chlamydia in individuals (in thousands),,,pending_verification
+chlorophyll,sdg,series,unsdg,EN_MAR_CHLANM,14.1.1,"Chlorophyll-a anomaly, remote sensing (%)",,,pending_verification
+chlorophyll,sdg,series,unsdg,EN_MAR_CHLCONC,14.1.1,Chlorophyll-a concentration (milligram per liter),,,pending_verification
+chlorophyll,sdg,series,unsdg,EN_MAR_CHLDEV,14.1.1,"Chlorophyll-a deviations, remote sensing (%)",,,pending_verification
+choice,gho,indicator,legacy,GOE_Q178,GOE_Q178,Individuals have the legal right to specify which health-related data from their EHR can be shared with health professionals of their choice,,,pending_verification
+choice,gho,indicator,xmart,MN_16,MN_16,National policy/guideline that recommends the presence of a companion of choice during childbirth,,,pending_verification
+cholera,gho,indicator,legacy,CHOLERA_0000000001,CHOLERA_0000000001,Number of reported cases of cholera,,,pending_verification
+cholera,gho,indicator,legacy,CHOLERA_0000000002,CHOLERA_0000000002,Number of reported deaths from cholera,,,pending_verification
+cholera,gho,indicator,legacy,CHOLERA_0000000003,CHOLERA_0000000003,Cholera case fatality rate,,,pending_verification
+cholera,gho,indicator,legacy,WHS3_40,WHS3_40,Cholera - number of reported cases,,,pending_verification
+cholera_0000000001,gho,indicator,legacy,CHOLERA_0000000001,CHOLERA_0000000001,Number of reported cases of cholera,,,pending_verification
+cholera_0000000002,gho,indicator,legacy,CHOLERA_0000000002,CHOLERA_0000000002,Number of reported deaths from cholera,,,pending_verification
+cholera_0000000003,gho,indicator,legacy,CHOLERA_0000000003,CHOLERA_0000000003,Cholera case fatality rate,,,pending_verification
+cholesterol,gho,indicator,legacy,NCD_CCS_CHOL_SVY,NCD_CCS_CHOL_SVY,"Has conducted a recent, national adult risk factor survey covering raised total cholesterol",,,pending_verification
+cholesterol,gho,indicator,legacy,NCD_CCS_CholMsmt,NCD_CCS_CholMsmt,General availability of total cholesterol measurement at the primary health care level,,,pending_verification
+cholesterol,gho,indicator,legacy,NCD_CHOL_MEANHDL_A,NCD_CHOL_MEANHDL_A,"Mean HDL cholesterol, age-standardized",,,pending_verification
+cholesterol,gho,indicator,legacy,NCD_CHOL_MEANHDL_C,NCD_CHOL_MEANHDL_C,"Mean HDL cholesterol, crude",,,pending_verification
+cholesterol,gho,indicator,legacy,NCD_CHOL_MEANNONHDL_A,NCD_CHOL_MEANNONHDL_A,"Mean Non-HDL cholesterol, age-standardized",,,pending_verification
+cholesterol,gho,indicator,legacy,NCD_CHOL_MEANNONHDL_C,NCD_CHOL_MEANNONHDL_C,"Mean Non-HDL cholesterol, crude",,,pending_verification
+cholesterol,gho,indicator,legacy,NCD_CHOL_MEANTOTALCHOL_A,NCD_CHOL_MEANTOTALCHOL_A,"Mean total cholesterol, age-standardized",,,pending_verification
+cholesterol,gho,indicator,legacy,NCD_CHOL_MEANTOTALCHOL_C,NCD_CHOL_MEANTOTALCHOL_C,"Mean total cholesterol, crude",,,pending_verification
+chores,sdg,series,unsdg,SL_DOM_TSPD,5.4.1,"Proportion of time spent on unpaid domestic chores and care work, by sex, age and location (%)",,,pending_verification
+chores,sdg,series,unsdg,SL_DOM_TSPDDC,5.4.1,"Proportion of time spent on unpaid domestic chores, by sex, age and location (%)",,,pending_verification
+chores,sdg,series,unsdg,SL_TLF_CHLDEC,8.7.1,"Proportion of children engaged in economic activity and household chores, by sex and age (%)",,,pending_verification
+chromosomal,ghe,cause,xmart,1450,1450,Other chromosomal anomalies,,,pending_verification
+chronic,ghe,cause,xmart,1180,1180,Chronic obstructive pulmonary disease,,,pending_verification
+chronic,ghe,cause,xmart,1272,1272,Chronic kidney disease due to diabetes,,,pending_verification
+chronic,ghe,cause,xmart,1273,1273,Other chronic kidney disease,,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_DEATHS_NUM,HEPATITIS_DEATHS_NUM,Hepatitis - Deaths caused by chronic hepatitis B and C,,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_DEATHS_RATE,HEPATITIS_DEATHS_RATE,Hepatitis - Deaths caused by chronic hepatitis B and C (per 100 000 population),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HBV_DEATHS_NUM,HEPATITIS_HBV_DEATHS_NUM,Deaths caused by chronic hepatitis B (HBV) infection (number),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HBV_DIAGNOSED_NUM,HEPATITIS_HBV_DIAGNOSED_NUM,Chronic hepatitis B (HBV) infected persons diagnosed (number),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,Chronic hepatitis B (HBV) diagnosis coverage as a percentage of infected (%),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HBV_INFECTIONS_NEW_NUM,HEPATITIS_HBV_INFECTIONS_NEW_NUM,New chronic hepatitis B (HBV) infections (number),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HBV_LIVINGWITH_NUM,HEPATITIS_HBV_LIVINGWITH_NUM,People living with chronic hepatitis B (HBV) (number),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HBV_PREVALENCE_PER100,HEPATITIS_HBV_PREVALENCE_PER100,Prevalence of chronic hepatitis B (HBV) in the general population (%),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_NUM,HEPATITIS_HBV_TREATMENT_NUM,Persons on chronic hepatitis B (HBV) treatment (number),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of diagnosed (%),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of total infected (%),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_DEATHS_NUM,HEPATITIS_HCV_DEATHS_NUM,Deaths caused by chronic hepatitis C (HCV) infection (number),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,"Chronic hepatitis C (HCV) infected persons diagnosed, including cured (number)",,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSED_NUM,HEPATITIS_HCV_DIAGNOSED_NUM,Chronic hepatitis C (HCV) infected persons diagnosed (number),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) diagnosis coverage as percentage of total HCV infected, including cured (%)",,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_INFECTIONS_NEW_NUM,HEPATITIS_HCV_INFECTIONS_NEW_NUM,New chronic hepatitis C (HCV) infections (number),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,People living with chronic hepatitis C (HCV) including cured (all ages) (adjusted number),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_LIVINGWITH_NUM,HEPATITIS_HCV_LIVINGWITH_NUM,People living with chronic hepatitis C (HCV) (number),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_PREVALENCE_PER100,HEPATITIS_HCV_PREVALENCE_PER100,Prevalence of chronic hepatitis C (HCV) ) in the general population (%),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_TESTING_HIV_PERCENT,HEPATITIS_HCV_TESTING_HIV_PERCENT,People living with HIV diagnosed with chronic hepatitis C infection (percent),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_TESTING_PWID_PERCENT,HEPATITIS_HCV_TESTING_PWID_PERCENT,"People living with HIV who inject drugs, diagnosed with chronic hepatitis C infection (percent)",,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_NUM,HEPATITIS_HCV_TREATMENT_CUM_NUM,"Persons on chronic hepatitis C (HCV) treatment, cumulative (number)",,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) cumulative treatment rate as percentage of total infected, including cured  (%)",,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_HIV_PERCENT,HEPATITIS_HCV_TREATMENT_HIV_PERCENT,People living with HIV treated for chronic hepatitis C infection (percent),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_INITIATED_NUM,HEPATITIS_HCV_TREATMENT_INITIATED_NUM,Persons initiated chronic hepatitis C(HCV) treatment (number),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100,HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100,Chronic hepatitis C (HCV) treatment rate as percentage of diagnosed (%),,,pending_verification
+chronic,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,"People living with HIV who inject drugs, treated for chronic hepatitis C infection (percent)",,,pending_verification
+chronic,gho,indicator,legacy,NCDMORT3070,NCDMORT3070,"Probability (%) of dying between age 30 and exact age 70 from any of cardiovascular disease, cancer, diabetes, or chronic respiratory disease",,,pending_verification
+chronic,gho,indicator,legacy,NCD_CCS_CRDPlan,NCD_CCS_CRDPlan,Existence of operational policy/strategy/action plan for chronic respiratory diseases,,,pending_verification
+chronic,gho,indicator,legacy,NCD_CCS_CRD_GUIDE,NCD_CCS_CRD_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of chronic respiratory diseases,,,pending_verification
+chronic,sdg,indicator,unsdg,3.4.1,3.4.1,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease",,,pending_verification

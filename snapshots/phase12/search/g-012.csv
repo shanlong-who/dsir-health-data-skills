@@ -1,0 +1,69 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+goe_q139,gho,indicator,legacy,GOE_Q139,GOE_Q139,Insitutional educational policy does not include eLearning as an approach to teaching health sciences,,,pending_verification
+goe_q140,gho,indicator,legacy,GOE_Q140,GOE_Q140,Competing educational priorities,,,pending_verification
+goe_q144,gho,indicator,legacy,GOE_Q144,GOE_Q144,Country has national EHR,,,pending_verification
+goe_q146,gho,indicator,legacy,GOE_Q146,GOE_Q146,Country has specific legislation governing the use of national EHR system,,,pending_verification
+goe_q153,gho,indicator,legacy,GOE_Q153,GOE_Q153,Lack of capacity,,,pending_verification
+goe_q154,gho,indicator,legacy,GOE_Q154,GOE_Q154,Lack of infrastructure,,,pending_verification
+goe_q155,gho,indicator,legacy,GOE_Q155,GOE_Q155,Lack of funding,,,pending_verification
+goe_q156,gho,indicator,legacy,GOE_Q156,GOE_Q156,lack of evidence showing effectiveness of EHR,,,pending_verification
+goe_q157,gho,indicator,legacy,GOE_Q157,GOE_Q157,Lack of evidence showing cost-effectiveness or EHR,,,pending_verification
+goe_q158,gho,indicator,legacy,GOE_Q158,GOE_Q158,Lack of demand by health professionals and patients,,,pending_verification
+goe_q159,gho,indicator,legacy,GOE_Q159,GOE_Q159,Lack of legislation or regulations covering use of EHR,,,pending_verification
+goe_q160,gho,indicator,legacy,GOE_Q160,GOE_Q160,National strategy does not promote the adoption of EHR,,,pending_verification
+goe_q161,gho,indicator,legacy,GOE_Q161,GOE_Q161,Lack of national or international standards for interoperability of EHR,,,pending_verification
+goe_q162,gho,indicator,legacy,GOE_Q162,GOE_Q162,Competing health system priorities,,,pending_verification
+goe_q168,gho,indicator,legacy,GOE_Q168,GOE_Q168,"To define medical jurisdiction, liability or reimbursement of eHealth services such as telehealth",,,pending_verification
+goe_q169,gho,indicator,legacy,GOE_Q169,GOE_Q169,"To address patient safety and quality of care based on data quality, data transmission standards, or clinical competency criteria",,,pending_verification
+goe_q170,gho,indicator,legacy,GOE_Q170,GOE_Q170,To protect privacy of personally identifiable data of individuals irrespective of whether it is paper or digital format,,,pending_verification
+goe_q171,gho,indicator,legacy,GOE_Q171,GOE_Q171,To protect the privacy of individuals' health-related data held in electronic format as an EHR,,,pending_verification
+goe_q172,gho,indicator,legacy,GOE_Q172,GOE_Q172,Which governs the sharing of digital data between health professionals in other health services in the same country through the use of an EHR,,,pending_verification
+goe_q173,gho,indicator,legacy,GOE_Q173,GOE_Q173,Which governs the sharing of digital data between health professionals in health services in other countries through the use of an EHR,,,pending_verification
+goe_q174,gho,indicator,legacy,GOE_Q174,GOE_Q174,Which allows for the sharing of personal and health data between research entities,,,pending_verification
+goe_q175,gho,indicator,legacy,GOE_Q175,GOE_Q175,Which allows individuals electronic access to their own health-related data when held in an EHR,,,pending_verification
+goe_q176,gho,indicator,legacy,GOE_Q176,GOE_Q176,Which allows individuals to demand that their own data be corrected when held in an EHR if it is known to be inaccurate,,,pending_verification
+goe_q177,gho,indicator,legacy,GOE_Q177,GOE_Q177,Which allows individuals to demand the deletion of health-related data from their EHR,,,pending_verification
+goe_q178,gho,indicator,legacy,GOE_Q178,GOE_Q178,Individuals have the legal right to specify which health-related data from their EHR can be shared with health professionals of their choice,,,pending_verification
+goe_q181,gho,indicator,legacy,GOE_Q181,GOE_Q181,Country has national policy or strategy on the use of social media by government organizations,,,pending_verification
+goe_q182,gho,indicator,legacy,GOE_Q182,GOE_Q182,Policy or strategy makes specific reference tothe use of social media in the health domain,,,pending_verification
+goe_q196,gho,indicator,legacy,GOE_Q196,GOE_Q196,Country has national policy or strategy regulating the use of big data in the health sector,,,pending_verification
+goe_q197,gho,indicator,legacy,GOE_Q197,GOE_Q197,Country has national policy or strategy regulating the use of big data by private companies,,,pending_verification
+goe_q198,gho,indicator,legacy,GOE_Q198,GOE_Q198,Effective standards and best practices for data capture not fully established,,,pending_verification
+goe_q199,gho,indicator,legacy,GOE_Q199,GOE_Q199,Insufficient incentives for data sharing,,,pending_verification
+goe_q200,gho,indicator,legacy,GOE_Q200,GOE_Q200,Capacity building required for new skills,,,pending_verification
+goe_q201,gho,indicator,legacy,GOE_Q201,GOE_Q201,Privacy and security laws need to be in place,,,pending_verification
+goe_q202,gho,indicator,legacy,GOE_Q202,GOE_Q202,Research into new analytical methods needs occur to meet the challenges of working with big data,,,pending_verification
+goe_q203,gho,indicator,legacy,GOE_Q203,GOE_Q203,Lack of integration between various health services,,,pending_verification
+going,gho,indicator,xmart,NCD_PAC_ADO,NCD_PAC_ADO,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years (%),,,pending_verification
+going,gho,indicator,xmart,NCD_PAC_ADO_NULL,NCD_PAC_ADO_NULL,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years,,,pending_verification
+gonorrhea,gho,indicator,legacy,STI_GONORRHEA_CASES_NUM,STI_GONORRHEA_CASES_NUM,Reported cases of gonorrhea (number),,,pending_verification
+gonorrhoea,ghe,cause,xmart,70,70,Gonorrhoea,,,pending_verification
+gonorrhoea,gho,indicator,legacy,GASP_ISOLATESDSR_PROPORTION,GASP_ISOLATESDSR_PROPORTION,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials in Neisseria gonorrhoea isolates (WHO-GASP) (proportion),,,pending_verification
+gonorrhoea,gho,indicator,legacy,GASP_ISOLATESTESTED_NUMBER,GASP_ISOLATESTESTED_NUMBER,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials testing in Neisseria gonorrhoea isolates (WHO-GASP) (number),,,pending_verification
+gonorrhoea,gho,indicator,legacy,STI_GONORRHOEA_INCIDENCE_PER1000,STI_GONORRHOEA_INCIDENCE_PER1000,Incident cases of gonorrhoea in individuals (per 1000),,,pending_verification
+gonorrhoea,gho,indicator,legacy,STI_GONORRHOEA_INCIDENTCASES,STI_GONORRHOEA_INCIDENTCASES,Incident cases of gonorrhoea in individuals (in thousands),,,pending_verification
+gonorrhoea,gho,indicator,legacy,STI_GONORRHOEA_PREVALENCE_PER100,STI_GONORRHOEA_PREVALENCE_PER100,Prevalence of gonorrhoea in individuals (%),,,pending_verification
+gonorrhoea,gho,indicator,legacy,STI_GONORRHOEA_PREVALENTCASES,STI_GONORRHOEA_PREVALENTCASES,Prevalent cases of gonorrhoea in individuals (in thousands),,,pending_verification
+good,gho,indicator,xmart,2019_FA_8.3,2019_FA_8.3,Good manufacturing and hygiene practices to reduce the development and transmission of AMR in food processing,,,pending_verification
+good,gho,indicator,xmart,2022_AH_4.10,2022_AH_4.10,Biosecurity and good animal husbandry practices to reduce the use of antimicrobials and minimize development and transmission of AMR in aquatic animal production,,,pending_verification
+good,gho,indicator,xmart,2022_AH_4.9,2022_AH_4.9,Biosecurity and good animal husbandry practices to reduce the use of antimicrobials and minimize development and transmission of AMR in terrestrial animal production,,,pending_verification
+good,sdg,indicator,unsdg,6.3.2,6.3.2,Proportion of bodies of water with good ambient water quality,,,pending_verification
+good,sdg,series,unsdg,EN_H2O_GRAMBQ,6.3.2,Proportion of groundwater bodies with good ambient water quality (%),,,pending_verification
+good,sdg,series,unsdg,EN_H2O_OPAMBQ,6.3.2,Proportion of open water bodies with good ambient water quality (%),,,pending_verification
+good,sdg,series,unsdg,EN_H2O_RVAMBQ,6.3.2,Proportion of river water bodies with good ambient water quality (%),,,pending_verification
+good,sdg,series,unsdg,EN_H2O_WBAMBQ,6.3.2,Proportion of bodies of water with good ambient water quality (%),,,pending_verification
+goods,gho,indicator,xmart,2022_EV_6.1.16,2022_EV_6.1.16,"Have risk assessments been conducted? [Transnational and intercontinental transport and movement of food, goods, live animals and people ]",,,pending_verification
+goods,gho,indicator,xmart,2022_EV_6.2.16,2022_EV_6.2.16,"Are there legislation and/or regulation and policies to mitigate risks? [Transnational and intercontinental transport and movement of food, goods, live animals and people ]",,,pending_verification
+goods,gho,indicator,legacy,E11_brand_stretching,E11_brand_stretching,Ban on non-tobacco goods AND services identified with tobacco brand names,,,pending_verification
+goods,gho,indicator,legacy,E11_compliance,E11_compliance,Compliance of ban on non-tobacco goods AND services identified with tobacco brand names,,,pending_verification
+goods,sdg,indicator,unsdg,17.4.1,17.4.1,"Debt service as a proportion of exports of goods, services and primary income",,,pending_verification
+goods,sdg,series,unsdg,DT_TDS_DECT,17.4.1,"Debt service as a proportion of exports of goods, services and primary income (%)",,,pending_verification
+goods,sdg,series,unsdg,NE_EXP_GNFS_KD_ZG,17.13.1,Annual growth of exports of goods and services (%),,,pending_verification
+goods,sdg,series,unsdg,NE_IMP_GNFS_KD_ZG,17.13.1,Annual growth of imports of goods and services (%),,,pending_verification
+gout,ghe,cause,xmart,1370,1370,Gout,,,pending_verification
+governance,gho,indicator,xmart,2022_OH_2.7.3,2022_OH_2.7.3,COVID-19 Impact on AMR National Action Plan implementation: Negative governance and administrative impact,,,pending_verification
+governance,gho,indicator,legacy,SCSUD_GOVPROGRESS,SCSUD_GOVPROGRESS,"Substance use disorders service coverage, governance progress",,,pending_verification
+governement,gho,indicator,legacy,RSUD_26,RSUD_26,Governement benefits for persons with substance use disorders,,,pending_verification
+governing,gho,indicator,legacy,GOE_Q146,GOE_Q146,Country has specific legislation governing the use of national EHR system,,,pending_verification
+government,gho,indicator,xmart,AD_16,AD_16,Regular government budget allocation to support the national adolescent health/well-being programme,,,pending_verification
+government,gho,indicator,xmart,ASSISTIVETECH_Q05,ASSISTIVETECH_Q05,Availability of government/registered services for assistive technology,,,pending_verification

@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+oralhealth_freesugarsreduction,gho,indicator,legacy,ORALHEALTH_FREESUGARSREDUCTION,ORALHEALTH_FREESUGARSREDUCTION,Implementing policy measures aiming to reduce free sugars intake,,,pending_verification
+oralhealth_hwf_dentalprosthetictech_10k,gho,indicator,legacy,ORALHEALTH_HWF_DENTALPROSTHETICTECH_10K,ORALHEALTH_HWF_DENTALPROSTHETICTECH_10K,Dental prosthetic technicians (per 10 000 population),,,pending_verification
+oralhealth_ncd_staff,gho,indicator,legacy,ORALHEALTH_NCD_STAFF,ORALHEALTH_NCD_STAFF,Presence of dedicated staff for oral health working on NCDs at the MoH,,,pending_verification
+oralhealth_noma,gho,indicator,legacy,ORALHEALTH_NOMA,ORALHEALTH_NOMA,Oral health: Noma recognized as a national public health problem,,,pending_verification
+oralhealth_oraldiseases,gho,indicator,legacy,ORALHEALTH_ORALDISEASES,ORALHEALTH_ORALDISEASES,Oral diseases prevalence (%),,,pending_verification
+oralhealth_prodloss_oraldiseases,gho,indicator,legacy,ORALHEALTH_PRODLOSS_ORALDISEASES,ORALHEALTH_PRODLOSS_ORALDISEASES,Total productivity losses due to 5 oral diseases in million (US$),,,pending_verification
+oralhealth_servicesphcfacilities,gho,indicator,legacy,ORALHEALTH_SERVICESPHCFACILITIES,ORALHEALTH_SERVICESPHCFACILITIES,Oral health care services generally available in primary health care facilities,,,pending_verification
+oralhealth_severeperiodontaldisease,gho,indicator,legacy,ORALHEALTH_SEVEREPERIODONTALDISEASE,ORALHEALTH_SEVEREPERIODONTALDISEASE,Prevalence of severe periodontal disease in people 15+ year (%),,,pending_verification
+oralhealth_sugar_availability,gho,indicator,legacy,ORALHEALTH_SUGAR_AVAILABILITY,ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),,,pending_verification
+oralhealth_uhc_advance_curative,gho,indicator,legacy,ORALHEALTH_UHC_ADVANCE_CURATIVE,ORALHEALTH_UHC_ADVANCE_CURATIVE,Oral health interventions as part of health benefit packages: Advanced curative oral health care,,,pending_verification
+oralhealth_uhc_essential_curative,gho,indicator,legacy,ORALHEALTH_UHC_ESSENTIAL_CURATIVE,ORALHEALTH_UHC_ESSENTIAL_CURATIVE,Oral health interventions as part of health benefit packages: Essential curative oral health care,,,pending_verification
+oralhealth_uhc_govscheme,gho,indicator,legacy,ORALHEALTH_UHC_GOVSCHEME,ORALHEALTH_UHC_GOVSCHEME,Oral health interventions as part of health benefit packages: Coverage of the largest government health financing scheme (%),,,pending_verification
+oralhealth_uhc_preventive,gho,indicator,legacy,ORALHEALTH_UHC_PREVENTIVE,ORALHEALTH_UHC_PREVENTIVE,Oral health interventions as part of health benefit packages: Routine and preventive oral health care,,,pending_verification
+oralhealth_uhc_rehabilitation,gho,indicator,legacy,ORALHEALTH_UHC_REHABILITATION,ORALHEALTH_UHC_REHABILITATION,Oral health interventions as part of health benefit packages: Rehabilitatative oral health care,,,pending_verification
+oralhealth_untreatedcariesdeciduous,gho,indicator,legacy,ORALHEALTH_UNTREATEDCARIESDECIDUOUS,ORALHEALTH_UNTREATEDCARIESDECIDUOUS,Prevalence of untreated caries of deciduous teeth in children 1-9 years (%),,,pending_verification
+oralhealth_untreatedcariespermanent,gho,indicator,legacy,ORALHEALTH_UNTREATEDCARIESPERMANENT,ORALHEALTH_UNTREATEDCARIESPERMANENT,Prevalence of untreated caries of permanent teeth in people 5+ years (%),,,pending_verification
+ordering,gho,indicator,legacy,SA_0000001849,SA_0000001849,Remote ordering of alcohol regulated,,,pending_verification
+orderly,sdg,indicator,unsdg,10.7.2,10.7.2,"Proportion of countries with migration policies that facilitate orderly, safe, regular and responsible migration and mobility of people",,,pending_verification
+orderly,sdg,series,unsdg,SG_CPA_MIGRP,10.7.2,"Proportion of countries with migration policies to facilitate orderly, safe, regular and responsible migration and mobility of people, by policy domain (%)",,,pending_verification
+orderly,sdg,series,unsdg,SG_CPA_MIGRS,10.7.2,"Countries with migration policies to facilitate orderly, safe, regular and responsible migration and mobility of people, by policy domain (1 = Requires further progress; 2 = Partially meets; 3 = Meets; 4 = Fully meets)",,,pending_verification
+organ,ghe,cause,xmart,1020,1020,Sense organ diseases,,,pending_verification
+organ,ghe,cause,xmart,1090,1090,Other sense organ disorders,,,pending_verification
+organ,sdg,series,unsdg,VC_HTF_DETVOG,16.2.2,"Detected victims of human trafficking for removal of organ, by age and sex (number)",,,pending_verification
+organ,sdg,series,unsdg,VC_HTF_DETVOGR,16.2.2,"Detected victims of human trafficking for removal of organ, by age and sex (per 100,000 population)",,,pending_verification
+organisms,sdg,indicator,unsdg,3.d.2,3.d.2,Percentage of bloodstream infections due to selected antimicrobial-resistant organisms,,,pending_verification
+organization,gho,indicator,legacy,GDO_q11x1,GDO_q11x1,Existence of dementia national nongovernmental organization,,,pending_verification
+organization,gho,indicator,legacy,GDO_q11x2x1,GDO_q11x2x1,Dementia nongovernmental organization equipped with office,,,pending_verification
+organization,gho,indicator,legacy,GDO_q11x2x2_1,GDO_q11x2x2_1,Dementia nongovernmental organization office branches (Sub-national),,,pending_verification
+organization,gho,indicator,legacy,GDO_q11x2x2_2,GDO_q11x2x2_2,Dementia nongovernmental organization office branches (Local),,,pending_verification
+organization,gho,indicator,legacy,GDO_q11x2x2_3,GDO_q11x2x2_3,Dementia nongovernmental organization office branches (National only),,,pending_verification
+organization,gho,indicator,legacy,GDO_q11x2x3,GDO_q11x2x3,Dementia nongovernmental organization staff primarily salaried/volunteer,,,pending_verification
+organization,gho,indicator,legacy,GDO_q11x2x5,GDO_q11x2x5,Provision of governmental funding to dementia nongovernmental organization for activities/services,,,pending_verification
+organization,gho,indicator,legacy,GDO_q11x2x6,GDO_q11x2x6,Dementia nongovernmental organization's involvement in policy development,,,pending_verification
+organization,gho,indicator,legacy,SA_0000001813,SA_0000001813,National organization for monitoring alcohol,,,pending_verification
+organization,gho,indicator,legacy,WCO_FUNDING_LEVEL_PER100,WCO_FUNDING_LEVEL_PER100,Funds available per level of the Organization (%),,,pending_verification
+organization,sdg,indicator,unsdg,17.2.1,17.2.1,"Net official development assistance, total and to least developed countries, as a proportion of the Organization for Economic Cooperation and Development (OECD) Development Assistance Committee donors’ gross national income (GNI)",,,pending_verification
+organization,sdg,indicator,unsdg,2.2.1,2.2.1,Prevalence of stunting (height for age <-2 standard deviation from the median of the World Health Organization (WHO) Child Growth Standards) among children under 5 years of age,,,pending_verification
+organization,sdg,indicator,unsdg,8.8.2,8.8.2,"Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation, by sex and migrant status",,,pending_verification
+organization,sdg,series,unsdg,SG_INT_MBRDEV,10.6.1,"Proportion of members of developing countries in international organizations, by organization (%)",,,pending_verification
+organization,sdg,series,unsdg,SG_INT_MBRDEV,16.8.1,"Proportion of members of developing countries in international organizations, by organization (%)",,,pending_verification
+organization,sdg,series,unsdg,SG_INT_VRTDEV,10.6.1,"Proportion of voting rights of developing countries in international organizations, by organization (%)",,,pending_verification
+organization,sdg,series,unsdg,SG_INT_VRTDEV,16.8.1,"Proportion of voting rights of developing countries in international organizations, by organization (%)",,,pending_verification
+organization,sdg,series,unsdg,SL_LBR_NTLCPL,8.8.2,Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation,,,pending_verification
+organizations,gho,indicator,legacy,GOE_Q181,GOE_Q181,Country has national policy or strategy on the use of social media by government organizations,,,pending_verification
+organizations,gho,indicator,xmart,WCO_INTERGOVERNMENTALORGANIZATIONS,WCO_INTERGOVERNMENTALORGANIZATIONS,Intergovernmental Organizations,,,pending_verification
+organizations,gho,indicator,legacy,WCO_INTERGOVERNMENTALORGANIZATIONS,WCO_INTERGOVERNMENTALORGANIZATIONS,Collaboration with Intergovernmental Organizations,,,pending_verification
+organizations,gho,indicator,xmart,WCO_INTERGOVERNMENTALORGANIZATIONS_GROUPED_PER100,WCO_INTERGOVERNMENTALORGANIZATIONS_GROUPED_PER100,Collaboration with Intergovernmental Organizations by groups (%),,,pending_verification
+organizations,gho,indicator,legacy,WCO_INTERGOVERNMENTALORGANIZATIONS_GROUPED_PER100,WCO_INTERGOVERNMENTALORGANIZATIONS_GROUPED_PER100,Collaboration with Intergovernmental Organizations by groups (%),,,pending_verification
+organizations,sdg,indicator,unsdg,10.6.1,10.6.1,Proportion of members and voting rights of developing countries in international organizations,,,pending_verification
+organizations,sdg,indicator,unsdg,16.8.1,16.8.1,Proportion of members and voting rights of developing countries in international organizations,,,pending_verification
+organizations,sdg,series,unsdg,SG_INT_MBRDEV,10.6.1,"Proportion of members of developing countries in international organizations, by organization (%)",,,pending_verification
+organizations,sdg,series,unsdg,SG_INT_MBRDEV,16.8.1,"Proportion of members of developing countries in international organizations, by organization (%)",,,pending_verification
+organizations,sdg,series,unsdg,SG_INT_VRTDEV,10.6.1,"Proportion of voting rights of developing countries in international organizations, by organization (%)",,,pending_verification
+organizations,sdg,series,unsdg,SG_INT_VRTDEV,16.8.1,"Proportion of voting rights of developing countries in international organizations, by organization (%)",,,pending_verification
+organized,gho,indicator,xmart,SE_PRE_PARTN,SE_PRE_PARTN,Participation rate in organized learning (one year before the official primary entry age) (SDG 4.2.2),,,pending_verification
+organized,gho,indicator,legacy,SE_PRE_PARTN,SE_PRE_PARTN,Participation rate in organized learning (one year before the official primary entry age) (%),,,pending_verification
+organized,sdg,indicator,unsdg,4.2.2,4.2.2,"Participation rate in organized learning (one year before the official primary entry age), by sex",,,pending_verification
+organized,sdg,series,unsdg,SE_GPI_PTNPRE,4.5.1,"Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",,,pending_verification

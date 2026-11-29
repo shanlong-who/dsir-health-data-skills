@@ -1,0 +1,709 @@
+{
+  "release": "0.12.0",
+  "dataset": "sdg_malaria",
+  "product": "United Nations Global SDG Indicators Database",
+  "indicator": "3.3.3",
+  "backend": "unsdg",
+  "scope": "global_country_area",
+  "geography": "geography.csv",
+  "retrieved_from": "2026-11-29T04:05:57Z",
+  "retrieved_through": "2026-11-29T04:06:24Z",
+  "area_count": 109,
+  "row_count": 2725,
+  "key_dimensions": [
+    "dim_reporting_type"
+  ],
+  "coverage_by_stratum": [
+    {
+      "series_code": "SH_STA_MALR",
+      "dim_reporting_type": "G",
+      "areas": 109,
+      "first_year": 2000,
+      "last_year": 2024,
+      "rows": 2725,
+      "valid_estimates": 2725
+    }
+  ],
+  "series": [
+    {
+      "code": "SH_STA_MALR",
+      "name": "Malaria incidence",
+      "unit": "Cases per 1000 population at risk",
+      "source_unit": "PER_1000_POP",
+      "denominator": "Population at risk",
+      "dimensions": {
+        "dim_reporting_type": [
+          "G"
+        ]
+      },
+      "first_year": 2000,
+      "last_year": 2024,
+      "areas": 109,
+      "rows": 2725,
+      "value_missing": 0,
+      "lower_missing": 0,
+      "upper_missing": 0
+    }
+  ],
+  "areas": {
+    "AFG": {
+      "path": "sdg_malaria/areas/AFG.csv",
+      "sha256": "4ba69d3a78e7c0cce646c3c764b83fc564629b2a48d847c213a8f0a103248c6f",
+      "bytes": 2152,
+      "rows": 25
+    },
+    "AGO": {
+      "path": "sdg_malaria/areas/AGO.csv",
+      "sha256": "a4935580271e99c1910e48d14428338c33ffe9a88c4d209750a59f8351d3d684",
+      "bytes": 2244,
+      "rows": 25
+    },
+    "ARE": {
+      "path": "sdg_malaria/areas/ARE.csv",
+      "sha256": "2e23e9d74e951f7982ebaafac9f1d15aea9cfbddc5c07a65de804969dacb5d34",
+      "bytes": 1650,
+      "rows": 25
+    },
+    "ARG": {
+      "path": "sdg_malaria/areas/ARG.csv",
+      "sha256": "65b4002ff7f6b06e6788d3d57089cc351267e189cdf9b618e89afc772b2a8306",
+      "bytes": 1845,
+      "rows": 25
+    },
+    "ARM": {
+      "path": "sdg_malaria/areas/ARM.csv",
+      "sha256": "9ef36c9339c3f6f516331e628ecdfaa2fd025d12f5270cf24e549eaea3cf07ed",
+      "bytes": 1758,
+      "rows": 25
+    },
+    "AZE": {
+      "path": "sdg_malaria/areas/AZE.csv",
+      "sha256": "ad29ac378541fc6d3a07f2810a7c095209fcf92e45bed6f248e8169096e338dc",
+      "bytes": 1884,
+      "rows": 25
+    },
+    "BDI": {
+      "path": "sdg_malaria/areas/BDI.csv",
+      "sha256": "f111fafab45450a6c438634846c58df2b2bec87b86410ce051c766e6bba5ae24",
+      "bytes": 2239,
+      "rows": 25
+    },
+    "BEN": {
+      "path": "sdg_malaria/areas/BEN.csv",
+      "sha256": "030a70a98070ccfc97049a225b4e126959e697078d08ed784d0b6fbd069a8449",
+      "bytes": 2247,
+      "rows": 25
+    },
+    "BFA": {
+      "path": "sdg_malaria/areas/BFA.csv",
+      "sha256": "d544b628910e1343a03df2e35c8f5a06c3e2880f2b1717a56782a0b25268e34a",
+      "bytes": 2243,
+      "rows": 25
+    },
+    "BGD": {
+      "path": "sdg_malaria/areas/BGD.csv",
+      "sha256": "3a18607e565fea05d590ba97238808f765038113ff63a784719e51c585acec8b",
+      "bytes": 2101,
+      "rows": 25
+    },
+    "BLZ": {
+      "path": "sdg_malaria/areas/BLZ.csv",
+      "sha256": "86b4fb17d2628204b4143c16140804bbce0d300dbf28956b030c8606c7a0f2d8",
+      "bytes": 1986,
+      "rows": 25
+    },
+    "BOL": {
+      "path": "sdg_malaria/areas/BOL.csv",
+      "sha256": "cee20b01476630caf8326505de6d6de7f720264e99234306d581a1b49cd6fc0d",
+      "bytes": 2103,
+      "rows": 25
+    },
+    "BRA": {
+      "path": "sdg_malaria/areas/BRA.csv",
+      "sha256": "54af33943f7e1b824918f9138861dbee09eb029b51bfc1f390054aaa9a80a351",
+      "bytes": 2118,
+      "rows": 25
+    },
+    "BTN": {
+      "path": "sdg_malaria/areas/BTN.csv",
+      "sha256": "04f57055eb7836474422d0764ee1268e3920d6d168d9a7c7fa5c388ab9a146f7",
+      "bytes": 2049,
+      "rows": 25
+    },
+    "BWA": {
+      "path": "sdg_malaria/areas/BWA.csv",
+      "sha256": "e497420aa990742724553abdecd14fb8b5909da5ec433e33628058308568ee10",
+      "bytes": 2098,
+      "rows": 25
+    },
+    "CAF": {
+      "path": "sdg_malaria/areas/CAF.csv",
+      "sha256": "d19fe96f1b37502724c9c4e682e070d5b4c35d93a08cbc7238a21f4dfd5ee999",
+      "bytes": 2242,
+      "rows": 25
+    },
+    "CHN": {
+      "path": "sdg_malaria/areas/CHN.csv",
+      "sha256": "39c5df95a82b6ef9eddf39076704de117cc3ef1b1c632a07d99816bbd59dfcc1",
+      "bytes": 1911,
+      "rows": 25
+    },
+    "CIV": {
+      "path": "sdg_malaria/areas/CIV.csv",
+      "sha256": "8325dbc48b3c51d1fe1e91ee428ac5fb190d1b4e72f0b9b6530639819701dc07",
+      "bytes": 2242,
+      "rows": 25
+    },
+    "CMR": {
+      "path": "sdg_malaria/areas/CMR.csv",
+      "sha256": "68b273811e6af86d4c849e90bdd8d423683fdeacc2a3ec00b847766015fee4d8",
+      "bytes": 2248,
+      "rows": 25
+    },
+    "COD": {
+      "path": "sdg_malaria/areas/COD.csv",
+      "sha256": "ca567b152ac863aa7dbfda133acae508ff037b2dd59efaee5d442a1b76796449",
+      "bytes": 2243,
+      "rows": 25
+    },
+    "COG": {
+      "path": "sdg_malaria/areas/COG.csv",
+      "sha256": "553e52ed8443e7be6c279a0eaa73261cbf1bcfe063bbebb28a8d8461cec34b38",
+      "bytes": 2243,
+      "rows": 25
+    },
+    "COL": {
+      "path": "sdg_malaria/areas/COL.csv",
+      "sha256": "98d96684fee7c9504b45b0f4a7c36bcd94218a80d11f02fca4692a068c0558cd",
+      "bytes": 2138,
+      "rows": 25
+    },
+    "COM": {
+      "path": "sdg_malaria/areas/COM.csv",
+      "sha256": "179c2ee8a96f3bc618c0b4ed3ef32033fa0c262a52e55f3bfc82fcb87a273153",
+      "bytes": 2152,
+      "rows": 25
+    },
+    "CPV": {
+      "path": "sdg_malaria/areas/CPV.csv",
+      "sha256": "af1e50a8f43fdd2751ec617b5bf30ff89f1014ae8b800059b71ed8f4b7632079",
+      "bytes": 2004,
+      "rows": 25
+    },
+    "CRI": {
+      "path": "sdg_malaria/areas/CRI.csv",
+      "sha256": "8cd973f5c004fc88cceea4fd0bb6576ad835bbde8d5edfd21a598642fdae145d",
+      "bytes": 2040,
+      "rows": 25
+    },
+    "DJI": {
+      "path": "sdg_malaria/areas/DJI.csv",
+      "sha256": "01a016cb27834d4469804410f40c4891f87ab2da0b749562f389e5bb50703839",
+      "bytes": 2129,
+      "rows": 25
+    },
+    "DOM": {
+      "path": "sdg_malaria/areas/DOM.csv",
+      "sha256": "1c64a47ce42a28513567ffab7e9e39e082b8eeaf8fe1eb95a027955c402e4e7f",
+      "bytes": 2092,
+      "rows": 25
+    },
+    "DZA": {
+      "path": "sdg_malaria/areas/DZA.csv",
+      "sha256": "0cd1bb6dc96b73a03de5d350b22d939ff865ac2f60fae69430921ceaa1f24672",
+      "bytes": 1872,
+      "rows": 25
+    },
+    "ECU": {
+      "path": "sdg_malaria/areas/ECU.csv",
+      "sha256": "4a585e9aabc86b9eea28f50dcf7f49f85c0538bf1446243fdac6a98fc26107e1",
+      "bytes": 2097,
+      "rows": 25
+    },
+    "EGY": {
+      "path": "sdg_malaria/areas/EGY.csv",
+      "sha256": "f3bc1e89c9bde419f620a2a9c88db779d282c30ac6bc3e787dd7924397f0a182",
+      "bytes": 1650,
+      "rows": 25
+    },
+    "ERI": {
+      "path": "sdg_malaria/areas/ERI.csv",
+      "sha256": "852f26aabf5275219dabfa0ab6ffc357835b631e28303e2caab61ab99118d423",
+      "bytes": 2148,
+      "rows": 25
+    },
+    "ETH": {
+      "path": "sdg_malaria/areas/ETH.csv",
+      "sha256": "e7c2806ac7b7cbae6e390296cec2b45a7e0aa43071d764990d47b605f09e06dc",
+      "bytes": 2205,
+      "rows": 25
+    },
+    "GAB": {
+      "path": "sdg_malaria/areas/GAB.csv",
+      "sha256": "65844a01f35a4fe8ef2de5cb0344b8cfa78d08da0c66f48757d4b5f25ab7dec7",
+      "bytes": 2238,
+      "rows": 25
+    },
+    "GEO": {
+      "path": "sdg_malaria/areas/GEO.csv",
+      "sha256": "b69567be1c11d33f35895d77b87f952f47331db12dc52424f00666d3c656b3c1",
+      "bytes": 1836,
+      "rows": 25
+    },
+    "GHA": {
+      "path": "sdg_malaria/areas/GHA.csv",
+      "sha256": "4f25727e7da46018a58b2072eaa18ddcc14876c41eb8fafdcd767300976fd69a",
+      "bytes": 2245,
+      "rows": 25
+    },
+    "GIN": {
+      "path": "sdg_malaria/areas/GIN.csv",
+      "sha256": "e103fa597a60384dd5e7ab13859ebaa54cf32d3ebf69784fd45abee0671ab1cb",
+      "bytes": 2245,
+      "rows": 25
+    },
+    "GMB": {
+      "path": "sdg_malaria/areas/GMB.csv",
+      "sha256": "e95ddc90c99cb894feb598589bc4247d66f3dc26d0c034b1ef8ccbabd214dd1b",
+      "bytes": 2221,
+      "rows": 25
+    },
+    "GNB": {
+      "path": "sdg_malaria/areas/GNB.csv",
+      "sha256": "5c080c7d11785d92bcb4bb80f361fb205e177aea8f5bea2e20346ba10f83c955",
+      "bytes": 2210,
+      "rows": 25
+    },
+    "GNQ": {
+      "path": "sdg_malaria/areas/GNQ.csv",
+      "sha256": "8bb6d3289fb639fc75ca58eaf7f97671198bdc43f57674a488a7f40f6be6f646",
+      "bytes": 2246,
+      "rows": 25
+    },
+    "GTM": {
+      "path": "sdg_malaria/areas/GTM.csv",
+      "sha256": "d968e15d30bd097e235ed89f928ae4cee2a62bd6b6ec9f629456e9456bf62dbb",
+      "bytes": 2104,
+      "rows": 25
+    },
+    "GUF": {
+      "path": "sdg_malaria/areas/GUF.csv",
+      "sha256": "e44d3f0f7c2fb06998180b633b31110614715bf1dc79df1b362b430ef4632c0a",
+      "bytes": 2126,
+      "rows": 25
+    },
+    "GUY": {
+      "path": "sdg_malaria/areas/GUY.csv",
+      "sha256": "f121f9db617998521fdb46a1ed313101778a65c9690b027915ec28aaa270d41b",
+      "bytes": 2166,
+      "rows": 25
+    },
+    "HND": {
+      "path": "sdg_malaria/areas/HND.csv",
+      "sha256": "a5db920ed1e034b1b9db272a26dc7f889e1348a135400a57adb2deef0e4bcdd8",
+      "bytes": 2095,
+      "rows": 25
+    },
+    "HTI": {
+      "path": "sdg_malaria/areas/HTI.csv",
+      "sha256": "f9c81452226248624d0da15eb90895c2078ff4e7225c2bdd17ba9e1ca36ecbad",
+      "bytes": 2102,
+      "rows": 25
+    },
+    "IDN": {
+      "path": "sdg_malaria/areas/IDN.csv",
+      "sha256": "31d11dfd3e6939f301d88083630e6f6594405a524fada1241a3847cfd9584ed9",
+      "bytes": 2103,
+      "rows": 25
+    },
+    "IND": {
+      "path": "sdg_malaria/areas/IND.csv",
+      "sha256": "53bdd227a33ce3b16cf65c88b00a0232ce5196070ed72c618dce60f8d9bb3f90",
+      "bytes": 2134,
+      "rows": 25
+    },
+    "IRN": {
+      "path": "sdg_malaria/areas/IRN.csv",
+      "sha256": "8c87d3199e0b8943f36ab0756dad510e4e9e1fac1fbbff5c3bb31e4472cd445d",
+      "bytes": 2040,
+      "rows": 25
+    },
+    "IRQ": {
+      "path": "sdg_malaria/areas/IRQ.csv",
+      "sha256": "0c0d6e6655695b4f408c4f55c1aea911d8c96914becf16bbaf3c7ecdae904f82",
+      "bytes": 1815,
+      "rows": 25
+    },
+    "KAZ": {
+      "path": "sdg_malaria/areas/KAZ.csv",
+      "sha256": "c1d30565583f772f0e6084b5c12e0d8263263976116cf0b736a71af4c1e232f6",
+      "bytes": 1650,
+      "rows": 25
+    },
+    "KEN": {
+      "path": "sdg_malaria/areas/KEN.csv",
+      "sha256": "33de22a7276027644681a68a79eed098956715796845df33df402bca3fc2bf98",
+      "bytes": 2202,
+      "rows": 25
+    },
+    "KGZ": {
+      "path": "sdg_malaria/areas/KGZ.csv",
+      "sha256": "0766f57092d99b2da39c87fa92cdcf9e8e11d98e0fd685f4d6a188d03276e9f7",
+      "bytes": 1836,
+      "rows": 25
+    },
+    "KHM": {
+      "path": "sdg_malaria/areas/KHM.csv",
+      "sha256": "7386256483abe529555fecf25b174aefa8a37f1f5d580e0300b92c74fc3862eb",
+      "bytes": 2149,
+      "rows": 25
+    },
+    "KOR": {
+      "path": "sdg_malaria/areas/KOR.csv",
+      "sha256": "89f8d21d694265dd94ba1ea8d9d47bedb273b4c6e0694a4b08dbd42d6902290c",
+      "bytes": 2097,
+      "rows": 25
+    },
+    "LAO": {
+      "path": "sdg_malaria/areas/LAO.csv",
+      "sha256": "9d66ca167de4bd0810992d6e43d0366a845f2a1d451f69b56c4e1d8b3a061a52",
+      "bytes": 2133,
+      "rows": 25
+    },
+    "LBR": {
+      "path": "sdg_malaria/areas/LBR.csv",
+      "sha256": "410dd5f91e04ab731d29705d847a1d7c3029607ac6ff624ed0c0fcade7c44aa5",
+      "bytes": 2241,
+      "rows": 25
+    },
+    "LKA": {
+      "path": "sdg_malaria/areas/LKA.csv",
+      "sha256": "943d485e13c969cb31da521103514af049d7b6d61a6a60bf297bda85ae264179",
+      "bytes": 1887,
+      "rows": 25
+    },
+    "MAR": {
+      "path": "sdg_malaria/areas/MAR.csv",
+      "sha256": "bf9ae5cda9a44af617118fef2a7697c71bfa6dd020b5a9314d7b8ba87abdb87d",
+      "bytes": 1704,
+      "rows": 25
+    },
+    "MDG": {
+      "path": "sdg_malaria/areas/MDG.csv",
+      "sha256": "84ce403f139913e416a30adf449db68f7ff60fec1fea2043c0f7f173227ff61a",
+      "bytes": 2184,
+      "rows": 25
+    },
+    "MEX": {
+      "path": "sdg_malaria/areas/MEX.csv",
+      "sha256": "d126d45be082274ef4e19af4994db017f01acc3ef91d513c2d935dfccb1ed97e",
+      "bytes": 2085,
+      "rows": 25
+    },
+    "MLI": {
+      "path": "sdg_malaria/areas/MLI.csv",
+      "sha256": "483952fe4d6fb3d0f75fe144cf79fdf4904e8e2f431e3d7c14dc149fa5f59cce",
+      "bytes": 2237,
+      "rows": 25
+    },
+    "MMR": {
+      "path": "sdg_malaria/areas/MMR.csv",
+      "sha256": "ac3091cb17b5e1de6e660bf3a8a7c14bc7edb7ab2a34f9f60547eec0fc8b1e21",
+      "bytes": 2142,
+      "rows": 25
+    },
+    "MOZ": {
+      "path": "sdg_malaria/areas/MOZ.csv",
+      "sha256": "c1a2710a654d793be15354e482992a8041832483d2b965148b105df0bc8189f2",
+      "bytes": 2236,
+      "rows": 25
+    },
+    "MRT": {
+      "path": "sdg_malaria/areas/MRT.csv",
+      "sha256": "0c41b9b0e54145939a1dc3497c7c65f2266771e61b6fdb17ac398448ed14a281",
+      "bytes": 2180,
+      "rows": 25
+    },
+    "MWI": {
+      "path": "sdg_malaria/areas/MWI.csv",
+      "sha256": "3e1b87532f1b34bf35c4bcb91859f6ddd0d078da59d37e9d9bff172641140f72",
+      "bytes": 2239,
+      "rows": 25
+    },
+    "MYS": {
+      "path": "sdg_malaria/areas/MYS.csv",
+      "sha256": "e77e7a9ad8815d87d16860501be463a12f59761a40f3fe8db9168182f2d260c0",
+      "bytes": 1980,
+      "rows": 25
+    },
+    "MYT": {
+      "path": "sdg_malaria/areas/MYT.csv",
+      "sha256": "1be056d1c36367ebab35c6a965d9e2edfbecd0065fd761f4fc8c4228840d09f1",
+      "bytes": 1983,
+      "rows": 25
+    },
+    "NAM": {
+      "path": "sdg_malaria/areas/NAM.csv",
+      "sha256": "4d17dea621dfe14c8eedeb552b0781df86bae7cda63dcb04b58103ab7c6c59a8",
+      "bytes": 2128,
+      "rows": 25
+    },
+    "NER": {
+      "path": "sdg_malaria/areas/NER.csv",
+      "sha256": "2795de463c6eb3cbdc2b66e404c72924f944336e59814aee79a64e309f3c98bd",
+      "bytes": 2254,
+      "rows": 25
+    },
+    "NGA": {
+      "path": "sdg_malaria/areas/NGA.csv",
+      "sha256": "e022e08bb0dc3e4e9d31619f56a2d48bb55a1dc3a504712b00c933f9138d6f93",
+      "bytes": 2242,
+      "rows": 25
+    },
+    "NIC": {
+      "path": "sdg_malaria/areas/NIC.csv",
+      "sha256": "771d3633598749e3f41ff82017e2a6d578269ac86078f86b32a169d0fd4d97ea",
+      "bytes": 2094,
+      "rows": 25
+    },
+    "NPL": {
+      "path": "sdg_malaria/areas/NPL.csv",
+      "sha256": "4938ac2a9be58bd3e80a09cf13882f6dfc0f8bcfa737bb134367f045024d9f3e",
+      "bytes": 2122,
+      "rows": 25
+    },
+    "OMN": {
+      "path": "sdg_malaria/areas/OMN.csv",
+      "sha256": "e7e052241ef8ca71c0b57eb1f593240b9917b8ab9c80b23fc2165f449f8f05e3",
+      "bytes": 1737,
+      "rows": 25
+    },
+    "PAK": {
+      "path": "sdg_malaria/areas/PAK.csv",
+      "sha256": "6a3ea21ad7431cb60872cbe97c4f556311a88396a4f30e9299f4fd0f36a36bdd",
+      "bytes": 2114,
+      "rows": 25
+    },
+    "PAN": {
+      "path": "sdg_malaria/areas/PAN.csv",
+      "sha256": "a6ceb8b6c4eea69e9b9dcd8c9b7d93573f0b4d1752222b1b18c86c2a93c365fb",
+      "bytes": 2094,
+      "rows": 25
+    },
+    "PER": {
+      "path": "sdg_malaria/areas/PER.csv",
+      "sha256": "e3d0bd01fc79308a183871543e20051d34afe02a818b6268dd333d44d2428cae",
+      "bytes": 2101,
+      "rows": 25
+    },
+    "PHL": {
+      "path": "sdg_malaria/areas/PHL.csv",
+      "sha256": "afa39ed722d5ab72edc8706590ef6402e0b3950adc0eacda2b3f623441af33d8",
+      "bytes": 2092,
+      "rows": 25
+    },
+    "PNG": {
+      "path": "sdg_malaria/areas/PNG.csv",
+      "sha256": "499159cca87a2f3a4c85a4e8fa029dc085aeed28aee4baf8cbad248d88bfb8a8",
+      "bytes": 2220,
+      "rows": 25
+    },
+    "PRK": {
+      "path": "sdg_malaria/areas/PRK.csv",
+      "sha256": "512950ceeabb187b11d97938e2464d33baf11a8679c3e8a9d84a963ddb31055e",
+      "bytes": 2172,
+      "rows": 25
+    },
+    "PRY": {
+      "path": "sdg_malaria/areas/PRY.csv",
+      "sha256": "989dd1de9cb8b3c307c78b6c3bd86893ca23a27035af22490ad159e9cb0bceef",
+      "bytes": 1872,
+      "rows": 25
+    },
+    "RWA": {
+      "path": "sdg_malaria/areas/RWA.csv",
+      "sha256": "4da964e09179ed13117e6668e1e78f93a46e6af83654d8627fb7b3fe5c7dd624",
+      "bytes": 2212,
+      "rows": 25
+    },
+    "SAU": {
+      "path": "sdg_malaria/areas/SAU.csv",
+      "sha256": "91ff2fb0e73163d082b713fbed606bf75a203fdb7c9ed4f82ff6da35642d7aea",
+      "bytes": 2025,
+      "rows": 25
+    },
+    "SDN": {
+      "path": "sdg_malaria/areas/SDN.csv",
+      "sha256": "f4d542b67d1a4931cace77fbf64f32f6eb7406ed59ae111d71bda76f38bae7ae",
+      "bytes": 2172,
+      "rows": 25
+    },
+    "SEN": {
+      "path": "sdg_malaria/areas/SEN.csv",
+      "sha256": "d2feb21a9677e67f20e97f24f8cf65203c02c2d3e7f8ba92981b46978256d1db",
+      "bytes": 2196,
+      "rows": 25
+    },
+    "SLB": {
+      "path": "sdg_malaria/areas/SLB.csv",
+      "sha256": "ec9ca8aec179b73f2cabacc108ba93d9665083567b008d7a6cf914b6a641e1f4",
+      "bytes": 2241,
+      "rows": 25
+    },
+    "SLE": {
+      "path": "sdg_malaria/areas/SLE.csv",
+      "sha256": "519549c54275a261ababab03a3dbe34376b8d64ea86ffca48987d781c5beefb6",
+      "bytes": 2235,
+      "rows": 25
+    },
+    "SLV": {
+      "path": "sdg_malaria/areas/SLV.csv",
+      "sha256": "5143c1bbd0fc218527dbc2fc2e84cdbcda373d7bb908b7ab80254e13b49f5940",
+      "bytes": 1941,
+      "rows": 25
+    },
+    "SOM": {
+      "path": "sdg_malaria/areas/SOM.csv",
+      "sha256": "32f0a211c580920d450ba5325c902ade4db85f8000f64e3270f3568f31d0053e",
+      "bytes": 2180,
+      "rows": 25
+    },
+    "SSD": {
+      "path": "sdg_malaria/areas/SSD.csv",
+      "sha256": "f66e90cb2b8533f244c0e4f480d58ef2867355e94eaf0565901cbde32cd7cdbf",
+      "bytes": 2252,
+      "rows": 25
+    },
+    "STP": {
+      "path": "sdg_malaria/areas/STP.csv",
+      "sha256": "04de5df47816017526115c7550d1f4f0c20ff85a140a4ca091a636bce9a08f04",
+      "bytes": 2175,
+      "rows": 25
+    },
+    "SUR": {
+      "path": "sdg_malaria/areas/SUR.csv",
+      "sha256": "0055738968689f457268337c7c1fea5428402ff1b611f37ae70b98e627815b20",
+      "bytes": 2079,
+      "rows": 25
+    },
+    "SWZ": {
+      "path": "sdg_malaria/areas/SWZ.csv",
+      "sha256": "474ba8dda221bd64edb662f303fe2b186ed213a1032fb15f4401a2b70ce48137",
+      "bytes": 2100,
+      "rows": 25
+    },
+    "SYR": {
+      "path": "sdg_malaria/areas/SYR.csv",
+      "sha256": "b06f5118168aad923c0a155225c397cf58dc76530c9ccbb8b66870f128bd6264",
+      "bytes": 1722,
+      "rows": 25
+    },
+    "TCD": {
+      "path": "sdg_malaria/areas/TCD.csv",
+      "sha256": "f846aa67241bc48691a5669887aea14c14aa42a139819a63a53dc07507520f36",
+      "bytes": 2247,
+      "rows": 25
+    },
+    "TGO": {
+      "path": "sdg_malaria/areas/TGO.csv",
+      "sha256": "e2082d250c4f8cc932b4a125ebb1bf7a3da05678fbb0602a2a961f6ebf837ca2",
+      "bytes": 2243,
+      "rows": 25
+    },
+    "THA": {
+      "path": "sdg_malaria/areas/THA.csv",
+      "sha256": "3be868df718f3caf7155df3b513c5bc9e833be3ddf4ac1c6ba085d0715389bd3",
+      "bytes": 2097,
+      "rows": 25
+    },
+    "TJK": {
+      "path": "sdg_malaria/areas/TJK.csv",
+      "sha256": "268eb94f89ef1a0e40be2a629e144a2318e64c302f689b38100c6246a353509d",
+      "bytes": 1917,
+      "rows": 25
+    },
+    "TKM": {
+      "path": "sdg_malaria/areas/TKM.csv",
+      "sha256": "a413560ca8283b1b30b2fa9d837c7958329014405ab78c011b6498b5b98667e9",
+      "bytes": 1776,
+      "rows": 25
+    },
+    "TLS": {
+      "path": "sdg_malaria/areas/TLS.csv",
+      "sha256": "65129e4f1205773114903973dfce3da89a36ee078f3e35dbdc226bff566f072a",
+      "bytes": 2044,
+      "rows": 25
+    },
+    "TUR": {
+      "path": "sdg_malaria/areas/TUR.csv",
+      "sha256": "ce77a69053cbbdf5c31ba5f0b442f2f97ddfb3b8518502a7485547d24efa5a1f",
+      "bytes": 1863,
+      "rows": 25
+    },
+    "TZA": {
+      "path": "sdg_malaria/areas/TZA.csv",
+      "sha256": "81be700ae3e32bb251f530548d7ef1ae07e230a043df5104af1b15876aa6fa76",
+      "bytes": 2228,
+      "rows": 25
+    },
+    "UGA": {
+      "path": "sdg_malaria/areas/UGA.csv",
+      "sha256": "16bba45504ea4dc31e45f8ce4473568cc0c10897841133a9a29ce391eed1e3b1",
+      "bytes": 2240,
+      "rows": 25
+    },
+    "UZB": {
+      "path": "sdg_malaria/areas/UZB.csv",
+      "sha256": "cff40134315059690228d0fbd563a101248314b7b18ffd53506788bb957e0e6d",
+      "bytes": 1824,
+      "rows": 25
+    },
+    "VEN": {
+      "path": "sdg_malaria/areas/VEN.csv",
+      "sha256": "dab555200258ae4995dc65435b5bf7fc940973d85b8556476f8ef3ee3a1e4ace",
+      "bytes": 2110,
+      "rows": 25
+    },
+    "VNM": {
+      "path": "sdg_malaria/areas/VNM.csv",
+      "sha256": "a9d269ae0f8293ba40fd4252c07ea84c98a0c4bd9e37402cf214d29593cde0c5",
+      "bytes": 2092,
+      "rows": 25
+    },
+    "VUT": {
+      "path": "sdg_malaria/areas/VUT.csv",
+      "sha256": "f545dc1fb4a7e4dedb7849398a459b0b46a11033d253e491b38744b0505caf9c",
+      "bytes": 2172,
+      "rows": 25
+    },
+    "YEM": {
+      "path": "sdg_malaria/areas/YEM.csv",
+      "sha256": "c1f92db45ceddbe7b30fa203c8d595004c4e1ead2e87a3bfe5a6e3107915cf17",
+      "bytes": 2176,
+      "rows": 25
+    },
+    "ZAF": {
+      "path": "sdg_malaria/areas/ZAF.csv",
+      "sha256": "30d0ce707083d98e284183281548297900b22756ea17ea8d104ec044cbef8bfd",
+      "bytes": 2097,
+      "rows": 25
+    },
+    "ZMB": {
+      "path": "sdg_malaria/areas/ZMB.csv",
+      "sha256": "252b1e0284953f70122fbd4f4b043d12a7c89b1825c8574c2cfc6aca7517fdce",
+      "bytes": 2244,
+      "rows": 25
+    },
+    "ZWE": {
+      "path": "sdg_malaria/areas/ZWE.csv",
+      "sha256": "9370002c8dfe26bbd3920c5301f712a33112d5841d43a30dd00b8a300eb4c36d",
+      "bytes": 2201,
+      "rows": 25
+    }
+  },
+  "provenance": {
+    "path": "sdg_malaria/provenance.json",
+    "sha256": "3d9d6abea6d7980dc89c11b5eb90d7c86441ce0099f4f9f44aae2bdee6d2d557",
+    "bytes": 14596
+  }
+}

@@ -1,0 +1,70 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+over,gho,indicator,legacy,R_afford_cat_2,R_afford_cat_2,Affordability of cigarettes: category of change over past 2 years,,,pending_verification
+over,gho,indicator,legacy,R_afford_price_gap_decreased,R_afford_price_gap_decreased,Tobacco tax structure: Price gap decreased over the last two years (cheapest brand of cigarettes versus the premium brand),,,pending_verification
+over,gho,indicator,legacy,R_excise_incr,R_excise_incr,Tobacco excises increased over the survey period,,,pending_verification
+over,gho,indicator,xmart,TB_pcs_delay_prct,TB_pcs_delay_prct,Percentage of TB patients with diagnostic delay over 4 weeks,,,pending_verification
+over,gho,indicator,legacy,WHS9_92,WHS9_92,Population proportion over 60 (%),,,pending_verification
+over,sdg,indicator,unsdg,15.3.1,15.3.1,Proportion of land that is degraded over total land area,,,pending_verification
+over,sdg,indicator,unsdg,5.a.1,5.a.1,"(a) Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex; and (b) share of women among owners or rights-bearers of agricultural land, by type of tenure",,,pending_verification
+over,sdg,indicator,unsdg,6.4.1,6.4.1,Change in water-use efficiency over time,,,pending_verification
+over,sdg,indicator,unsdg,6.6.1,6.6.1,Change in the extent of water-related ecosystems over time,,,pending_verification
+over,sdg,series,unsdg,AG_LND_DGRD,15.3.1,Proportion of land that is degraded over total land area (%),,,pending_verification
+over,sdg,series,unsdg,SP_LGL_LNDAGSEC,5.a.1,"Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex (%)",,,pending_verification
+overall,gho,indicator,legacy,E_compl_all_dir,E_compl_all_dir,Overall compliance with bans on direct advertising (score),,,pending_verification
+overall,gho,indicator,legacy,E_compl_e_all_indir,E_compl_e_all_indir,Overall compliance with bans on promotion and sponsorship (score),,,pending_verification
+overall,gho,indicator,xmart,HPOP_HEALTHIER,HPOP_HEALTHIER,Overall HPOP Population healthier,,,pending_verification
+overall,gho,indicator,xmart,HPOP_HEALTHIER_CONTRIBUTION,HPOP_HEALTHIER_CONTRIBUTION,Overall HPOP Population healthier,,,pending_verification
+overall,gho,indicator,legacy,NCDMORTPERCENT,NCDMORTPERCENT,Percentage of total deaths due to NCDs overall and percentage of total deaths due to 7 main categories (5 different NCD categories plus 2 non-NCD categories which together total all deaths),,,pending_verification
+overall,gho,indicator,xmart,OVERALL_BILLION,OVERALL_BILLION,Overall billion,,,pending_verification
+overall,gho,indicator,xmart,OVERALL_BILLION_CONTRIBUTION,OVERALL_BILLION_CONTRIBUTION,Overall billion contribution,,,pending_verification
+overall,gho,indicator,xmart,OVERALL_BILLION_PERCENT,OVERALL_BILLION_PERCENT,Overall billion (Percent),,,pending_verification
+overall,gho,indicator,xmart,OVERALL_HEP_IDX,OVERALL_HEP_IDX,Overall HEPI,,,pending_verification
+overall,gho,indicator,xmart,OVERALL_HEP_IDX_CONTRIBUTION,OVERALL_HEP_IDX_CONTRIBUTION,Overall HEPI,,,pending_verification
+overall,gho,indicator,xmart,OVERALL_HEP_IDX_PERCENT,OVERALL_HEP_IDX_PERCENT,Overall HEPI (Percent),,,pending_verification
+overall,gho,indicator,xmart,OVERALL_HPOP_HEALTHIER,OVERALL_HPOP_HEALTHIER,Overall Population healthier,,,pending_verification
+overall,gho,indicator,xmart,OVERALL_HPOP_HEALTHIER_CONTRIBUTION,OVERALL_HPOP_HEALTHIER_CONTRIBUTION,Overall Population healthier,,,pending_verification
+overall,gho,indicator,xmart,OVERALL_HPOP_HEALTHIER_PERCENT,OVERALL_HPOP_HEALTHIER_PERCENT,Overall Population healthier (Percent),,,pending_verification
+overall,gho,indicator,xmart,OVERALL_UHC_BILLION,OVERALL_UHC_BILLION,Overall UHC Billion,,,pending_verification
+overall,gho,indicator,xmart,OVERALL_UHC_BILLION_CONTRIBUTION,OVERALL_UHC_BILLION_CONTRIBUTION,Overall UHC Billion,,,pending_verification
+overall,gho,indicator,xmart,OVERALL_UHC_BILLION_PERCENT,OVERALL_UHC_BILLION_PERCENT,Overall UHC Billion (Percent),,,pending_verification
+overall,gho,indicator,legacy,P_compl_all_sfe,P_compl_all_sfe,Overall compliance with regulations on smoke-free environments (score),,,pending_verification
+overall,gho,indicator,xmart,TB_sb_5yr_cng_bc_prct,TB_sb_5yr_cng_bc_prct,Overall percentage of decline in proportion of bacteriologically confirmed pulmonary TB,,,pending_verification
+overall,gho,indicator,xmart,UHC_BILLION,UHC_BILLION,Overall UHC billion contribution.,,,pending_verification
+overall,gho,indicator,xmart,UHC_BILLION_CONTRIBUTION,UHC_BILLION_CONTRIBUTION,Overall UHC billion contribution.,,,pending_verification
+overall,sdg,indicator,unsdg,16.3.2,16.3.2,Unsentenced detainees as a proportion of overall prison population,,,pending_verification
+overall,sdg,series,unsdg,SP_PSR_OSATIS_GOV,16.6.2,Proportion of population who say that overall they are satisfied with the quality of government services (%),,,pending_verification
+overall,sdg,series,unsdg,SP_PSR_OSATIS_HLTH,16.6.2,Proportion of population who say that overall they are satisfied with the quality of healthcare services (%),,,pending_verification
+overall,sdg,series,unsdg,SP_PSR_OSATIS_PRM,16.6.2,Proportion of population who say that overall they are satisfied with the quality of primary education services (%),,,pending_verification
+overall,sdg,series,unsdg,SP_PSR_OSATIS_SEC,16.6.2,Proportion of population who say that overall they are satisfied with the quality of secondary education services (%),,,pending_verification
+overall,sdg,series,unsdg,VC_PRS_UNSNT,16.3.2,Unsentenced detainees as a proportion of overall prison population (%),,,pending_verification
+overall_billion,gho,indicator,xmart,OVERALL_BILLION,OVERALL_BILLION,Overall billion,,,pending_verification
+overall_billion_contribution,gho,indicator,xmart,OVERALL_BILLION_CONTRIBUTION,OVERALL_BILLION_CONTRIBUTION,Overall billion contribution,,,pending_verification
+overall_billion_percent,gho,indicator,xmart,OVERALL_BILLION_PERCENT,OVERALL_BILLION_PERCENT,Overall billion (Percent),,,pending_verification
+overall_hep_idx,gho,indicator,xmart,OVERALL_HEP_IDX,OVERALL_HEP_IDX,Overall HEPI,,,pending_verification
+overall_hep_idx_contribution,gho,indicator,xmart,OVERALL_HEP_IDX_CONTRIBUTION,OVERALL_HEP_IDX_CONTRIBUTION,Overall HEPI,,,pending_verification
+overall_hep_idx_percent,gho,indicator,xmart,OVERALL_HEP_IDX_PERCENT,OVERALL_HEP_IDX_PERCENT,Overall HEPI (Percent),,,pending_verification
+overall_hpop_healthier,gho,indicator,xmart,OVERALL_HPOP_HEALTHIER,OVERALL_HPOP_HEALTHIER,Overall Population healthier,,,pending_verification
+overall_hpop_healthier_contribution,gho,indicator,xmart,OVERALL_HPOP_HEALTHIER_CONTRIBUTION,OVERALL_HPOP_HEALTHIER_CONTRIBUTION,Overall Population healthier,,,pending_verification
+overall_hpop_healthier_percent,gho,indicator,xmart,OVERALL_HPOP_HEALTHIER_PERCENT,OVERALL_HPOP_HEALTHIER_PERCENT,Overall Population healthier (Percent),,,pending_verification
+overall_uhc_billion,gho,indicator,xmart,OVERALL_UHC_BILLION,OVERALL_UHC_BILLION,Overall UHC Billion,,,pending_verification
+overall_uhc_billion_contribution,gho,indicator,xmart,OVERALL_UHC_BILLION_CONTRIBUTION,OVERALL_UHC_BILLION_CONTRIBUTION,Overall UHC Billion,,,pending_verification
+overall_uhc_billion_percent,gho,indicator,xmart,OVERALL_UHC_BILLION_PERCENT,OVERALL_UHC_BILLION_PERCENT,Overall UHC Billion (Percent),,,pending_verification
+overarching,sdg,series,unsdg,SG_LGL_GENEQLFP,5.1.1,"Legal frameworks that promote, enforce and monitor gender equality (percentage of achievement, 0 - 100) -- Area 1: overarching legal frameworks and public life",,,pending_verification
+overdose,gho,indicator,legacy,PRISON_D3_DEATHS_DRUG_MRATE,PRISON_D3_DEATHS_DRUG_MRATE,In-prison drug overdose mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+overdose,gho,indicator,legacy,RSUD_510,RSUD_510,Registration of naloxone for injection for opioid overdose,,,pending_verification
+overexploited,sdg,series,unsdg,ER_H2O_FWTL,14.4.1,Proportion of fish stocks within biologically sustainable levels (not overexploited) (%),,,pending_verification
+overflow,gho,indicator,xmart,2022_EV_6.1.17,2022_EV_6.1.17,"Have risk assessments been conducted? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+overflow,gho,indicator,xmart,2022_EV_6.2.17,2022_EV_6.2.17,"Are there legislation and/or regulation and policies to mitigate risks? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+oversight,gho,indicator,xmart,CC_10,CC_10,"National coordinating body that is responsible for developing, implementing or oversight of any SRMNCAH strategy, policy or plans",,,pending_verification
+oversight,gho,indicator,legacy,GOE_Q030_4,GOE_Q030_4,Providing oversight and enforcement of data ownership,,,pending_verification
+oversight,gho,indicator,legacy,GOE_Q031,GOE_Q031,"Regulatory oversight of mobile apps for quality, safety and reliability",,,pending_verification
+overspray,gho,indicator,xmart,2022_EV_6.1.14,2022_EV_6.1.14,"Have risk assessments been conducted? [Overspray, drift, and leaching following pesticide applications ]",,,pending_verification
+overspray,gho,indicator,xmart,2022_EV_6.2.14,2022_EV_6.2.14,"Are there legislation and/or regulation and policies to mitigate risks? [Overspray, drift, and leaching following pesticide applications ]",,,pending_verification
+overt,gho,indicator,legacy,R_admin_overt_marking,R_admin_overt_marking,Tobacco tax administration: Marking is overt,,,pending_verification
+overview,gho,indicator,xmart,HEP_OVERVIEW_VOLTRON,HEP_OVERVIEW_VOLTRON,Overview of Hepatitis Indicators,,,pending_verification
+overview,gho,indicator,legacy,HEP_OVERVIEW_VOLTRON,HEP_OVERVIEW_VOLTRON,Hepatitis overview voltron indicator,,,pending_verification
+overview,gho,indicator,legacy,TOBACCO_MPOWER_OVERVIEW,TOBACCO_MPOWER_OVERVIEW,"Tobacco MPOWER overview: Monitor, Protect people, Offer help, Warn of dangers, Enforce bans, Raise taxes",,,pending_verification
+overview,gho,indicator,xmart,TPR_OVERVIEW_TABLE,TPR_OVERVIEW_TABLE,TPR Overview Voltron,,,pending_verification
+overweight,gho,indicator,legacy,EQ_OVERWEIGHTADULT,EQ_OVERWEIGHTADULT,Prevalence of overweight and obesity,,,pending_verification
+overweight,gho,indicator,legacy,NCD_BMI_25A,NCD_BMI_25A,"Overweight among adults, BMI ≥ 25 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+overweight,gho,indicator,legacy,NCD_BMI_25C,NCD_BMI_25C,"Overweight among adults, BMI ≥ 25 kg/m2 (crude estimate) (%)",,,pending_verification

@@ -1,0 +1,72 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+tax,gho,indicator,legacy,SA_0000001548_ARCHIVED,SA_0000001548_ARCHIVED,Excise tax as a per cent of the total retail price for 1 litre of pure alcohol,,,pending_verification
+tax,gho,indicator,legacy,SA_0000001550,SA_0000001550,Excise tax on alcoholic beverages,,,pending_verification
+tax,gho,indicator,legacy,SA_0000001550_ARCHIVED,SA_0000001550_ARCHIVED,Excise tax on alcoholic beverages,,,pending_verification
+tax,gho,indicator,legacy,SA_0000001551,SA_0000001551,Value-added tax (VAT) on alcohol (%),,,pending_verification
+tax,gho,indicator,legacy,SA_0000001551_ARCHIVED,SA_0000001551_ARCHIVED,Value-added tax (VAT) on alcohol (%),,,pending_verification
+tax,gho,indicator,legacy,SA_0000001708,SA_0000001708,Designation of alcohol tax revenues to health services,,,pending_verification
+tax,gho,indicator,legacy,SA_0000001815,SA_0000001815,Ethanol tax deducted from excise tax,,,pending_verification
+tax,gho,indicator,legacy,SA_0000001816,SA_0000001816,Tax incentives for production low/no alcohol content beer,,,pending_verification
+tax,gho,indicator,legacy,SA_0000001817,SA_0000001817,Tax incentives for production of other alcoholic beverages,,,pending_verification
+tax,gho,indicator,legacy,TAXBEV_ADVALOREMBASE,TAXBEV_ADVALOREMBASE,Base for ad valorem excise tax on beverage,,,pending_verification
+tax,gho,indicator,legacy,TAXBEV_EARMARKEDEXCISETAX,TAXBEV_EARMARKEDEXCISETAX,Use of earmarked excise tax on beverages,,,pending_verification
+tax,gho,indicator,legacy,TAXBEV_EXCISE_TYPE,TAXBEV_EXCISE_TYPE,Type of excise tax applied on beverage,,,pending_verification
+tax,gho,indicator,legacy,TAXBEV_EXCISE_UNIFORMTIERED_ALCOHOLIC,TAXBEV_EXCISE_UNIFORMTIERED_ALCOHOLIC,Uniform or tiered excise tax system applied on alcoholic beverage,,,pending_verification
+tax,gho,indicator,legacy,TAXBEV_EXCISE_UNIFORMTIERED_NONALCOHOLIC,TAXBEV_EXCISE_UNIFORMTIERED_NONALCOHOLIC,Uniform or tiered excise tax system applied on non-alcoholic beverage,,,pending_verification
+tax,gho,indicator,legacy,TAXBEV_MINSPECEXCISETAX,TAXBEV_MINSPECEXCISETAX,Minimum specific excise tax applied on the beverage,,,pending_verification
+tax,gho,indicator,legacy,TAXBEV_VATSALES,TAXBEV_VATSALES,Value-added/sales tax on beverages (%),,,pending_verification
+tax,gho,indicator,legacy,TAXBEV_VATSPECIAL_YN,TAXBEV_VATSPECIAL_YN,Special VAT (or sales tax) rate on non-alcoholic beverages (different from the standard VAT rate),,,pending_verification
+tax,gho,indicator,legacy,TOBACCO_MPOWER_R_TAXADMINISTRATION,TOBACCO_MPOWER_R_TAXADMINISTRATION,Tobacco Raise taxes: Tax administration,,,pending_verification
+tax,gho,indicator,legacy,TOBACCO_MPOWER_R_TAXREVENUELATEST,TOBACCO_MPOWER_R_TAXREVENUELATEST,"Tobacco Raise taxes: Annual tax revenues from tobacco products, latest reporting period",,,pending_verification
+tax,gho,indicator,legacy,TOBACCO_MPOWER_R_TAXREVENUEPREVIOUS,TOBACCO_MPOWER_R_TAXREVENUEPREVIOUS,"Tobacco Raise taxes: Annual tax revenues from tobacco products, previous reporting period",,,pending_verification
+tax,gho,indicator,legacy,TOBACCO_MPOWER_R_TAXSTRUCTURE,TOBACCO_MPOWER_R_TAXSTRUCTURE,Tobacco Raise taxes: Tobacco tax structure,,,pending_verification
+tax,gho,indicator,legacy,W9_no_obscure_A,W9_no_obscure_A,Health warnings on cigarette packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+tax,gho,indicator,legacy,W9_no_obscure_B,W9_no_obscure_B,Health warnings on other smoked tobacco packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+tax,gho,indicator,legacy,W9_no_obscure_C,W9_no_obscure_C,Health warnings on smokeless tobacco packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+tax,sdg,series,unsdg,GC_TAX_TOTL_GD_ZS,17.13.1,Tax revenue as a proportion of GDP (%),,,pending_verification
+taxation,gho,indicator,legacy,SA_0000001731,SA_0000001731,Level of taxation adjusted for inflation,,,pending_verification
+taxation,gho,indicator,legacy,SA_0000001731_ARCHIVED,SA_0000001731_ARCHIVED,Level of taxation adjusted for inflation,,,pending_verification
+taxation,gho,indicator,legacy,SA_0000001814,SA_0000001814,Taxation of ethanol production,,,pending_verification
+taxbev_abv,gho,indicator,legacy,TAXBEV_ABV,TAXBEV_ABV,"Alcohol content in beverage in percent of volume, (alcohol by volume) (ABV %)",,,pending_verification
+taxbev_advalorembase,gho,indicator,legacy,TAXBEV_ADVALOREMBASE,TAXBEV_ADVALOREMBASE,Base for ad valorem excise tax on beverage,,,pending_verification
+taxbev_afford_gdp,gho,indicator,legacy,TAXBEV_AFFORD_GDP,TAXBEV_AFFORD_GDP,GDP per capita to purchase a volume of beverage (%),,,pending_verification
+taxbev_afford_less,gho,indicator,legacy,TAXBEV_AFFORD_LESS,TAXBEV_AFFORD_LESS,Beverage has become less affordable since last survey year,,,pending_verification
+taxbev_alcoholbasedtiered,gho,indicator,legacy,TAXBEV_ALCOHOLBASEDTIERED,TAXBEV_ALCOHOLBASEDTIERED,"If tiered on the beverage, the tiers are alcohol-based",,,pending_verification
+taxbev_alcoholsalestatus,gho,indicator,legacy,TAXBEV_ALCOHOLSALESTATUS,TAXBEV_ALCOHOLSALESTATUS,Status of alcohol sale,,,pending_verification
+taxbev_earmarkedexcisetax,gho,indicator,legacy,TAXBEV_EARMARKEDEXCISETAX,TAXBEV_EARMARKEDEXCISETAX,Use of earmarked excise tax on beverages,,,pending_verification
+taxbev_excise,gho,indicator,legacy,TAXBEV_EXCISE,TAXBEV_EXCISE,Excise taxes on beverages (%),,,pending_verification
+taxbev_excise_applied_yn,gho,indicator,legacy,TAXBEV_EXCISE_APPLIED_YN,TAXBEV_EXCISE_APPLIED_YN,Excise taxes are applied on beverages,,,pending_verification
+taxbev_excise_autoadjust,gho,indicator,legacy,TAXBEV_EXCISE_AUTOADJUST,TAXBEV_EXCISE_AUTOADJUST,Automatic adjustment of specific excise on beverage,,,pending_verification
+taxbev_excise_type,gho,indicator,legacy,TAXBEV_EXCISE_TYPE,TAXBEV_EXCISE_TYPE,Type of excise tax applied on beverage,,,pending_verification
+taxbev_excise_uniformtiered_alcoholic,gho,indicator,legacy,TAXBEV_EXCISE_UNIFORMTIERED_ALCOHOLIC,TAXBEV_EXCISE_UNIFORMTIERED_ALCOHOLIC,Uniform or tiered excise tax system applied on alcoholic beverage,,,pending_verification
+taxbev_excise_uniformtiered_nonalcoholic,gho,indicator,legacy,TAXBEV_EXCISE_UNIFORMTIERED_NONALCOHOLIC,TAXBEV_EXCISE_UNIFORMTIERED_NONALCOHOLIC,Uniform or tiered excise tax system applied on non-alcoholic beverage,,,pending_verification
+taxbev_importduties,gho,indicator,legacy,TAXBEV_IMPORTDUTIES,TAXBEV_IMPORTDUTIES,Import duties on beverages (%),,,pending_verification
+taxbev_minspecexcisetax,gho,indicator,legacy,TAXBEV_MINSPECEXCISETAX,TAXBEV_MINSPECEXCISETAX,Minimum specific excise tax applied on the beverage,,,pending_verification
+taxbev_mostsoldspirit,gho,indicator,legacy,TAXBEV_MOSTSOLDSPIRIT,TAXBEV_MOSTSOLDSPIRIT,Most sold type of spirit,,,pending_verification
+taxbev_othertaxes,gho,indicator,legacy,TAXBEV_OTHERTAXES,TAXBEV_OTHERTAXES,Other taxes on beverages (%),,,pending_verification
+taxbev_price,gho,indicator,legacy,TAXBEV_PRICE,TAXBEV_PRICE,Beverage price,,,pending_verification
+taxbev_sugarbasedtiered,gho,indicator,legacy,TAXBEV_SUGARBASEDTIERED,TAXBEV_SUGARBASEDTIERED,"If tiered on the beverage, the tiers are sugar-content-based",,,pending_verification
+taxbev_sugarcontent,gho,indicator,legacy,TAXBEV_SUGARCONTENT,TAXBEV_SUGARCONTENT,Sugar-content of beverage (g/100ml),,,pending_verification
+taxbev_totaltaxes,gho,indicator,legacy,TAXBEV_TOTALTAXES,TAXBEV_TOTALTAXES,Total taxes on beverages (%),,,pending_verification
+taxbev_vatsales,gho,indicator,legacy,TAXBEV_VATSALES,TAXBEV_VATSALES,Value-added/sales tax on beverages (%),,,pending_verification
+taxbev_vatspecial_lohi,gho,indicator,legacy,TAXBEV_VATSPECIAL_LOHI,TAXBEV_VATSPECIAL_LOHI,Special VAT is lower or higher than standard VAT,,,pending_verification
+taxbev_vatspecial_yn,gho,indicator,legacy,TAXBEV_VATSPECIAL_YN,TAXBEV_VATSPECIAL_YN,Special VAT (or sales tax) rate on non-alcoholic beverages (different from the standard VAT rate),,,pending_verification
+taxes,gho,indicator,legacy,RSUD_290,RSUD_290,Hypothecated taxes to be spent on prevention and treatment for substance use disorders,,,pending_verification
+taxes,gho,indicator,legacy,R_Ad_val,R_Ad_val,Taxes as a % of price: ad valorem excise,,,pending_verification
+taxes,gho,indicator,legacy,R_Ad_val_average,R_Ad_val_average,Average - taxes as a % of cigarette price - ad valorem excise,,,pending_verification
+taxes,gho,indicator,legacy,R_Ad_val_estimate,R_Ad_val_estimate,Most sold brand of cigarettes - taxes as a % of price - ad valorem excise,,,pending_verification
+taxes,gho,indicator,legacy,R_Group,R_Group,Raising taxes on tobacco,,,pending_verification
+taxes,gho,indicator,legacy,R_Imp_duty,R_Imp_duty,Taxes as a % of price: import duties,,,pending_verification
+taxes,gho,indicator,legacy,R_Other_average,R_Other_average,Average - taxes as a % of cigarette price - other taxes,,,pending_verification
+taxes,gho,indicator,legacy,R_Other_estimate,R_Other_estimate,Most sold brand of cigarettes - taxes as a % of price - other taxes,,,pending_verification
+taxes,gho,indicator,legacy,R_Sp_excise,R_Sp_excise,Taxes as a % of price: specific excise,,,pending_verification
+taxes,gho,indicator,legacy,R_Sp_excise_average,R_Sp_excise_average,Average - taxes as a % of cigarette price - specific excise,,,pending_verification
+taxes,gho,indicator,legacy,R_Sp_excise_estimate,R_Sp_excise_estimate,Most sold brand of cigarettes - taxes as a % of price - specific excise,,,pending_verification
+taxes,gho,indicator,legacy,R_Total_tax,R_Total_tax,Taxes as a % of price: total tax,,,pending_verification
+taxes,gho,indicator,legacy,R_VAT,R_VAT,Taxes as a % of price: value added tax,,,pending_verification
+taxes,gho,indicator,legacy,R_VAT_average,R_VAT_average,Average - taxes as a % of cigarette price - value added tax,,,pending_verification
+taxes,gho,indicator,legacy,R_VAT_estimate,R_VAT_estimate,Most sold brand of cigarettes - taxes as a % of price - value added tax,,,pending_verification
+taxes,gho,indicator,legacy,R_earmarking,R_earmarking,Reported use of earmarked tobacco taxes,,,pending_verification
+taxes,gho,indicator,legacy,R_imp_duty_average,R_imp_duty_average,Average - taxes as a % of cigarette price - import duties,,,pending_verification
+taxes,gho,indicator,legacy,R_imp_duty_estimate,R_imp_duty_estimate,Most sold brand of cigarettes - taxes as a % of price - import duties,,,pending_verification
+taxes,gho,indicator,legacy,R_tax_other,R_tax_other,Taxes as a % of price: other taxes,,,pending_verification

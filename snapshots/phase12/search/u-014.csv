@@ -1,0 +1,57 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+used,gho,indicator,legacy,GDO_q16x1x1_4,GDO_q16x1x1_4,Data sources used to routinely monitor people with dementia (Facility survey or records),,,pending_verification
+used,gho,indicator,legacy,GDO_q16x1x1_other,GDO_q16x1x1_other,Data sources used to routinely monitor people with dementia (Other),,,pending_verification
+used,gho,indicator,legacy,GDO_q16x1x2_1,GDO_q16x1x2_1,Electronic availability of data sources used to routinely monitor people with dementia,,,pending_verification
+used,gho,indicator,legacy,GDO_q16x1x2_2,GDO_q16x1x2_2,Data used to routinely monitor people with dementia can be disaggregated,,,pending_verification
+used,gho,indicator,legacy,GOE_Q103,GOE_Q103,eLearning is used in pre-service education to teach health sciences students,,,pending_verification
+used,gho,indicator,legacy,GOE_Q118,GOE_Q118,eLearning used for in-service training of health professionals,,,pending_verification
+used,gho,indicator,legacy,NCD_CCS_cervicalcancermethod,NCD_CCS_cervicalcancermethod,Most widely used screening method in national cervical cancer screening program,,,pending_verification
+used,gho,indicator,legacy,PRISON_F1_DRUGUSERS_TOT,PRISON_F1_DRUGUSERS_TOT,"In-prison people who use/have used drugs (number of prisoners, in the last 12 months)",,,pending_verification
+used,gho,indicator,legacy,RSUD_51,RSUD_51,Methadone used for the treatment of opioid dependence,,,pending_verification
+used,gho,indicator,legacy,RSUD_52,RSUD_52,Methadone used for detoxification or maintenance,,,pending_verification
+used,gho,indicator,legacy,RSUD_53,RSUD_53,Methadone formulation used for the treatment of opiod dependence,,,pending_verification
+used,gho,indicator,legacy,RSUD_54,RSUD_54,Buprenorphine used for the treatment of opioid dependence,,,pending_verification
+used,gho,indicator,legacy,RSUD_55,RSUD_55,Buprenorphine used for detoxification or maintenance,,,pending_verification
+used,gho,indicator,legacy,RSUD_56,RSUD_56,Buprenorphine/naloxone used for the treatment of opioid dependence,,,pending_verification
+used,gho,indicator,legacy,RSUD_57,RSUD_57,Buprenorphine/naloxone used for detoxification or maintenance,,,pending_verification
+used,gho,indicator,legacy,RSUD_68,RSUD_68,Pharmacotherapy used for the management of alcohol withdrawal,,,pending_verification
+used,gho,indicator,legacy,RSUD_69,RSUD_69,Pharmacotherapy used for the management of benzodiazepine withdrawal,,,pending_verification
+used,gho,indicator,legacy,RSUD_70,RSUD_70,Pharmacotherapy used for the management of cannabis withdrawal,,,pending_verification
+used,gho,indicator,legacy,R_excise_retail_price_base,R_excise_retail_price_base,Tax structure: Retail price used as base of ad valorem component in ad valorem or mixed excise regime (or retail price exclusive of VAT),,,pending_verification
+used,gho,indicator,legacy,TOBACCO_0000000392,TOBACCO_0000000392,Health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale,,,pending_verification
+used,gho,indicator,legacy,W11_outside_pack_A,W11_outside_pack_A,Do health warnings appear on each cigarette package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+used,gho,indicator,legacy,W11_outside_pack_B,W11_outside_pack_B,Do health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+used,gho,indicator,legacy,W11_outside_pack_C,W11_outside_pack_C,Do health warnings appear on each smokeless tobacco package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+used,gho,indicator,legacy,W21_emissions_A,W21_emissions_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+used,gho,indicator,legacy,W21_emissions_B,W21_emissions_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+used,gho,indicator,legacy,W21_emissions_quant_A,W21_emissions_quant_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+used,gho,indicator,legacy,W21_emissions_quant_B,W21_emissions_quant_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+used,gho,indicator,legacy,W21_emissions_quant_C,W21_emissions_quant_C,Smokeless tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+used,gho,indicator,xmart,WCAH_SEUM,WCAH_SEUM,Proportion of students who ever used marijuana,,,pending_verification
+user,gho,indicator,xmart,CC_24_a,CC_24_a,User fee exemptions for well child visits and growth monitoring for children,,,pending_verification
+user,gho,indicator,xmart,CC_24_c,CC_24_c,User fee exemptions for sick child outpatient care,,,pending_verification
+user,gho,indicator,xmart,CC_24_d,CC_24_d,User fee exemptions for paediatric inpatient care,,,pending_verification
+user,gho,indicator,xmart,CC_25_a,CC_25_a,User fee exemptions for outpatient care visits for adolescents,,,pending_verification
+user,gho,indicator,xmart,CC_25_b,CC_25_b,User fee exemptions for inpatient care visits for adolescents,,,pending_verification
+user,gho,indicator,xmart,CC_25_h,CC_25_h,User fee exemptions for HPV vaccination for adolescents,,,pending_verification
+user,gho,indicator,legacy,RS_246,RS_246,Distribution of road traffic deaths by type of road user (%),,,pending_verification
+users,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+users,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+users,gho,indicator,legacy,M_Est_tob_curr_users,M_Est_tob_curr_users,"Number of current of tobacco users, estimate",,,pending_verification
+users,gho,indicator,legacy,TOBACCO_0000000342,TOBACCO_0000000342,Daily users of any smokeless tobacco product (crude rate),,,pending_verification
+users,sdg,series,unsdg,ER_H2O_PARTIC,6.b.1,Proportion of countries with high level of users/communities participating in planning programs in rural drinking-water supply (%),,,pending_verification
+users,sdg,series,unsdg,ER_H2O_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in rural drinking-water supply, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+users,sdg,series,unsdg,ER_H2O_PROCED,6.b.1,Proportion of countries with clearly defined procedures in law or policy for participation by service users/communities in planning program in rural drinking-water supply (%),,,pending_verification
+users,sdg,series,unsdg,ER_H2O_RURP,6.b.1,"Countries with users/communities participating in planning programs in rural drinking-water supply, by level of participation (3 = High; 2 = Moderate; 1 = Low; 0 = NA)",,,pending_verification
+users,sdg,series,unsdg,ER_WAT_PART,6.b.1,"Countries with users/communities participating in planning programs in water resources planning and management, by level of participation (3 = High; 2 = Moderate; 1 = Low; 0 = NA)",,,pending_verification
+users,sdg,series,unsdg,ER_WAT_PARTIC,6.b.1,Proportion of countries with high level of users/communities participating in planning programs in water resources planning and management (%),,,pending_verification
+users,sdg,series,unsdg,ER_WAT_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in water resources planning and management, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+users,sdg,series,unsdg,ER_WAT_PROCED,6.b.1,Proportion of countries with clearly defined procedures in law or policy for participation by service users/communities in planning program in water resources planning and management (%),,,pending_verification
+uses,gho,indicator,legacy,SOCIETAL_DIALOGUE_HEALTH_AGENDA,SOCIETAL_DIALOGUE_HEALTH_AGENDA,Country uses societal dialogue as a mechanism for prioritizing and co-shaping the health agenda,,,pending_verification
+using,gho,indicator,xmart,2022_OH_2.11,2022_OH_2.11,Is the country using relevant antimicrobial consumption/use data to inform operational decision making and amend policies?,,,pending_verification
+using,gho,indicator,xmart,2022_OH_2.11.1,2022_OH_2.11.1,[Human Health] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+using,gho,indicator,xmart,2022_OH_2.11.2,2022_OH_2.11.2,[Terrestrial animal health] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+using,gho,indicator,xmart,2022_OH_2.11.3,2022_OH_2.11.3,[Aquatic animal health]Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+using,gho,indicator,xmart,2022_OH_2.11.4,2022_OH_2.11.4,[Plant health] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+using,gho,indicator,xmart,2022_OH_2.11.5,2022_OH_2.11.5,[Food Production] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+using,gho,indicator,xmart,2022_OH_2.11.6,2022_OH_2.11.6,[Food Safety] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification

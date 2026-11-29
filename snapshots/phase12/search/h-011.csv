@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+health,gho,indicator,legacy,MH_13,MH_13,"Beds for mental health in general hospitals (per 100,000)",,,pending_verification
+health,gho,indicator,legacy,MH_18,MH_18,"Mental health units in general hospitals (per 100,000)",,,pending_verification
+health,gho,indicator,legacy,MH_2,MH_2,Mental health plan,,,pending_verification
+health,gho,indicator,legacy,MH_21,MH_21,"Total workforce in mental health sector (per 100,000)",,,pending_verification
+health,gho,indicator,legacy,MH_22,MH_22,"Occupational therapists in mental health sector (per 100,000)",,,pending_verification
+health,gho,indicator,legacy,MH_23,MH_23,"Other non-specialized doctors in mental health sector (per 100,000)",,,pending_verification
+health,gho,indicator,legacy,MH_24,MH_24,"Mental health units in general hospitals admissions (per 100,000)",,,pending_verification
+health,gho,indicator,legacy,MH_25,MH_25,Stand-alone policy or plan for mental health,,,pending_verification
+health,gho,indicator,legacy,MH_3,MH_3,Stand-alone mental health legislation,,,pending_verification
+health,gho,indicator,legacy,MH_4,MH_4,Government expenditures on mental health as a percentage of total government expenditures on health (%),,,pending_verification
+health,gho,indicator,legacy,MH_5,MH_5,Government expenditures on mental hospitals as a percentage of total government expenditures on mental health (%),,,pending_verification
+health,gho,indicator,legacy,MH_6,MH_6,"Psychiatrists working in mental health sector (per 100,000)",,,pending_verification
+health,gho,indicator,legacy,MH_7,MH_7,"Nurses working in mental health sector (per 100,000)",,,pending_verification
+health,gho,indicator,legacy,MH_8,MH_8,"Social workers working in mental health sector (per 100,000)",,,pending_verification
+health,gho,indicator,legacy,MH_9,MH_9,"Psychologists working in mental health sector (per 100,000)",,,pending_verification
+health,gho,indicator,xmart,MN_07,MN_07,Strategic plan exists for maternal and newborn health,,,pending_verification
+health,gho,indicator,xmart,MN_42,MN_42,"National policy/guidelines that recommends Kangaroo Mother Care for clinically stable newborns weighing 2000 g or less at birth, in health facilities",,,pending_verification
+health,gho,indicator,xmart,MN_48,MN_48,National policy/guideline for treatment of young infants (0-59 days) with possible serious bacterial infection at primary health care facility when referral is not feasible,,,pending_verification
+health,gho,indicator,xmart,MN_61,MN_61,National guideline/policy/law requiring the MPDSR Committee at health facilities or the MoH to develop a response plan on quality improvements based on the analysed death reviews,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_ACE,NCD_CCS_ACE,General availability of ACE inhibitors in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_ARB,NCD_CCS_ARB,General availability of Angiotensin II receptor blockers (ARBs) in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_Aspirin,NCD_CCS_Aspirin,General availability of aspirin (100 mg) in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_BPmsmt,NCD_CCS_BPmsmt,General availability of blood pressure measurement at the primary health care level,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_BowelCancer,NCD_CCS_BowelCancer,General availability of colon cancer screening at the primary health care level,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_BreastCancer,NCD_CCS_BreastCancer,General availability of breast cancer screening (by palpation or mammogram) at the primary health care level,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_Bronchodilators,NCD_CCS_Bronchodilators,General availability of bronchodilators in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_CCBlkrs,NCD_CCS_CCBlkrs,General availability of CC blockers in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_CervCy,NCD_CCS_CervCy,General availability of cervical cytology at the primary health care level,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_CholMsmt,NCD_CCS_CholMsmt,General availability of total cholesterol measurement at the primary health care level,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_ComboInhaler,NCD_CCS_ComboInhaler,General availability of combination budesonide formoterol inhaler in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_DiabetesTest,NCD_CCS_DiabetesTest,"General availability of diabetes testing (by blood glucose measurement, OGTT, or HbA1c) at the primary health care level",,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_EyePlan,NCD_CCS_EyePlan,Existence of operational policy/strategy/action plan for eye health,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_HbA1c,NCD_CCS_HbA1c,General availability of diabetes testing (by HbA1c) at the primary health care level,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_HearingPlan,NCD_CCS_HearingPlan,Existence of operational policy/strategy/action plan for hearing health,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_Insulin,NCD_CCS_Insulin,General availability of insulin in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_LIS_AML_COMBO,NCD_CCS_LIS_AML_COMBO,General availability of Fixed dose combination avail (lisinopril + amlodipine) in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_LIS_HYDRO_COMBO,NCD_CCS_LIS_HYDRO_COMBO,General availability of Fixed dose combination avail (lisinopril + hydrochlorothiazide) in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_Metformin,NCD_CCS_Metformin,General availability of metformin in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_NCDUnit_Operational,NCD_CCS_NCDUnit_Operational,"Existence of an Operational Unit, Branch, or Dept. in Ministry of Health with responsibility for NCDs",,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_Nicotine,NCD_CCS_Nicotine,General availability of nicotine replacement therapy in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_OralMorph,NCD_CCS_OralMorph,General availability of oral morphine in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_PM3_Surv,NCD_CCS_PM3_Surv,Has a STEPS survey or a comprehensive health examination survey every 5 years,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_PeakFlow,NCD_CCS_PeakFlow,General availability of peak flow measurement at the primary health care level,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_Spirom,NCD_CCS_Spirom,General availability of spirometry at the primary health care level,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_Statins,NCD_CCS_Statins,General availability of statins in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_Steroid,NCD_CCS_Steroid,General availability of steroid inhalers in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_TEL_AML_COMBO,NCD_CCS_TEL_AML_COMBO,General availability of Fixed dose combination avail (telmisartan + amlodipine) in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_TEL_HYDRO_COMBO,NCD_CCS_TEL_HYDRO_COMBO,General availability of Fixed dose combination avail (telmisartan + hydrochlorothiazide) in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_Thiazide,NCD_CCS_Thiazide,General availability of thiazide diuretics in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_alteplase,NCD_CCS_alteplase,General availability of alteplase for acute stroke management in the public health system,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_betablockers,NCD_CCS_betablockers,General availability of beta blockers in the public health sector,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_bone_marrow,NCD_CCS_bone_marrow,General availability of bone marrow transplantation in the public health system,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_chemo,NCD_CCS_chemo,General availability of chemotherapy in the public health system,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_coronary,NCD_CCS_coronary,General availability of coronary bypass or stenting in the public health system,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_diab_retin,NCD_CCS_diab_retin,General availability of diabetic retinopathy screening in the public health system,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_diabtest,NCD_CCS_diabtest,"General availability of diabetes testing (by blood glucose measurement, OGTT) at the primary health care level",,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_dialysis,NCD_CCS_dialysis,General availability of dialysis in the public health system,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_dilated_fundus,NCD_CCS_dilated_fundus,General availability of dilated fundus examination at the primary health care level,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_foot_vibr,NCD_CCS_foot_vibr,General availability of foot vibration perception by tuning fork at the primary health care level,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_oralhealthplan,NCD_CCS_oralhealthplan,Existence of operational policy/strategy/action plan for oral health,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_palliative_home,NCD_CCS_palliative_home,General availability of palliative care in community or home-based care in the public health system,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_palliative_prim,NCD_CCS_palliative_prim,General availability of palliative care in primary health care in the public health system,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_photocoag,NCD_CCS_photocoag,General availability of retinal photocoagulation in the public health system,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_renaltrans,NCD_CCS_renaltrans,General availability of renal replacement by transplantation in the public health system,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_rheum,NCD_CCS_rheum,Provision for secondary prevention of rheumatic fever and rheumatic heart disease in more than 50% of public sector health facilities,,,pending_verification
+health,gho,indicator,legacy,NCD_CCS_riskstrat,NCD_CCS_riskstrat,Availability of cardiovascular risk stratification in 50% or more primary health care facilities,,,pending_verification

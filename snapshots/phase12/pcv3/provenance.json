@@ -1,0 +1,54 @@
+{
+  "dsir_version": "0.15.0",
+  "workflow_run": "46223168017",
+  "source_rows": 3295,
+  "excluded_rows": 0,
+  "export_rows": 3295,
+  "sources": [
+    {
+      "component": "response",
+      "backend": "xmart",
+      "endpoint": "https://xmart-api-public.who.int/DATA_/RELAY_WHS",
+      "retrieved_at": "2026-11-29T04:05:57Z",
+      "retrieval_status": "live",
+      "record_count": 3295,
+      "api_version": null,
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "filter": "(IND_ID eq 'D45F91CPCV3') and (DIM_GEO_CODE_TYPE in ('COUNTRY','NATIONAL LIBERATION MOVEMENT','ORGANIZED, UNINCORPORATED TERRITORY','TERRITORY'))",
+        "select": null,
+        "group": null,
+        "order": "Sys_PK"
+      }
+    }
+  ],
+  "independent_sample": {
+    "rows": 17,
+    "sources": [
+      {
+        "component": "response",
+        "backend": "xmart",
+        "endpoint": "https://xmart-api-public.who.int/DATA_/RELAY_WHS",
+        "retrieved_at": "2026-11-29T04:05:58Z",
+        "retrieval_status": "live",
+        "record_count": 17,
+        "api_version": null,
+        "source_release": null,
+        "cache_hit": false,
+        "status": "success",
+        "complete": true,
+        "query": {
+          "filter": "(IND_ID eq 'D45F91CPCV3') and (DIM_GEO_CODE_TYPE in ('COUNTRY','NATIONAL LIBERATION MOVEMENT','ORGANIZED, UNINCORPORATED TERRITORY','TERRITORY')) and (DIM_GEO_CODE_M49 eq '704')",
+          "select": null,
+          "group": null,
+          "order": "Sys_PK"
+        }
+      }
+    ],
+    "area": "VNM"
+  },
+  "geo_url": null
+}

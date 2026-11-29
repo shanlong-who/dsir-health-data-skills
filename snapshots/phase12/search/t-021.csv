@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+their,sdg,indicator,unsdg,15.9.1,15.9.1,"(a) Number of countries that have established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans and the progress reported towards these targets; and (b) integration of biodiversity into national accounting and reporting systems, defined as implementation of the System of Environmental-Economic Accounting",,,pending_verification
+their,sdg,indicator,unsdg,16.3.1,16.3.1,"Proportion of victims of (a) physical, (b) psychological and/or (c) sexual violence in the previous 12 months who reported their victimization to competent authorities or other officially recognized conflict resolution mechanisms",,,pending_verification
+their,sdg,indicator,unsdg,16.6.2,16.6.2,Proportion of population satisfied with their last experience of public services,,,pending_verification
+their,sdg,indicator,unsdg,3.7.1,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods,,,pending_verification
+their,sdg,indicator,unsdg,3.b.1,3.b.1,Proportion of the target population covered by all vaccines included in their national programme,,,pending_verification
+their,sdg,indicator,unsdg,5.6.1,5.6.1,"Proportion of women aged 15-49 years who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care",,,pending_verification
+their,sdg,series,unsdg,ER_BDY_ABT2NP,15.9.1,Countries that established national targets in accordance with Aichi Biodiversity Target 2 of the Strategic Plan for Biodiversity 2011-2020 in their National Biodiversity Strategy and Action Plans (1 = YES; 0 = NO),,,pending_verification
+their,sdg,series,unsdg,ER_BDY_KMGBFT14,15.9.1,Countries that established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans (1 = YES; 0 = NO),,,pending_verification
+their,sdg,series,unsdg,SG_HAZ_CMRBASEL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Basel Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+their,sdg,series,unsdg,SG_HAZ_CMRMNMT,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Minamata Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+their,sdg,series,unsdg,SG_HAZ_CMRMNTRL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Montreal Protocol on hazardous waste, and other chemicals (%)",,,pending_verification
+their,sdg,series,unsdg,SG_HAZ_CMRROTDAM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Rotterdam Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+their,sdg,series,unsdg,SG_HAZ_CMRSTHOLM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Stockholm Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+their,sdg,series,unsdg,SH_FPL_INFM,5.6.1,"Proportion of women who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care (% of women aged 15-49 years)",,,pending_verification
+their,sdg,series,unsdg,SH_FPL_INFMCU,5.6.1,Proportion of women who make their own informed decisions regarding contraceptive use (% of women aged 15-49 years),,,pending_verification
+their,sdg,series,unsdg,SH_FPL_INFMRH,5.6.1,Proportion of women who make their own informed decisions regarding reproductive health care (% of women aged 15-49 years),,,pending_verification
+their,sdg,series,unsdg,SH_FPL_INFMSR,5.6.1,Proportion of women who make their own informed decisions regarding sexual relations (% of women aged 15-49 years),,,pending_verification
+their,sdg,series,unsdg,SH_FPL_MTMM,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (% of women aged 15-49 years),,,pending_verification
+their,sdg,series,unsdg,SP_LGL_LNDDOC,1.4.2,"Proportion of people with legally recognized documentation of their rights to land out of total adult population, by sex (%)",,,pending_verification
+their,sdg,series,unsdg,SP_LGL_LNDSEC,1.4.2,"Proportion of people who perceive their rights to land as secure out of total adult population, by sex (%)",,,pending_verification
+their,sdg,series,unsdg,SP_PSR_SATIS_GOV,16.6.2,"Proportion of population satisfied with their last experience of public services, government services (%)",,,pending_verification
+their,sdg,series,unsdg,SP_PSR_SATIS_HLTH,16.6.2,"Proportion of population satisfied with their last experience of public services, healthcare services (%)",,,pending_verification
+their,sdg,series,unsdg,SP_PSR_SATIS_PRM,16.6.2,"Proportion of population satisfied with their last experience of public services, primary education services (%)",,,pending_verification
+their,sdg,series,unsdg,SP_PSR_SATIS_SEC,16.6.2,"Proportion of population satisfied with their last experience of public services, secondary education services (%)",,,pending_verification
+them,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+them,gho,indicator,xmart,TB_hivtest_hivpos_prct,TB_hivtest_hivpos_prct,"Percentage of people diagnosed with a new episode of TB whose HIV status was documented, among them percentage of people who were HIV-positive.",,,pending_verification
+them,gho,indicator,xmart,TB_pcs_socialeffect_prct,TB_pcs_socialeffect_prct,"Percent of TB-affected households experiencing social and economic consequences including food insecurity, divorce, job loss, interrupted schooling, social exclusion and any of them.",,,pending_verification
+therapies,gho,indicator,xmart,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+therapies,gho,indicator,legacy,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+therapies,gho,indicator,xmart,MALARIA_ACT_TREATED,MALARIA_ACT_TREATED,Number of malaria cases treated with artemisinin-based combination therapies (ACTs),,,pending_verification
+therapies,gho,indicator,legacy,MALARIA_ACT_TREATED,MALARIA_ACT_TREATED,Number of malaria cases treated with artemisinin-based combination therapies (ACTs),,,pending_verification
+therapists,gho,indicator,legacy,HWF_0012,HWF_0012,Dental Assistants and Therapists (number),,,pending_verification
+therapists,gho,indicator,legacy,MH_22,MH_22,"Occupational therapists in mental health sector (per 100,000)",,,pending_verification
+therapy,gho,indicator,legacy,HIV_0000000009,HIV_0000000009,Reported number of people receiving antiretroviral therapy,,,pending_verification
+therapy,gho,indicator,legacy,HIV_0000000011,HIV_0000000011,Reported number of children receiving antiretroviral therapy,,,pending_verification
+therapy,gho,indicator,legacy,HIV_0000000012,HIV_0000000012,"Reported number of children receiving antiretroviral therapy, month and year of report",,,pending_verification
+therapy,gho,indicator,legacy,HIV_0000000022,HIV_0000000022,Estimated number of people eligible for antiretroviral therapy according to 2010 guidelines,,,pending_verification
+therapy,gho,indicator,legacy,HIV_0000000023,HIV_0000000023,Estimated number of children needing antiretroviral therapy based on WHO methods,,,pending_verification
+therapy,gho,indicator,legacy,HIV_0000000024,HIV_0000000024,Estimated antiretroviral therapy coverage among children,,,pending_verification
+therapy,gho,indicator,xmart,HIV_ARTCOVERAGE,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%),,,pending_verification
+therapy,gho,indicator,legacy,HIV_ARTCOVERAGE,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%),,,pending_verification
+therapy,gho,indicator,legacy,HIV_OAMT_COVERAGE_PERCENT,HIV_OAMT_COVERAGE_PERCENT,Coverage of opioid agonist maintenance therapy (percent),,,pending_verification
+therapy,gho,indicator,legacy,HIV_STATUSKNOWNART,HIV_STATUSKNOWNART,Percentage of people living with HIV who know their status receiving antiretroviral therapy,,,pending_verification
+therapy,gho,indicator,legacy,MDG_0000000033,MDG_0000000033,Antiretroviral therapy coverage among people with HIV infection eligible for ART according to 2010 guidelines (%),,,pending_verification
+therapy,gho,indicator,legacy,MDG_0000000034,MDG_0000000034,"Antiretroviral therapy coverage among people with advanced HIV infection (%), WHO 2006 guidelines",,,pending_verification
+therapy,gho,indicator,legacy,NCD_CCS_DRUG_THERAPY_TARGET,NCD_CCS_DRUG_THERAPY_TARGET,Existence of a national target on drug therapy and counselling,,,pending_verification
+therapy,gho,indicator,legacy,NCD_CCS_Nicotine,NCD_CCS_Nicotine,General availability of nicotine replacement therapy in the public health sector,,,pending_verification
+therapy,gho,indicator,legacy,NCD_CCS_thrombolytic,NCD_CCS_thrombolytic,General availability of thrombolytic therapy in the public health system,,,pending_verification
+therapy,gho,indicator,legacy,NLIS_NU_CA_041,NLIS_NU_CA_041,NLIS: Children with diarrhoea <5 y receiving oral rehydration therapy (ORT) and continued feeding (%),,,pending_verification
+therapy,gho,indicator,legacy,O_NRT_EML,O_NRT_EML,Nicotine replacement therapy on the Essential Medicines List,,,pending_verification
+therapy,gho,indicator,legacy,O_NRT_ins,O_NRT_ins,Nicotine replacement therapy - cost covered,,,pending_verification
+therapy,gho,indicator,legacy,O_NRT_sold,O_NRT_sold,Nicotine replacement therapy - legally sold,,,pending_verification
+therapy,gho,indicator,legacy,O_NRT_where,O_NRT_where,Nicotine replacement therapy - place available,,,pending_verification
+therapy,gho,indicator,legacy,RSUD_37,RSUD_37,Sector for substitution maintenance therapy of opioid dependence,,,pending_verification
+therapy,gho,indicator,legacy,TB_hiv_art_pct,TB_hiv_art_pct,HIV-positive TB patients on ART (antiretroviral therapy) (%),,,pending_verification
+therapy,gho,indicator,legacy,TB_hiv_cpt_pct,TB_hiv_cpt_pct,HIV-positive TB patients on CPT (co-trimoxazole preventive therapy) (%),,,pending_verification
+therapy,gho,indicator,legacy,TOBACCO_0000000367,TOBACCO_0000000367,Nicotine replacement therapy - legally sold,,,pending_verification
+therapy,gho,indicator,legacy,TOBACCO_0000000368,TOBACCO_0000000368,Nicotine replacement therapy - place available,,,pending_verification

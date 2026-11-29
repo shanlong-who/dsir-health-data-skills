@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+children,gho,indicator,xmart,WCAH_VD_PAPP,WCAH_VD_PAPP,Proportion of children 1-14 years old who experience any violent discipline (psychological aggression and/or physical punishment),,,pending_verification
+children,gho,indicator,legacy,WHOSIS_000008,WHOSIS_000008,Children aged <5 years underweight (%),,,pending_verification
+children,gho,indicator,legacy,WHOSIS_000009,WHOSIS_000009,Children aged <5 years overweight (%),,,pending_verification
+children,gho,indicator,xmart,WHOSIS_000016,WHOSIS_000016,Mortality rate among children ages 5 to 9 years (per 1000 children aged 5),,,pending_verification
+children,gho,indicator,legacy,WHOSIS_000016,WHOSIS_000016,Mortality rate among children ages 5 to 9 years (per 1000 children aged 5),,,pending_verification
+children,gho,indicator,legacy,WHS2_164,WHS2_164,Distribution of causes of death among children aged <5 years (%) - Malaria,,,pending_verification
+children,gho,indicator,legacy,WHS2_165,WHS2_165,Distribution of causes of death among children aged <5 years (%) - Pneumonia,,,pending_verification
+children,gho,indicator,legacy,WHS2_166,WHS2_166,Distribution of causes of death among children aged <5 years (%) - Injuries,,,pending_verification
+children,gho,indicator,legacy,WHS2_167,WHS2_167,Distribution of causes of death among children aged <5 years (%) - Diarrhoea,,,pending_verification
+children,gho,indicator,legacy,WHS2_168,WHS2_168,Distribution of causes of death among children aged <5 years (%) - Measles,,,pending_verification
+children,gho,indicator,legacy,WHS2_170,WHS2_170,Distribution of causes of death among children aged <5 years (%) - HIV/AIDS,,,pending_verification
+children,gho,indicator,legacy,WHS2_171,WHS2_171,Distribution of causes of death among children aged <5 years (%) - Other diseases,,,pending_verification
+children,gho,indicator,legacy,WHS2_514,WHS2_514,Distribution of causes of death among children aged <5 years (%) - Prematurity,,,pending_verification
+children,gho,indicator,legacy,WHS2_515,WHS2_515,Distribution of causes of death among children aged <5 years (%) - Neonatal sepsis,,,pending_verification
+children,gho,indicator,legacy,WHS2_516,WHS2_516,Distribution of causes of death among children aged <5 years (%) - Congenital anomalies,,,pending_verification
+children,gho,indicator,legacy,WHS2_523,WHS2_523,Distribution of causes of death among children aged <5 years (%) - Birth asphyxia,,,pending_verification
+children,gho,indicator,xmart,WHS4_106,WHS4_106,Care-seeking for children with symptoms of acute respiratory infection (%),,,pending_verification
+children,gho,indicator,legacy,WHS4_106,WHS4_106,Care-seeking for children with symptoms of acute respiratory infection (%),,,pending_verification
+children,gho,indicator,legacy,WHS4_107,WHS4_107,Children aged <5 years with diarrhoea receiving ORT (%),,,pending_verification
+children,gho,indicator,legacy,WHS4_108,WHS4_108,Children aged <5 years with ARI symptoms who took antibiotic treatment (%),,,pending_verification
+children,gho,indicator,legacy,WHS4_124,WHS4_124,Children aged 6-59 months who received vitamin A supplementation (%),,,pending_verification
+children,gho,indicator,legacy,WSH_2,WSH_2,"Water, sanitation and hygiene attributable deaths ('000) in children under 5 years",,,pending_verification
+children,gho,indicator,legacy,WSH_4,WSH_4,"Water, sanitation and hygiene attributable deaths per 100'000 children under 5 years",,,pending_verification
+children,gho,indicator,legacy,WSH_6,WSH_6,"Water, sanitation and hygiene attributable DALYs ('000) in children under 5 years",,,pending_verification
+children,gho,indicator,legacy,WSH_8,WSH_8,"Water, sanitation and hygiene attributable DALYs per 100'000 children under 5 years",,,pending_verification
+children,gho,indicator,xmart,carep,carep,"Children aged < 5 years with pneumonia symptoms taken to a health facility (%) (by wealth quintile, age group, sex, educational level, resistence- area type)",,,pending_verification
+children,gho,indicator,legacy,carep,carep,Children aged < 5 years with pneumonia symptoms taken to a health facility (%),,,pending_verification
+children,gho,indicator,legacy,itnch,itnch,Children aged < 5 years sleeping under insecticide-treated nets (%),,,pending_verification
+children,gho,indicator,legacy,ors,ors,Children aged < 5 years with diarrhoea receiving oral rehydration salts (%),,,pending_verification
+children,gho,indicator,legacy,ort,ort,Children aged < 5 years with diarrhoea receiving oral rehydration therapy and continued feeding (%),,,pending_verification
+children,gho,indicator,legacy,overwgt3,overwgt3,Overweight prevalence in children aged <three years (%),,,pending_verification
+children,gho,indicator,legacy,overwgt5,overwgt5,Overweight prevalence in children aged <five years (%),,,pending_verification
+children,gho,indicator,legacy,stunt3,stunt3,Stunting prevalence in children aged < 3 years (%),,,pending_verification
+children,gho,indicator,legacy,stunt5,stunt5,Stunting prevalence in children aged < 5 years (%),,,pending_verification
+children,gho,indicator,legacy,uweight3,uweight3,Underweight prevalence in children aged < 3 years (%),,,pending_verification
+children,gho,indicator,legacy,uweight5,uweight5,Underweight prevalence in children aged < 5 years (%),,,pending_verification
+children,gho,indicator,xmart,uwgt5,uwgt5,Underweight prevalence in children aged < 5 years (%) (Health inequality monitor),,,pending_verification
+children,gho,indicator,legacy,vita,vita,Children aged 6-59 months who received vitamin A supplementation (%),,,pending_verification
+children,gho,indicator,legacy,wast3,wast3,Wasting prevalence in children aged < 3 years (%),,,pending_verification
+children,gho,indicator,legacy,wast5,wast5,Wasting prevalence in children aged < 5 years (%),,,pending_verification
+children,sdg,indicator,unsdg,1.2.2,1.2.2,"Proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions",,,pending_verification
+children,sdg,indicator,unsdg,1.3.1,1.3.1,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",,,pending_verification
+children,sdg,indicator,unsdg,16.2.1,16.2.1,Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,,,pending_verification
+children,sdg,indicator,unsdg,16.9.1,16.9.1,"Proportion of children under 5 years of age whose births have been registered with a civil authority, by age",,,pending_verification
+children,sdg,indicator,unsdg,2.2.1,2.2.1,Prevalence of stunting (height for age <-2 standard deviation from the median of the World Health Organization (WHO) Child Growth Standards) among children under 5 years of age,,,pending_verification
+children,sdg,indicator,unsdg,2.2.2,2.2.2,"Prevalence of malnutrition (weight for height >+2 or <-2 standard deviation from the median of the WHO Child Growth Standards) among children under 5 years of age, by type (wasting and overweight)",,,pending_verification
+children,sdg,indicator,unsdg,2.2.4,2.2.4,"Prevalence of minimum dietary diversity, by population group (children aged 6 to 23 months and non-pregnant women aged 15 to 49 years)",,,pending_verification
+children,sdg,indicator,unsdg,4.1.1,4.1.1,"Proportion of children and young people (a) in grades 2/3; (b) at the end of primary; and (c) at the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex",,,pending_verification
+children,sdg,indicator,unsdg,4.2.1,4.2.1,"Proportion of children aged 24-59 months who are developmentally on track in health, learning and psychosocial well-being, by sex",,,pending_verification
+children,sdg,indicator,unsdg,8.7.1,8.7.1,"Proportion and number of children aged 5-17 years engaged in child labour, by sex and age",,,pending_verification
+children,sdg,series,unsdg,SD_MDP_CSMP,1.2.2,Proportion of children living in child-specific multidimensional poverty (%),,,pending_verification
+children,sdg,series,unsdg,SE_DEV_ONTRK,4.2.1,"Proportion of children aged 36−59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development, and learning (% of children aged 36-59 months)",,,pending_verification
+children,sdg,series,unsdg,SE_DEV_ONTRKWB,4.2.1,"Percentage of children aged 24-59 months of age who are developmentally on track in health, learning and psychosocial well-being (% of children aged 24-59 months)",,,pending_verification
+children,sdg,series,unsdg,SE_TOT_PRFL,4.1.1,Proportion of children and young people achieving a minimum proficiency level in reading and mathematics (%),,,pending_verification
+children,sdg,series,unsdg,SG_REG_BRTH,16.9.1,Proportion of children under 5 years of age whose births have been registered with a civil authority (% of children under 5 years of age),,,pending_verification
+children,sdg,series,unsdg,SH_MDD_CHLD,2.2.4,Prevalence of minimum dietary diversity among children aged 6-23 months (%),,,pending_verification
+children,sdg,series,unsdg,SH_STA_STNT,2.2.1,Proportion of children moderately or severely stunted (%),,,pending_verification
+children,sdg,series,unsdg,SH_STA_STNTN,2.2.1,Children moderately or severely stunted (thousands),,,pending_verification
+children,sdg,series,unsdg,SH_STA_WAST,2.2.2,Proportion of children moderately or severely wasted (%),,,pending_verification
+children,sdg,series,unsdg,SH_STA_WASTN,2.2.2,Children moderately or severely wasted (thousands),,,pending_verification
+children,sdg,series,unsdg,SI_COV_CHLD,1.3.1,"[ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",,,pending_verification
+children,sdg,series,unsdg,SL_TLF_CHLDEA,8.7.1,"Proportion of children engaged in economic activity, by sex and age (%)",,,pending_verification
+children,sdg,series,unsdg,SL_TLF_CHLDEC,8.7.1,"Proportion of children engaged in economic activity and household chores, by sex and age (%)",,,pending_verification
+children,sdg,series,unsdg,SN_STA_OVWGT,2.2.2,Proportion of children moderately or severely overweight (%),,,pending_verification
+children,sdg,series,unsdg,SN_STA_OVWGTN,2.2.2,Children moderately or severely overweight (thousands),,,pending_verification
+children,sdg,series,unsdg,VC_VAW_PHYPYV,16.2.1,Proportion of children aged 1-14 years who experienced physical punishment and/or psychological aggression by caregivers in last month (% of children aged 1-14 years),,,pending_verification

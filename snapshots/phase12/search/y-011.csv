@@ -1,0 +1,52 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+youth,gho,indicator,legacy,SA_0000001538_ARCHIVED,SA_0000001538_ARCHIVED,Restrictions on sponsorship of youth events,,,pending_verification
+youth,gho,indicator,legacy,SA_0000001774,SA_0000001774,National surveys on youth alcohol consumption,,,pending_verification
+youth,gho,indicator,legacy,SA_0000001774_ARCHIVED,SA_0000001774_ARCHIVED,National surveys on youth alcohol consumption,,,pending_verification
+youth,gho,indicator,legacy,SA_0000001819,SA_0000001819,Heavy episodic drinking (youth 15 -19 years) past 30 days (%),,,pending_verification
+youth,gho,indicator,legacy,SA_0000001820,SA_0000001820,"Heavy episodic drinking (youth 15 -19 years), drinkers only, past 30 days (%)",,,pending_verification
+youth,gho,indicator,legacy,TOBACCO_0000000345,TOBACCO_0000000345,Current smokers of cigarettes (youth rate),,,pending_verification
+youth,gho,indicator,legacy,TOBACCO_0000000505,TOBACCO_0000000505,Year of survey of youth,,,pending_verification
+youth,gho,indicator,legacy,TOBACCO_0000000506,TOBACCO_0000000506,Representativeness of youth survey,,,pending_verification
+youth,gho,indicator,legacy,TOBACCO_0000000507,TOBACCO_0000000507,Repeating interval for survey of youth (years),,,pending_verification
+youth,gho,indicator,legacy,VIOLENCE_EXTENTIMP_YOUTHLIFESKILLS,VIOLENCE_EXTENTIMP_YOUTHLIFESKILLS,Youth violence: Extent of implementation of life-skills and social development programmes,,,pending_verification
+youth,gho,indicator,legacy,Yth_nonsmoked_age_grp,Yth_nonsmoked_age_grp,Age range of latest youth prevalence survey (nonsmoked),,,pending_verification
+youth,gho,indicator,legacy,Yth_nonsmoked_national,Yth_nonsmoked_national,Representation of latest youth prevalence survey (nonsmoked),,,pending_verification
+youth,gho,indicator,legacy,Yth_nonsmoked_svy_title,Yth_nonsmoked_svy_title,Name of latest youth prevalence survey (nonsmoked),,,pending_verification
+youth,gho,indicator,legacy,Yth_nonsmoked_svy_yr,Yth_nonsmoked_svy_yr,Year of latest youth prevalence survey (nonsmoked),,,pending_verification
+youth,sdg,indicator,unsdg,4.3.1,4.3.1,"Participation rate of youth and adults in formal and non-formal education and training in the previous 12 months, by sex",,,pending_verification
+youth,sdg,indicator,unsdg,4.4.1,4.4.1,"Proportion of youth and adults with information and communications technology (ICT) skills, by type of skill",,,pending_verification
+youth,sdg,indicator,unsdg,4.6.1,4.6.1,Youth/adult literacy rate,,,pending_verification
+youth,sdg,indicator,unsdg,8.6.1,8.6.1,"Proportion of youth (aged 15-24 years) not in education, employment or training",,,pending_verification
+youth,sdg,indicator,unsdg,8.b.1,8.b.1,"Existence of a developed and operationalized national strategy for youth employment, as a distinct strategy or as part of a national employment strategy",,,pending_verification
+youth,sdg,series,unsdg,SE_ADT_ACTS,4.4.1,"Proportion of youth and adults with information and communications technology (ICT) skills, by sex and type of skill (%)",,,pending_verification
+youth,sdg,series,unsdg,SE_ADT_AGP_LITR,4.5.1,Adjusted gender parity index for youth/adult literacy rate (ratio),,,pending_verification
+youth,sdg,series,unsdg,SE_ADT_ALP_LITR,4.5.1,Adjusted location parity index for youth/adult literacy rate (ratio),,,pending_verification
+youth,sdg,series,unsdg,SE_ADT_AMP_LITR,4.5.1,Adjusted immigration status parity index for youth/adult literacy rate (ratio),,,pending_verification
+youth,sdg,series,unsdg,SE_ADT_AWP_LITR,4.5.1,Adjusted wealth parity index for youth/adult literacy rate (ratio),,,pending_verification
+youth,sdg,series,unsdg,SE_ADT_LITR,4.6.1,Youth/adult literacy rate (%),,,pending_verification
+youth,sdg,series,unsdg,SE_GPI_ICTS,4.5.1,"Gender parity index for youth/adults with information and communications technology (ICT) skills, by type of skill (ratio)",,,pending_verification
+youth,sdg,series,unsdg,SG_DMK_PARLYTHN_LC,16.7.1,"Number of youth in parliament, Lower Chamber or Unicameral (Number)",,,pending_verification
+youth,sdg,series,unsdg,SG_DMK_PARLYTHN_UC,16.7.1,"Number of youth in parliament, Upper Chamber (Number)",,,pending_verification
+youth,sdg,series,unsdg,SG_DMK_PARLYTHP_LC,16.7.1,"Proportion of youth in parliament, Lower Chamber or Unicameral (%)",,,pending_verification
+youth,sdg,series,unsdg,SG_DMK_PARLYTHP_UC,16.7.1,"Proportion of youth in parliament, Upper Chamber (%)",,,pending_verification
+youth,sdg,series,unsdg,SL_CPA_YEMP,8.b.1,"Existence of a developed and operationalized national strategy for youth employment, as a distinct strategy or as part of a national employment strategy",,,pending_verification
+youth,sdg,series,unsdg,SL_TLF_NEET,8.6.1,"Proportion of youth not in education, employment or training, by sex and age - 13th ICLS (%)",,,pending_verification
+youth,sdg,series,unsdg,SL_TLF_NEET_19ICLS,8.6.1,"Proportion of youth not in education, employment or training, by sex and age - 19th ICLS (%)",,,pending_verification
+youth_survey_title,gho,indicator,legacy,Youth_survey_title,Youth_survey_title,Title of most recent adolescent survey,,,pending_verification
+youth_svy_age_range,gho,indicator,legacy,Youth_svy_age_range,Youth_svy_age_range,Age range of most recent adolescent survey,,,pending_verification
+youth_svy_national,gho,indicator,legacy,Youth_svy_national,Youth_svy_national,Representativeness of most recent adolescent survey,,,pending_verification
+youth_svy_yr,gho,indicator,legacy,Youth_svy_yr,Youth_svy_yr,Year of most recent adolescent survey,,,pending_verification
+yth_curr_cig_smoking,gho,indicator,legacy,Yth_curr_cig_smoking,Yth_curr_cig_smoking,Prevalence of current cigarette smoking among adolescents (%),,,pending_verification
+yth_curr_e-cig,gho,indicator,legacy,Yth_curr_e-cig,Yth_curr_e-cig,Prevalence of current e-cigarette use among adolescents (%),,,pending_verification
+yth_curr_smokeless,gho,indicator,legacy,Yth_curr_smokeless,Yth_curr_smokeless,Prevalence of current smokeless tobacco use among adolescents (%),,,pending_verification
+yth_curr_tob_smoking,gho,indicator,legacy,Yth_curr_tob_smoking,Yth_curr_tob_smoking,Prevalence of current tobacco smoking among adolescents (%),,,pending_verification
+yth_curr_tob_use,gho,indicator,legacy,Yth_curr_tob_use,Yth_curr_tob_use,Prevalence of current tobacco use among adolescents (%),,,pending_verification
+yth_daily_cig_smoking,gho,indicator,legacy,Yth_daily_cig_smoking,Yth_daily_cig_smoking,Prevalence of daily cigarette smoking among adolescents (%),,,pending_verification
+yth_daily_e-cig,gho,indicator,legacy,Yth_daily_e-cig,Yth_daily_e-cig,Prevalence of daily e-cigarette use among adolescents (%),,,pending_verification
+yth_daily_smokeless,gho,indicator,legacy,Yth_daily_smokeless,Yth_daily_smokeless,Prevalence of daily smokeless tobacco use among adolescents (%),,,pending_verification
+yth_daily_tob_smoking,gho,indicator,legacy,Yth_daily_tob_smoking,Yth_daily_tob_smoking,Prevalence of daily tobacco smoking among adolescents (%),,,pending_verification
+yth_daily_tob_use,gho,indicator,legacy,Yth_daily_tob_use,Yth_daily_tob_use,Prevalence of daily tobacco use among adolescents (%),,,pending_verification
+yth_nonsmoked_age_grp,gho,indicator,legacy,Yth_nonsmoked_age_grp,Yth_nonsmoked_age_grp,Age range of latest youth prevalence survey (nonsmoked),,,pending_verification
+yth_nonsmoked_national,gho,indicator,legacy,Yth_nonsmoked_national,Yth_nonsmoked_national,Representation of latest youth prevalence survey (nonsmoked),,,pending_verification
+yth_nonsmoked_svy_title,gho,indicator,legacy,Yth_nonsmoked_svy_title,Yth_nonsmoked_svy_title,Name of latest youth prevalence survey (nonsmoked),,,pending_verification
+yth_nonsmoked_svy_yr,gho,indicator,legacy,Yth_nonsmoked_svy_yr,Yth_nonsmoked_svy_yr,Year of latest youth prevalence survey (nonsmoked),,,pending_verification

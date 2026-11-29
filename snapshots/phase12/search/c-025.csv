@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+cigarette,gho,indicator,legacy,W25_quitline_number_A,W25_quitline_number_A,The quit line number must appear on cigarette packaging or labelling,,,pending_verification
+cigarette,gho,indicator,legacy,W2_pc_front_back_A,W2_pc_front_back_A,Percentage of principal display area mandated to be covered by health warnings - front and back of cigarette packaging,,,pending_verification
+cigarette,gho,indicator,legacy,W3_pc_front_A,W3_pc_front_A,Percentage of principal display area mandated to be covered by health warnings - front of cigarette packaging,,,pending_verification
+cigarette,gho,indicator,legacy,W4_pc_back_A,W4_pc_back_A,Percentage of principal display area mandated to be covered by health warnings - back of cigarette packaging,,,pending_verification
+cigarette,gho,indicator,legacy,W5_top_side_A,W5_top_side_A,Health warnings on cigarette packaging must be placed at the top of the principal display areas of the package,,,pending_verification
+cigarette,gho,indicator,legacy,W6_font_A,W6_font_A,"Does the law mandate font style, font size and colour of health warnings on cigarette packaging?",,,pending_verification
+cigarette,gho,indicator,legacy,W7_rotation_A,W7_rotation_A,Are the health warnings on cigarette packaging rotating?,,,pending_verification
+cigarette,gho,indicator,legacy,W8_princ_langs_A,W8_princ_langs_A,Are the health warnings on cigarette packaging written in the principal language(s) of the country?,,,pending_verification
+cigarette,gho,indicator,legacy,W9_no_obscure_A,W9_no_obscure_A,Health warnings on cigarette packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+cigarette,gho,indicator,legacy,Yth_curr_cig_smoking,Yth_curr_cig_smoking,Prevalence of current cigarette smoking among adolescents (%),,,pending_verification
+cigarette,gho,indicator,legacy,Yth_curr_e-cig,Yth_curr_e-cig,Prevalence of current e-cigarette use among adolescents (%),,,pending_verification
+cigarette,gho,indicator,legacy,Yth_daily_cig_smoking,Yth_daily_cig_smoking,Prevalence of daily cigarette smoking among adolescents (%),,,pending_verification
+cigarette,gho,indicator,legacy,Yth_daily_e-cig,Yth_daily_e-cig,Prevalence of daily e-cigarette use among adolescents (%),,,pending_verification
+cigarettes,gho,indicator,legacy,R_Ad_val_estimate,R_Ad_val_estimate,Most sold brand of cigarettes - taxes as a % of price - ad valorem excise,,,pending_verification
+cigarettes,gho,indicator,legacy,R_Curr_lowest_cost,R_Curr_lowest_cost,Cheapest brand of cigarettes - currency reported,,,pending_verification
+cigarettes,gho,indicator,legacy,R_Curr_mp,R_Curr_mp,Most sold brand of cigarettes - currency reported,,,pending_verification
+cigarettes,gho,indicator,legacy,R_Curr_premium_cost,R_Curr_premium_cost,Premium brand of cigarettes - currency reported,,,pending_verification
+cigarettes,gho,indicator,legacy,R_Other_estimate,R_Other_estimate,Most sold brand of cigarettes - taxes as a % of price - other taxes,,,pending_verification
+cigarettes,gho,indicator,legacy,R_Price_lowest_cost_estimate,R_Price_lowest_cost_estimate,Cheapest brand of cigarettes - price in currency reported,,,pending_verification
+cigarettes,gho,indicator,legacy,R_Price_lowest_cost_ppp,R_Price_lowest_cost_ppp,Cheapest brand of cigarettes - price in PPP$,,,pending_verification
+cigarettes,gho,indicator,legacy,R_Price_lowest_cost_usd,R_Price_lowest_cost_usd,Cheapest brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+cigarettes,gho,indicator,legacy,R_Price_mp_estimate,R_Price_mp_estimate,Most sold brand of cigarettes - price in currency reported,,,pending_verification
+cigarettes,gho,indicator,legacy,R_Price_mp_estimate_ppp,R_Price_mp_estimate_ppp,Most sold brand of cigarettes - price in PPP$,,,pending_verification
+cigarettes,gho,indicator,legacy,R_Price_mp_estimate_usd,R_Price_mp_estimate_usd,Most sold brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+cigarettes,gho,indicator,legacy,R_Price_premium_estimate,R_Price_premium_estimate,Premium brand of cigarettes - price in currency reported,,,pending_verification
+cigarettes,gho,indicator,legacy,R_Price_premium_ppp,R_Price_premium_ppp,Premium brand of cigarettes - price in international dollars,,,pending_verification
+cigarettes,gho,indicator,legacy,R_Price_premium_usd,R_Price_premium_usd,Premium brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+cigarettes,gho,indicator,legacy,R_Sp_excise_estimate,R_Sp_excise_estimate,Most sold brand of cigarettes - taxes as a % of price - specific excise,,,pending_verification
+cigarettes,gho,indicator,legacy,R_VAT_estimate,R_VAT_estimate,Most sold brand of cigarettes - taxes as a % of price - value added tax,,,pending_verification
+cigarettes,gho,indicator,legacy,R_admin_duty_free_banned,R_admin_duty_free_banned,Tobacco tax administration: Sales of duty (or excise) free cigarettes banned,,,pending_verification
+cigarettes,gho,indicator,legacy,R_admin_tax_stamps_cig,R_admin_tax_stamps_cig,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on cigarettes",,,pending_verification
+cigarettes,gho,indicator,legacy,R_afford_cat,R_afford_cat,"Affordability of cigarettes: category of change in the last 10 years (Yes (less affordable), No (more affordable), No change)",,,pending_verification
+cigarettes,gho,indicator,legacy,R_afford_cat_2,R_afford_cat_2,Affordability of cigarettes: category of change over past 2 years,,,pending_verification
+cigarettes,gho,indicator,legacy,R_afford_gdp,R_afford_gdp,Affordability - percentage of GDP per capita required to purchase 2000 cigarettes of the most sold brand,,,pending_verification
+cigarettes,gho,indicator,legacy,R_afford_inflation_adjusted_price_lcu,R_afford_inflation_adjusted_price_lcu,Inflation-adjusted prices for most sold brand of cigarettes: Price in local currency adjusted by year on year changes in average consumer prices in each country,,,pending_verification
+cigarettes,gho,indicator,legacy,R_afford_inflation_adjusted_price_ppp,R_afford_inflation_adjusted_price_ppp,Inflation-adjusted prices for most sold brand of cigarettes: Prices in purchasing power parity adjusted by year on year changes in average consumer prices in the United States of America,,,pending_verification
+cigarettes,gho,indicator,legacy,R_afford_price_gap_decreased,R_afford_price_gap_decreased,Tobacco tax structure: Price gap decreased over the last two years (cheapest brand of cigarettes versus the premium brand),,,pending_verification
+cigarettes,gho,indicator,legacy,R_imp_duty_estimate,R_imp_duty_estimate,Most sold brand of cigarettes - taxes as a % of price - import duties,,,pending_verification
+cigarettes,gho,indicator,legacy,R_total_tax_estimate,R_total_tax_estimate,Most sold brand of cigarettes - taxes as a % of price - total tax,,,pending_verification
+cigarettes,gho,indicator,legacy,TOBACCO_0000000345,TOBACCO_0000000345,Current smokers of cigarettes (youth rate),,,pending_verification
+cigarettes,gho,indicator,legacy,TOBACCO_MPOWER_M2_PREVALENCE,TOBACCO_MPOWER_M2_PREVALENCE,"Tobacco Monitor: population-based national surveys, smokeless tobacco or e-cigarettes, prevalence",,,pending_verification
+cigarettes,gho,indicator,legacy,TOBACCO_MPOWER_M2_SMOKELESSECIGARETTES,TOBACCO_MPOWER_M2_SMOKELESSECIGARETTES,"Tobacco Monitor: population-based national surveys, smokeless tobacco or e-cigarettes",,,pending_verification
+cigarettes,gho,indicator,legacy,TOBACCO_MPOWER_M4_PREVALENCE,TOBACCO_MPOWER_M4_PREVALENCE,"Tobacco Monitor: school-based national surveys, smokeless tobacco or e-cigarettes, prevalence",,,pending_verification
+cigarettes,gho,indicator,legacy,TOBACCO_MPOWER_M4_SMOKELESSECIGARETTESSCHOOL,TOBACCO_MPOWER_M4_SMOKELESSECIGARETTESSCHOOL,"Tobacco Monitor: school-based national surveys, smokeless tobacco or e-cigarettes",,,pending_verification
+cigarettes,gho,indicator,legacy,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,Tobacco Raise taxes: Inflation-adjusted prices for most sold brand of cigarettes,,,pending_verification
+cigarettes,gho,indicator,legacy,W26_plainSPACEpackaging_A,W26_plainSPACEpackaging_A,Plain packaging of cigarettes is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+cigarettes,gho,indicator,legacy,W26_plain_packaging_A,W26_plain_packaging_A,Plain packaging of cigarettes is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+cinemas,gho,indicator,legacy,SA_0000001512,SA_0000001512,Advertising restrictions at cinemas,,,pending_verification
+cinemas,gho,indicator,legacy,SA_0000001512_ARCHIVED,SA_0000001512_ARCHIVED,Advertising restrictions at cinemas,,,pending_verification
+ciprofloxacin,gho,indicator,xmart,GASPRSCIP,GASPRSCIP,Proportion of isolates with resistance to ciprofloxacin reported to WHO-GASP,,,pending_verification
+ciprofloxacin,gho,indicator,legacy,GASPRSCIP,GASPRSCIP,Proportion of isolates with resistance to ciprofloxacin reported to WHO-GASP,,,pending_verification
+ciprofloxacin,gho,indicator,xmart,GASPTICIP,GASPTICIP,Number of isolates tested for ciprofloxacin,,,pending_verification
+ciprofloxacin,gho,indicator,legacy,GASPTICIP,GASPTICIP,Number of isolates tested for ciprofloxacin,,,pending_verification
+circulatory,ghe,cause,xmart,1160,1160,Other circulatory diseases,,,pending_verification
+cirrhosis,ghe,cause,xmart,1230,1230,Cirrhosis of the liver,,,pending_verification
+cirrhosis,ghe,cause,xmart,1231,1231,Cirrhosis due to hepatitis B,,,pending_verification
+cirrhosis,ghe,cause,xmart,1232,1232,Cirrhosis due to hepatitis C,,,pending_verification
+cirrhosis,ghe,cause,xmart,1233,1233,Cirrhosis due to alcohol use,,,pending_verification
+cirrhosis,ghe,cause,xmart,1234,1234,Other liver cirrhosis,,,pending_verification
+cirrhosis,gho,indicator,legacy,SA_0000001427,SA_0000001427,"Age-standardized DALYs, liver cirrhosis, per 100,000",,,pending_verification
+cirrhosis,gho,indicator,legacy,SA_0000001446,SA_0000001446,"Age-standardized death rates, liver cirrhosis, per 100,000",,,pending_verification
+cirrhosis,gho,indicator,legacy,SA_0000001457,SA_0000001457,"Liver cirrhosis, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+cirrhosis,gho,indicator,legacy,SA_0000001457_AA,SA_0000001457_AA,"Liver cirrhosis, alcohol-attributable, age-standardized death rates, per 100,000 population",,,pending_verification

@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+ncd_gluc_01,gho,indicator,legacy,NCD_GLUC_01,NCD_GLUC_01,Mean fasting blood glucose (mmol/l) (age-standardized estimate),,,pending_verification
+ncd_gluc_02,gho,indicator,legacy,NCD_GLUC_02,NCD_GLUC_02,Mean fasting blood glucose (mmol/l) (crude estimate),,,pending_verification
+ncd_gluc_03,gho,indicator,xmart,NCD_GLUC_03,NCD_GLUC_03,Raised fasting blood glucose (>= 7.0 mmol/L) (crude estimate),,,pending_verification
+ncd_gluc_03,gho,indicator,legacy,NCD_GLUC_03,NCD_GLUC_03,Raised fasting blood glucose (>= 7.0 mmol/L) (crude estimate),,,pending_verification
+ncd_gluc_04,gho,indicator,xmart,NCD_GLUC_04,NCD_GLUC_04,Raised fasting blood glucose (>=7.0 mmol/L) (age-standardized estimate),,,pending_verification
+ncd_gluc_04,gho,indicator,legacy,NCD_GLUC_04,NCD_GLUC_04,Raised fasting blood glucose (>=7.0 mmol/L) (age-standardized estimate),,,pending_verification
+ncd_hyp_control_a,gho,indicator,legacy,NCD_HYP_CONTROL_A,NCD_HYP_CONTROL_A,"Hypertension effective treatment coverage (controlled hypertension )among adults aged 30-79, age-standardized (%)",,,pending_verification
+ncd_hyp_control_c,gho,indicator,legacy,NCD_HYP_CONTROL_C,NCD_HYP_CONTROL_C,"Hypertension: effective treatment coverage (controlled hypertension) among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+ncd_hyp_diagnosis_a,gho,indicator,legacy,NCD_HYP_DIAGNOSIS_A,NCD_HYP_DIAGNOSIS_A,"Hypertension: diagnosis coverage among adults aged 30-79 with hypertension, age-standardized (%)",,,pending_verification
+ncd_hyp_diagnosis_c,gho,indicator,legacy,NCD_HYP_DIAGNOSIS_C,NCD_HYP_DIAGNOSIS_C,"Hypertension: diagnosis coverage among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+ncd_hyp_prevalence_a,gho,indicator,xmart,NCD_HYP_PREVALENCE_A,NCD_HYP_PREVALENCE_A,Age-standardized prevalence of hypertension among adults aged 30 to 79 years (%),,,pending_verification
+ncd_hyp_prevalence_a,gho,indicator,legacy,NCD_HYP_PREVALENCE_A,NCD_HYP_PREVALENCE_A,"Hypertension among adults aged 30-79 years, prevalence, age-standardized",,,pending_verification
+ncd_hyp_prevalence_c,gho,indicator,legacy,NCD_HYP_PREVALENCE_C,NCD_HYP_PREVALENCE_C,"Hypertension among adults aged 30-79 years, prevalence, crude",,,pending_verification
+ncd_hyp_treatment_a,gho,indicator,legacy,NCD_HYP_TREATMENT_A,NCD_HYP_TREATMENT_A,"Hypertension treatment coverage among adults aged 30-79 with hypertension, age-standardized (%)",,,pending_verification
+ncd_hyp_treatment_c,gho,indicator,legacy,NCD_HYP_TREATMENT_C,NCD_HYP_TREATMENT_C,"Hypertension treatment coverage among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+ncd_paa,gho,indicator,xmart,NCD_PAA,NCD_PAA,Prevalence of insufficient physical activity among adults aged 18+ years (age-standardized estimate) (%),,,pending_verification
+ncd_paa,gho,indicator,legacy,NCD_PAA,NCD_PAA,Prevalence of insufficient physical activity among adults aged 18+ years (age-standardized estimate) (%),,,pending_verification
+ncd_pac,gho,indicator,xmart,NCD_PAC,NCD_PAC,Prevalence of insufficient physical activity among adults aged 18+ years (crude) (%),,,pending_verification
+ncd_pac,gho,indicator,legacy,NCD_PAC,NCD_PAC,Prevalence of insufficient physical activity among adults aged 18+ years (crude estimate) (%),,,pending_verification
+ncd_pac_ado,gho,indicator,xmart,NCD_PAC_ADO,NCD_PAC_ADO,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years (%),,,pending_verification
+ncd_pac_ado,gho,indicator,legacy,NCD_PAC_ADO,NCD_PAC_ADO,Insufficiently active (crude estimate),,,pending_verification
+ncd_pac_ado_null,gho,indicator,xmart,NCD_PAC_ADO_NULL,NCD_PAC_ADO_NULL,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years,,,pending_verification
+ncd_sensoryfunction_vision_erec,gho,indicator,legacy,NCD_SENSORYFUNCTION_VISION_EREC,NCD_SENSORYFUNCTION_VISION_EREC,Vision and eyecare: Effective refractive error coverage (eREC) (%),,,pending_verification
+ncd_under70,gho,indicator,legacy,NCD_UNDER70,NCD_UNDER70,Premature deaths due to noncommunicable diseases (NCD) as a proportion of all NCD deaths,,,pending_verification
+ncdccs_countryresponse,gho,indicator,xmart,NCDCCS_COUNTRYRESPONSE,NCDCCS_COUNTRYRESPONSE,NCD Country Capacity Survey responses,,,pending_verification
+ncdccs_countryresponse,gho,indicator,legacy,NCDCCS_COUNTRYRESPONSE,NCDCCS_COUNTRYRESPONSE,NCD country capacity survey response,,,pending_verification
+ncdmort3070,gho,indicator,xmart,NCDMORT3070,NCDMORT3070,Probability of premature mortality from NCDs,,,pending_verification
+ncdmort3070,gho,indicator,legacy,NCDMORT3070,NCDMORT3070,"Probability (%) of dying between age 30 and exact age 70 from any of cardiovascular disease, cancer, diabetes, or chronic respiratory disease",,,pending_verification
+ncdmortpercent,gho,indicator,xmart,NCDMORTPERCENT,NCDMORTPERCENT,Deaths due to NCDs due to seven main categories (%),,,pending_verification
+ncdmortpercent,gho,indicator,legacy,NCDMORTPERCENT,NCDMORTPERCENT,Percentage of total deaths due to NCDs overall and percentage of total deaths due to 7 main categories (5 different NCD categories plus 2 non-NCD categories which together total all deaths),,,pending_verification
+ncds,gho,indicator,xmart,NCDMORT3070,NCDMORT3070,Probability of premature mortality from NCDs,,,pending_verification
+ncds,gho,indicator,xmart,NCDMORTPERCENT,NCDMORTPERCENT,Deaths due to NCDs due to seven main categories (%),,,pending_verification
+ncds,gho,indicator,legacy,NCDMORTPERCENT,NCDMORTPERCENT,Percentage of total deaths due to NCDs overall and percentage of total deaths due to 7 main categories (5 different NCD categories plus 2 non-NCD categories which together total all deaths),,,pending_verification
+ncds,gho,indicator,legacy,NCD_CCS_DietPlan,NCD_CCS_DietPlan,Existence of operational policy/strategy/action plan to reduce unhealthy diet related to NCDs,,,pending_verification
+ncds,gho,indicator,legacy,NCD_CCS_MultisecComm,NCD_CCS_MultisecComm,"Existence of a national multisectoral commission, agency or mechanism for NCDs",,,pending_verification
+ncds,gho,indicator,legacy,NCD_CCS_NCDGuide,NCD_CCS_NCDGuide,Existence of evidence-based national guidelines/protocols/standards for the management of major NCDs through a primary care approach,,,pending_verification
+ncds,gho,indicator,legacy,NCD_CCS_NCDUnit_Operational,NCD_CCS_NCDUnit_Operational,"Existence of an Operational Unit, Branch, or Dept. in Ministry of Health with responsibility for NCDs",,,pending_verification
+ncds,gho,indicator,legacy,NCD_CCS_integNCDplan,NCD_CCS_integNCDplan,"Existence of an operational, multisectoral national NCD policy, strategy or action plan that integrates several NCDs and their risk factors",,,pending_verification
+ncds,gho,indicator,legacy,ORALHEALTH_NCD_STAFF,ORALHEALTH_NCD_STAFF,Presence of dedicated staff for oral health working on NCDs at the MoH,,,pending_verification
+ndx,gho,indicator,legacy,LIFE_0000000032,LIFE_0000000032,ndx - number of people dying between ages x and x+n,,,pending_verification
+ne_con_govt_kd_zg,sdg,series,unsdg,NE_CON_GOVT_KD_ZG,17.13.1,Annual growth of the general government final consumption expenditure (%),,,pending_verification
+ne_con_prvt_kd_zg,sdg,series,unsdg,NE_CON_PRVT_KD_ZG,17.13.1,Annual growth of households and NPISHs final consumption expenditure (%),,,pending_verification
+ne_exp_gnfs_kd_zg,sdg,series,unsdg,NE_EXP_GNFS_KD_ZG,17.13.1,Annual growth of exports of goods and services (%),,,pending_verification
+ne_gdi_totl_kd_zg,sdg,series,unsdg,NE_GDI_TOTL_KD_ZG,17.13.1,Annual growth of the gross capital formation (%),,,pending_verification
+ne_imp_gnfs_kd_zg,sdg,series,unsdg,NE_IMP_GNFS_KD_ZG,17.13.1,Annual growth of imports of goods and services (%),,,pending_verification
+neck,ghe,cause,xmart,1380,1380,Back and neck pain,,,pending_verification
+need,gho,indicator,xmart,ASSISTIVETECH_METNEED,ASSISTIVETECH_METNEED,Met need of assistive products as proportion of need (%),,,pending_verification
+need,gho,indicator,legacy,ASSISTIVETECH_METNEED,ASSISTIVETECH_METNEED,Prevalence of met need of assistive products (%),,,pending_verification
+need,gho,indicator,xmart,ASSISTIVETECH_Q02,ASSISTIVETECH_Q02,Coverage of people in need of assistive technology by legislation,,,pending_verification
+need,gho,indicator,legacy,ASSISTIVETECH_Q02,ASSISTIVETECH_Q02,Coverage of people in need of assistive technology by legislation,,,pending_verification
+need,gho,indicator,xmart,ASSISTIVETECH_TOTALNEED,ASSISTIVETECH_TOTALNEED,Prevalence of need of assistive products (%),,,pending_verification
+need,gho,indicator,legacy,ASSISTIVETECH_TOTALNEED,ASSISTIVETECH_TOTALNEED,Prevalence of need of assistive products (%),,,pending_verification
+need,gho,indicator,xmart,BC_FPSMM,BC_FPSMM,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (SDG 3.7.1),,,pending_verification
+need,gho,indicator,legacy,FAMILYPLANNINGUNPDUHC,FAMILYPLANNINGUNPDUHC,Women who have their need for family planning satisfied with modern methods (%) - modelled estimates,,,pending_verification
+need,gho,indicator,legacy,GOE_Q201,GOE_Q201,Privacy and security laws need to be in place,,,pending_verification
+need,gho,indicator,legacy,MDG_0000000006_AGE1519,MDG_0000000006_AGE1519,"Unmet need for family planning, among girls aged 15-19 (%)",,,pending_verification
+need,gho,indicator,xmart,SDGFPALL,SDGFPALL,Proportion of women of reproductive age who have their need for family planning satisfied with modern methods (%),,,pending_verification
+need,gho,indicator,legacy,SDGFPALL,SDGFPALL,Women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (%),,,pending_verification
+need,sdg,indicator,unsdg,3.7.1,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods,,,pending_verification
+need,sdg,series,unsdg,SH_FPL_MTMM,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (% of women aged 15-49 years),,,pending_verification
+needed,gho,indicator,legacy,ORALHEALTH_FLUORIDETOOTHPHASTE_LABOURDAYS,ORALHEALTH_FLUORIDETOOTHPHASTE_LABOURDAYS,Number of labour days needed to buy annual supply of fluoride toothpaste per person,,,pending_verification
+needing,gho,indicator,legacy,HIV_0000000021,HIV_0000000021,Estimated number of pregnant women living with HIV needing antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+needing,gho,indicator,legacy,HIV_0000000023,HIV_0000000023,Estimated number of children needing antiretroviral therapy based on WHO methods,,,pending_verification

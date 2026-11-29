@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+primary,gho,indicator,legacy,WHS9_87,WHS9_87,Net primary school enrolment ratio (%),,,pending_verification
+primary,sdg,indicator,unsdg,16.6.1,16.6.1,"Primary government expenditures as a proportion of original approved budget, by sector (or by budget codes or similar)",,,pending_verification
+primary,sdg,indicator,unsdg,17.4.1,17.4.1,"Debt service as a proportion of exports of goods, services and primary income",,,pending_verification
+primary,sdg,indicator,unsdg,4.1.1,4.1.1,"Proportion of children and young people (a) in grades 2/3; (b) at the end of primary; and (c) at the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex",,,pending_verification
+primary,sdg,indicator,unsdg,4.1.2,4.1.2,"Completion rate (primary education, lower secondary education, upper secondary education)",,,pending_verification
+primary,sdg,indicator,unsdg,4.2.2,4.2.2,"Participation rate in organized learning (one year before the official primary entry age), by sex",,,pending_verification
+primary,sdg,indicator,unsdg,7.1.2,7.1.2,Proportion of population with primary reliance on clean fuels and technology,,,pending_verification
+primary,sdg,indicator,unsdg,7.3.1,7.3.1,Energy intensity measured in terms of primary energy and GDP,,,pending_verification
+primary,sdg,series,unsdg,DT_TDS_DECT,17.4.1,"Debt service as a proportion of exports of goods, services and primary income (%)",,,pending_verification
+primary,sdg,series,unsdg,EG_EGY_CLEAN,7.1.2,Proportion of population with primary reliance on clean fuels and technology (%),,,pending_verification
+primary,sdg,series,unsdg,EG_EGY_PRIM,7.3.1,Energy intensity level of primary energy (megajoules per constant 2021 purchasing power parity GDP),,,pending_verification
+primary,sdg,series,unsdg,GF_XPD_GBPC,16.6.1,Primary government expenditures as a proportion of original approved budget (%),,,pending_verification
+primary,sdg,series,unsdg,SE_GPI_PTNPRE,4.5.1,"Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",,,pending_verification
+primary,sdg,series,unsdg,SE_PRE_PARTN,4.2.2,"Participation rate in organized learning (one year before the official primary entry age), by sex (%)",,,pending_verification
+primary,sdg,series,unsdg,SP_PSR_OSATIS_PRM,16.6.2,Proportion of population who say that overall they are satisfied with the quality of primary education services (%),,,pending_verification
+primary,sdg,series,unsdg,SP_PSR_SATIS_PRM,16.6.2,"Proportion of population satisfied with their last experience of public services, primary education services (%)",,,pending_verification
+principal,gho,indicator,legacy,TOBACCO_0000000386,TOBACCO_0000000386,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,,,pending_verification
+principal,gho,indicator,legacy,TOBACCO_0000000387,TOBACCO_0000000387,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,,,pending_verification
+principal,gho,indicator,legacy,TOBACCO_0000000391,TOBACCO_0000000391,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,,,pending_verification
+principal,gho,indicator,legacy,TOBACCO_0000000395,TOBACCO_0000000395,Health warnings on other smoked tobacco packaging must be written in the principal language(s) of the country,,,pending_verification
+principal,gho,indicator,legacy,W23_emissions_front_back_A,W23_emissions_front_back_A,Cigarette packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,,,pending_verification
+principal,gho,indicator,legacy,W23_emissions_front_back_B,W23_emissions_front_back_B,Other smoked tobacco packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,,,pending_verification
+principal,gho,indicator,legacy,W23_emissions_front_back_C,W23_emissions_front_back_C,Smokeless tobacco packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,,,pending_verification
+principal,gho,indicator,legacy,W2_pc_front_back_A,W2_pc_front_back_A,Percentage of principal display area mandated to be covered by health warnings - front and back of cigarette packaging,,,pending_verification
+principal,gho,indicator,legacy,W2_pc_front_back_B,W2_pc_front_back_B,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,,,pending_verification
+principal,gho,indicator,legacy,W2_pc_front_back_C,W2_pc_front_back_C,Percentage of principal display area mandated to be covered by health warnings - front and back of smokeless tobacco packaging,,,pending_verification
+principal,gho,indicator,legacy,W3_pc_front_A,W3_pc_front_A,Percentage of principal display area mandated to be covered by health warnings - front of cigarette packaging,,,pending_verification
+principal,gho,indicator,legacy,W3_pc_front_B,W3_pc_front_B,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,,,pending_verification
+principal,gho,indicator,legacy,W3_pc_front_C,W3_pc_front_C,Percentage of principal display area mandated to be covered by health warnings - front of smokeless tobacco packaging,,,pending_verification
+principal,gho,indicator,legacy,W4_pc_back_A,W4_pc_back_A,Percentage of principal display area mandated to be covered by health warnings - back of cigarette packaging,,,pending_verification
+principal,gho,indicator,legacy,W4_pc_back_B,W4_pc_back_B,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,,,pending_verification
+principal,gho,indicator,legacy,W4_pc_back_C,W4_pc_back_C,Percentage of principal display area mandated to be covered by health warnings - back of smokeless tobacco packaging,,,pending_verification
+principal,gho,indicator,legacy,W5_top_side_A,W5_top_side_A,Health warnings on cigarette packaging must be placed at the top of the principal display areas of the package,,,pending_verification
+principal,gho,indicator,legacy,W5_top_side_B,W5_top_side_B,Health warnings on other smoked tobacco packaging must be placed at the top of the principal display areas of the package,,,pending_verification
+principal,gho,indicator,legacy,W5_top_side_C,W5_top_side_C,Health warnings on smokeless tobacco packaging must be placed at the top of the principal display areas of the package,,,pending_verification
+principal,gho,indicator,legacy,W8_princ_langs_A,W8_princ_langs_A,Are the health warnings on cigarette packaging written in the principal language(s) of the country?,,,pending_verification
+principal,gho,indicator,legacy,W8_princ_langs_B,W8_princ_langs_B,Are the health warnings on other smoked tobacco packaging written in the principal language(s) of the country?,,,pending_verification
+principal,gho,indicator,legacy,W8_princ_langs_C,W8_princ_langs_C,Are the health warnings on smokeless tobacco packaging written in the principal language(s) of the country?,,,pending_verification
+principle,gho,indicator,legacy,GDO_q2x4_1,GDO_q2x4_1,Inclusion of human rights as a guiding principle of the dementia plan,,,pending_verification
+principle,gho,indicator,legacy,GDO_q2x4_2,GDO_q2x4_2,Inclusion of equity as a guiding principle of the dementia plan,,,pending_verification
+principle,gho,indicator,legacy,GDO_q2x4_3,GDO_q2x4_3,Inclusion of empowerment as a guiding principle of the dementia plan,,,pending_verification
+principle,gho,indicator,legacy,GDO_q2x4_5,GDO_q2x4_5,Inclusion of universal health coverage as a guiding principle of the dementia plan,,,pending_verification
+principles,gho,indicator,legacy,GDO_q2x4_4,GDO_q2x4_4,Inclusion of multisectoral collaboration as a guiding principles of the dementia plan,,,pending_verification
+principles,sdg,indicator,unsdg,16.a.1,16.a.1,Existence of independent national human rights institutions in compliance with the Paris Principles,,,pending_verification
+principles,sdg,indicator,unsdg,17.18.2,17.18.2,Number of countries that have national statistical legislation that complies with the Fundamental Principles of Official Statistics,,,pending_verification
+principles,sdg,series,unsdg,SG_NHR_CMPLNC,16.a.1,"Countries with National Human Rights Institutions in compliance with the Paris Principles (0 = No status; 1 = Status B, partially compliant; 2 = Status A, fully compliant)",,,pending_verification
+principles,sdg,series,unsdg,SG_NHR_IMPL,16.a.1,Proportion of countries with independent National Human Rights Institutions in compliance with the Paris Principles (%),,,pending_verification
+principles,sdg,series,unsdg,SG_STT_FPOS,17.18.2,Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),,,pending_verification
+print,gho,indicator,legacy,SA_0000001511,SA_0000001511,Advertising restrictions in print media,,,pending_verification
+print,gho,indicator,legacy,SA_0000001511_ARCHIVED,SA_0000001511_ARCHIVED,Advertising restrictions in print media,,,pending_verification
+prior,gho,indicator,xmart,2022_EV_6.1.11,2022_EV_6.1.11,Have risk assessments been conducted? [Liquid and solid waste from intensive terrestrial animal production prior to use in agriculture],,,pending_verification
+prior,gho,indicator,xmart,2022_EV_6.1.12,2022_EV_6.1.12,Have risk assessments been conducted? [Liquid and solid waste from intensive aquatic animal production prior to use in agriculture],,,pending_verification
+prior,gho,indicator,xmart,2022_EV_6.2.11,2022_EV_6.2.11,Are there legislation and/or regulation and policies to mitigate risks? [Liquid and solid waste from intensive terrestrial animal production prior to use in agriculture],,,pending_verification
+prior,gho,indicator,xmart,2022_EV_6.2.12,2022_EV_6.2.12,Are there legislation and/or regulation and policies to mitigate risks? [Liquid and solid waste from intensive aquatic animal production prior to use in agriculture],,,pending_verification
+prior,gho,indicator,legacy,M3_adult_periodic,M3_adult_periodic,Survey previous to the most recent survey among adults was within the 5 years prior,,,pending_verification
+prior,gho,indicator,legacy,M6_youth_periodic,M6_youth_periodic,Survey previous to the most recent school-based survey among adolescents was within the 5 years prior,,,pending_verification
+priorities,gho,indicator,legacy,GOE_Q065,GOE_Q065,Priorities,,,pending_verification
+priorities,gho,indicator,legacy,GOE_Q140,GOE_Q140,Competing educational priorities,,,pending_verification

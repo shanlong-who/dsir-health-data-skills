@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+estimated,gho,indicator,legacy,HIV_0000000022,HIV_0000000022,Estimated number of people eligible for antiretroviral therapy according to 2010 guidelines,,,pending_verification
+estimated,gho,indicator,legacy,HIV_0000000023,HIV_0000000023,Estimated number of children needing antiretroviral therapy based on WHO methods,,,pending_verification
+estimated,gho,indicator,legacy,HIV_0000000024,HIV_0000000024,Estimated antiretroviral therapy coverage among children,,,pending_verification
+estimated,gho,indicator,legacy,HIV_0000000028,HIV_0000000028,"HIV tests performed where results were received by a person (testing volume), estimated number per 1000 population",,,pending_verification
+estimated,gho,indicator,xmart,HIV_ARTCOVERAGE,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%),,,pending_verification
+estimated,gho,indicator,legacy,HIV_ARTCOVERAGE,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%),,,pending_verification
+estimated,gho,indicator,legacy,LEPTO_MORBIDITY,LEPTO_MORBIDITY,Estimated leptospirosis incidence (per 100 000 population),,,pending_verification
+estimated,gho,indicator,legacy,LEPTO_MORTALITY,LEPTO_MORTALITY,Estimated leptospirosis deaths (per 100 000 population),,,pending_verification
+estimated,gho,indicator,legacy,MALARIA002,MALARIA002,Estimated number of malaria cases,,,pending_verification
+estimated,gho,indicator,legacy,MALARIA003,MALARIA003,Estimated number of malaria deaths,,,pending_verification
+estimated,gho,indicator,xmart,MALARIA_EST_CASES,MALARIA_EST_CASES,Estimated number of malaria cases,,,pending_verification
+estimated,gho,indicator,legacy,MALARIA_EST_CASES,MALARIA_EST_CASES,Estimated number of malaria cases,,,pending_verification
+estimated,gho,indicator,xmart,MALARIA_EST_DEATHS,MALARIA_EST_DEATHS,Estimated number of malaria deaths,,,pending_verification
+estimated,gho,indicator,legacy,MALARIA_EST_DEATHS,MALARIA_EST_DEATHS,Estimated number of malaria deaths,,,pending_verification
+estimated,gho,indicator,legacy,MALARIA_EST_INCIDENCE,MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),,,pending_verification
+estimated,gho,indicator,xmart,MALARIA_EST_MORTALITY,MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),,,pending_verification
+estimated,gho,indicator,legacy,MALARIA_EST_MORTALITY,MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),,,pending_verification
+estimated,gho,indicator,xmart,MDG_0000000017,MDG_0000000017,Estimated TB mortality rates in HIV-negative people (per 100 000 population),,,pending_verification
+estimated,gho,indicator,xmart,MN_ARV_PMTCT,MN_ARV_PMTCT,Estimated pregnant women living with HIV who received antiretroviral medicine for preventing mother-to-child transmission (%),,,pending_verification
+estimated,gho,indicator,legacy,RS_196,RS_196,Estimated number of road traffic deaths,,,pending_verification
+estimated,gho,indicator,legacy,RS_198,RS_198,Estimated road traffic death rate (per 100 000 population),,,pending_verification
+estimated,gho,indicator,legacy,SDGCONFLICT,SDGCONFLICT,Estimated direct deaths from major conflicts (per 100 000 population),,,pending_verification
+estimated,gho,indicator,legacy,SRH_ABORTION_RATE,SRH_ABORTION_RATE,Abortion rate (model-estimated),,,pending_verification
+estimated,gho,indicator,legacy,SRH_PREGNANCY_UNINTENDED_RATE,SRH_PREGNANCY_UNINTENDED_RATE,Unintended pregnancy rate (model-estimated),,,pending_verification
+estimated,gho,indicator,xmart,TB_e_inc_100k,TB_e_inc_100k,Estimated number of incident tuberculosis cases per 100 000 population,,,pending_verification
+estimated,gho,indicator,xmart,TB_e_inc_num,TB_e_inc_num,Estimated number of incident tuberculosis cases,,,pending_verification
+estimated,gho,indicator,legacy,TB_e_mdr_num,TB_e_mdr_num,Estimated MDR-TB cases among notified pulmonary TB cases,,,pending_verification
+estimated,gho,indicator,xmart,TB_e_rr_100k,TB_e_rr_100k,Estimated rifampicin-resistant TB incidence rate per 100 000 population,,,pending_verification
+estimated,gho,indicator,xmart,TB_e_rr_num,TB_e_rr_num,Estimated number of incident cases of rifampicin-resistant TB,,,pending_verification
+estimated,gho,indicator,xmart,TB_e_rr_prct,TB_e_rr_prct,Estimated percentage of TB cases with rifampicin resistance,,,pending_verification
+estimated,gho,indicator,xmart,TB_e_tbhiv_prct,TB_e_tbhiv_prct,Estimated HIV percentage among new and relapse TB,,,pending_verification
+estimated,gho,indicator,xmart,TB_is_e_dx_prct,TB_is_e_dx_prct,"Estimated proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP among estimated incident number of TB patients in the same period.Indicator name ​",,,pending_verification
+estimated,gho,indicator,xmart,TB_is_e_inc_100k,TB_is_e_inc_100k,The estimated number of new and recurrent TB cases arising in a given year per 100 000 population,,,pending_verification
+estimated,gho,indicator,xmart,TB_newrel_est_rr,TB_newrel_est_rr,Rate ratio of estimated TB incident cases to notified,,,pending_verification
+estimates,gho,indicator,xmart,CH_DALY,CH_DALY,Disability-adjusted life year (DALY) estimates for 0-4 year olds,,,pending_verification
+estimates,gho,indicator,legacy,FAMILYPLANNINGUNPDUHC,FAMILYPLANNINGUNPDUHC,Women who have their need for family planning satisfied with modern methods (%) - modelled estimates,,,pending_verification
+estimates,gho,indicator,legacy,FINPROTECTION_CATA_ESTIMATE_AVAILABLE,FINPROTECTION_CATA_ESTIMATE_AVAILABLE,Availability of estimates on large health expenditures as a share of total expenditure or income,,,pending_verification
+estimates,gho,indicator,legacy,FINPROTECTION_IMPOV_ESTIMATE_AVAILABLE,FINPROTECTION_IMPOV_ESTIMATE_AVAILABLE,Availability of estimates on impoverishment due to out-of-pocket health expenditures,,,pending_verification
+estimates,gho,indicator,legacy,MDG_0000000032,MDG_0000000032,Maternal mortality ratio (per 100 000 live births) - Country reported estimates,,,pending_verification
+estimates,gho,indicator,legacy,NUTOVERWEIGHTNUM,NUTOVERWEIGHTNUM,"Overweight numbers among children under 5 years of age (thousands), model-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,NUTOVERWEIGHTPREV,NUTOVERWEIGHTPREV,"Overweight prevalence among children under 5 years of age (% weight-for-height >+2 SD), model-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,NUTRITION_ANT_HAZ_NE2,NUTRITION_ANT_HAZ_NE2,"Stunting prevalence among children under 5 years of age (% height-for-age <-2 SD), survey-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,NUTRITION_ANT_WHZ_NE2,NUTRITION_ANT_WHZ_NE2,"Overweight prevalence among children under 5 years of age (% weight-for-height >+2 SD), survey-based estimates",,,pending_verification
+estimates,gho,indicator,xmart,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,NUTRITION_WH_2,NUTRITION_WH_2,"Wasting prevalence among children under 5 years of age (% weight-for-height <-2 SD), survey-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,NUTRITION_WH_2_NUM,NUTRITION_WH_2_NUM,"Wasting among children under 5 years of age (weight-for-height <-2 SD), number (in thousands), survey-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,NUTRITION_WH_3,NUTRITION_WH_3,"Severe wasted prevalence among children under 5 years of age (% weight-for-height <-3 SD), survey-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,NUTSEVWASTINGNUM,NUTSEVWASTINGNUM,"Severe wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,NUTSEVWASTINGPREV,NUTSEVWASTINGPREV,"Severe wasted prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,NUTSTUNTINGNUM,NUTSTUNTINGNUM,"Stunting numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,NUTSTUNTINGPREV,NUTSTUNTINGPREV,"Stunting prevalence among children under 5 years of age (% height-for-age <-2 SD), model-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,NUTUNDERWEIGHTNUM,NUTUNDERWEIGHTNUM,"Underweight numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+estimates,gho,indicator,xmart,NUTUNDERWEIGHTPREV,NUTUNDERWEIGHTPREV,"Underweight prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,NUTUNDERWEIGHTPREV,NUTUNDERWEIGHTPREV,"Underweight prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,NUTWASTINGNUM,NUTWASTINGNUM,"Wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,NUTWASTINGPREV,NUTWASTINGPREV,"Wasted prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+estimates,gho,indicator,legacy,PWID_PSE_NUM,PWID_PSE_NUM,People who inject drugs: Population size estimates (number),,,pending_verification
+estimates,gho,indicator,legacy,SA_0000001752,SA_0000001752,"Alcohol, total (recorded + unrecorded) per capita (15+) consumption, projected estimates for 2016",,,pending_verification
+estimates,gho,indicator,legacy,SA_0000001752_ARCHIVED,SA_0000001752_ARCHIVED,"Alcohol, total (recorded + unrecorded) per capita (15+) consumption, projected estimates for 2016",,,pending_verification
+estimates,gho,indicator,legacy,SDGHPVRECEIVED,SDGHPVRECEIVED,HPV immunization coverage estimates among primary target cohort (9-14 years old girls) (%),,,pending_verification
+estimates,gho,indicator,legacy,VIOLENCE_HOMICIDENUM,VIOLENCE_HOMICIDENUM,Estimates of number of homicides,,,pending_verification
+estimates,gho,indicator,legacy,VIOLENCE_HOMICIDERATE,VIOLENCE_HOMICIDERATE,Estimates of rates of homicides per 100 000 population,,,pending_verification
+etc,gho,indicator,xmart,2022_OH_2.3.f,2022_OH_2.3.f,"Are relevant data disaggregated by sex, geographic location, income, etc.?",,,pending_verification
+etc,gho,indicator,legacy,SA_0000001733,SA_0000001733,"Consumer information about calories, additives, etc on containers",,,pending_verification

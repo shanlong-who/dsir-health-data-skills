@@ -1,0 +1,72 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+cancer,gho,indicator,legacy,NCD_CCS_breastcancerscreening,NCD_CCS_breastcancerscreening,Existence of national screening program for breast cancer,,,pending_verification
+cancer,gho,indicator,legacy,NCD_CCS_cancer_surgery,NCD_CCS_cancer_surgery,General availability of cancer surgery in the public sector,,,pending_verification
+cancer,gho,indicator,legacy,NCD_CCS_cervicalcancermethod,NCD_CCS_cervicalcancermethod,Most widely used screening method in national cervical cancer screening program,,,pending_verification
+cancer,gho,indicator,legacy,NCD_CCS_cervicalcancerpgmcvg,NCD_CCS_cervicalcancerpgmcvg,Coverage of national cervical cancer screening program (%),,,pending_verification
+cancer,gho,indicator,legacy,NCD_CCS_cervicalcancerpgmtype,NCD_CCS_cervicalcancerpgmtype,Type of national cervical cancer screening program,,,pending_verification
+cancer,gho,indicator,legacy,NCD_CCS_cervicalcancerscreening,NCD_CCS_cervicalcancerscreening,Existence of national screening program for cervical cancer,,,pending_verification
+cancer,gho,indicator,legacy,NCD_CXCA_SCREENED_WITHIN_TIMEPERIOD,NCD_CXCA_SCREENED_WITHIN_TIMEPERIOD,Prevalence of cervical cancer screening among women aged 30-49 years (%),,,pending_verification
+cancer,gho,indicator,legacy,ORAL_HEALTH_CANCER_LIPORALCAVITY_100K,ORAL_HEALTH_CANCER_LIPORALCAVITY_100K,Incidence rate of lip and oral cavity cancer (per 100 000 population),,,pending_verification
+cancer,gho,indicator,legacy,ORAL_HEALTH_CANCER_LIPORALCAVITY_NEWCASE_NUMBER,ORAL_HEALTH_CANCER_LIPORALCAVITY_NEWCASE_NUMBER,Number of new cases of lip and oral cavity cancer,,,pending_verification
+cancer,gho,indicator,legacy,PRISON_D4_CANCER_DIAG_TOT,PRISON_D4_CANCER_DIAG_TOT,In-prison cancer diagnosis (number of diagnoses),,,pending_verification
+cancer,gho,indicator,legacy,RADON_Q803,RADON_Q803,Inclusion of radon in national cancer control strategy,,,pending_verification
+cancer,gho,indicator,xmart,RH_23,RH_23,Comprehensive national cervical cancer prevention and control policy/guideline,,,pending_verification
+cancer,gho,indicator,xmart,RH_24_a,RH_24_a,National policy/guideline on cervical cancer prevention and control recommends provision of HPV vaccination program,,,pending_verification
+cancer,gho,indicator,xmart,RH_24_b,RH_24_b,National policy/guideline on cervical cancer prevention and control recommends provision of screening for cervical pre-cancer lesions,,,pending_verification
+cancer,gho,indicator,legacy,SA_0000001419,SA_0000001419,"Age-standardized DALYs, breast cancer, per 100,000",,,pending_verification
+cancer,gho,indicator,legacy,SA_0000001426,SA_0000001426,"Age-standardized DALYs, liver cancer, per 100,000",,,pending_verification
+cancer,gho,indicator,legacy,SA_0000001429,SA_0000001429,"Age-standardized DALYs, mouth and oropharynx cancer, per 100,000",,,pending_verification
+cancer,gho,indicator,legacy,SA_0000001430,SA_0000001430,"Age-standardized DALYs, oesophagus cancer, per 100,000",,,pending_verification
+cancer,gho,indicator,legacy,SA_0000001438,SA_0000001438,"Age-standardized death rates, breast cancer, per 100,000",,,pending_verification
+cancer,gho,indicator,legacy,SA_0000001445,SA_0000001445,"Age-standardized death rates, liver cancer, per 100,000",,,pending_verification
+cancer,gho,indicator,legacy,SA_0000001448,SA_0000001448,"Age-standardized death rates, mouth and oropharynx cancer, per 100,000",,,pending_verification
+cancer,gho,indicator,legacy,SA_0000001449,SA_0000001449,"Age-standardized death rates, oesophagus cancer, per 100,000",,,pending_verification
+cancer,gho,indicator,legacy,SA_0000001807,SA_0000001807,"Cancer, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+cancer,gho,indicator,legacy,SA_0000001807_AA,SA_0000001807_AA,"Cancer, alcohol-attributable, age-standardized death rates, per 100,000 population",,,pending_verification
+cancer,gho,indicator,legacy,SA_0000001808,SA_0000001808,"Alcohol-attributable fractions (15+), cancer deaths",,,pending_verification
+cancer,gho,indicator,legacy,SA_0000001827,SA_0000001827,"Regional prevalence, AAFs (15+), cancer",,,pending_verification
+cancer,gho,indicator,legacy,WHS2_160,WHS2_160,Age-standardized mortality rate by cause (per 100 000 population) - Cancer,,,pending_verification
+cancer,sdg,indicator,unsdg,3.4.1,3.4.1,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease",,,pending_verification
+cancer,sdg,series,unsdg,SH_DTH_NCOM,3.4.1,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease (probability)",,,pending_verification
+cancers,ghe,cause,xmart,620,620,Mouth and oropharynx cancers,,,pending_verification
+cancers,ghe,cause,xmart,650,650,Colon and rectum cancers,,,pending_verification
+cancers,ghe,cause,xmart,680,680,"Trachea, bronchus, lung cancers",,,pending_verification
+cancers,ghe,cause,xmart,690,690,Melanoma and other skin cancers,,,pending_verification
+cancers,ghe,cause,xmart,751,751,Brain and nervous system cancers,,,pending_verification
+cancers,gho,indicator,legacy,SA_0000001420,SA_0000001420,"Age-standardized DALYs, colon and rectum cancers, per 100,000",,,pending_verification
+cancers,gho,indicator,legacy,SA_0000001439,SA_0000001439,"Age-standardized death rates, colon and rectum cancers, per 100,000",,,pending_verification
+cancersurvival_breastcancer,gho,indicator,legacy,CANCERSURVIVAL_BREASTCANCER,CANCERSURVIVAL_BREASTCANCER,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",,,pending_verification
+cancersurvival_children_leukaemia,gho,indicator,legacy,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,"Childhood cancer survival for lymphoid leukaemia, age-standardized 5-year net survival (%)",,,pending_verification
+cannabis,ghe,cause,xmart,874,874,Cannabis use disorders,,,pending_verification
+cannabis,gho,indicator,legacy,RSUD_70,RSUD_70,Pharmacotherapy used for the management of cannabis withdrawal,,,pending_verification
+canut_ebf,gho,indicator,xmart,CANUT_EBF,CANUT_EBF,Proportion of infants 0–5 months of age who are fed exclusively with breast milk,,,pending_verification
+canut_eibf,gho,indicator,xmart,CANUT_EIBF,CANUT_EIBF,Proportion of newborns put to the breast within one hour of birth,,,pending_verification
+canut_mad,gho,indicator,xmart,CANUT_MAD,CANUT_MAD,Proportion of children 6-23 months of age who received a minimum acceptable diet,,,pending_verification
+canut_mmf,gho,indicator,xmart,CANUT_MMF,CANUT_MMF,Proportion of children 6-23 months of age who received a minimum meal frequency,,,pending_verification
+canut_tdc_vita,gho,indicator,xmart,CANUT_TDC_VitA,CANUT_TDC_VitA,Proportion of 6 to 59 month-olds receiving two doses of vitamin A,,,pending_verification
+capability,gho,indicator,legacy,SIMEX_HEP_AND_RESPONSE_CAP_ASSESS,SIMEX_HEP_AND_RESPONSE_CAP_ASSESS,Functional capability assessment for health emergency preparedness and response using simulation exercises (SimEx) and action reviews,,,pending_verification
+capacity,gho,indicator,xmart,2022_HH_3.4.2,2022_HH_3.4.2,Capacity to perform AST for critically important bacteria,,,pending_verification
+capacity,gho,indicator,xmart,2022_HH_3.4.3,2022_HH_3.4.3,Capacity to perform AST for critically important fungi,,,pending_verification
+capacity,gho,indicator,xmart,2022_OH_2.3.e,2022_OH_2.3.e,"Do you have adequate technical capacity, resources and established systems in the country to collect data across all relevant sectors?",,,pending_verification
+capacity,gho,indicator,xmart,AGE_GS_CAPBUILGERIC,AGE_GS_CAPBUILGERIC,Percentage of countries with capacity-building plans to strengthen the geriatric and gerontology workforce,,,pending_verification
+capacity,gho,indicator,legacy,FINPROTECTION_CATA_CTPFHU_40_HH,FINPROTECTION_CATA_CTPFHU_40_HH,"Households with out-of-pocket payments greater than 40% of capacity to pay for health care (food, housing and utilities approach - developed by WHO/Europe) (%, national)",,,pending_verification
+capacity,gho,indicator,legacy,GDO_q14x2_4,GDO_q14x2_4,Existence of dementia-friendly initiative with assistive technology for loss of capacity,,,pending_verification
+capacity,gho,indicator,legacy,GOE_Q057,GOE_Q057,Capacity,,,pending_verification
+capacity,gho,indicator,legacy,GOE_Q131,GOE_Q131,Lack of capacity,,,pending_verification
+capacity,gho,indicator,legacy,GOE_Q153,GOE_Q153,Lack of capacity,,,pending_verification
+capacity,gho,indicator,legacy,GOE_Q200,GOE_Q200,Capacity building required for new skills,,,pending_verification
+capacity,gho,indicator,xmart,NCDCCS_COUNTRYRESPONSE,NCDCCS_COUNTRYRESPONSE,NCD Country Capacity Survey responses,,,pending_verification
+capacity,gho,indicator,legacy,NCDCCS_COUNTRYRESPONSE,NCDCCS_COUNTRYRESPONSE,NCD country capacity survey response,,,pending_verification
+capacity,gho,indicator,legacy,PRISON_A1_CAPACITY,PRISON_A1_CAPACITY,Official prison capacity (count),,,pending_verification
+capacity,gho,indicator,legacy,SDGIHR,SDGIHR,Average of 13 International Health Regulations core capacity scores,,,pending_verification
+capacity,gho,indicator,legacy,SDGIHR2018,SDGIHR2018,"Average of 13 International Health Regulations core capacity scores, SPAR version, 1st edition",,,pending_verification
+capacity,gho,indicator,xmart,SDGIHR2021,SDGIHR2021,Average of 15 International Health Regulations core capacity scores,,,pending_verification
+capacity,gho,indicator,legacy,SDGIHR2021,SDGIHR2021,"International Health Regulations core capacity scores, SPAR version, 2nd edition",,,pending_verification
+capacity,gho,indicator,legacy,SUD_SERVICECAPACITYINDEX,SUD_SERVICECAPACITYINDEX,Service Capacity Index for Substance Use Disorders (SCI-SUD),,,pending_verification
+capacity,gho,indicator,xmart,TB_dno_test_num,TB_dno_test_num,Testing capacity,,,pending_verification
+capacity,gho,indicator,legacy,UHC_SCI_CAPACITY,UHC_SCI_CAPACITY,UHC Service Coverage sub-index on service capacity and access,,,pending_verification
+capacity,sdg,indicator,unsdg,12.a.1,12.a.1,Installed renewable energy-generating capacity in developing and developed countries (in watts per capita),,,pending_verification
+capacity,sdg,indicator,unsdg,17.18.1,17.18.1,Statistical capacity indicators,,,pending_verification
+capacity,sdg,indicator,unsdg,17.19.1,17.19.1,Dollar value of all resources made available to strengthen statistical capacity in developing countries,,,pending_verification
+capacity,sdg,indicator,unsdg,3.d.1,3.d.1,International Health Regulations (IHR) capacity and health emergency preparedness,,,pending_verification
+capacity,sdg,indicator,unsdg,7.b.1,7.b.1,Installed renewable energy-generating capacity in developing and developed countries (in watts per capita),,,pending_verification

@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+distribution,gho,indicator,legacy,WCO_DISTRIBUTION_INTANDLOC_PER100,WCO_DISTRIBUTION_INTANDLOC_PER100,Gender distribution between international and local WCO staff,,,pending_verification
+distribution,gho,indicator,legacy,WHS2_126,WHS2_126,Distribution of years of life lost by major cause group,,,pending_verification
+distribution,gho,indicator,legacy,WHS2_164,WHS2_164,Distribution of causes of death among children aged <5 years (%) - Malaria,,,pending_verification
+distribution,gho,indicator,legacy,WHS2_165,WHS2_165,Distribution of causes of death among children aged <5 years (%) - Pneumonia,,,pending_verification
+distribution,gho,indicator,legacy,WHS2_166,WHS2_166,Distribution of causes of death among children aged <5 years (%) - Injuries,,,pending_verification
+distribution,gho,indicator,legacy,WHS2_167,WHS2_167,Distribution of causes of death among children aged <5 years (%) - Diarrhoea,,,pending_verification
+distribution,gho,indicator,legacy,WHS2_168,WHS2_168,Distribution of causes of death among children aged <5 years (%) - Measles,,,pending_verification
+distribution,gho,indicator,legacy,WHS2_170,WHS2_170,Distribution of causes of death among children aged <5 years (%) - HIV/AIDS,,,pending_verification
+distribution,gho,indicator,legacy,WHS2_171,WHS2_171,Distribution of causes of death among children aged <5 years (%) - Other diseases,,,pending_verification
+distribution,gho,indicator,legacy,WHS2_174,WHS2_174,Distribution of years of life lost by broader causes (%) - Injuries,,,pending_verification
+distribution,gho,indicator,legacy,WHS2_514,WHS2_514,Distribution of causes of death among children aged <5 years (%) - Prematurity,,,pending_verification
+distribution,gho,indicator,legacy,WHS2_515,WHS2_515,Distribution of causes of death among children aged <5 years (%) - Neonatal sepsis,,,pending_verification
+distribution,gho,indicator,legacy,WHS2_516,WHS2_516,Distribution of causes of death among children aged <5 years (%) - Congenital anomalies,,,pending_verification
+distribution,gho,indicator,legacy,WHS2_523,WHS2_523,Distribution of causes of death among children aged <5 years (%) - Birth asphyxia,,,pending_verification
+distribution,sdg,indicator,unsdg,3.c.1,3.c.1,Health worker density and distribution,,,pending_verification
+distribution,sdg,series,unsdg,SH_MED_HWRKDIS,3.c.1,"Health worker distribution, by sex and type of occupation (%)",,,pending_verification
+distributions,sdg,indicator,unsdg,16.7.1,16.7.1,"Proportions of positions in national and local institutions, including (a) the legislatures; (b) the public service; and (c) the judiciary, compared to national distributions, by sex, age, persons with disabilities and population groups",,,pending_verification
+distributions,sdg,series,unsdg,SG_DMK_JDC,16.7.1,Proportions of positions in the judiciary compared to national distributions (ratio),,,pending_verification
+distributions,sdg,series,unsdg,SG_DMK_JDC_CNS,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Constitutional Court (ratio)",,,pending_verification
+distributions,sdg,series,unsdg,SG_DMK_JDC_HGR,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Higher Courts (ratio)",,,pending_verification
+distributions,sdg,series,unsdg,SG_DMK_JDC_LWR,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Lower Courts (ratio)",,,pending_verification
+distributions,sdg,series,unsdg,SG_DMK_PSRVC,16.7.1,Proportions of positions in the public service compared to national distributions (ratio),,,pending_verification
+district,gho,indicator,legacy,DEVICES03,DEVICES03,Total density per 100 000 population: District/rural hospitals,,,pending_verification
+district,gho,indicator,xmart,TB_dno_adm2_num,TB_dno_adm2_num,Total admin 2 areas (eg. District),,,pending_verification
+district,gho,indicator,xmart,TB_dno_adm2_rdx_num,TB_dno_adm2_rdx_num,Number of Admin 2 areas (eg. District) with at least one mWRD on-site diagnostic testing,,,pending_verification
+district,gho,indicator,xmart,TB_dno_pop_ref_dx_1h_prct,TB_dno_pop_ref_dx_1h_prct,% of Admin 2 areas (eg. District) with at least one mWRD on-site diagnostic testing,,,pending_verification
+districts,gho,indicator,legacy,MENING_3,MENING_3,Number of meningitis epidemic districts,,,pending_verification
+districts,gho,indicator,xmart,TB_dno_hf_os_dx_num,TB_dno_hf_os_dx_num,Number of districts by coverage of on-site mWRD diagnostic testing in health facilities,,,pending_verification
+diuretics,gho,indicator,legacy,NCD_CCS_Thiazide,NCD_CCS_Thiazide,General availability of thiazide diuretics in the public health sector,,,pending_verification
+diversity,gho,indicator,legacy,NLIS_NU_CA_116,NLIS_NU_CA_116,NLIS: Minimum dietary diversity (MDD) in children 6-23 months (%),,,pending_verification
+diversity,gho,indicator,legacy,NUT_CF_MDD,NUT_CF_MDD,Minimum dietary diversity 6-23 months,,,pending_verification
+diversity,sdg,indicator,unsdg,2.2.4,2.2.4,"Prevalence of minimum dietary diversity, by population group (children aged 6 to 23 months and non-pregnant women aged 15 to 49 years)",,,pending_verification
+diversity,sdg,series,unsdg,SH_MDD_CHLD,2.2.4,Prevalence of minimum dietary diversity among children aged 6-23 months (%),,,pending_verification
+diversity,sdg,series,unsdg,SH_MDD_WMN_NPRG,2.2.4,Prevalence of minimum dietary diversity among non-pregnant women aged 15-49 years (%),,,pending_verification
+diverting,gho,indicator,legacy,RSUD_19,RSUD_19,Programmes diverting clients from the justice system towards treatment,,,pending_verification
+divorce,gho,indicator,xmart,TB_pcs_socialeffect_prct,TB_pcs_socialeffect_prct,"Percent of TB-affected households experiencing social and economic consequences including food insecurity, divorce, job loss, interrupted schooling, social exclusion and any of them.",,,pending_verification
+dl,gho,indicator,legacy,LEAD_1,LEAD_1,Percentage of the children under 15 years with blood lead levels above 5ug/dl,,,pending_verification
+dl,gho,indicator,legacy,LEAD_2,LEAD_2,Percentage of the children under 15 years with blood lead levels above 10ug/dl,,,pending_verification
+dl,gho,indicator,legacy,LEAD_3,LEAD_3,Percentage of the adults (15+ years) with blood lead levels above 5ug/dl,,,pending_verification
+dl,gho,indicator,legacy,LEAD_4,LEAD_4,Percentage of the adults (15+ years) with blood lead levels above 10ug/dl,,,pending_verification
+do,gho,indicator,xmart,2022_AH_4.5b,2022_AH_4.5b,Do you submit AMU data to the OIE Database on Antimicrobial agents,,,pending_verification
+do,gho,indicator,xmart,2022_OH_2.3.e,2022_OH_2.3.e,"Do you have adequate technical capacity, resources and established systems in the country to collect data across all relevant sectors?",,,pending_verification
+do,gho,indicator,legacy,W10_graphic_A,W10_graphic_A,Do the health warnings on cigarette packaging include a photograph or graphic?,,,pending_verification
+do,gho,indicator,legacy,W10_graphic_B,W10_graphic_B,Do the health warnings on other smoked tobacco packaging include a photograph or graphic?,,,pending_verification
+do,gho,indicator,legacy,W10_graphic_C,W10_graphic_C,Do the health warnings on smokeless tobacco packaging include a photograph or graphic?,,,pending_verification
+do,gho,indicator,legacy,W11_outside_pack_A,W11_outside_pack_A,Do health warnings appear on each cigarette package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+do,gho,indicator,legacy,W11_outside_pack_B,W11_outside_pack_B,Do health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+do,gho,indicator,legacy,W11_outside_pack_C,W11_outside_pack_C,Do health warnings appear on each smokeless tobacco package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+do,gho,indicator,legacy,W13_ind_liability_A,W13_ind_liability_A,Health warnings on cigarette packaging do not remove or diminish the liability of the tobacco industry,,,pending_verification
+do,gho,indicator,legacy,W13_ind_liability_B,W13_ind_liability_B,Health warnings on other smoked tobacco packaging do not remove or diminish the liability of the tobacco industry,,,pending_verification
+do,gho,indicator,legacy,W13_ind_liability_C,W13_ind_liability_C,Health warnings on smokeless tobacco packaging do not remove or diminish the liability of the tobacco industry,,,pending_verification
+do,gho,indicator,legacy,W14_harm_effects_A,W14_harm_effects_A,Do health warnings on cigarette packaging describe the harmful effects of tobacco use on health?,,,pending_verification
+do,gho,indicator,legacy,W14_harm_effects_B,W14_harm_effects_B,Do health warnings on other smoked tobacco packaging describe the harmful effects of tobacco use on health?,,,pending_verification
+do,gho,indicator,legacy,W14_harm_effects_C,W14_harm_effects_C,Do health warnings on smokeless tobacco packaging describe the harmful effects of tobacco use on health?,,,pending_verification
+doctors,gho,indicator,legacy,HWF_0001,HWF_0001,"Medical doctors (per 10,000)",,,pending_verification
+doctors,gho,indicator,legacy,HWF_0002,HWF_0002,Medical doctors (number),,,pending_verification
+doctors,gho,indicator,legacy,HWF_0005,HWF_0005,Medical doctors not further defined (number),,,pending_verification
+doctors,gho,indicator,legacy,HWF_0025,HWF_0025,Medical doctors (%),,,pending_verification
+doctors,gho,indicator,legacy,MH_23,MH_23,"Other non-specialized doctors in mental health sector (per 100,000)",,,pending_verification
+documentation,sdg,indicator,unsdg,1.4.2,1.4.2,"Proportion of total adult population with secure tenure rights to land, (a) with legally recognized documentation, and (b) who perceive their rights to land as secure, by sex and type of tenure",,,pending_verification
+documentation,sdg,series,unsdg,SP_LGL_LNDDOC,1.4.2,"Proportion of people with legally recognized documentation of their rights to land out of total adult population, by sex (%)",,,pending_verification
+documented,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+documented,gho,indicator,xmart,TB_hivtest_hivpos_prct,TB_hivtest_hivpos_prct,"Percentage of people diagnosed with a new episode of TB whose HIV status was documented, among them percentage of people who were HIV-positive.",,,pending_verification

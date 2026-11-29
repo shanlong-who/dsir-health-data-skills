@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+mortality,sdg,series,unsdg,SH_DYN_IMRT,3.2.1,"Infant mortality rate (deaths per 1,000 live births)",child,,published
+mortality,sdg,series,unsdg,SH_DYN_MORT,3.2.1,"Under-five mortality rate, by sex (deaths per 1,000 live births)",child,,published
+mortality,sdg,series,unsdg,SH_DYN_NMRT,3.2.2,"Neonatal mortality rate (deaths per 1,000 live births)",neonatal,,published
+mortality,sdg,series,unsdg,SH_HAP_ASMORT,3.9.1,"Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)",,,pending_verification
+mortality,sdg,series,unsdg,SH_STA_ASAIRP,3.9.1,"Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)",,,pending_verification
+mortality,sdg,series,unsdg,SH_STA_MORT,3.1.1,Maternal mortality ratio,maternal,,published
+mortality,sdg,series,unsdg,SH_STA_POISN,3.9.3,"Mortality rate attributed to unintentional poisonings, by sex (deaths per 100,000 population)",,,pending_verification
+mortality,sdg,series,unsdg,SH_STA_SCIDE,3.4.2,"Suicide mortality rate, by sex (deaths per 100,000 population)",,,pending_verification
+mortality,sdg,series,unsdg,SH_STA_WASHARI,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene from diarrhoea, intestinal nematode infections, malnutrition and acute respiratory infections (deaths per 100,000 population)",,,pending_verification
+mosquito,gho,indicator,xmart,WCAH_U5ITMN,WCAH_U5ITMN,Proportion of children under five years of age who slept under an insecticide-treated mosquito net,,,pending_verification
+most,gho,indicator,legacy,M1_adult_recent,M1_adult_recent,Most recent survey among adults was recent (in the past 5 years),,,pending_verification
+most,gho,indicator,legacy,M2_adult_representative,M2_adult_representative,Most recent survey among adults was representative of the national population,,,pending_verification
+most,gho,indicator,legacy,M3_adult_periodic,M3_adult_periodic,Survey previous to the most recent survey among adults was within the 5 years prior,,,pending_verification
+most,gho,indicator,legacy,M4_youth_recent,M4_youth_recent,Most recent school-based survey among adolescents was recent (in the past 5 years),,,pending_verification
+most,gho,indicator,legacy,M5_youth_representative,M5_youth_representative,Most recent school-based survey among adolescents was representative of the national population,,,pending_verification
+most,gho,indicator,legacy,M6_youth_periodic,M6_youth_periodic,Survey previous to the most recent school-based survey among adolescents was within the 5 years prior,,,pending_verification
+most,gho,indicator,legacy,NCD_CCS_cervicalcancermethod,NCD_CCS_cervicalcancermethod,Most widely used screening method in national cervical cancer screening program,,,pending_verification
+most,gho,indicator,legacy,RSUD_40,RSUD_40,"Treatment setting for substance use disorders, most common",,,pending_verification
+most,gho,indicator,legacy,R_Ad_val_estimate,R_Ad_val_estimate,Most sold brand of cigarettes - taxes as a % of price - ad valorem excise,,,pending_verification
+most,gho,indicator,legacy,R_Curr_mp,R_Curr_mp,Most sold brand of cigarettes - currency reported,,,pending_verification
+most,gho,indicator,legacy,R_Other_estimate,R_Other_estimate,Most sold brand of cigarettes - taxes as a % of price - other taxes,,,pending_verification
+most,gho,indicator,legacy,R_Price_mp_estimate,R_Price_mp_estimate,Most sold brand of cigarettes - price in currency reported,,,pending_verification
+most,gho,indicator,legacy,R_Price_mp_estimate_ppp,R_Price_mp_estimate_ppp,Most sold brand of cigarettes - price in PPP$,,,pending_verification
+most,gho,indicator,legacy,R_Price_mp_estimate_usd,R_Price_mp_estimate_usd,Most sold brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+most,gho,indicator,legacy,R_Sp_excise_estimate,R_Sp_excise_estimate,Most sold brand of cigarettes - taxes as a % of price - specific excise,,,pending_verification
+most,gho,indicator,legacy,R_VAT_estimate,R_VAT_estimate,Most sold brand of cigarettes - taxes as a % of price - value added tax,,,pending_verification
+most,gho,indicator,legacy,R_afford_gdp,R_afford_gdp,Affordability - percentage of GDP per capita required to purchase 2000 cigarettes of the most sold brand,,,pending_verification
+most,gho,indicator,legacy,R_afford_inflation_adjusted_price_lcu,R_afford_inflation_adjusted_price_lcu,Inflation-adjusted prices for most sold brand of cigarettes: Price in local currency adjusted by year on year changes in average consumer prices in each country,,,pending_verification
+most,gho,indicator,legacy,R_afford_inflation_adjusted_price_ppp,R_afford_inflation_adjusted_price_ppp,Inflation-adjusted prices for most sold brand of cigarettes: Prices in purchasing power parity adjusted by year on year changes in average consumer prices in the United States of America,,,pending_verification
+most,gho,indicator,legacy,R_imp_duty_estimate,R_imp_duty_estimate,Most sold brand of cigarettes - taxes as a % of price - import duties,,,pending_verification
+most,gho,indicator,legacy,R_total_tax_estimate,R_total_tax_estimate,Most sold brand of cigarettes - taxes as a % of price - total tax,,,pending_verification
+most,gho,indicator,legacy,R_type_variant,R_type_variant,Most sold brand of other tobacco type,,,pending_verification
+most,gho,indicator,legacy,TAXBEV_MOSTSOLDSPIRIT,TAXBEV_MOSTSOLDSPIRIT,Most sold type of spirit,,,pending_verification
+most,gho,indicator,legacy,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,Tobacco Raise taxes: Inflation-adjusted prices for most sold brand of cigarettes,,,pending_verification
+most,gho,indicator,legacy,UNICEF_PNCMOTHER,UNICEF_PNCMOTHER,Women age 15-49 years who received a health check within 2 days after delivery of their most recent live birth in the last 2 years (%),,,pending_verification
+most,gho,indicator,legacy,WHS10_1,WHS10_1,Most recent census (year),,,pending_verification
+most,gho,indicator,legacy,Youth_survey_title,Youth_survey_title,Title of most recent adolescent survey,,,pending_verification
+most,gho,indicator,legacy,Youth_svy_age_range,Youth_svy_age_range,Age range of most recent adolescent survey,,,pending_verification
+most,gho,indicator,legacy,Youth_svy_national,Youth_svy_national,Representativeness of most recent adolescent survey,,,pending_verification
+most,gho,indicator,legacy,Youth_svy_yr,Youth_svy_yr,Year of most recent adolescent survey,,,pending_verification
+most,sdg,series,unsdg,TM_TAX_DMFN,17.12.1,"Average tariff applied by developed countries, most-favored nation status, by type of product (%)",,,pending_verification
+most,sdg,series,unsdg,TM_TAX_WMFN,17.10.1,"Worldwide weighted tariff-average, most-favoured-nation status, by type of product (%)",,,pending_verification
+mostly,gho,indicator,legacy,RSUD_80,RSUD_80,Health professionals mostly involved in treatment of substance use disorders,,,pending_verification
+mother,gho,indicator,legacy,HIV_0000000015,HIV_0000000015,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+mother,gho,indicator,legacy,HIV_0000000016,HIV_0000000016,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+mother,gho,indicator,legacy,HIV_0000000021,HIV_0000000021,Estimated number of pregnant women living with HIV needing antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+mother,gho,indicator,xmart,MN_42,MN_42,"National policy/guidelines that recommends Kangaroo Mother Care for clinically stable newborns weighing 2000 g or less at birth, in health facilities",,,pending_verification
+mother,gho,indicator,xmart,MN_ARV_PMTCT,MN_ARV_PMTCT,Estimated pregnant women living with HIV who received antiretroviral medicine for preventing mother-to-child transmission (%),,,pending_verification
+mothers,gho,indicator,xmart,UNICEF_PNCMOTHER?,UNICEF_PNCMOTHER?,Proportion of mothers who had postnatal contact with a health provider within 2 days of delivery,,,pending_verification
+mothers,sdg,series,unsdg,SI_COV_MATNL,1.3.1,[ILO] Proportion of mothers with newborns receiving maternity cash benefit (%),,,pending_verification
+motorcycle,gho,indicator,legacy,RS_219,RS_219,Applicability of national motorcycle helmet law to all occupants,,,pending_verification
+mountain,sdg,indicator,unsdg,15.4.1,15.4.1,Coverage by protected areas of important sites for mountain biodiversity,,,pending_verification
+mountain,sdg,indicator,unsdg,15.4.2,15.4.2,(a) Mountain Green Cover Index and (b) proportion of degraded mountain land,,,pending_verification
+mountain,sdg,series,unsdg,ER_MTN_DGRDA,15.4.2,Area of degraded mountain land (square kilometres),,,pending_verification
+mountain,sdg,series,unsdg,ER_MTN_DGRDP,15.4.2,Proportion of degraded mountain land (%),,,pending_verification
+mountain,sdg,series,unsdg,ER_MTN_GRNCOV,15.4.2,Mountain green cover area (square kilometres),,,pending_verification
+mountain,sdg,series,unsdg,ER_MTN_GRNCVI,15.4.2,Mountain Green Cover Index,,,pending_verification
+mountain,sdg,series,unsdg,ER_MTN_TOTL,15.4.2,Mountain area (square kilometres),,,pending_verification
+mountain,sdg,series,unsdg,ER_PTD_MTN,15.4.1,Average proportion of Mountain Key Biodiversity Areas (KBAs) covered by protected areas (%),,,pending_verification
+mouth,ghe,cause,xmart,620,620,Mouth and oropharynx cancers,,,pending_verification
+mouth,gho,indicator,legacy,SA_0000001429,SA_0000001429,"Age-standardized DALYs, mouth and oropharynx cancer, per 100,000",,,pending_verification
+mouth,gho,indicator,legacy,SA_0000001448,SA_0000001448,"Age-standardized death rates, mouth and oropharynx cancer, per 100,000",,,pending_verification
+movement,gho,indicator,xmart,2022_EV_6.1.16,2022_EV_6.1.16,"Have risk assessments been conducted? [Transnational and intercontinental transport and movement of food, goods, live animals and people ]",,,pending_verification
+movement,gho,indicator,xmart,2022_EV_6.2.16,2022_EV_6.2.16,"Are there legislation and/or regulation and policies to mitigate risks? [Transnational and intercontinental transport and movement of food, goods, live animals and people ]",,,pending_verification
+movies,gho,indicator,legacy,SA_0000001720,SA_0000001720,Restrictions on product placement in films/movies,,,pending_verification
+movies,gho,indicator,legacy,SA_0000001720_ARCHIVED,SA_0000001720_ARCHIVED,Restrictions on product placement in films/movies,,,pending_verification

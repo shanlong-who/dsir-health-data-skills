@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+prevalence,gho,indicator,xmart,TB_drs_rr_oth_r_prct,TB_drs_rr_oth_r_prct,"Prevalence additional drug resistance among RR-TB cases, including levofloxacin resistance, moxifloxacin resistance, any fluoroquinolone resistance, bedaquiline resistance and resistance to any fluoroquinolone and at least one other Group A drug.",,,pending_verification
+prevalence,gho,indicator,xmart,TB_drs_rr_prct,TB_drs_rr_prct,Prevalence of rifampicin resistance among new and retreated treated pulmonary TB cases (95%CI),,,pending_verification
+prevalence,gho,indicator,legacy,TB_drs_rr_prct,TB_drs_rr_prct,Prevalence of rifampicin resistance among pulmonary TB cases.,,,pending_verification
+prevalence,gho,indicator,xmart,TB_hr_rs_num,TB_hr_rs_num,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+prevalence,gho,indicator,xmart,TB_hr_rs_prct,TB_hr_rs_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+prevalence,gho,indicator,xmart,TB_ps_prev_agegrp_casetype_100k,TB_ps_prev_agegrp_casetype_100k,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by sex and casetype",,,pending_verification
+prevalence,gho,indicator,xmart,TB_ps_prev_bc_100k,TB_ps_prev_bc_100k,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population",,,pending_verification
+prevalence,gho,indicator,legacy,TB_ps_prev_bc_100k,TB_ps_prev_bc_100k,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population",,,pending_verification
+prevalence,gho,indicator,legacy,TB_ps_prev_bc_100k_byagegroup,TB_ps_prev_bc_100k_byagegroup,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by age group",,,pending_verification
+prevalence,gho,indicator,legacy,TB_ps_prev_bc_100k_byagegroup_sp,TB_ps_prev_bc_100k_byagegroup_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by age group",,,pending_verification
+prevalence,gho,indicator,legacy,TB_ps_prev_bc_100k_bysex,TB_ps_prev_bc_100k_bysex,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by sex.",,,pending_verification
+prevalence,gho,indicator,legacy,TB_ps_prev_bc_100k_bysex_sp,TB_ps_prev_bc_100k_bysex_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by sex.",,,pending_verification
+prevalence,gho,indicator,legacy,TB_ps_prev_bc_100k_sp,TB_ps_prev_bc_100k_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+prevalence,gho,indicator,xmart,TB_ps_prev_mf_rr,TB_ps_prev_mf_rr,"Male: Female prevalence rate ratio (bacteriologically confirmed, ≥15 years)",,,pending_verification
+prevalence,gho,indicator,xmart,TB_ps_prev_sp_100k,TB_ps_prev_sp_100k,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear-positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+prevalence,gho,indicator,legacy,TG_SYPHILISPREV_PERCENT,TG_SYPHILISPREV_PERCENT,Transgender: Syphilis prevalence (percent),,,pending_verification
+prevalence,gho,indicator,legacy,TOBACCO_0000000192,TOBACCO_0000000192,Prevalence of smoking any tobacco product among persons aged >= 15 years,,,pending_verification
+prevalence,gho,indicator,legacy,TOBACCO_0000000344,TOBACCO_0000000344,Prevalence of current tobacco use among adolescents aged 13-15 years,,,pending_verification
+prevalence,gho,indicator,legacy,TOBACCO_MPOWER_M1_PREVALENCE,TOBACCO_MPOWER_M1_PREVALENCE,"Tobacco Monitor: population-based national surveys, tobacco use and smoking, prevalence",,,pending_verification
+prevalence,gho,indicator,legacy,TOBACCO_MPOWER_M2_PREVALENCE,TOBACCO_MPOWER_M2_PREVALENCE,"Tobacco Monitor: population-based national surveys, smokeless tobacco or e-cigarettes, prevalence",,,pending_verification
+prevalence,gho,indicator,legacy,TOBACCO_MPOWER_M3_PREVALENCE,TOBACCO_MPOWER_M3_PREVALENCE,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking, prevalence",,,pending_verification
+prevalence,gho,indicator,legacy,TOBACCO_MPOWER_M4_PREVALENCE,TOBACCO_MPOWER_M4_PREVALENCE,"Tobacco Monitor: school-based national surveys, smokeless tobacco or e-cigarettes, prevalence",,,pending_verification
+prevalence,gho,indicator,legacy,UHC_NCD_NONELEVBP,UHC_NCD_NONELEVBP,Prevalence of non-elevated blood pressure (%),,,pending_verification
+prevalence,gho,indicator,legacy,UHC_TOBACCONO,UHC_TOBACCONO,Prevalence of non-use of tobacco,,,pending_verification
+prevalence,gho,indicator,legacy,VIOLENCE_CHILD_EMOTIONAL,VIOLENCE_CHILD_EMOTIONAL,Lifetime prevalence of child emotional abuse (%),,,pending_verification
+prevalence,gho,indicator,legacy,VIOLENCE_CHILD_NEGLECT,VIOLENCE_CHILD_NEGLECT,Lifetime prevalence of child physical neglect (%),,,pending_verification
+prevalence,gho,indicator,legacy,VIOLENCE_CHILD_PHYSICAL,VIOLENCE_CHILD_PHYSICAL,Lifetime prevalence of child physical abuse (%),,,pending_verification
+prevalence,gho,indicator,legacy,VIOLENCE_CHILD_SEXUAL,VIOLENCE_CHILD_SEXUAL,Lifetime prevalence of child sexual abuse (%),,,pending_verification
+prevalence,gho,indicator,xmart,WCAH_SUTB,WCAH_SUTB,Prevalence of current tobacco use among adolescents,,,pending_verification
+prevalence,gho,indicator,legacy,WHOSIS_000012,WHOSIS_000012,Prevalence of smoking any tobacco product among adults (&#8805;15 years) (%),,,pending_verification
+prevalence,gho,indicator,legacy,WHOSIS_000013,WHOSIS_000013,Prevalence of current tobacco use among adolescents (13-15 years) (%),,,pending_verification
+prevalence,gho,indicator,legacy,WHS10_6,WHS10_6,Number of national population surveys - HIV prevalence,,,pending_verification
+prevalence,gho,indicator,legacy,Yth_curr_cig_smoking,Yth_curr_cig_smoking,Prevalence of current cigarette smoking among adolescents (%),,,pending_verification
+prevalence,gho,indicator,legacy,Yth_curr_e-cig,Yth_curr_e-cig,Prevalence of current e-cigarette use among adolescents (%),,,pending_verification
+prevalence,gho,indicator,legacy,Yth_curr_smokeless,Yth_curr_smokeless,Prevalence of current smokeless tobacco use among adolescents (%),,,pending_verification
+prevalence,gho,indicator,legacy,Yth_curr_tob_smoking,Yth_curr_tob_smoking,Prevalence of current tobacco smoking among adolescents (%),,,pending_verification
+prevalence,gho,indicator,legacy,Yth_curr_tob_use,Yth_curr_tob_use,Prevalence of current tobacco use among adolescents (%),,,pending_verification
+prevalence,gho,indicator,legacy,Yth_daily_cig_smoking,Yth_daily_cig_smoking,Prevalence of daily cigarette smoking among adolescents (%),,,pending_verification
+prevalence,gho,indicator,legacy,Yth_daily_e-cig,Yth_daily_e-cig,Prevalence of daily e-cigarette use among adolescents (%),,,pending_verification
+prevalence,gho,indicator,legacy,Yth_daily_smokeless,Yth_daily_smokeless,Prevalence of daily smokeless tobacco use among adolescents (%),,,pending_verification
+prevalence,gho,indicator,legacy,Yth_daily_tob_smoking,Yth_daily_tob_smoking,Prevalence of daily tobacco smoking among adolescents (%),,,pending_verification
+prevalence,gho,indicator,legacy,Yth_daily_tob_use,Yth_daily_tob_use,Prevalence of daily tobacco use among adolescents (%),,,pending_verification
+prevalence,gho,indicator,legacy,Yth_nonsmoked_age_grp,Yth_nonsmoked_age_grp,Age range of latest youth prevalence survey (nonsmoked),,,pending_verification
+prevalence,gho,indicator,legacy,Yth_nonsmoked_national,Yth_nonsmoked_national,Representation of latest youth prevalence survey (nonsmoked),,,pending_verification
+prevalence,gho,indicator,legacy,Yth_nonsmoked_svy_title,Yth_nonsmoked_svy_title,Name of latest youth prevalence survey (nonsmoked),,,pending_verification
+prevalence,gho,indicator,legacy,Yth_nonsmoked_svy_yr,Yth_nonsmoked_svy_yr,Year of latest youth prevalence survey (nonsmoked),,,pending_verification
+prevalence,gho,indicator,legacy,cpmo,cpmo,Contraceptive prevalence - modern methods (%),,,pending_verification
+prevalence,gho,indicator,legacy,cpmt,cpmt,Contraceptive prevalence - modern and traditional methods (%),,,pending_verification
+prevalence,gho,indicator,legacy,obesewm,obesewm,"Obesity prevalence in non-pregnant women aged 15-49 years, BMI >= 30 (%)",,,pending_verification
+prevalence,gho,indicator,legacy,overwgt3,overwgt3,Overweight prevalence in children aged <three years (%),,,pending_verification
+prevalence,gho,indicator,legacy,overwgt5,overwgt5,Overweight prevalence in children aged <five years (%),,,pending_verification
+prevalence,gho,indicator,legacy,stunt3,stunt3,Stunting prevalence in children aged < 3 years (%),,,pending_verification
+prevalence,gho,indicator,legacy,stunt5,stunt5,Stunting prevalence in children aged < 5 years (%),,,pending_verification
+prevalence,gho,indicator,legacy,uweight3,uweight3,Underweight prevalence in children aged < 3 years (%),,,pending_verification
+prevalence,gho,indicator,legacy,uweight5,uweight5,Underweight prevalence in children aged < 5 years (%),,,pending_verification
+prevalence,gho,indicator,xmart,uwgt5,uwgt5,Underweight prevalence in children aged < 5 years (%) (Health inequality monitor),,,pending_verification
+prevalence,gho,indicator,legacy,wast3,wast3,Wasting prevalence in children aged < 3 years (%),,,pending_verification
+prevalence,gho,indicator,legacy,wast5,wast5,Wasting prevalence in children aged < 5 years (%),,,pending_verification
+prevalence,sdg,indicator,unsdg,2.1.1,2.1.1,Prevalence of undernourishment,,,pending_verification
+prevalence,sdg,indicator,unsdg,2.1.2,2.1.2,"Prevalence of moderate or severe food insecurity in the population, based on the Food Insecurity Experience Scale (FIES)",,,pending_verification
+prevalence,sdg,indicator,unsdg,2.2.1,2.2.1,Prevalence of stunting (height for age <-2 standard deviation from the median of the World Health Organization (WHO) Child Growth Standards) among children under 5 years of age,,,pending_verification
+prevalence,sdg,indicator,unsdg,2.2.2,2.2.2,"Prevalence of malnutrition (weight for height >+2 or <-2 standard deviation from the median of the WHO Child Growth Standards) among children under 5 years of age, by type (wasting and overweight)",,,pending_verification
+prevalence,sdg,indicator,unsdg,2.2.3,2.2.3,"Prevalence of anaemia in women aged 15 to 49 years, by pregnancy status (percentage)",,,pending_verification
+prevalence,sdg,indicator,unsdg,2.2.4,2.2.4,"Prevalence of minimum dietary diversity, by population group (children aged 6 to 23 months and non-pregnant women aged 15 to 49 years)",,,pending_verification

@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+assistance,gho,indicator,legacy,SDGODA02,SDGODA02,"Official development assistance for medical research and basic health sectors as a percentage of GNI (%), by donor country",,,pending_verification
+assistance,gho,indicator,xmart,SDGODAWS,SDGODAWS,Amount of water and sanitation related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+assistance,gho,indicator,legacy,SDGODAWS,SDGODAWS,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan (constant 2024 US$ millions),,,pending_verification
+assistance,gho,indicator,xmart,TB_ilo_vulnsocassist_prct,TB_ilo_vulnsocassist_prct,Vulnerable persons covered by social assistance,,,pending_verification
+assistance,sdg,indicator,unsdg,1.a.1,1.a.1,Total official development assistance grants that focus on poverty reduction as a share of the recipient country’s gross national income,,,pending_verification
+assistance,sdg,indicator,unsdg,10.b.1,10.b.1,"Total resource flows for development (e.g. official development assistance, foreign direct investment and other flows)",,,pending_verification
+assistance,sdg,indicator,unsdg,11.c.1,11.c.1,"Total official development assistance and other official flows in support of urban infrastructure or urban infrastructure projects, by sector",,,pending_verification
+assistance,sdg,indicator,unsdg,15.a.1,15.a.1,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,,,pending_verification
+assistance,sdg,indicator,unsdg,15.b.1,15.b.1,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,,,pending_verification
+assistance,sdg,indicator,unsdg,17.2.1,17.2.1,"Net official development assistance, total and to least developed countries, as a proportion of the Organization for Economic Cooperation and Development (OECD) Development Assistance Committee donors’ gross national income (GNI)",,,pending_verification
+assistance,sdg,indicator,unsdg,17.9.1,17.9.1,Dollar value of official development assistance committed to developing countries,,,pending_verification
+assistance,sdg,indicator,unsdg,2.a.2,2.a.2,Total official flows (official development assistance plus other official flows) to the agriculture sector,,,pending_verification
+assistance,sdg,indicator,unsdg,3.b.2,3.b.2,Total net official development assistance to medical research and basic health sectors,,,pending_verification
+assistance,sdg,indicator,unsdg,4.b.1,4.b.1,Volume of official development assistance flows for scholarships,,,pending_verification
+assistance,sdg,indicator,unsdg,6.a.1,6.a.1,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+assistance,sdg,indicator,unsdg,9.a.1,9.a.1,Total official international support (official development assistance plus other official flows) to infrastructure,,,pending_verification
+assistance,sdg,series,unsdg,DC_FTA_TOTAL,17.9.1,Total official development assistance (gross disbursement) for technical cooperation (millions of 2024 United States dollars),,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_BDVDL,15.a.1,"Total official development assistance for biodiversity, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_BDVDL,15.b.1,"Total official development assistance for biodiversity, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_BDVL,15.a.1,"Total official development assistance for biodiversity, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_BDVL,15.b.1,"Total official development assistance for biodiversity, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_LDCG,17.2.1,"Net official development assistance (ODA) to LDCs as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_LDCS,17.2.1,"Net official development assistance (ODA) to LDCs from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_LLDC,17.2.1,"Net official development assistance (ODA) to landlocked developing countries from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_LLDCG,17.2.1,"Net official development assistance (ODA) to landlocked developing countries as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_POVDLG,1.a.1,"Official development assistance grants for poverty reduction, by donor countries (percentage of GNI)",,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_POVG,1.a.1,Official development assistance grants for poverty reduction (percentage of GNI),,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_POVLG,1.a.1,"Official development assistance grants for poverty reduction, by recipient countries (percentage of GNI)",,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_SIDS,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_SIDSG,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_TOTG,17.2.1,"Net official development assistance (ODA) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_TOTGGE,17.2.1,"Official development assistance (ODA) as a percentage of OECD-DAC donors' GNI on grant equivalent basis, by donor countries (%)",,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_TOTL,17.2.1,"Net official development assistance (ODA) from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+assistance,sdg,series,unsdg,DC_ODA_TOTLGE,17.2.1,"Official development assistance (ODA) from OECD-DAC countries on grant equivalent basis, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+assistance,sdg,series,unsdg,DC_TOF_HLTHL,3.b.2,"Total official development assistance to medical research and basic health sectors, gross disbursement, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+assistance,sdg,series,unsdg,DC_TOF_HLTHNT,3.b.2,"Total official development assistance to medical research and basic health sectors, net disbursement, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+assistance,sdg,series,unsdg,DC_TOF_URBINFRA,11.c.1,Total official development assistance and other official flows in support of urban infrastructure or urban infrastructure projects (millions of constant 2023 United States dollars),,,pending_verification
+assistance,sdg,series,unsdg,DC_TOF_WASHL,6.a.1,"Total official development assistance (gross disbursement) for water supply and sanitation, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+assistance,sdg,series,unsdg,DC_TRF_TOTDL,10.b.1,"Total assistance for development, by donor countries (millions of current United States dollars)",,,pending_verification
+assistance,sdg,series,unsdg,DC_TRF_TOTL,10.b.1,"Total assistance for development, by recipient countries (millions of current United States dollars)",,,pending_verification
+assistance,sdg,series,unsdg,SI_COV_POOR,1.3.1,"[ILO] Proportion of poor population receiving social assistance cash benefit, by sex (%)",,,pending_verification
+assistance,sdg,series,unsdg,SI_COV_SOCAST,1.3.1,[World Bank] Proportion of population covered by social assistance programs (%),,,pending_verification
+assistance,sdg,series,unsdg,SI_COV_VULN,1.3.1,"[ILO] Proportion of vulnerable population receiving social assistance cash benefit, by sex (%)",,,pending_verification
+assistants,gho,indicator,legacy,HRH_05,HRH_05,Number of pharmaceutical technicians/assistants,,,pending_verification
+assistants,gho,indicator,legacy,HRH_10,HRH_10,Number of dental technicians/assistants,,,pending_verification
+assistants,gho,indicator,legacy,HRH_14,HRH_14,Number of laboratory technicians/assistants,,,pending_verification
+assistants,gho,indicator,legacy,HRH_17,HRH_17,Number of medical assistants,,,pending_verification
+assistants,gho,indicator,legacy,HWF_0012,HWF_0012,Dental Assistants and Therapists (number),,,pending_verification
+assistants,gho,indicator,legacy,HWF_0016,HWF_0016,Pharmaceutical Technicians and Assistants (number),,,pending_verification
+assistants,gho,indicator,legacy,HWF_0022,HWF_0022,Physiotherapy Technicians and Assistants (number),,,pending_verification
+assisted,gho,indicator,xmart,MN_19,MN_19,National policy/guideline on assisted vaginal delivery,,,pending_verification
+assistive,gho,indicator,xmart,AGE_GS_ASSISTDEV,AGE_GS_ASSISTDEV,Percentage of countries with legislation / regulations that provide older adults with access to assistive devices from the WHO Priority Assistive Products List,,,pending_verification
+assistive,gho,indicator,xmart,AGE_GS_FREEASSISTIVE,AGE_GS_FREEASSISTIVE,Percentage of countries that provide assistive devices and technologies free of charge in the public sector for older persons,,,pending_verification
+assistive,gho,indicator,xmart,ASSISTIVETECH_BARRIERAT,ASSISTIVETECH_BARRIERAT,Barriers to accessing assistive products (%),,,pending_verification
+assistive,gho,indicator,legacy,ASSISTIVETECH_BARRIERAT,ASSISTIVETECH_BARRIERAT,Barriers to accessing assistive products (%),,,pending_verification
+assistive,gho,indicator,xmart,ASSISTIVETECH_METNEED,ASSISTIVETECH_METNEED,Met need of assistive products as proportion of need (%),,,pending_verification
+assistive,gho,indicator,legacy,ASSISTIVETECH_METNEED,ASSISTIVETECH_METNEED,Prevalence of met need of assistive products (%),,,pending_verification
+assistive,gho,indicator,xmart,ASSISTIVETECH_PAYERSAT,ASSISTIVETECH_PAYERSAT,Funding for assistive products (%),,,pending_verification

@@ -1,0 +1,71 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+routine,gho,indicator,xmart,MN_30,MN_30,National policy/guideline recommends the timings of routine postnatal contacts for women or newborns,,,pending_verification
+routine,gho,indicator,legacy,ORALHEALTH_UHC_PREVENTIVE,ORALHEALTH_UHC_PREVENTIVE,Oral health interventions as part of health benefit packages: Routine and preventive oral health care,,,pending_verification
+routinely,gho,indicator,xmart,2022_AH_4.7.1.a,2022_AH_4.7.1.a,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Terrestrial animal isolates linked to animal disease.],,,pending_verification
+routinely,gho,indicator,xmart,2022_AH_4.7.1.b,2022_AH_4.7.1.b,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Zoonotic pathogenic bacteria (e.g. Salmonella spp. in terrestrial animals.],,,pending_verification
+routinely,gho,indicator,xmart,2022_AH_4.7.1.c,2022_AH_4.7.1.c,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Commensal isolates (e.g. E. coli for terrestrial animals)],,,pending_verification
+routinely,gho,indicator,xmart,2022_AH_4.7.1.d,2022_AH_4.7.1.d,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Specific resistance phenotypes (e.g. ESBL producing indicator E. coli obtained from healthy animals in key food producing species)],,,pending_verification
+routinely,gho,indicator,xmart,2022_AH_4.8.1.a,2022_AH_4.8.1.a,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Aquatic animal isolates linked to animal disease (e.g. Aeromonas spp.).,,,pending_verification
+routinely,gho,indicator,xmart,2022_AH_4.8.1.b,2022_AH_4.8.1.b,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Zoonotic pathogenic bacteria (e.g. Vibrio parahaemolyticus),,,pending_verification
+routinely,gho,indicator,xmart,2022_AH_4.8.1.c,2022_AH_4.8.1.c,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Commensal isolates (e.g. non-pathogenic Aeromonas hydrophila),,,pending_verification
+routinely,gho,indicator,legacy,GDO_q16x1x1_1,GDO_q16x1x1_1,Data sources used to routinely monitor people with dementia (Clinical records),,,pending_verification
+routinely,gho,indicator,legacy,GDO_q16x1x1_2,GDO_q16x1x1_2,Data sources used to routinely monitor people with dementia (Household surveys),,,pending_verification
+routinely,gho,indicator,legacy,GDO_q16x1x1_3,GDO_q16x1x1_3,Data sources used to routinely monitor people with dementia (Administrative data),,,pending_verification
+routinely,gho,indicator,legacy,GDO_q16x1x1_4,GDO_q16x1x1_4,Data sources used to routinely monitor people with dementia (Facility survey or records),,,pending_verification
+routinely,gho,indicator,legacy,GDO_q16x1x1_other,GDO_q16x1x1_other,Data sources used to routinely monitor people with dementia (Other),,,pending_verification
+routinely,gho,indicator,legacy,GDO_q16x1x2_1,GDO_q16x1x2_1,Electronic availability of data sources used to routinely monitor people with dementia,,,pending_verification
+routinely,gho,indicator,legacy,GDO_q16x1x2_2,GDO_q16x1x2_2,Data used to routinely monitor people with dementia can be disaggregated,,,pending_verification
+routinely,gho,indicator,legacy,GDO_q19x2,GDO_q19x2,Number of people with dementia involved in research routinely monitored,,,pending_verification
+rr,gho,indicator,legacy,TB_c_dst_rlt_new_pct,TB_c_dst_rlt_new_pct,New cases tested for RR-/MDR-TB (%),,,pending_verification
+rr,gho,indicator,legacy,TB_c_dst_rlt_ret_pct,TB_c_dst_rlt_ret_pct,Previously treated cases tested for RR-/MDR-TB (%),,,pending_verification
+rr,gho,indicator,legacy,TB_c_mdr_tsr,TB_c_mdr_tsr,Tuberculosis treatment success rate: RR-TB treatment (%),,,pending_verification
+rr,gho,indicator,xmart,TB_drs_risk_factors_or,TB_drs_risk_factors_or,"Risk factors associated with RR/MDR-TB, including treatment history, age, HIV status and sex",,,pending_verification
+rr,gho,indicator,xmart,TB_drs_rr_oth_r_prct,TB_drs_rr_oth_r_prct,"Prevalence additional drug resistance among RR-TB cases, including levofloxacin resistance, moxifloxacin resistance, any fluoroquinolone resistance, bedaquiline resistance and resistance to any fluoroquinolone and at least one other Group A drug.",,,pending_verification
+rr,gho,indicator,xmart,TB_fqr_num,TB_fqr_num,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+rr,gho,indicator,xmart,TB_fqr_prct,TB_fqr_prct,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+rr,gho,indicator,xmart,TB_outcome_rr_prct,TB_outcome_rr_prct,Percentage of RR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+rr,gho,indicator,xmart,TB_ppm_rr_cascade_num,TB_ppm_rr_cascade_num,Cascade of care for RR-TB (PPM),,,pending_verification
+rr,gho,indicator,xmart,TB_rr_care_cascade_num,TB_rr_care_cascade_num,Cascade of care for RR-TB,,,pending_verification
+rr,gho,indicator,xmart,TB_rr_dst_rlt_prct,TB_rr_dst_rlt_prct,TB_rr_dst_rlt_prct,,,pending_verification
+rr,gho,indicator,xmart,TB_rr_frqr_bdq_rlt_prct,TB_rr_frqr_bdq_rlt_prct,TB_rr_frqr_rlt_prct,,,pending_verification
+rr,gho,indicator,legacy,TB_rr_mdr,TB_rr_mdr,Confirmed cases of RR-/MDR-TB,,,pending_verification
+rr,gho,indicator,xmart,TB_rr_num,TB_rr_num,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+rr,gho,indicator,xmart,TB_rr_prct,TB_rr_prct,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+rr,gho,indicator,xmart,TB_xdr_num,TB_xdr_num,"Number of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+rr,gho,indicator,xmart,TB_xdr_prct,TB_xdr_prct,"P of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+rs_1845,gho,indicator,legacy,RS_1845,RS_1845,Population,,,pending_verification
+rs_193,gho,indicator,legacy,RS_193,RS_193,Income level,,,pending_verification
+rs_194,gho,indicator,legacy,RS_194,RS_194,Number of registered vehicles,,,pending_verification
+rs_196,gho,indicator,legacy,RS_196,RS_196,Estimated number of road traffic deaths,,,pending_verification
+rs_198,gho,indicator,xmart,RS_198,RS_198,Road traffic mortality rate (per 100 000 population),,,pending_verification
+rs_198,gho,indicator,legacy,RS_198,RS_198,Estimated road traffic death rate (per 100 000 population),,,pending_verification
+rs_204,gho,indicator,legacy,RS_204,RS_204,Existence of a national drink-driving law,,,pending_verification
+rs_205,gho,indicator,legacy,RS_205,RS_205,Definition of drink-driving by BAC,,,pending_verification
+rs_207,gho,indicator,legacy,RS_207,RS_207,Blood Alcohol Concentration (BAC) limit for drivers,,,pending_verification
+rs_208,gho,indicator,legacy,RS_208,RS_208,Attribution of road traffic deaths to alcohol (%),,,pending_verification
+rs_209,gho,indicator,legacy,RS_209,RS_209,Existence of a national seat-belt law,,,pending_verification
+rs_210,gho,indicator,legacy,RS_210,RS_210,Applicability of seat-belt law to all occupants,,,pending_verification
+rs_212,gho,indicator,legacy,RS_212,RS_212,Seat-belt wearing rate (%),,,pending_verification
+rs_213,gho,indicator,legacy,RS_213,RS_213,Existence of a national child-restraint law,,,pending_verification
+rs_214,gho,indicator,legacy,RS_214,RS_214,Existence of national speed limits,,,pending_verification
+rs_217,gho,indicator,legacy,RS_217,RS_217,Maximum speed limits,,,pending_verification
+rs_219,gho,indicator,legacy,RS_219,RS_219,Applicability of national motorcycle helmet law to all occupants,,,pending_verification
+rs_223_bis,gho,indicator,legacy,RS_223_BIS,RS_223_BIS,Law requires helmet to be fastened,,,pending_verification
+rs_225,gho,indicator,legacy,RS_225,RS_225,Existence of a road safety lead agency,,,pending_verification
+rs_228,gho,indicator,legacy,RS_228,RS_228,Existence of a national road safety strategy,,,pending_verification
+rs_229,gho,indicator,legacy,RS_229,RS_229,Availability of funding for national road safety strategy,,,pending_verification
+rs_237,gho,indicator,legacy,RS_237,RS_237,Existence of a formal pre-hospital care system,,,pending_verification
+rs_238,gho,indicator,legacy,RS_238,RS_238,Existence of a universal access telephone number for pre-hospital care,,,pending_verification
+rs_242,gho,indicator,legacy,RS_242,RS_242,Vehicle standards,,,pending_verification
+rs_246,gho,indicator,legacy,RS_246,RS_246,Distribution of road traffic deaths by type of road user (%),,,pending_verification
+rs_576,gho,indicator,legacy,RS_576,RS_576,Gross national income per capita (Atlas method),,,pending_verification
+rsud_1,gho,indicator,legacy,RSUD_1,RSUD_1,"Point prevalence (%), alcohol use disorders, 15+ years",,,pending_verification
+rsud_10,gho,indicator,legacy,RSUD_10,RSUD_10,National survey on substance use among children and adolescents,,,pending_verification
+rsud_100,gho,indicator,legacy,RSUD_100,RSUD_100,Government unit/official responsible for prevention for substance use,,,pending_verification
+rsud_11,gho,indicator,legacy,RSUD_11,RSUD_11,Data on substance use disorders disseminated in national annual reports,,,pending_verification
+rsud_110,gho,indicator,legacy,RSUD_110,RSUD_110,Ministry/office that takes primary responsibility for prevention for substance use,,,pending_verification
+rsud_12,gho,indicator,legacy,RSUD_12,RSUD_12,Substance use policy at the national level,,,pending_verification
+rsud_120,gho,indicator,legacy,RSUD_120,RSUD_120,Five years change in international cooperation for prevention for substance use,,,pending_verification
+rsud_13,gho,indicator,legacy,RSUD_13,RSUD_13,"Substance use policy at the national level, level of integration",,,pending_verification
+rsud_130,gho,indicator,legacy,RSUD_130,RSUD_130,Government unit/official responsible for treatment of substance use disorders,,,pending_verification
+rsud_14,gho,indicator,legacy,RSUD_14,RSUD_14,Policy documents on the pharmacological treatment of substance use disorders,,,pending_verification

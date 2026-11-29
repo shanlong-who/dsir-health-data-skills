@@ -1,0 +1,73 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+number,gho,indicator,legacy,GASPTIESC,GASPTIESC,Number of isolates tested for extended-spectrum cephalosporins,,,pending_verification
+number,gho,indicator,legacy,GASP_ISOLATESTESTED_NUMBER,GASP_ISOLATESTESTED_NUMBER,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials testing in Neisseria gonorrhoea isolates (WHO-GASP) (number),,,pending_verification
+number,gho,indicator,legacy,GDO_q12x2x1x3,GDO_q12x2x1x3,Estimated number of dementia carers receiving training and education,,,pending_verification
+number,gho,indicator,legacy,GDO_q12x2x2x3,GDO_q12x2x2x3,Estimated number of dementia carers receiving psycho-social supports,,,pending_verification
+number,gho,indicator,legacy,GDO_q12x2x3x3,GDO_q12x2x3x3,Estimated number of dementia carers receiving respite care,,,pending_verification
+number,gho,indicator,legacy,GDO_q12x2x4x3,GDO_q12x2x4x3,Estimated number of dementia carers receiving information on legal rights,,,pending_verification
+number,gho,indicator,legacy,GDO_q12x2x5x3,GDO_q12x2x5x3,Estimated number of dementia carers receiving financial benefits/social protection,,,pending_verification
+number,gho,indicator,legacy,GDO_q19x2,GDO_q19x2,Number of people with dementia involved in research routinely monitored,,,pending_verification
+number,gho,indicator,legacy,GDO_q19x3x1_1,GDO_q19x3x1_1,Number of investigational pharmaceutical trials for dementia,,,pending_verification
+number,gho,indicator,legacy,GDO_q20,GDO_q20,Total number of published dementia research output,,,pending_verification
+number,gho,indicator,legacy,GDO_q6x1_2,GDO_q6x1_2,"Number of neurologists (per 100,000)",,,pending_verification
+number,gho,indicator,legacy,GDO_q6x1_3,GDO_q6x1_3,"Number of geriatricians or psychogeriatricians (per 100,000)",,,pending_verification
+number,gho,indicator,legacy,GDO_q8x5_2,GDO_q8x5_2,Estimated number of people receiving behaviour and psychological management services in community for dementia,,,pending_verification
+number,gho,indicator,legacy,GDO_q8x5_3,GDO_q8x5_3,Estimated number of people receiving psychosocial and rehabilitation services in community for dementia,,,pending_verification
+number,gho,indicator,legacy,GDO_q8x5_4,GDO_q8x5_4,Estimated number of people receiving activities of daily living support services in community for dementia,,,pending_verification
+number,gho,indicator,legacy,GDO_q8x5_5,GDO_q8x5_5,Estimated number of people receiving palliative and end-of-life care services in community for dementia,,,pending_verification
+number,gho,indicator,legacy,GDO_q8x5_6,GDO_q8x5_6,Estimated number of people with dementia receiving social and financial protection for dementia,,,pending_verification
+number,gho,indicator,legacy,GDO_q9x2_4,GDO_q9x2_4,Estimated number of people with dementia living in residential long-term care,,,pending_verification
+number,gho,indicator,legacy,GDO_q9x5_2,GDO_q9x5_2,Estimated number of people with dementia receiving services at outpatient health centre,,,pending_verification
+number,gho,indicator,legacy,GDO_q9x6_2,GDO_q9x6_2,Estimated number of people with dementia receiving services at outpatient social centre,,,pending_verification
+number,gho,indicator,xmart,GS_SG_PLN_MSTKSDG,GS_SG_PLN_MSTKSDG,Number of countries reporting progress in multistakeholder development effectiveness monitoring frameworks that support the achievement of the SDGs (SDG 17.16.1),,,pending_verification
+number,gho,indicator,xmart,HBV_TEST_AND_TREAT_CASCADE_VOLTRON,HBV_TEST_AND_TREAT_CASCADE_VOLTRON,Hepatitis testing and treatment cascade (number),,,pending_verification
+number,gho,indicator,legacy,HEPATITIS_HBV_DEATHS_NUM,HEPATITIS_HBV_DEATHS_NUM,Deaths caused by chronic hepatitis B (HBV) infection (number),,,pending_verification
+number,gho,indicator,legacy,HEPATITIS_HBV_DIAGNOSED_NUM,HEPATITIS_HBV_DIAGNOSED_NUM,Chronic hepatitis B (HBV) infected persons diagnosed (number),,,pending_verification
+number,gho,indicator,legacy,HEPATITIS_HBV_INFECTIONS_NEW_NUM,HEPATITIS_HBV_INFECTIONS_NEW_NUM,New chronic hepatitis B (HBV) infections (number),,,pending_verification
+number,gho,indicator,legacy,HEPATITIS_HBV_LIVINGWITH_NUM,HEPATITIS_HBV_LIVINGWITH_NUM,People living with chronic hepatitis B (HBV) (number),,,pending_verification
+number,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_NUM,HEPATITIS_HBV_TREATMENT_NUM,Persons on chronic hepatitis B (HBV) treatment (number),,,pending_verification
+number,gho,indicator,legacy,HEPATITIS_HCV_DEATHS_NUM,HEPATITIS_HCV_DEATHS_NUM,Deaths caused by chronic hepatitis C (HCV) infection (number),,,pending_verification
+number,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,"Chronic hepatitis C (HCV) infected persons diagnosed, including cured (number)",,,pending_verification
+number,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSED_NUM,HEPATITIS_HCV_DIAGNOSED_NUM,Chronic hepatitis C (HCV) infected persons diagnosed (number),,,pending_verification
+number,gho,indicator,legacy,HEPATITIS_HCV_INFECTIONS_NEW_NUM,HEPATITIS_HCV_INFECTIONS_NEW_NUM,New chronic hepatitis C (HCV) infections (number),,,pending_verification
+number,gho,indicator,legacy,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,People living with chronic hepatitis C (HCV) including cured (all ages) (adjusted number),,,pending_verification
+number,gho,indicator,legacy,HEPATITIS_HCV_LIVINGWITH_NUM,HEPATITIS_HCV_LIVINGWITH_NUM,People living with chronic hepatitis C (HCV) (number),,,pending_verification
+number,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_NUM,HEPATITIS_HCV_TREATMENT_CUM_NUM,"Persons on chronic hepatitis C (HCV) treatment, cumulative (number)",,,pending_verification
+number,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_INITIATED_NUM,HEPATITIS_HCV_TREATMENT_INITIATED_NUM,Persons initiated chronic hepatitis C(HCV) treatment (number),,,pending_verification
+number,gho,indicator,legacy,HEP_TEST_TREAT_NUM_VOLTRON,HEP_TEST_TREAT_NUM_VOLTRON,Hepatitis testing and treatment indicator (number),,,pending_verification
+number,gho,indicator,xmart,HIV_0000000001,HIV_0000000001,Estimated number of people (all ages) living with HIV,,,pending_verification
+number,gho,indicator,legacy,HIV_0000000001,HIV_0000000001,Estimated number of people (all ages) living with HIV,,,pending_verification
+number,gho,indicator,xmart,HIV_0000000006,HIV_0000000006,Number of people dying from HIV-related causes,,,pending_verification
+number,gho,indicator,legacy,HIV_0000000006,HIV_0000000006,Number of people dying from HIV-related causes,,,pending_verification
+number,gho,indicator,legacy,HIV_0000000007,HIV_0000000007,"Testing and counselling facilities, reported number",,,pending_verification
+number,gho,indicator,legacy,HIV_0000000008,HIV_0000000008,"Testing and counselling facilities, estimated number per 100 000 adult population",,,pending_verification
+number,gho,indicator,legacy,HIV_0000000009,HIV_0000000009,Reported number of people receiving antiretroviral therapy,,,pending_verification
+number,gho,indicator,legacy,HIV_0000000011,HIV_0000000011,Reported number of children receiving antiretroviral therapy,,,pending_verification
+number,gho,indicator,legacy,HIV_0000000012,HIV_0000000012,"Reported number of children receiving antiretroviral therapy, month and year of report",,,pending_verification
+number,gho,indicator,legacy,HIV_0000000015,HIV_0000000015,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+number,gho,indicator,legacy,HIV_0000000016,HIV_0000000016,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+number,gho,indicator,legacy,HIV_0000000020,HIV_0000000020,Estimated number of pregnant women living with HIV,,,pending_verification
+number,gho,indicator,legacy,HIV_0000000021,HIV_0000000021,Estimated number of pregnant women living with HIV needing antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+number,gho,indicator,legacy,HIV_0000000022,HIV_0000000022,Estimated number of people eligible for antiretroviral therapy according to 2010 guidelines,,,pending_verification
+number,gho,indicator,legacy,HIV_0000000023,HIV_0000000023,Estimated number of children needing antiretroviral therapy based on WHO methods,,,pending_verification
+number,gho,indicator,xmart,HIV_0000000026,HIV_0000000026,Number of new HIV infections,,,pending_verification
+number,gho,indicator,legacy,HIV_0000000026,HIV_0000000026,Number of new HIV infections,,,pending_verification
+number,gho,indicator,legacy,HIV_0000000027,HIV_0000000027,"HIV tests performed where results were received by a person (testing volume), reported number",,,pending_verification
+number,gho,indicator,legacy,HIV_0000000028,HIV_0000000028,"HIV tests performed where results were received by a person (testing volume), estimated number per 1000 population",,,pending_verification
+number,gho,indicator,legacy,HIV_CONDOMSDIST_NUM,HIV_CONDOMSDIST_NUM,Annual number of condoms distributed,,,pending_verification
+number,gho,indicator,legacy,HRH_01,HRH_01,Number of nursing personnel,,,pending_verification
+number,gho,indicator,legacy,HRH_02,HRH_02,Number of physicians,,,pending_verification
+number,gho,indicator,legacy,HRH_03,HRH_03,Number of midwifery personnel,,,pending_verification
+number,gho,indicator,legacy,HRH_04,HRH_04,Number of pharmacists,,,pending_verification
+number,gho,indicator,legacy,HRH_05,HRH_05,Number of pharmaceutical technicians/assistants,,,pending_verification
+number,gho,indicator,legacy,HRH_06,HRH_06,Number of community health workers,,,pending_verification
+number,gho,indicator,legacy,HRH_07,HRH_07,Number of traditional birth attendants,,,pending_verification
+number,gho,indicator,legacy,HRH_08,HRH_08,Number of radiographers,,,pending_verification
+number,gho,indicator,legacy,HRH_09,HRH_09,Number of other health workers,,,pending_verification
+number,gho,indicator,legacy,HRH_10,HRH_10,Number of dental technicians/assistants,,,pending_verification
+number,gho,indicator,legacy,HRH_11,HRH_11,Number of health management & support workers,,,pending_verification
+number,gho,indicator,legacy,HRH_12,HRH_12,Number of environment and public health workers,,,pending_verification
+number,gho,indicator,legacy,HRH_13,HRH_13,Number of laboratory scientists,,,pending_verification
+number,gho,indicator,legacy,HRH_14,HRH_14,Number of laboratory technicians/assistants,,,pending_verification
+number,gho,indicator,legacy,HRH_15,HRH_15,Number of dentists,,,pending_verification
+number,gho,indicator,legacy,HRH_16,HRH_16,Number of traditional medicine practitioners,,,pending_verification

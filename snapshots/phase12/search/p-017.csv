@@ -1,0 +1,69 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+period,gho,indicator,xmart,TB_prevtx_cmplt_prct,TB_prevtx_cmplt_prct,Percentage of household contacts (or all close contacts) who completed TB preventive treatment during the reporting period,,,pending_verification
+period,gho,indicator,legacy,TOBACCO_MPOWER_R_TAXREVENUELATEST,TOBACCO_MPOWER_R_TAXREVENUELATEST,"Tobacco Raise taxes: Annual tax revenues from tobacco products, latest reporting period",,,pending_verification
+period,gho,indicator,legacy,TOBACCO_MPOWER_R_TAXREVENUEPREVIOUS,TOBACCO_MPOWER_R_TAXREVENUEPREVIOUS,"Tobacco Raise taxes: Annual tax revenues from tobacco products, previous reporting period",,,pending_verification
+periodontal,ghe,cause,xmart,1490,1490,Periodontal disease,,,pending_verification
+periodontal,gho,indicator,legacy,ORALHEALTH_SEVEREPERIODONTALDISEASE,ORALHEALTH_SEVEREPERIODONTALDISEASE,Prevalence of severe periodontal disease in people 15+ year (%),,,pending_verification
+permanent,gho,indicator,legacy,ORALHEALTH_UNTREATEDCARIESPERMANENT,ORALHEALTH_UNTREATEDCARIESPERMANENT,Prevalence of untreated caries of permanent teeth in people 5+ years (%),,,pending_verification
+permanent,sdg,series,unsdg,EN_LKRV_PWAC,6.6.1,Lakes and rivers permanent water area change (%),,,pending_verification
+permanent,sdg,series,unsdg,EN_LKRV_PWAN,6.6.1,Lakes and rivers permanent water area (square kilometres),,,pending_verification
+permanent,sdg,series,unsdg,EN_LKRV_PWAP,6.6.1,Lakes and rivers permanent water area (% of total land area),,,pending_verification
+permanent,sdg,series,unsdg,SG_DMK_PARLCC_JC,16.7.1,"Number of chairs of permanent committees, by age sex and focus of the committee, Joint Committees",,,pending_verification
+permanent,sdg,series,unsdg,SG_DMK_PARLCC_LC,16.7.1,"Number of chairs of permanent committees, by age sex and focus of the committee, Lower Chamber or Unicameral",,,pending_verification
+permanent,sdg,series,unsdg,SG_DMK_PARLCC_UC,16.7.1,"Number of chairs of permanent committees, by age sex and focus of the committee, Upper Chamber",,,pending_verification
+persistence,gho,indicator,legacy,SE_PRM_PRSL_ZS,SE_PRM_PRSL_ZS,Persistence to last grade of primary (% of cohort),,,pending_verification
+person,gho,indicator,xmart,AD_15,AD_15,At least one designated full-time person for the national adolescent health/well-being programme,,,pending_verification
+person,gho,indicator,xmart,AGE_GS_ONLINETRANCARE,AGE_GS_ONLINETRANCARE,Percentage of countries with programmes (in-person or online) available for caregivers of older persons,,,pending_verification
+person,gho,indicator,legacy,HIV_0000000027,HIV_0000000027,"HIV tests performed where results were received by a person (testing volume), reported number",,,pending_verification
+person,gho,indicator,legacy,HIV_0000000028,HIV_0000000028,"HIV tests performed where results were received by a person (testing volume), estimated number per 1000 population",,,pending_verification
+person,gho,indicator,legacy,HIV_0000000029,HIV_0000000029,"HIV tests performed where results were received by a person (testing volume), reporting period",,,pending_verification
+person,gho,indicator,legacy,LIFE_0000000033,LIFE_0000000033,nLx - person-years lived between ages x and x+n,,,pending_verification
+person,gho,indicator,legacy,LIFE_0000000034,LIFE_0000000034,Tx - person-years lived above age x,,,pending_verification
+person,gho,indicator,legacy,ORALHEALTH_FLUORIDETOOTHPHASTE_LABOURDAYS,ORALHEALTH_FLUORIDETOOTHPHASTE_LABOURDAYS,Number of labour days needed to buy annual supply of fluoride toothpaste per person,,,pending_verification
+person,sdg,indicator,unsdg,8.2.1,8.2.1,Annual growth rate of real GDP per employed person,,,pending_verification
+person,sdg,series,unsdg,SL_EMP_PCAP,8.2.1,Annual growth rate of real GDP per employed person (%),,,pending_verification
+personal,gho,indicator,legacy,GDO_q6x2_6,GDO_q6x2_6,Inclusion of basic dementia competencies in training of personal support workers,,,pending_verification
+personal,gho,indicator,legacy,GOE_Q174,GOE_Q174,Which allows for the sharing of personal and health data between research entities,,,pending_verification
+personal,gho,indicator,legacy,HRH_18,HRH_18,Number of personal care workers,,,pending_verification
+personally,gho,indicator,legacy,GOE_Q170,GOE_Q170,To protect privacy of personally identifiable data of individuals irrespective of whether it is paper or digital format,,,pending_verification
+personally,sdg,indicator,unsdg,10.3.1,10.3.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+personally,sdg,indicator,unsdg,16.b.1,16.b.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+personnel,gho,indicator,legacy,GDO_q6x2_4,GDO_q6x2_4,Inclusion of basic dementia competencies in training of pharmaceutical personnel,,,pending_verification
+personnel,gho,indicator,legacy,HRH_01,HRH_01,Number of nursing personnel,,,pending_verification
+personnel,gho,indicator,legacy,HRH_03,HRH_03,Number of midwifery personnel,,,pending_verification
+personnel,gho,indicator,legacy,HRH_19,HRH_19,Number of pharmaceutical personnel,,,pending_verification
+personnel,gho,indicator,legacy,HRH_21,HRH_21,Number of dentistry personnel,,,pending_verification
+personnel,gho,indicator,legacy,HRH_24,HRH_24,Number of nursing and midwifery personnel,,,pending_verification
+personnel,gho,indicator,legacy,HRH_25,HRH_25,Pharmaceutical personnel density (per 1000 population),,,pending_verification
+personnel,gho,indicator,legacy,HRH_28,HRH_28,Dentistry personnel density (per 1000 population),,,pending_verification
+personnel,gho,indicator,legacy,HRH_33,HRH_33,Nursing and midwifery personnel density (per 1000 population),,,pending_verification
+personnel,gho,indicator,xmart,HWF_0006,HWF_0006,Density of nursing and midwifery personnel (per 10 000 population),,,pending_verification
+personnel,gho,indicator,legacy,HWF_0006,HWF_0006,"Nursing and midwifery personnel (per 10,000)",,,pending_verification
+personnel,gho,indicator,legacy,HWF_0007,HWF_0007,Nursing and midwifery personnel (number),,,pending_verification
+personnel,gho,indicator,legacy,HWF_0008,HWF_0008,Nursing personnel (number),,,pending_verification
+personnel,gho,indicator,legacy,HWF_0009,HWF_0009,Midwifery personnel (number),,,pending_verification
+personnel,gho,indicator,xmart,HWF_0010,HWF_0010,Density of dentistry personnel (per 10 000 population),,,pending_verification
+personnel,gho,indicator,xmart,HWF_0014,HWF_0014,Density of pharmaceutical personnel (per 10 000 population),,,pending_verification
+personnel,gho,indicator,legacy,HWF_0026,HWF_0026,Nursing personnel (%),,,pending_verification
+personnel,gho,indicator,xmart,MDG_0000000025,MDG_0000000025,Proportion of births attended by skilled health personnel (%),,,pending_verification
+personnel,gho,indicator,legacy,MDG_0000000025,MDG_0000000025,Births attended by skilled health personnel (%),,,pending_verification
+personnel,gho,indicator,legacy,MDG_0000000025_AGE1519,MDG_0000000025_AGE1519,"Births attended by skilled health personnel, among girls aged 15-19 (%)",,,pending_verification
+personnel,gho,indicator,xmart,MIDWIFERY,MIDWIFERY,"Midwifery personnel (per 10,000)",,,pending_verification
+personnel,gho,indicator,legacy,WHS6_123,WHS6_123,Number of dentistry personnel,,,pending_verification
+personnel,gho,indicator,legacy,WHS6_127,WHS6_127,Number of nursing and midwifery personnel,,,pending_verification
+personnel,gho,indicator,legacy,WHS6_144,WHS6_144,Dentistry personnel density (per 10 000 population),,,pending_verification
+personnel,gho,indicator,legacy,WHS6_148,WHS6_148,Nursing and midwifery personnel density (per 10 000 population),,,pending_verification
+personnel,gho,indicator,legacy,WHS6_517,WHS6_517,Number of pharmaceutical personnel,,,pending_verification
+personnel,gho,indicator,legacy,WHS6_519,WHS6_519,Density of pharmaceutical personnel (per 10 000 population),,,pending_verification
+personnel,gho,indicator,legacy,sba,sba,Births attended by skilled health personnel (in the two or three years preceding the survey) (%),,,pending_verification
+personnel,gho,indicator,legacy,sba5,sba5,Births attended by skilled health personnel (in the five years preceding the survey) (%),,,pending_verification
+personnel,sdg,indicator,unsdg,16.10.1,16.10.1,"Number of verified cases of killing, kidnapping, enforced disappearance, arbitrary detention and torture of journalists, associated media personnel, trade unionists and human rights advocates in the previous 12 months",,,pending_verification
+personnel,sdg,indicator,unsdg,3.1.2,3.1.2,Proportion of births attended by skilled health personnel,,,pending_verification
+personnel,sdg,series,unsdg,SH_STA_BRTC,3.1.2,Proportion of births attended by skilled health personnel (%),sba,,published
+persons,gho,indicator,xmart,AGE_GS_FREEASSISTIVE,AGE_GS_FREEASSISTIVE,Percentage of countries that provide assistive devices and technologies free of charge in the public sector for older persons,,,pending_verification
+persons,gho,indicator,xmart,AGE_GS_FREEPHARM,AGE_GS_FREEPHARM,Percentage of countries that provide pharmaceutical products and/or other medical supplies free of charge in the public sector for older persons,,,pending_verification
+persons,gho,indicator,xmart,AGE_GS_HUMANLEGAL,AGE_GS_HUMANLEGAL,"Percentage of countries with specific legal, administrative, or other effective remedies (anti-discrimination body; national human rights institution) to older persons who have been subject to discrimination",,,pending_verification
+persons,gho,indicator,xmart,AGE_GS_HUMANMECHANI,AGE_GS_HUMANMECHANI,Percentage of countries with human rights mechanisms dedicated to the promotion and protection of the rights of older persons,,,pending_verification
+persons,gho,indicator,xmart,AGE_GS_INCOMEGEN,AGE_GS_INCOMEGEN,Percentage of countries that implemented actions to support income generation activities for older persons,,,pending_verification
+persons,gho,indicator,xmart,AGE_GS_INDDATA,AGE_GS_INDDATA,"Percentage of countries with cross-sectional, nationally representative, publicly available and anonymous individual level data on older persons and their health status and needs collected since 2010",,,pending_verification
+persons,gho,indicator,xmart,AGE_GS_ONLINETRANCARE,AGE_GS_ONLINETRANCARE,Percentage of countries with programmes (in-person or online) available for caregivers of older persons,,,pending_verification

@@ -1,0 +1,52 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+lost,gho,indicator,legacy,SA_0000001843,SA_0000001843,"Alcohol-attributable DALYs lost from all causes (all ages), (number)",,,pending_verification
+lost,gho,indicator,xmart,TB_outcome_all_prct,TB_outcome_all_prct,Percentage of all TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+lost,gho,indicator,xmart,TB_outcome_prexdr_prct,TB_outcome_prexdr_prct,Percentage of pre-XDR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+lost,gho,indicator,xmart,TB_outcome_rr_prct,TB_outcome_rr_prct,Percentage of RR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+lost,gho,indicator,xmart,TB_outcome_tbhiv_prct,TB_outcome_tbhiv_prct,Percentage of TB/HIV patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+lost,gho,indicator,legacy,WHS2_126,WHS2_126,Distribution of years of life lost by major cause group,,,pending_verification
+lost,gho,indicator,legacy,WHS2_174,WHS2_174,Distribution of years of life lost by broader causes (%) - Injuries,,,pending_verification
+low,gho,indicator,legacy,LBW_NUMBER,LBW_NUMBER,Low birth weight number (in thousands),,,pending_verification
+low,gho,indicator,xmart,LBW_PREVALENCE,LBW_PREVALENCE,Low birthweight (% newborns who weigh <2.5kg),,,pending_verification
+low,gho,indicator,legacy,LBW_PREVALENCE,LBW_PREVALENCE,Low birth weight prevalence (%),,,pending_verification
+low,gho,indicator,xmart,MN_39,MN_39,National policy/guideline on management of low birthweight and preterm newborns,,,pending_verification
+low,gho,indicator,xmart,MN_40,MN_40,National policy/guideline that recommends pre-term/low birthweight newborns should be fed breastmilk,,,pending_verification
+low,gho,indicator,legacy,SA_0000001432,SA_0000001432,"Age-standardized DALYs, prematurity and low birth rate, per 100,000",,,pending_verification
+low,gho,indicator,legacy,SA_0000001451,SA_0000001451,"Age-standardized death rates, prematurity and low birth rate, per 100,000",,,pending_verification
+low,gho,indicator,legacy,SA_0000001816,SA_0000001816,Tax incentives for production low/no alcohol content beer,,,pending_verification
+low,gho,indicator,legacy,WHOSIS_000005,WHOSIS_000005,Low-birth-weight newborns (%),,,pending_verification
+low,sdg,series,unsdg,EN_LGHG_STR,13.2.1,Number of countries with long-term low greenhouse gas emission development strategies (Number),,,pending_verification
+low,sdg,series,unsdg,EN_LGHG_STR_DV,13.b.1,Number of least developed countries and small island developing States with long-term low greenhouse gas emission development strategies (Number),,,pending_verification
+low,sdg,series,unsdg,ER_H2O_RURP,6.b.1,"Countries with users/communities participating in planning programs in rural drinking-water supply, by level of participation (3 = High; 2 = Moderate; 1 = Low; 0 = NA)",,,pending_verification
+low,sdg,series,unsdg,ER_WAT_PART,6.b.1,"Countries with users/communities participating in planning programs in water resources planning and management, by level of participation (3 = High; 2 = Moderate; 1 = Low; 0 = NA)",,,pending_verification
+low,sdg,series,unsdg,SE_TOT_SESPI,4.5.1,Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+lower,ghe,cause,xmart,390,390,Lower respiratory infections,,,pending_verification
+lower,gho,indicator,xmart,AGE_BACKPAIN,AGE_BACKPAIN,Prevalence of lower back pain in older people,,,pending_verification
+lower,gho,indicator,legacy,SE_LSC_MATH,SE_LSC_MATH,Proportion of children at the end of lower secondary achieving at least a minimum proficiency level in mathematics (%),,,pending_verification
+lower,gho,indicator,legacy,SE_LSC_RDNG,SE_LSC_RDNG,Proportion of children at the end of lower secondary achieving at least a minimum proficiency level in reading (%),,,pending_verification
+lower,gho,indicator,legacy,TAXBEV_VATSPECIAL_LOHI,TAXBEV_VATSPECIAL_LOHI,Special VAT is lower or higher than standard VAT,,,pending_verification
+lower,sdg,indicator,unsdg,4.1.1,4.1.1,"Proportion of children and young people (a) in grades 2/3; (b) at the end of primary; and (c) at the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex",,,pending_verification
+lower,sdg,indicator,unsdg,4.1.2,4.1.2,"Completion rate (primary education, lower secondary education, upper secondary education)",,,pending_verification
+lower,sdg,series,unsdg,SG_DMK_JDC_LWR,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Lower Courts (ratio)",,,pending_verification
+lower,sdg,series,unsdg,SG_DMK_PARLCC_LC,16.7.1,"Number of chairs of permanent committees, by age sex and focus of the committee, Lower Chamber or Unicameral",,,pending_verification
+lower,sdg,series,unsdg,SG_DMK_PARLMP_LC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+lower,sdg,series,unsdg,SG_DMK_PARLMP_UC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+lower,sdg,series,unsdg,SG_DMK_PARLSP_LC,16.7.1,"Number of speakers in parliament, by age and sex , Lower Chamber or Unicameral",,,pending_verification
+lower,sdg,series,unsdg,SG_DMK_PARLYTHN_LC,16.7.1,"Number of youth in parliament, Lower Chamber or Unicameral (Number)",,,pending_verification
+lower,sdg,series,unsdg,SG_DMK_PARLYTHP_LC,16.7.1,"Proportion of youth in parliament, Lower Chamber or Unicameral (%)",,,pending_verification
+lower,sdg,series,unsdg,SG_DMK_PARLYTHR_LC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+lower,sdg,series,unsdg,SG_DMK_PARLYTHR_UC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+lower,sdg,series,unsdg,SG_SCP_PROCN_LS,12.7.1,Number of countries implementing sustainable public procurement policies and action plans at lower subnational level by level of implementation (1 = YES; 0 = NO),,,pending_verification
+lowest,gho,indicator,legacy,TB_cc_prct_Q1,TB_cc_prct_Q1,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q1 (lowest) income or expenditure quantile.,,,pending_verification
+lowest,sdg,series,unsdg,ER_REG_SSFRAR,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries (level of implementation: 1 lowest to 5 highest),,,pending_verification
+lowest,sdg,series,unsdg,ER_REG_UNFCIM,14.6.1,"Progress by countries in the degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing (level of implementation: 1 lowest to 5 highest)",,,pending_verification
+ltc_older_people,gho,indicator,legacy,LTC_OLDER_PEOPLE,LTC_OLDER_PEOPLE,Percentage of older people receiving long-term care at a residential care facility and home,,,pending_verification
+lulucf,sdg,series,unsdg,EN_ATM_GHGT_WLU,13.2.2,Total greenhouse gas emissions with LULUCF (Mt CO₂ equivalent),,,pending_verification
+lulucf,sdg,series,unsdg,EN_ATM_GHGT_WOLU,13.2.2,Total greenhouse gas emissions without LULUCF (Mt CO₂ equivalent),,,pending_verification
+lung,ghe,cause,xmart,680,680,"Trachea, bronchus, lung cancers",,,pending_verification
+lx,gho,indicator,legacy,LIFE_0000000031,LIFE_0000000031,lx - number of people left alive at age x,,,pending_verification
+lymphatic,ghe,cause,xmart,270,270,Lymphatic filariasis,,,pending_verification
+lymphoid,gho,indicator,legacy,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,"Childhood cancer survival for lymphoid leukaemia, age-standardized 5-year net survival (%)",,,pending_verification
+lymphoma,ghe,cause,xmart,761,761,Hodgkin lymphoma,,,pending_verification
+lymphoma,ghe,cause,xmart,762,762,Non-Hodgkin lymphoma,,,pending_verification
+lymphomas,ghe,cause,xmart,760,760,"Lymphomas, multiple myeloma",,,pending_verification

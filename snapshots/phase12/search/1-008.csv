@@ -1,0 +1,81 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+100,sdg,series,unsdg,VC_HTF_DETVOGR,16.2.2,"Detected victims of human trafficking for removal of organ, by age and sex (per 100,000 population)",,,pending_verification
+100,sdg,series,unsdg,VC_HTF_DETVOPR,16.2.2,"Detected victims of human trafficking for other purposes, by age and sex (per 100,000 population)",,,pending_verification
+100,sdg,series,unsdg,VC_HTF_DETVR,16.2.2,"Detected victims of human trafficking, by age and sex (per 100,000 population)",,,pending_verification
+100,sdg,series,unsdg,VC_HTF_DETVSXR,16.2.2,"Detected victims of human trafficking for sexual exploitation, by age and sex (per 100,000 population)",,,pending_verification
+100,sdg,series,unsdg,VC_IHR_PSRC,16.1.1,"Number of victims of intentional homicide per 100,000 population, by sex (victims per 100,000 population)",,,pending_verification
+1000,ghe,cause,xmart,1000,1000,Non-migraine headache,,,pending_verification
+1000,gho,indicator,legacy,ABORTION_ADMISSIONS,ABORTION_ADMISSIONS,Abortion admissions per 1000 women of reproductive age,,,pending_verification
+1000,gho,indicator,xmart,BD_NOBC,BD_NOBC,Crude birth rate (births per 1000 population),,,pending_verification
+1000,gho,indicator,xmart,BD_NODC,BD_NODC,Crude death rate (deaths per 1000 population),,,pending_verification
+1000,gho,indicator,legacy,CHILDMORT5TO14,CHILDMORT5TO14,Mortality rate for 5-14 year-olds (probability of dying per 1000 children aged 5-14 years),,,pending_verification
+1000,gho,indicator,legacy,CHILDMORT_MORTALITY_10TO14,CHILDMORT_MORTALITY_10TO14,Mortality rate among children ages 10 to 14 years (per 1000 children aged 10),,,pending_verification
+1000,gho,indicator,xmart,DEATH_RATE_HOSP_PER1000,DEATH_RATE_HOSP_PER1000,Rate of deaths due to SARS-CoV-2 (per 1000),,,pending_verification
+1000,gho,indicator,xmart,GLASSAMC_TC,GLASSAMC_TC,Total consumption of antibacterials expressed as DDD per 1000 inhabitants per day,,,pending_verification
+1000,gho,indicator,legacy,GLASSAMC_TC,GLASSAMC_TC,Total use of antibacterials expressed as DDD per 1000 inhabitants per day,,,pending_verification
+1000,gho,indicator,legacy,HIV_0000000028,HIV_0000000028,"HIV tests performed where results were received by a person (testing volume), estimated number per 1000 population",,,pending_verification
+1000,gho,indicator,legacy,HRH_25,HRH_25,Pharmaceutical personnel density (per 1000 population),,,pending_verification
+1000,gho,indicator,legacy,HRH_26,HRH_26,Physicians density (per 1000 population),,,pending_verification
+1000,gho,indicator,legacy,HRH_27,HRH_27,Laboratory health workers density (per 1000 population),,,pending_verification
+1000,gho,indicator,legacy,HRH_28,HRH_28,Dentistry personnel density (per 1000 population),,,pending_verification
+1000,gho,indicator,legacy,HRH_29,HRH_29,Community and traditional health workers density (per 1000 population),,,pending_verification
+1000,gho,indicator,legacy,HRH_30,HRH_30,Other health workers density (per 1000 population),,,pending_verification
+1000,gho,indicator,legacy,HRH_31,HRH_31,Environmental and public health workers density (per 1000 population),,,pending_verification
+1000,gho,indicator,legacy,HRH_32,HRH_32,Health management & support workers density (per 1000 population),,,pending_verification
+1000,gho,indicator,legacy,HRH_33,HRH_33,Nursing and midwifery personnel density (per 1000 population),,,pending_verification
+1000,gho,indicator,xmart,ICU_RATE_HOSP_PER1000,ICU_RATE_HOSP_PER1000,Rate of ICU admissions due to SARS-CoV-2 (per 1000),,,pending_verification
+1000,gho,indicator,xmart,MALARIA_EST_INCIDENCE,MALARIA_EST_INCIDENCE,Malaria incidence (per 1000 population at risk),,,pending_verification
+1000,gho,indicator,legacy,MALARIA_EST_INCIDENCE,MALARIA_EST_INCIDENCE,Estimated malaria incidence (per 1000 population at risk),,,pending_verification
+1000,gho,indicator,xmart,MDG_0000000001,MDG_0000000001,Infant mortality rate (per 1000 live births),,,pending_verification
+1000,gho,indicator,legacy,MDG_0000000001,MDG_0000000001,Infant mortality rate (probability of dying between birth and age 1 per 1000 live births),,,pending_verification
+1000,gho,indicator,xmart,MDG_0000000003,MDG_0000000003,Adolescent birth rate (per 1000 women),,,pending_verification
+1000,gho,indicator,legacy,MDG_0000000003,MDG_0000000003,Adolescent birth rate (per 1000 women),,,pending_verification
+1000,gho,indicator,xmart,MDG_0000000007,MDG_0000000007,Under-five mortality rate (per 1000 live births),,,pending_verification
+1000,gho,indicator,legacy,MDG_0000000007,MDG_0000000007,Under-five mortality rate (probability of dying by age 5 per 1000 live births),,,pending_verification
+1000,gho,indicator,legacy,PRISON_B9_1_DENTISTS_RATIO,PRISON_B9_1_DENTISTS_RATIO,Dentists in prisons (FTEs per 1000 prisoners),,,pending_verification
+1000,gho,indicator,legacy,PRISON_B9_1_NURSES_RATIO,PRISON_B9_1_NURSES_RATIO,Nurses in prisons (FTEs per 1000 prisoners),,,pending_verification
+1000,gho,indicator,legacy,PRISON_B9_1_PHYCHIATRISTS_RATIO,PRISON_B9_1_PHYCHIATRISTS_RATIO,Psychiatrists in prisons (FTEs per 1000 prisoners),,,pending_verification
+1000,gho,indicator,legacy,PRISON_B9_1_PHYSICIANS_RATIO,PRISON_B9_1_PHYSICIANS_RATIO,Physicians in prisons (FTEs per 1000 prisoners),,,pending_verification
+1000,gho,indicator,legacy,PRISON_B9_STAFF_RATIO,PRISON_B9_STAFF_RATIO,Healthcare staff in prisons (FTEs per 1000 prisoners),,,pending_verification
+1000,gho,indicator,xmart,SDGHIV,SDGHIV,New HIV infections (per 1000 uninfected population),,,pending_verification
+1000,gho,indicator,legacy,SDGHIV,SDGHIV,New HIV infections (per 1000 uninfected population),,,pending_verification
+1000,gho,indicator,legacy,SDGHIV1524,SDGHIV1524,New HIV infections among adults 15-24 years old (per 1000 uninfected population),,,pending_verification
+1000,gho,indicator,xmart,SDGMALARIA,SDGMALARIA,Malaria incident cases per 1000 persons per year (SDG 3.3.3),,,pending_verification
+1000,gho,indicator,legacy,STI_CHLAMYDIA_INCIDENCE_PER1000,STI_CHLAMYDIA_INCIDENCE_PER1000,Incident cases of chlamydia in individuals (per 1000),,,pending_verification
+1000,gho,indicator,legacy,STI_GONORRHOEA_INCIDENCE_PER1000,STI_GONORRHOEA_INCIDENCE_PER1000,Incident cases of gonorrhoea in individuals (per 1000),,,pending_verification
+1000,gho,indicator,legacy,STI_SYPHILIS_INCIDENCE_PER1000,STI_SYPHILIS_INCIDENCE_PER1000,Incident rate of active syphilis (per 1000),,,pending_verification
+1000,gho,indicator,legacy,STI_TRICHOMONIASIS_INCIDENCE_PER1000,STI_TRICHOMONIASIS_INCIDENCE_PER1000,Incident cases of trichomoniasis in individuals (per 1000),,,pending_verification
+1000,gho,indicator,xmart,WHOSIS_000003,WHOSIS_000003,Neonatal mortality rate (per 1000 live births),,,pending_verification
+1000,gho,indicator,legacy,WHOSIS_000003,WHOSIS_000003,Neonatal mortality rate (per 1000 live births),,,pending_verification
+1000,gho,indicator,legacy,WHOSIS_000004,WHOSIS_000004,Adult mortality rate (probability of dying between 15 and 60 years per 1000 population),,,pending_verification
+1000,gho,indicator,xmart,WHOSIS_000014,WHOSIS_000014,Stillbirth rate (per 1000 total births),,,pending_verification
+1000,gho,indicator,legacy,WHOSIS_000014,WHOSIS_000014,Stillbirth rate (per 1000 total births),,,pending_verification
+1000,gho,indicator,xmart,WHOSIS_000016,WHOSIS_000016,Mortality rate among children ages 5 to 9 years (per 1000 children aged 5),,,pending_verification
+1000,gho,indicator,legacy,WHOSIS_000016,WHOSIS_000016,Mortality rate among children ages 5 to 9 years (per 1000 children aged 5),,,pending_verification
+1000,gho,indicator,legacy,asfr1,asfr1,Adolescent fertility rate (per 1000 women aged 15-19 years),,,pending_verification
+1000,gho,indicator,legacy,imr,imr,Infant mortality rate (deaths per 1000 live births),,,pending_verification
+1000,gho,indicator,legacy,nmr,nmr,Neonatal mortality rate (deaths per 1000 live births),,,pending_verification
+1000,gho,indicator,legacy,u5mr,u5mr,Under-five mortality rate (deaths per 1000 live births),,,pending_verification
+1000s,gho,indicator,legacy,SA_0000001676,SA_0000001676,Production in 1000s hectolitres,,,pending_verification
+1000s,gho,indicator,legacy,SA_0000001677,SA_0000001677,Imports in 1000s hectolitres,,,pending_verification
+1000s,gho,indicator,legacy,SA_0000001678,SA_0000001678,Sales of beer in 1000s hectolitres,,,pending_verification
+1000s,gho,indicator,legacy,SA_0000001679,SA_0000001679,Exports of beer (barley) in 1000s hectolitres,,,pending_verification
+1000s,gho,indicator,legacy,SA_0000001684,SA_0000001684,Sales of wine in 1000s hectolitres,,,pending_verification
+1000s,gho,indicator,legacy,SA_0000001685,SA_0000001685,Sales of spirits in 1000s hectolitres,,,pending_verification
+1000s,gho,indicator,legacy,SA_0000001686,SA_0000001686,Exports of wine (grape) in 1000s hectolitres,,,pending_verification
+1000s,gho,indicator,legacy,SA_0000001687,SA_0000001687,Exports of spirits in 1000s hectolitres,,,pending_verification
+100k,gho,indicator,xmart,TB_dno_test_100k,TB_dno_test_100k,Tests per 100k population,,,pending_verification
+100ml,gho,indicator,legacy,TAXBEV_SUGARCONTENT,TAXBEV_SUGARCONTENT,Sugar-content of beverage (g/100ml),,,pending_verification
+1010,ghe,cause,xmart,1010,1010,Other neurological conditions,,,pending_verification
+1020,ghe,cause,xmart,1020,1020,Sense organ diseases,,,pending_verification
+1030,ghe,cause,xmart,1030,1030,Glaucoma,,,pending_verification
+1040,ghe,cause,xmart,1040,1040,Cataracts,,,pending_verification
+1050,ghe,cause,xmart,1050,1050,Uncorrected refractive errors,,,pending_verification
+1060,ghe,cause,xmart,1060,1060,Macular degeneration,,,pending_verification
+1070,ghe,cause,xmart,1070,1070,Other vision loss,,,pending_verification
+1080,ghe,cause,xmart,1080,1080,Other hearing loss,,,pending_verification
+1090,ghe,cause,xmart,1090,1090,Other sense organ disorders,,,pending_verification
+10a,gho,indicator,legacy,FINPROTECTION_IMP_PG_310,FINPROTECTION_IMP_PG_310,"Increase in poverty gap due to household health expenditures at the $3.10a day poverty line, in cents of international dollars",,,pending_verification
+10ug,gho,indicator,legacy,LEAD_2,LEAD_2,Percentage of the children under 15 years with blood lead levels above 10ug/dl,,,pending_verification
+10ug,gho,indicator,legacy,LEAD_4,LEAD_4,Percentage of the adults (15+ years) with blood lead levels above 10ug/dl,,,pending_verification
+11,gho,indicator,xmart,CM_02,CM_02,Number of infant deaths (between birth and 11 months),,,pending_verification

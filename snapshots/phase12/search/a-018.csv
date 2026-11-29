@@ -1,0 +1,71 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+age,gho,indicator,xmart,AIR_90,AIR_90,"Ambient air pollution attributable DALYs (per 100 000 population, age-standardized)",,,pending_verification
+age,gho,indicator,legacy,AIR_90,AIR_90,"Ambient air pollution attributable DALYs (per 100 000 population, age-standardized)",,,pending_verification
+age,gho,indicator,xmart,AML036,AML036,Population over time by age,,,pending_verification
+age,gho,indicator,xmart,BC_FPSMM,BC_FPSMM,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (SDG 3.7.1),,,pending_verification
+age,gho,indicator,legacy,BP_04,BP_04,Raised blood pressure (SBP>=140 OR DBP>=90) (age-standardized estimate),,,pending_verification
+age,gho,indicator,legacy,BP_06,BP_06,Mean systolic blood pressure (age-standardized estimate),,,pending_verification
+age,gho,indicator,legacy,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,"Childhood cancer survival for lymphoid leukaemia, age-standardized 5-year net survival (%)",,,pending_verification
+age,gho,indicator,xmart,CANUT_EBF,CANUT_EBF,Proportion of infants 0–5 months of age who are fed exclusively with breast milk,,,pending_verification
+age,gho,indicator,xmart,CANUT_MAD,CANUT_MAD,Proportion of children 6-23 months of age who received a minimum acceptable diet,,,pending_verification
+age,gho,indicator,xmart,CANUT_MMF,CANUT_MMF,Proportion of children 6-23 months of age who received a minimum meal frequency,,,pending_verification
+age,gho,indicator,xmart,CC_22_a,CC_22_a,Family planning provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+age,gho,indicator,xmart,CC_22_b,CC_22_b,Antenatal care provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+age,gho,indicator,xmart,CC_22_c,CC_22_c,Childbirth (normal delivery) provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+age,gho,indicator,xmart,CC_22_f,CC_22_f,Postnatal care for women provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+age,gho,indicator,xmart,CC_22_g,CC_22_g,Testing and treatment for sexually transmitted infections provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+age,gho,indicator,xmart,CC_22_i,CC_22_i,Screening for cervical cancer provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+age,gho,indicator,xmart,CC_23_b,CC_23_b,Postnatal care for newborns provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+age,gho,indicator,xmart,CHILDDEATH5TO14,CHILDDEATH5TO14,Number of deaths among children 5 to 14 years of age,,,pending_verification
+age,gho,indicator,legacy,CHILDDEATH5TO14,CHILDDEATH5TO14,Number of deaths among children 5 to 14 years of age,,,pending_verification
+age,gho,indicator,legacy,CHILDMORT10TO19,CHILDMORT10TO19,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+age,gho,indicator,xmart,CHILDMORT5TO14,CHILDMORT5TO14,Mortality rate among children ages 5 to 14 years of age,,,pending_verification
+age,gho,indicator,xmart,CH_09,CH_09,National policy/guideline on the management of pneumonia for children age 2-59 months,,,pending_verification
+age,gho,indicator,xmart,CH_14,CH_14,National policy/guideline on the management of pneumonia for children age 5-9 years,,,pending_verification
+age,gho,indicator,xmart,DEATHADO,DEATHADO,Number of deaths among adolescents (10 to 19 years of age),,,pending_verification
+age,gho,indicator,legacy,DEATHADO,DEATHADO,Number of deaths among adolescents (10 to 19 years of age),,,pending_verification
+age,gho,indicator,legacy,GBD_DALYRTAGE,GBD_DALYRTAGE,"Age-standardized DALYs (per 100,000)",,,pending_verification
+age,gho,indicator,xmart,HA_HIVP_HIV,HA_HIVP_HIV,Age distribution of population,,,pending_verification
+age,gho,indicator,legacy,HEMOGLOBINLEVEL_REPRODUCTIVEAGE_MEAN,HEMOGLOBINLEVEL_REPRODUCTIVEAGE_MEAN,Mean hemoglobin level of women of reproductive age (aged 15-49 years),,,pending_verification
+age,gho,indicator,legacy,LIFE_0000000029,LIFE_0000000029,nMx - age-specific death rate between ages x and x+n,,,pending_verification
+age,gho,indicator,legacy,LIFE_0000000031,LIFE_0000000031,lx - number of people left alive at age x,,,pending_verification
+age,gho,indicator,legacy,LIFE_0000000034,LIFE_0000000034,Tx - person-years lived above age x,,,pending_verification
+age,gho,indicator,legacy,LIFE_0000000035,LIFE_0000000035,ex - expectation of life at age x,,,pending_verification
+age,gho,indicator,xmart,MCV2,MCV2,Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%),mcv2,,published
+age,gho,indicator,legacy,MCV2,MCV2,Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+age,gho,indicator,legacy,MDG_0000000001,MDG_0000000001,Infant mortality rate (probability of dying between birth and age 1 per 1000 live births),,,pending_verification
+age,gho,indicator,legacy,MDG_0000000007,MDG_0000000007,Under-five mortality rate (probability of dying by age 5 per 1000 live births),,,pending_verification
+age,gho,indicator,xmart,MERS_CASES_AGE,MERS_CASES_AGE,MERS Cases by Age,,,pending_verification
+age,gho,indicator,xmart,MERS_CASES_AGE_SEX,MERS_CASES_AGE_SEX,MERS Cases by Age and Sex,,,pending_verification
+age,gho,indicator,xmart,MERS_DEATHS_CUM_AGE_SEX,MERS_DEATHS_CUM_AGE_SEX,MERS Deaths by age and gender (Cumulative),,,pending_verification
+age,gho,indicator,legacy,MH_12,MH_12,Age-standardized suicide rates (per 100 000 population),,,pending_verification
+age,gho,indicator,xmart,MORTADO,MORTADO,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+age,gho,indicator,legacy,MORTADO,MORTADO,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+age,gho,indicator,legacy,M_Est_cig_curr_std,M_Est_cig_curr_std,Estimate of current cigarette smoking prevalence (%) (age-standardized),,,pending_verification
+age,gho,indicator,legacy,M_Est_cig_daily_std,M_Est_cig_daily_std,Estimate of daily cigarette smoking prevalence (%) (age-standardized),,,pending_verification
+age,gho,indicator,xmart,M_Est_smk_curr_std,M_Est_smk_curr_std,Estimate of current tobacco smoking prevalence (%) (age-standardized rate),,,pending_verification
+age,gho,indicator,legacy,M_Est_smk_curr_std,M_Est_smk_curr_std,Estimate of current tobacco smoking prevalence (%) (age-standardized),,,pending_verification
+age,gho,indicator,legacy,M_Est_smk_daily_std,M_Est_smk_daily_std,Estimate of daily tobacco smoking prevalence (%) (age-standardized),,,pending_verification
+age,gho,indicator,xmart,M_Est_tob_curr_std,M_Est_tob_curr_std,Age-standardized prevalence of tobacco use among persons 15 years and older (%),,,pending_verification
+age,gho,indicator,legacy,M_Est_tob_curr_std,M_Est_tob_curr_std,Estimate of current tobacco use prevalence (%) (age-standardized),,,pending_verification
+age,gho,indicator,legacy,M_Est_tob_daily_std,M_Est_tob_daily_std,Estimate of daily tobacco use prevalence (%) (age-standardized),,,pending_verification
+age,gho,indicator,legacy,M_smkless_age_range_adult,M_smkless_age_range_adult,Adult survey age range - smokeless,,,pending_verification
+age,gho,indicator,legacy,M_smkless_age_range_youth,M_smkless_age_range_youth,Youth survey age range - smokeless,,,pending_verification
+age,gho,indicator,legacy,M_svy_age_adult,M_svy_age_adult,Adult survey age range,,,pending_verification
+age,gho,indicator,legacy,M_svy_age_youth,M_svy_age_youth,Youth survey age range,,,pending_verification
+age,gho,indicator,legacy,NCDMORT3070,NCDMORT3070,"Probability (%) of dying between age 30 and exact age 70 from any of cardiovascular disease, cancer, diabetes, or chronic respiratory disease",,,pending_verification
+age,gho,indicator,xmart,NCD_BMI_18A,NCD_BMI_18A,"Prevalence of underweight among adults, BMI < 18.5 (age-standardized estimate) (%)",,,pending_verification
+age,gho,indicator,legacy,NCD_BMI_18A,NCD_BMI_18A,"Underweight among adults, BMI < 18.5 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+age,gho,indicator,legacy,NCD_BMI_25A,NCD_BMI_25A,"Overweight among adults, BMI ≥ 25 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+age,gho,indicator,xmart,NCD_BMI_30A,NCD_BMI_30A,Age-standardized prevalence of obesity among adults (18+ years),,,pending_verification
+age,gho,indicator,legacy,NCD_BMI_30A,NCD_BMI_30A,"Obesity among adults, BMI ≥ 30 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+age,gho,indicator,legacy,NCD_BMI_MEAN,NCD_BMI_MEAN,Mean BMI (kg/m²) (age-standardized estimate),,,pending_verification
+age,gho,indicator,legacy,NCD_BMI_MINUS2A,NCD_BMI_MINUS2A,"Prevalence of thinness among children and adolescents, BMI < -2 standard deviations below the median (age-standardized estimate) (%)",,,pending_verification
+age,gho,indicator,legacy,NCD_BMI_MINUS2C,NCD_BMI_MINUS2C,"Thinness among children and adolescents, BMI-for-age < -2 standard deviations below the median (%)",,,pending_verification
+age,gho,indicator,legacy,NCD_BMI_PLUS1A,NCD_BMI_PLUS1A,"Prevalence of overweight among children and adolescents, BMI > +1 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+age,gho,indicator,legacy,NCD_BMI_PLUS1C,NCD_BMI_PLUS1C,"Overweight among children and adolescents, BMI-for-age > +1 standard deviations above the median (crude estimate) (%)",,,pending_verification
+age,gho,indicator,legacy,NCD_BMI_PLUS2A,NCD_BMI_PLUS2A,"Prevalence of obesity among children and adolescents, BMI > +2 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+age,gho,indicator,legacy,NCD_BMI_PLUS2C,NCD_BMI_PLUS2C,"Obesity among children and adolescents, BMI-for-age > +2 standard deviations above the median (crude estimate) (%)",,,pending_verification
+age,gho,indicator,legacy,NCD_CHOL_MEANHDL_A,NCD_CHOL_MEANHDL_A,"Mean HDL cholesterol, age-standardized",,,pending_verification
+age,gho,indicator,legacy,NCD_CHOL_MEANNONHDL_A,NCD_CHOL_MEANNONHDL_A,"Mean Non-HDL cholesterol, age-standardized",,,pending_verification
+age,gho,indicator,legacy,NCD_CHOL_MEANTOTALCHOL_A,NCD_CHOL_MEANTOTALCHOL_A,"Mean total cholesterol, age-standardized",,,pending_verification

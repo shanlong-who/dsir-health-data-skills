@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+current,gho,indicator,legacy,GHED_OOPSCHE_SHA2011,GHED_OOPSCHE_SHA2011,Out-of-pocket expenditure as percentage of current health expenditure (CHE) (%),,,pending_verification
+current,gho,indicator,legacy,GHED_PVT-DCHE_SHA2011,GHED_PVT-DCHE_SHA2011,Domestic private health expenditure (PVT-D) as percentage of current health expenditure (CHE) (%),,,pending_verification
+current,gho,indicator,xmart,HE_FP_CHE,HE_FP_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+current,gho,indicator,xmart,HE_MATERNAL_CHE,HE_MATERNAL_CHE,"Health expenditures on Maternal Conditions, as % of current health expenditure (CHE)",,,pending_verification
+current,gho,indicator,xmart,HE_RH_CHE,HE_RH_CHE,"Health expenditures on Reproductive Health, as % of current health expenditure (CHE)",,,pending_verification
+current,gho,indicator,xmart,HE_UNDER5_CHE,HE_UNDER5_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+current,gho,indicator,legacy,M_Est_cig_curr,M_Est_cig_curr,Estimate of current cigarette smoking prevalence (%),,,pending_verification
+current,gho,indicator,legacy,M_Est_cig_curr_crude,M_Est_cig_curr_crude,"Current cigarette smoking, crude adjusted",,,pending_verification
+current,gho,indicator,legacy,M_Est_cig_curr_std,M_Est_cig_curr_std,Estimate of current cigarette smoking prevalence (%) (age-standardized),,,pending_verification
+current,gho,indicator,legacy,M_Est_cig_curr_users,M_Est_cig_curr_users,"Number of current cigarette smokers, estimate",,,pending_verification
+current,gho,indicator,xmart,M_Est_smk_curr,M_Est_smk_curr,Estimate of current tobacco smoking prevalence (%),,,pending_verification
+current,gho,indicator,legacy,M_Est_smk_curr,M_Est_smk_curr,Estimate of current tobacco smoking prevalence (%),,,pending_verification
+current,gho,indicator,xmart,M_Est_smk_curr_std,M_Est_smk_curr_std,Estimate of current tobacco smoking prevalence (%) (age-standardized rate),,,pending_verification
+current,gho,indicator,legacy,M_Est_smk_curr_std,M_Est_smk_curr_std,Estimate of current tobacco smoking prevalence (%) (age-standardized),,,pending_verification
+current,gho,indicator,legacy,M_Est_smk_curr_users,M_Est_smk_curr_users,"Number of current tobacco smokers, estimate",,,pending_verification
+current,gho,indicator,legacy,M_Est_tob_curr,M_Est_tob_curr,Estimate of current tobacco use prevalence (%),,,pending_verification
+current,gho,indicator,legacy,M_Est_tob_curr_std,M_Est_tob_curr_std,Estimate of current tobacco use prevalence (%) (age-standardized),,,pending_verification
+current,gho,indicator,legacy,M_Est_tob_curr_users,M_Est_tob_curr_users,"Number of current of tobacco users, estimate",,,pending_verification
+current,gho,indicator,xmart,NLIS_NU_CA_046,NLIS_NU_CA_046,GDP per capita (current international $),,,pending_verification
+current,gho,indicator,legacy,ORALHEALTH_DENOMINATOR_CHEPPP,ORALHEALTH_DENOMINATOR_CHEPPP,Per capita current health expenditure in PPP (oral health),,,pending_verification
+current,gho,indicator,xmart,SA_0000001759,SA_0000001759,Prevalence of current drinking among 15-19 year old adolescents,,,pending_verification
+current,gho,indicator,legacy,SA_0000001759,SA_0000001759,"15-19 years old, current drinkers (%)",,,pending_verification
+current,gho,indicator,legacy,SA_0000001759_ARCHIVED,SA_0000001759_ARCHIVED,"15-19 years old, current drinkers (%)",,,pending_verification
+current,gho,indicator,xmart,SDGIPV,SDGIPV,"Proportion of ever-partnered women and girls aged 15 and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months (SDG 5.2.1)",,,pending_verification
+current,gho,indicator,xmart,SDGIPV12M,SDGIPV12M,Proportion of ever-partnered women and girls aged 15– 49 years subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months (%),,,pending_verification
+current,gho,indicator,legacy,SDGIPV12M,SDGIPV12M,Proportion of ever-partnered women and girls aged 15 years or older subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months,,,pending_verification
+current,gho,indicator,xmart,SDGIPVLT,SDGIPVLT,Proportion of ever- partnered women and girls aged 15– 49 years subjected to physical and/or sexual violence by a current or former intimate partner in their lifetime (%),,,pending_verification
+current,gho,indicator,legacy,SDGIPVLT,SDGIPVLT,Proportion of ever-partnered women and girls aged 15–49 years subjected to physical and/or sexual violence by a current or former intimate partner in their lifetime,,,pending_verification
+current,gho,indicator,xmart,SDGTOBACCO,SDGTOBACCO,Age-standardized prevalence of current tobacco smoking among persons aged 15 years and older (SDG 3.a.1),,,pending_verification
+current,gho,indicator,legacy,SDGTOBACCO,SDGTOBACCO,Age-standardized prevalence of current tobacco smoking among persons aged 15 years and older,,,pending_verification
+current,gho,indicator,xmart,TB_wb_chex_pp_money,TB_wb_chex_pp_money,"Health expenditure per capita, PPP (current international $)",,,pending_verification
+current,gho,indicator,xmart,TB_wb_gdp_pc_current_lcu,TB_wb_gdp_pc_current_lcu,TB_wb_gdp_pc_current_lcu,,,pending_verification
+current,gho,indicator,xmart,TB_wb_gdp_pc_ppp,TB_wb_gdp_pc_ppp,GDP per capita (current international $),,,pending_verification
+current,gho,indicator,legacy,TOBACCO_0000000344,TOBACCO_0000000344,Prevalence of current tobacco use among adolescents aged 13-15 years,,,pending_verification
+current,gho,indicator,legacy,TOBACCO_0000000345,TOBACCO_0000000345,Current smokers of cigarettes (youth rate),,,pending_verification
+current,gho,indicator,legacy,TRAD_MED_CHE_PROVIDER,TRAD_MED_CHE_PROVIDER,"Traditional, Complementary, and Integrative Medicine Current Health Expenditure by health care providers",,,pending_verification
+current,gho,indicator,legacy,TRAD_MED_CHE_SCHEME,TRAD_MED_CHE_SCHEME,"Traditional, Complementary, and Integrative Medicine Current Health Expenditure by financing schemes",,,pending_verification
+current,gho,indicator,legacy,TRAD_MED_SHARE_CHE,TRAD_MED_SHARE_CHE,"Traditional, Complementary, and Integrative Medicine Share of Current Health Expenditure",,,pending_verification
+current,gho,indicator,xmart,WCAH_SUTB,WCAH_SUTB,Prevalence of current tobacco use among adolescents,,,pending_verification
+current,gho,indicator,legacy,WHOSIS_000013,WHOSIS_000013,Prevalence of current tobacco use among adolescents (13-15 years) (%),,,pending_verification
+current,gho,indicator,legacy,Yth_curr_cig_smoking,Yth_curr_cig_smoking,Prevalence of current cigarette smoking among adolescents (%),,,pending_verification
+current,gho,indicator,legacy,Yth_curr_e-cig,Yth_curr_e-cig,Prevalence of current e-cigarette use among adolescents (%),,,pending_verification
+current,gho,indicator,legacy,Yth_curr_smokeless,Yth_curr_smokeless,Prevalence of current smokeless tobacco use among adolescents (%),,,pending_verification
+current,gho,indicator,legacy,Yth_curr_tob_smoking,Yth_curr_tob_smoking,Prevalence of current tobacco smoking among adolescents (%),,,pending_verification
+current,gho,indicator,legacy,Yth_curr_tob_use,Yth_curr_tob_use,Prevalence of current tobacco use among adolescents (%),,,pending_verification
+current,sdg,indicator,unsdg,16.4.1,16.4.1,Total value of inward and outward illicit financial flows (in current United States dollars),,,pending_verification
+current,sdg,indicator,unsdg,3.a.1,3.a.1,Age-standardized prevalence of current tobacco use among persons aged 15 years and older,,,pending_verification
+current,sdg,indicator,unsdg,5.2.1,5.2.1,"Proportion of ever-partnered women and girls aged 15 years and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months, by form of violence and by age",,,pending_verification
+current,sdg,series,unsdg,AG_LND_SUST_PRXCSS,2.4.1,"[PROXY] Progress toward productive and sustainable agriculture, current status score",,,pending_verification
+current,sdg,series,unsdg,AG_PRD_XSUBDY,2.b.1,Agricultural export subsidies (millions of current United States dollars),,,pending_verification
+current,sdg,series,unsdg,BN_CAB_XOKA_GD_ZS,17.13.1,Current account balance as a proportion of GDP (%),,,pending_verification
+current,sdg,series,unsdg,BN_KLT_PTXL_CD,17.13.1,"Portfolio investment, net (Balance of Payments, current United States dollars)",,,pending_verification
+current,sdg,series,unsdg,DC_ENVTECH_EXP,17.7.1,Amount of tracked exported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+current,sdg,series,unsdg,DC_ENVTECH_IMP,17.7.1,Amount of tracked imported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+current,sdg,series,unsdg,DC_ENVTECH_INV,17.7.1,"Total investment in Environment Sound Technologies, by sector (current United States dollars)",,,pending_verification
+current,sdg,series,unsdg,DC_ENVTECH_REXP,17.7.1,Amount of tracked re-exported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+current,sdg,series,unsdg,DC_ENVTECH_RIMP,17.7.1,Amount of tracked re-imported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+current,sdg,series,unsdg,DC_ENVTECH_TT,17.7.1,Total trade of tracked Environmentally Sound Technologies (current United States dollars),,,pending_verification
+current,sdg,series,unsdg,DC_FIN_CLIMB,13.a.1,"Climate-specific financial support provided via bilateral, regional and other channels, by type of support (Billions of current United States dollars)",,,pending_verification
+current,sdg,series,unsdg,DC_FIN_CLIMM,13.a.1,"Climate-specific financial support provided via multilateral channels, by type of support (Billions of current United States dollars)",,,pending_verification
+current,sdg,series,unsdg,DC_FIN_CLIMT,13.a.1,Total climate-specific financial support provided (Billions of current United States dollars),,,pending_verification
+current,sdg,series,unsdg,DC_FIN_GEN,13.a.1,Core/general contributions provided to multilateral institutions (Billions of current United States dollars),,,pending_verification
+current,sdg,series,unsdg,DC_FIN_TOT,13.a.1,Total financial support provided (Billions of current United States dollars),,,pending_verification
+current,sdg,series,unsdg,DC_TRF_TFDV,10.b.1,"Total resource flows for development, by recipient and donor countries (millions of current United States dollars)",,,pending_verification

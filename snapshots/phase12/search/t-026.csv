@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+tobacco,gho,indicator,legacy,O_Ins_hosp,O_Ins_hosp,Treatment for tobacco dependence in hospitals cost covered,,,pending_verification
+tobacco,gho,indicator,legacy,O_Ins_off_hlth_prof,O_Ins_off_hlth_prof,Treatment for tobacco dependence in offices of health professionals cost covered,,,pending_verification
+tobacco,gho,indicator,legacy,O_Ins_other,O_Ins_other,Treatment for tobacco dependence in other settings cost covered,,,pending_verification
+tobacco,gho,indicator,legacy,PRISON_F1_TOBACCO_TOT,PRISON_F1_TOBACCO_TOT,In-prison people who currently use tobacco (number of prisoners),,,pending_verification
+tobacco,gho,indicator,legacy,P_Group,P_Group,Protecting people from tobacco smoke,,,pending_verification
+tobacco,gho,indicator,legacy,R_Group,R_Group,Raising taxes on tobacco,,,pending_verification
+tobacco,gho,indicator,legacy,R_admin_covert_marking,R_admin_covert_marking,Tobacco tax administration: Marking is covert,,,pending_verification
+tobacco,gho,indicator,legacy,R_admin_duty_free_banned,R_admin_duty_free_banned,Tobacco tax administration: Sales of duty (or excise) free cigarettes banned,,,pending_verification
+tobacco,gho,indicator,legacy,R_admin_identifier_track_and_trace,R_admin_identifier_track_and_trace,Tobacco tax administration: Marking/unique identifier contains data for track and tracing purposes,,,pending_verification
+tobacco,gho,indicator,legacy,R_admin_overt_marking,R_admin_overt_marking,Tobacco tax administration: Marking is overt,,,pending_verification
+tobacco,gho,indicator,legacy,R_admin_tax_stamps,R_admin_tax_stamps,Tax administration: Tax stamps applied on tobacco products,,,pending_verification
+tobacco,gho,indicator,legacy,R_admin_tax_stamps_cig,R_admin_tax_stamps_cig,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on cigarettes",,,pending_verification
+tobacco,gho,indicator,legacy,R_admin_tax_stamps_other,R_admin_tax_stamps_other,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on other tobacco products",,,pending_verification
+tobacco,gho,indicator,legacy,R_admin_unique_identifier,R_admin_unique_identifier,Tobacco tax administration: Unique identifier,,,pending_verification
+tobacco,gho,indicator,legacy,R_afford_price_dispersion,R_afford_price_dispersion,Tobacco tax structure: Price dispersion: Share of cheapest brand price in premium brand price (%) (the higher the % the smaller the gap),,,pending_verification
+tobacco,gho,indicator,legacy,R_afford_price_gap_decreased,R_afford_price_gap_decreased,Tobacco tax structure: Price gap decreased over the last two years (cheapest brand of cigarettes versus the premium brand),,,pending_verification
+tobacco,gho,indicator,legacy,R_afford_tax_auto_adjust,R_afford_tax_auto_adjust,Tobacco tax structure: Specific tax component automatically adjusted for inflation (or other),,,pending_verification
+tobacco,gho,indicator,legacy,R_earmarking,R_earmarking,Reported use of earmarked tobacco taxes,,,pending_verification
+tobacco,gho,indicator,legacy,R_excise_incr,R_excise_incr,Tobacco excises increased over the survey period,,,pending_verification
+tobacco,gho,indicator,legacy,R_min_price_policy,R_min_price_policy,Tobacco tax structure: A minimum price policy is implemented,,,pending_verification
+tobacco,gho,indicator,legacy,R_type_variant,R_type_variant,Most sold brand of other tobacco type,,,pending_verification
+tobacco,gho,indicator,legacy,Rev_imp_other,Rev_imp_other,Annual tax revenues - import duties and all other taxes (excluding corporate taxes on tobacco companies),,,pending_verification
+tobacco,gho,indicator,legacy,Rev_import,Rev_import,Tobacco tax revenues - import duties,,,pending_verification
+tobacco,gho,indicator,legacy,Rev_other,Rev_other,Tobacco tax revenues - other,,,pending_verification
+tobacco,gho,indicator,legacy,Rev_type,Rev_type,Annual tax revenues - tobacco products included,,,pending_verification
+tobacco,gho,indicator,xmart,SDGTOBACCO,SDGTOBACCO,Age-standardized prevalence of current tobacco smoking among persons aged 15 years and older (SDG 3.a.1),,,pending_verification
+tobacco,gho,indicator,legacy,SDGTOBACCO,SDGTOBACCO,Age-standardized prevalence of current tobacco smoking among persons aged 15 years and older,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_0000000192,TOBACCO_0000000192,Prevalence of smoking any tobacco product among persons aged >= 15 years,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_0000000342,TOBACCO_0000000342,Daily users of any smokeless tobacco product (crude rate),,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_0000000344,TOBACCO_0000000344,Prevalence of current tobacco use among adolescents aged 13-15 years,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_0000000386,TOBACCO_0000000386,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_0000000387,TOBACCO_0000000387,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_0000000388,TOBACCO_0000000388,Specific health warnings are mandated for other smoked tobacco packaging,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_0000000389,TOBACCO_0000000389,Number of health warnings approved by the law for other smoked tobacco packaging,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_0000000390,TOBACCO_0000000390,Health warnings on other smoked tobacco packaging must be rotated,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_0000000391,TOBACCO_0000000391,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_0000000392,TOBACCO_0000000392,Health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_0000000393,TOBACCO_0000000393,Health warnings on other smoked tobacco packaging describe the harmful effects of tobacco use on health,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_0000000394,TOBACCO_0000000394,"Font style, font size and colour of health warnings are mandated for other smoked tobacco packaging",,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_0000000395,TOBACCO_0000000395,Health warnings on other smoked tobacco packaging must be written in the principal language(s) of the country,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_0000000396,TOBACCO_0000000396,Health warnings on other smoked tobacco packaging must include a photograph or graphic,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_E1_DIRECTADBANS,TOBACCO_MPOWER_E1_DIRECTADBANS,Tobacco Enforce bans: E1 direct advertising,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_E2_INDIRECTADBANS,TOBACCO_MPOWER_E2_INDIRECTADBANS,Tobacco Enforce bans: E2 indirect advertising,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_E3_INDIRECTADBANSPLUS,TOBACCO_MPOWER_E3_INDIRECTADBANSPLUS,"Tobacco Enforce bans: E3 indirect advertising, additional bans",,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_M1_PREVALENCE,TOBACCO_MPOWER_M1_PREVALENCE,"Tobacco Monitor: population-based national surveys, tobacco use and smoking, prevalence",,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_M1_TOBACCOUSESMOKING,TOBACCO_MPOWER_M1_TOBACCOUSESMOKING,"Tobacco Monitor: population-based national surveys, tobacco use and smoking",,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_M2_PREVALENCE,TOBACCO_MPOWER_M2_PREVALENCE,"Tobacco Monitor: population-based national surveys, smokeless tobacco or e-cigarettes, prevalence",,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_M2_SMOKELESSECIGARETTES,TOBACCO_MPOWER_M2_SMOKELESSECIGARETTES,"Tobacco Monitor: population-based national surveys, smokeless tobacco or e-cigarettes",,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_M3_PREVALENCE,TOBACCO_MPOWER_M3_PREVALENCE,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking, prevalence",,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL,TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking",,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_M4_PREVALENCE,TOBACCO_MPOWER_M4_PREVALENCE,"Tobacco Monitor: school-based national surveys, smokeless tobacco or e-cigarettes, prevalence",,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_M4_SMOKELESSECIGARETTESSCHOOL,TOBACCO_MPOWER_M4_SMOKELESSECIGARETTESSCHOOL,"Tobacco Monitor: school-based national surveys, smokeless tobacco or e-cigarettes",,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_NTCP,TOBACCO_MPOWER_NTCP,Tobacco MPOWER: National tobacco control programmes (NTCP),,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_O1_TREATMENTSUPPORT,TOBACCO_MPOWER_O1_TREATMENTSUPPORT,Tobacco Offer help: O1 Support for treatment of tobacco dependence / Availability of smoking cessation support,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_O2_MEDICATIONAVAILABILITY,TOBACCO_MPOWER_O2_MEDICATIONAVAILABILITY,Tobacco Offer help: O2 Availability of tobacco cessation medications,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_OVERVIEW,TOBACCO_MPOWER_OVERVIEW,"Tobacco MPOWER overview: Monitor, Protect people, Offer help, Warn of dangers, Enforce bans, Raise taxes",,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_P1_SMOKEFREEPLACES,TOBACCO_MPOWER_P1_SMOKEFREEPLACES,Tobacco MPOWER Protect people: P1 smoke-free places (national legislation),,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_P2_SMOKEFREEPLACEDETAILS,TOBACCO_MPOWER_P2_SMOKEFREEPLACEDETAILS,"Tobacco MPOWER Protect people: P2 smoke-free places, additional characteristics",,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_R_AFFORDABILITY,TOBACCO_MPOWER_R_AFFORDABILITY,Tobacco Raise taxes: Affordability,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_R_EARMARKED,TOBACCO_MPOWER_R_EARMARKED,Tobacco Raise taxes: Reported use of earmarked tobacco taxes,,,pending_verification
+tobacco,gho,indicator,legacy,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,Tobacco Raise taxes: Inflation-adjusted prices for most sold brand of cigarettes,,,pending_verification

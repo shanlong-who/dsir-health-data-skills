@@ -1,0 +1,9 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+xb2,gho,indicator,legacy,NCD_BMI_MEANC,NCD_BMI_MEANC,Mean BMI (kg/m&#xb2;) (crude estimate),,,pending_verification
+xdr,gho,indicator,legacy,TB_c_xdr_tsr,TB_c_xdr_tsr,Tuberculosis treatment success rate: XDR-TB cases (%),,,pending_verification
+xdr,gho,indicator,xmart,TB_fqr_num,TB_fqr_num,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+xdr,gho,indicator,xmart,TB_fqr_prct,TB_fqr_prct,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+xdr,gho,indicator,xmart,TB_outcome_prexdr_prct,TB_outcome_prexdr_prct,Percentage of pre-XDR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+xdr,gho,indicator,xmart,TB_xdr_num,TB_xdr_num,"Number of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+xdr,gho,indicator,xmart,TB_xdr_prct,TB_xdr_prct,"P of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+xxx,gho,indicator,legacy,TB_treatment_coverage,TB_treatment_coverage,xxx,,,pending_verification

@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+on,sdg,series,unsdg,SD_XPD_ESED,1.a.2,"Proportion of total government spending on essential services, education [UIS methodology] (%)",,,pending_verification
+on,sdg,series,unsdg,SE_DEV_ONTRK,4.2.1,"Proportion of children aged 36−59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development, and learning (% of children aged 36-59 months)",,,pending_verification
+on,sdg,series,unsdg,SE_DEV_ONTRKWB,4.2.1,"Percentage of children aged 24-59 months of age who are developmentally on track in health, learning and psychosocial well-being (% of children aged 24-59 months)",,,pending_verification
+on,sdg,series,unsdg,SE_SGE_BIODIV,4.7.1,Score on greening education in biodiversity (%),,,pending_verification
+on,sdg,series,unsdg,SE_SGE_BIODIV,12.8.1,Score on greening education in biodiversity (%),,,pending_verification
+on,sdg,series,unsdg,SE_SGE_BIODIV,13.3.1,Score on greening education in biodiversity (%),,,pending_verification
+on,sdg,series,unsdg,SE_SGE_CLIMCH,4.7.1,Score on greening education in climate change (%),,,pending_verification
+on,sdg,series,unsdg,SE_SGE_CLIMCH,12.8.1,Score on greening education in climate change (%),,,pending_verification
+on,sdg,series,unsdg,SE_SGE_CLIMCH,13.3.1,Score on greening education in climate change (%),,,pending_verification
+on,sdg,series,unsdg,SE_SGE_ENVSUST,4.7.1,Score on greening education in environment and sustainability (%),,,pending_verification
+on,sdg,series,unsdg,SE_SGE_ENVSUST,12.8.1,Score on greening education in environment and sustainability (%),,,pending_verification
+on,sdg,series,unsdg,SE_SGE_ENVSUST,13.3.1,Score on greening education in environment and sustainability (%),,,pending_verification
+on,sdg,series,unsdg,SE_SGE_OVERALL,4.7.1,"Score on greening education in environment and sustainability, climate change, and biodiversity (%)",,,pending_verification
+on,sdg,series,unsdg,SE_SGE_OVERALL,12.8.1,"Score on greening education in environment and sustainability, climate change, and biodiversity (%)",,,pending_verification
+on,sdg,series,unsdg,SE_SGE_OVERALL,13.3.1,"Score on greening education in environment and sustainability, climate change, and biodiversity (%)",,,pending_verification
+on,sdg,series,unsdg,SG_HAZ_CMRBASEL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Basel Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+on,sdg,series,unsdg,SG_HAZ_CMRMNMT,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Minamata Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+on,sdg,series,unsdg,SG_HAZ_CMRMNTRL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Montreal Protocol on hazardous waste, and other chemicals (%)",,,pending_verification
+on,sdg,series,unsdg,SG_HAZ_CMRROTDAM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Rotterdam Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+on,sdg,series,unsdg,SG_HAZ_CMRSTHOLM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Stockholm Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+on,sdg,series,unsdg,SG_XPD_EDUC,1.a.2,"Proportion of total government spending on essential services, education (%)",,,pending_verification
+on,sdg,series,unsdg,SG_XPD_ESSRV,1.a.2,Proportion of total government spending on essential services (%),,,pending_verification
+on,sdg,series,unsdg,SG_XPD_HLTH,1.a.2,"Proportion of total government spending on essential services, health (%)",,,pending_verification
+on,sdg,series,unsdg,SG_XPD_PROT,1.a.2,"Proportion of total government spending on essential services, social protection (%)",,,pending_verification
+on,sdg,series,unsdg,SG_XPD_PR_EDUC,1.b.1,Proportion of government spending on education which benefits the poorest 20 percent (%),,,pending_verification
+on,sdg,series,unsdg,SG_XPD_PR_HLTH,1.b.1,Proportion of government spending on health which benefits the poorest 20 percent (%),,,pending_verification
+on,sdg,series,unsdg,SG_XPD_PR_SOC,1.b.1,Proportion of government spending on social transfers which benefits the poorest 20 percent (%),,,pending_verification
+on,sdg,series,unsdg,SH_HLF_EMED,3.b.3,Proportion of health facilities that have a core set of relevant essential medicines available and affordable on a sustainable basis (%),,,pending_verification
+on,sdg,series,unsdg,SH_OOP_XPD_EARNNET40,3.8.2,"Proportion of the population with positive out-of-pocket household expenditure on health exceeding 40% of household discretionary budget, by location, quintile, type of household and characteristics of the head of household (%)",,,pending_verification
+on,sdg,series,unsdg,SH_SAN_HNDWSH,6.2.1,"Proportion of population with basic handwashing facilities on premises, by urban/rural (%)",,,pending_verification
+on,sdg,series,unsdg,SL_DOM_TSPD,5.4.1,"Proportion of time spent on unpaid domestic chores and care work, by sex, age and location (%)",,,pending_verification
+on,sdg,series,unsdg,SL_DOM_TSPDCW,5.4.1,"Proportion of time spent on unpaid care work, by sex, age and location (%)",,,pending_verification
+on,sdg,series,unsdg,SL_DOM_TSPDDC,5.4.1,"Proportion of time spent on unpaid domestic chores, by sex, age and location (%)",,,pending_verification
+on,sdg,series,unsdg,SL_LBR_NTLCPL,8.8.2,Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation,,,pending_verification
+once,gho,indicator,xmart,MALARIA_IPTP3_COVERAGE,MALARIA_IPTP3_COVERAGE,Pregnant women attending antenatal careÂ  at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%),,,pending_verification
+once,gho,indicator,legacy,MALARIA_IPTP3_COVERAGE,MALARIA_IPTP3_COVERAGE,Pregnant women attending antenatal care  at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%),,,pending_verification
+once,gho,indicator,legacy,SA_0000001784,SA_0000001784,"15-years old, any alcoholic beverage consumed at least once a week, (%)",,,pending_verification
+once,gho,indicator,legacy,SA_0000001784_ARCHIVED,SA_0000001784_ARCHIVED,"15-years old, any alcoholic beverage consumed at least once a week, (%)",,,pending_verification
+onchocerciasis,ghe,cause,xmart,280,280,Onchocerciasis,,,pending_verification
+onchocerciasis,gho,indicator,legacy,NTD_ONCHEMO,NTD_ONCHEMO,Number of individuals in the country requiring preventive chemotherapy for onchocerciasis,,,pending_verification
+onchocerciasis,gho,indicator,legacy,NTD_ONCHSTATUS,NTD_ONCHSTATUS,Status of endemicity of onchocerciasis,,,pending_verification
+onchocerciasis,gho,indicator,legacy,NTD_ONCTREAT,NTD_ONCTREAT,Reported number of individuals treated for onchocerciasis,,,pending_verification
+one,gho,indicator,xmart,2017_OH_Q4.1,2017_OH_Q4.1,Multi-sector and One Health collaboration/coordination,,,pending_verification
+one,gho,indicator,xmart,2022_OH_2.3.a,2022_OH_2.3.a,"If the national AMR plan has/or is about to expire, is the country in the process of revising the national AMR action plan or developing a new one?",,,pending_verification
+one,gho,indicator,xmart,2022_OH_2.6.1,2022_OH_2.6.1,"[One Health Strategy or One Health mechanism] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+one,gho,indicator,xmart,AD_15,AD_15,At least one designated full-time person for the national adolescent health/well-being programme,,,pending_verification
+one,gho,indicator,legacy,ANC_ATLEAST1VISIT_PERCENT,ANC_ATLEAST1VISIT_PERCENT,Antenatal care coverage - at least one visit (percent),,,pending_verification
+one,gho,indicator,xmart,CANUT_EIBF,CANUT_EIBF,Proportion of newborns put to the breast within one hour of birth,,,pending_verification
+one,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,Persons vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+one,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,Percentage of total population vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+one,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,Persons vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+one,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,Percentage of total population vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+one,gho,indicator,legacy,Camp_nat,Camp_nat,At least one national mass media campaign ran during the survey period,,,pending_verification
+one,gho,indicator,legacy,E23_subnat_complete_bans_exist,E23_subnat_complete_bans_exist,"Subnational advertising, promotion and sponsorship bans - at least one jurisdiction has a comprehensive ban in place",,,pending_verification
+one,gho,indicator,legacy,E_comprehensive_subnat,E_comprehensive_subnat,"Subnational bans on advertising, promotion and sponsorship - at least one jurisdiction has a comprehensive ban in place",,,pending_verification
+one,gho,indicator,legacy,GDO_q10x1x2,GDO_q10x1x2,Availability of at least one anti-dementia medication approved for on-label use reimbursement,,,pending_verification
+one,gho,indicator,legacy,GDO_q10x2_1AVAIL,GDO_q10x2_1AVAIL,Availability of atleast one adult hygiene products for people with dementia,,,pending_verification
+one,gho,indicator,legacy,GDO_q10x2_HOSUE,GDO_q10x2_HOSUE,Availability of atleast one housing adjustment for people with dementia,,,pending_verification
+one,gho,indicator,legacy,GDO_q10x2_TECH,GDO_q10x2_TECH,Availability of atleast one assistive technology for people with dementia,,,pending_verification
+one,gho,indicator,legacy,GDO_q13x1,GDO_q13x1,Existence of at least one functioning dementia awareness campaign,,,pending_verification
+one,gho,indicator,legacy,GDO_q13x3,GDO_q13x3,Existence of at least one functioning risk reduction campaign,,,pending_verification
+one,gho,indicator,legacy,IR_CARBAMATE_PRESENCE,IR_CARBAMATE_PRESENCE,Carbamate resistance reported for at least one site,,,pending_verification
+one,gho,indicator,legacy,IR_ORGANOCHLORINE_PRESENCE,IR_ORGANOCHLORINE_PRESENCE,Organochlorine resistance reported for at least one site,,,pending_verification

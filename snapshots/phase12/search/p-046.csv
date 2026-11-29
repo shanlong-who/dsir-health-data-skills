@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+prevalence,gho,indicator,xmart,ASSISTIVETECH_TOTALNEED,ASSISTIVETECH_TOTALNEED,Prevalence of need of assistive products (%),,,pending_verification
+prevalence,gho,indicator,legacy,ASSISTIVETECH_TOTALNEED,ASSISTIVETECH_TOTALNEED,Prevalence of need of assistive products (%),,,pending_verification
+prevalence,gho,indicator,xmart,ASSISTIVETECH_USEPREVALENCE,ASSISTIVETECH_USEPREVALENCE,Prevalence of use of assistive products (%),,,pending_verification
+prevalence,gho,indicator,legacy,ASSISTIVETECH_USEPREVALENCE,ASSISTIVETECH_USEPREVALENCE,Prevalence of use of assistive products (%),,,pending_verification
+prevalence,gho,indicator,xmart,BC_CPAMM,BC_CPAMM,Contraceptive prevalence - any modern method (among women aged 15-49 years),,,pending_verification
+prevalence,gho,indicator,xmart,COVID_VARIANT_PREVALENCE,COVID_VARIANT_PREVALENCE,"Prevalence of SARS-CoV-2, by variant",,,pending_verification
+prevalence,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_CHANGE,COVID_VARIANT_PREVALENCE_CHANGE,Percentage change in SARS-CoV-2 variant prevalence (%),,,pending_verification
+prevalence,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_CHANGE_LAST_28DAYS,COVID_VARIANT_PREVALENCE_CHANGE_LAST_28DAYS,Percentage change in SARS-CoV-2 variant prevalence (%) (Last 28 days),,,pending_verification
+prevalence,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_LAST_28DAYS,COVID_VARIANT_PREVALENCE_LAST_28DAYS,"Prevalence of SARS-CoV-2, by variant (Last 28 days)",,,pending_verification
+prevalence,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_PREVIOUS_28DAYS,COVID_VARIANT_PREVALENCE_PREVIOUS_28DAYS,"Prevalence of SARS-CoV-2, by variant (Previous 28 days)",,,pending_verification
+prevalence,gho,indicator,legacy,EQ_OVERWEIGHTADULT,EQ_OVERWEIGHTADULT,Prevalence of overweight and obesity,,,pending_verification
+prevalence,gho,indicator,legacy,GDO_q35,GDO_q35,Estimated population-based prevalence of depression,,,pending_verification
+prevalence,gho,indicator,legacy,HEPATITIS_HBV_PREVALENCE_PER100,HEPATITIS_HBV_PREVALENCE_PER100,Prevalence of chronic hepatitis B (HBV) in the general population (%),,,pending_verification
+prevalence,gho,indicator,legacy,HEPATITIS_HCV_PREVALENCE_PER100,HEPATITIS_HCV_PREVALENCE_PER100,Prevalence of chronic hepatitis C (HCV) ) in the general population (%),,,pending_verification
+prevalence,gho,indicator,legacy,LBW_PREVALENCE,LBW_PREVALENCE,Low birth weight prevalence (%),,,pending_verification
+prevalence,gho,indicator,legacy,MDG_0000000005,MDG_0000000005,Contraceptive prevalence (%),,,pending_verification
+prevalence,gho,indicator,legacy,MDG_0000000005_AGE1519,MDG_0000000005_AGE1519,"Contraceptive prevalence, among girls aged 15-19 (%)",,,pending_verification
+prevalence,gho,indicator,legacy,MDG_0000000015,MDG_0000000015,Prevalence of condom use by adults during higher-risk sex (15-49) (%),,,pending_verification
+prevalence,gho,indicator,legacy,MDG_0000000019,MDG_0000000019,Prevalence of HIV among adults aged >=15 years (per 100 000 population),,,pending_verification
+prevalence,gho,indicator,legacy,MDG_0000000023,MDG_0000000023,Prevalence of tuberculosis (per 100 000 population),,,pending_verification
+prevalence,gho,indicator,xmart,MDG_0000000029,MDG_0000000029,Prevalence of HIV among adults aged 15 to 49 (%),,,pending_verification
+prevalence,gho,indicator,legacy,MDG_0000000029,MDG_0000000029,Prevalence of HIV among adults aged 15 to 49 (%),,,pending_verification
+prevalence,gho,indicator,legacy,MSM_SYPHILISPREV_PERCENT,MSM_SYPHILISPREV_PERCENT,Men who have sex with men: Syphilis prevalence (percent),,,pending_verification
+prevalence,gho,indicator,legacy,M_Est_cig_curr,M_Est_cig_curr,Estimate of current cigarette smoking prevalence (%),,,pending_verification
+prevalence,gho,indicator,legacy,M_Est_cig_curr_std,M_Est_cig_curr_std,Estimate of current cigarette smoking prevalence (%) (age-standardized),,,pending_verification
+prevalence,gho,indicator,legacy,M_Est_cig_daily,M_Est_cig_daily,Estimate of daily cigarette smoking prevalence (%),,,pending_verification
+prevalence,gho,indicator,legacy,M_Est_cig_daily_std,M_Est_cig_daily_std,Estimate of daily cigarette smoking prevalence (%) (age-standardized),,,pending_verification
+prevalence,gho,indicator,xmart,M_Est_smk_curr,M_Est_smk_curr,Estimate of current tobacco smoking prevalence (%),,,pending_verification
+prevalence,gho,indicator,legacy,M_Est_smk_curr,M_Est_smk_curr,Estimate of current tobacco smoking prevalence (%),,,pending_verification
+prevalence,gho,indicator,xmart,M_Est_smk_curr_std,M_Est_smk_curr_std,Estimate of current tobacco smoking prevalence (%) (age-standardized rate),,,pending_verification
+prevalence,gho,indicator,legacy,M_Est_smk_curr_std,M_Est_smk_curr_std,Estimate of current tobacco smoking prevalence (%) (age-standardized),,,pending_verification
+prevalence,gho,indicator,legacy,M_Est_smk_daily,M_Est_smk_daily,Estimate of daily tobacco smoking prevalence (%),,,pending_verification
+prevalence,gho,indicator,legacy,M_Est_smk_daily_std,M_Est_smk_daily_std,Estimate of daily tobacco smoking prevalence (%) (age-standardized),,,pending_verification
+prevalence,gho,indicator,legacy,M_Est_tob_curr,M_Est_tob_curr,Estimate of current tobacco use prevalence (%),,,pending_verification
+prevalence,gho,indicator,xmart,M_Est_tob_curr_std,M_Est_tob_curr_std,Age-standardized prevalence of tobacco use among persons 15 years and older (%),,,pending_verification
+prevalence,gho,indicator,legacy,M_Est_tob_curr_std,M_Est_tob_curr_std,Estimate of current tobacco use prevalence (%) (age-standardized),,,pending_verification
+prevalence,gho,indicator,legacy,M_Est_tob_daily,M_Est_tob_daily,Estimate of daily tobacco use prevalence (%),,,pending_verification
+prevalence,gho,indicator,legacy,M_Est_tob_daily_std,M_Est_tob_daily_std,Estimate of daily tobacco use prevalence (%) (age-standardized),,,pending_verification
+prevalence,gho,indicator,legacy,M_svy_yr_adult,M_svy_yr_adult,Year of latest adult prevalence survey,,,pending_verification
+prevalence,gho,indicator,xmart,NCD_BMI_18A,NCD_BMI_18A,"Prevalence of underweight among adults, BMI < 18.5 (age-standardized estimate) (%)",,,pending_verification
+prevalence,gho,indicator,xmart,NCD_BMI_18C,NCD_BMI_18C,"Prevalence of underweight among adults, BMI < 18 (crude estimate) (%)",,,pending_verification
+prevalence,gho,indicator,xmart,NCD_BMI_30A,NCD_BMI_30A,Age-standardized prevalence of obesity among adults (18+ years),,,pending_verification
+prevalence,gho,indicator,legacy,NCD_BMI_MINUS2A,NCD_BMI_MINUS2A,"Prevalence of thinness among children and adolescents, BMI < -2 standard deviations below the median (age-standardized estimate) (%)",,,pending_verification
+prevalence,gho,indicator,xmart,NCD_BMI_MINUS2C,NCD_BMI_MINUS2C,"Prevalence of thinness among children and adolescents, BMI < -2 standard deviations below the median (crude estimate) (%)",,,pending_verification
+prevalence,gho,indicator,legacy,NCD_BMI_PLUS1A,NCD_BMI_PLUS1A,"Prevalence of overweight among children and adolescents, BMI > +1 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+prevalence,gho,indicator,xmart,NCD_BMI_PLUS1C,NCD_BMI_PLUS1C,Prevalence of overweight among adolescents aged 10-19 years (BMI > +1 standard deviations above the median (crude estimate)),,,pending_verification
+prevalence,gho,indicator,legacy,NCD_BMI_PLUS2A,NCD_BMI_PLUS2A,"Prevalence of obesity among children and adolescents, BMI > +2 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+prevalence,gho,indicator,xmart,NCD_BMI_PLUS2C,NCD_BMI_PLUS2C,Prevalence of obesity among children and adolescents aged 5 to 19 years,,,pending_verification
+prevalence,gho,indicator,legacy,NCD_CXCA_SCREENED_WITHIN_TIMEPERIOD,NCD_CXCA_SCREENED_WITHIN_TIMEPERIOD,Prevalence of cervical cancer screening among women aged 30-49 years (%),,,pending_verification
+prevalence,gho,indicator,legacy,NCD_DIABETES_PREVALENCE_AGESTD,NCD_DIABETES_PREVALENCE_AGESTD,"Prevalence of diabetes, age-standardized",,,pending_verification
+prevalence,gho,indicator,legacy,NCD_DIABETES_PREVALENCE_CRUDE,NCD_DIABETES_PREVALENCE_CRUDE,"Prevalence of diabetes, crude",,,pending_verification
+prevalence,gho,indicator,xmart,NCD_HYP_PREVALENCE_A,NCD_HYP_PREVALENCE_A,Age-standardized prevalence of hypertension among adults aged 30 to 79 years (%),,,pending_verification
+prevalence,gho,indicator,legacy,NCD_HYP_PREVALENCE_A,NCD_HYP_PREVALENCE_A,"Hypertension among adults aged 30-79 years, prevalence, age-standardized",,,pending_verification
+prevalence,gho,indicator,legacy,NCD_HYP_PREVALENCE_C,NCD_HYP_PREVALENCE_C,"Hypertension among adults aged 30-79 years, prevalence, crude",,,pending_verification
+prevalence,gho,indicator,xmart,NCD_PAA,NCD_PAA,Prevalence of insufficient physical activity among adults aged 18+ years (age-standardized estimate) (%),,,pending_verification
+prevalence,gho,indicator,legacy,NCD_PAA,NCD_PAA,Prevalence of insufficient physical activity among adults aged 18+ years (age-standardized estimate) (%),,,pending_verification
+prevalence,gho,indicator,xmart,NCD_PAC,NCD_PAC,Prevalence of insufficient physical activity among adults aged 18+ years (crude) (%),,,pending_verification
+prevalence,gho,indicator,legacy,NCD_PAC,NCD_PAC,Prevalence of insufficient physical activity among adults aged 18+ years (crude estimate) (%),,,pending_verification
+prevalence,gho,indicator,xmart,NCD_PAC_ADO,NCD_PAC_ADO,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years (%),,,pending_verification
+prevalence,gho,indicator,xmart,NCD_PAC_ADO_NULL,NCD_PAC_ADO_NULL,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years,,,pending_verification
+prevalence,gho,indicator,legacy,NTD_LEPR4,NTD_LEPR4,Leprosy registered prevalence rate per 1 000 000 population,,,pending_verification
+prevalence,gho,indicator,xmart,NUTOVERWEIGHTPREV,NUTOVERWEIGHTPREV,Prevalence of overweight in children under 5 (%),,,pending_verification
+prevalence,gho,indicator,legacy,NUTOVERWEIGHTPREV,NUTOVERWEIGHTPREV,"Overweight prevalence among children under 5 years of age (% weight-for-height >+2 SD), model-based estimates",,,pending_verification
+prevalence,gho,indicator,xmart,NUTRITION_ANAEMIA_CHILDREN_PREV,NUTRITION_ANAEMIA_CHILDREN_PREV,Prevalence of anaemia among children under 5 years (%),,,pending_verification
+prevalence,gho,indicator,legacy,NUTRITION_ANAEMIA_CHILDREN_PREV,NUTRITION_ANAEMIA_CHILDREN_PREV,Prevalence of anaemia in children aged 6-59 months (%),,,pending_verification
+prevalence,gho,indicator,legacy,NUTRITION_ANAEMIA_NONPREGNANT_PREV,NUTRITION_ANAEMIA_NONPREGNANT_PREV,Prevalence of anaemia in non-pregnant women (aged 15-49) (%),,,pending_verification

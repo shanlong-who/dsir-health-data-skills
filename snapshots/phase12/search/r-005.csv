@@ -1,0 +1,78 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+rate,gho,indicator,xmart,SE_PRE_PARTN,SE_PRE_PARTN,Participation rate in organized learning (one year before the official primary entry age) (SDG 4.2.2),,,pending_verification
+rate,gho,indicator,legacy,SE_PRE_PARTN,SE_PRE_PARTN,Participation rate in organized learning (one year before the official primary entry age) (%),,,pending_verification
+rate,gho,indicator,legacy,SRH_ABORTION_RATE,SRH_ABORTION_RATE,Abortion rate (model-estimated),,,pending_verification
+rate,gho,indicator,legacy,SRH_PREGNANCY_UNINTENDED_RATE,SRH_PREGNANCY_UNINTENDED_RATE,Unintended pregnancy rate (model-estimated),,,pending_verification
+rate,gho,indicator,legacy,STI_SYPHILIS_INCIDENCE_PER1000,STI_SYPHILIS_INCIDENCE_PER1000,Incident rate of active syphilis (per 1000),,,pending_verification
+rate,gho,indicator,legacy,TAXBEV_VATSPECIAL_YN,TAXBEV_VATSPECIAL_YN,Special VAT (or sales tax) rate on non-alcoholic beverages (different from the standard VAT rate),,,pending_verification
+rate,gho,indicator,xmart,TB_adm1_newrel_100k,TB_adm1_newrel_100k,Rate per 100 000,,,pending_verification
+rate,gho,indicator,legacy,TB_c_mdr_tsr,TB_c_mdr_tsr,Tuberculosis treatment success rate: RR-TB treatment (%),,,pending_verification
+rate,gho,indicator,legacy,TB_c_new_snep_tsr,TB_c_new_snep_tsr,Treatment success rate for new pulmonary smear-negative and extrapulmonary tuberculosis cases,,,pending_verification
+rate,gho,indicator,legacy,TB_c_new_tsr,TB_c_new_tsr,Tuberculosis treatment success rate: new TB cases (%),,,pending_verification
+rate,gho,indicator,legacy,TB_c_nrr_tsr,TB_c_nrr_tsr,Tuberculosis treatment success rate: rifampicin-susceptible TB treatment (%),,,pending_verification
+rate,gho,indicator,legacy,TB_c_ret_tsr,TB_c_ret_tsr,Tuberculosis treatment success rate: previously treated TB cases (%),,,pending_verification
+rate,gho,indicator,legacy,TB_c_tbhiv_tsr,TB_c_tbhiv_tsr,Tuberculosis treatment success rate: HIV-positive TB cases (%),,,pending_verification
+rate,gho,indicator,legacy,TB_c_xdr_tsr,TB_c_xdr_tsr,Tuberculosis treatment success rate: XDR-TB cases (%),,,pending_verification
+rate,gho,indicator,xmart,TB_e_inc_agesex_100k,TB_e_inc_agesex_100k,TB incidence rate by age and sex per 100 000 population,,,pending_verification
+rate,gho,indicator,xmart,TB_e_inc_change_1520_prct,TB_e_inc_change_1520_prct,Percent of change in incidence rate between 2015 and 2024,,,pending_verification
+rate,gho,indicator,xmart,TB_e_mort_agesex_100k,TB_e_mort_agesex_100k,TB mortality rate by age and sex per 100 000 population,,,pending_verification
+rate,gho,indicator,xmart,TB_e_rr_100k,TB_e_rr_100k,Estimated rifampicin-resistant TB incidence rate per 100 000 population,,,pending_verification
+rate,gho,indicator,xmart,TB_newrel_est_rr,TB_newrel_est_rr,Rate ratio of estimated TB incident cases to notified,,,pending_verification
+rate,gho,indicator,xmart,TB_outcome_newrel_prct,TB_outcome_newrel_prct,Treatment success rate among people diagnosed with a new episode of TB and treated for drug-susceptible TB,,,pending_verification
+rate,gho,indicator,xmart,TB_ps_pn_rr,TB_ps_pn_rr,Rate Ratio of prevalent TB cases to notified TB patients,,,pending_verification
+rate,gho,indicator,xmart,TB_ps_prev_mf_rr,TB_ps_prev_mf_rr,"Male: Female prevalence rate ratio (bacteriologically confirmed, ≥15 years)",,,pending_verification
+rate,gho,indicator,xmart,TB_ps_prev_not_rr,TB_ps_prev_not_rr,Rate ratio of prevalent TB cases to notified TB patients by age group,,,pending_verification
+rate,gho,indicator,xmart,TB_sb_04to514_rr,TB_sb_04to514_rr,"Rate Ratio 0-4 to 5-14 year olds (new and relapse, all forms TB)",,,pending_verification
+rate,gho,indicator,xmart,TB_sb_cngbcptb_prct,TB_sb_cngbcptb_prct,Year-to-year change in the case notification rate for new bacteriologically confirmed TB,,,pending_verification
+rate,gho,indicator,xmart,TB_sb_cngtbrate_prct,TB_sb_cngtbrate_prct,Year-to-year change in the case notification rate for all forms of TB (new episode: new and recurrent),,,pending_verification
+rate,gho,indicator,legacy,TOBACCO_0000000342,TOBACCO_0000000342,Daily users of any smokeless tobacco product (crude rate),,,pending_verification
+rate,gho,indicator,legacy,TOBACCO_0000000345,TOBACCO_0000000345,Current smokers of cigarettes (youth rate),,,pending_verification
+rate,gho,indicator,xmart,VIOLENCE_HOMICIDERATE,VIOLENCE_HOMICIDERATE,Mortality rate due to homicide (per 100 000 population),,,pending_verification
+rate,gho,indicator,xmart,WHOSIS_000003,WHOSIS_000003,Neonatal mortality rate (per 1000 live births),,,pending_verification
+rate,gho,indicator,legacy,WHOSIS_000003,WHOSIS_000003,Neonatal mortality rate (per 1000 live births),,,pending_verification
+rate,gho,indicator,legacy,WHOSIS_000004,WHOSIS_000004,Adult mortality rate (probability of dying between 15 and 60 years per 1000 population),,,pending_verification
+rate,gho,indicator,xmart,WHOSIS_000014,WHOSIS_000014,Stillbirth rate (per 1000 total births),,,pending_verification
+rate,gho,indicator,legacy,WHOSIS_000014,WHOSIS_000014,Stillbirth rate (per 1000 total births),,,pending_verification
+rate,gho,indicator,xmart,WHOSIS_000016,WHOSIS_000016,Mortality rate among children ages 5 to 9 years (per 1000 children aged 5),,,pending_verification
+rate,gho,indicator,legacy,WHOSIS_000016,WHOSIS_000016,Mortality rate among children ages 5 to 9 years (per 1000 children aged 5),,,pending_verification
+rate,gho,indicator,legacy,WHS2_131,WHS2_131,Age-standardized NCD mortality rate (per 100 000 population),,,pending_verification
+rate,gho,indicator,legacy,WHS2_160,WHS2_160,Age-standardized mortality rate by cause (per 100 000 population) - Cancer,,,pending_verification
+rate,gho,indicator,legacy,WHS2_161,WHS2_161,Age-standardized mortality rate by cause (per 100 000 population) - Cardiovascular,,,pending_verification
+rate,gho,indicator,legacy,WHS7_104,WHS7_104,Per capita government expenditure on health at average exchange rate (US$),,,pending_verification
+rate,gho,indicator,legacy,WHS7_156,WHS7_156,Per capita total expenditure on health at average exchange rate (US$),,,pending_verification
+rate,gho,indicator,legacy,WHS9_85,WHS9_85,Literacy rate among adults aged >= 15 years (%),,,pending_verification
+rate,gho,indicator,legacy,WHS9_95,WHS9_95,Total fertility rate (per woman),,,pending_verification
+rate,gho,indicator,legacy,WHS_PBR,WHS_PBR,Preterm birth rate (per 100 live births),,,pending_verification
+rate,gho,indicator,legacy,asfr1,asfr1,Adolescent fertility rate (per 1000 women aged 15-19 years),,,pending_verification
+rate,gho,indicator,legacy,imr,imr,Infant mortality rate (deaths per 1000 live births),,,pending_verification
+rate,gho,indicator,legacy,nmr,nmr,Neonatal mortality rate (deaths per 1000 live births),,,pending_verification
+rate,gho,indicator,legacy,tfr,tfr,Total fertility rate (per woman),,,pending_verification
+rate,gho,indicator,legacy,u5mr,u5mr,Under-five mortality rate (deaths per 1000 live births),,,pending_verification
+rate,sdg,indicator,unsdg,11.3.1,11.3.1,Ratio of land consumption rate to population growth rate,,,pending_verification
+rate,sdg,indicator,unsdg,12.5.1,12.5.1,"National recycling rate, tons of material recycled",,,pending_verification
+rate,sdg,indicator,unsdg,3.2.1,3.2.1,Under‑5 mortality rate,,,pending_verification
+rate,sdg,indicator,unsdg,3.2.2,3.2.2,Neonatal mortality rate,,,pending_verification
+rate,sdg,indicator,unsdg,3.4.1,3.4.1,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease",,,pending_verification
+rate,sdg,indicator,unsdg,3.4.2,3.4.2,Suicide mortality rate,,,pending_verification
+rate,sdg,indicator,unsdg,3.6.1,3.6.1,Death rate due to road traffic injuries,,,pending_verification
+rate,sdg,indicator,unsdg,3.7.2,3.7.2,"Adolescent birth rate (aged 10-14 years; aged 15-19 years) per 1,000 women in that age group",,,pending_verification
+rate,sdg,indicator,unsdg,3.9.1,3.9.1,Mortality rate attributed to household and ambient air pollution,,,pending_verification
+rate,sdg,indicator,unsdg,3.9.2,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (exposure to unsafe Water, Sanitation and Hygiene for All (WASH) services)",,,pending_verification
+rate,sdg,indicator,unsdg,3.9.3,3.9.3,Mortality rate attributed to unintentional poisoning,,,pending_verification
+rate,sdg,indicator,unsdg,4.1.2,4.1.2,"Completion rate (primary education, lower secondary education, upper secondary education)",,,pending_verification
+rate,sdg,indicator,unsdg,4.2.2,4.2.2,"Participation rate in organized learning (one year before the official primary entry age), by sex",,,pending_verification
+rate,sdg,indicator,unsdg,4.3.1,4.3.1,"Participation rate of youth and adults in formal and non-formal education and training in the previous 12 months, by sex",,,pending_verification
+rate,sdg,indicator,unsdg,4.6.1,4.6.1,Youth/adult literacy rate,,,pending_verification
+rate,sdg,indicator,unsdg,8.1.1,8.1.1,Annual growth rate of real GDP per capita,,,pending_verification
+rate,sdg,indicator,unsdg,8.2.1,8.2.1,Annual growth rate of real GDP per employed person,,,pending_verification
+rate,sdg,indicator,unsdg,8.5.2,8.5.2,"Unemployment rate, by sex, age and persons with disabilities",,,pending_verification
+rate,sdg,indicator,unsdg,8.9.1,8.9.1,Tourism direct GDP as a proportion of total GDP and in growth rate,,,pending_verification
+rate,sdg,series,unsdg,AG_LND_AGRWAG,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of wage rate in agriculture (%),,,pending_verification
+rate,sdg,series,unsdg,AG_LND_FRSTCHG,15.2.1,Annual forest area change rate (%),,,pending_verification
+rate,sdg,series,unsdg,EN_LND_CNSPOP,11.3.1,Ratio of land consumption rate to population growth rate,,,pending_verification
+rate,sdg,series,unsdg,IU_COR_BRIB,16.5.1,"Prevalence rate of bribery, by sex (%)",,,pending_verification
+rate,sdg,series,unsdg,NY_GDP_PCAP,8.1.1,Annual growth rate of real GDP per capita (%),,,pending_verification
+rate,sdg,series,unsdg,SE_ADT_AGP_LITR,4.5.1,Adjusted gender parity index for youth/adult literacy rate (ratio),,,pending_verification
+rate,sdg,series,unsdg,SE_ADT_ALP_LITR,4.5.1,Adjusted location parity index for youth/adult literacy rate (ratio),,,pending_verification
+rate,sdg,series,unsdg,SE_ADT_AMP_LITR,4.5.1,Adjusted immigration status parity index for youth/adult literacy rate (ratio),,,pending_verification
+rate,sdg,series,unsdg,SE_ADT_AWP_LITR,4.5.1,Adjusted wealth parity index for youth/adult literacy rate (ratio),,,pending_verification

@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+cases,gho,indicator,xmart,TB_sb_ret_prct,TB_sb_ret_prct,Percent of retreated TB cases among all notified cases,,,pending_verification
+cases,gho,indicator,legacy,TB_tot_newrel,TB_tot_newrel,Tuberculosis - new and relapse cases,,,pending_verification
+cases,gho,indicator,xmart,VACCINEPREVENTABLE_WILDPOLIO,VACCINEPREVENTABLE_WILDPOLIO,Number of cases of poliomyelitis caused by wild poliovirus (WPV),,,pending_verification
+cases,gho,indicator,legacy,VACCINEPREVENTABLE_WILDPOLIO,VACCINEPREVENTABLE_WILDPOLIO,Number of reported cases of poliomyelitis by wild poliovirus (WPV),,,pending_verification
+cases,gho,indicator,legacy,WHS3_40,WHS3_40,Cholera - number of reported cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_41,WHS3_41,Diphtheria - number of reported cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_42,WHS3_42,Japanese encephalitis - number of reported cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_43,WHS3_43,Pertussis - number of reported cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_45,WHS3_45,Number of new leprosy cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_46,WHS3_46,Total tetanus - number of reported cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_47,WHS3_47,Meningitis - number of reported cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_48,WHS3_48,Malaria - number of reported confirmed cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_49,WHS3_49,Poliomyelitis - number of reported cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_50,WHS3_50,Yellow fever - number of reported cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_51,WHS3_51,H5N1 influenza - number of reported cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_52,WHS3_52,Plague - number of reported cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_522,WHS3_522,Number of reported cases of tuberculosis,,,pending_verification
+cases,gho,indicator,legacy,WHS3_53,WHS3_53,Mumps - number of reported cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_54,WHS3_54,Number of reported cases of tuberculosis (DOTS),,,pending_verification
+cases,gho,indicator,legacy,WHS3_55,WHS3_55,Congenital Rubella Syndrome - number of reported cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_56,WHS3_56,Neonatal tetanus - number of reported cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_57,WHS3_57,Rubella - number of reported cases,,,pending_verification
+cases,gho,indicator,legacy,WHS3_62,WHS3_62,Measles - number of reported cases,,,pending_verification
+cases,sdg,indicator,unsdg,16.10.1,16.10.1,"Number of verified cases of killing, kidnapping, enforced disappearance, arbitrary detention and torture of journalists, associated media personnel, trade unionists and human rights advocates in the previous 12 months",,,pending_verification
+cases,sdg,series,unsdg,VC_VAW_MTUHRA,16.10.1,"Number of cases of killings of human rights defenders, journalists and trade unionists",,,pending_verification
+cases,sdg,series,unsdg,VC_VOC_ENFDIS,16.10.1,"Number of cases of enforced disappearance of human rights defenders, journalists and trade unionists (Number)",,,pending_verification
+cases_90d,gho,indicator,xmart,CASES_90D,CASES_90D,MERS Cases (Last 90 days),,,pending_verification
+casetype,gho,indicator,xmart,TB_ps_prev_agegrp_casetype_100k,TB_ps_prev_agegrp_casetype_100k,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by sex and casetype",,,pending_verification
+cash,sdg,series,unsdg,GC_BAL_CASH_GD_ZS,17.13.1,Cash surplus/deficit as a proportion of GDP (%),,,pending_verification
+cash,sdg,series,unsdg,SI_COV_CHLD,1.3.1,"[ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",,,pending_verification
+cash,sdg,series,unsdg,SI_COV_DISAB,1.3.1,"[ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",,,pending_verification
+cash,sdg,series,unsdg,SI_COV_MATNL,1.3.1,[ILO] Proportion of mothers with newborns receiving maternity cash benefit (%),,,pending_verification
+cash,sdg,series,unsdg,SI_COV_POOR,1.3.1,"[ILO] Proportion of poor population receiving social assistance cash benefit, by sex (%)",,,pending_verification
+cash,sdg,series,unsdg,SI_COV_UEMP,1.3.1,"[ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",,,pending_verification
+cash,sdg,series,unsdg,SI_COV_VULN,1.3.1,"[ILO] Proportion of vulnerable population receiving social assistance cash benefit, by sex (%)",,,pending_verification
+cataract,gho,indicator,legacy,CATARACTSURGICAL,CATARACTSURGICAL,Cataract surgical coverage of adults aged 50 and over (%),,,pending_verification
+cataract,gho,indicator,legacy,CATARACTSURGICALEFFECTIVE,CATARACTSURGICALEFFECTIVE,Effective cataract surgical coverage of adults aged 50 and over (%),,,pending_verification
+cataracts,ghe,cause,xmart,1040,1040,Cataracts,,,pending_verification
+cataractsurgical,gho,indicator,legacy,CATARACTSURGICAL,CATARACTSURGICAL,Cataract surgical coverage of adults aged 50 and over (%),,,pending_verification
+cataractsurgicaleffective,gho,indicator,legacy,CATARACTSURGICALEFFECTIVE,CATARACTSURGICALEFFECTIVE,Effective cataract surgical coverage of adults aged 50 and over (%),,,pending_verification
+categories,gho,indicator,xmart,2022_AH_4.7.1.a,2022_AH_4.7.1.a,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Terrestrial animal isolates linked to animal disease.],,,pending_verification
+categories,gho,indicator,xmart,2022_AH_4.7.1.b,2022_AH_4.7.1.b,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Zoonotic pathogenic bacteria (e.g. Salmonella spp. in terrestrial animals.],,,pending_verification
+categories,gho,indicator,xmart,2022_AH_4.7.1.c,2022_AH_4.7.1.c,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Commensal isolates (e.g. E. coli for terrestrial animals)],,,pending_verification
+categories,gho,indicator,xmart,2022_AH_4.7.1.d,2022_AH_4.7.1.d,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Specific resistance phenotypes (e.g. ESBL producing indicator E. coli obtained from healthy animals in key food producing species)],,,pending_verification
+categories,gho,indicator,xmart,2022_AH_4.8.1.a,2022_AH_4.8.1.a,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Aquatic animal isolates linked to animal disease (e.g. Aeromonas spp.).,,,pending_verification
+categories,gho,indicator,xmart,2022_AH_4.8.1.b,2022_AH_4.8.1.b,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Zoonotic pathogenic bacteria (e.g. Vibrio parahaemolyticus),,,pending_verification
+categories,gho,indicator,xmart,2022_AH_4.8.1.c,2022_AH_4.8.1.c,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Commensal isolates (e.g. non-pathogenic Aeromonas hydrophila),,,pending_verification
+categories,gho,indicator,xmart,GDHM_SURVEY_OVERALL_AVG,GDHM_SURVEY_OVERALL_AVG,An average of the digital health maturity phases for all categories.,,,pending_verification
+categories,gho,indicator,xmart,NCDMORTPERCENT,NCDMORTPERCENT,Deaths due to NCDs due to seven main categories (%),,,pending_verification
+categories,gho,indicator,legacy,NCDMORTPERCENT,NCDMORTPERCENT,Percentage of total deaths due to NCDs overall and percentage of total deaths due to 7 main categories (5 different NCD categories plus 2 non-NCD categories which together total all deaths),,,pending_verification
+categories,gho,indicator,xmart,TB_outcome_all_prct,TB_outcome_all_prct,Percentage of all TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+categories,gho,indicator,xmart,TB_outcome_prexdr_prct,TB_outcome_prexdr_prct,Percentage of pre-XDR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+categories,gho,indicator,xmart,TB_outcome_rr_prct,TB_outcome_rr_prct,Percentage of RR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+categories,gho,indicator,xmart,TB_outcome_tbhiv_prct,TB_outcome_tbhiv_prct,Percentage of TB/HIV patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+categories,gho,indicator,xmart,TB_pcs_cost_category_prct,TB_pcs_cost_category_prct,Total cost by cost categories (including Direct medical costs for TB care of care expressed as percentage of total cost Direct non-medica costs of care seeking and TB treatment expressed as percentage of total cost Indirect costs of care seeking and TB treatment expressed as percentage of total costs),,,pending_verification
+category,gho,indicator,xmart,GDHM_SURVEY_CATEGORY_AVG,GDHM_SURVEY_CATEGORY_AVG,An average of the phases for each category of indicators.,,,pending_verification
+category,gho,indicator,legacy,R_afford_cat,R_afford_cat,"Affordability of cigarettes: category of change in the last 10 years (Yes (less affordable), No (more affordable), No change)",,,pending_verification
+category,gho,indicator,legacy,R_afford_cat_2,R_afford_cat_2,Affordability of cigarettes: category of change over past 2 years,,,pending_verification
+category,gho,indicator,xmart,TB_pcs_cost_category_indirect_prct ​,TB_pcs_cost_category_indirect_prct ​,TB_pcs_cost_category_indirect_prct ​,,,pending_verification
+category,gho,indicator,xmart,TB_pcs_cost_category_nonmedical_prct ​,TB_pcs_cost_category_nonmedical_prct ​,TB_pcs_cost_category_nonmedical_prct ​,,,pending_verification
+category,sdg,series,unsdg,ER_H2O_IWRMP,6.5.1,Proportion of countries by IWRM implementation category (%),,,pending_verification
+cause,ghe,selection,xmart,deaths,0,All-cause deaths by sex,ghe,,published
+cause,gho,indicator,xmart,AD_MORT_ALL,AD_MORT_ALL,All-cause mortality rate for adolescents aged 10-19 years,,,pending_verification
+cause,gho,indicator,xmart,AGE_MORT_ALL,AGE_MORT_ALL,All-cause mortality rate in older people (per 100 000 population),,,pending_verification
+cause,gho,indicator,xmart,MORT_100,MORT_100,Number of under-five deaths - by cause,,,pending_verification
+cause,gho,indicator,legacy,MORT_100,MORT_100,"Number of deaths in children aged <5 years, by cause",,,pending_verification

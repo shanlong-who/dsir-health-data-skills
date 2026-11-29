@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+covered,gho,indicator,legacy,O_Ins_hosp,O_Ins_hosp,Treatment for tobacco dependence in hospitals cost covered,,,pending_verification
+covered,gho,indicator,legacy,O_Ins_off_hlth_prof,O_Ins_off_hlth_prof,Treatment for tobacco dependence in offices of health professionals cost covered,,,pending_verification
+covered,gho,indicator,legacy,O_Ins_other,O_Ins_other,Treatment for tobacco dependence in other settings cost covered,,,pending_verification
+covered,gho,indicator,legacy,O_NRT_ins,O_NRT_ins,Nicotine replacement therapy - cost covered,,,pending_verification
+covered,gho,indicator,legacy,O_Varen_ins,O_Varen_ins,Varenicline - cost covered,,,pending_verification
+covered,gho,indicator,legacy,POP_COVERED_SOCIAL_PROT_BENEFIT,POP_COVERED_SOCIAL_PROT_BENEFIT,Proportion of population covered by at least one social protection benefit,,,pending_verification
+covered,gho,indicator,legacy,RADON_Q401_1,RADON_Q401_1,Existence of national radon action plan - Years covered,,,pending_verification
+covered,gho,indicator,xmart,TB_ilo_socprotbenef_prct,TB_ilo_socprotbenef_prct,Population covered by at least one social protection benefit,,,pending_verification
+covered,gho,indicator,xmart,TB_ilo_socprotectpoor_prct,TB_ilo_socprotectpoor_prct,Proportion of poor persons covered by social protection systms,,,pending_verification
+covered,gho,indicator,xmart,TB_ilo_vulnsocassist_prct,TB_ilo_vulnsocassist_prct,Vulnerable persons covered by social assistance,,,pending_verification
+covered,gho,indicator,legacy,TOBACCO_0000000386,TOBACCO_0000000386,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,,,pending_verification
+covered,gho,indicator,legacy,TOBACCO_0000000387,TOBACCO_0000000387,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,,,pending_verification
+covered,gho,indicator,legacy,TOBACCO_0000000391,TOBACCO_0000000391,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,,,pending_verification
+covered,gho,indicator,legacy,W2_pc_front_back_A,W2_pc_front_back_A,Percentage of principal display area mandated to be covered by health warnings - front and back of cigarette packaging,,,pending_verification
+covered,gho,indicator,legacy,W2_pc_front_back_B,W2_pc_front_back_B,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,,,pending_verification
+covered,gho,indicator,legacy,W2_pc_front_back_C,W2_pc_front_back_C,Percentage of principal display area mandated to be covered by health warnings - front and back of smokeless tobacco packaging,,,pending_verification
+covered,gho,indicator,legacy,W3_pc_front_A,W3_pc_front_A,Percentage of principal display area mandated to be covered by health warnings - front of cigarette packaging,,,pending_verification
+covered,gho,indicator,legacy,W3_pc_front_B,W3_pc_front_B,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,,,pending_verification
+covered,gho,indicator,legacy,W3_pc_front_C,W3_pc_front_C,Percentage of principal display area mandated to be covered by health warnings - front of smokeless tobacco packaging,,,pending_verification
+covered,gho,indicator,legacy,W4_pc_back_A,W4_pc_back_A,Percentage of principal display area mandated to be covered by health warnings - back of cigarette packaging,,,pending_verification
+covered,gho,indicator,legacy,W4_pc_back_B,W4_pc_back_B,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,,,pending_verification
+covered,gho,indicator,legacy,W4_pc_back_C,W4_pc_back_C,Percentage of principal display area mandated to be covered by health warnings - back of smokeless tobacco packaging,,,pending_verification
+covered,sdg,indicator,unsdg,1.3.1,1.3.1,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",,,pending_verification
+covered,sdg,indicator,unsdg,15.1.2,15.1.2,"Proportion of important sites for terrestrial and freshwater biodiversity that are covered by protected areas, by ecosystem type",,,pending_verification
+covered,sdg,indicator,unsdg,3.b.1,3.b.1,Proportion of the target population covered by all vaccines included in their national programme,,,pending_verification
+covered,sdg,indicator,unsdg,9.c.1,9.c.1,"Proportion of population covered by a mobile network, by technology",,,pending_verification
+covered,sdg,series,unsdg,ER_MRN_MPA,14.5.1,Average proportion of Marine Key Biodiversity Areas (KBAs) covered by protected areas (%),,,pending_verification
+covered,sdg,series,unsdg,ER_PTD_FRHWTR,15.1.2,Average proportion of Freshwater Key Biodiversity Areas (KBAs) covered by protected areas (%),,,pending_verification
+covered,sdg,series,unsdg,ER_PTD_MTN,15.4.1,Average proportion of Mountain Key Biodiversity Areas (KBAs) covered by protected areas (%),,,pending_verification
+covered,sdg,series,unsdg,ER_PTD_TERR,15.1.2,Average proportion of Terrestrial Key Biodiversity Areas (KBAs) covered by protected areas (%),,,pending_verification
+covered,sdg,series,unsdg,IT_MOB_2GNTWK,9.c.1,Proportion of population covered by at least a 2G mobile network (%),,,pending_verification
+covered,sdg,series,unsdg,IT_MOB_3GNTWK,9.c.1,Proportion of population covered by at least a 3G mobile network (%),,,pending_verification
+covered,sdg,series,unsdg,IT_MOB_4GNTWK,9.c.1,Proportion of population covered by at least a 4G mobile network (%),,,pending_verification
+covered,sdg,series,unsdg,IT_MOB_5GNTWK,9.c.1,Proportion of population covered by at least a 5G mobile network (%),,,pending_verification
+covered,sdg,series,unsdg,SI_COV_BENFTS,1.3.1,"[ILO] Proportion of population covered by at least one social protection benefit, by sex (%)",,,pending_verification
+covered,sdg,series,unsdg,SI_COV_LMKT,1.3.1,[World Bank] Proportion of population covered by labour market programs (%),,,pending_verification
+covered,sdg,series,unsdg,SI_COV_SOCAST,1.3.1,[World Bank] Proportion of population covered by social assistance programs (%),,,pending_verification
+covered,sdg,series,unsdg,SI_COV_SOCINS,1.3.1,[World Bank] Proportion of population covered by social insurance programs (%),,,pending_verification
+covered,sdg,series,unsdg,SI_COV_WKINJRY,1.3.1,"[ILO] Proportion of employed population covered in the event of work injury, by sex (%)",,,pending_verification
+covering,gho,indicator,legacy,GOE_Q159,GOE_Q159,Lack of legislation or regulations covering use of EHR,,,pending_verification
+covering,gho,indicator,legacy,NCD_CCS_ALC_SVY,NCD_CCS_ALC_SVY,"Has conducted a recent, national adult risk factor survey covering harmful alcohol use",,,pending_verification
+covering,gho,indicator,legacy,NCD_CCS_BP_SVY,NCD_CCS_BP_SVY,"Has conducted a recent, national adult risk factor survey covering raised blood pressure/hypertension",,,pending_verification
+covering,gho,indicator,legacy,NCD_CCS_CHOL_SVY,NCD_CCS_CHOL_SVY,"Has conducted a recent, national adult risk factor survey covering raised total cholesterol",,,pending_verification
+covering,gho,indicator,legacy,NCD_CCS_DIAB_SVY,NCD_CCS_DIAB_SVY,"Has conducted a recent, national adult risk factor survey covering raised blood glucose/diabetes",,,pending_verification
+covering,gho,indicator,legacy,NCD_CCS_DIET_SVY,NCD_CCS_DIET_SVY,"Has conducted a recent, national adult risk factor survey covering unhealthy diet",,,pending_verification
+covering,gho,indicator,legacy,NCD_CCS_OVWT_SVY,NCD_CCS_OVWT_SVY,"Has conducted a recent, national adult risk factor survey covering overweight and obesity",,,pending_verification
+covering,gho,indicator,legacy,NCD_CCS_PA_SVY,NCD_CCS_PA_SVY,"Has conducted a recent, national adult risk factor survey covering physical inactivity",,,pending_verification
+covering,gho,indicator,legacy,NCD_CCS_SALT_SVY,NCD_CCS_SALT_SVY,"Has conducted a recent, national adult risk factor survey covering salt/sodium intake",,,pending_verification
+covering,gho,indicator,legacy,NCD_CCS_TOB_SVY,NCD_CCS_TOB_SVY,"Has conducted a recent, national adult risk factor survey covering tobacco use",,,pending_verification
+covert,gho,indicator,legacy,R_admin_covert_marking,R_admin_covert_marking,Tobacco tax administration: Marking is covert,,,pending_verification
+covid,ghe,cause,xmart,395,395,COVID-19,,,pending_verification
+covid,gho,indicator,xmart,2022_OH_2.7.1,2022_OH_2.7.1,COVID-19 Impact on AMR National Action Plan implementation: No impact,,,pending_verification
+covid,gho,indicator,xmart,2022_OH_2.7.2,2022_OH_2.7.2,COVID-19 Impact on AMR National Action Plan implementation: Positive impact,,,pending_verification
+covid,gho,indicator,xmart,2022_OH_2.7.3,2022_OH_2.7.3,COVID-19 Impact on AMR National Action Plan implementation: Negative governance and administrative impact,,,pending_verification
+covid,gho,indicator,xmart,2022_OH_2.7.4,2022_OH_2.7.4,COVID-19 Impact on AMR National Action Plan implementation: Negative Operational impact,,,pending_verification
+covid,gho,indicator,xmart,COVID_CASES_CONFIRMED_CUMULATIVE,COVID_CASES_CONFIRMED_CUMULATIVE,Number of COVID-19 cases reported to WHO (cumulative total),,,pending_verification
+covid,gho,indicator,xmart,COVID_CASES_CONFIRMED_CUMULATIVE_PER_100K,COVID_CASES_CONFIRMED_CUMULATIVE_PER_100K,COVID-19 cases reported to WHO per 100 000 population (cumulative total),,,pending_verification
+covid,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW,COVID_CASES_CONFIRMED_NEW,Number of COVID-19 cases reported to WHO,,,pending_verification
+covid,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_EPIWEEK,COVID_CASES_CONFIRMED_NEW_EPIWEEK,Number of weekly COVID-19 cases reported to WHO,,,pending_verification
+covid,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_EPIWEEK_PER_100K,COVID_CASES_CONFIRMED_NEW_EPIWEEK_PER_100K,Weekly COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+covid,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS,Number of COVID-19 cases reported to WHO,,,pending_verification
+covid,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS_PER_100K,COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+covid,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS,Number of COVID-19 cases reported to WHO,,,pending_verification

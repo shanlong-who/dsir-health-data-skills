@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+1.1.1,sdg,indicator,unsdg,1.1.1,1.1.1,"Proportion of the population living below the international poverty line by sex, age, employment status and geographic location (urban/rural)",,,pending_verification
+1.1.1,sdg,series,unsdg,SI_POV_DAY1,1.1.1,Proportion of population below international poverty line (%),,,pending_verification
+1.1.1,sdg,series,unsdg,SI_POV_EMP1,1.1.1,"Employed population below international poverty line, by sex and age (%)",,,pending_verification
+1.2.1,sdg,indicator,unsdg,1.2.1,1.2.1,"Proportion of population living below the national poverty line, by sex and age",,,pending_verification
+1.2.1,sdg,series,unsdg,SI_POV_NAHC,1.2.1,Proportion of population living below the national poverty line (%),,,pending_verification
+1.2.2,sdg,indicator,unsdg,1.2.2,1.2.2,"Proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions",,,pending_verification
+1.2.2,sdg,series,unsdg,SD_MDP_ANDI,1.2.2,Average proportion of deprivations for people multidimensionally poor (%),,,pending_verification
+1.2.2,sdg,series,unsdg,SD_MDP_ANDIHH,1.2.2,Average share of weighted deprivations of total households (intensity) (%),,,pending_verification
+1.2.2,sdg,series,unsdg,SD_MDP_CSMP,1.2.2,Proportion of children living in child-specific multidimensional poverty (%),,,pending_verification
+1.2.2,sdg,series,unsdg,SD_MDP_MUHC,1.2.2,Proportion of population living in multidimensional poverty (%),,,pending_verification
+1.2.2,sdg,series,unsdg,SD_MDP_MUHHC,1.2.2,Proportion of households living in multidimensional poverty (%),,,pending_verification
+1.3.1,sdg,indicator,unsdg,1.3.1,1.3.1,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",,,pending_verification
+1.3.1,sdg,series,unsdg,SI_COV_BENFTS,1.3.1,"[ILO] Proportion of population covered by at least one social protection benefit, by sex (%)",,,pending_verification
+1.3.1,sdg,series,unsdg,SI_COV_CHLD,1.3.1,"[ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",,,pending_verification
+1.3.1,sdg,series,unsdg,SI_COV_DISAB,1.3.1,"[ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",,,pending_verification
+1.3.1,sdg,series,unsdg,SI_COV_LMKT,1.3.1,[World Bank] Proportion of population covered by labour market programs (%),,,pending_verification
+1.3.1,sdg,series,unsdg,SI_COV_MATNL,1.3.1,[ILO] Proportion of mothers with newborns receiving maternity cash benefit (%),,,pending_verification
+1.3.1,sdg,series,unsdg,SI_COV_PENSN,1.3.1,"[ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",,,pending_verification
+1.3.1,sdg,series,unsdg,SI_COV_POOR,1.3.1,"[ILO] Proportion of poor population receiving social assistance cash benefit, by sex (%)",,,pending_verification
+1.3.1,sdg,series,unsdg,SI_COV_SOCAST,1.3.1,[World Bank] Proportion of population covered by social assistance programs (%),,,pending_verification
+1.3.1,sdg,series,unsdg,SI_COV_SOCINS,1.3.1,[World Bank] Proportion of population covered by social insurance programs (%),,,pending_verification
+1.3.1,sdg,series,unsdg,SI_COV_UEMP,1.3.1,"[ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",,,pending_verification
+1.3.1,sdg,series,unsdg,SI_COV_VULN,1.3.1,"[ILO] Proportion of vulnerable population receiving social assistance cash benefit, by sex (%)",,,pending_verification
+1.3.1,sdg,series,unsdg,SI_COV_WKINJRY,1.3.1,"[ILO] Proportion of employed population covered in the event of work injury, by sex (%)",,,pending_verification
+1.4.1,sdg,indicator,unsdg,1.4.1,1.4.1,Proportion of population living in households with access to basic services,,,pending_verification
+1.4.1,sdg,series,unsdg,SP_ACS_BSRVH2O,1.4.1,"Proportion of population using basic drinking water services, by location (%)",,,pending_verification
+1.4.1,sdg,series,unsdg,SP_ACS_BSRVSAN,1.4.1,"Proportion of population using basic sanitation services, by location (%)",,,pending_verification
+1.4.2,sdg,indicator,unsdg,1.4.2,1.4.2,"Proportion of total adult population with secure tenure rights to land, (a) with legally recognized documentation, and (b) who perceive their rights to land as secure, by sex and type of tenure",,,pending_verification
+1.4.2,sdg,series,unsdg,SP_LGL_LNDDOC,1.4.2,"Proportion of people with legally recognized documentation of their rights to land out of total adult population, by sex (%)",,,pending_verification
+1.4.2,sdg,series,unsdg,SP_LGL_LNDSEC,1.4.2,"Proportion of people who perceive their rights to land as secure out of total adult population, by sex (%)",,,pending_verification
+1.4.2,sdg,series,unsdg,SP_LGL_LNDSTR,1.4.2,"Proportion of people with secure tenure rights to land out of total adult population, by sex (%)",,,pending_verification
+1.5.1,sdg,indicator,unsdg,1.5.1,1.5.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+1.5.1,sdg,series,unsdg,VC_DSR_AFFCT,1.5.1,Number of people affected by disaster (number),,,pending_verification
+1.5.1,sdg,series,unsdg,VC_DSR_DAFF,1.5.1,"Number of directly affected persons attributed to disasters per 100,000 population (number)",,,pending_verification
+1.5.1,sdg,series,unsdg,VC_DSR_IJILN,1.5.1,Number of injured or ill people attributed to disasters (number),,,pending_verification
+1.5.1,sdg,series,unsdg,VC_DSR_MISS,1.5.1,Number of missing persons due to disaster (number),,,pending_verification
+1.5.1,sdg,series,unsdg,VC_DSR_MMHN,1.5.1,Number of deaths and missing persons attributed to disasters (number),,,pending_verification
+1.5.1,sdg,series,unsdg,VC_DSR_MORT,1.5.1,Number of deaths due to disaster (number),,,pending_verification
+1.5.1,sdg,series,unsdg,VC_DSR_MTMP,1.5.1,"Number of deaths and missing persons attributed to disasters per 100,000 population (number)",,,pending_verification
+1.5.1,sdg,series,unsdg,VC_DSR_PDAN,1.5.1,Number of people whose damaged dwellings were attributed to disasters (number),,,pending_verification
+1.5.1,sdg,series,unsdg,VC_DSR_PDLN,1.5.1,"Number of people whose livelihoods were disrupted or destroyed, attributed to disasters (number)",,,pending_verification
+1.5.1,sdg,series,unsdg,VC_DSR_PDYN,1.5.1,Number of people whose destroyed dwellings were attributed to disasters (number),,,pending_verification
+1.5.2,sdg,indicator,unsdg,1.5.2,1.5.2,Direct economic loss attributed to disasters in relation to global gross domestic product (GDP),,,pending_verification
+1.5.2,sdg,series,unsdg,VC_DSR_AGLH,1.5.2,Direct agriculture loss attributed to disasters (current United States dollars),,,pending_verification
+1.5.2,sdg,series,unsdg,VC_DSR_CHLN,1.5.2,Direct economic loss to cultural heritage damaged or destroyed attributed to disasters (millions of current United States dollars),,,pending_verification
+1.5.2,sdg,series,unsdg,VC_DSR_CILN,1.5.2,Direct economic loss resulting from damaged or destroyed critical infrastructure attributed to disasters (current United States dollars),,,pending_verification
+1.5.2,sdg,series,unsdg,VC_DSR_DDPA,1.5.2,Direct economic loss to other damaged or destroyed productive assets attributed to disasters (current United States dollars),,,pending_verification
+1.5.2,sdg,series,unsdg,VC_DSR_GDPLS,1.5.2,Direct economic loss attributed to disasters (current United States dollars),,,pending_verification
+1.5.2,sdg,series,unsdg,VC_DSR_HOLH,1.5.2,Direct economic loss in the housing sector attributed to disasters (current United States dollars),,,pending_verification
+1.5.2,sdg,series,unsdg,VC_DSR_LSGP,1.5.2,Direct economic loss attributed to disasters relative to GDP (%),,,pending_verification
+1.5.3,sdg,indicator,unsdg,1.5.3,1.5.3,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015-2030,,,pending_verification
+1.5.3,sdg,series,unsdg,SG_DSR_LGRGSR,1.5.3,Score of adoption and implementation of national DRR strategies in line with the Sendai Framework,,,pending_verification
+1.5.3,sdg,series,unsdg,SG_DSR_SFDRR,1.5.3,Number of countries that reported having a National DRR Strategy which is aligned to the Sendai Framework,,,pending_verification
+1.5.4,sdg,indicator,unsdg,1.5.4,1.5.4,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,,,pending_verification
+1.5.4,sdg,series,unsdg,SG_DSR_SILN,1.5.4,Number of local governments that adopt and implement local DRR strategies in line with national strategies (number),,,pending_verification
+1.5.4,sdg,series,unsdg,SG_DSR_SILS,1.5.4,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies (%),,,pending_verification
+1.5.4,sdg,series,unsdg,SG_GOV_LOGV,1.5.4,Number of local governments (number),,,pending_verification
+1.a.1,sdg,indicator,unsdg,1.a.1,1.a.1,Total official development assistance grants that focus on poverty reduction as a share of the recipient country’s gross national income,,,pending_verification
+1.a.1,sdg,series,unsdg,DC_ODA_POVDLG,1.a.1,"Official development assistance grants for poverty reduction, by donor countries (percentage of GNI)",,,pending_verification
+1.a.1,sdg,series,unsdg,DC_ODA_POVG,1.a.1,Official development assistance grants for poverty reduction (percentage of GNI),,,pending_verification
+1.a.1,sdg,series,unsdg,DC_ODA_POVLG,1.a.1,"Official development assistance grants for poverty reduction, by recipient countries (percentage of GNI)",,,pending_verification
+1.a.2,sdg,indicator,unsdg,1.a.2,1.a.2,"Proportion of total government spending on essential services (education, health and social protection)",,,pending_verification
+1.a.2,sdg,series,unsdg,SD_XPD_ESED,1.a.2,"Proportion of total government spending on essential services, education [UIS methodology] (%)",,,pending_verification
+1.a.2,sdg,series,unsdg,SG_XPD_EDUC,1.a.2,"Proportion of total government spending on essential services, education (%)",,,pending_verification
+1.a.2,sdg,series,unsdg,SG_XPD_ESSRV,1.a.2,Proportion of total government spending on essential services (%),,,pending_verification
+1.a.2,sdg,series,unsdg,SG_XPD_HLTH,1.a.2,"Proportion of total government spending on essential services, health (%)",,,pending_verification

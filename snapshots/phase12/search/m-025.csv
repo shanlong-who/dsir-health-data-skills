@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+monoxide,gho,indicator,legacy,W21_emissions_B,W21_emissions_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+monoxide,gho,indicator,legacy,W21_emissions_quant_A,W21_emissions_quant_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+monoxide,gho,indicator,legacy,W21_emissions_quant_B,W21_emissions_quant_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+monoxide,gho,indicator,legacy,W21_emissions_quant_C,W21_emissions_quant_C,Smokeless tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+month,gho,indicator,xmart,CANUT_TDC_VitA,CANUT_TDC_VitA,Proportion of 6 to 59 month-olds receiving two doses of vitamin A,,,pending_verification
+month,gho,indicator,legacy,CHILDVIOL,CHILDVIOL,Indicator 16.2.1: Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,,,pending_verification
+month,gho,indicator,xmart,CH_29,CH_29,National policy on management of hospitalised children (1 month to 9 years),,,pending_verification
+month,gho,indicator,legacy,HIV_0000000012,HIV_0000000012,"Reported number of children receiving antiretroviral therapy, month and year of report",,,pending_verification
+month,gho,indicator,legacy,SA_0000001461,SA_0000001461,"Alcohol dependence (15+ ), 12-month prevalence (%) with 95%CI",,,pending_verification
+month,gho,indicator,legacy,SA_0000001461_ARCHIVED,SA_0000001461_ARCHIVED,"Alcohol dependence (15+ ), 12-month prevalence (%) with 95%CI",,,pending_verification
+month,gho,indicator,xmart,SA_0000001462,SA_0000001462,"Alcohol use disorders (15+), 12 month prevalence (%) with 95%CI",,,pending_verification
+month,gho,indicator,legacy,SA_0000001462,SA_0000001462,"Alcohol use disorders (15+), 12 month prevalence (%) with 95%",,,pending_verification
+month,gho,indicator,legacy,SA_0000001462_ARCHIVED,SA_0000001462_ARCHIVED,"Alcohol use disorders (15+), 12 month prevalence (%) with 95%",,,pending_verification
+month,gho,indicator,legacy,SA_0000001753_ARCHIVED,SA_0000001753_ARCHIVED,"Alcohol use disorders (15+), 12 month prevalence (%), age standardized, with 95%CI",,,pending_verification
+month,gho,indicator,legacy,SA_0000001754,SA_0000001754,"Alcohol, harmful use (15+), 12 month prevalence (%) with 95%CI",,,pending_verification
+month,gho,indicator,legacy,SA_0000001754_ARCHIVED,SA_0000001754_ARCHIVED,"Alcohol, harmful use (15+), 12 month prevalence (%) with 95%CI",,,pending_verification
+month,sdg,indicator,unsdg,16.2.1,16.2.1,Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,,,pending_verification
+month,sdg,series,unsdg,SH_SUD_ALCOL,3.5.1,"Alcohol use disorders, 12-month prevalence (%)",,,pending_verification
+month,sdg,series,unsdg,VC_VAW_PHYPYV,16.2.1,Proportion of children aged 1-14 years who experienced physical punishment and/or psychological aggression by caregivers in last month (% of children aged 1-14 years),,,pending_verification
+monthly,gho,indicator,xmart,TB_pcs_income_hh_mean,TB_pcs_income_hh_mean,Mean self-reported monthly household income before and during TB episode,,,pending_verification
+monthly,sdg,indicator,unsdg,10.7.1,10.7.1,Recruitment cost borne by employee as a proportion of monthly income earned in country of destination,,,pending_verification
+months,gho,indicator,xmart,CANUT_EBF,CANUT_EBF,Proportion of infants 0–5 months of age who are fed exclusively with breast milk,,,pending_verification
+months,gho,indicator,xmart,CANUT_MAD,CANUT_MAD,Proportion of children 6-23 months of age who received a minimum acceptable diet,,,pending_verification
+months,gho,indicator,xmart,CANUT_MMF,CANUT_MMF,Proportion of children 6-23 months of age who received a minimum meal frequency,,,pending_verification
+months,gho,indicator,xmart,CH_09,CH_09,National policy/guideline on the management of pneumonia for children age 2-59 months,,,pending_verification
+months,gho,indicator,xmart,CM_02,CM_02,Number of infant deaths (between birth and 11 months),,,pending_verification
+months,gho,indicator,legacy,HEMOGLOBINLEVEL_CHILDREN_MEAN,HEMOGLOBINLEVEL_CHILDREN_MEAN,Mean hemoglobin level of children aged 6-59 months,,,pending_verification
+months,gho,indicator,xmart,MALARIA_HOUSEHOLDITNIRS,MALARIA_HOUSEHOLDITNIRS,Proportion of households with at least one insecticide-treated net (ITN) for every 2 people and/or sprayed by indoor residual spray (IRS) within the last 12 months,,,pending_verification
+months,gho,indicator,legacy,NLIS_NU_CA_053,NLIS_NU_CA_053,"NLIS: Introduction to solid, semisolid or soft foods in infants 6-8 months (%)",,,pending_verification
+months,gho,indicator,legacy,NLIS_NU_CA_095,NLIS_NU_CA_095,NLIS: Minimum acceptable diet (MAD) in children 6-23 months (%),,,pending_verification
+months,gho,indicator,legacy,NLIS_NU_CA_114,NLIS_NU_CA_114,NLIS: Continued breastfeeding at 1 year in infants 12-15 months (%),,,pending_verification
+months,gho,indicator,legacy,NLIS_NU_CA_115,NLIS_NU_CA_115,NLIS: Continued breastfeeding at 2 years in infants 20-23 months (%),,,pending_verification
+months,gho,indicator,legacy,NLIS_NU_CA_116,NLIS_NU_CA_116,NLIS: Minimum dietary diversity (MDD) in children 6-23 months (%),,,pending_verification
+months,gho,indicator,legacy,NUTRITION_2005,NUTRITION_2005,Proportion of children aged 6-23 months who receive a minimum acceptable diet,,,pending_verification
+months,gho,indicator,legacy,NUTRITION_579,NUTRITION_579,Exclusive breastfeeding under 6 months (%),,,pending_verification
+months,gho,indicator,legacy,NUTRITION_ANAEMIA_CHILDREN_NUM,NUTRITION_ANAEMIA_CHILDREN_NUM,Number of children aged 6-59 months with anaemia (thousands),,,pending_verification
+months,gho,indicator,legacy,NUTRITION_ANAEMIA_CHILDREN_PREV,NUTRITION_ANAEMIA_CHILDREN_PREV,Prevalence of anaemia in children aged 6-59 months (%),,,pending_verification
+months,gho,indicator,legacy,NUT_BF_CBF,NUT_BF_CBF,Continued breastfeeding 12-23 months,,,pending_verification
+months,gho,indicator,legacy,NUT_BF_EBF,NUT_BF_EBF,Exclusive breastfeeding under six months,,,pending_verification
+months,gho,indicator,legacy,NUT_BF_EBF_NUMTH,NUT_BF_EBF_NUMTH,Exclusive breastfeeding under six months (in thousands),,,pending_verification
+months,gho,indicator,legacy,NUT_BF_EIBF,NUT_BF_EIBF,"Early Initiation of Breastfeeding, Children born in the last 24 months",,,pending_verification
+months,gho,indicator,legacy,NUT_CF_EFF,NUT_CF_EFF,Egg and/or Flesh Food Consumption 6-23 months,,,pending_verification
+months,gho,indicator,legacy,NUT_CF_ISSSF,NUT_CF_ISSSF,"Introduction of solid, semi-solid or soft foods 6-8 months",,,pending_verification
+months,gho,indicator,legacy,NUT_CF_MAD,NUT_CF_MAD,Minimum Acceptable Diet 6-23 months,,,pending_verification
+months,gho,indicator,legacy,NUT_CF_MDD,NUT_CF_MDD,Minimum dietary diversity 6-23 months,,,pending_verification
+months,gho,indicator,legacy,NUT_CF_MMF,NUT_CF_MMF,Minimum Meal Frequency 6-23 months,,,pending_verification
+months,gho,indicator,legacy,NUT_CF_ZVF,NUT_CF_ZVF,"Zero vegetable or fruit consumption, 6-23 months",,,pending_verification
+months,gho,indicator,legacy,PRISON_F1_ALCOHOL_TOT,PRISON_F1_ALCOHOL_TOT,"In-prison people who drink/drank alcohol (number of prisoners, in the last 12 months)",,,pending_verification
+months,gho,indicator,legacy,PRISON_F1_DRUGUSERS_TOT,PRISON_F1_DRUGUSERS_TOT,"In-prison people who use/have used drugs (number of prisoners, in the last 12 months)",,,pending_verification
+months,gho,indicator,legacy,PRISON_F1_INJECTDRUGUSERS_TOT,PRISON_F1_INJECTDRUGUSERS_TOT,"In-prison people who inject/have injected drugs (number of prisoners, over the last 12 months)",,,pending_verification
+months,gho,indicator,legacy,RHR_NPSV12M,RHR_NPSV12M,Proportion of women and girls aged 15 years or older who have been subjected to sexual violence by someone other than a partner in the past 12 months (%) – related to SDG 5.2.2,,,pending_verification
+months,gho,indicator,legacy,SA_0000001411,SA_0000001411,"Alcohol, abstainers past 12 months (%), age-standardized",,,pending_verification
+months,gho,indicator,legacy,SA_0000001411_ARCHIVED,SA_0000001411_ARCHIVED,"Alcohol, abstainers past 12 months (%)",,,pending_verification
+months,gho,indicator,legacy,SA_0000001412,SA_0000001412,"Abstainers (15-19 years), past 12 months (%)",,,pending_verification
+months,gho,indicator,legacy,SA_0000001413,SA_0000001413,"Alcohol, consumers past 12 months (%), age-standardized",,,pending_verification
+months,gho,indicator,legacy,SA_0000001413_ARCHIVED,SA_0000001413_ARCHIVED,"Alcohol, consumers past 12 months (%)",,,pending_verification
+months,gho,indicator,legacy,SA_0000001781,SA_0000001781,"15-years old any alcoholic beverage consumed in past 12 months, (%)",,,pending_verification
+months,gho,indicator,legacy,SA_0000001781_ARCHIVED,SA_0000001781_ARCHIVED,"15-years old any alcoholic beverage consumed in past 12 months, (%)",,,pending_verification
+months,gho,indicator,xmart,SDGIPV,SDGIPV,"Proportion of ever-partnered women and girls aged 15 and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months (SDG 5.2.1)",,,pending_verification
+months,gho,indicator,xmart,SDGIPV12M,SDGIPV12M,Proportion of ever-partnered women and girls aged 15– 49 years subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months (%),,,pending_verification
+months,gho,indicator,legacy,SDGIPV12M,SDGIPV12M,Proportion of ever-partnered women and girls aged 15 years or older subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months,,,pending_verification
+months,gho,indicator,xmart,SE_DEV_ONTRK,SE_DEV_ONTRK,"​Proportion of children aged 24 to 59 months who are developmentally on track in health, learning and psychosocial well-being, by sex. (SDG 4.2.1)",,,pending_verification
+months,gho,indicator,legacy,SE_DEV_ONTRK,SE_DEV_ONTRK,"Children aged 36-59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development and learning (%)",,,pending_verification

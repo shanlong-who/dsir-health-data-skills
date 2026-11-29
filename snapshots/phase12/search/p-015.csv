@@ -1,0 +1,54 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+percentage,gho,indicator,legacy,TB_cc_prct_Q4,TB_cc_prct_Q4,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q4 income or expenditure quantile.,,,pending_verification
+percentage,gho,indicator,legacy,TB_cc_prct_Q5,TB_cc_prct_Q5,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q5 (highest) income or expenditure quantile.,,,pending_verification
+percentage,gho,indicator,xmart,TB_dno_adm1_hf_os_dx_prct,TB_dno_adm1_hf_os_dx_prct,Percentage of health facilities with on-site mWRD diagnostic testing by province,,,pending_verification
+percentage,gho,indicator,xmart,TB_e_rr_prct,TB_e_rr_prct,Estimated percentage of TB cases with rifampicin resistance,,,pending_verification
+percentage,gho,indicator,xmart,TB_e_tbhiv_prct,TB_e_tbhiv_prct,Estimated HIV percentage among new and relapse TB,,,pending_verification
+percentage,gho,indicator,xmart,TB_fqr_num,TB_fqr_num,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+percentage,gho,indicator,xmart,TB_fqr_prct,TB_fqr_prct,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+percentage,gho,indicator,xmart,TB_hiv_all_tpt_completed_prct,TB_hiv_all_tpt_completed_prct,Percentage of people living with HIV who completed TB preventive treatment,,,pending_verification
+percentage,gho,indicator,xmart,TB_hiv_art_prct,TB_hiv_art_prct,"Percentage of HIV-positive TB patients started or continued on ART during the reporting period, among new and recurrent TB patients recorded as HIV-positive during the reporting period.",,,pending_verification
+percentage,gho,indicator,xmart,TB_hivtest_hivpos_prct,TB_hivtest_hivpos_prct,"Percentage of people diagnosed with a new episode of TB whose HIV status was documented, among them percentage of people who were HIV-positive.",,,pending_verification
+percentage,gho,indicator,xmart,TB_newinc_con_screen_prct,TB_newinc_con_screen_prct,Percentage of household contacts (or all close contacts) who were evaluated for TB (disease or infection),,,pending_verification
+percentage,gho,indicator,xmart,TB_newinc_rdx_prct,TB_newinc_rdx_prct,Percentage of people with TB who were initially tested with a WHO-recommended rapid test,,,pending_verification
+percentage,gho,indicator,xmart,TB_outcome_all_prct,TB_outcome_all_prct,Percentage of all TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+percentage,gho,indicator,xmart,TB_outcome_prexdr_prct,TB_outcome_prexdr_prct,Percentage of pre-XDR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+percentage,gho,indicator,xmart,TB_outcome_rr_prct,TB_outcome_rr_prct,Percentage of RR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+percentage,gho,indicator,xmart,TB_outcome_tbhiv_prct,TB_outcome_tbhiv_prct,Percentage of TB/HIV patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+percentage,gho,indicator,xmart,TB_pcs_below_poverty_prct,TB_pcs_below_poverty_prct,Percentage of TB-affected households living below international poverty line - before TB episode and during TB episode,,,pending_verification
+percentage,gho,indicator,xmart,TB_pcs_cc_prct,TB_pcs_cc_prct,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB,,,pending_verification
+percentage,gho,indicator,xmart,TB_pcs_cost_category_prct,TB_pcs_cost_category_prct,Total cost by cost categories (including Direct medical costs for TB care of care expressed as percentage of total cost Direct non-medica costs of care seeking and TB treatment expressed as percentage of total cost Indirect costs of care seeking and TB treatment expressed as percentage of total costs),,,pending_verification
+percentage,gho,indicator,xmart,TB_pcs_delay_prct,TB_pcs_delay_prct,Percentage of TB patients with diagnostic delay over 4 weeks,,,pending_verification
+percentage,gho,indicator,xmart,TB_plhiv_all_screen_prct,TB_plhiv_all_screen_prct,Percentage of people living with HIV who were screened for TB,,,pending_verification
+percentage,gho,indicator,xmart,TB_ppm_pfp_prct,TB_ppm_pfp_prct,percentage of contribution to TB notifications by the private for-profit sector,,,pending_verification
+percentage,gho,indicator,xmart,TB_ppm_pnfp_prct,TB_ppm_pnfp_prct,percentage of contribution to TB notifications by private non-for-profit sector,,,pending_verification
+percentage,gho,indicator,xmart,TB_ppm_prevtx_prct,TB_ppm_prevtx_prct,"Percentage of household contacts (or all close contacts) of a positive TB case who were started on TB preventive treatment, out of those eligible",,,pending_verification
+percentage,gho,indicator,xmart,TB_prevtx_cmplt_prct,TB_prevtx_cmplt_prct,Percentage of household contacts (or all close contacts) who completed TB preventive treatment during the reporting period,,,pending_verification
+percentage,gho,indicator,xmart,TB_ps_current_tx_bctb_pct,TB_ps_current_tx_bctb_pct,Percentage bacteriologically confirmed TB cases detected by the survey who were currently on TB treatment,,,pending_verification
+percentage,gho,indicator,xmart,TB_ps_nsympt_tb_pct,TB_ps_nsympt_tb_pct,Percentage of people who were symptom-screen negative among prevalent TB patients,,,pending_verification
+percentage,gho,indicator,legacy,TB_rdst_num_prct,TB_rdst_num_prct,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients expressed as percentage.,,,pending_verification
+percentage,gho,indicator,xmart,TB_rdst_prct,TB_rdst_prct,Testing for drug resistance: Percentage of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+percentage,gho,indicator,xmart,TB_sb_5yr_cng_bc_prct,TB_sb_5yr_cng_bc_prct,Overall percentage of decline in proportion of bacteriologically confirmed pulmonary TB,,,pending_verification
+percentage,gho,indicator,xmart,TB_sdg_pop_slum_prct,TB_sdg_pop_slum_prct,Percentage of urban population living in slums,,,pending_verification
+percentage,gho,indicator,xmart,TB_sdg_pov_int_prct,TB_sdg_pov_int_prct,Percentage of population living below international poverty line,,,pending_verification
+percentage,gho,indicator,xmart,TB_wb_clean_fuel_prct,TB_wb_clean_fuel_prct,Percentage of population with access to clean fuels and technologies for cooking,,,pending_verification
+percentage,gho,indicator,xmart,TB_wb_pov_heacount_nat_prct,TB_wb_pov_heacount_nat_prct,Poverty headcount ratio national: Percentage of population living below the national poverty line.,,,pending_verification
+percentage,gho,indicator,xmart,TB_wrd_test_pos_prct,TB_wrd_test_pos_prct,Percentage of positive results among diagnostic tests performed using molecular WHO recommended rapid diagnostic tests,,,pending_verification
+percentage,gho,indicator,legacy,TOBACCO_0000000386,TOBACCO_0000000386,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,,,pending_verification
+percentage,gho,indicator,legacy,TOBACCO_0000000387,TOBACCO_0000000387,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,,,pending_verification
+percentage,gho,indicator,legacy,TOBACCO_0000000391,TOBACCO_0000000391,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,,,pending_verification
+percentage,gho,indicator,legacy,W2_pc_front_back_A,W2_pc_front_back_A,Percentage of principal display area mandated to be covered by health warnings - front and back of cigarette packaging,,,pending_verification
+percentage,gho,indicator,legacy,W2_pc_front_back_B,W2_pc_front_back_B,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,,,pending_verification
+percentage,gho,indicator,legacy,W2_pc_front_back_C,W2_pc_front_back_C,Percentage of principal display area mandated to be covered by health warnings - front and back of smokeless tobacco packaging,,,pending_verification
+percentage,gho,indicator,legacy,W3_pc_front_A,W3_pc_front_A,Percentage of principal display area mandated to be covered by health warnings - front of cigarette packaging,,,pending_verification
+percentage,gho,indicator,legacy,W3_pc_front_B,W3_pc_front_B,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,,,pending_verification
+percentage,gho,indicator,legacy,W3_pc_front_C,W3_pc_front_C,Percentage of principal display area mandated to be covered by health warnings - front of smokeless tobacco packaging,,,pending_verification
+percentage,gho,indicator,legacy,W4_pc_back_A,W4_pc_back_A,Percentage of principal display area mandated to be covered by health warnings - back of cigarette packaging,,,pending_verification
+percentage,gho,indicator,legacy,W4_pc_back_B,W4_pc_back_B,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,,,pending_verification
+percentage,gho,indicator,legacy,W4_pc_back_C,W4_pc_back_C,Percentage of principal display area mandated to be covered by health warnings - back of smokeless tobacco packaging,,,pending_verification
+percentage,gho,indicator,xmart,WCAH_POWMIU,WCAH_POWMIU,Percentage of women aged 20-24 who were married or in a union before age 15 and before age 18 (SDG 5.3.1),,,pending_verification
+percentage,gho,indicator,legacy,WCO_HEADSWHO_WRS_OUTSIDEREGIONS_PER100,WCO_HEADSWHO_WRS_OUTSIDEREGIONS_PER100,Percentage of Heads of WHO Country Offices/WRs from outside the region,,,pending_verification
+percentage,gho,indicator,legacy,WCO_HWCO_PER100,WCO_HWCO_PER100,"Percentage of HWCOs/WRs, by sex",,,pending_verification
+percentage,gho,indicator,legacy,WHS7_103,WHS7_103,Private prepaid plans as a percentage of private expenditure on health,,,pending_verification
+percentage,gho,indicator,legacy,WHS7_113,WHS7_113,General government expenditure on health as a percentage of total government expenditure,,,pending_verification
+percentage,gho,indicator,legacy,WHS7_120,WHS7_120,External resources for health as a percentage of total expenditure on health,,,pending_verification

@@ -1,0 +1,70 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+eg,gho,indicator,xmart,TB_dno_adm2_num,TB_dno_adm2_num,Total admin 2 areas (eg. District),,,pending_verification
+eg,gho,indicator,xmart,TB_dno_adm2_rdx_num,TB_dno_adm2_rdx_num,Number of Admin 2 areas (eg. District) with at least one mWRD on-site diagnostic testing,,,pending_verification
+eg,gho,indicator,xmart,TB_dno_pop_ref_dx_1h_prct,TB_dno_pop_ref_dx_1h_prct,% of Admin 2 areas (eg. District) with at least one mWRD on-site diagnostic testing,,,pending_verification
+eg,gho,indicator,xmart,TB_dno_rdx_dist_km,TB_dno_rdx_dist_km,Total admin 1 areas (eg. Province),,,pending_verification
+eg_acs_elec,sdg,series,unsdg,EG_ACS_ELEC,7.1.1,"Proportion of population with access to electricity, by urban/rural (%)",,,pending_verification
+eg_egy_clean,sdg,series,unsdg,EG_EGY_CLEAN,7.1.2,Proportion of population with primary reliance on clean fuels and technology (%),,,pending_verification
+eg_egy_prim,sdg,series,unsdg,EG_EGY_PRIM,7.3.1,Energy intensity level of primary energy (megajoules per constant 2021 purchasing power parity GDP),,,pending_verification
+eg_egy_rnew,sdg,series,unsdg,EG_EGY_RNEW,7.b.1,Installed renewable electricity-generating capacity (watts per capita),,,pending_verification
+eg_egy_rnew,sdg,series,unsdg,EG_EGY_RNEW,12.a.1,Installed renewable electricity-generating capacity (watts per capita),,,pending_verification
+eg_fec_rnew,sdg,series,unsdg,EG_FEC_RNEW,7.2.1,Renewable energy share in the total final energy consumption (%),,,pending_verification
+eg_iff_randn,sdg,series,unsdg,EG_IFF_RANDN,7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems (millions of constant 2023 United States dollars)",,,pending_verification
+eg_tba_h2co,sdg,series,unsdg,EG_TBA_H2CO,6.5.2,Proportion of transboundary basins (river and lake basins and aquifers) with an operational arrangement for water cooperation (%),,,pending_verification
+eg_tba_h2coaq,sdg,series,unsdg,EG_TBA_H2COAQ,6.5.2,Proportion of transboundary aquifers with an operational arrangement for water cooperation (%),,,pending_verification
+eg_tba_h2corl,sdg,series,unsdg,EG_TBA_H2CORL,6.5.2,Proportion of transboundary river and lake basins with an operational arrangement for water cooperation (%),,,pending_verification
+egg,gho,indicator,legacy,NUT_CF_EFF,NUT_CF_EFF,Egg and/or Flesh Food Consumption 6-23 months,,,pending_verification
+ehealth,gho,indicator,legacy,GOE_Q003,GOE_Q003,National eHealth strategy,,,pending_verification
+ehealth,gho,indicator,legacy,GOE_Q004,GOE_Q004,National eHealth strategy refers to objectives of UHC,,,pending_verification
+ehealth,gho,indicator,legacy,GOE_Q007,GOE_Q007,Public funding for eHealth,,,pending_verification
+ehealth,gho,indicator,legacy,GOE_Q008,GOE_Q008,Private funding for eHealth,,,pending_verification
+ehealth,gho,indicator,legacy,GOE_Q009,GOE_Q009,Donor/ non-public development funding for eHealth,,,pending_verification
+ehealth,gho,indicator,legacy,GOE_Q010,GOE_Q010,Public-private partnerships for eHealth,,,pending_verification
+ehealth,gho,indicator,legacy,GOE_Q011,GOE_Q011,Strategy implementation funding available for eHealth,,,pending_verification
+ehealth,gho,indicator,legacy,GOE_Q018,GOE_Q018,Tertiary institutions provide students of health sciences with training on eHealth,,,pending_verification
+ehealth,gho,indicator,legacy,GOE_Q168,GOE_Q168,"To define medical jurisdiction, liability or reimbursement of eHealth services such as telehealth",,,pending_verification
+ehr,gho,indicator,legacy,GOE_Q144,GOE_Q144,Country has national EHR,,,pending_verification
+ehr,gho,indicator,legacy,GOE_Q146,GOE_Q146,Country has specific legislation governing the use of national EHR system,,,pending_verification
+ehr,gho,indicator,legacy,GOE_Q156,GOE_Q156,lack of evidence showing effectiveness of EHR,,,pending_verification
+ehr,gho,indicator,legacy,GOE_Q157,GOE_Q157,Lack of evidence showing cost-effectiveness or EHR,,,pending_verification
+ehr,gho,indicator,legacy,GOE_Q159,GOE_Q159,Lack of legislation or regulations covering use of EHR,,,pending_verification
+ehr,gho,indicator,legacy,GOE_Q160,GOE_Q160,National strategy does not promote the adoption of EHR,,,pending_verification
+ehr,gho,indicator,legacy,GOE_Q161,GOE_Q161,Lack of national or international standards for interoperability of EHR,,,pending_verification
+ehr,gho,indicator,legacy,GOE_Q171,GOE_Q171,To protect the privacy of individuals' health-related data held in electronic format as an EHR,,,pending_verification
+ehr,gho,indicator,legacy,GOE_Q172,GOE_Q172,Which governs the sharing of digital data between health professionals in other health services in the same country through the use of an EHR,,,pending_verification
+ehr,gho,indicator,legacy,GOE_Q173,GOE_Q173,Which governs the sharing of digital data between health professionals in health services in other countries through the use of an EHR,,,pending_verification
+ehr,gho,indicator,legacy,GOE_Q175,GOE_Q175,Which allows individuals electronic access to their own health-related data when held in an EHR,,,pending_verification
+ehr,gho,indicator,legacy,GOE_Q176,GOE_Q176,Which allows individuals to demand that their own data be corrected when held in an EHR if it is known to be inaccurate,,,pending_verification
+ehr,gho,indicator,legacy,GOE_Q177,GOE_Q177,Which allows individuals to demand the deletion of health-related data from their EHR,,,pending_verification
+ehr,gho,indicator,legacy,GOE_Q178,GOE_Q178,Individuals have the legal right to specify which health-related data from their EHR can be shared with health professionals of their choice,,,pending_verification
+either,gho,indicator,xmart,2022_EV_6.1.8,2022_EV_6.1.8,Have risk assessments been conducted? [Wastewater discharges from manufacturing sites for antimicrobial agents (either as Active Pharmaceutical Ingredient (API) or finished products). ],,,pending_verification
+either,gho,indicator,xmart,2022_EV_6.2.8,2022_EV_6.2.8,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from manufacturing sites for antimicrobial agents (either as Active Pharmaceutical Ingredient (API) or finished products). ],,,pending_verification
+either,sdg,indicator,unsdg,2.5.1,2.5.1,Number of (a) plant and (b) animal genetic resources for food and agriculture secured in either medium- or long-term conservation facilities,,,pending_verification
+elder,gho,indicator,xmart,AGE_ABUSEPREVENT,AGE_ABUSEPREVENT,Proportion of countries implementing different types of programmes on a larger scale to prevent elder abuse,,,pending_verification
+elder,gho,indicator,legacy,VIOLENCE_EXTENTIMP_ELDERCAREGIVER,VIOLENCE_EXTENTIMP_ELDERCAREGIVER,Elder abuse: Extent of implementation of caregiver-support programmes,,,pending_verification
+elearning,gho,indicator,legacy,GOE_Q103,GOE_Q103,eLearning is used in pre-service education to teach health sciences students,,,pending_verification
+elearning,gho,indicator,legacy,GOE_Q109,GOE_Q109,Pre-service eLearning programmes have been evaluated,,,pending_verification
+elearning,gho,indicator,legacy,GOE_Q118,GOE_Q118,eLearning used for in-service training of health professionals,,,pending_verification
+elearning,gho,indicator,legacy,GOE_Q120,GOE_Q120,eLearning courses accredited by continuing medical education or professional licensing bodies,,,pending_verification
+elearning,gho,indicator,legacy,GOE_Q122,GOE_Q122,eLearning programmes for in-service training of health professionals have been evaluated,,,pending_verification
+elearning,gho,indicator,legacy,GOE_Q134,GOE_Q134,Not possible to gain a health sciences degree entirely through eLearning,,,pending_verification
+elearning,gho,indicator,legacy,GOE_Q135,GOE_Q135,Lack of evidence that eLearning is effective,,,pending_verification
+elearning,gho,indicator,legacy,GOE_Q137,GOE_Q137,Lack of demand for eLearning programmes,,,pending_verification
+elearning,gho,indicator,legacy,GOE_Q139,GOE_Q139,Insitutional educational policy does not include eLearning as an approach to teaching health sciences,,,pending_verification
+elected,sdg,series,unsdg,SG_GEN_LOCGELS,5.5.1,Proportion of elected seats held by women in deliberative bodies of local government (%),,,pending_verification
+electric,gho,indicator,legacy,EMFLIMITELECTRIC,EMFLIMITELECTRIC,Electric field (kV/m),,,pending_verification
+electric,gho,indicator,legacy,EMFLIMITELECTRIC1800,EMFLIMITELECTRIC1800,Electric field limit at 1800 MHz (V/m),,,pending_verification
+electric,gho,indicator,legacy,EMFLIMITELECTRIC900,EMFLIMITELECTRIC900,Electric field limit at 900 MHz (V/m),,,pending_verification
+electric,gho,indicator,legacy,EMFLIMITELECTRICLF,EMFLIMITELECTRICLF,Electric field (kV/m),,,pending_verification
+electric,gho,indicator,legacy,EMFLIMITELECTRICRF,EMFLIMITELECTRICRF,Electric field (V/m),,,pending_verification
+electricity,gho,indicator,legacy,HCF_NO_ELECTRICITY,HCF_NO_ELECTRICITY,Percentage of health-care facilities with no access to any electricity supply (%),,,pending_verification
+electricity,gho,indicator,legacy,HCF_REL_ELECTRICITY,HCF_REL_ELECTRICITY,Percentage of health-care facilities with reliable electricity supply (%),,,pending_verification
+electricity,gho,indicator,legacy,HCF_UNREL_ELECTRICITY,HCF_UNREL_ELECTRICITY,Percentage of health-care facilities with unreliable electricity supply (%),,,pending_verification
+electricity,sdg,indicator,unsdg,7.1.1,7.1.1,Proportion of population with access to electricity,,,pending_verification
+electricity,sdg,series,unsdg,EG_ACS_ELEC,7.1.1,"Proportion of population with access to electricity, by urban/rural (%)",,,pending_verification
+electricity,sdg,series,unsdg,EG_EGY_RNEW,7.b.1,Installed renewable electricity-generating capacity (watts per capita),,,pending_verification
+electricity,sdg,series,unsdg,EG_EGY_RNEW,12.a.1,Installed renewable electricity-generating capacity (watts per capita),,,pending_verification
+electricity,sdg,series,unsdg,SE_ACS_ELECT,4.a.1,"Proportion of schools with access to electricity, by education level (%)",,,pending_verification
+electronic,gho,indicator,legacy,GDO_q16x1x2_1,GDO_q16x1x2_1,Electronic availability of data sources used to routinely monitor people with dementia,,,pending_verification
+electronic,gho,indicator,legacy,GOE_Q171,GOE_Q171,To protect the privacy of individuals' health-related data held in electronic format as an EHR,,,pending_verification
+electronic,gho,indicator,legacy,GOE_Q175,GOE_Q175,Which allows individuals electronic access to their own health-related data when held in an EHR,,,pending_verification

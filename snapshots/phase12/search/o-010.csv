@@ -1,0 +1,70 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+on,gho,indicator,legacy,GDO_q12x2x1x1_4NGO,GDO_q12x2x1x1_4NGO,Majority provider of information on legal rights for dementia carers (NGO),,,pending_verification
+on,gho,indicator,legacy,GDO_q12x2x1x1_4PRV,GDO_q12x2x1x1_4PRV,Majority provider of information on legal rights for dementia carers (Private sector),,,pending_verification
+on,gho,indicator,legacy,GDO_q12x2x1x1_4PUB,GDO_q12x2x1x1_4PUB,Majority provider of information on legal rights for dementia carers (Public sector),,,pending_verification
+on,gho,indicator,legacy,GDO_q12x2x1x1_5NGO,GDO_q12x2x1x1_5NGO,Majority provider of information on financial benefits/social protection for dementia carers (NGO),,,pending_verification
+on,gho,indicator,legacy,GDO_q12x2x1x1_5PRV,GDO_q12x2x1x1_5PRV,Majority provider of information on financial benefits/social protection for dementia carers (Private sector),,,pending_verification
+on,gho,indicator,legacy,GDO_q12x2x1x1_5PUB,GDO_q12x2x1x1_5PUB,Majority provider of information on financial benefits/social protection for dementia carers (Public sector),,,pending_verification
+on,gho,indicator,legacy,GDO_q12x2x4x3,GDO_q12x2x4x3,Estimated number of dementia carers receiving information on legal rights,,,pending_verification
+on,gho,indicator,legacy,GDO_q18x2x1_1,GDO_q18x2x1_1,"Total expenditure on dementia research (local currency, self-report)",,,pending_verification
+on,gho,indicator,legacy,GDO_q18x2x3_1,GDO_q18x2x3_1,"Total expenditure on dementia basic research (local currency, self-report)",,,pending_verification
+on,gho,indicator,legacy,GDO_q18x2x3_2,GDO_q18x2x3_2,"Total expenditure on dementia clinical/translational research (local currency, self-report)",,,pending_verification
+on,gho,indicator,legacy,GDO_q18x2x3_3,GDO_q18x2x3_3,"Total expenditure on dementia implementation research (local currency, self-report)",,,pending_verification
+on,gho,indicator,legacy,GHED_PHC_GGHE-D_PHC_SHA2011,GHED_PHC_GGHE-D_PHC_SHA2011,Domestic general government expenditure on PHC as % of primary health care expenditure (PHCE) (%),,,pending_verification
+on,gho,indicator,legacy,GOE_Q018,GOE_Q018,Tertiary institutions provide students of health sciences with training on eHealth,,,pending_verification
+on,gho,indicator,legacy,GOE_Q022,GOE_Q022,Institutions offer in-service training to health professionals on ICT for health,,,pending_verification
+on,gho,indicator,legacy,GOE_Q030_3,GOE_Q030_3,Providing guidance on privacy and security,,,pending_verification
+on,gho,indicator,legacy,GOE_Q169,GOE_Q169,"To address patient safety and quality of care based on data quality, data transmission standards, or clinical competency criteria",,,pending_verification
+on,gho,indicator,legacy,GOE_Q181,GOE_Q181,Country has national policy or strategy on the use of social media by government organizations,,,pending_verification
+on,gho,indicator,xmart,GS_RDEXPHEALTH,GS_RDEXPHEALTH,Research and development expenditure on health as a proportion of GDP (SDG 9.5.1),,,pending_verification
+on,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_NUM,HEPATITIS_HBV_TREATMENT_NUM,Persons on chronic hepatitis B (HBV) treatment (number),,,pending_verification
+on,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_NUM,HEPATITIS_HCV_TREATMENT_CUM_NUM,"Persons on chronic hepatitis C (HCV) treatment, cumulative (number)",,,pending_verification
+on,gho,indicator,xmart,HE_FP_CHE,HE_FP_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+on,gho,indicator,xmart,HE_FP_PPP,HE_FP_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+on,gho,indicator,xmart,HE_MATERNAL_CHE,HE_MATERNAL_CHE,"Health expenditures on Maternal Conditions, as % of current health expenditure (CHE)",,,pending_verification
+on,gho,indicator,xmart,HE_MATERNAL_PPP,HE_MATERNAL_PPP,"Health expenditures on Maternal Conditions,in constant (2020) international $ (PPP) per capita",,,pending_verification
+on,gho,indicator,xmart,HE_RH_CHE,HE_RH_CHE,"Health expenditures on Reproductive Health, as % of current health expenditure (CHE)",,,pending_verification
+on,gho,indicator,xmart,HE_RH_PPP,HE_RH_PPP,"Health expenditures on Reproductive Health,in constant (2020) international $ (PPP) per capita",,,pending_verification
+on,gho,indicator,xmart,HE_UNDER5_CHE,HE_UNDER5_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+on,gho,indicator,xmart,HE_UNDER5_PPP,HE_UNDER5_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+on,gho,indicator,legacy,HIV_0000000023,HIV_0000000023,Estimated number of children needing antiretroviral therapy based on WHO methods,,,pending_verification
+on,gho,indicator,legacy,HSS_UHCLEGISLATION,HSS_UHCLEGISLATION,Countries that have passed legislation on Universal Health Coverage (UHC),,,pending_verification
+on,gho,indicator,legacy,LEADCONTROL,LEADCONTROL,Legally-binding controls on lead paint,,,pending_verification
+on,gho,indicator,legacy,MALARIA_NMCP_CALCULATIONS,MALARIA_NMCP_CALCULATIONS,Domestic Expenditure on Malaria,,,pending_verification
+on,gho,indicator,legacy,MH_4,MH_4,Government expenditures on mental health as a percentage of total government expenditures on health (%),,,pending_verification
+on,gho,indicator,legacy,MH_5,MH_5,Government expenditures on mental hospitals as a percentage of total government expenditures on mental health (%),,,pending_verification
+on,gho,indicator,xmart,MN_19,MN_19,National policy/guideline on assisted vaginal delivery,,,pending_verification
+on,gho,indicator,xmart,MN_20,MN_20,National policy/guideline on caesarean section,,,pending_verification
+on,gho,indicator,xmart,MN_26,MN_26,National policy/guideline on postnatal care for women and/or newborns,,,pending_verification
+on,gho,indicator,xmart,MN_39,MN_39,National policy/guideline on management of low birthweight and preterm newborns,,,pending_verification
+on,gho,indicator,xmart,MN_51,MN_51,"National policy/guideline on education of midwifery care providers that includes competencies in pre-pregnancy and antenatal care, care during labour and birth, and ongoing care of women and newborns",,,pending_verification
+on,gho,indicator,xmart,MN_61,MN_61,National guideline/policy/law requiring the MPDSR Committee at health facilities or the MoH to develop a response plan on quality improvements based on the analysed death reviews,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_ALC_TARGET,NCD_CCS_ALC_TARGET,Existence of a national target on alcohol,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_BP_TARGET,NCD_CCS_BP_TARGET,Existence of a national target on blood pressure / hypertension,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_DIAB_TARGET,NCD_CCS_DIAB_TARGET,Existence of a national target on diabetes,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_DRUG_THERAPY_TARGET,NCD_CCS_DRUG_THERAPY_TARGET,Existence of a national target on drug therapy and counselling,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_ESS_MEDS_TECH_TARGET,NCD_CCS_ESS_MEDS_TECH_TARGET,Existence of a national target on essential medicines and technologies,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_FOOD_TAX,NCD_CCS_FOOD_TAX,"Existence of tax on foods high in fat, sugars or salt",,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_MORT_TARGET,NCD_CCS_MORT_TARGET,Existence of a national target on NCD mortality,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_Mkting,NCD_CCS_Mkting,Existence of any policies on marketing of foods to children,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_OBES_TARGET,NCD_CCS_OBES_TARGET,Existence of a national target on obesity,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_PA_TARGET,NCD_CCS_PA_TARGET,Existence of a national target on physical inactivity,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_SALT_TARGET,NCD_CCS_SALT_TARGET,Existence of a national target on salt,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_SSBTAX,NCD_CCS_SSBTAX,Existence of tax on sugar-sweetened beverages,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_SatFat,NCD_CCS_SatFat,Existence of national policies on saturated fatty acids / trans-fats,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_SatTransFat,NCD_CCS_SatTransFat,Existence of national policies on saturated fatty acids / trans-fats,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_TOB_TARGET,NCD_CCS_TOB_TARGET,Existence of a national target on tobacco,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_TransFat,NCD_CCS_TransFat,Existence of national policies on trans-fatty acid elimination,,,pending_verification
+on,gho,indicator,legacy,NCD_CCS_targets,NCD_CCS_targets,Existence of a set of time-bound national targets based on WHO guidance,,,pending_verification
+on,gho,indicator,legacy,NHAGGHEGDP,NHAGGHEGDP,General government expenditure on health as percentage of gross domestic product,,,pending_verification
+on,gho,indicator,legacy,NHAOOPSTHE,NHAOOPSTHE,Out-of-Pocket expenditure on health as percentage of total health expenditure??,,,pending_verification
+on,gho,indicator,legacy,NTCP_govt_obj,NTCP_govt_obj,Government objectives on tobacco control exist,,,pending_verification
+on,gho,indicator,legacy,ORALHEALTH_DENTALHEALTHCARE_EXP_PERCAP,ORALHEALTH_DENTALHEALTHCARE_EXP_PERCAP,Per capita expenditure on dental healthcare (US$),,,pending_verification
+on,gho,indicator,legacy,ORALHEALTH_DENTALHEALTHCARE_EXP_TOTAL,ORALHEALTH_DENTALHEALTHCARE_EXP_TOTAL,Total expenditure on dental healthcare in million (US$),,,pending_verification
+on,gho,indicator,legacy,ORALHEALTH_NCD_STAFF,ORALHEALTH_NCD_STAFF,Presence of dedicated staff for oral health working on NCDs at the MoH,,,pending_verification
+on,gho,indicator,legacy,O_NRT_EML,O_NRT_EML,Nicotine replacement therapy on the Essential Medicines List,,,pending_verification
+on,gho,indicator,legacy,P12_fines_establishment,P12_fines_establishment,National smoking ban: FINES ON THE ESTABLISHMENT,,,pending_verification
+on,gho,indicator,legacy,P13_fines_smoker,P13_fines_smoker,National smoking ban: FINES ON THE PATRON,,,pending_verification
+on,gho,indicator,legacy,P1_compliance,P1_compliance,Compliance of ban on smoking in HEALTH-CARE FACILITIES,,,pending_verification
+on,gho,indicator,legacy,P2_compliance,P2_compliance,Compliance of ban on smoking in EDUCATIONAL FACILITIES EXCEPT UNIVERSITIES,,,pending_verification
+on,gho,indicator,legacy,P3_compliance,P3_compliance,Compliance of ban on smoking in UNIVERSITIES,,,pending_verification

@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+chronic,sdg,series,unsdg,SH_DTH_NCOM,3.4.1,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease (probability)",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001461,SA_0000001461,"Alcohol dependence (15+ ), 12-month prevalence (%) with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001461_ARCHIVED,SA_0000001461_ARCHIVED,"Alcohol dependence (15+ ), 12-month prevalence (%) with 95%CI",,,pending_verification
+ci,gho,indicator,xmart,SA_0000001462,SA_0000001462,"Alcohol use disorders (15+), 12 month prevalence (%) with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001739_ARCHIVED,SA_0000001739_ARCHIVED,"Alcohol, heavy episodic drinking (15+) past 30 days (%), age-standardized with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001746,SA_0000001746,"Alcohol, total (recorded + unrecorded) per capita (15+) consumption with 95%CI, projections to 2025",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001746_ARCHIVED,SA_0000001746_ARCHIVED,"Alcohol, total (recorded + unrecorded) per capita (15+) consumption with 95%CI, projections to 2025",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001747_ARCHIVED,SA_0000001747_ARCHIVED,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001748,SA_0000001748,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001748_ARCHIVED,SA_0000001748_ARCHIVED,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001749,SA_0000001749,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001749_ARCHIVED,SA_0000001749_ARCHIVED,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001751_ARCHIVED,SA_0000001751_ARCHIVED,"Alcohol, average daily intake in grams among drinkers with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001753_ARCHIVED,SA_0000001753_ARCHIVED,"Alcohol use disorders (15+), 12 month prevalence (%), age standardized, with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001754,SA_0000001754,"Alcohol, harmful use (15+), 12 month prevalence (%) with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001754_ARCHIVED,SA_0000001754_ARCHIVED,"Alcohol, harmful use (15+), 12 month prevalence (%) with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001755,SA_0000001755,"15-19 years old heavy episodic drinkers (population), % with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001755_ARCHIVED,SA_0000001755_ARCHIVED,"15-19 years old heavy episodic drinkers (population), % with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001821_ARCHIVED,SA_0000001821_ARCHIVED,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001822,SA_0000001822,"Alcohol, total per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+ci,gho,indicator,legacy,SA_0000001822_ARCHIVED,SA_0000001822_ARCHIVED,"Alcohol, total per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+ci,gho,indicator,xmart,TB_drs_dr_h_nr_prct,TB_drs_dr_h_nr_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases (95%CI)",,,pending_verification
+ci,gho,indicator,xmart,TB_drs_fqr_prct,TB_drs_fqr_prct,Prevalence of resistance to any fluoroquinolone among all pulmonary TB patients (95%CI),,,pending_verification
+ci,gho,indicator,xmart,TB_drs_hr_prct,TB_drs_hr_prct,Prevalence of isoniazid-resistant TB among new and retreated pulmonary TB cases (95%CI),,,pending_verification
+ci,gho,indicator,xmart,TB_drs_mdr_prct,TB_drs_mdr_prct,Prevalence of MDR-TB among new and retreated pulmonary TB cases (95%CI),,,pending_verification
+ci,gho,indicator,xmart,TB_drs_rr_prct,TB_drs_rr_prct,Prevalence of rifampicin resistance among new and retreated treated pulmonary TB cases (95%CI),,,pending_verification
+cigarette,gho,indicator,xmart,AD_CGSM,AD_CGSM,Prevalence of current cigarette smoking among adolescents,,,pending_verification
+cigarette,gho,indicator,legacy,M_Est_cig_curr,M_Est_cig_curr,Estimate of current cigarette smoking prevalence (%),,,pending_verification
+cigarette,gho,indicator,legacy,M_Est_cig_curr_crude,M_Est_cig_curr_crude,"Current cigarette smoking, crude adjusted",,,pending_verification
+cigarette,gho,indicator,legacy,M_Est_cig_curr_std,M_Est_cig_curr_std,Estimate of current cigarette smoking prevalence (%) (age-standardized),,,pending_verification
+cigarette,gho,indicator,legacy,M_Est_cig_curr_users,M_Est_cig_curr_users,"Number of current cigarette smokers, estimate",,,pending_verification
+cigarette,gho,indicator,legacy,M_Est_cig_daily,M_Est_cig_daily,Estimate of daily cigarette smoking prevalence (%),,,pending_verification
+cigarette,gho,indicator,legacy,M_Est_cig_daily_crude,M_Est_cig_daily_crude,"Daily cigarette smoking, crude adjusted",,,pending_verification
+cigarette,gho,indicator,legacy,M_Est_cig_daily_std,M_Est_cig_daily_std,Estimate of daily cigarette smoking prevalence (%) (age-standardized),,,pending_verification
+cigarette,gho,indicator,legacy,R_Ad_val_average,R_Ad_val_average,Average - taxes as a % of cigarette price - ad valorem excise,,,pending_verification
+cigarette,gho,indicator,legacy,R_Other_average,R_Other_average,Average - taxes as a % of cigarette price - other taxes,,,pending_verification
+cigarette,gho,indicator,legacy,R_Sp_excise_average,R_Sp_excise_average,Average - taxes as a % of cigarette price - specific excise,,,pending_verification
+cigarette,gho,indicator,legacy,R_VAT_average,R_VAT_average,Average - taxes as a % of cigarette price - value added tax,,,pending_verification
+cigarette,gho,indicator,legacy,R_admin_duty_free_allowance,R_admin_duty_free_allowance,"Tax administration: If duty free imports are limited, duty free allowance (number of cigarette sticks)",,,pending_verification
+cigarette,gho,indicator,legacy,R_imp_duty_average,R_imp_duty_average,Average - taxes as a % of cigarette price - import duties,,,pending_verification
+cigarette,gho,indicator,legacy,R_total_tax_average,R_total_tax_average,Average - taxes as a % of cigarette price - total tax,,,pending_verification
+cigarette,gho,indicator,legacy,TOBACCO_MPOWER_M3_PREVALENCE,TOBACCO_MPOWER_M3_PREVALENCE,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking, prevalence",,,pending_verification
+cigarette,gho,indicator,legacy,TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL,TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking",,,pending_verification
+cigarette,gho,indicator,legacy,TOBACCO_MPOWER_W1A_CIGARETTES,TOBACCO_MPOWER_W1A_CIGARETTES,Tobacco Warning: W1a cigarette packaging health warnings,,,pending_verification
+cigarette,gho,indicator,legacy,TOBACCO_MPOWER_W2A_CIGARETTES,TOBACCO_MPOWER_W2A_CIGARETTES,"Tobacco Warning: W2a cigarette packaging health warnings, other characteristics",,,pending_verification
+cigarette,gho,indicator,legacy,W10_graphic_A,W10_graphic_A,Do the health warnings on cigarette packaging include a photograph or graphic?,,,pending_verification
+cigarette,gho,indicator,legacy,W11_outside_pack_A,W11_outside_pack_A,Do health warnings appear on each cigarette package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+cigarette,gho,indicator,legacy,W12_imports_dutyfree_A,W12_imports_dutyfree_A,Health warnings on cigarette packaging law applys to products whether manufactured domestically imported AND for duty-free sale,,,pending_verification
+cigarette,gho,indicator,legacy,W13_ind_liability_A,W13_ind_liability_A,Health warnings on cigarette packaging do not remove or diminish the liability of the tobacco industry,,,pending_verification
+cigarette,gho,indicator,legacy,W14_harm_effects_A,W14_harm_effects_A,Do health warnings on cigarette packaging describe the harmful effects of tobacco use on health?,,,pending_verification
+cigarette,gho,indicator,legacy,W15_specific_hw_A,W15_specific_hw_A,Does the law mandate specific health warnings on cigarette packaging?,,,pending_verification
+cigarette,gho,indicator,legacy,W16_number_hw_A,W16_number_hw_A,How many health warnings are approved by the law for cigarette packaging?,,,pending_verification
+cigarette,gho,indicator,legacy,W17_fines_A,W17_fines_A,Health warnings on cigarette packaging law requires or establishes fines for violations,,,pending_verification
+cigarette,gho,indicator,legacy,W18_misleading_terms_A,W18_misleading_terms_A,Ban on deceitful terms on cigarette packaging,,,pending_verification
+cigarette,gho,indicator,legacy,W19_colours_numbers_A,W19_colours_numbers_A,Cigarette packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,,,pending_verification
+cigarette,gho,indicator,legacy,W20_flavours_A,W20_flavours_A,Cigarette packaging and labelling must not use descriptors depicting flavours,,,pending_verification
+cigarette,gho,indicator,legacy,W21_emissions_A,W21_emissions_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+cigarette,gho,indicator,legacy,W21_emissions_quant_A,W21_emissions_quant_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+cigarette,gho,indicator,legacy,W22_emissions_qual_A,W22_emissions_qual_A,Cigarette packaging and labelling must display qualitative information on relevant constituents and emissions,,,pending_verification
+cigarette,gho,indicator,legacy,W23_emissions_front_back_A,W23_emissions_front_back_A,Cigarette packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,,,pending_verification
+cigarette,gho,indicator,legacy,W24_exp_date_A,W24_exp_date_A,Cigarette packaging and labelling must not display expiry dates,,,pending_verification

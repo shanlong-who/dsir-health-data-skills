@@ -1,0 +1,13 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+zero,gho,indicator,legacy,NUT_CF_ZVF,NUT_CF_ZVF,"Zero vegetable or fruit consumption, 6-23 months",,,pending_verification
+zero,sdg,indicator,unsdg,10.a.1,10.a.1,Proportion of tariff lines applied to imports from least developed countries and developing countries with zero-tariff,,,pending_verification
+zero,sdg,series,unsdg,TM_TRF_ZERO,10.a.1,Proportion of tariff lines applied to imports with zero-tariff (%),,,pending_verification
+zinc,gho,indicator,legacy,NLIS_NU_CA_049,NLIS_NU_CA_049,NLIS: Children with diarrhoea receiving zinc and ORS (%),,,pending_verification
+zinc,gho,indicator,xmart,TECI_ORSZINC,TECI_ORSZINC,Proportion of children under five years old with diarrhoea receiving oral rehydration salts and Zinc,,,pending_verification
+zoonosis,gho,indicator,legacy,IHR10,IHR10,Zoonosis,,,pending_verification
+zoonotic,gho,indicator,xmart,2022_AH_4.7.1.b,2022_AH_4.7.1.b,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Zoonotic pathogenic bacteria (e.g. Salmonella spp. in terrestrial animals.],,,pending_verification
+zoonotic,gho,indicator,xmart,2022_AH_4.8.1.b,2022_AH_4.8.1.b,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Zoonotic pathogenic bacteria (e.g. Vibrio parahaemolyticus),,,pending_verification
+zoonotic,gho,indicator,legacy,IHRSPAR2_C12,IHRSPAR2_C12,Zoonotic diseases,,,pending_verification
+zoonotic,gho,indicator,legacy,IHRSPAR_CAPACITY03,IHRSPAR_CAPACITY03,Zoonotic Events and the Human-animal Interface,,,pending_verification
+zoonotic,gho,indicator,legacy,ZOONOTIC_DISEASES_SPILLOVER,ZOONOTIC_DISEASES_SPILLOVER,Probability of spillover of zoonotic diseases,,,pending_verification
+zoonotic_diseases_spillover,gho,indicator,legacy,ZOONOTIC_DISEASES_SPILLOVER,ZOONOTIC_DISEASES_SPILLOVER,Probability of spillover of zoonotic diseases,,,pending_verification

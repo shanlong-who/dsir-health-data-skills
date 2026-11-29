@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+population,gho,indicator,legacy,WHS2_131,WHS2_131,Age-standardized NCD mortality rate (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,WHS2_138,WHS2_138,Deaths due to HIV/AIDS (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,WHS2_152,WHS2_152,Deaths due to malaria (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,WHS2_160,WHS2_160,Age-standardized mortality rate by cause (per 100 000 population) - Cancer,,,pending_verification
+population,gho,indicator,legacy,WHS2_161,WHS2_161,Age-standardized mortality rate by cause (per 100 000 population) - Cardiovascular,,,pending_verification
+population,gho,indicator,legacy,WHS5_512,WHS5_512,Population using solid fuels (%),,,pending_verification
+population,gho,indicator,legacy,WHS6_100,WHS6_100,Radiotherapy units (per 1 000 000 population),,,pending_verification
+population,gho,indicator,legacy,WHS6_102,WHS6_102,Hospital beds (per 10 000 population),,,pending_verification
+population,gho,indicator,legacy,WHS6_144,WHS6_144,Dentistry personnel density (per 10 000 population),,,pending_verification
+population,gho,indicator,legacy,WHS6_148,WHS6_148,Nursing and midwifery personnel density (per 10 000 population),,,pending_verification
+population,gho,indicator,legacy,WHS6_150,WHS6_150,Community health workers density (per 10 000 population),,,pending_verification
+population,gho,indicator,legacy,WHS6_519,WHS6_519,Density of pharmaceutical personnel (per 10 000 population),,,pending_verification
+population,gho,indicator,legacy,WHS6_520,WHS6_520,Density of environment and public health workers (per 10 000 population),,,pending_verification
+population,gho,indicator,legacy,WHS9_86,WHS9_86,Population (in thousands) total,,,pending_verification
+population,gho,indicator,xmart,WHS9_86?,WHS9_86?,Total population (thousands),,,pending_verification
+population,gho,indicator,legacy,WHS9_88,WHS9_88,Population median age (years),,,pending_verification
+population,gho,indicator,legacy,WHS9_89,WHS9_89,Population proportion under 15 (%),,,pending_verification
+population,gho,indicator,legacy,WHS9_90,WHS9_90,Population living on <$1 (PPP int. $) a day (%),,,pending_verification
+population,gho,indicator,legacy,WHS9_92,WHS9_92,Population proportion over 60 (%),,,pending_verification
+population,gho,indicator,legacy,WHS9_96,WHS9_96,Population living in urban areas (%),,,pending_verification
+population,gho,indicator,legacy,WHS9_CS,WHS9_CS,Cellular subscribers (per 100 population),,,pending_verification
+population,gho,indicator,legacy,WSH_HYGIENE_BASIC,WSH_HYGIENE_BASIC,Population with basic handwashing facilities at home (%),,,pending_verification
+population,gho,indicator,xmart,WSH_SANITATION_BASIC,WSH_SANITATION_BASIC,Population using at least basic sanitation services (%) (SDG 6.2.1),,,pending_verification
+population,gho,indicator,legacy,WSH_SANITATION_BASIC,WSH_SANITATION_BASIC,Population using at least basic sanitation services (%),,,pending_verification
+population,gho,indicator,legacy,WSH_SANITATION_OD,WSH_SANITATION_OD,Population practising open defecation (%),,,pending_verification
+population,gho,indicator,xmart,WSH_SANITATION_SAFELY_MANAGED,WSH_SANITATION_SAFELY_MANAGED,Proportion of population using safely managed sanitation services (%),,,pending_verification
+population,gho,indicator,legacy,WSH_SANITATION_SAFELY_MANAGED,WSH_SANITATION_SAFELY_MANAGED,Population using safely managed sanitation services (%),,,pending_verification
+population,gho,indicator,xmart,WSH_WATER_BASIC,WSH_WATER_BASIC,Population using at least basic drinking-water services (%) (SDG 6.1.1),,,pending_verification
+population,gho,indicator,legacy,WSH_WATER_BASIC,WSH_WATER_BASIC,Population using at least basic drinking-water services (%),,,pending_verification
+population,gho,indicator,xmart,WSH_WATER_SAFELY_MANAGED,WSH_WATER_SAFELY_MANAGED,Proportion of population using safely managed drinking-water services (%),,,pending_verification
+population,gho,indicator,legacy,WSH_WATER_SAFELY_MANAGED,WSH_WATER_SAFELY_MANAGED,Population using safely managed drinking-water services (%),,,pending_verification
+population,sdg,indicator,unsdg,1.1.1,1.1.1,"Proportion of the population living below the international poverty line by sex, age, employment status and geographic location (urban/rural)",,,pending_verification
+population,sdg,indicator,unsdg,1.2.1,1.2.1,"Proportion of population living below the national poverty line, by sex and age",,,pending_verification
+population,sdg,indicator,unsdg,1.3.1,1.3.1,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",,,pending_verification
+population,sdg,indicator,unsdg,1.4.1,1.4.1,Proportion of population living in households with access to basic services,,,pending_verification
+population,sdg,indicator,unsdg,1.4.2,1.4.2,"Proportion of total adult population with secure tenure rights to land, (a) with legally recognized documentation, and (b) who perceive their rights to land as secure, by sex and type of tenure",,,pending_verification
+population,sdg,indicator,unsdg,1.5.1,1.5.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+population,sdg,indicator,unsdg,10.1.1,10.1.1,Growth rates of household expenditure or income per capita among the bottom 40 per cent of the population and the total population,,,pending_verification
+population,sdg,indicator,unsdg,10.3.1,10.3.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+population,sdg,indicator,unsdg,10.7.4,10.7.4,"Proportion of the population who are refugees, by country of origin",,,pending_verification
+population,sdg,indicator,unsdg,11.1.1,11.1.1,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+population,sdg,indicator,unsdg,11.2.1,11.2.1,"Proportion of population that has convenient access to public transport, by sex, age and persons with disabilities",,,pending_verification
+population,sdg,indicator,unsdg,11.3.1,11.3.1,Ratio of land consumption rate to population growth rate,,,pending_verification
+population,sdg,indicator,unsdg,11.5.1,11.5.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+population,sdg,indicator,unsdg,11.6.2,11.6.2,Annual mean levels of fine particulate matter (e.g. PM2.5 and PM10) in cities (population weighted),,,pending_verification
+population,sdg,indicator,unsdg,11.a.1,11.a.1,Number of countries that have national urban policies or regional development plans that (a) respond to population dynamics; (b) ensure balanced territorial development; and (c) increase local fiscal space,,,pending_verification
+population,sdg,indicator,unsdg,13.1.1,13.1.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+population,sdg,indicator,unsdg,16.1.1,16.1.1,"Number of victims of intentional homicide per 100,000 population, by sex and age",,,pending_verification
+population,sdg,indicator,unsdg,16.1.2,16.1.2,"Conflict-related deaths per 100,000 population, by sex, age and cause",,,pending_verification
+population,sdg,indicator,unsdg,16.1.3,16.1.3,"Proportion of population subjected to (a) physical violence, (b) psychological violence and/or (c) sexual violence in the previous 12 months",,,pending_verification
+population,sdg,indicator,unsdg,16.1.4,16.1.4,Proportion of population that feel safe walking alone around the area they live after dark,,,pending_verification
+population,sdg,indicator,unsdg,16.2.2,16.2.2,"Number of victims of human trafficking per 100,000 population, by sex, age and form of exploitation",,,pending_verification
+population,sdg,indicator,unsdg,16.3.2,16.3.2,Unsentenced detainees as a proportion of overall prison population,,,pending_verification
+population,sdg,indicator,unsdg,16.3.3,16.3.3,"Proportion of the population who have experienced a dispute in the past two years and who accessed a formal or informal dispute resolution mechanism, by type of mechanism",,,pending_verification
+population,sdg,indicator,unsdg,16.6.2,16.6.2,Proportion of population satisfied with their last experience of public services,,,pending_verification
+population,sdg,indicator,unsdg,16.7.1,16.7.1,"Proportions of positions in national and local institutions, including (a) the legislatures; (b) the public service; and (c) the judiciary, compared to national distributions, by sex, age, persons with disabilities and population groups",,,pending_verification
+population,sdg,indicator,unsdg,16.7.2,16.7.2,"Proportion of population who believe decision-making is inclusive and responsive, by sex, age, disability and population group",,,pending_verification
+population,sdg,indicator,unsdg,16.b.1,16.b.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+population,sdg,indicator,unsdg,17.19.2,17.19.2,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100 per cent birth registration and 80 per cent death registration,,,pending_verification
+population,sdg,indicator,unsdg,2.1.2,2.1.2,"Prevalence of moderate or severe food insecurity in the population, based on the Food Insecurity Experience Scale (FIES)",,,pending_verification
+population,sdg,indicator,unsdg,2.2.4,2.2.4,"Prevalence of minimum dietary diversity, by population group (children aged 6 to 23 months and non-pregnant women aged 15 to 49 years)",,,pending_verification
+population,sdg,indicator,unsdg,3.3.1,3.3.1,"Number of new HIV infections per 1,000 uninfected population, by sex, age and key populations",,,pending_verification
+population,sdg,indicator,unsdg,3.3.2,3.3.2,"Tuberculosis incidence per 100,000 population",,,pending_verification
+population,sdg,indicator,unsdg,3.3.3,3.3.3,"Malaria incidence per 1,000 population",,,pending_verification
+population,sdg,indicator,unsdg,3.3.4,3.3.4,"Hepatitis B incidence per 100,000 population",,,pending_verification
+population,sdg,indicator,unsdg,3.8.2,3.8.2,Proportion of population with positive out-of-pocket household expenditures on health exceeding 40 per cent of household discretionary budget,,,pending_verification

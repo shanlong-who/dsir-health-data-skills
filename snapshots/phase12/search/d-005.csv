@@ -1,0 +1,56 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+date,gho,indicator,xmart,COVID_VACCINE_FIRST_DATE,COVID_VACCINE_FIRST_DATE,Date of first COVID-19 vaccine product introduction,,,pending_verification
+date,gho,indicator,xmart,LAST_UPDATE_MERS_CASES,LAST_UPDATE_MERS_CASES,Date of Last Update for MERS Cases,,,pending_verification
+date,gho,indicator,xmart,LAST_UPDATE_MERS_DEATHS,LAST_UPDATE_MERS_DEATHS,Date of Last Update for MERS Deaths,,,pending_verification
+dates,gho,indicator,legacy,W24_exp_date_A,W24_exp_date_A,Cigarette packaging and labelling must not display expiry dates,,,pending_verification
+dates,gho,indicator,legacy,W24_exp_date_B,W24_exp_date_B,Other smoked tobacco packaging and labelling must not display expiry dates,,,pending_verification
+dates,gho,indicator,legacy,W24_exp_date_C,W24_exp_date_C,Smokeless tobacco packaging and labelling must not display expiry dates,,,pending_verification
+dating,gho,indicator,legacy,VIOLENCE_EXTENTIMP_PARTNERVIOLPREVENTION,VIOLENCE_EXTENTIMP_PARTNERVIOLPREVENTION,Intimate partner violence: Extent of implementation of dating violence prevention programmes,,,pending_verification
+day,gho,indicator,xmart,CCO_1,CCO_1,Poverty headcount ratio at $2.15 a day (2017 PPP) (% of population),,,pending_verification
+day,gho,indicator,legacy,CCO_1,CCO_1,Poverty headcount ratio at $1.25 a day (PPP) (% of population),,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_NP190_POP,FINPROTECTION_IMP_NP190_POP,Population pushed below the $1.90 a day poverty line by household health expenditures (%),,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_NP215_POP,FINPROTECTION_IMP_NP215_POP,"Population pushed below the $2.15 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_NP310_POP,FINPROTECTION_IMP_NP310_POP,"Population pushed below the $3.20 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_NP365_POP,FINPROTECTION_IMP_NP365_POP,"Population pushed below the $3.65 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_NP_190_LEVEL_MILLION,FINPROTECTION_IMP_NP_190_LEVEL_MILLION,Total population pushed below the $1.90 a day poverty line by household health expenditures (millions),,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_NP_190_LEVEL_SH,FINPROTECTION_IMP_NP_190_LEVEL_SH,Total population pushed below the $1.90 a day poverty line by household health expenditures (%),,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_NP_215_LEVEL_MILLION,FINPROTECTION_IMP_NP_215_LEVEL_MILLION,"Total population pushed below the $2.15 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_NP_215_LEVEL_SH,FINPROTECTION_IMP_NP_215_LEVEL_SH,"Total population pushed below the $2.15 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_NP_310_LEVEL_MILLION,FINPROTECTION_IMP_NP_310_LEVEL_MILLION,Total population pushed below the $3.20 a day poverty line by household health expenditures (millions),,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_NP_310_LEVEL_SH,FINPROTECTION_IMP_NP_310_LEVEL_SH,"Total population pushed below the $3.20 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_NP_365_LEVEL_MILLION,FINPROTECTION_IMP_NP_365_LEVEL_MILLION,"Total population pushed below the $3.65 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_NP_365_LEVEL_SH,FINPROTECTION_IMP_NP_365_LEVEL_SH,"Total population pushed below the $3.65 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_P190_LEVEL_MILLION,FINPROTECTION_IMP_P190_LEVEL_MILLION,"Total population pushed further below the $1.90 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_P190_LEVEL_SH,FINPROTECTION_IMP_P190_LEVEL_SH,"Total population pushed further below the $1.90 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_P190_POP,FINPROTECTION_IMP_P190_POP,"Population pushed further below the $1.90 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_P215_POP,FINPROTECTION_IMP_P215_POP,"Population pushed further below the $2.15 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_P310_LEVEL_MILLION,FINPROTECTION_IMP_P310_LEVEL_MILLION,"Total population pushed further below the $3.20 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_P310_LEVEL_SH,FINPROTECTION_IMP_P310_LEVEL_SH,"Total population pushed further below the $3.20 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_P310_POP,FINPROTECTION_IMP_P310_POP,"Population pushed further below the $3.20 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_P365_POP,FINPROTECTION_IMP_P365_POP,"Population pushed further below the $3.65 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_PG_190,FINPROTECTION_IMP_PG_190,"Increase in poverty gap due to household health expenditures at the $1.90 a day poverty line, in cents of international dollars",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_PG_190_STD,FINPROTECTION_IMP_PG_190_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $1.90 a-day poverty line (%)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_PG_215_STD,FINPROTECTION_IMP_PG_215_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $2.15 a-day poverty line (%, national, rural, urban)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_PG_310,FINPROTECTION_IMP_PG_310,"Increase in poverty gap due to household health expenditures at the $3.10a day poverty line, in cents of international dollars",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_PG_310_STD,FINPROTECTION_IMP_PG_310_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $3.20 a-day poverty line (%, national, rural, urban)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_PG_365_STD,FINPROTECTION_IMP_PG_365_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $3.65 a-day poverty line (%, national, rural, urban)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_P_215_LEVEL_MILLION,FINPROTECTION_IMP_P_215_LEVEL_MILLION,"Total population pushed further below the $2.15 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_P_215_LEVEL_SH,FINPROTECTION_IMP_P_215_LEVEL_SH,"Total population pushed further below the $2.15 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_P_365_LEVEL_MILLION,FINPROTECTION_IMP_P_365_LEVEL_MILLION,"Total population pushed further below the $3.65 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+day,gho,indicator,legacy,FINPROTECTION_IMP_P_365_LEVEL_SH,FINPROTECTION_IMP_P_365_LEVEL_SH,"Total population pushed further below the $3.65 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+day,gho,indicator,legacy,GDO_q9_4,GDO_q9_4,Adult day centres,,,pending_verification
+day,gho,indicator,legacy,GDO_q9x4_1,GDO_q9x4_1,"Density of adult day centres (per 100,000 population)",,,pending_verification
+day,gho,indicator,legacy,GDO_q9x4_2,GDO_q9x4_2,"Adult day centre places (per 10,000 population)",,,pending_verification
+day,gho,indicator,legacy,GDO_q9x4_3,GDO_q9x4_3,"Dementia-specific adult day centre places (per 10,000 population)",,,pending_verification
+day,gho,indicator,xmart,GLASSAMC_TC,GLASSAMC_TC,Total consumption of antibacterials expressed as DDD per 1000 inhabitants per day,,,pending_verification
+day,gho,indicator,legacy,GLASSAMC_TC,GLASSAMC_TC,Total use of antibacterials expressed as DDD per 1000 inhabitants per day,,,pending_verification
+day,gho,indicator,legacy,MH_11,MH_11,"Mental health day treatment facilities (per 100,000)",,,pending_verification
+day,gho,indicator,legacy,ORALHEALTH_SUGAR_AVAILABILITY,ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),,,pending_verification
+day,gho,indicator,legacy,SI_POV_DAY1,SI_POV_DAY1,Proportion of population below the international poverty line of US$1.90 per day (%),,,pending_verification
+day,gho,indicator,legacy,SI_POV_EMP1,SI_POV_EMP1,Employed population below the international poverty line of US$1.90 per day (the working poor) (%),,,pending_verification
+day,gho,indicator,legacy,WHS9_90,WHS9_90,Population living on <$1 (PPP int. $) a day (%),,,pending_verification
+day,sdg,series,unsdg,EN_MAR_COEUPO,14.1.1,Indicator for Coastal Eutrophication Potential (ICEP) (kilograms of carbon from algae biomass per sq. km. of river basin area per day),,,pending_verification
+day,sdg,series,unsdg,EN_MAR_DSI,14.1.1,Coastal eutrophication: Dissolved silica (DSi) (kilograms of silica from algae biomass per sq. km. of river basin area per day),,,pending_verification
+day,sdg,series,unsdg,EN_MAR_TN,14.1.1,Coastal eutrophication: Total Nitrogen (TN) (kilograms of nitrogen from algae biomass per sq. km. of river basin area per day),,,pending_verification
+day,sdg,series,unsdg,EN_MAR_TP,14.1.1,Coastal eutrophication: Total Phosphorus (TP) (kilograms of phosphorus from algae biomass per sq. km. of river basin area per day),,,pending_verification
+day,sdg,series,unsdg,PD_AGR_LSFP,2.3.1,"Productivity of large-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification

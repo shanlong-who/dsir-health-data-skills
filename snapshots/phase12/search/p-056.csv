@@ -1,0 +1,61 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+private,gho,indicator,legacy,GDO_q8x4_2,GDO_q8x4_2,"Majority provider of behaviour and psychological management in community for dementia [public, private]",,,pending_verification
+private,gho,indicator,legacy,GDO_q8x4_3,GDO_q8x4_3,"Majority provider of psychosocial and rehabilitation services in community for dementia [public, private]",,,pending_verification
+private,gho,indicator,legacy,GDO_q8x4_4,GDO_q8x4_4,"Majority provider of activities of daily living support services in community for dementia [public, private]",,,pending_verification
+private,gho,indicator,legacy,GDO_q8x4_5,GDO_q8x4_5,"Majority provider of palliative and end-of-life care services in community for dementia [public, private]",,,pending_verification
+private,gho,indicator,legacy,GDO_q8x4_6,GDO_q8x4_6,"Majority provider of social and financial protection for dementia [public, private]",,,pending_verification
+private,gho,indicator,legacy,GHED_PVT-DCHE_SHA2011,GHED_PVT-DCHE_SHA2011,Domestic private health expenditure (PVT-D) as percentage of current health expenditure (CHE) (%),,,pending_verification
+private,gho,indicator,legacy,GHED_PVT-D_pc_PPP_SHA2011,GHED_PVT-D_pc_PPP_SHA2011,Domestic private health expenditure (PVT-D) per capita in PPP int$,,,pending_verification
+private,gho,indicator,legacy,GHED_PVT-D_pc_US_SHA2011,GHED_PVT-D_pc_US_SHA2011,Domestic private health expenditure (PVT-D) per capita in US$,,,pending_verification
+private,gho,indicator,legacy,GOE_Q008,GOE_Q008,Private funding for eHealth,,,pending_verification
+private,gho,indicator,legacy,GOE_Q010,GOE_Q010,Public-private partnerships for eHealth,,,pending_verification
+private,gho,indicator,legacy,GOE_Q013,GOE_Q013,Proportion of private funding,,,pending_verification
+private,gho,indicator,legacy,GOE_Q015,GOE_Q015,Proportion ofpublic private partnerships funding,,,pending_verification
+private,gho,indicator,legacy,GOE_Q197,GOE_Q197,Country has national policy or strategy regulating the use of big data by private companies,,,pending_verification
+private,gho,indicator,xmart,TB_is_e_dx_prct,TB_is_e_dx_prct,"Estimated proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP among estimated incident number of TB patients in the same period.Indicator name ​",,,pending_verification
+private,gho,indicator,xmart,TB_is_nrep_prct,TB_is_nrep_prct,"Proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP",,,pending_verification
+private,gho,indicator,xmart,TB_ppm_pfp_prct,TB_ppm_pfp_prct,percentage of contribution to TB notifications by the private for-profit sector,,,pending_verification
+private,gho,indicator,xmart,TB_ppm_pnfp_prct,TB_ppm_pnfp_prct,percentage of contribution to TB notifications by private non-for-profit sector,,,pending_verification
+private,gho,indicator,xmart,TB_ppm_prct,TB_ppm_prct,Contribution of public-private mix and public-public mix initiatives to case notifications of people diagnosed with TB (%),,,pending_verification
+private,gho,indicator,xmart,TB_ps_current_tx_bysector_pct,TB_ps_current_tx_bysector_pct,"Percent of survey participants currently on TB treatment by public, private and other sectors among all who participants currenlty on TB treatment",,,pending_verification
+private,gho,indicator,xmart,TB_ps_sympt_pos_hs_by_facility_pct,TB_ps_sympt_pos_hs_by_facility_pct,The proportion of symptomatic participants who sought care in a public facility/private facility/other,,,pending_verification
+private,gho,indicator,legacy,WHS6_101,WHS6_101,Median availability of selected generic medicines (%) - Private,,,pending_verification
+private,gho,indicator,legacy,WHS6_116,WHS6_116,Median consumer price ratio of selected generic medicines - Private,,,pending_verification
+private,gho,indicator,legacy,WHS7_103,WHS7_103,Private prepaid plans as a percentage of private expenditure on health,,,pending_verification
+private,gho,indicator,legacy,WHS7_139,WHS7_139,Out-of-pocket expenditure as a percentage of private expenditure on health,,,pending_verification
+private,gho,indicator,legacy,WHS7_147,WHS7_147,Private expenditure on health as a percentage of total expenditure on health,,,pending_verification
+private,sdg,indicator,unsdg,11.4.1,11.4.1,"Total per capita expenditure on the preservation, protection and conservation of all cultural and natural heritage, by source of funding (public, private), type of heritage (cultural, natural) and level of government (national, regional, and local/municipal)",,,pending_verification
+private,sdg,indicator,unsdg,17.17.1,17.17.1,Amount in United States dollars committed to public-private partnerships for infrastructure,,,pending_verification
+private,sdg,series,unsdg,DC_OSSD_MPF,17.3.1,Gross receipts by developing countries of mobilised private finance (MPF) - on an experimental basis (millions of United States dollars),,,pending_verification
+private,sdg,series,unsdg,DC_OSSD_PRVGRT,17.3.1,Gross receipts by developing countries of private grants (millions of United States dollars),,,pending_verification
+private,sdg,series,unsdg,GB_XPD_CULNAT_PBPV,11.4.1,"Total expenditure per capita spent on cultural and natural heritage, public and private (PPP, constant 2017 United States dollars)",,,pending_verification
+private,sdg,series,unsdg,GB_XPD_CULNAT_PV,11.4.1,"Total expenditure per capita spent on cultural and natural heritage, private (PPP, constant 2017 United States dollars)",,,pending_verification
+private,sdg,series,unsdg,GB_XPD_CUL_PBPV,11.4.1,"Total expenditure per capita spent on cultural heritage, public and private (PPP, constant 2017 United States dollars)",,,pending_verification
+private,sdg,series,unsdg,GB_XPD_NAT_PBPV,11.4.1,"Total expenditure per capita spent on natural heritage, public and private (PPP, constant 2017 United States dollars)",,,pending_verification
+private,sdg,series,unsdg,GF_COM_PPPI,17.17.1,"Amount of United States dollars committed to public-private partnerships for infrastructure, million USD nominal",,,pending_verification
+private,sdg,series,unsdg,GF_COM_PPPI_KD,17.17.1,"Amount of United States dollars committed to public-private partnerships for infrastructure, million USD real",,,pending_verification
+pro,sdg,indicator,unsdg,1.b.1,1.b.1,Pro-poor public social spending,,,pending_verification
+probability,gho,indicator,legacy,CHILDMORT5TO14,CHILDMORT5TO14,Mortality rate for 5-14 year-olds (probability of dying per 1000 children aged 5-14 years),,,pending_verification
+probability,gho,indicator,legacy,LIFE_0000000030,LIFE_0000000030,nqx - probability of dying between ages x and x+n,,,pending_verification
+probability,gho,indicator,legacy,MDG_0000000001,MDG_0000000001,Infant mortality rate (probability of dying between birth and age 1 per 1000 live births),,,pending_verification
+probability,gho,indicator,legacy,MDG_0000000007,MDG_0000000007,Under-five mortality rate (probability of dying by age 5 per 1000 live births),,,pending_verification
+probability,gho,indicator,xmart,NCDMORT3070,NCDMORT3070,Probability of premature mortality from NCDs,,,pending_verification
+probability,gho,indicator,legacy,NCDMORT3070,NCDMORT3070,"Probability (%) of dying between age 30 and exact age 70 from any of cardiovascular disease, cancer, diabetes, or chronic respiratory disease",,,pending_verification
+probability,gho,indicator,legacy,WHOSIS_000004,WHOSIS_000004,Adult mortality rate (probability of dying between 15 and 60 years per 1000 population),,,pending_verification
+probability,gho,indicator,legacy,ZOONOTIC_DISEASES_SPILLOVER,ZOONOTIC_DISEASES_SPILLOVER,Probability of spillover of zoonotic diseases,,,pending_verification
+probability,sdg,series,unsdg,SH_DTH_NCOM,3.4.1,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease (probability)",,,pending_verification
+problem,gho,indicator,legacy,NTD_6,NTD_6,Status of elimination of trachoma as a public health problem,,,pending_verification
+problem,gho,indicator,legacy,NTD_7,NTD_7,"Population in areas that warrant treatment with antibiotics, facial cleanliness and environmental improvement for elimination of trachoma as a public health problem",,,pending_verification
+problem,gho,indicator,legacy,ORALHEALTH_NOMA,ORALHEALTH_NOMA,Oral health: Noma recognized as a national public health problem,,,pending_verification
+problem,gho,indicator,legacy,SA_0000001762,SA_0000001762,National guidelines for alcohol problem prevention and counselling at workplaces,,,pending_verification
+problem,gho,indicator,legacy,SA_0000001762_ARCHIVED,SA_0000001762_ARCHIVED,National guidelines for alcohol problem prevention and counselling at workplaces,,,pending_verification
+problems,gho,indicator,legacy,SA_0000001714,SA_0000001714,Training in screening and brief interventions for alcohol problems,,,pending_verification
+problems,gho,indicator,legacy,SA_0000001715,SA_0000001715,Counselling to children in families with alcohol problems,,,pending_verification
+problems,gho,indicator,legacy,SA_0000001716,SA_0000001716,Counselling to pregnant women with alcohol problems,,,pending_verification
+problems,gho,indicator,legacy,SA_0000001717,SA_0000001717,Prevention/counselling at workplaces for those with alcohol problems,,,pending_verification
+problems,gho,indicator,legacy,WHS10_10,WHS10_10,International Statistical Classification of Diseases and Related Health Problems (ICD),,,pending_verification
+procedures,gho,indicator,xmart,2019_FA_7.7b,2019_FA_7.7b,National AMR Laboratory network in animal health and food safety sectors - Level of the standardization and harmonization of procedures among laboratories included in the AMR surveillance system,,,pending_verification
+procedures,gho,indicator,legacy,ORALHEALTH_AVAILABILITY_RESTORATIVE,ORALHEALTH_AVAILABILITY_RESTORATIVE,Oral health: Basic restorative dental procedures to treat existing dental decay,,,pending_verification
+procedures,sdg,indicator,unsdg,6.b.1,6.b.1,Proportion of local administrative units with established and operational policies and procedures for participation of local communities in water and sanitation management,,,pending_verification
+procedures,sdg,series,unsdg,ER_H2O_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in rural drinking-water supply, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+procedures,sdg,series,unsdg,ER_H2O_PROCED,6.b.1,Proportion of countries with clearly defined procedures in law or policy for participation by service users/communities in planning program in rural drinking-water supply (%),,,pending_verification

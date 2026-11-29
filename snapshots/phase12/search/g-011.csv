@@ -1,0 +1,78 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+glucose,gho,indicator,legacy,NCD_GLUC_03,NCD_GLUC_03,Raised fasting blood glucose (>= 7.0 mmol/L) (crude estimate),,,pending_verification
+glucose,gho,indicator,xmart,NCD_GLUC_04,NCD_GLUC_04,Raised fasting blood glucose (>=7.0 mmol/L) (age-standardized estimate),,,pending_verification
+glucose,gho,indicator,legacy,NCD_GLUC_04,NCD_GLUC_04,Raised fasting blood glucose (>=7.0 mmol/L) (age-standardized estimate),,,pending_verification
+glucose,gho,indicator,legacy,UHC_NCD_FPG,UHC_NCD_FPG,Mean fasting plasma glucose,,,pending_verification
+gni,gho,indicator,legacy,SDGODA02,SDGODA02,"Official development assistance for medical research and basic health sectors as a percentage of GNI (%), by donor country",,,pending_verification
+gni,sdg,indicator,unsdg,17.2.1,17.2.1,"Net official development assistance, total and to least developed countries, as a proportion of the Organization for Economic Cooperation and Development (OECD) Development Assistance Committee donors’ gross national income (GNI)",,,pending_verification
+gni,sdg,series,unsdg,DC_ODA_LDCG,17.2.1,"Net official development assistance (ODA) to LDCs as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+gni,sdg,series,unsdg,DC_ODA_LLDCG,17.2.1,"Net official development assistance (ODA) to landlocked developing countries as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+gni,sdg,series,unsdg,DC_ODA_POVDLG,1.a.1,"Official development assistance grants for poverty reduction, by donor countries (percentage of GNI)",,,pending_verification
+gni,sdg,series,unsdg,DC_ODA_POVG,1.a.1,Official development assistance grants for poverty reduction (percentage of GNI),,,pending_verification
+gni,sdg,series,unsdg,DC_ODA_POVLG,1.a.1,"Official development assistance grants for poverty reduction, by recipient countries (percentage of GNI)",,,pending_verification
+gni,sdg,series,unsdg,DC_ODA_SIDSG,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+gni,sdg,series,unsdg,DC_ODA_TOTG,17.2.1,"Net official development assistance (ODA) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+gni,sdg,series,unsdg,DC_ODA_TOTGGE,17.2.1,"Official development assistance (ODA) as a percentage of OECD-DAC donors' GNI on grant equivalent basis, by donor countries (%)",,,pending_verification
+gni,sdg,series,unsdg,DT_DOD_DECT_GN_ZS,17.13.1,External debt stocks as a proportion of GNI (%),,,pending_verification
+goal,sdg,indicator,unsdg,13.a.1,13.a.1,Amounts provided and mobilized in United States dollars per year in relation to the continued existing collective mobilization goal of the $100 billion commitment through to 2025,,,pending_verification
+goals,gho,indicator,legacy,HSS_COMPREHENSIVEHEALTHPOLICY,HSS_COMPREHENSIVEHEALTHPOLICY,Countries that have a comprehensive national health sector policy/ strategy/ plan with goals and targets updated within the last 5 years,,,pending_verification
+goals,sdg,indicator,unsdg,17.16.1,17.16.1,Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals,,,pending_verification
+goals,sdg,series,unsdg,SG_PLN_MSTKSDG_P,17.16.1,"Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals, Provider (1 = YES; 0 = NO)",,,pending_verification
+goals,sdg,series,unsdg,SG_PLN_MSTKSDG_R,17.16.1,"Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals, Recipient (1 = YES; 0 = NO)",,,pending_verification
+goe_q001,gho,indicator,legacy,GOE_Q001,GOE_Q001,National universal health coverage strategy,,,pending_verification
+goe_q002,gho,indicator,legacy,GOE_Q002,GOE_Q002,strategy refers to the use of ICT to support UHC,,,pending_verification
+goe_q003,gho,indicator,legacy,GOE_Q003,GOE_Q003,National eHealth strategy,,,pending_verification
+goe_q004,gho,indicator,legacy,GOE_Q004,GOE_Q004,National eHealth strategy refers to objectives of UHC,,,pending_verification
+goe_q006,gho,indicator,legacy,GOE_Q006,GOE_Q006,National health information system (HIS) policy or strategy,,,pending_verification
+goe_q007,gho,indicator,legacy,GOE_Q007,GOE_Q007,Public funding for eHealth,,,pending_verification
+goe_q008,gho,indicator,legacy,GOE_Q008,GOE_Q008,Private funding for eHealth,,,pending_verification
+goe_q009,gho,indicator,legacy,GOE_Q009,GOE_Q009,Donor/ non-public development funding for eHealth,,,pending_verification
+goe_q010,gho,indicator,legacy,GOE_Q010,GOE_Q010,Public-private partnerships for eHealth,,,pending_verification
+goe_q011,gho,indicator,legacy,GOE_Q011,GOE_Q011,Strategy implementation funding available for eHealth,,,pending_verification
+goe_q012,gho,indicator,legacy,GOE_Q012,GOE_Q012,Proportion of public funding,,,pending_verification
+goe_q013,gho,indicator,legacy,GOE_Q013,GOE_Q013,Proportion of private funding,,,pending_verification
+goe_q014,gho,indicator,legacy,GOE_Q014,GOE_Q014,Proportion of donor/non public development funding,,,pending_verification
+goe_q015,gho,indicator,legacy,GOE_Q015,GOE_Q015,Proportion ofpublic private partnerships funding,,,pending_verification
+goe_q017,gho,indicator,legacy,GOE_Q017,GOE_Q017,Government-supported health internet sites provide information in multiple languages,,,pending_verification
+goe_q018,gho,indicator,legacy,GOE_Q018,GOE_Q018,Tertiary institutions provide students of health sciences with training on eHealth,,,pending_verification
+goe_q022,gho,indicator,legacy,GOE_Q022,GOE_Q022,Institutions offer in-service training to health professionals on ICT for health,,,pending_verification
+goe_q028,gho,indicator,legacy,GOE_Q028,GOE_Q028,mHealth programmes are sponsored by government,,,pending_verification
+goe_q030_1,gho,indicator,legacy,GOE_Q030_1,GOE_Q030_1,Regulating mobile devices and software,,,pending_verification
+goe_q030_2,gho,indicator,legacy,GOE_Q030_2,GOE_Q030_2,Promoting standards and interoperability,,,pending_verification
+goe_q030_3,gho,indicator,legacy,GOE_Q030_3,GOE_Q030_3,Providing guidance on privacy and security,,,pending_verification
+goe_q030_4,gho,indicator,legacy,GOE_Q030_4,GOE_Q030_4,Providing oversight and enforcement of data ownership,,,pending_verification
+goe_q030_5,gho,indicator,legacy,GOE_Q030_5,GOE_Q030_5,Promoting the development and adoption of mHealth,,,pending_verification
+goe_q031,gho,indicator,legacy,GOE_Q031,GOE_Q031,"Regulatory oversight of mobile apps for quality, safety and reliability",,,pending_verification
+goe_q032,gho,indicator,legacy,GOE_Q032,GOE_Q032,Providing incentives and guidance for innovation research and evaluation of health,,,pending_verification
+goe_q047,gho,indicator,legacy,GOE_Q047,GOE_Q047,Government-sponsored mHealth programmes are being evaluated,,,pending_verification
+goe_q057,gho,indicator,legacy,GOE_Q057,GOE_Q057,Capacity,,,pending_verification
+goe_q058,gho,indicator,legacy,GOE_Q058,GOE_Q058,Infrastructure,,,pending_verification
+goe_q059,gho,indicator,legacy,GOE_Q059,GOE_Q059,Funding,,,pending_verification
+goe_q060,gho,indicator,legacy,GOE_Q060,GOE_Q060,Effectiveness,,,pending_verification
+goe_q061,gho,indicator,legacy,GOE_Q061,GOE_Q061,Cost-effectiveness,,,pending_verification
+goe_q062,gho,indicator,legacy,GOE_Q062,GOE_Q062,Demand,,,pending_verification
+goe_q063,gho,indicator,legacy,GOE_Q063,GOE_Q063,Legal,,,pending_verification
+goe_q064,gho,indicator,legacy,GOE_Q064,GOE_Q064,Policy,,,pending_verification
+goe_q065,gho,indicator,legacy,GOE_Q065,GOE_Q065,Priorities,,,pending_verification
+goe_q069,gho,indicator,legacy,GOE_Q069,GOE_Q069,Country has telehealth policy or strategy,,,pending_verification
+goe_q070,gho,indicator,legacy,GOE_Q070,GOE_Q070,Strategy includes objectives as to how telehealth contributes to UHC,,,pending_verification
+goe_q081,gho,indicator,legacy,GOE_Q081,GOE_Q081,Evaluation of any government-sponsored telehealth programmes,,,pending_verification
+goe_q103,gho,indicator,legacy,GOE_Q103,GOE_Q103,eLearning is used in pre-service education to teach health sciences students,,,pending_verification
+goe_q104_1,gho,indicator,legacy,GOE_Q104_1,GOE_Q104_1,Reducing cost of delivering content,,,pending_verification
+goe_q104_2,gho,indicator,legacy,GOE_Q104_2,GOE_Q104_2,Improving access to content and experts,,,pending_verification
+goe_q104_3,gho,indicator,legacy,GOE_Q104_3,GOE_Q104_3,Enabling access to education where learning facilities are limited,,,pending_verification
+goe_q109,gho,indicator,legacy,GOE_Q109,GOE_Q109,Pre-service eLearning programmes have been evaluated,,,pending_verification
+goe_q118,gho,indicator,legacy,GOE_Q118,GOE_Q118,eLearning used for in-service training of health professionals,,,pending_verification
+goe_q119_1,gho,indicator,legacy,GOE_Q119_1,GOE_Q119_1,Reducing cost of delivering content,,,pending_verification
+goe_q119_2,gho,indicator,legacy,GOE_Q119_2,GOE_Q119_2,Improving access to content and experts,,,pending_verification
+goe_q119_3,gho,indicator,legacy,GOE_Q119_3,GOE_Q119_3,Enabling access to education where learning facilities are limited,,,pending_verification
+goe_q120,gho,indicator,legacy,GOE_Q120,GOE_Q120,eLearning courses accredited by continuing medical education or professional licensing bodies,,,pending_verification
+goe_q122,gho,indicator,legacy,GOE_Q122,GOE_Q122,eLearning programmes for in-service training of health professionals have been evaluated,,,pending_verification
+goe_q131,gho,indicator,legacy,GOE_Q131,GOE_Q131,Lack of capacity,,,pending_verification
+goe_q132,gho,indicator,legacy,GOE_Q132,GOE_Q132,Lack of infrastructure,,,pending_verification
+goe_q133,gho,indicator,legacy,GOE_Q133,GOE_Q133,Lack of funding,,,pending_verification
+goe_q134,gho,indicator,legacy,GOE_Q134,GOE_Q134,Not possible to gain a health sciences degree entirely through eLearning,,,pending_verification
+goe_q135,gho,indicator,legacy,GOE_Q135,GOE_Q135,Lack of evidence that eLearning is effective,,,pending_verification
+goe_q136,gho,indicator,legacy,GOE_Q136,GOE_Q136,Lack of evidence over cost-effectiveness,,,pending_verification
+goe_q137,gho,indicator,legacy,GOE_Q137,GOE_Q137,Lack of demand for eLearning programmes,,,pending_verification
+goe_q138,gho,indicator,legacy,GOE_Q138,GOE_Q138,Lack of suitable courses available,,,pending_verification

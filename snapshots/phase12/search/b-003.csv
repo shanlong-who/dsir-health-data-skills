@@ -1,0 +1,71 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+ban,gho,indicator,legacy,E_compl_e12,E_compl_e12,Compliance with ban on indentifying non-tobacco products with tobacco brand names (score),,,pending_verification
+ban,gho,indicator,legacy,E_compl_e13,E_compl_e13,Compliance with ban on appearance of tobacco brands in TV and/or films (score),,,pending_verification
+ban,gho,indicator,legacy,E_compl_e14,E_compl_e14,Compliance with ban on appearance of tobacco products in TV and/or films (score),,,pending_verification
+ban,gho,indicator,legacy,E_compl_e15,E_compl_e15,Compliance with ban on sponsorship (contributions and/or publicity of contributions) (score),,,pending_verification
+ban,gho,indicator,legacy,E_compl_e3,E_compl_e3,Compliance with ban on advertising in local magazines and newspapers (score),,,pending_verification
+ban,gho,indicator,legacy,E_compl_e5,E_compl_e5,Compliance with ban on billboard and outdoor advertising (score),,,pending_verification
+ban,gho,indicator,legacy,E_compl_e6,E_compl_e6,Compliance with ban on advertising at point of sale (score),,,pending_verification
+ban,gho,indicator,legacy,E_compl_e9,E_compl_e9,Compliance with ban on free distribution in mail or through other means (score),,,pending_verification
+ban,gho,indicator,legacy,E_comprehensive_subnat,E_comprehensive_subnat,"Subnational bans on advertising, promotion and sponsorship - at least one jurisdiction has a comprehensive ban in place",,,pending_verification
+ban,gho,indicator,legacy,P11_fines_any,P11_fines_any,National smoking ban: FINES FOR VIOLATIONS,,,pending_verification
+ban,gho,indicator,legacy,P12_fines_establishment,P12_fines_establishment,National smoking ban: FINES ON THE ESTABLISHMENT,,,pending_verification
+ban,gho,indicator,legacy,P13_fines_smoker,P13_fines_smoker,National smoking ban: FINES ON THE PATRON,,,pending_verification
+ban,gho,indicator,legacy,P14_funds_for_enforce,P14_funds_for_enforce,National smoking ban: DEDICATED FUNDS FOR ENFORCEMENT,,,pending_verification
+ban,gho,indicator,legacy,P15_complaints,P15_complaints,National smoking ban: CITIZEN COMPLAINTS AND INVESTIGATIONS,,,pending_verification
+ban,gho,indicator,legacy,P1_compliance,P1_compliance,Compliance of ban on smoking in HEALTH-CARE FACILITIES,,,pending_verification
+ban,gho,indicator,legacy,P1_healthcare,P1_healthcare,National smoking ban in HEALTH-CARE FACILITIES,,,pending_verification
+ban,gho,indicator,legacy,P2_compliance,P2_compliance,Compliance of ban on smoking in EDUCATIONAL FACILITIES EXCEPT UNIVERSITIES,,,pending_verification
+ban,gho,indicator,legacy,P2_education,P2_education,National smoking ban in EDUCATIONAL FACILITIES EXCEPT UNIVERSITIES,,,pending_verification
+ban,gho,indicator,legacy,P3_compliance,P3_compliance,Compliance of ban on smoking in UNIVERSITIES,,,pending_verification
+ban,gho,indicator,legacy,P3_universities,P3_universities,National smoking ban in UNIVERSITIES,,,pending_verification
+ban,gho,indicator,legacy,P4_compliance,P4_compliance,Compliance of ban on smoking in GOVERNMENT FACILITIES,,,pending_verification
+ban,gho,indicator,legacy,P4_govt,P4_govt,National smoking ban in GOVERNMENT FACILITIES,,,pending_verification
+ban,gho,indicator,legacy,P5_compliance,P5_compliance,Compliance of ban on smoking in INDOOR OFFICES,,,pending_verification
+ban,gho,indicator,legacy,P5_indoor_off,P5_indoor_off,National smoking ban in INDOOR OFFICES,,,pending_verification
+ban,gho,indicator,legacy,P6_compliance,P6_compliance,Compliance of ban on smoking in RESTAURANTS,,,pending_verification
+ban,gho,indicator,legacy,P6_restaurants,P6_restaurants,National smoking ban in RESTAURANTS,,,pending_verification
+ban,gho,indicator,legacy,P7_compliance,P7_compliance,Compliance of ban on smoking in PUBS AND BARS,,,pending_verification
+ban,gho,indicator,legacy,P7_pubs,P7_pubs,National smoking ban in PUBS AND BARS,,,pending_verification
+ban,gho,indicator,legacy,P8_compliance,P8_compliance,Compliance of ban on smoking in PUBLIC TRANSPORT,,,pending_verification
+ban,gho,indicator,legacy,P8_pub_transp,P8_pub_transp,National smoking ban in PUBLIC TRANSPORT,,,pending_verification
+ban,gho,indicator,legacy,P9_all_other,P9_all_other,National smoking ban in ALL OTHER INDOOR PUBLIC PLACES,,,pending_verification
+ban,gho,indicator,legacy,P_comprehensive_subnat,P_comprehensive_subnat,Subnational smoking bans - at least one jurisdiction has a comprehensive ban in place,,,pending_verification
+ban,gho,indicator,legacy,P_count_places_sf,P_count_places_sf,National smoking ban: NUMBER OF PLACES SMOKE-FREE,,,pending_verification
+ban,gho,indicator,legacy,W18_misleading_terms_A,W18_misleading_terms_A,Ban on deceitful terms on cigarette packaging,,,pending_verification
+ban,gho,indicator,legacy,W18_misleading_terms_B,W18_misleading_terms_B,Ban on deceitful terms on other smoked tobacco packaging,,,pending_verification
+ban,gho,indicator,legacy,W18_misleading_terms_C,W18_misleading_terms_C,Ban on deceitful terms on smokeless tobacco packaging,,,pending_verification
+banderole,gho,indicator,legacy,R_admin_tax_stamps_cig,R_admin_tax_stamps_cig,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on cigarettes",,,pending_verification
+banderole,gho,indicator,legacy,R_admin_tax_stamps_other,R_admin_tax_stamps_other,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on other tobacco products",,,pending_verification
+bank,sdg,indicator,unsdg,8.10.1,8.10.1,"(a) Number of commercial bank branches per 100,000 adults and (b) number of automated teller machines (ATMs) per 100,000 adults",,,pending_verification
+bank,sdg,indicator,unsdg,8.10.2,8.10.2,Proportion of adults (15 years and older) with an account at a bank or other financial institution or with a mobile-money-service provider,,,pending_verification
+bank,sdg,series,unsdg,FB_BNK_CAPA_ZS,17.13.1,Bank capital to assets ratio (%),,,pending_verification
+bank,sdg,series,unsdg,FB_CBK_BRCH,8.10.1,"Number of commercial bank branches per 100,000 adults",,,pending_verification
+bank,sdg,series,unsdg,SI_COV_LMKT,1.3.1,[World Bank] Proportion of population covered by labour market programs (%),,,pending_verification
+bank,sdg,series,unsdg,SI_COV_SOCAST,1.3.1,[World Bank] Proportion of population covered by social assistance programs (%),,,pending_verification
+bank,sdg,series,unsdg,SI_COV_SOCINS,1.3.1,[World Bank] Proportion of population covered by social insurance programs (%),,,pending_verification
+banned,gho,indicator,legacy,R_admin_duty_free_banned,R_admin_duty_free_banned,Tobacco tax administration: Sales of duty (or excise) free cigarettes banned,,,pending_verification
+banned,gho,indicator,legacy,SA_0000001504,SA_0000001504,Alcohol use is banned,,,pending_verification
+banned,gho,indicator,legacy,SA_0000001504_ARCHIVED,SA_0000001504_ARCHIVED,Alcohol use is banned,,,pending_verification
+banned,gho,indicator,legacy,W27_smokeless_prod_ban,W27_smokeless_prod_ban,The sale of all smokeless tobacco products is completely banned,,,pending_verification
+banning,gho,indicator,legacy,E15c_sponsor_publicity,E15c_sponsor_publicity,"Banning the publicity of financial or other sponsorship or support by the tobacco industry of events, activities, individuals",,,pending_verification
+banning,gho,indicator,legacy,E20_subnational_exists,E20_subnational_exists,"Subnational laws or regulations exist banning some or all types of tobacco advertising, promotion and sponsorship",,,pending_verification
+bans,gho,indicator,legacy,E19_indirect_ad_fines,E19_indirect_ad_fines,Law requires fines for violations of indirect advertising bans,,,pending_verification
+bans,gho,indicator,legacy,E21a_direct_ad_fines,E21a_direct_ad_fines,Law requires fines for violations of advertising bans,,,pending_verification
+bans,gho,indicator,legacy,E21b_indirect_ad_fines,E21b_indirect_ad_fines,Law requires fines for violations of promotion and sponsorship bans,,,pending_verification
+bans,gho,indicator,legacy,E22_subnational_authority_exists,E22_subnational_authority_exists,"Subnational bans on tobacco advertising, promotion and sponsorship authority exists",,,pending_verification
+bans,gho,indicator,legacy,E22_subnational_exists,E22_subnational_exists,"Subnational bans on tobacco advertising, promotion and sponsorship",,,pending_verification
+bans,gho,indicator,legacy,E23_subnat_complete_bans_exist,E23_subnat_complete_bans_exist,"Subnational advertising, promotion and sponsorship bans - at least one jurisdiction has a comprehensive ban in place",,,pending_verification
+bans,gho,indicator,legacy,E26_direct_ad_fines,E26_direct_ad_fines,Law requires fines for violations of direct advertising bans,,,pending_verification
+bans,gho,indicator,legacy,E27_indirect_ad_fines,E27_indirect_ad_fines,Law requires fines for violations of indirect advertising bans,,,pending_verification
+bans,gho,indicator,legacy,E8_direct_ad_fines,E8_direct_ad_fines,Law requires fines for violations of direct advertising bans,,,pending_verification
+bans,gho,indicator,legacy,EC_direct_compliance,EC_direct_compliance,Compliance with bans on direct advertising,,,pending_verification
+bans,gho,indicator,legacy,EC_indirect_compliance,EC_indirect_compliance,Compliance with bans on promotion and sponsorship,,,pending_verification
+bans,gho,indicator,legacy,E_Group,E_Group,"Enforcing bans on tobacco advertising, promotion and sponsorship",,,pending_verification
+bans,gho,indicator,legacy,E_compl_all_dir,E_compl_all_dir,Overall compliance with bans on direct advertising (score),,,pending_verification
+bans,gho,indicator,legacy,E_compl_e_all_indir,E_compl_e_all_indir,Overall compliance with bans on promotion and sponsorship (score),,,pending_verification
+bans,gho,indicator,legacy,E_comprehensive_subnat,E_comprehensive_subnat,"Subnational bans on advertising, promotion and sponsorship - at least one jurisdiction has a comprehensive ban in place",,,pending_verification
+bans,gho,indicator,legacy,P10_subnat_auth_exists,P10_subnat_auth_exists,Subnational smoking bans - authority exists,,,pending_verification
+bans,gho,indicator,legacy,P16_subnat_complete_bans_exist,P16_subnat_complete_bans_exist,Comprehensive bans in place subnationally,,,pending_verification
+bans,gho,indicator,legacy,P_comprehensive_subnat,P_comprehensive_subnat,Subnational smoking bans - at least one jurisdiction has a comprehensive ban in place,,,pending_verification
+bans,gho,indicator,legacy,R_admin_duty_free_limited,R_admin_duty_free_limited,Tax administration: Bans or limits on duty free imports by travellers,,,pending_verification

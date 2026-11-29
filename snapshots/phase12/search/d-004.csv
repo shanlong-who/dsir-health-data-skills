@@ -1,0 +1,69 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+data,gho,indicator,legacy,GOE_Q169,GOE_Q169,"To address patient safety and quality of care based on data quality, data transmission standards, or clinical competency criteria",,,pending_verification
+data,gho,indicator,legacy,GOE_Q170,GOE_Q170,To protect privacy of personally identifiable data of individuals irrespective of whether it is paper or digital format,,,pending_verification
+data,gho,indicator,legacy,GOE_Q171,GOE_Q171,To protect the privacy of individuals' health-related data held in electronic format as an EHR,,,pending_verification
+data,gho,indicator,legacy,GOE_Q172,GOE_Q172,Which governs the sharing of digital data between health professionals in other health services in the same country through the use of an EHR,,,pending_verification
+data,gho,indicator,legacy,GOE_Q173,GOE_Q173,Which governs the sharing of digital data between health professionals in health services in other countries through the use of an EHR,,,pending_verification
+data,gho,indicator,legacy,GOE_Q174,GOE_Q174,Which allows for the sharing of personal and health data between research entities,,,pending_verification
+data,gho,indicator,legacy,GOE_Q175,GOE_Q175,Which allows individuals electronic access to their own health-related data when held in an EHR,,,pending_verification
+data,gho,indicator,legacy,GOE_Q176,GOE_Q176,Which allows individuals to demand that their own data be corrected when held in an EHR if it is known to be inaccurate,,,pending_verification
+data,gho,indicator,legacy,GOE_Q177,GOE_Q177,Which allows individuals to demand the deletion of health-related data from their EHR,,,pending_verification
+data,gho,indicator,legacy,GOE_Q178,GOE_Q178,Individuals have the legal right to specify which health-related data from their EHR can be shared with health professionals of their choice,,,pending_verification
+data,gho,indicator,legacy,GOE_Q196,GOE_Q196,Country has national policy or strategy regulating the use of big data in the health sector,,,pending_verification
+data,gho,indicator,legacy,GOE_Q197,GOE_Q197,Country has national policy or strategy regulating the use of big data by private companies,,,pending_verification
+data,gho,indicator,legacy,GOE_Q198,GOE_Q198,Effective standards and best practices for data capture not fully established,,,pending_verification
+data,gho,indicator,legacy,GOE_Q199,GOE_Q199,Insufficient incentives for data sharing,,,pending_verification
+data,gho,indicator,legacy,GOE_Q202,GOE_Q202,Research into new analytical methods needs occur to meet the challenges of working with big data,,,pending_verification
+data,gho,indicator,legacy,RADON_Q304,RADON_Q304,Data in national radon database,,,pending_verification
+data,gho,indicator,legacy,RSUD_11,RSUD_11,Data on substance use disorders disseminated in national annual reports,,,pending_verification
+data,gho,indicator,legacy,RSUD_8,RSUD_8,Epidemiological data collection system for substance use disorders,,,pending_verification
+data,gho,indicator,legacy,RSUD_820,RSUD_820,Epidemiological data collection for substance use,,,pending_verification
+data,gho,indicator,legacy,RSUD_830,RSUD_830,Service delivery data collection for substance use,,,pending_verification
+data,gho,indicator,legacy,RSUD_840,RSUD_840,Regular reports on epidemiological and service delivery data for substance use,,,pending_verification
+data,gho,indicator,legacy,RSUD_870,RSUD_870,Epidemiological data collection system for substance use among children and adolescents,,,pending_verification
+data,gho,indicator,legacy,RSUD_880,RSUD_880,Epidemiological data collection system for substance use among children and adolescents,,,pending_verification
+data,gho,indicator,legacy,RSUD_9,RSUD_9,Service delivery data collection system for substance use disorders,,,pending_verification
+data,gho,indicator,legacy,R_admin_identifier_track_and_trace,R_admin_identifier_track_and_trace,Tobacco tax administration: Marking/unique identifier contains data for track and tracing purposes,,,pending_verification
+data,gho,indicator,legacy,SA_0000001704,SA_0000001704,Data collection on alcohol-related health indicators,,,pending_verification
+data,gho,indicator,legacy,SA_0000001776,SA_0000001776,Data collection on Foetal Alcohol Syndome,,,pending_verification
+data,gho,indicator,legacy,SA_0000001776_ARCHIVED,SA_0000001776_ARCHIVED,Data collection on Foetal Alcohol Syndome,,,pending_verification
+data,gho,indicator,legacy,SA_0000001777,SA_0000001777,Data collected on harm from alcohol at workplace,,,pending_verification
+data,gho,indicator,legacy,SA_0000001777_ARCHIVED,SA_0000001777_ARCHIVED,Data collected on harm from alcohol at workplace,,,pending_verification
+data,gho,indicator,legacy,SA_0000001809,SA_0000001809,National system of epidemiological data collection for alcohol use,,,pending_verification
+data,gho,indicator,legacy,SA_0000001810,SA_0000001810,National system of data collection based on health service delivery,,,pending_verification
+data,gho,indicator,legacy,SA_0000001811,SA_0000001811,Report with epidemiological data on lcohol use and AUDs,,,pending_verification
+data,gho,indicator,legacy,SA_0000001812,SA_0000001812,Report with data from health services on alcohol use and AUDs,,,pending_verification
+data,gho,indicator,legacy,SCSUD_DATAPREV,SCSUD_DATAPREV,"Substance use disorders service coverage, data on prevalence of substance use/ substance use disorders",,,pending_verification
+data,gho,indicator,legacy,SCSUD_DATASERVPROV,SCSUD_DATASERVPROV,"Substance use disorders service coverage, data on service provision",,,pending_verification
+data,gho,indicator,legacy,SCSUD_DATASERVUTIL,SCSUD_DATASERVUTIL,"Substance use disorders service coverage, data on service utilization",,,pending_verification
+data,gho,indicator,legacy,SCSUD_MEDNUM,SCSUD_MEDNUM,"Substance use disorders service coverage, medicine quantitative data on the number of prescriptions/sales is available",,,pending_verification
+data,gho,indicator,legacy,SDGCODCOMPLETENESS,SDGCODCOMPLETENESS,Completeness of cause-of-death data (%),,,pending_verification
+data,gho,indicator,xmart,TB_sb_vrs_prct,TB_sb_vrs_prct,Vital registration data (provided by) CRVS,,,pending_verification
+data,gho,indicator,legacy,UHC_AVAILABILITY_SCORE,UHC_AVAILABILITY_SCORE,Primary data availability for UHC Service Coverage Index (SDG 3.8.1) (%),,,pending_verification
+data,gho,indicator,legacy,UHC_DATA_AVAIL_CODE,UHC_DATA_AVAIL_CODE,Data availability for UHC index of essential service coverage (ranking),,,pending_verification
+data,sdg,indicator,unsdg,4.5.1,4.5.1,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",,,pending_verification
+data,sdg,series,unsdg,IQ_SPI_PIL4,17.18.1,Data Sources performance index (Statistical Performance Indicators Pillar 4) (Index),,,pending_verification
+data,sdg,series,unsdg,IQ_SPI_PIL5,17.18.1,Data Infrastructure performance index (Statistical Performance Indicators Pillar 5) (Index),,,pending_verification
+data,sdg,series,unsdg,SG_PLN_PRPOLRES,17.15.1,Extent of use of country-owned results frameworks and planning tools by providers of development cooperation - data by provider (%),,,pending_verification
+data,sdg,series,unsdg,SG_PLN_PRVNDI,17.15.1,Proportion of project objectives of new development interventions drawn from country-led result frameworks - data by provider (%),,,pending_verification
+data,sdg,series,unsdg,SG_PLN_PRVRICTRY,17.15.1,Proportion of results indicators drawn from country-led results frameworks - data by provider (%),,,pending_verification
+data,sdg,series,unsdg,SG_PLN_PRVRIMON,17.15.1,Proportion of results indicators which will be monitored using government sources and monitoring systems - data by provider (%),,,pending_verification
+data,sdg,series,unsdg,SG_PLN_RECNDI,17.15.1,Proportion of project objectives in new development interventions drawn from country-led result frameworks - data by recipient (%),,,pending_verification
+data,sdg,series,unsdg,SG_PLN_RECRICTRY,17.15.1,Proportion of results indicators drawn from country-led results frameworks - data by recipient (%),,,pending_verification
+data,sdg,series,unsdg,SG_PLN_RECRIMON,17.15.1,Proportion of results indicators which will be monitored using government sources and monitoring systems - data by recipient (%),,,pending_verification
+data,sdg,series,unsdg,SG_PLN_REPOLRES,17.15.1,Extent of use of country-owned results frameworks and planning tools by providers of development cooperation - data by recipient (%),,,pending_verification
+data,sdg,series,unsdg,SG_REG_BRTH90,17.19.2,Proportion of countries with birth registration data that are at least 90 percent complete (%),,,pending_verification
+data,sdg,series,unsdg,SG_REG_BRTH90N,17.19.2,Countries with birth registration data that are at least 90 percent complete (1 = YES; 0 = NO),,,pending_verification
+data,sdg,series,unsdg,SG_REG_DETH75,17.19.2,Proportion of countries with death registration data that are at least 75 percent complete (%),,,pending_verification
+data,sdg,series,unsdg,SG_REG_DETH75N,17.19.2,Countries with death registration data that are at least 75 percent complete (1 = YES; 0 = NO),,,pending_verification
+data,sdg,series,unsdg,SG_STT_ODIN,17.18.1,Open Data Inventory (ODIN) Coverage Index,,,pending_verification
+database,gho,indicator,xmart,2022_AH_4.5b,2022_AH_4.5b,Do you submit AMU data to the OIE Database on Antimicrobial agents,,,pending_verification
+database,gho,indicator,xmart,2022_AH_4.6,2022_AH_4.6,OIE Reporting Options for the antimicrobial use database,,,pending_verification
+database,gho,indicator,xmart,ABORTION_INDUCED,ABORTION_INDUCED,National guidelines for induced abortion<br>(WHO Global Abortion Policies Database),,,pending_verification
+database,gho,indicator,xmart,ABORTION_POSTCARE,ABORTION_POSTCARE,National guidelines for post-abortion care<br>(WHO Global Abortion Policies Database),,,pending_verification
+database,gho,indicator,xmart,CRC,CRC,Country has ratified the Convention on the Rights of the Child<br>(UN Treaty Body Database),,,pending_verification
+database,gho,indicator,legacy,RADON_Q303,RADON_Q303,Existence of national radon database,,,pending_verification
+database,gho,indicator,legacy,RADON_Q304,RADON_Q304,Data in national radon database,,,pending_verification
+date,gho,indicator,xmart,COVID_CASES_LAST_REPORTED,COVID_CASES_LAST_REPORTED,Date of last SARS-CoV-2 cases reported,,,pending_verification
+date,gho,indicator,xmart,COVID_DEATHS_LAST_REPORTED,COVID_DEATHS_LAST_REPORTED,Date of last SARS-CoV-2 deaths reported,,,pending_verification
+date,gho,indicator,xmart,COVID_TPR_LAST_UPDATE,COVID_TPR_LAST_UPDATE,Date of last update of SARS-CoV-2 test positivity rate,,,pending_verification

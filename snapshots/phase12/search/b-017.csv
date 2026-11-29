@@ -1,0 +1,70 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+brands,gho,indicator,legacy,E_compl_e13,E_compl_e13,Compliance with ban on appearance of tobacco brands in TV and/or films (score),,,pending_verification
+breand,gho,indicator,legacy,R_contains_nicotine,R_contains_nicotine,Cheapest breand of e-liquid contains nicotine or not,,,pending_verification
+breast,ghe,cause,xmart,700,700,Breast cancer,,,pending_verification
+breast,gho,indicator,legacy,CANCERSURVIVAL_BREASTCANCER,CANCERSURVIVAL_BREASTCANCER,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",,,pending_verification
+breast,gho,indicator,xmart,CANUT_EBF,CANUT_EBF,Proportion of infants 0–5 months of age who are fed exclusively with breast milk,,,pending_verification
+breast,gho,indicator,xmart,CANUT_EIBF,CANUT_EIBF,Proportion of newborns put to the breast within one hour of birth,,,pending_verification
+breast,gho,indicator,legacy,NCD_CCS_BreastCancer,NCD_CCS_BreastCancer,General availability of breast cancer screening (by palpation or mammogram) at the primary health care level,,,pending_verification
+breast,gho,indicator,legacy,NCD_CCS_breastcancerscreening,NCD_CCS_breastcancerscreening,Existence of national screening program for breast cancer,,,pending_verification
+breast,gho,indicator,legacy,SA_0000001419,SA_0000001419,"Age-standardized DALYs, breast cancer, per 100,000",,,pending_verification
+breast,gho,indicator,legacy,SA_0000001438,SA_0000001438,"Age-standardized death rates, breast cancer, per 100,000",,,pending_verification
+breastfed,gho,indicator,legacy,NUT_BF_EBF2D,NUT_BF_EBF2D,Exclusively breastfed for the first two days after birth,,,pending_verification
+breastfed,gho,indicator,legacy,NUT_BF_EVBF,NUT_BF_EVBF,Ever breastfed,,,pending_verification
+breastfed,gho,indicator,legacy,WHOSIS_000006,WHOSIS_000006,Infants exclusively breastfed for the first six months of life (%),,,pending_verification
+breastfeeding,gho,indicator,legacy,NLIS_NU_CA_003,NLIS_NU_CA_003,NLIS: Early initiation of breastfeeding within 1 hour of birth (%),,,pending_verification
+breastfeeding,gho,indicator,legacy,NLIS_NU_CA_114,NLIS_NU_CA_114,NLIS: Continued breastfeeding at 1 year in infants 12-15 months (%),,,pending_verification
+breastfeeding,gho,indicator,legacy,NLIS_NU_CA_115,NLIS_NU_CA_115,NLIS: Continued breastfeeding at 2 years in infants 20-23 months (%),,,pending_verification
+breastfeeding,gho,indicator,legacy,NUTRITION_570,NUTRITION_570,Early initiation of breastfeeding (%),,,pending_verification
+breastfeeding,gho,indicator,legacy,NUTRITION_579,NUTRITION_579,Exclusive breastfeeding under 6 months (%),,,pending_verification
+breastfeeding,gho,indicator,legacy,NUT_BF_CBF,NUT_BF_CBF,Continued breastfeeding 12-23 months,,,pending_verification
+breastfeeding,gho,indicator,legacy,NUT_BF_EBF,NUT_BF_EBF,Exclusive breastfeeding under six months,,,pending_verification
+breastfeeding,gho,indicator,legacy,NUT_BF_EBF_NUMTH,NUT_BF_EBF_NUMTH,Exclusive breastfeeding under six months (in thousands),,,pending_verification
+breastfeeding,gho,indicator,legacy,NUT_BF_EIBF,NUT_BF_EIBF,"Early Initiation of Breastfeeding, Children born in the last 24 months",,,pending_verification
+breastfeeding,gho,indicator,legacy,ebreast,ebreast,Early initiation of breastfeeding (in the two or three years preceding the survey) (%),,,pending_verification
+breastfeeding,gho,indicator,legacy,ebreast5,ebreast5,Early initiation of breastfeeding (in the five years preceding the survey) (%),,,pending_verification
+breastmilk,gho,indicator,xmart,MN_40,MN_40,National policy/guideline that recommends pre-term/low birthweight newborns should be fed breastmilk,,,pending_verification
+breath,gho,indicator,legacy,SA_0000001521,SA_0000001521,Random breath testing (RBT) use,,,pending_verification
+breath,gho,indicator,legacy,SA_0000001521_ARCHIVED,SA_0000001521_ARCHIVED,Random breath testing (RBT) use,,,pending_verification
+breeds,sdg,indicator,unsdg,2.5.2,2.5.2,Proportion of local and transboundary breeds classified as being at risk of extinction,,,pending_verification
+breeds,sdg,series,unsdg,ER_GRF_ANIMKPT,2.5.1,Number of local breeds kept in the country,,,pending_verification
+breeds,sdg,series,unsdg,ER_GRF_ANIMKPT_TRB,2.5.1,Number of transboundary breeds (including extinct ones),,,pending_verification
+breeds,sdg,series,unsdg,ER_GRF_ANIMRCNTN,2.5.1,Number of local breeds for which sufficient genetic resources are stored for reconstitution,,,pending_verification
+breeds,sdg,series,unsdg,ER_GRF_ANIMRCNTN_TRB,2.5.1,Number of transboundary breeds for which sufficient genetic resources are stored for reconstitution,,,pending_verification
+breeds,sdg,series,unsdg,ER_NOEX_LBREDN,2.5.2,Number of local breeds (not extinct) (number),,,pending_verification
+breeds,sdg,series,unsdg,ER_NOEX_TRBBREDN,2.5.2,Number of transboundary breeds (not extinct) (number),,,pending_verification
+breeds,sdg,series,unsdg,ER_RSK_LBREDS,2.5.2,Proportion of local breeds classified as being at risk of extinction as a share of local breeds with known level of extinction risk (%),,,pending_verification
+breeds,sdg,series,unsdg,ER_RSK_TRBBREDS,2.5.2,Proportion of transboundary breeds classified as being at risk of extinction as a share of local breeds with known level of extinction risk (%),,,pending_verification
+breeds,sdg,series,unsdg,ER_UNK_LBREDN,2.5.2,Number of local breeds with unknown risk status (number),,,pending_verification
+breeds,sdg,series,unsdg,ER_UNK_TRBBREDN,2.5.2,Number of transboundary breeds with unknown risk status (number),,,pending_verification
+bribe,sdg,indicator,unsdg,16.5.1,16.5.1,"Proportion of persons who had at least one contact with a public official and who paid a bribe to a public official, or were asked for a bribe by those public officials, during the previous 12 months",,,pending_verification
+bribe,sdg,indicator,unsdg,16.5.2,16.5.2,"Proportion of businesses that had at least one contact with a public official and that paid a bribe to a public official, or were asked for a bribe by those public officials during the previous 12 months",,,pending_verification
+bribe,sdg,series,unsdg,IC_FRM_BRIB,16.5.2,Bribery incidence (% of firms experiencing at least one bribe payment request),,,pending_verification
+bribery,sdg,series,unsdg,IC_FRM_BRIB,16.5.2,Bribery incidence (% of firms experiencing at least one bribe payment request),,,pending_verification
+bribery,sdg,series,unsdg,IU_COR_BRIB,16.5.1,"Prevalence rate of bribery, by sex (%)",,,pending_verification
+brief,gho,indicator,legacy,RSUD_530,RSUD_530,Screening and brief intervention for substance use in primary health care,,,pending_verification
+brief,gho,indicator,legacy,RSUD_540,RSUD_540,Screening and brief intervention for substance use in antenatal services,,,pending_verification
+brief,gho,indicator,legacy,RSUD_550,RSUD_550,Recommendations for screening and brief interventions for substance use in primary health care,,,pending_verification
+brief,gho,indicator,legacy,RSUD_560,RSUD_560,Recommendations for screening and brief interventions for substance use in antenatal services,,,pending_verification
+brief,gho,indicator,legacy,RSUD_78,RSUD_78,Screening and brief interventions for substance use and substance use disorders,,,pending_verification
+brief,gho,indicator,legacy,SA_0000001702,SA_0000001702,Brief interventions as health promotion/disease prevention,,,pending_verification
+brief,gho,indicator,legacy,SA_0000001714,SA_0000001714,Training in screening and brief interventions for alcohol problems,,,pending_verification
+brief,gho,indicator,legacy,SA_0000001772,SA_0000001772,Clinical guidelines for brief interventions,,,pending_verification
+brief,gho,indicator,legacy,SA_0000001772_ARCHIVED,SA_0000001772_ARCHIVED,Clinical guidelines for brief interventions,,,pending_verification
+brief,gho,indicator,legacy,SCSUD_SBI,SCSUD_SBI,"Substance use disorders service coverage, screening and brief interventions",,,pending_verification
+brief,gho,indicator,legacy,SCSUD_SBIPROGRESS,SCSUD_SBIPROGRESS,"Substance use disorders service coverage, screening and brief interventions progress",,,pending_verification
+broad,sdg,series,unsdg,FM_LBL_BMNY_IR_ZS,17.13.1,Broad money to total reserves ratio,,,pending_verification
+broad,sdg,series,unsdg,FM_LBL_BMNY_ZG,17.13.1,Annual broad money growth (%),,,pending_verification
+broadband,sdg,indicator,unsdg,17.6.1,17.6.1,"Fixed broadband subscriptions per 100 inhabitants, by speed",,,pending_verification
+broadband,sdg,series,unsdg,IT_NET_BBND,17.6.1,"Fixed broadband subscriptions per 100 inhabitants, by speed (per 100 inhabitants)",,,pending_verification
+broadband,sdg,series,unsdg,IT_NET_BBNDN,17.6.1,"Number of fixed broadband subscriptions, by speed (number)",,,pending_verification
+broadcast,gho,indicator,legacy,E2_intl_tv_radio,E2_intl_tv_radio,"Ban on advertising: International TV and radio (broadcast from abroad, including satellite)",,,pending_verification
+broadcasting,gho,indicator,legacy,E14b_movies_anti_tob_ads,E14b_movies_anti_tob_ads,"Requirement to present prescribed anti-tobacco ads before, during or after the broadcasting or showing of any visual entertainment media product that depicts tobacco products, use or images",,,pending_verification
+broader,gho,indicator,legacy,WHS2_174,WHS2_174,Distribution of years of life lost by broader causes (%) - Injuries,,,pending_verification
+bronchodilators,gho,indicator,legacy,NCD_CCS_Bronchodilators,NCD_CCS_Bronchodilators,General availability of bronchodilators in the public health sector,,,pending_verification
+bronchus,ghe,cause,xmart,680,680,"Trachea, bronchus, lung cancers",,,pending_verification
+budesonide,gho,indicator,legacy,NCD_CCS_ComboInhaler,NCD_CCS_ComboInhaler,General availability of combination budesonide formoterol inhaler in the public health sector,,,pending_verification
+budget,gho,indicator,xmart,AD_16,AD_16,Regular government budget allocation to support the national adolescent health/well-being programme,,,pending_verification
+budget,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_LEVEL_MILLION,FINPROTECTION_CATA_TOT_10_LEVEL_MILLION,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (millions)",,,pending_verification
+budget,gho,indicator,xmart,FINPROTECTION_CATA_TOT_10_LEVEL_SH,FINPROTECTION_CATA_TOT_10_LEVEL_SH,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+budget,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_LEVEL_SH,FINPROTECTION_CATA_TOT_10_LEVEL_SH,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification

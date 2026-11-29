@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+16.6.2,sdg,series,unsdg,SP_PSR_SATIS_SEC,16.6.2,"Proportion of population satisfied with their last experience of public services, secondary education services (%)",,,pending_verification
+16.7.1,sdg,indicator,unsdg,16.7.1,16.7.1,"Proportions of positions in national and local institutions, including (a) the legislatures; (b) the public service; and (c) the judiciary, compared to national distributions, by sex, age, persons with disabilities and population groups",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_JDC,16.7.1,Proportions of positions in the judiciary compared to national distributions (ratio),,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_JDC_CNS,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Constitutional Court (ratio)",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_JDC_HGR,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Higher Courts (ratio)",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_JDC_LWR,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Lower Courts (ratio)",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_PARLCC_JC,16.7.1,"Number of chairs of permanent committees, by age sex and focus of the committee, Joint Committees",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_PARLCC_LC,16.7.1,"Number of chairs of permanent committees, by age sex and focus of the committee, Lower Chamber or Unicameral",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_PARLCC_UC,16.7.1,"Number of chairs of permanent committees, by age sex and focus of the committee, Upper Chamber",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_PARLMP_LC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_PARLMP_UC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_PARLSP_LC,16.7.1,"Number of speakers in parliament, by age and sex , Lower Chamber or Unicameral",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_PARLSP_UC,16.7.1,"Number of speakers in parliament, by age and sex, Upper Chamber",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_PARLYTHN_LC,16.7.1,"Number of youth in parliament, Lower Chamber or Unicameral (Number)",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_PARLYTHN_UC,16.7.1,"Number of youth in parliament, Upper Chamber (Number)",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_PARLYTHP_LC,16.7.1,"Proportion of youth in parliament, Lower Chamber or Unicameral (%)",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_PARLYTHP_UC,16.7.1,"Proportion of youth in parliament, Upper Chamber (%)",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_PARLYTHR_LC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_PARLYTHR_UC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+16.7.1,sdg,series,unsdg,SG_DMK_PSRVC,16.7.1,Proportions of positions in the public service compared to national distributions (ratio),,,pending_verification
+16.7.2,sdg,indicator,unsdg,16.7.2,16.7.2,"Proportion of population who believe decision-making is inclusive and responsive, by sex, age, disability and population group",,,pending_verification
+16.7.2,sdg,series,unsdg,IU_DMK_ICRS,16.7.2,Proportion of population who believe decision-making is inclusive and responsive (%),,,pending_verification
+16.7.2,sdg,series,unsdg,IU_DMK_INCL,16.7.2,Proportion of population who believe decision-making is inclusive (%),,,pending_verification
+16.7.2,sdg,series,unsdg,IU_DMK_RESP,16.7.2,Proportion of population who believe decision-making is responsive (%),,,pending_verification
+16.8.1,sdg,indicator,unsdg,16.8.1,16.8.1,Proportion of members and voting rights of developing countries in international organizations,,,pending_verification
+16.8.1,sdg,series,unsdg,SG_INT_MBRDEV,16.8.1,"Proportion of members of developing countries in international organizations, by organization (%)",,,pending_verification
+16.8.1,sdg,series,unsdg,SG_INT_VRTDEV,16.8.1,"Proportion of voting rights of developing countries in international organizations, by organization (%)",,,pending_verification
+16.9.1,sdg,indicator,unsdg,16.9.1,16.9.1,"Proportion of children under 5 years of age whose births have been registered with a civil authority, by age",,,pending_verification
+16.9.1,sdg,series,unsdg,SG_REG_BRTH,16.9.1,Proportion of children under 5 years of age whose births have been registered with a civil authority (% of children under 5 years of age),,,pending_verification
+16.a.1,sdg,indicator,unsdg,16.a.1,16.a.1,Existence of independent national human rights institutions in compliance with the Paris Principles,,,pending_verification
+16.a.1,sdg,series,unsdg,SG_NHR_CMPLNC,16.a.1,"Countries with National Human Rights Institutions in compliance with the Paris Principles (0 = No status; 1 = Status B, partially compliant; 2 = Status A, fully compliant)",,,pending_verification
+16.a.1,sdg,series,unsdg,SG_NHR_IMPL,16.a.1,Proportion of countries with independent National Human Rights Institutions in compliance with the Paris Principles (%),,,pending_verification
+16.b.1,sdg,indicator,unsdg,16.b.1,16.b.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+16.b.1,sdg,series,unsdg,VC_VOV_GDSD,16.b.1,"Proportion of population reporting having felt discriminated against, by grounds of discrimination, sex and disability (%)",,,pending_verification
+160,ghe,cause,xmart,160,160,Tetanus,,,pending_verification
+1600,ghe,cause,xmart,1600,1600,Intentional injuries,,,pending_verification
+1610,ghe,cause,xmart,1610,1610,Self-harm,,,pending_verification
+1620,ghe,cause,xmart,1620,1620,Interpersonal violence,,,pending_verification
+1630,ghe,cause,xmart,1630,1630,Collective violence and legal intervention,,,pending_verification
+17,gho,indicator,legacy,CHILDVIOL,CHILDVIOL,Indicator 16.2.1: Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,,,pending_verification
+17,gho,indicator,xmart,GS_SG_PLN_MSTKSDG,GS_SG_PLN_MSTKSDG,Number of countries reporting progress in multistakeholder development effectiveness monitoring frameworks that support the achievement of the SDGs (SDG 17.16.1),,,pending_verification
+17,gho,indicator,xmart,NCD_PAC_ADO,NCD_PAC_ADO,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years (%),,,pending_verification
+17,gho,indicator,xmart,NCD_PAC_ADO_NULL,NCD_PAC_ADO_NULL,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years,,,pending_verification
+17,gho,indicator,xmart,SG_REG_CENSUS,SG_REG_CENSUS,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100% birth registration and 80% death registration (SDG 17.19.2),,,pending_verification
+17,sdg,indicator,unsdg,16.2.1,16.2.1,Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,,,pending_verification
+17,sdg,indicator,unsdg,8.7.1,8.7.1,"Proportion and number of children aged 5-17 years engaged in child labour, by sex and age",,,pending_verification
+17.1.1,sdg,indicator,unsdg,17.1.1,17.1.1,"Total government revenue as a proportion of GDP, by source",,,pending_verification
+17.1.1,sdg,series,unsdg,GR_G14_GDP,17.1.1,Total government revenue (budgetary central government) as a proportion of GDP (%),,,pending_verification
+17.1.1,sdg,series,unsdg,GR_G14_XDC,17.1.1,"Total government revenue, in local currency",,,pending_verification
+17.1.2,sdg,indicator,unsdg,17.1.2,17.1.2,Proportion of domestic budget funded by domestic taxes,,,pending_verification
+17.1.2,sdg,series,unsdg,GC_GOB_TAXD,17.1.2,Proportion of domestic budget funded by domestic taxes (%),,,pending_verification
+17.10.1,sdg,indicator,unsdg,17.10.1,17.10.1,Worldwide weighted tariff-average,,,pending_verification
+17.10.1,sdg,series,unsdg,TM_TAX_WMFN,17.10.1,"Worldwide weighted tariff-average, most-favoured-nation status, by type of product (%)",,,pending_verification
+17.10.1,sdg,series,unsdg,TM_TAX_WMPS,17.10.1,"Worldwide weighted tariff-average, preferential status, by type of product (%)",,,pending_verification
+17.11.1,sdg,indicator,unsdg,17.11.1,17.11.1,Developing countries’ and least developed countries’ share of global exports,,,pending_verification
+17.11.1,sdg,series,unsdg,TX_EXP_GBMRCH,17.11.1,Developing countries’ and least developed countries’ share of global merchandise exports (%),,,pending_verification
+17.11.1,sdg,series,unsdg,TX_EXP_GBSVR,17.11.1,Developing countries’ and least developed countries’ share of global services exports (%),,,pending_verification
+17.11.1,sdg,series,unsdg,TX_IMP_GBMRCH,17.11.1,Developing countries’ and least developed countries’ share of global merchandise imports (%),,,pending_verification
+17.11.1,sdg,series,unsdg,TX_IMP_GBSVR,17.11.1,Developing countries’ and least developed countries’ share of global services imports (%),,,pending_verification
+17.12.1,sdg,indicator,unsdg,17.12.1,17.12.1,"Weighted average tariffs faced by developing countries, least developed countries and small island developing States",,,pending_verification
+17.12.1,sdg,series,unsdg,TM_TAX_DMFN,17.12.1,"Average tariff applied by developed countries, most-favored nation status, by type of product (%)",,,pending_verification
+17.12.1,sdg,series,unsdg,TM_TAX_DPRF,17.12.1,"Average tariff applied by developed countries, preferential status, by type of product (%)",,,pending_verification
+17.13.1,sdg,indicator,unsdg,17.13.1,17.13.1,Macroeconomic Dashboard,,,pending_verification
+17.13.1,sdg,series,unsdg,BN_CAB_XOKA_GD_ZS,17.13.1,Current account balance as a proportion of GDP (%),,,pending_verification

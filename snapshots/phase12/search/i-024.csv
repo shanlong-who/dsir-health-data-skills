@@ -1,0 +1,58 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+intimate,gho,indicator,legacy,VIOLENCE_EXTENTIMP_PARTNERVIOLPREVENTION,VIOLENCE_EXTENTIMP_PARTNERVIOLPREVENTION,Intimate partner violence: Extent of implementation of dating violence prevention programmes,,,pending_verification
+intimate,sdg,indicator,unsdg,5.2.1,5.2.1,"Proportion of ever-partnered women and girls aged 15 years and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months, by form of violence and by age",,,pending_verification
+intimate,sdg,indicator,unsdg,5.2.2,5.2.2,"Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months, by age and place of occurrence",,,pending_verification
+intimate,sdg,series,unsdg,VC_VAW_MARR,5.2.1,"Proportion of ever-partnered women and girls subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months, by age (%)",,,pending_verification
+intimate,sdg,series,unsdg,VC_VAW_NONMARR,5.2.2,Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months (%),,,pending_verification
+into,gho,indicator,xmart,AGE_GS_PALLIATIVE,AGE_GS_PALLIATIVE,"Percentage of countries with policy, legislation, strategy, or programme to support the integration of palliative care services into the structure and financing of national healthcare systems at all levels of care",,,pending_verification
+into,gho,indicator,legacy,GDO_q17x2,GDO_q17x2,Dementia integrated into other national research plan/programme,,,pending_verification
+into,gho,indicator,legacy,GDO_q2x2,GDO_q2x2,Dementia integrated into other national plan,,,pending_verification
+into,gho,indicator,legacy,GOE_Q202,GOE_Q202,Research into new analytical methods needs occur to meet the challenges of working with big data,,,pending_verification
+into,gho,indicator,legacy,RSUD_7,RSUD_7,Psychoactive substance causing entry into treatment,,,pending_verification
+into,gho,indicator,legacy,SCSUD_MEDNTG,SCSUD_MEDNTG,"Substance use disorders service coverage, medicine included into official manual/ national treatment guidelines",,,pending_verification
+into,gho,indicator,xmart,TB_rr_detected_treated_num,TB_rr_detected_treated_num,People diagnosed with rifampicin-resistant and number enrolled into SLD,,,pending_verification
+into,sdg,indicator,unsdg,15.9.1,15.9.1,"(a) Number of countries that have established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans and the progress reported towards these targets; and (b) integration of biodiversity into national accounting and reporting systems, defined as implementation of the System of Environmental-Economic Accounting",,,pending_verification
+into,sdg,series,unsdg,ER_BDY_SEEA,15.9.1,"Countries with integrated biodiversity values into national accounting and reporting systems, defined as implementation of the System of Environmental-Economic Accounting (1 = YES; 0 = NO)",,,pending_verification
+into,sdg,series,unsdg,SG_SCP_CNTRY,12.1.1,Countries with sustainable consumption and production (SCP) national action plans or SCP mainstreamed as a priority or target into national policies (1 = YES; 0 = NO),,,pending_verification
+intoxicated,gho,indicator,legacy,SA_0000001536,SA_0000001536,On-premise sales restrictions to intoxicated persons,,,pending_verification
+intoxicated,gho,indicator,legacy,SA_0000001536_ARCHIVED,SA_0000001536_ARCHIVED,On-premise sales restrictions to intoxicated persons,,,pending_verification
+introduction,gho,indicator,xmart,COVID_VACCINE_FIRST_DATE,COVID_VACCINE_FIRST_DATE,Date of first COVID-19 vaccine product introduction,,,pending_verification
+introduction,gho,indicator,legacy,NLIS_NU_CA_053,NLIS_NU_CA_053,"NLIS: Introduction to solid, semisolid or soft foods in infants 6-8 months (%)",,,pending_verification
+introduction,gho,indicator,legacy,NUT_CF_ISSSF,NUT_CF_ISSSF,"Introduction of solid, semi-solid or soft foods 6-8 months",,,pending_verification
+introduction,sdg,series,unsdg,ER_IAS_LEGIS,15.8.1,"Legislation, Regulation, Act related to the prevention of introduction and management of Invasive Alien Species (1 = YES, 0 = NO)",,,pending_verification
+invasive,sdg,indicator,unsdg,15.8.1,15.8.1,Proportion of countries adopting relevant national legislation and adequately resourcing the prevention or control of invasive alien species,,,pending_verification
+invasive,sdg,series,unsdg,ER_IAS_GLOFUN,15.8.1,"Recipient countries of global funding with access to any funding from global financial mechanisms for projects related to invasive alien species  management (1 = YES, 0 = NO)",,,pending_verification
+invasive,sdg,series,unsdg,ER_IAS_GLOFUNP,15.8.1,Proportion of recipient countries of global funding with access to any funding from global financial mechanisms for projects related to invasive alien species  management (%),,,pending_verification
+invasive,sdg,series,unsdg,ER_IAS_LEGIS,15.8.1,"Legislation, Regulation, Act related to the prevention of introduction and management of Invasive Alien Species (1 = YES, 0 = NO)",,,pending_verification
+invasive,sdg,series,unsdg,ER_IAS_NATBUD,15.8.1,"Countries with an allocation from the national budget to manage the threat of invasive alien species (1 = YES, 0 = NO)",,,pending_verification
+invasive,sdg,series,unsdg,ER_IAS_NATBUDP,15.8.1,Proportion of countries with allocation from the national budget to manage the threat of invasive alien species (%),,,pending_verification
+inventory,sdg,series,unsdg,SG_STT_ODIN,17.18.1,Open Data Inventory (ODIN) Coverage Index,,,pending_verification
+investigational,gho,indicator,legacy,GDO_q19x3,GDO_q19x3,Availability of investigational pharmaceutical trials for dementia,,,pending_verification
+investigational,gho,indicator,legacy,GDO_q19x3x1_1,GDO_q19x3x1_1,Number of investigational pharmaceutical trials for dementia,,,pending_verification
+investigations,gho,indicator,legacy,P15_complaints,P15_complaints,National smoking ban: CITIZEN COMPLAINTS AND INVESTIGATIONS,,,pending_verification
+investigations,gho,indicator,legacy,TOBACCO_0000000213,TOBACCO_0000000213,Citizen complaints and investigations,,,pending_verification
+investment,sdg,indicator,unsdg,10.b.1,10.b.1,"Total resource flows for development (e.g. official development assistance, foreign direct investment and other flows)",,,pending_verification
+investment,sdg,indicator,unsdg,17.5.1,17.5.1,"Number of countries that adopt and implement investment promotion regimes for developing countries, including the least developed countries",,,pending_verification
+investment,sdg,series,unsdg,BN_KLT_PTXL_CD,17.13.1,"Portfolio investment, net (Balance of Payments, current United States dollars)",,,pending_verification
+investment,sdg,series,unsdg,BX_KLT_DINV_WD_GD_ZS,17.13.1,"Foreign direct investment, net inflows, as a proportion of GDP (%)",,,pending_verification
+investment,sdg,series,unsdg,DC_ENVTECH_INV,17.7.1,"Total investment in Environment Sound Technologies, by sector (current United States dollars)",,,pending_verification
+investment,sdg,series,unsdg,GF_FRN_FDI,17.3.1,Foreign direct investment (FDI) inflows (millions of United States dollars),,,pending_verification
+investment,sdg,series,unsdg,SG_CPA_OFDI,17.5.1,"Number of countries with an outward investment promotion scheme which can benefit developing countries, including LDCs (1 = YES, 0 = NO)",,,pending_verification
+involved,gho,indicator,xmart,2022_OH_Q2.2.1,2022_OH_Q2.2.1,[Human Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+involved,gho,indicator,xmart,2022_OH_Q2.2.2,2022_OH_Q2.2.2,[Terrestrial Animal Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+involved,gho,indicator,xmart,2022_OH_Q2.2.3,2022_OH_Q2.2.3,[Aquatic Animal Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+involved,gho,indicator,xmart,2022_OH_Q2.2.4,2022_OH_Q2.2.4,[Plant Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+involved,gho,indicator,xmart,2022_OH_Q2.2.5,2022_OH_Q2.2.5,[Food Production] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+involved,gho,indicator,xmart,2022_OH_Q2.2.6,2022_OH_Q2.2.6,[Food Safety] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+involved,gho,indicator,xmart,2022_OH_Q2.2.7,2022_OH_Q2.2.7,[Environment] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+involved,gho,indicator,legacy,GDO_q19x2,GDO_q19x2,Number of people with dementia involved in research routinely monitored,,,pending_verification
+involved,gho,indicator,legacy,RSUD_570,RSUD_570,Groups and agencies involved in prevention programs,,,pending_verification
+involved,gho,indicator,legacy,RSUD_80,RSUD_80,Health professionals mostly involved in treatment of substance use disorders,,,pending_verification
+involved,gho,indicator,legacy,SA_0000001763,SA_0000001763,Workplace representatives nationally involved to prevent and address alcohol-related harm,,,pending_verification
+involved,gho,indicator,legacy,SA_0000001763_ARCHIVED,SA_0000001763_ARCHIVED,Workplace representatives nationally involved to prevent and address alcohol-related harm,,,pending_verification
+involvement,gho,indicator,xmart,2022_OH_2.9.1a,2022_OH_2.9.1a,[Human Health] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+involvement,gho,indicator,xmart,2022_OH_2.9.1b,2022_OH_2.9.1b,[Terrestrial Animal Health]Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+involvement,gho,indicator,xmart,2022_OH_2.9.1c,2022_OH_2.9.1c,[Aquatic Animal Health]Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+involvement,gho,indicator,xmart,2022_OH_2.9.1d,2022_OH_2.9.1d,[Plant Health] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+involvement,gho,indicator,xmart,2022_OH_2.9.1e,2022_OH_2.9.1e,[Food Production] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+involvement,gho,indicator,xmart,2022_OH_2.9.1f,2022_OH_2.9.1f,[Food Safety] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification

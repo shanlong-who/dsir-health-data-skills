@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+services,gho,indicator,legacy,SCSUD_PSYCHPROGRESS,SCSUD_PSYCHPROGRESS,"Substance use disorders service coverage, psychosocial treatment services progress",,,pending_verification
+services,gho,indicator,legacy,SCSUD_STS,SCSUD_STS,"Substance use disorders service coverage, specialized treatment services",,,pending_verification
+services,gho,indicator,legacy,SCSUD_STSPROGRESS,SCSUD_STSPROGRESS,"Substance use disorders service coverage, specialized treatment services progress",,,pending_verification
+services,gho,indicator,xmart,SDGWSHBOD,SDGWSHBOD,Mortality rate attributed to exposure to unsafe WASH services (per 100 000 population),,,pending_verification
+services,gho,indicator,legacy,SDGWSHBOD,SDGWSHBOD,Mortality rate attributed to exposure to unsafe WASH services (per 100 000 population) (SDG 3.9.2),,,pending_verification
+services,gho,indicator,legacy,SUD_TREATMENTSERVICES_COVERAGE,SUD_TREATMENTSERVICES_COVERAGE,Contact coverage of treatment services for substance use disorders (%),,,pending_verification
+services,gho,indicator,legacy,TB_c_lab_cul_5m,TB_c_lab_cul_5m,Laboratories providing tuberculosis diagnostic services using culture (per 5 million population),,,pending_verification
+services,gho,indicator,legacy,TB_c_lab_sm_100k,TB_c_lab_sm_100k,Laboratories providing tuberculosis diagnostic services using sputum smear microscopy (per 100 000 population),,,pending_verification
+services,gho,indicator,legacy,VIOLENCE_EXTENTIMP_ALLTYPES,VIOLENCE_EXTENTIMP_ALLTYPES,Extent of implementation of mental health services for victims of all types of violence,,,pending_verification
+services,gho,indicator,legacy,VIOLENCE_EXTENTIMP_CHILDPROTECTION,VIOLENCE_EXTENTIMP_CHILDPROTECTION,Extent of implementation of child protection services,,,pending_verification
+services,gho,indicator,legacy,VIOLENCE_EXTENTIMP_VICTIMSMEDICOLEGAL,VIOLENCE_EXTENTIMP_VICTIMSMEDICOLEGAL,Extent of implementation of medico-legal services for victims of sexual violence,,,pending_verification
+services,gho,indicator,xmart,WSH_SANITATION_BASIC,WSH_SANITATION_BASIC,Population using at least basic sanitation services (%) (SDG 6.2.1),,,pending_verification
+services,gho,indicator,legacy,WSH_SANITATION_BASIC,WSH_SANITATION_BASIC,Population using at least basic sanitation services (%),,,pending_verification
+services,gho,indicator,xmart,WSH_SANITATION_SAFELY_MANAGED,WSH_SANITATION_SAFELY_MANAGED,Proportion of population using safely managed sanitation services (%),,,pending_verification
+services,gho,indicator,legacy,WSH_SANITATION_SAFELY_MANAGED,WSH_SANITATION_SAFELY_MANAGED,Population using safely managed sanitation services (%),,,pending_verification
+services,gho,indicator,xmart,WSH_WATER_BASIC,WSH_WATER_BASIC,Population using at least basic drinking-water services (%) (SDG 6.1.1),,,pending_verification
+services,gho,indicator,legacy,WSH_WATER_BASIC,WSH_WATER_BASIC,Population using at least basic drinking-water services (%),,,pending_verification
+services,gho,indicator,xmart,WSH_WATER_SAFELY_MANAGED,WSH_WATER_SAFELY_MANAGED,Proportion of population using safely managed drinking-water services (%),,,pending_verification
+services,gho,indicator,legacy,WSH_WATER_SAFELY_MANAGED,WSH_WATER_SAFELY_MANAGED,Population using safely managed drinking-water services (%),,,pending_verification
+services,sdg,indicator,unsdg,1.4.1,1.4.1,Proportion of population living in households with access to basic services,,,pending_verification
+services,sdg,indicator,unsdg,1.a.2,1.a.2,"Proportion of total government spending on essential services (education, health and social protection)",,,pending_verification
+services,sdg,indicator,unsdg,11.5.3,11.5.3,"(a) Damage to critical infrastructure and (b) number of disruptions to basic services, attributed to disasters",,,pending_verification
+services,sdg,indicator,unsdg,16.6.2,16.6.2,Proportion of population satisfied with their last experience of public services,,,pending_verification
+services,sdg,indicator,unsdg,17.4.1,17.4.1,"Debt service as a proportion of exports of goods, services and primary income",,,pending_verification
+services,sdg,indicator,unsdg,3.5.1,3.5.1,"Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders",,,pending_verification
+services,sdg,indicator,unsdg,3.8.1,3.8.1,Coverage of essential health services,,,pending_verification
+services,sdg,indicator,unsdg,3.9.2,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (exposure to unsafe Water, Sanitation and Hygiene for All (WASH) services)",,,pending_verification
+services,sdg,indicator,unsdg,4.a.1,4.a.1,"Proportion of schools offering basic services, by type of service",,,pending_verification
+services,sdg,indicator,unsdg,6.1.1,6.1.1,Proportion of population using safely managed drinking water services,,,pending_verification
+services,sdg,indicator,unsdg,6.2.1,6.2.1,Proportion of population using (a) safely managed sanitation services and (b) a hand-washing facility with soap and water,,,pending_verification
+services,sdg,series,unsdg,DT_TDS_DECT,17.4.1,"Debt service as a proportion of exports of goods, services and primary income (%)",,,pending_verification
+services,sdg,series,unsdg,NE_EXP_GNFS_KD_ZG,17.13.1,Annual growth of exports of goods and services (%),,,pending_verification
+services,sdg,series,unsdg,NE_IMP_GNFS_KD_ZG,17.13.1,Annual growth of imports of goods and services (%),,,pending_verification
+services,sdg,series,unsdg,SD_XPD_ESED,1.a.2,"Proportion of total government spending on essential services, education [UIS methodology] (%)",,,pending_verification
+services,sdg,series,unsdg,SG_XPD_EDUC,1.a.2,"Proportion of total government spending on essential services, education (%)",,,pending_verification
+services,sdg,series,unsdg,SG_XPD_ESSRV,1.a.2,Proportion of total government spending on essential services (%),,,pending_verification
+services,sdg,series,unsdg,SG_XPD_HLTH,1.a.2,"Proportion of total government spending on essential services, health (%)",,,pending_verification
+services,sdg,series,unsdg,SG_XPD_PROT,1.a.2,"Proportion of total government spending on essential services, social protection (%)",,,pending_verification
+services,sdg,series,unsdg,SH_H2O_SAFE,6.1.1,"Proportion of population using safely managed drinking water services, by urban/rural (%)",,,pending_verification
+services,sdg,series,unsdg,SH_LGR_ACSRHEC10,5.6.2,"(S.4.C.10) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 10: HIV Counselling and Test Services",,,pending_verification
+services,sdg,series,unsdg,SH_LGR_ACSRHEC11,5.6.2,"(S.4.C.11) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 11: HIV Treatment and Care Services (%)",,,pending_verification
+services,sdg,series,unsdg,SH_LGR_ACSRHEC5,5.6.2,"(S.2.C.5) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 5: Contraceptive Services (%)",,,pending_verification
+services,sdg,series,unsdg,SH_SAN_SAFE,6.2.1,"Proportion of population using safely managed sanitation services, by urban/rural (%)",,,pending_verification
+services,sdg,series,unsdg,SH_SUD_TREAT,3.5.1,"Coverage of treatment interventions (pharmacological, psychosocial and rehabilitation and aftercare services) for substance use disorders (%)",,,pending_verification
+services,sdg,series,unsdg,SP_ACS_BSRVH2O,1.4.1,"Proportion of population using basic drinking water services, by location (%)",,,pending_verification
+services,sdg,series,unsdg,SP_ACS_BSRVSAN,1.4.1,"Proportion of population using basic sanitation services, by location (%)",,,pending_verification
+services,sdg,series,unsdg,SP_PSR_OSATIS_GOV,16.6.2,Proportion of population who say that overall they are satisfied with the quality of government services (%),,,pending_verification
+services,sdg,series,unsdg,SP_PSR_OSATIS_HLTH,16.6.2,Proportion of population who say that overall they are satisfied with the quality of healthcare services (%),,,pending_verification
+services,sdg,series,unsdg,SP_PSR_OSATIS_PRM,16.6.2,Proportion of population who say that overall they are satisfied with the quality of primary education services (%),,,pending_verification
+services,sdg,series,unsdg,SP_PSR_OSATIS_SEC,16.6.2,Proportion of population who say that overall they are satisfied with the quality of secondary education services (%),,,pending_verification
+services,sdg,series,unsdg,SP_PSR_SATIS_GOV,16.6.2,"Proportion of population satisfied with their last experience of public services, government services (%)",,,pending_verification
+services,sdg,series,unsdg,SP_PSR_SATIS_HLTH,16.6.2,"Proportion of population satisfied with their last experience of public services, healthcare services (%)",,,pending_verification
+services,sdg,series,unsdg,SP_PSR_SATIS_PRM,16.6.2,"Proportion of population satisfied with their last experience of public services, primary education services (%)",,,pending_verification
+services,sdg,series,unsdg,SP_PSR_SATIS_SEC,16.6.2,"Proportion of population satisfied with their last experience of public services, secondary education services (%)",,,pending_verification
+services,sdg,series,unsdg,TX_EXP_GBSVR,17.11.1,Developing countries’ and least developed countries’ share of global services exports (%),,,pending_verification
+services,sdg,series,unsdg,TX_IMP_GBSVR,17.11.1,Developing countries’ and least developed countries’ share of global services imports (%),,,pending_verification
+services,sdg,series,unsdg,VC_DSR_BSDN,11.5.3,Number of disruptions to basic services attributed to disasters (number),,,pending_verification
+services,sdg,series,unsdg,VC_DSR_ESDN,11.5.3,Number of disruptions to educational services attributed to disasters (number),,,pending_verification
+services,sdg,series,unsdg,VC_DSR_HSDN,11.5.3,Number of disruptions to health services attributed to disasters (number),,,pending_verification
+services,sdg,series,unsdg,VC_DSR_OBDN,11.5.3,Number of disruptions to other basic services attributed to disasters (number),,,pending_verification
+servitude,sdg,series,unsdg,VC_HTF_DETVFL,16.2.2,"Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (number)",,,pending_verification
+servitude,sdg,series,unsdg,VC_HTF_DETVFLR,16.2.2,"Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (per 100,000 population)",,,pending_verification

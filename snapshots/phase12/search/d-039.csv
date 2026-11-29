@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+domestic,gho,indicator,legacy,GHED_GGHE-DGGE_SHA2011,GHED_GGHE-DGGE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of general government expenditure (GGE) (%),,,pending_verification
+domestic,gho,indicator,legacy,GHED_GGHE-D_pc_PPP_SHA2011,GHED_GGHE-D_pc_PPP_SHA2011,Domestic general government health expenditure (GGHE-D) per capita in PPP int$,,,pending_verification
+domestic,gho,indicator,xmart,GHED_GGHE-D_pc_US_SHA2011,GHED_GGHE-D_pc_US_SHA2011,Domestic General Government Health Expenditure (including RMNCAH),,,pending_verification
+domestic,gho,indicator,legacy,GHED_GGHE-D_pc_US_SHA2011,GHED_GGHE-D_pc_US_SHA2011,Domestic general government health expenditure (GGHE-D) per capita in US$,,,pending_verification
+domestic,gho,indicator,legacy,GHED_PHC_GGHE-D_PHC_SHA2011,GHED_PHC_GGHE-D_PHC_SHA2011,Domestic general government expenditure on PHC as % of primary health care expenditure (PHCE) (%),,,pending_verification
+domestic,gho,indicator,legacy,GHED_PVT-DCHE_SHA2011,GHED_PVT-DCHE_SHA2011,Domestic private health expenditure (PVT-D) as percentage of current health expenditure (CHE) (%),,,pending_verification
+domestic,gho,indicator,legacy,GHED_PVT-D_pc_PPP_SHA2011,GHED_PVT-D_pc_PPP_SHA2011,Domestic private health expenditure (PVT-D) per capita in PPP int$,,,pending_verification
+domestic,gho,indicator,legacy,GHED_PVT-D_pc_US_SHA2011,GHED_PVT-D_pc_US_SHA2011,Domestic private health expenditure (PVT-D) per capita in US$,,,pending_verification
+domestic,gho,indicator,legacy,MALARIA_NMCP_CALCULATIONS,MALARIA_NMCP_CALCULATIONS,Domestic Expenditure on Malaria,,,pending_verification
+domestic,gho,indicator,legacy,NHAGGHEGDP,NHAGGHEGDP,General government expenditure on health as percentage of gross domestic product,,,pending_verification
+domestic,gho,indicator,legacy,WHS7_143,WHS7_143,Total expenditure on health as a percentage of gross domestic product,,,pending_verification
+domestic,gho,indicator,xmart,WSH_DOMESTIC_WASTE_SAFELY_TREATED,WSH_DOMESTIC_WASTE_SAFELY_TREATED,Proportion of safely treated domestic wastewater flows (%),,,pending_verification
+domestic,gho,indicator,legacy,WSH_DOMESTIC_WASTE_SAFELY_TREATED,WSH_DOMESTIC_WASTE_SAFELY_TREATED,SDG 6.3.1 Proportion of safely treated domestic wastewater flows (%),,,pending_verification
+domestic,sdg,indicator,unsdg,1.5.2,1.5.2,Direct economic loss attributed to disasters in relation to global gross domestic product (GDP),,,pending_verification
+domestic,sdg,indicator,unsdg,11.5.2,11.5.2,Direct economic loss attributed to disasters in relation to global gross domestic product (GDP),,,pending_verification
+domestic,sdg,indicator,unsdg,12.2.2,12.2.2,"Domestic material consumption, domestic material consumption per capita, and domestic material consumption per GDP",,,pending_verification
+domestic,sdg,indicator,unsdg,17.1.2,17.1.2,Proportion of domestic budget funded by domestic taxes,,,pending_verification
+domestic,sdg,indicator,unsdg,5.4.1,5.4.1,"Proportion of time spent on unpaid domestic and care work, by sex, age and location",,,pending_verification
+domestic,sdg,indicator,unsdg,6.3.1,6.3.1,Proportion of domestic and industrial wastewater flows safely treated,,,pending_verification
+domestic,sdg,indicator,unsdg,8.4.2,8.4.2,"Domestic material consumption, domestic material consumption per capita, and domestic material consumption per GDP",,,pending_verification
+domestic,sdg,series,unsdg,EN_MAT_DOMCMPC,8.4.2,"Domestic material consumption per capita, by type of raw material (tonnes)",,,pending_verification
+domestic,sdg,series,unsdg,EN_MAT_DOMCMPC,12.2.2,"Domestic material consumption per capita, by type of raw material (tonnes)",,,pending_verification
+domestic,sdg,series,unsdg,EN_MAT_DOMCMPG,8.4.2,"Domestic material consumption per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollars)",,,pending_verification
+domestic,sdg,series,unsdg,EN_MAT_DOMCMPG,12.2.2,"Domestic material consumption per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollars)",,,pending_verification
+domestic,sdg,series,unsdg,EN_MAT_DOMCMPT,8.4.2,"Domestic material consumption, by type of raw material (tonnes)",,,pending_verification
+domestic,sdg,series,unsdg,EN_MAT_DOMCMPT,12.2.2,"Domestic material consumption, by type of raw material (tonnes)",,,pending_verification
+domestic,sdg,series,unsdg,EN_WWT_WWDS,6.3.1,Proportion of safely treated domestic wastewater flows (%),,,pending_verification
+domestic,sdg,series,unsdg,GC_GOB_TAXD,17.1.2,Proportion of domestic budget funded by domestic taxes (%),,,pending_verification
+domestic,sdg,series,unsdg,SL_DOM_TSPD,5.4.1,"Proportion of time spent on unpaid domestic chores and care work, by sex, age and location (%)",,,pending_verification
+domestic,sdg,series,unsdg,SL_DOM_TSPDDC,5.4.1,"Proportion of time spent on unpaid domestic chores, by sex, age and location (%)",,,pending_verification
+domestically,gho,indicator,legacy,W12_imports_dutyfree_A,W12_imports_dutyfree_A,Health warnings on cigarette packaging law applys to products whether manufactured domestically imported AND for duty-free sale,,,pending_verification
+domestically,gho,indicator,legacy,W12_imports_dutyfree_B,W12_imports_dutyfree_B,Health warnings on other smoked tobacco packaging law applys to products whether manufactured domestically imported AND for duty-free sale,,,pending_verification
+domestically,gho,indicator,legacy,W12_imports_dutyfree_C,W12_imports_dutyfree_C,Health warnings on smokeless tobacco packaging law applys to products whether manufactured domestically imported AND for duty-free sale,,,pending_verification
+donations,gho,indicator,legacy,DEVICES20,DEVICES20,Availability of technical specifications of medical devices to support procurement or donations,,,pending_verification
+done,gho,indicator,legacy,TB_new_snsuoth,TB_new_snsuoth,"New cases: Pulmonary, smear-negative/unknown/not done and other new cases",,,pending_verification
+done,gho,indicator,legacy,TB_new_su,TB_new_su,New cases: pulmonary smear unknown/not done,,,pending_verification
+donor,gho,indicator,legacy,GOE_Q009,GOE_Q009,Donor/ non-public development funding for eHealth,,,pending_verification
+donor,gho,indicator,legacy,GOE_Q014,GOE_Q014,Proportion of donor/non public development funding,,,pending_verification
+donor,gho,indicator,legacy,ODA_1,ODA_1,"Donor commitments (Million, constant 2009 US$)",,,pending_verification
+donor,gho,indicator,legacy,ODA_3,ODA_3,"Donor disbursements (Million, constant 2009 US$)",,,pending_verification
+donor,gho,indicator,legacy,SDGODA02,SDGODA02,"Official development assistance for medical research and basic health sectors as a percentage of GNI (%), by donor country",,,pending_verification
+donor,sdg,series,unsdg,DC_ODA_BDVDL,15.a.1,"Total official development assistance for biodiversity, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+donor,sdg,series,unsdg,DC_ODA_BDVDL,15.b.1,"Total official development assistance for biodiversity, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+donor,sdg,series,unsdg,DC_ODA_LDCG,17.2.1,"Net official development assistance (ODA) to LDCs as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+donor,sdg,series,unsdg,DC_ODA_LDCS,17.2.1,"Net official development assistance (ODA) to LDCs from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+donor,sdg,series,unsdg,DC_ODA_LLDC,17.2.1,"Net official development assistance (ODA) to landlocked developing countries from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+donor,sdg,series,unsdg,DC_ODA_LLDCG,17.2.1,"Net official development assistance (ODA) to landlocked developing countries as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+donor,sdg,series,unsdg,DC_ODA_POVDLG,1.a.1,"Official development assistance grants for poverty reduction, by donor countries (percentage of GNI)",,,pending_verification
+donor,sdg,series,unsdg,DC_ODA_SIDS,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+donor,sdg,series,unsdg,DC_ODA_SIDSG,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+donor,sdg,series,unsdg,DC_ODA_TOTG,17.2.1,"Net official development assistance (ODA) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+donor,sdg,series,unsdg,DC_ODA_TOTGGE,17.2.1,"Official development assistance (ODA) as a percentage of OECD-DAC donors' GNI on grant equivalent basis, by donor countries (%)",,,pending_verification
+donor,sdg,series,unsdg,DC_ODA_TOTL,17.2.1,"Net official development assistance (ODA) from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+donor,sdg,series,unsdg,DC_ODA_TOTLGE,17.2.1,"Official development assistance (ODA) from OECD-DAC countries on grant equivalent basis, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+donor,sdg,series,unsdg,DC_TOF_TRDCMDL,8.a.1,"Total official flows (commitments) for Aid for Trade, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+donor,sdg,series,unsdg,DC_TOF_TRDDBMDL,8.a.1,"Total official flows (disbursement) for Aid for Trade, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+donor,sdg,series,unsdg,DC_TRF_TFDV,10.b.1,"Total resource flows for development, by recipient and donor countries (millions of current United States dollars)",,,pending_verification
+donor,sdg,series,unsdg,DC_TRF_TOTDL,10.b.1,"Total assistance for development, by donor countries (millions of current United States dollars)",,,pending_verification
+donors,gho,indicator,legacy,ORGANTOTALDECNUM,ORGANTOTALDECNUM,Total actual deceased donors (absolute number),,,pending_verification
+donors,gho,indicator,legacy,ORGANTOTALDECRATE,ORGANTOTALDECRATE,Total actual deceased donors (per million),,,pending_verification
+donors,gho,indicator,xmart,WCO_PARTNERSDONORS,WCO_PARTNERSDONORS,Partners & Donors,,,pending_verification
+donors,gho,indicator,legacy,WCO_PARTNERSDONORS,WCO_PARTNERSDONORS,Partners and donors,,,pending_verification
+donors,gho,indicator,xmart,WCO_PARTNERSDONORS_GROUPED_PER100,WCO_PARTNERSDONORS_GROUPED_PER100,Partners and donors by groups (%),,,pending_verification
+donors,gho,indicator,legacy,WCO_PARTNERSDONORS_GROUPED_PER100,WCO_PARTNERSDONORS_GROUPED_PER100,Partners and donors by groups (%),,,pending_verification

@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+infections,sdg,series,unsdg,SH_STA_WASHARI,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene from diarrhoea, intestinal nematode infections, malnutrition and acute respiratory infections (deaths per 100,000 population)",,,pending_verification
+infectious,ghe,cause,xmart,20,20,Infectious and parasitic diseases,,,pending_verification
+infectious,ghe,cause,xmart,370,370,Other infectious diseases,,,pending_verification
+infectious,gho,indicator,legacy,UHC_SCI_INFECT,UHC_SCI_INFECT,UHC Service Coverage sub-index on infectious diseases,,,pending_verification
+infertility,ghe,cause,xmart,1310,1310,Infertility,,,pending_verification
+infertility,gho,indicator,xmart,RH_26,RH_26,National laws/policies/guidelines on infertility management,,,pending_verification
+inflammatory,ghe,cause,xmart,1244,1244,Inflammatory bowel disease,,,pending_verification
+inflation,gho,indicator,legacy,R_afford_inflation_adjusted_price_lcu,R_afford_inflation_adjusted_price_lcu,Inflation-adjusted prices for most sold brand of cigarettes: Price in local currency adjusted by year on year changes in average consumer prices in each country,,,pending_verification
+inflation,gho,indicator,legacy,R_afford_inflation_adjusted_price_ppp,R_afford_inflation_adjusted_price_ppp,Inflation-adjusted prices for most sold brand of cigarettes: Prices in purchasing power parity adjusted by year on year changes in average consumer prices in the United States of America,,,pending_verification
+inflation,gho,indicator,legacy,R_afford_tax_auto_adjust,R_afford_tax_auto_adjust,Tobacco tax structure: Specific tax component automatically adjusted for inflation (or other),,,pending_verification
+inflation,gho,indicator,legacy,SA_0000001731,SA_0000001731,Level of taxation adjusted for inflation,,,pending_verification
+inflation,gho,indicator,legacy,SA_0000001731_ARCHIVED,SA_0000001731_ARCHIVED,Level of taxation adjusted for inflation,,,pending_verification
+inflation,gho,indicator,legacy,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,Tobacco Raise taxes: Inflation-adjusted prices for most sold brand of cigarettes,,,pending_verification
+inflation,sdg,series,unsdg,FP_CPI_TOTL_ZG,17.13.1,"Annual inflation, consumer prices (%)",,,pending_verification
+inflicted,gho,indicator,legacy,SA_0000001434,SA_0000001434,"Age-standardized DALYs, self-inflicted injury, per 100,000",,,pending_verification
+inflicted,gho,indicator,legacy,SA_0000001453,SA_0000001453,"Age-standardized death rates, self-inflicted injury, per 100,000",,,pending_verification
+inflows,sdg,series,unsdg,BX_KLT_DINV_WD_GD_ZS,17.13.1,"Foreign direct investment, net inflows, as a proportion of GDP (%)",,,pending_verification
+inflows,sdg,series,unsdg,GF_FRN_FDI,17.3.1,Foreign direct investment (FDI) inflows (millions of United States dollars),,,pending_verification
+influenza,gho,indicator,xmart,AH1N12009,AH1N12009,Confirmed detection of Influenza A (H1N1)pdm09 virus in a week.,,,pending_verification
+influenza,gho,indicator,xmart,AH3,AH3,Confirmed detection of Influenza A (H3N2) virus in a week.,,,pending_verification
+influenza,gho,indicator,xmart,ALL_INF,ALL_INF,Confirmed total influenza virus detection in a week regarless of influenza types,,,pending_verification
+influenza,gho,indicator,xmart,ALL_INF_B,ALL_INF_B,Confirmed detection of Influenza B virus in a week,,,pending_verification
+influenza,gho,indicator,xmart,ANOTSUBTYPED,ANOTSUBTYPED,"Influenza A virus detected, but subtype not yet determined.",,,pending_verification
+influenza,gho,indicator,xmart,INF_PER_POS,INF_PER_POS,Influenza percent positivity in a week (Influenza positive proportion per 100 specimen tested cases),,,pending_verification
+influenza,gho,indicator,xmart,SPEC_PROCESSED_INF,SPEC_PROCESSED_INF,Number of specimens tested for influenza detection in a week.,,,pending_verification
+influenza,gho,indicator,legacy,WHS3_51,WHS3_51,H5N1 influenza - number of reported cases,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.11,2022_OH_2.11,Is the country using relevant antimicrobial consumption/use data to inform operational decision making and amend policies?,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.11.1,2022_OH_2.11.1,[Human Health] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.11.2,2022_OH_2.11.2,[Terrestrial animal health] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.11.3,2022_OH_2.11.3,[Aquatic animal health]Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.11.4,2022_OH_2.11.4,[Plant health] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.11.5,2022_OH_2.11.5,[Food Production] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.11.6,2022_OH_2.11.6,[Food Safety] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.11.7,2022_OH_2.11.7,[Environment] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.12,2022_OH_2.12,Is the country using relevant antimicrobial resistance surveillance data to inform operational decision making and amend policies,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.12.1,2022_OH_2.12.1,[Human Health} Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.12.2,2022_OH_2.12.2,[Terrestrial Animal Health] Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.12.3,2022_OH_2.12.3,[Aquatic Animal Health] Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.12.4,2022_OH_2.12.4,[Plant Health] Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.12.5,2022_OH_2.12.5,[Food Production] Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.12.6,2022_OH_2.12.6,[Food Safety] Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification
+inform,gho,indicator,xmart,2022_OH_2.12.7,2022_OH_2.12.7,[Environment] Country using relevant AMR surveillance data to inform operational decision making and amend policies,,,pending_verification
+informal,gho,indicator,legacy,URBAN_POP_SLUM,URBAN_POP_SLUM,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+informal,sdg,indicator,unsdg,11.1.1,11.1.1,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+informal,sdg,indicator,unsdg,16.3.3,16.3.3,"Proportion of the population who have experienced a dispute in the past two years and who accessed a formal or informal dispute resolution mechanism, by type of mechanism",,,pending_verification
+informal,sdg,indicator,unsdg,8.3.1,8.3.1,"Proportion of informal employment in total employment, by sector and sex",,,pending_verification
+informal,sdg,series,unsdg,SL_ISV_IFEM,8.3.1,"Proportion of informal employment, by sector and sex - 13th ICLS (%)",,,pending_verification
+informal,sdg,series,unsdg,SL_ISV_IFEM_19ICLS,8.3.1,"Proportion of informal employment, by sector and sex - 19th ICLS (%)",,,pending_verification
+informal,sdg,series,unsdg,SP_DISP_RESOL,16.3.3,Proportion of the population who have experienced a dispute in the past two years who accessed a formal or informal dispute resolution mechanism (%),,,pending_verification
+information,gho,indicator,legacy,CCH_SURVEY_SURVEILLANCE_WHICH_METEOROLOGICAL,CCH_SURVEY_SURVEILLANCE_WHICH_METEOROLOGICAL,Existence of a health surveillance system which includes meteorological information,,,pending_verification
+information,gho,indicator,legacy,FULL_EQUAL_ACCESS_SRHC,FULL_EQUAL_ACCESS_SRHC,"Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education (%)",,,pending_verification
+information,gho,indicator,legacy,GDO_q12x2_4,GDO_q12x2_4,Existence of information on legal rights for dementia carers,,,pending_verification
+information,gho,indicator,legacy,GDO_q12x2x1x1_4,GDO_q12x2x1x1_4,"Accessibility of information on legal rights for dementia carers [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+information,gho,indicator,legacy,GDO_q12x2x1x1_4NGO,GDO_q12x2x1x1_4NGO,Majority provider of information on legal rights for dementia carers (NGO),,,pending_verification
+information,gho,indicator,legacy,GDO_q12x2x1x1_4PRV,GDO_q12x2x1x1_4PRV,Majority provider of information on legal rights for dementia carers (Private sector),,,pending_verification
+information,gho,indicator,legacy,GDO_q12x2x1x1_4PUB,GDO_q12x2x1x1_4PUB,Majority provider of information on legal rights for dementia carers (Public sector),,,pending_verification
+information,gho,indicator,legacy,GDO_q12x2x1x1_5NGO,GDO_q12x2x1x1_5NGO,Majority provider of information on financial benefits/social protection for dementia carers (NGO),,,pending_verification
+information,gho,indicator,legacy,GDO_q12x2x1x1_5PRV,GDO_q12x2x1x1_5PRV,Majority provider of information on financial benefits/social protection for dementia carers (Private sector),,,pending_verification
+information,gho,indicator,legacy,GDO_q12x2x1x1_5PUB,GDO_q12x2x1x1_5PUB,Majority provider of information on financial benefits/social protection for dementia carers (Public sector),,,pending_verification
+information,gho,indicator,legacy,GDO_q12x2x4x3,GDO_q12x2x4x3,Estimated number of dementia carers receiving information on legal rights,,,pending_verification
+information,gho,indicator,legacy,GDO_q2x5_6,GDO_q2x5_6,Inclusion of improved information system as a specific action of the dementia plan,,,pending_verification
+information,gho,indicator,legacy,GOE_Q006,GOE_Q006,National health information system (HIS) policy or strategy,,,pending_verification

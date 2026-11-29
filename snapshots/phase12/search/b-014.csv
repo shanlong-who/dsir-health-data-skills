@@ -1,0 +1,73 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+births,gho,indicator,xmart,WHOSIS_000014,WHOSIS_000014,Stillbirth rate (per 1000 total births),,,pending_verification
+births,gho,indicator,legacy,WHOSIS_000014,WHOSIS_000014,Stillbirth rate (per 1000 total births),,,pending_verification
+births,gho,indicator,xmart,WHS4_115,WHS4_115,Births by caesarean section (%),,,pending_verification
+births,gho,indicator,legacy,WHS4_115,WHS4_115,Births by caesarean section (%),,,pending_verification
+births,gho,indicator,legacy,WHS9_91,WHS9_91,Civil registration coverage of births (%),,,pending_verification
+births,gho,indicator,legacy,WHS_PBR,WHS_PBR,Preterm birth rate (per 100 live births),,,pending_verification
+births,gho,indicator,legacy,csection,csection,Births by caesarean section (in the two or three years preceding the survey) (%),,,pending_verification
+births,gho,indicator,legacy,csection5,csection5,Births by caesarean section (in the five years preceding the survey) (%),,,pending_verification
+births,gho,indicator,legacy,imr,imr,Infant mortality rate (deaths per 1000 live births),,,pending_verification
+births,gho,indicator,legacy,nmr,nmr,Neonatal mortality rate (deaths per 1000 live births),,,pending_verification
+births,gho,indicator,legacy,sba,sba,Births attended by skilled health personnel (in the two or three years preceding the survey) (%),,,pending_verification
+births,gho,indicator,legacy,sba5,sba5,Births attended by skilled health personnel (in the five years preceding the survey) (%),,,pending_verification
+births,gho,indicator,legacy,u5mr,u5mr,Under-five mortality rate (deaths per 1000 live births),,,pending_verification
+births,sdg,indicator,unsdg,16.9.1,16.9.1,"Proportion of children under 5 years of age whose births have been registered with a civil authority, by age",,,pending_verification
+births,sdg,indicator,unsdg,3.1.2,3.1.2,Proportion of births attended by skilled health personnel,,,pending_verification
+births,sdg,series,unsdg,SG_REG_BRTH,16.9.1,Proportion of children under 5 years of age whose births have been registered with a civil authority (% of children under 5 years of age),,,pending_verification
+births,sdg,series,unsdg,SH_DYN_IMRT,3.2.1,"Infant mortality rate (deaths per 1,000 live births)",child,,published
+births,sdg,series,unsdg,SH_DYN_MORT,3.2.1,"Under-five mortality rate, by sex (deaths per 1,000 live births)",child,,published
+births,sdg,series,unsdg,SH_DYN_NMRT,3.2.2,"Neonatal mortality rate (deaths per 1,000 live births)",neonatal,,published
+births,sdg,series,unsdg,SH_STA_BRTC,3.1.2,Proportion of births attended by skilled health personnel (%),sba,,published
+birthweight,gho,indicator,xmart,LBW_PREVALENCE,LBW_PREVALENCE,Low birthweight (% newborns who weigh <2.5kg),,,pending_verification
+birthweight,gho,indicator,xmart,MN_39,MN_39,National policy/guideline on management of low birthweight and preterm newborns,,,pending_verification
+birthweight,gho,indicator,xmart,MN_40,MN_40,National policy/guideline that recommends pre-term/low birthweight newborns should be fed breastmilk,,,pending_verification
+bladder,ghe,cause,xmart,750,750,Bladder cancer,,,pending_verification
+blockers,gho,indicator,legacy,NCD_CCS_ARB,NCD_CCS_ARB,General availability of Angiotensin II receptor blockers (ARBs) in the public health sector,,,pending_verification
+blockers,gho,indicator,legacy,NCD_CCS_CCBlkrs,NCD_CCS_CCBlkrs,General availability of CC blockers in the public health sector,,,pending_verification
+blockers,gho,indicator,legacy,NCD_CCS_betablockers,NCD_CCS_betablockers,General availability of beta blockers in the public health sector,,,pending_verification
+blood,ghe,cause,xmart,810,810,"Endocrine, blood, immune disorders",,,pending_verification
+blood,ghe,cause,xmart,814,814,"Other endocrine, blood and immune disorders",,,pending_verification
+blood,gho,indicator,legacy,BP_03,BP_03,Raised blood pressure (SBP>=140 OR DBP>=90) (crude estimate),,,pending_verification
+blood,gho,indicator,legacy,BP_04,BP_04,Raised blood pressure (SBP>=140 OR DBP>=90) (age-standardized estimate),,,pending_verification
+blood,gho,indicator,legacy,BP_05,BP_05,Mean systolic blood pressure (crude estimate),,,pending_verification
+blood,gho,indicator,legacy,BP_06,BP_06,Mean systolic blood pressure (age-standardized estimate),,,pending_verification
+blood,gho,indicator,legacy,LEAD_1,LEAD_1,Percentage of the children under 15 years with blood lead levels above 5ug/dl,,,pending_verification
+blood,gho,indicator,legacy,LEAD_2,LEAD_2,Percentage of the children under 15 years with blood lead levels above 10ug/dl,,,pending_verification
+blood,gho,indicator,legacy,LEAD_3,LEAD_3,Percentage of the adults (15+ years) with blood lead levels above 5ug/dl,,,pending_verification
+blood,gho,indicator,legacy,LEAD_4,LEAD_4,Percentage of the adults (15+ years) with blood lead levels above 10ug/dl,,,pending_verification
+blood,gho,indicator,legacy,NCD_CCS_BP_SVY,NCD_CCS_BP_SVY,"Has conducted a recent, national adult risk factor survey covering raised blood pressure/hypertension",,,pending_verification
+blood,gho,indicator,legacy,NCD_CCS_BP_TARGET,NCD_CCS_BP_TARGET,Existence of a national target on blood pressure / hypertension,,,pending_verification
+blood,gho,indicator,legacy,NCD_CCS_BPmsmt,NCD_CCS_BPmsmt,General availability of blood pressure measurement at the primary health care level,,,pending_verification
+blood,gho,indicator,legacy,NCD_CCS_DIAB_SVY,NCD_CCS_DIAB_SVY,"Has conducted a recent, national adult risk factor survey covering raised blood glucose/diabetes",,,pending_verification
+blood,gho,indicator,legacy,NCD_CCS_DiabetesTest,NCD_CCS_DiabetesTest,"General availability of diabetes testing (by blood glucose measurement, OGTT, or HbA1c) at the primary health care level",,,pending_verification
+blood,gho,indicator,legacy,NCD_CCS_diabtest,NCD_CCS_diabtest,"General availability of diabetes testing (by blood glucose measurement, OGTT) at the primary health care level",,,pending_verification
+blood,gho,indicator,legacy,NCD_GLUC_01,NCD_GLUC_01,Mean fasting blood glucose (mmol/l) (age-standardized estimate),,,pending_verification
+blood,gho,indicator,legacy,NCD_GLUC_02,NCD_GLUC_02,Mean fasting blood glucose (mmol/l) (crude estimate),,,pending_verification
+blood,gho,indicator,xmart,NCD_GLUC_03,NCD_GLUC_03,Raised fasting blood glucose (>= 7.0 mmol/L) (crude estimate),,,pending_verification
+blood,gho,indicator,legacy,NCD_GLUC_03,NCD_GLUC_03,Raised fasting blood glucose (>= 7.0 mmol/L) (crude estimate),,,pending_verification
+blood,gho,indicator,xmart,NCD_GLUC_04,NCD_GLUC_04,Raised fasting blood glucose (>=7.0 mmol/L) (age-standardized estimate),,,pending_verification
+blood,gho,indicator,legacy,NCD_GLUC_04,NCD_GLUC_04,Raised fasting blood glucose (>=7.0 mmol/L) (age-standardized estimate),,,pending_verification
+blood,gho,indicator,legacy,RS_207,RS_207,Blood Alcohol Concentration (BAC) limit for drivers,,,pending_verification
+blood,gho,indicator,legacy,SA_0000001520,SA_0000001520,Legal blood alcohol concentration (BAC) limits,,,pending_verification
+blood,gho,indicator,legacy,SA_0000001520_ARCHIVED,SA_0000001520_ARCHIVED,Legal blood alcohol concentration (BAC) limits,,,pending_verification
+blood,gho,indicator,legacy,UHC_NCD_NONELEVBP,UHC_NCD_NONELEVBP,Prevalence of non-elevated blood pressure (%),,,pending_verification
+blood,sdg,series,unsdg,SH_BLD_ECOLI,3.d.2,"Percentage of bloodstream infection due to Escherichia coli resistant to 3rd-generation cephalosporin (e.g., ESBL- E. coli) among patients seeking care and whose blood sample is taken and tested (%)",,,pending_verification
+blood,sdg,series,unsdg,SH_BLD_MRSA,3.d.2,Percentage of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) among patients seeking care and whose blood sample is taken and tested (%),,,pending_verification
+bloodstream,gho,indicator,xmart,AMR_INFECT_ECOLI,AMR_INFECT_ECOLI,Proportion of bloodstream infection due to Escherichia coli resistant to third-generation cephalosporins (%),,,pending_verification
+bloodstream,gho,indicator,legacy,AMR_INFECT_ECOLI,AMR_INFECT_ECOLI,Proportion of bloodstream infection due to Escherichia coli resistant to third-generation cephalosporins (%),,,pending_verification
+bloodstream,gho,indicator,xmart,AMR_INFECT_MRSA,AMR_INFECT_MRSA,Proportion of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) (%),,,pending_verification
+bloodstream,gho,indicator,legacy,AMR_INFECT_MRSA,AMR_INFECT_MRSA,Proportion of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) (%),,,pending_verification
+bloodstream,sdg,indicator,unsdg,3.d.2,3.d.2,Percentage of bloodstream infections due to selected antimicrobial-resistant organisms,,,pending_verification
+bloodstream,sdg,series,unsdg,SH_BLD_ECOLI,3.d.2,"Percentage of bloodstream infection due to Escherichia coli resistant to 3rd-generation cephalosporin (e.g., ESBL- E. coli) among patients seeking care and whose blood sample is taken and tested (%)",,,pending_verification
+bloodstream,sdg,series,unsdg,SH_BLD_MRSA,3.d.2,Percentage of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) among patients seeking care and whose blood sample is taken and tested (%),,,pending_verification
+bmi,gho,indicator,xmart,NCD_BMI_18A,NCD_BMI_18A,"Prevalence of underweight among adults, BMI < 18.5 (age-standardized estimate) (%)",,,pending_verification
+bmi,gho,indicator,legacy,NCD_BMI_18A,NCD_BMI_18A,"Underweight among adults, BMI < 18.5 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+bmi,gho,indicator,xmart,NCD_BMI_18C,NCD_BMI_18C,"Prevalence of underweight among adults, BMI < 18 (crude estimate) (%)",,,pending_verification
+bmi,gho,indicator,legacy,NCD_BMI_18C,NCD_BMI_18C,"Underweight among adults, BMI < 18.5 kg/m2 (crude estimate) (%)",,,pending_verification
+bmi,gho,indicator,legacy,NCD_BMI_25A,NCD_BMI_25A,"Overweight among adults, BMI ≥ 25 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+bmi,gho,indicator,legacy,NCD_BMI_25C,NCD_BMI_25C,"Overweight among adults, BMI ≥ 25 kg/m2 (crude estimate) (%)",,,pending_verification
+bmi,gho,indicator,legacy,NCD_BMI_30A,NCD_BMI_30A,"Obesity among adults, BMI ≥ 30 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+bmi,gho,indicator,legacy,NCD_BMI_30C,NCD_BMI_30C,"Obesity among adults, BMI ≥ 30 kg/m2 (crude estimate) (%)",,,pending_verification
+bmi,gho,indicator,legacy,NCD_BMI_MEAN,NCD_BMI_MEAN,Mean BMI (kg/m²) (age-standardized estimate),,,pending_verification
+bmi,gho,indicator,legacy,NCD_BMI_MEANC,NCD_BMI_MEANC,Mean BMI (kg/m&#xb2;) (crude estimate),,,pending_verification

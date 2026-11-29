@@ -1,0 +1,72 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+cases,gho,indicator,legacy,STI_CHLAMYDIA_PREVALENTCASES,STI_CHLAMYDIA_PREVALENTCASES,Prevalent cases of chlamydia in individuals (in thousands),,,pending_verification
+cases,gho,indicator,legacy,STI_GONORRHEA_CASES_NUM,STI_GONORRHEA_CASES_NUM,Reported cases of gonorrhea (number),,,pending_verification
+cases,gho,indicator,legacy,STI_GONORRHOEA_INCIDENCE_PER1000,STI_GONORRHOEA_INCIDENCE_PER1000,Incident cases of gonorrhoea in individuals (per 1000),,,pending_verification
+cases,gho,indicator,legacy,STI_GONORRHOEA_INCIDENTCASES,STI_GONORRHOEA_INCIDENTCASES,Incident cases of gonorrhoea in individuals (in thousands),,,pending_verification
+cases,gho,indicator,legacy,STI_GONORRHOEA_PREVALENTCASES,STI_GONORRHOEA_PREVALENTCASES,Prevalent cases of gonorrhoea in individuals (in thousands),,,pending_verification
+cases,gho,indicator,legacy,STI_SYPHILIS_CASES_NUM,STI_SYPHILIS_CASES_NUM,Reported cases of syphilis (number),,,pending_verification
+cases,gho,indicator,legacy,STI_SYPHILIS_INCIDENTCASES,STI_SYPHILIS_INCIDENTCASES,Incident cases of active syphilis in 15-49 year olds (in thousands),,,pending_verification
+cases,gho,indicator,legacy,STI_SYPHILIS_PREVALENTCASES,STI_SYPHILIS_PREVALENTCASES,Prevalent cases of active syphilis (in thousands),,,pending_verification
+cases,gho,indicator,legacy,STI_TRICHOMONIASIS_INCIDENCE_PER1000,STI_TRICHOMONIASIS_INCIDENCE_PER1000,Incident cases of trichomoniasis in individuals (per 1000),,,pending_verification
+cases,gho,indicator,legacy,STI_TRICHOMONIASIS_INCIDENTCASES,STI_TRICHOMONIASIS_INCIDENTCASES,Incident cases of trichomoniasis in individuals (in thousands),,,pending_verification
+cases,gho,indicator,legacy,STI_TRICHOMONIASIS_PREVALENTCASES,STI_TRICHOMONIASIS_PREVALENTCASES,Prevalent cases of trichomoniasis in individuals (in thousands),,,pending_verification
+cases,gho,indicator,legacy,STI_URETHRAL_CASES_NUM,STI_URETHRAL_CASES_NUM,Reported cases of urethral discharge among men (number),,,pending_verification
+cases,gho,indicator,legacy,TB_Notification_agesex_num,TB_Notification_agesex_num,The number of new and relapse cases of tuberculosis detected in a given year by age and sex,,,pending_verification
+cases,gho,indicator,xmart,TB_adm1_newrel_num,TB_adm1_newrel_num,Number new and relaps cases by adm1 area,,,pending_verification
+cases,gho,indicator,legacy,TB_c_dst_rlt_new_pct,TB_c_dst_rlt_new_pct,New cases tested for RR-/MDR-TB (%),,,pending_verification
+cases,gho,indicator,legacy,TB_c_dst_rlt_ret_pct,TB_c_dst_rlt_ret_pct,Previously treated cases tested for RR-/MDR-TB (%),,,pending_verification
+cases,gho,indicator,legacy,TB_c_mdr_tx,TB_c_mdr_tx,Cases started on MDR-TB treatment,,,pending_verification
+cases,gho,indicator,legacy,TB_c_new_snep_tsr,TB_c_new_snep_tsr,Treatment success rate for new pulmonary smear-negative and extrapulmonary tuberculosis cases,,,pending_verification
+cases,gho,indicator,legacy,TB_c_new_tsr,TB_c_new_tsr,Tuberculosis treatment success rate: new TB cases (%),,,pending_verification
+cases,gho,indicator,legacy,TB_c_newinc,TB_c_newinc,Tuberculosis - new and relapse cases,,,pending_verification
+cases,gho,indicator,legacy,TB_c_notified,TB_c_notified,Total number of notified TB cases,,,pending_verification
+cases,gho,indicator,legacy,TB_c_ret_tsr,TB_c_ret_tsr,Tuberculosis treatment success rate: previously treated TB cases (%),,,pending_verification
+cases,gho,indicator,legacy,TB_c_tbhiv_tsr,TB_c_tbhiv_tsr,Tuberculosis treatment success rate: HIV-positive TB cases (%),,,pending_verification
+cases,gho,indicator,legacy,TB_c_xdr_tsr,TB_c_xdr_tsr,Tuberculosis treatment success rate: XDR-TB cases (%),,,pending_verification
+cases,gho,indicator,legacy,TB_conf_mdr_tx_pct,TB_conf_mdr_tx_pct,Confirmed cases of MDR-TB started treatment for MDR-TB (%),,,pending_verification
+cases,gho,indicator,xmart,TB_drs_dr_h_nr_oth_r_prct,TB_drs_dr_h_nr_oth_r_prct,"Prevalence additional drug resistance among pulmonary INH-resistant TB cases who are RIF-susceptible, including levofloxacin resistance, moxifloxacin resistance and any fluoroquinolone resistance",,,pending_verification
+cases,gho,indicator,xmart,TB_drs_dr_h_nr_prct,TB_drs_dr_h_nr_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases (95%CI)",,,pending_verification
+cases,gho,indicator,xmart,TB_drs_hr_prct,TB_drs_hr_prct,Prevalence of isoniazid-resistant TB among new and retreated pulmonary TB cases (95%CI),,,pending_verification
+cases,gho,indicator,xmart,TB_drs_mdr_prct,TB_drs_mdr_prct,Prevalence of MDR-TB among new and retreated pulmonary TB cases (95%CI),,,pending_verification
+cases,gho,indicator,xmart,TB_drs_rr_oth_r_prct,TB_drs_rr_oth_r_prct,"Prevalence additional drug resistance among RR-TB cases, including levofloxacin resistance, moxifloxacin resistance, any fluoroquinolone resistance, bedaquiline resistance and resistance to any fluoroquinolone and at least one other Group A drug.",,,pending_verification
+cases,gho,indicator,xmart,TB_drs_rr_prct,TB_drs_rr_prct,Prevalence of rifampicin resistance among new and retreated treated pulmonary TB cases (95%CI),,,pending_verification
+cases,gho,indicator,legacy,TB_drs_rr_prct,TB_drs_rr_prct,Prevalence of rifampicin resistance among pulmonary TB cases.,,,pending_verification
+cases,gho,indicator,xmart,TB_e_inc_100k,TB_e_inc_100k,Estimated number of incident tuberculosis cases per 100 000 population,,,pending_verification
+cases,gho,indicator,xmart,TB_e_inc_num,TB_e_inc_num,Estimated number of incident tuberculosis cases,,,pending_verification
+cases,gho,indicator,legacy,TB_e_inc_num,TB_e_inc_num,Number of incident tuberculosis cases,,,pending_verification
+cases,gho,indicator,legacy,TB_e_inc_num_014,TB_e_inc_num_014,Number of incident tuberculosis cases in children aged 0 - 14,,,pending_verification
+cases,gho,indicator,legacy,TB_e_inc_tbhiv_100k,TB_e_inc_tbhiv_100k,Incidence of tuberculosis (per 100 000 population) (HIV-positive cases),,,pending_verification
+cases,gho,indicator,legacy,TB_e_inc_tbhiv_num,TB_e_inc_tbhiv_num,"Number of incident tuberculosis cases, (HIV-positive cases)",,,pending_verification
+cases,gho,indicator,legacy,TB_e_mdr_num,TB_e_mdr_num,Estimated MDR-TB cases among notified pulmonary TB cases,,,pending_verification
+cases,gho,indicator,legacy,TB_e_prev_num,TB_e_prev_num,Number of prevalent tuberculosis cases,,,pending_verification
+cases,gho,indicator,xmart,TB_e_rr_num,TB_e_rr_num,Estimated number of incident cases of rifampicin-resistant TB,,,pending_verification
+cases,gho,indicator,xmart,TB_e_rr_prct,TB_e_rr_prct,Estimated percentage of TB cases with rifampicin resistance,,,pending_verification
+cases,gho,indicator,xmart,TB_hr_rs_num,TB_hr_rs_num,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+cases,gho,indicator,xmart,TB_hr_rs_prct,TB_hr_rs_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+cases,gho,indicator,xmart,TB_is_e_inc_100k,TB_is_e_inc_100k,The estimated number of new and recurrent TB cases arising in a given year per 100 000 population,,,pending_verification
+cases,gho,indicator,legacy,TB_mdr,TB_mdr,Confirmed cases of MDR-TB,,,pending_verification
+cases,gho,indicator,legacy,TB_new_clindx,TB_new_clindx,"New or unknown treatment history cases: Pulmonary, clinically diagnosed",,,pending_verification
+cases,gho,indicator,legacy,TB_new_ep,TB_new_ep,New cases: extrapulmonary,,,pending_verification
+cases,gho,indicator,legacy,TB_new_labconf,TB_new_labconf,"New or unknown treatment history cases: Pulmonary, bacteriologically confirmed",,,pending_verification
+cases,gho,indicator,legacy,TB_new_oth,TB_new_oth,New cases: other,,,pending_verification
+cases,gho,indicator,legacy,TB_new_sn,TB_new_sn,New cases: pulmonary smear-negative,,,pending_verification
+cases,gho,indicator,legacy,TB_new_snsuoth,TB_new_snsuoth,"New cases: Pulmonary, smear-negative/unknown/not done and other new cases",,,pending_verification
+cases,gho,indicator,legacy,TB_new_sp,TB_new_sp,"New cases: Pulmonary, smear-positive",,,pending_verification
+cases,gho,indicator,legacy,TB_new_su,TB_new_su,New cases: pulmonary smear unknown/not done,,,pending_verification
+cases,gho,indicator,xmart,TB_newrel_est_rr,TB_newrel_est_rr,Rate ratio of estimated TB incident cases to notified,,,pending_verification
+cases,gho,indicator,xmart,TB_ps_current_tx_bctb_pct,TB_ps_current_tx_bctb_pct,Percentage bacteriologically confirmed TB cases detected by the survey who were currently on TB treatment,,,pending_verification
+cases,gho,indicator,xmart,TB_ps_pn_rr,TB_ps_pn_rr,Rate Ratio of prevalent TB cases to notified TB patients,,,pending_verification
+cases,gho,indicator,xmart,TB_ps_prev_not_rr,TB_ps_prev_not_rr,Rate ratio of prevalent TB cases to notified TB patients by age group,,,pending_verification
+cases,gho,indicator,legacy,TB_ret_nrel,TB_ret_nrel,"Previously treated cases, excluding relapse",,,pending_verification
+cases,gho,indicator,legacy,TB_ret_oth,TB_ret_oth,Retreatment cases: other,,,pending_verification
+cases,gho,indicator,legacy,TB_ret_rel,TB_ret_rel,Relapse cases (pre-2013 definition),,,pending_verification
+cases,gho,indicator,legacy,TB_ret_rel_clindx,TB_ret_rel_clindx,"Relapse cases: Pulmonary, clinically diagnosed",,,pending_verification
+cases,gho,indicator,legacy,TB_ret_rel_ep,TB_ret_rel_ep,Relapse cases: extrapulmonary,,,pending_verification
+cases,gho,indicator,legacy,TB_ret_rel_labconf,TB_ret_rel_labconf,"Relapse cases: Pulmonary, bacteriologically confirmed",,,pending_verification
+cases,gho,indicator,legacy,TB_ret_tad,TB_ret_tad,Retreatment cases: treatment after default (pulmonary smear and/or culture positive),,,pending_verification
+cases,gho,indicator,legacy,TB_ret_taf,TB_ret_taf,Retreatment cases: treatment after failure (pulmonary smear and/or culture positive),,,pending_verification
+cases,gho,indicator,legacy,TB_rr_mdr,TB_rr_mdr,Confirmed cases of RR-/MDR-TB,,,pending_verification
+cases,gho,indicator,xmart,TB_sb_014_prct,TB_sb_014_prct,Percent of children among notified new and relapse TB cases,,,pending_verification
+cases,gho,indicator,xmart,TB_sb_ep_prct,TB_sb_ep_prct,Percent of extrapulmonary among new and relapse TB cases,,,pending_verification
+cases,gho,indicator,xmart,TB_sb_mf_ratio,TB_sb_mf_ratio,Male to Female ratio among new and relapse TB cases,,,pending_verification
+cases,gho,indicator,xmart,TB_sb_presum_not_ratio,TB_sb_presum_not_ratio,Ratio of the number of people with presumptive TB to total notifications of TB cases,,,pending_verification

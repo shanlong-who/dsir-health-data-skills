@@ -1,0 +1,57 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+exports,sdg,series,unsdg,TX_EXP_GBMRCH,17.11.1,Developing countries’ and least developed countries’ share of global merchandise exports (%),,,pending_verification
+exports,sdg,series,unsdg,TX_EXP_GBSVR,17.11.1,Developing countries’ and least developed countries’ share of global services exports (%),,,pending_verification
+exposed,gho,indicator,legacy,SHS_1,SHS_1,Percentage of children under 15 years exposed to second-hand smoke,,,pending_verification
+exposed,gho,indicator,legacy,SHS_2,SHS_2,Percentage of women (15+ years) exposed to second-hand smoke,,,pending_verification
+exposed,gho,indicator,legacy,SHS_3,SHS_3,Percentage of men (15+ years) exposed to second-hand smoke,,,pending_verification
+exposure,ghe,cause,xmart,1575,1575,Exposure to mechanical forces,,,pending_verification
+exposure,gho,indicator,xmart,MERS_CASES_CUM_EXP,MERS_CASES_CUM_EXP,MERS Cases by exposure (Cumulative),,,pending_verification
+exposure,gho,indicator,xmart,SDGWSHBOD,SDGWSHBOD,Mortality rate attributed to exposure to unsafe WASH services (per 100 000 population),,,pending_verification
+exposure,gho,indicator,legacy,SDGWSHBOD,SDGWSHBOD,Mortality rate attributed to exposure to unsafe WASH services (per 100 000 population) (SDG 3.9.2),,,pending_verification
+exposure,gho,indicator,legacy,TOBACCO_0000000346,TOBACCO_0000000346,Exposure to smoke at home,,,pending_verification
+exposure,gho,indicator,legacy,TOBACCO_0000000347,TOBACCO_0000000347,Exposure to smoke outside home,,,pending_verification
+exposure,sdg,indicator,unsdg,3.9.2,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (exposure to unsafe Water, Sanitation and Hygiene for All (WASH) services)",,,pending_verification
+expressed,gho,indicator,legacy,FINPROTECTION_IMP_PG_190_STD,FINPROTECTION_IMP_PG_190_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $1.90 a-day poverty line (%)",,,pending_verification
+expressed,gho,indicator,legacy,FINPROTECTION_IMP_PG_215_STD,FINPROTECTION_IMP_PG_215_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $2.15 a-day poverty line (%, national, rural, urban)",,,pending_verification
+expressed,gho,indicator,legacy,FINPROTECTION_IMP_PG_310_STD,FINPROTECTION_IMP_PG_310_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $3.20 a-day poverty line (%, national, rural, urban)",,,pending_verification
+expressed,gho,indicator,legacy,FINPROTECTION_IMP_PG_365_STD,FINPROTECTION_IMP_PG_365_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $3.65 a-day poverty line (%, national, rural, urban)",,,pending_verification
+expressed,gho,indicator,legacy,FINPROTECTION_IMP_PG_RELPL_STD,FINPROTECTION_IMP_PG_RELPL_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of a relative poverty line - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+expressed,gho,indicator,xmart,GLASSAMC_TC,GLASSAMC_TC,Total consumption of antibacterials expressed as DDD per 1000 inhabitants per day,,,pending_verification
+expressed,gho,indicator,legacy,GLASSAMC_TC,GLASSAMC_TC,Total use of antibacterials expressed as DDD per 1000 inhabitants per day,,,pending_verification
+expressed,gho,indicator,xmart,TB_pcs_cost_category_prct,TB_pcs_cost_category_prct,Total cost by cost categories (including Direct medical costs for TB care of care expressed as percentage of total cost Direct non-medica costs of care seeking and TB treatment expressed as percentage of total cost Indirect costs of care seeking and TB treatment expressed as percentage of total costs),,,pending_verification
+expressed,gho,indicator,legacy,TB_rdst_num_prct,TB_rdst_num_prct,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients expressed as percentage.,,,pending_verification
+ext,gho,indicator,legacy,GHED_EXTCHE_SHA2011,GHED_EXTCHE_SHA2011,External health expenditure (EXT) as percentage of current health expenditure (CHE) (%),,,pending_verification
+ext,gho,indicator,legacy,GHED_EXT_pc_PPP_SHA2011,GHED_EXT_pc_PPP_SHA2011,External health expenditure (EXT) per capita in PPP int$,,,pending_verification
+ext,gho,indicator,legacy,GHED_EXT_pc_US_SHA2011,GHED_EXT_pc_US_SHA2011,External health expenditure (EXT) per capita in US$,,,pending_verification
+extended,gho,indicator,xmart,GASPRSESC,GASPRSESC,Proportion of isolates with decreased susceptibility or resistance (DS/R) to extended-spectrum cephalosporins reported to WHO-GASP,,,pending_verification
+extended,gho,indicator,legacy,GASPRSESC,GASPRSESC,Proportion of isolates with decreased susceptibility or resistance (DS/R) to extended-spectrum cephalosporins reported to WHO-GASP,,,pending_verification
+extended,gho,indicator,xmart,GASPTIESC,GASPTIESC,Number of isolates tested for extended-spectrum cephalosporins,,,pending_verification
+extended,gho,indicator,legacy,GASPTIESC,GASPTIESC,Number of isolates tested for extended-spectrum cephalosporins,,,pending_verification
+extent,gho,indicator,xmart,2022_OH_2.9.1a,2022_OH_2.9.1a,[Human Health] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+extent,gho,indicator,xmart,2022_OH_2.9.1b,2022_OH_2.9.1b,[Terrestrial Animal Health]Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+extent,gho,indicator,xmart,2022_OH_2.9.1c,2022_OH_2.9.1c,[Aquatic Animal Health]Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+extent,gho,indicator,xmart,2022_OH_2.9.1d,2022_OH_2.9.1d,[Plant Health] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+extent,gho,indicator,xmart,2022_OH_2.9.1e,2022_OH_2.9.1e,[Food Production] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+extent,gho,indicator,xmart,2022_OH_2.9.1f,2022_OH_2.9.1f,[Food Safety] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+extent,gho,indicator,xmart,2022_OH_2.9.1g,2022_OH_2.9.1g,[Environment] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+extent,gho,indicator,legacy,FULL_EQUAL_ACCESS_SRHC,FULL_EQUAL_ACCESS_SRHC,"Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education (%)",,,pending_verification
+extent,gho,indicator,xmart,GS_SH_LGR_ACSRHE,GS_SH_LGR_ACSRHE,"Extent to which countries have laws and regulations that guarantee women aged 15-49 access to sexual and reproductive health care, information and education (SDG 5.6.2)",,,pending_verification
+extent,gho,indicator,legacy,VIOLENCE_EXTENTIMP_ALLTYPES,VIOLENCE_EXTENTIMP_ALLTYPES,Extent of implementation of mental health services for victims of all types of violence,,,pending_verification
+extent,gho,indicator,legacy,VIOLENCE_EXTENTIMP_CHILDHOMEVISIT,VIOLENCE_EXTENTIMP_CHILDHOMEVISIT,Child maltreatment: Extent of implementation of home-visiting programmes,,,pending_verification
+extent,gho,indicator,legacy,VIOLENCE_EXTENTIMP_CHILDPROTECTION,VIOLENCE_EXTENTIMP_CHILDPROTECTION,Extent of implementation of child protection services,,,pending_verification
+extent,gho,indicator,legacy,VIOLENCE_EXTENTIMP_ELDERCAREGIVER,VIOLENCE_EXTENTIMP_ELDERCAREGIVER,Elder abuse: Extent of implementation of caregiver-support programmes,,,pending_verification
+extent,gho,indicator,legacy,VIOLENCE_EXTENTIMP_PARTNERVIOLPREVENTION,VIOLENCE_EXTENTIMP_PARTNERVIOLPREVENTION,Intimate partner violence: Extent of implementation of dating violence prevention programmes,,,pending_verification
+extent,gho,indicator,legacy,VIOLENCE_EXTENTIMP_VICTIMSMEDICOLEGAL,VIOLENCE_EXTENTIMP_VICTIMSMEDICOLEGAL,Extent of implementation of medico-legal services for victims of sexual violence,,,pending_verification
+extent,gho,indicator,legacy,VIOLENCE_EXTENTIMP_YOUTHLIFESKILLS,VIOLENCE_EXTENTIMP_YOUTHLIFESKILLS,Youth violence: Extent of implementation of life-skills and social development programmes,,,pending_verification
+extent,sdg,indicator,unsdg,12.8.1,12.8.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification
+extent,sdg,indicator,unsdg,13.3.1,13.3.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification
+extent,sdg,indicator,unsdg,17.15.1,17.15.1,Extent of use of country-owned results frameworks and planning tools by providers of development cooperation,,,pending_verification
+extent,sdg,indicator,unsdg,4.7.1,4.7.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification
+extent,sdg,indicator,unsdg,6.6.1,6.6.1,Change in the extent of water-related ecosystems over time,,,pending_verification
+extent,sdg,series,unsdg,EN_WBE_HMWTL,6.6.1,Extent of human made wetlands (square kilometres),,,pending_verification
+extent,sdg,series,unsdg,EN_WBE_INWTL,6.6.1,Extent of inland wetlands (square kilometres),,,pending_verification
+extent,sdg,series,unsdg,SE_GCEDESD_CUR,4.7.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in curricula,,,pending_verification
+extent,sdg,series,unsdg,SE_GCEDESD_CUR,12.8.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in curricula,,,pending_verification
+extent,sdg,series,unsdg,SE_GCEDESD_CUR,13.3.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in curricula,,,pending_verification
+extent,sdg,series,unsdg,SE_GCEDESD_NEP,4.7.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in national education policies,,,pending_verification
+extent,sdg,series,unsdg,SE_GCEDESD_NEP,12.8.1,Extent to which global citizenship education and education for sustainable development are mainstreamed in national education policies,,,pending_verification

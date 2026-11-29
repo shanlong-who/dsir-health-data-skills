@@ -1,0 +1,61 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+diagnosed,gho,indicator,xmart,TB_adm1_rr_num,TB_adm1_rr_num,Number of people diagnosed with bacteriologically confirmed pulmonary TB that is resistant to rifampicin,,,pending_verification
+diagnosed,gho,indicator,xmart,TB_bacconf_num,TB_bacconf_num,People diagnosed with a new episode of pulmonary TB who were bacteriologically confirmed,,,pending_verification
+diagnosed,gho,indicator,xmart,TB_bacconf_prct,TB_bacconf_prct,Percentage of people diagnosed with a new episode of pulmonary TB who were bacteriologically confirmed,,,pending_verification
+diagnosed,gho,indicator,xmart,TB_hdst_prct,TB_hdst_prct,People diagnosed with bacteriologically confirmed pulmonary TB who had isoniazid susceptibility testing performed,,,pending_verification
+diagnosed,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+diagnosed,gho,indicator,xmart,TB_hivtest_hivpos_prct,TB_hivtest_hivpos_prct,"Percentage of people diagnosed with a new episode of TB whose HIV status was documented, among them percentage of people who were HIV-positive.",,,pending_verification
+diagnosed,gho,indicator,xmart,TB_is_e_dx_prct,TB_is_e_dx_prct,"Estimated proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP among estimated incident number of TB patients in the same period.Indicator name ​",,,pending_verification
+diagnosed,gho,indicator,xmart,TB_is_nrep_prct,TB_is_nrep_prct,"Proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP",,,pending_verification
+diagnosed,gho,indicator,legacy,TB_new_clindx,TB_new_clindx,"New or unknown treatment history cases: Pulmonary, clinically diagnosed",,,pending_verification
+diagnosed,gho,indicator,xmart,TB_newrel_100k,TB_newrel_100k,People diagnosed with a new episode of TB per 100 000 population,,,pending_verification
+diagnosed,gho,indicator,xmart,TB_newrel_agesex_100k,TB_newrel_agesex_100k,People diagnosed with a new episode of TB by age and sex per 100 000 population,,,pending_verification
+diagnosed,gho,indicator,xmart,TB_newrel_num,TB_newrel_num,number of people diagnosed with new episode of TB,,,pending_verification
+diagnosed,gho,indicator,xmart,TB_notif_num,TB_notif_num,"Number of people diagnosed with TB (All, new and relapse, new and relapse bacteriologically confirmed, new and relapse clinically diagnosed, new and relapse extrapulmonary",,,pending_verification
+diagnosed,gho,indicator,legacy,TB_notif_num_agesex,TB_notif_num_agesex,Number of people diagnosed with new episode TB who by age group and sex.,,,pending_verification
+diagnosed,gho,indicator,legacy,TB_notif_num_labconf,TB_notif_num_labconf,Number of people diagnosed with new episode of pulmonary TB who are bacteriologically confirmed.,,,pending_verification
+diagnosed,gho,indicator,legacy,TB_notif_num_newrel_clindx,TB_notif_num_newrel_clindx,Number of people diagnosed with new episode of pulmonary TB who are clinically diagnosed.,,,pending_verification
+diagnosed,gho,indicator,legacy,TB_notif_num_newrel_ep,TB_notif_num_newrel_ep,Number of people diagnosed with new episode of pulmonary TB who have extrapulmonary TB.,,,pending_verification
+diagnosed,gho,indicator,xmart,TB_outcome_newrel_prct,TB_outcome_newrel_prct,Treatment success rate among people diagnosed with a new episode of TB and treated for drug-susceptible TB,,,pending_verification
+diagnosed,gho,indicator,xmart,TB_ppm_prct,TB_ppm_prct,Contribution of public-private mix and public-public mix initiatives to case notifications of people diagnosed with TB (%),,,pending_verification
+diagnosed,gho,indicator,xmart,TB_ppm_pulm_num,TB_ppm_pulm_num,Number of notifications of people diagnosed with a new episode of pulmonary TB,,,pending_verification
+diagnosed,gho,indicator,xmart,TB_rdst_num,TB_rdst_num,Testing for drug resistance: Number of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+diagnosed,gho,indicator,xmart,TB_rdst_prct,TB_rdst_prct,Testing for drug resistance: Percentage of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+diagnosed,gho,indicator,legacy,TB_ret_rel_clindx,TB_ret_rel_clindx,"Relapse cases: Pulmonary, clinically diagnosed",,,pending_verification
+diagnosed,gho,indicator,xmart,TB_rr_detected_treated_num,TB_rr_detected_treated_num,People diagnosed with rifampicin-resistant and number enrolled into SLD,,,pending_verification
+diagnoses,gho,indicator,legacy,PRISON_D4_CANCER_DIAG_TOT,PRISON_D4_CANCER_DIAG_TOT,In-prison cancer diagnosis (number of diagnoses),,,pending_verification
+diagnoses,gho,indicator,legacy,PRISON_D4_CARDIOVASC_DIAG_TOT,PRISON_D4_CARDIOVASC_DIAG_TOT,In-prison cardiovascular disease diagnosis (number of diagnoses),,,pending_verification
+diagnoses,gho,indicator,legacy,PRISON_D4_COVID_TOT,PRISON_D4_COVID_TOT,In-prison COVID-19 diagnosis (number of diagnoses),,,pending_verification
+diagnoses,gho,indicator,legacy,PRISON_D4_DIABETES_DIAG_TOT,PRISON_D4_DIABETES_DIAG_TOT,In-prison diabetes mellitus diagnosis (number of diagnoses),,,pending_verification
+diagnoses,gho,indicator,legacy,PRISON_D4_HEPB_DIAG_TOT,PRISON_D4_HEPB_DIAG_TOT,In-prison Hepatitis B diagnosis (number of diagnoses),,,pending_verification
+diagnoses,gho,indicator,legacy,PRISON_D4_HEPC_DIAG_TOT,PRISON_D4_HEPC_DIAG_TOT,In-prison Hepatitis C diagnosis (number of diagnoses),,,pending_verification
+diagnoses,gho,indicator,legacy,PRISON_D4_HIV_DIAG_TOT,PRISON_D4_HIV_DIAG_TOT,In-prison HIV diagnosis (number of diagnoses),,,pending_verification
+diagnoses,gho,indicator,legacy,PRISON_D4_MDRTB_DIAG_TOT,PRISON_D4_MDRTB_DIAG_TOT,In-prison MDR-TB diagnosis (number of diagnoses),,,pending_verification
+diagnoses,gho,indicator,legacy,PRISON_D4_MH_DIAG_TOT,PRISON_D4_MH_DIAG_TOT,In-prison mental disorder diagnosis (number of diagnoses),,,pending_verification
+diagnoses,gho,indicator,legacy,PRISON_D4_STI_DIAG_TOT,PRISON_D4_STI_DIAG_TOT,In-prison STIs diagnosis (number of diagnoses),,,pending_verification
+diagnoses,gho,indicator,legacy,PRISON_D4_SUD_DIAG_TOT,PRISON_D4_SUD_DIAG_TOT,In-prison active drug use diagnosis (number of diagnoses),,,pending_verification
+diagnoses,gho,indicator,legacy,PRISON_D4_TB_DIAG_TOT,PRISON_D4_TB_DIAG_TOT,In-prison TB diagnosis (number of diagnoses),,,pending_verification
+diagnoses,gho,indicator,xmart,RH_18,RH_18,"National policies/guidelines on sexually transmitted infections (STIs) diagnoses, treatment and counselling",,,pending_verification
+diagnosis,gho,indicator,legacy,GDO_q2x5_3,GDO_q2x5_3,"Inclusion of dementia diagnosis, care and support as a specific action of the dementia plan",,,pending_verification
+diagnosis,gho,indicator,legacy,GDO_q4x2_2,GDO_q4x2_2,Existence of standards/ guidelines/ protocols for diagnosis of dementia,,,pending_verification
+diagnosis,gho,indicator,legacy,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,Chronic hepatitis B (HBV) diagnosis coverage as a percentage of infected (%),,,pending_verification
+diagnosis,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) diagnosis coverage as percentage of total HCV infected, including cured (%)",,,pending_verification
+diagnosis,gho,indicator,legacy,NCD_HYP_DIAGNOSIS_A,NCD_HYP_DIAGNOSIS_A,"Hypertension: diagnosis coverage among adults aged 30-79 with hypertension, age-standardized (%)",,,pending_verification
+diagnosis,gho,indicator,legacy,NCD_HYP_DIAGNOSIS_C,NCD_HYP_DIAGNOSIS_C,"Hypertension: diagnosis coverage among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+diagnosis,gho,indicator,legacy,PRISON_D4_CANCER_DIAG_TOT,PRISON_D4_CANCER_DIAG_TOT,In-prison cancer diagnosis (number of diagnoses),,,pending_verification
+diagnosis,gho,indicator,legacy,PRISON_D4_CARDIOVASC_DIAG_TOT,PRISON_D4_CARDIOVASC_DIAG_TOT,In-prison cardiovascular disease diagnosis (number of diagnoses),,,pending_verification
+diagnosis,gho,indicator,legacy,PRISON_D4_COVID_TOT,PRISON_D4_COVID_TOT,In-prison COVID-19 diagnosis (number of diagnoses),,,pending_verification
+diagnosis,gho,indicator,legacy,PRISON_D4_DIABETES_DIAG_TOT,PRISON_D4_DIABETES_DIAG_TOT,In-prison diabetes mellitus diagnosis (number of diagnoses),,,pending_verification
+diagnosis,gho,indicator,legacy,PRISON_D4_HEPB_DIAG_TOT,PRISON_D4_HEPB_DIAG_TOT,In-prison Hepatitis B diagnosis (number of diagnoses),,,pending_verification
+diagnosis,gho,indicator,legacy,PRISON_D4_HEPC_DIAG_TOT,PRISON_D4_HEPC_DIAG_TOT,In-prison Hepatitis C diagnosis (number of diagnoses),,,pending_verification
+diagnosis,gho,indicator,legacy,PRISON_D4_HIV_DIAG_TOT,PRISON_D4_HIV_DIAG_TOT,In-prison HIV diagnosis (number of diagnoses),,,pending_verification
+diagnosis,gho,indicator,legacy,PRISON_D4_MDRTB_DIAG_TOT,PRISON_D4_MDRTB_DIAG_TOT,In-prison MDR-TB diagnosis (number of diagnoses),,,pending_verification
+diagnosis,gho,indicator,legacy,PRISON_D4_MH_DIAG_TOT,PRISON_D4_MH_DIAG_TOT,In-prison mental disorder diagnosis (number of diagnoses),,,pending_verification
+diagnosis,gho,indicator,legacy,PRISON_D4_STI_DIAG_TOT,PRISON_D4_STI_DIAG_TOT,In-prison STIs diagnosis (number of diagnoses),,,pending_verification
+diagnosis,gho,indicator,legacy,PRISON_D4_SUD_DIAG_TOT,PRISON_D4_SUD_DIAG_TOT,In-prison active drug use diagnosis (number of diagnoses),,,pending_verification
+diagnosis,gho,indicator,legacy,PRISON_D4_TB_DIAG_TOT,PRISON_D4_TB_DIAG_TOT,In-prison TB diagnosis (number of diagnoses),,,pending_verification
+diagnosis,gho,indicator,xmart,TB_ppm_dx_cascade_num,TB_ppm_dx_cascade_num,PPM contribution to TB diagnosis by facility ownership and levels,,,pending_verification
+diagnostic,gho,indicator,xmart,2019_FA_7.7c,2019_FA_7.7c,National AMR Laboratory network in animal health and food safety sectors - Relevance of diagnostic techniques used by laboratories included in the AMR surveillance system,,,pending_verification
+diagnostic,gho,indicator,legacy,GDO_q4x2_4,GDO_q4x2_4,Existence of standards/ guidelines/ protocols for other post-diagnostic supports of people with dementia,,,pending_verification
+diagnostic,gho,indicator,legacy,GDO_q7x1_AVAIL,GDO_q7x1_AVAIL,Availability of dementia diagnostic rate,,,pending_verification
+diagnostic,gho,indicator,legacy,GDO_q8x2_1,GDO_q8x2_1,Availability of diagnostic services in community for dementia,,,pending_verification

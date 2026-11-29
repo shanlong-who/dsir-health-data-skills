@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+tested,gho,indicator,xmart,SPEC_PROCESSED_INF,SPEC_PROCESSED_INF,Number of specimens tested for influenza detection in a week.,,,pending_verification
+tested,gho,indicator,legacy,TB_c_dst_rlt_new_pct,TB_c_dst_rlt_new_pct,New cases tested for RR-/MDR-TB (%),,,pending_verification
+tested,gho,indicator,legacy,TB_c_dst_rlt_ret_pct,TB_c_dst_rlt_ret_pct,Previously treated cases tested for RR-/MDR-TB (%),,,pending_verification
+tested,gho,indicator,legacy,TB_hivtest_pos_pct,TB_hivtest_pos_pct,Tested TB patients HIV-positive (%),,,pending_verification
+tested,gho,indicator,xmart,TB_newinc_rdx_prct,TB_newinc_rdx_prct,Percentage of people with TB who were initially tested with a WHO-recommended rapid test,,,pending_verification
+tested,sdg,series,unsdg,SH_BLD_ECOLI,3.d.2,"Percentage of bloodstream infection due to Escherichia coli resistant to 3rd-generation cephalosporin (e.g., ESBL- E. coli) among patients seeking care and whose blood sample is taken and tested (%)",,,pending_verification
+tested,sdg,series,unsdg,SH_BLD_MRSA,3.d.2,Percentage of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) among patients seeking care and whose blood sample is taken and tested (%),,,pending_verification
+testicular,ghe,cause,xmart,742,742,Testicular cancer,,,pending_verification
+testing,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+testing,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+testing,gho,indicator,xmart,CC_22_g,CC_22_g,Testing and treatment for sexually transmitted infections provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+testing,gho,indicator,legacy,GASP_ISOLATESTESTED_NUMBER,GASP_ISOLATESTESTED_NUMBER,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials testing in Neisseria gonorrhoea isolates (WHO-GASP) (number),,,pending_verification
+testing,gho,indicator,xmart,HBV_DIAG_AND_TEST_COVERAGE_TOTAL_VOLTRON,HBV_DIAG_AND_TEST_COVERAGE_TOTAL_VOLTRON,"Hepatitis, Coverage of Hep B testing and treatment",,,pending_verification
+testing,gho,indicator,xmart,HBV_TEST_AND_TREAT_CASCADE_VOLTRON,HBV_TEST_AND_TREAT_CASCADE_VOLTRON,Hepatitis testing and treatment cascade (number),,,pending_verification
+testing,gho,indicator,legacy,HEPATITIS_HBV_ADDEDTEST_ANC_PERCENT,HEPATITIS_HBV_ADDEDTEST_ANC_PERCENT,Pregnant women attending antenatal care who received additional testing for HBV (percent),,,pending_verification
+testing,gho,indicator,xmart,HEP_EMTCT_HBV_VOLTRON,HEP_EMTCT_HBV_VOLTRON,HBV surface antigen (HBsAg) testing among women attending antenatal care services,,,pending_verification
+testing,gho,indicator,legacy,HEP_TEST_TREAT_NUM_VOLTRON,HEP_TEST_TREAT_NUM_VOLTRON,Hepatitis testing and treatment indicator (number),,,pending_verification
+testing,gho,indicator,legacy,HEP_TEST_TREAT_PCT_VOLTRON,HEP_TEST_TREAT_PCT_VOLTRON,Hepatitis testing and treatment indicator (percent),,,pending_verification
+testing,gho,indicator,legacy,HIV_0000000007,HIV_0000000007,"Testing and counselling facilities, reported number",,,pending_verification
+testing,gho,indicator,legacy,HIV_0000000008,HIV_0000000008,"Testing and counselling facilities, estimated number per 100 000 adult population",,,pending_verification
+testing,gho,indicator,legacy,HIV_0000000025,HIV_0000000025,"Testing and counselling facilities, reporting period",,,pending_verification
+testing,gho,indicator,legacy,HIV_0000000027,HIV_0000000027,"HIV tests performed where results were received by a person (testing volume), reported number",,,pending_verification
+testing,gho,indicator,legacy,HIV_0000000028,HIV_0000000028,"HIV tests performed where results were received by a person (testing volume), estimated number per 1000 population",,,pending_verification
+testing,gho,indicator,legacy,HIV_0000000029,HIV_0000000029,"HIV tests performed where results were received by a person (testing volume), reporting period",,,pending_verification
+testing,gho,indicator,legacy,NCD_CCS_DiabetesTest,NCD_CCS_DiabetesTest,"General availability of diabetes testing (by blood glucose measurement, OGTT, or HbA1c) at the primary health care level",,,pending_verification
+testing,gho,indicator,legacy,NCD_CCS_HbA1c,NCD_CCS_HbA1c,General availability of diabetes testing (by HbA1c) at the primary health care level,,,pending_verification
+testing,gho,indicator,legacy,NCD_CCS_UrineAlbumin,NCD_CCS_UrineAlbumin,General availability of urine testing for albumin,,,pending_verification
+testing,gho,indicator,legacy,NCD_CCS_diabtest,NCD_CCS_diabtest,"General availability of diabetes testing (by blood glucose measurement, OGTT) at the primary health care level",,,pending_verification
+testing,gho,indicator,legacy,SA_0000001521,SA_0000001521,Random breath testing (RBT) use,,,pending_verification
+testing,gho,indicator,legacy,SA_0000001521_ARCHIVED,SA_0000001521_ARCHIVED,Random breath testing (RBT) use,,,pending_verification
+testing,gho,indicator,legacy,SA_0000001767,SA_0000001767,Legislation on alcohol testing at workplaces,,,pending_verification
+testing,gho,indicator,legacy,SA_0000001767_ARCHIVED,SA_0000001767_ARCHIVED,Legislation on alcohol testing at workplaces,,,pending_verification
+testing,gho,indicator,xmart,TB_adm1_dst_rlt_prct,TB_adm1_dst_rlt_prct,Subnational testing for both rifampicin and isoniazid susceptibility,,,pending_verification
+testing,gho,indicator,legacy,TB_c_lab_dst_5m,TB_c_lab_dst_5m,Laboratories providing drug susceptibility testing (DST) (per 5 million population),,,pending_verification
+testing,gho,indicator,xmart,TB_dno_adm1_avg_km,TB_dno_adm1_avg_km,"Average distance to mWRD testing site, by province",,,pending_verification
+testing,gho,indicator,xmart,TB_dno_adm1_hf_os_dx_prct,TB_dno_adm1_hf_os_dx_prct,Percentage of health facilities with on-site mWRD diagnostic testing by province,,,pending_verification
+testing,gho,indicator,xmart,TB_dno_adm1_os_rdx_num,TB_dno_adm1_os_rdx_num,Number of Admin 1 areas (eg. Province) with at least one mWRD on-site diagnostic testing,,,pending_verification
+testing,gho,indicator,xmart,TB_dno_adm1_os_rdx_prct,TB_dno_adm1_os_rdx_prct,% of Admin 1 areas (eg. Province) with at least one mWRD on-site diagnostic testing,,,pending_verification
+testing,gho,indicator,xmart,TB_dno_adm2_rdx_num,TB_dno_adm2_rdx_num,Number of Admin 2 areas (eg. District) with at least one mWRD on-site diagnostic testing,,,pending_verification
+testing,gho,indicator,xmart,TB_dno_dist_km,TB_dno_dist_km,80% of samples referred for mWRD diagnostic testing (excluding on-site testing) were transported within a distance of,,,pending_verification
+testing,gho,indicator,xmart,TB_dno_hf_num,TB_dno_hf_num,Health facilities and diagnostic testing coverage by administrative areas,,,pending_verification
+testing,gho,indicator,xmart,TB_dno_hf_os_dx_num,TB_dno_hf_os_dx_num,Number of districts by coverage of on-site mWRD diagnostic testing in health facilities,,,pending_verification
+testing,gho,indicator,xmart,TB_dno_hf_prct,TB_dno_hf_prct,Geographic coverage of health facilities and diagnostic testing,,,pending_verification
+testing,gho,indicator,xmart,TB_dno_pop_ref_dx_1h_prct,TB_dno_pop_ref_dx_1h_prct,% of Admin 2 areas (eg. District) with at least one mWRD on-site diagnostic testing,,,pending_verification
+testing,gho,indicator,xmart,TB_dno_rdx_dist_min,TB_dno_rdx_dist_min,Number of health facilities within [0-15min] travel time of a mWRD testing site,,,pending_verification
+testing,gho,indicator,xmart,TB_dno_test_num,TB_dno_test_num,Testing capacity,,,pending_verification
+testing,gho,indicator,xmart,TB_fqr_num,TB_fqr_num,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+testing,gho,indicator,xmart,TB_fqr_prct,TB_fqr_prct,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+testing,gho,indicator,xmart,TB_hdst_prct,TB_hdst_prct,People diagnosed with bacteriologically confirmed pulmonary TB who had isoniazid susceptibility testing performed,,,pending_verification
+testing,gho,indicator,xmart,TB_rdst_num,TB_rdst_num,Testing for drug resistance: Number of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+testing,gho,indicator,xmart,TB_rdst_prct,TB_rdst_prct,Testing for drug resistance: Percentage of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+testing,gho,indicator,xmart,TB_rr_num,TB_rr_num,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+testing,gho,indicator,xmart,TB_rr_prct,TB_rr_prct,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+testing,gho,indicator,legacy,TB_sldst_avail,TB_sldst_avail,Second-line drug susceptibility testing (DST) available,,,pending_verification
+testing,gho,indicator,xmart,TB_xdr_num,TB_xdr_num,"Number of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+testing,gho,indicator,xmart,TB_xdr_prct,TB_xdr_prct,"P of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+testing,gho,indicator,xmart,WCAH_U5FHSM,WCAH_U5FHSM,Proportion of children under five years of age who had a fever and who had a finger or heel stick for malaria testing,,,pending_verification
+tests,gho,indicator,legacy,HIV_0000000027,HIV_0000000027,"HIV tests performed where results were received by a person (testing volume), reported number",,,pending_verification

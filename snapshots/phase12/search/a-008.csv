@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+activity,gho,indicator,xmart,NCD_PAA,NCD_PAA,Prevalence of insufficient physical activity among adults aged 18+ years (age-standardized estimate) (%),,,pending_verification
+activity,gho,indicator,legacy,NCD_PAA,NCD_PAA,Prevalence of insufficient physical activity among adults aged 18+ years (age-standardized estimate) (%),,,pending_verification
+activity,gho,indicator,xmart,NCD_PAC,NCD_PAC,Prevalence of insufficient physical activity among adults aged 18+ years (crude) (%),,,pending_verification
+activity,gho,indicator,legacy,NCD_PAC,NCD_PAC,Prevalence of insufficient physical activity among adults aged 18+ years (crude estimate) (%),,,pending_verification
+activity,gho,indicator,xmart,NCD_PAC_ADO,NCD_PAC_ADO,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years (%),,,pending_verification
+activity,gho,indicator,xmart,NCD_PAC_ADO_NULL,NCD_PAC_ADO_NULL,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years,,,pending_verification
+activity,gho,indicator,xmart,PHYSICALACTIVITY_ACTIVEENVIRONMENTS,PHYSICALACTIVITY_ACTIVEENVIRONMENTS,Physical activity active environments,,,pending_verification
+activity,gho,indicator,legacy,PHYSICALACTIVITY_ACTIVEENVIRONMENTS,PHYSICALACTIVITY_ACTIVEENVIRONMENTS,Physical activity active environments,,,pending_verification
+activity,gho,indicator,xmart,PHYSICALACTIVITY_ACTIVEPEOPLE,PHYSICALACTIVITY_ACTIVEPEOPLE,Physical activity active people,,,pending_verification
+activity,gho,indicator,legacy,PHYSICALACTIVITY_ACTIVEPEOPLE,PHYSICALACTIVITY_ACTIVEPEOPLE,Physical activity policies focused on active people,,,pending_verification
+activity,gho,indicator,xmart,PHYSICALACTIVITY_ACTIVESOCIETIES,PHYSICALACTIVITY_ACTIVESOCIETIES,Physical activity active societies,,,pending_verification
+activity,gho,indicator,legacy,PHYSICALACTIVITY_ACTIVESOCIETIES,PHYSICALACTIVITY_ACTIVESOCIETIES,Physical activity policies for activie societies,,,pending_verification
+activity,gho,indicator,xmart,PHYSICALACTIVITY_ACTIVESYSTEMS,PHYSICALACTIVITY_ACTIVESYSTEMS,Physical activity active systems,,,pending_verification
+activity,gho,indicator,legacy,PHYSICALACTIVITY_ACTIVESYSTEMS,PHYSICALACTIVITY_ACTIVESYSTEMS,Physical activity policies focused on active systems,,,pending_verification
+activity,gho,indicator,xmart,PHYSICALACTIVITY_ADO_DAY,PHYSICALACTIVITY_ADO_DAY,"Physical activity among adolescents, mean active days per week",,,pending_verification
+activity,gho,indicator,legacy,PHYSICALACTIVITY_ADO_DAY,PHYSICALACTIVITY_ADO_DAY,"Physical activity among adolescents, mean active days per week",,,pending_verification
+activity,gho,indicator,xmart,PHYSICALACTIVITY_ADO_PREV_0DAY,PHYSICALACTIVITY_ADO_PREV_0DAY,"Physical activity among adolescents, no active days in the past week, prevalence (%)",,,pending_verification
+activity,gho,indicator,legacy,PHYSICALACTIVITY_ADO_PREV_0DAY,PHYSICALACTIVITY_ADO_PREV_0DAY,"Physical activity among adolescents, no active days in the past week, prevalence (%)",,,pending_verification
+activity,gho,indicator,xmart,PHYSICALACTIVITY_ADO_PREV_7DAY,PHYSICALACTIVITY_ADO_PREV_7DAY,"Physical activity among adolescents, active on all 7 days of the past week, prevalence (%)",,,pending_verification
+activity,gho,indicator,legacy,PHYSICALACTIVITY_ADO_PREV_7DAY,PHYSICALACTIVITY_ADO_PREV_7DAY,"Physical activity among adolescents, active on all 7 days of the past week, prevalence (%)",,,pending_verification
+activity,gho,indicator,xmart,PHYSICALACTIVITY_REGION,PHYSICALACTIVITY_REGION,Countries in region where physical activity-related law or policy exists(%),,,pending_verification
+activity,gho,indicator,legacy,PHYSICALACTIVITY_REGION,PHYSICALACTIVITY_REGION,Physical activity regional summary,,,pending_verification
+activity,gho,indicator,legacy,RADON_Q201,RADON_Q201,Existence of any national radon activity,,,pending_verification
+activity,gho,indicator,legacy,RADON_Q202,RADON_Q202,Existence of any subnational radon activity,,,pending_verification
+activity,sdg,series,unsdg,EN_TWT_GENV,12.4.2,"Total waste generation, by activity (Tonnes)",,,pending_verification
+activity,sdg,series,unsdg,EN_WWT_TREATR,6.3.1,"Proportion of wastewater treated, by activity and location (%)",,,pending_verification
+activity,sdg,series,unsdg,EN_WWT_TREATR_SF,6.3.1,"Proportion of wastewater safely treated, by activity and location (%)",,,pending_verification
+activity,sdg,series,unsdg,SL_TLF_CHLDEA,8.7.1,"Proportion of children engaged in economic activity, by sex and age (%)",,,pending_verification
+activity,sdg,series,unsdg,SL_TLF_CHLDEC,8.7.1,"Proportion of children engaged in economic activity and household chores, by sex and age (%)",,,pending_verification
+acts,gho,indicator,xmart,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+acts,gho,indicator,legacy,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+acts,gho,indicator,xmart,MALARIA_ACT_TREATED,MALARIA_ACT_TREATED,Number of malaria cases treated with artemisinin-based combination therapies (ACTs),,,pending_verification
+acts,gho,indicator,legacy,MALARIA_ACT_TREATED,MALARIA_ACT_TREATED,Number of malaria cases treated with artemisinin-based combination therapies (ACTs),,,pending_verification
+actual,gho,indicator,legacy,ORGANTOTALDECNUM,ORGANTOTALDECNUM,Total actual deceased donors (absolute number),,,pending_verification
+actual,gho,indicator,legacy,ORGANTOTALDECRATE,ORGANTOTALDECRATE,Total actual deceased donors (per million),,,pending_verification
+actual,gho,indicator,legacy,UHC_INDEX_ACTUAL,UHC_INDEX_ACTUAL,Index of Essential Service Coverage (Actual),,,pending_verification
+acute,ghe,cause,xmart,1271,1271,Acute glomerulonephritis,,,pending_verification
+acute,ghe,cause,xmart,186,186,Acute hepatitis A,,,pending_verification
+acute,ghe,cause,xmart,190,190,Acute hepatitis B,,,pending_verification
+acute,ghe,cause,xmart,200,200,Acute hepatitis C,,,pending_verification
+acute,ghe,cause,xmart,205,205,Acute hepatitis E,,,pending_verification
+acute,gho,indicator,xmart,AGE_HEPB,AGE_HEPB,Incidence rate of acute hepatitis B in older people (per 100 000 population) (SDG 3.3.4),,,pending_verification
+acute,gho,indicator,legacy,NCD_CCS_alteplase,NCD_CCS_alteplase,General availability of alteplase for acute stroke management in the public health system,,,pending_verification
+acute,gho,indicator,legacy,NCD_CCS_stroke,NCD_CCS_stroke,Provision for care of acute stroke and rehabilitation in more than 50% of public sector health facilities,,,pending_verification
+acute,gho,indicator,xmart,WHS4_106,WHS4_106,Care-seeking for children with symptoms of acute respiratory infection (%),,,pending_verification
+acute,gho,indicator,legacy,WHS4_106,WHS4_106,Care-seeking for children with symptoms of acute respiratory infection (%),,,pending_verification
+acute,sdg,series,unsdg,SH_STA_WASHARI,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene from diarrhoea, intestinal nematode infections, malnutrition and acute respiratory infections (deaths per 100,000 population)",,,pending_verification
+acutely,gho,indicator,legacy,NUTRITION_WASTING_TREATMENT,NUTRITION_WASTING_TREATMENT,Treatment of acutely malnourished children,,,pending_verification
+ad,gho,indicator,legacy,R_Ad_val,R_Ad_val,Taxes as a % of price: ad valorem excise,,,pending_verification
+ad,gho,indicator,legacy,R_Ad_val_average,R_Ad_val_average,Average - taxes as a % of cigarette price - ad valorem excise,,,pending_verification
+ad,gho,indicator,legacy,R_Ad_val_estimate,R_Ad_val_estimate,Most sold brand of cigarettes - taxes as a % of price - ad valorem excise,,,pending_verification
+ad,gho,indicator,legacy,R_excise_min_specific,R_excise_min_specific,Tax structure: Minimum specific tax applied in ad valorem or mixed excise regime,,,pending_verification
+ad,gho,indicator,legacy,R_excise_retail_price_base,R_excise_retail_price_base,Tax structure: Retail price used as base of ad valorem component in ad valorem or mixed excise regime (or retail price exclusive of VAT),,,pending_verification
+ad,gho,indicator,legacy,Rev_excise,Rev_excise,Annual tax revenues - total excise (specific and ad valorem),,,pending_verification
+ad,gho,indicator,legacy,TAXBEV_ADVALOREMBASE,TAXBEV_ADVALOREMBASE,Base for ad valorem excise tax on beverage,,,pending_verification
+ad_07,gho,indicator,xmart,AD_07,AD_07,Strategic plan exists for adolescent health and well-being,,,pending_verification
+ad_09,gho,indicator,xmart,AD_09,AD_09,National standards for delivery of health services to adolescents,,,pending_verification
+ad_10,gho,indicator,xmart,AD_10,AD_10,Implementation of national standards for delivery of health services to adolescents is being monitored,,,pending_verification
+ad_11,gho,indicator,xmart,AD_11,AD_11,National standards for delivery of health services to adolescents include clearly defined comprehensive package of health services,,,pending_verification
+ad_12,gho,indicator,xmart,AD_12,AD_12,National standards for Health Promoting Schools,,,pending_verification
+ad_13,gho,indicator,xmart,AD_13,AD_13,Implementation of national standards for Health Promoting Schools is being monitored,,,pending_verification
+ad_15,gho,indicator,xmart,AD_15,AD_15,At least one designated full-time person for the national adolescent health/well-being programme,,,pending_verification
+ad_16,gho,indicator,xmart,AD_16,AD_16,Regular government budget allocation to support the national adolescent health/well-being programme,,,pending_verification
+ad_17,gho,indicator,xmart,AD_17,AD_17,Continuous professional education system in place for primary health-care clinicians and/or nurses to receive specific training for adolescent health,,,pending_verification
+ad_20_summary,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification

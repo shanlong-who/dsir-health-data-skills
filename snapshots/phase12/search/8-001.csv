@@ -1,0 +1,76 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+8.1.1,sdg,indicator,unsdg,8.1.1,8.1.1,Annual growth rate of real GDP per capita,,,pending_verification
+8.1.1,sdg,series,unsdg,NY_GDP_PCAP,8.1.1,Annual growth rate of real GDP per capita (%),,,pending_verification
+8.10.1,sdg,indicator,unsdg,8.10.1,8.10.1,"(a) Number of commercial bank branches per 100,000 adults and (b) number of automated teller machines (ATMs) per 100,000 adults",,,pending_verification
+8.10.1,sdg,series,unsdg,FB_ATM_TOTL,8.10.1,"Number of automated teller machines (ATMs) per 100,000 adults",,,pending_verification
+8.10.1,sdg,series,unsdg,FB_CBK_BRCH,8.10.1,"Number of commercial bank branches per 100,000 adults",,,pending_verification
+8.10.2,sdg,indicator,unsdg,8.10.2,8.10.2,Proportion of adults (15 years and older) with an account at a bank or other financial institution or with a mobile-money-service provider,,,pending_verification
+8.10.2,sdg,series,unsdg,FB_BNK_ACCSS,8.10.2,"Proportion of adults (15 years and older) with an account at a financial institution or mobile-money-service provider, by sex (% of adults aged 15 years and older)",,,pending_verification
+8.10.2,sdg,series,unsdg,FB_BNK_ACCSS_ILF,8.10.2,Proportion of adults (15 years and older) active in labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),,,pending_verification
+8.10.2,sdg,series,unsdg,FB_BNK_ACCSS_OLF,8.10.2,Proportion of adults (15 years and older) out of labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),,,pending_verification
+8.2.1,sdg,indicator,unsdg,8.2.1,8.2.1,Annual growth rate of real GDP per employed person,,,pending_verification
+8.2.1,sdg,series,unsdg,SL_EMP_PCAP,8.2.1,Annual growth rate of real GDP per employed person (%),,,pending_verification
+8.3.1,sdg,indicator,unsdg,8.3.1,8.3.1,"Proportion of informal employment in total employment, by sector and sex",,,pending_verification
+8.3.1,sdg,series,unsdg,SL_ISV_IFEM,8.3.1,"Proportion of informal employment, by sector and sex - 13th ICLS (%)",,,pending_verification
+8.3.1,sdg,series,unsdg,SL_ISV_IFEM_19ICLS,8.3.1,"Proportion of informal employment, by sector and sex - 19th ICLS (%)",,,pending_verification
+8.4.1,sdg,indicator,unsdg,8.4.1,8.4.1,"Material footprint, material footprint per capita, and material footprint per GDP",,,pending_verification
+8.4.1,sdg,series,unsdg,EN_MAT_FTPRPC,8.4.1,"Material footprint per capita, by type of raw material (tonnes)",,,pending_verification
+8.4.1,sdg,series,unsdg,EN_MAT_FTPRPG,8.4.1,"Material footprint per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollar)",,,pending_verification
+8.4.1,sdg,series,unsdg,EN_MAT_FTPRTN,8.4.1,"Material footprint, by type of raw material (tonnes)",,,pending_verification
+8.4.2,sdg,indicator,unsdg,8.4.2,8.4.2,"Domestic material consumption, domestic material consumption per capita, and domestic material consumption per GDP",,,pending_verification
+8.4.2,sdg,series,unsdg,EN_MAT_DOMCMPC,8.4.2,"Domestic material consumption per capita, by type of raw material (tonnes)",,,pending_verification
+8.4.2,sdg,series,unsdg,EN_MAT_DOMCMPG,8.4.2,"Domestic material consumption per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollars)",,,pending_verification
+8.4.2,sdg,series,unsdg,EN_MAT_DOMCMPT,8.4.2,"Domestic material consumption, by type of raw material (tonnes)",,,pending_verification
+8.5.1,sdg,indicator,unsdg,8.5.1,8.5.1,"Average hourly earnings of employees, by sex, age, occupation and persons with disabilities",,,pending_verification
+8.5.1,sdg,series,unsdg,SL_EMP_EARN,8.5.1,Average hourly earnings of employees by sex and occupation (local currency),,,pending_verification
+8.5.2,sdg,indicator,unsdg,8.5.2,8.5.2,"Unemployment rate, by sex, age and persons with disabilities",,,pending_verification
+8.5.2,sdg,series,unsdg,SL_TLF_UEM,8.5.2,"Unemployment rate, by sex and age - 13th ICLS (%)",,,pending_verification
+8.5.2,sdg,series,unsdg,SL_TLF_UEMDIS,8.5.2,"Unemployment rate, by sex and disability - 13th ICLS (%)",,,pending_verification
+8.5.2,sdg,series,unsdg,SL_TLF_UEMDIS_19ICLS,8.5.2,"Unemployment rate, by sex and disability - 19th ICLS (%)",,,pending_verification
+8.5.2,sdg,series,unsdg,SL_TLF_UEM_19ICLS,8.5.2,"Unemployment rate, by sex and age - 19th ICLS (%)",,,pending_verification
+8.6.1,sdg,indicator,unsdg,8.6.1,8.6.1,"Proportion of youth (aged 15-24 years) not in education, employment or training",,,pending_verification
+8.6.1,sdg,series,unsdg,SL_TLF_NEET,8.6.1,"Proportion of youth not in education, employment or training, by sex and age - 13th ICLS (%)",,,pending_verification
+8.6.1,sdg,series,unsdg,SL_TLF_NEET_19ICLS,8.6.1,"Proportion of youth not in education, employment or training, by sex and age - 19th ICLS (%)",,,pending_verification
+8.7.1,sdg,indicator,unsdg,8.7.1,8.7.1,"Proportion and number of children aged 5-17 years engaged in child labour, by sex and age",,,pending_verification
+8.7.1,sdg,series,unsdg,SL_TLF_CHLDEA,8.7.1,"Proportion of children engaged in economic activity, by sex and age (%)",,,pending_verification
+8.7.1,sdg,series,unsdg,SL_TLF_CHLDEC,8.7.1,"Proportion of children engaged in economic activity and household chores, by sex and age (%)",,,pending_verification
+8.8.1,sdg,indicator,unsdg,8.8.1,8.8.1,"Fatal and non-fatal occupational injuries per 100,000 workers, by sex and migrant status",,,pending_verification
+8.8.1,sdg,series,unsdg,SL_EMP_FTLINJUR,8.8.1,"Fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+8.8.1,sdg,series,unsdg,SL_EMP_INJUR,8.8.1,"Non-fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+8.8.2,sdg,indicator,unsdg,8.8.2,8.8.2,"Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation, by sex and migrant status",,,pending_verification
+8.8.2,sdg,series,unsdg,SL_LBR_NTLCPL,8.8.2,Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation,,,pending_verification
+8.9.1,sdg,indicator,unsdg,8.9.1,8.9.1,Tourism direct GDP as a proportion of total GDP and in growth rate,,,pending_verification
+8.9.1,sdg,series,unsdg,ST_GDP_ZS,8.9.1,Tourism direct GDP as a proportion of total GDP (%),,,pending_verification
+8.9.2,sdg,indicator,unsdg,8.9.2,8.9.2,Employed persons in the tourism industries,,,pending_verification
+8.9.2,sdg,series,unsdg,ST_EMP_TRSMN,8.9.2,Employed persons in the tourism industries (number),,,pending_verification
+8.a.1,sdg,indicator,unsdg,8.a.1,8.a.1,Aid for Trade commitments and disbursements,,,pending_verification
+8.a.1,sdg,series,unsdg,DC_TOF_TRDCMDL,8.a.1,"Total official flows (commitments) for Aid for Trade, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+8.a.1,sdg,series,unsdg,DC_TOF_TRDCML,8.a.1,"Total official flows (commitments) for Aid for Trade, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+8.a.1,sdg,series,unsdg,DC_TOF_TRDDBMDL,8.a.1,"Total official flows (disbursement) for Aid for Trade, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+8.a.1,sdg,series,unsdg,DC_TOF_TRDDBML,8.a.1,"Total official flows (disbursement) for Aid for Trade, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+8.b.1,sdg,indicator,unsdg,8.b.1,8.b.1,"Existence of a developed and operationalized national strategy for youth employment, as a distinct strategy or as part of a national employment strategy",,,pending_verification
+8.b.1,sdg,series,unsdg,SL_CPA_YEMP,8.b.1,"Existence of a developed and operationalized national strategy for youth employment, as a distinct strategy or as part of a national employment strategy",,,pending_verification
+80,ghe,cause,xmart,80,80,Trichomoniasis,,,pending_verification
+80,gho,indicator,xmart,AGE_OVER80PCT,AGE_OVER80PCT,Percentage of total population aged 80 years or over,,,pending_verification
+80,gho,indicator,xmart,SG_REG_CENSUS,SG_REG_CENSUS,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100% birth registration and 80% death registration (SDG 17.19.2),,,pending_verification
+80,gho,indicator,xmart,TB_dno_dist_km,TB_dno_dist_km,80% of samples referred for mWRD diagnostic testing (excluding on-site testing) were transported within a distance of,,,pending_verification
+80,sdg,indicator,unsdg,17.19.2,17.19.2,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100 per cent birth registration and 80 per cent death registration,,,pending_verification
+800,ghe,cause,xmart,800,800,Diabetes mellitus,,,pending_verification
+800,ghe,selection,xmart,death_rate,800,Diabetes mellitus crude death rate,ghe_diabetes,,published
+800,ghe,selection,xmart,deaths,800,Diabetes mellitus deaths,ghe_diabetes,,published
+810,ghe,cause,xmart,810,810,"Endocrine, blood, immune disorders",,,pending_verification
+811,ghe,cause,xmart,811,811,Thalassaemias,,,pending_verification
+812,ghe,cause,xmart,812,812,Sickle cell disorders and trait,,,pending_verification
+813,ghe,cause,xmart,813,813,Other haemoglobinopathies and haemolytic anaemias,,,pending_verification
+814,ghe,cause,xmart,814,814,"Other endocrine, blood and immune disorders",,,pending_verification
+820,ghe,cause,xmart,820,820,Mental and substance use disorders,,,pending_verification
+830,ghe,cause,xmart,830,830,Depressive disorders,,,pending_verification
+831,ghe,cause,xmart,831,831,Major depressive disorder,,,pending_verification
+832,ghe,cause,xmart,832,832,Dysthymia,,,pending_verification
+840,ghe,cause,xmart,840,840,Bipolar disorder,,,pending_verification
+85,ghe,cause,xmart,85,85,Genital herpes,,,pending_verification
+850,ghe,cause,xmart,850,850,Schizophrenia,,,pending_verification
+860,ghe,cause,xmart,860,860,Alcohol use disorders,,,pending_verification
+870,ghe,cause,xmart,870,870,Drug use disorders,,,pending_verification
+871,ghe,cause,xmart,871,871,Opioid use disorders,,,pending_verification
+872,ghe,cause,xmart,872,872,Cocaine use disorders,,,pending_verification

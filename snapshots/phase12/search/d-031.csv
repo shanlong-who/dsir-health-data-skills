@@ -1,0 +1,69 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+discounts,gho,indicator,legacy,E10_promo_discounts,E10_promo_discounts,Ban on promotional discounts,,,pending_verification
+discounts,gho,indicator,legacy,E_compl_e10,E_compl_e10,Compliance with ban on promotional discounts (score),,,pending_verification
+discretionary,sdg,indicator,unsdg,3.8.2,3.8.2,Proportion of population with positive out-of-pocket household expenditures on health exceeding 40 per cent of household discretionary budget,,,pending_verification
+discretionary,sdg,series,unsdg,SH_OOP_XPD_EARNNET40,3.8.2,"Proportion of the population with positive out-of-pocket household expenditure on health exceeding 40% of household discretionary budget, by location, quintile, type of household and characteristics of the head of household (%)",,,pending_verification
+discriminated,sdg,indicator,unsdg,10.3.1,10.3.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+discriminated,sdg,indicator,unsdg,16.b.1,16.b.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+discriminated,sdg,series,unsdg,VC_VOV_GDSD,10.3.1,"Proportion of population reporting having felt discriminated against, by grounds of discrimination, sex and disability (%)",,,pending_verification
+discriminated,sdg,series,unsdg,VC_VOV_GDSD,16.b.1,"Proportion of population reporting having felt discriminated against, by grounds of discrimination, sex and disability (%)",,,pending_verification
+discrimination,gho,indicator,xmart,AGE_GS_ANTIDISC,AGE_GS_ANTIDISC,Percentage of countries with national legislation and enforcement strategies against age-based discrimination,,,pending_verification
+discrimination,gho,indicator,xmart,AGE_GS_HUMANLEGAL,AGE_GS_HUMANLEGAL,"Percentage of countries with specific legal, administrative, or other effective remedies (anti-discrimination body; national human rights institution) to older persons who have been subject to discrimination",,,pending_verification
+discrimination,gho,indicator,legacy,GDO_q3x4_2,GDO_q3x4_2,Existence of legislation to end discrimination against people with dementia,,,pending_verification
+discrimination,gho,indicator,legacy,GDO_q3x4_3,GDO_q3x4_3,Existence of legislation to end discrimination against carers of people with dementia,,,pending_verification
+discrimination,sdg,indicator,unsdg,10.3.1,10.3.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+discrimination,sdg,indicator,unsdg,16.b.1,16.b.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+discrimination,sdg,indicator,unsdg,5.1.1,5.1.1,"Whether or not legal frameworks are in place to promote, enforce and monitor equality and non‑discrimination on the basis of sex",,,pending_verification
+discrimination,sdg,series,unsdg,VC_VOV_GDSD,10.3.1,"Proportion of population reporting having felt discriminated against, by grounds of discrimination, sex and disability (%)",,,pending_verification
+discrimination,sdg,series,unsdg,VC_VOV_GDSD,16.b.1,"Proportion of population reporting having felt discriminated against, by grounds of discrimination, sex and disability (%)",,,pending_verification
+discuss,gho,indicator,xmart,2022_OH_2.4.a,2022_OH_2.4.a,Does the multisector coordination mechanism meet to discuss the response to the TrACSS questionnaire before submission?,,,pending_verification
+disease,ghe,cause,xmart,1110,1110,Rheumatic heart disease,,,pending_verification
+disease,ghe,cause,xmart,1120,1120,Hypertensive heart disease,,,pending_verification
+disease,ghe,cause,xmart,1130,1130,Ischaemic heart disease,,,pending_verification
+disease,ghe,cause,xmart,1180,1180,Chronic obstructive pulmonary disease,,,pending_verification
+disease,ghe,cause,xmart,1220,1220,Peptic ulcer disease,,,pending_verification
+disease,ghe,cause,xmart,1244,1244,Inflammatory bowel disease,,,pending_verification
+disease,ghe,cause,xmart,1272,1272,Chronic kidney disease due to diabetes,,,pending_verification
+disease,ghe,cause,xmart,1273,1273,Other chronic kidney disease,,,pending_verification
+disease,ghe,cause,xmart,1490,1490,Periodontal disease,,,pending_verification
+disease,ghe,cause,xmart,240,240,Chagas disease,,,pending_verification
+disease,ghe,cause,xmart,360,360,Hookworm disease,,,pending_verification
+disease,ghe,cause,xmart,950,950,Alzheimer disease and other dementias,,,pending_verification
+disease,ghe,cause,xmart,960,960,Parkinson disease,,,pending_verification
+disease,ghe,selection,xmart,death_rate,1130,Ischaemic heart disease crude death rate,ghe_ihd,,published
+disease,ghe,selection,xmart,deaths,1130,Ischaemic heart disease deaths,ghe_ihd,,published
+disease,gho,indicator,xmart,2022_AH_4.7.1.a,2022_AH_4.7.1.a,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Terrestrial animal isolates linked to animal disease.],,,pending_verification
+disease,gho,indicator,xmart,2022_AH_4.8.1.a,2022_AH_4.8.1.a,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Aquatic animal isolates linked to animal disease (e.g. Aeromonas spp.).,,,pending_verification
+disease,gho,indicator,legacy,GDO_q17x2x1_3,GDO_q17x2x1_3,Identification of other research plans in which dementia is integrated (Neuro or neurodegenerative disease),,,pending_verification
+disease,gho,indicator,legacy,GDO_q1x1x1,GDO_q1x1x1,"Inclusion of dementia in a branch of government [health, ageing, social services, mental health, noncommunicable disease]",,,pending_verification
+disease,gho,indicator,xmart,MERS_CASES_CUM_UD,MERS_CASES_CUM_UD,MERS Cases by underlying disease (Cumulative),,,pending_verification
+disease,gho,indicator,legacy,NCDMORT3070,NCDMORT3070,"Probability (%) of dying between age 30 and exact age 70 from any of cardiovascular disease, cancer, diabetes, or chronic respiratory disease",,,pending_verification
+disease,gho,indicator,legacy,NCD_CCS_rheum,NCD_CCS_rheum,Provision for secondary prevention of rheumatic fever and rheumatic heart disease in more than 50% of public sector health facilities,,,pending_verification
+disease,gho,indicator,legacy,NCD_CCS_rheumfollowup,NCD_CCS_rheumfollowup,Has systems for follow-up/recall to deliver long-term penicillin prophylaxis to patients with rheumatic fever and rheumatic heart disease,,,pending_verification
+disease,gho,indicator,legacy,NCD_CCS_rheumreg,NCD_CCS_rheumreg,Existence of a register of patients who had rheumatic fever and rheumatic heart disease,,,pending_verification
+disease,gho,indicator,legacy,ORALHEALTH_SEVEREPERIODONTALDISEASE,ORALHEALTH_SEVEREPERIODONTALDISEASE,Prevalence of severe periodontal disease in people 15+ year (%),,,pending_verification
+disease,gho,indicator,legacy,PRISON_D4_CARDIOVASC_DIAG_TOT,PRISON_D4_CARDIOVASC_DIAG_TOT,In-prison cardiovascular disease diagnosis (number of diagnoses),,,pending_verification
+disease,gho,indicator,legacy,SA_0000001425,SA_0000001425,"Age-standardized DALYs, ischaemic heart disease, per 100,000",,,pending_verification
+disease,gho,indicator,legacy,SA_0000001444,SA_0000001444,"Age-standardized death rates, ischaemic heart disease, per 100,000",,,pending_verification
+disease,gho,indicator,legacy,SA_0000001456,SA_0000001456,"Age-standardized death rates (15+ years), alcoholic liver disease, per 100,000",,,pending_verification
+disease,gho,indicator,legacy,SA_0000001466,SA_0000001466,"Hospital discharges, alcoholic liver disease, per 100,000",,,pending_verification
+disease,gho,indicator,legacy,SA_0000001473,SA_0000001473,"Alcohol-related disease mortality, per 100,000 (15+ years)",,,pending_verification
+disease,gho,indicator,legacy,SA_0000001689,SA_0000001689,"Age-standardized DALYs, cerebrovascular disease, per 100,000",,,pending_verification
+disease,gho,indicator,legacy,SA_0000001690,SA_0000001690,"Age-standardized death rates, cerebrovascular disease, per 100,000",,,pending_verification
+disease,gho,indicator,legacy,SA_0000001702,SA_0000001702,Brief interventions as health promotion/disease prevention,,,pending_verification
+disease,gho,indicator,legacy,SDG_SH_DTH_RNCOM,SDG_SH_DTH_RNCOM,"Number of deaths attributed to non-communicable diseases, by type of disease and sex",,,pending_verification
+disease,gho,indicator,xmart,TB_all_100k,TB_all_100k,"Total number of people notified with TB disease per 100,000 population",,,pending_verification
+disease,gho,indicator,xmart,TB_all_num,TB_all_num,Total number of people notified with TB disease,,,pending_verification
+disease,gho,indicator,xmart,TB_is_risk_factors_or,TB_is_risk_factors_or,"Risk factors associated with under-reporting, including age, HIV status, sex, site of disease, bacteriological confirmation and type of provider",,,pending_verification
+disease,gho,indicator,xmart,TB_newinc_con_screen_prct,TB_newinc_con_screen_prct,Percentage of household contacts (or all close contacts) who were evaluated for TB (disease or infection),,,pending_verification
+disease,gho,indicator,xmart,TB_reregistered_num,TB_reregistered_num,People re-registered with TB disease,,,pending_verification
+disease,gho,indicator,xmart,TB_reregistered_prct,TB_reregistered_prct,People re-registered with TB disease,,,pending_verification
+disease,sdg,indicator,unsdg,3.4.1,3.4.1,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease",,,pending_verification
+disease,sdg,series,unsdg,SH_DTH_NCOM,3.4.1,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease (probability)",,,pending_verification
+diseases,ghe,cause,xmart,1020,1020,Sense organ diseases,,,pending_verification
+diseases,ghe,cause,xmart,110,110,Diarrhoeal diseases,,,pending_verification
+diseases,ghe,cause,xmart,1100,1100,Cardiovascular diseases,,,pending_verification
+diseases,ghe,cause,xmart,1160,1160,Other circulatory diseases,,,pending_verification
+diseases,ghe,cause,xmart,1170,1170,Respiratory diseases,,,pending_verification
+diseases,ghe,cause,xmart,120,120,Childhood-cluster diseases,,,pending_verification
+diseases,ghe,cause,xmart,1200,1200,Other respiratory diseases,,,pending_verification

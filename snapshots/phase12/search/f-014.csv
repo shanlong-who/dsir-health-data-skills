@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+foodinsecur,gho,indicator,xmart,TB_fao_foodinsecur_modsev_prct,TB_fao_foodinsecur_modsev_prct,TB_fao_foodinsecur_modsev_prct,,,pending_verification
+foods,gho,indicator,legacy,NCD_CCS_FOOD_TAX,NCD_CCS_FOOD_TAX,"Existence of tax on foods high in fat, sugars or salt",,,pending_verification
+foods,gho,indicator,legacy,NCD_CCS_Mkting,NCD_CCS_Mkting,Existence of any policies on marketing of foods to children,,,pending_verification
+foods,gho,indicator,legacy,NCD_CCS_PRICE_SUBS,NCD_CCS_PRICE_SUBS,Existence of price subsidies for healthy foods,,,pending_verification
+foods,gho,indicator,legacy,NLIS_NU_CA_053,NLIS_NU_CA_053,"NLIS: Introduction to solid, semisolid or soft foods in infants 6-8 months (%)",,,pending_verification
+foods,gho,indicator,legacy,NUT_CF_ISSSF,NUT_CF_ISSSF,"Introduction of solid, semi-solid or soft foods 6-8 months",,,pending_verification
+foodsafety_ihr_percent,gho,indicator,legacy,FOODSAFETY_IHR_PERCENT,FOODSAFETY_IHR_PERCENT,Food safety IHR (%),,,pending_verification
+foodsafety_jee_score,gho,indicator,legacy,FOODSAFETY_JEE_SCORE,FOODSAFETY_JEE_SCORE,Food safety JEE (score),,,pending_verification
+foot,gho,indicator,legacy,NCD_CCS_foot_vibr,NCD_CCS_foot_vibr,General availability of foot vibration perception by tuning fork at the primary health care level,,,pending_verification
+foot,sdg,series,unsdg,IS_RDP_PORFVOL,9.1.2,"Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",,,pending_verification
+footprint,sdg,indicator,unsdg,12.2.1,12.2.1,"Material footprint, material footprint per capita, and material footprint per GDP",,,pending_verification
+footprint,sdg,indicator,unsdg,8.4.1,8.4.1,"Material footprint, material footprint per capita, and material footprint per GDP",,,pending_verification
+footprint,sdg,series,unsdg,EN_MAT_FTPRPC,8.4.1,"Material footprint per capita, by type of raw material (tonnes)",,,pending_verification
+footprint,sdg,series,unsdg,EN_MAT_FTPRPC,12.2.1,"Material footprint per capita, by type of raw material (tonnes)",,,pending_verification
+footprint,sdg,series,unsdg,EN_MAT_FTPRPG,8.4.1,"Material footprint per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollar)",,,pending_verification
+footprint,sdg,series,unsdg,EN_MAT_FTPRPG,12.2.1,"Material footprint per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollar)",,,pending_verification
+footprint,sdg,series,unsdg,EN_MAT_FTPRTN,8.4.1,"Material footprint, by type of raw material (tonnes)",,,pending_verification
+footprint,sdg,series,unsdg,EN_MAT_FTPRTN,12.2.1,"Material footprint, by type of raw material (tonnes)",,,pending_verification
+force,gho,indicator,xmart,AGE_LABOUR,AGE_LABOUR,Labour force participation rate by older people (65+ years) (SDG 8.5),,,pending_verification
+force,sdg,series,unsdg,FB_BNK_ACCSS_ILF,8.10.2,Proportion of adults (15 years and older) active in labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),,,pending_verification
+force,sdg,series,unsdg,FB_BNK_ACCSS_OLF,8.10.2,Proportion of adults (15 years and older) out of labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),,,pending_verification
+forced,sdg,series,unsdg,VC_HTF_DETVFL,16.2.2,"Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (number)",,,pending_verification
+forced,sdg,series,unsdg,VC_HTF_DETVFLR,16.2.2,"Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (per 100,000 population)",,,pending_verification
+forces,ghe,cause,xmart,1575,1575,Exposure to mechanical forces,,,pending_verification
+foreign,sdg,indicator,unsdg,10.b.1,10.b.1,"Total resource flows for development (e.g. official development assistance, foreign direct investment and other flows)",,,pending_verification
+foreign,sdg,series,unsdg,BX_KLT_DINV_WD_GD_ZS,17.13.1,"Foreign direct investment, net inflows, as a proportion of GDP (%)",,,pending_verification
+foreign,sdg,series,unsdg,FI_FSI_FSSNO,10.5.1,Net open position in foreign exchange to capital (%),,,pending_verification
+foreign,sdg,series,unsdg,GF_FRN_FDI,17.3.1,Foreign direct investment (FDI) inflows (millions of United States dollars),,,pending_verification
+forensic,gho,indicator,legacy,RSUD_850,RSUD_850,System of monitoring alcohol involvement in forensic pathology,,,pending_verification
+forensic,gho,indicator,legacy,RSUD_860,RSUD_860,System of monitoring drugs involvement in forensic pathology,,,pending_verification
+forest,sdg,indicator,unsdg,15.1.1,15.1.1,Forest area as a proportion of total land area,,,pending_verification
+forest,sdg,indicator,unsdg,15.2.1,15.2.1,Progress towards sustainable forest management,,,pending_verification
+forest,sdg,series,unsdg,AG_LND_FRST,15.1.1,Forest area as a proportion of total land area (%),,,pending_verification
+forest,sdg,series,unsdg,AG_LND_FRSTBIOPHA,15.2.1,Above-ground biomass in forest (tonnes per hectare),,,pending_verification
+forest,sdg,series,unsdg,AG_LND_FRSTCERT,15.2.1,Forest area certified under an independently verified certification scheme (thousands of hectares),,,pending_verification
+forest,sdg,series,unsdg,AG_LND_FRSTCHG,15.2.1,Annual forest area change rate (%),,,pending_verification
+forest,sdg,series,unsdg,AG_LND_FRSTMGT,15.2.1,Proportion of forest area with a long-term management plan (%),,,pending_verification
+forest,sdg,series,unsdg,AG_LND_FRSTN,15.1.1,Forest area (thousands of hectares),,,pending_verification
+forest,sdg,series,unsdg,AG_LND_FRSTPRCT,15.2.1,Proportion of forest area within legally established protected areas (%),,,pending_verification
+forestry,sdg,indicator,unsdg,2.3.1,2.3.1,Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size,,,pending_verification
+fork,gho,indicator,legacy,NCD_CCS_foot_vibr,NCD_CCS_foot_vibr,General availability of foot vibration perception by tuning fork at the primary health care level,,,pending_verification
+form,gho,indicator,legacy,E15b_sponsor_contribution,E15b_sponsor_contribution,"Ban on any form of contribution (financial or other support) to any event, activity or individual",,,pending_verification
+form,sdg,indicator,unsdg,16.2.2,16.2.2,"Number of victims of human trafficking per 100,000 population, by sex, age and form of exploitation",,,pending_verification
+form,sdg,indicator,unsdg,5.2.1,5.2.1,"Proportion of ever-partnered women and girls aged 15 years and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months, by form of violence and by age",,,pending_verification
+formal,gho,indicator,xmart,AGE_LTCWORK,AGE_LTCWORK,Formal long-term care workers in institutions per 100 population aged 65 years old and over,,,pending_verification
+formal,gho,indicator,xmart,AGE_LTCWORKHOME,AGE_LTCWORKHOME,Formal long-term care workers at home per 100 population aged 65 years old and over,,,pending_verification
+formal,gho,indicator,legacy,GDO_q5x1x3,GDO_q5x1x3,Presence of formal agreement/joint plan for dementia care coordination,,,pending_verification
+formal,gho,indicator,legacy,RS_237,RS_237,Existence of a formal pre-hospital care system,,,pending_verification
+formal,sdg,indicator,unsdg,16.3.3,16.3.3,"Proportion of the population who have experienced a dispute in the past two years and who accessed a formal or informal dispute resolution mechanism, by type of mechanism",,,pending_verification
+formal,sdg,indicator,unsdg,4.3.1,4.3.1,"Participation rate of youth and adults in formal and non-formal education and training in the previous 12 months, by sex",,,pending_verification
+formal,sdg,series,unsdg,SE_ADT_EDUCTRN,4.3.1,"Participation rate in formal and non-formal education and training, by sex (%)",,,pending_verification
+formal,sdg,series,unsdg,SE_GPI_PART,4.5.1,Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),,,pending_verification
+formal,sdg,series,unsdg,SP_DISP_RESOL,16.3.3,Proportion of the population who have experienced a dispute in the past two years who accessed a formal or informal dispute resolution mechanism (%),,,pending_verification
+format,gho,indicator,legacy,GOE_Q170,GOE_Q170,To protect privacy of personally identifiable data of individuals irrespective of whether it is paper or digital format,,,pending_verification
+format,gho,indicator,legacy,GOE_Q171,GOE_Q171,To protect the privacy of individuals' health-related data held in electronic format as an EHR,,,pending_verification
+formation,sdg,series,unsdg,NE_GDI_TOTL_KD_ZG,17.13.1,Annual growth of the gross capital formation (%),,,pending_verification
+formative,gho,indicator,legacy,Camp_aud_research,Camp_aud_research,Formative research was conducted,,,pending_verification
+former,gho,indicator,legacy,SA_0000001414,SA_0000001414,"Alcohol, former drinkers (%), age-standardized",,,pending_verification
+former,gho,indicator,legacy,SA_0000001414_ARCHIVED,SA_0000001414_ARCHIVED,"Alcohol, former drinkers (%)",,,pending_verification
+former,gho,indicator,legacy,SA_0000001758,SA_0000001758,15-19 years old former drinkers (%),,,pending_verification
+former,gho,indicator,legacy,SA_0000001758_ARCHIVED,SA_0000001758_ARCHIVED,15-19 years old former drinkers (%),,,pending_verification
+former,gho,indicator,xmart,SDGIPV,SDGIPV,"Proportion of ever-partnered women and girls aged 15 and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months (SDG 5.2.1)",,,pending_verification
+former,gho,indicator,xmart,SDGIPV12M,SDGIPV12M,Proportion of ever-partnered women and girls aged 15– 49 years subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months (%),,,pending_verification
+former,gho,indicator,legacy,SDGIPV12M,SDGIPV12M,Proportion of ever-partnered women and girls aged 15 years or older subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months,,,pending_verification
+former,gho,indicator,xmart,SDGIPVLT,SDGIPVLT,Proportion of ever- partnered women and girls aged 15– 49 years subjected to physical and/or sexual violence by a current or former intimate partner in their lifetime (%),,,pending_verification
+former,gho,indicator,legacy,SDGIPVLT,SDGIPVLT,Proportion of ever-partnered women and girls aged 15–49 years subjected to physical and/or sexual violence by a current or former intimate partner in their lifetime,,,pending_verification

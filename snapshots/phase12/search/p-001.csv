@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+p1,gho,indicator,legacy,TOBACCO_MPOWER_P1_SMOKEFREEPLACES,TOBACCO_MPOWER_P1_SMOKEFREEPLACES,Tobacco MPOWER Protect people: P1 smoke-free places (national legislation),,,pending_verification
+p10_subnat_auth_exists,gho,indicator,legacy,P10_subnat_auth_exists,P10_subnat_auth_exists,Subnational smoking bans - authority exists,,,pending_verification
+p11_fines_any,gho,indicator,legacy,P11_fines_any,P11_fines_any,National smoking ban: FINES FOR VIOLATIONS,,,pending_verification
+p12_fines_establishment,gho,indicator,legacy,P12_fines_establishment,P12_fines_establishment,National smoking ban: FINES ON THE ESTABLISHMENT,,,pending_verification
+p13_fines_smoker,gho,indicator,legacy,P13_fines_smoker,P13_fines_smoker,National smoking ban: FINES ON THE PATRON,,,pending_verification
+p14_funds_for_enforce,gho,indicator,legacy,P14_funds_for_enforce,P14_funds_for_enforce,National smoking ban: DEDICATED FUNDS FOR ENFORCEMENT,,,pending_verification
+p15_complaints,gho,indicator,legacy,P15_complaints,P15_complaints,National smoking ban: CITIZEN COMPLAINTS AND INVESTIGATIONS,,,pending_verification
+p16_subnat_complete_bans_exist,gho,indicator,legacy,P16_subnat_complete_bans_exist,P16_subnat_complete_bans_exist,Comprehensive bans in place subnationally,,,pending_verification
+p1_compliance,gho,indicator,legacy,P1_compliance,P1_compliance,Compliance of ban on smoking in HEALTH-CARE FACILITIES,,,pending_verification
+p1_healthcare,gho,indicator,legacy,P1_healthcare,P1_healthcare,National smoking ban in HEALTH-CARE FACILITIES,,,pending_verification
+p2,gho,indicator,legacy,TOBACCO_MPOWER_P2_SMOKEFREEPLACEDETAILS,TOBACCO_MPOWER_P2_SMOKEFREEPLACEDETAILS,"Tobacco MPOWER Protect people: P2 smoke-free places, additional characteristics",,,pending_verification
+p2_compliance,gho,indicator,legacy,P2_compliance,P2_compliance,Compliance of ban on smoking in EDUCATIONAL FACILITIES EXCEPT UNIVERSITIES,,,pending_verification
+p2_education,gho,indicator,legacy,P2_education,P2_education,National smoking ban in EDUCATIONAL FACILITIES EXCEPT UNIVERSITIES,,,pending_verification
+p3_compliance,gho,indicator,legacy,P3_compliance,P3_compliance,Compliance of ban on smoking in UNIVERSITIES,,,pending_verification
+p3_universities,gho,indicator,legacy,P3_universities,P3_universities,National smoking ban in UNIVERSITIES,,,pending_verification
+p4_compliance,gho,indicator,legacy,P4_compliance,P4_compliance,Compliance of ban on smoking in GOVERNMENT FACILITIES,,,pending_verification
+p4_govt,gho,indicator,legacy,P4_govt,P4_govt,National smoking ban in GOVERNMENT FACILITIES,,,pending_verification
+p5_compliance,gho,indicator,legacy,P5_compliance,P5_compliance,Compliance of ban on smoking in INDOOR OFFICES,,,pending_verification
+p5_indoor_off,gho,indicator,legacy,P5_indoor_off,P5_indoor_off,National smoking ban in INDOOR OFFICES,,,pending_verification
+p6_compliance,gho,indicator,legacy,P6_compliance,P6_compliance,Compliance of ban on smoking in RESTAURANTS,,,pending_verification
+p6_restaurants,gho,indicator,legacy,P6_restaurants,P6_restaurants,National smoking ban in RESTAURANTS,,,pending_verification
+p7_compliance,gho,indicator,legacy,P7_compliance,P7_compliance,Compliance of ban on smoking in PUBS AND BARS,,,pending_verification
+p7_pubs,gho,indicator,legacy,P7_pubs,P7_pubs,National smoking ban in PUBS AND BARS,,,pending_verification
+p8_compliance,gho,indicator,legacy,P8_compliance,P8_compliance,Compliance of ban on smoking in PUBLIC TRANSPORT,,,pending_verification
+p8_pub_transp,gho,indicator,legacy,P8_pub_transp,P8_pub_transp,National smoking ban in PUBLIC TRANSPORT,,,pending_verification
+p9_all_other,gho,indicator,legacy,P9_all_other,P9_all_other,National smoking ban in ALL OTHER INDOOR PUBLIC PLACES,,,pending_verification
+p_compl_all_sfe,gho,indicator,legacy,P_compl_all_sfe,P_compl_all_sfe,Overall compliance with regulations on smoke-free environments (score),,,pending_verification
+p_compl_p1,gho,indicator,legacy,P_compl_p1,P_compl_p1,Compliance with smoke-free health-care facilities law (score),,,pending_verification
+p_compl_p2,gho,indicator,legacy,P_compl_p2,P_compl_p2,Compliance with smoke-free education facilities except universities law (score),,,pending_verification
+p_compl_p3,gho,indicator,legacy,P_compl_p3,P_compl_p3,Compliance with smoke-free universities law (score),,,pending_verification
+p_compl_p4,gho,indicator,legacy,P_compl_p4,P_compl_p4,Compliance with smoke-free government facilities law (score),,,pending_verification
+p_compl_p5,gho,indicator,legacy,P_compl_p5,P_compl_p5,Compliance with smoke-free indoor offices law (score),,,pending_verification
+p_compl_p6,gho,indicator,legacy,P_compl_p6,P_compl_p6,Compliance with smoke-free restaurants law (score),,,pending_verification
+p_compl_p7,gho,indicator,legacy,P_compl_p7,P_compl_p7,Compliance with smoke-free pubs and bars law (score),,,pending_verification
+p_compl_p8,gho,indicator,legacy,P_compl_p8,P_compl_p8,Compliance with smoke-free public transport law (score),,,pending_verification
+p_comprehensive_subnat,gho,indicator,legacy,P_comprehensive_subnat,P_comprehensive_subnat,Subnational smoking bans - at least one jurisdiction has a comprehensive ban in place,,,pending_verification
+p_count_places_sf,gho,indicator,legacy,P_count_places_sf,P_count_places_sf,National smoking ban: NUMBER OF PLACES SMOKE-FREE,,,pending_verification
+p_group,gho,indicator,legacy,P_Group,P_Group,Protecting people from tobacco smoke,,,pending_verification
+pa_nus_atls,sdg,series,unsdg,PA_NUS_ATLS,17.13.1,DEC alternative conversion factor (in local currency unit per United States dollar),,,pending_verification
+pab,gho,indicator,legacy,WHS4_128,WHS4_128,Neonates protected at birth against neonatal tetanus (PAB) (%),,,pending_verification
+package,gho,indicator,xmart,AD_11,AD_11,National standards for delivery of health services to adolescents include clearly defined comprehensive package of health services,,,pending_verification
+package,gho,indicator,legacy,SCSUD_MEDBIS,SCSUD_MEDBIS,"Substance use disorders service coverage, medicine included in basic insurance package",,,pending_verification
+package,gho,indicator,legacy,TOBACCO_0000000392,TOBACCO_0000000392,Health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale,,,pending_verification
+package,gho,indicator,legacy,W11_outside_pack_A,W11_outside_pack_A,Do health warnings appear on each cigarette package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+package,gho,indicator,legacy,W11_outside_pack_B,W11_outside_pack_B,Do health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+package,gho,indicator,legacy,W11_outside_pack_C,W11_outside_pack_C,Do health warnings appear on each smokeless tobacco package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+package,gho,indicator,legacy,W5_top_side_A,W5_top_side_A,Health warnings on cigarette packaging must be placed at the top of the principal display areas of the package,,,pending_verification
+package,gho,indicator,legacy,W5_top_side_B,W5_top_side_B,Health warnings on other smoked tobacco packaging must be placed at the top of the principal display areas of the package,,,pending_verification
+package,gho,indicator,legacy,W5_top_side_C,W5_top_side_C,Health warnings on smokeless tobacco packaging must be placed at the top of the principal display areas of the package,,,pending_verification
+packages,gho,indicator,legacy,ORALHEALTH_UHC_ADVANCE_CURATIVE,ORALHEALTH_UHC_ADVANCE_CURATIVE,Oral health interventions as part of health benefit packages: Advanced curative oral health care,,,pending_verification
+packages,gho,indicator,legacy,ORALHEALTH_UHC_ESSENTIAL_CURATIVE,ORALHEALTH_UHC_ESSENTIAL_CURATIVE,Oral health interventions as part of health benefit packages: Essential curative oral health care,,,pending_verification
+packages,gho,indicator,legacy,ORALHEALTH_UHC_GOVSCHEME,ORALHEALTH_UHC_GOVSCHEME,Oral health interventions as part of health benefit packages: Coverage of the largest government health financing scheme (%),,,pending_verification
+packages,gho,indicator,legacy,ORALHEALTH_UHC_PREVENTIVE,ORALHEALTH_UHC_PREVENTIVE,Oral health interventions as part of health benefit packages: Routine and preventive oral health care,,,pending_verification
+packages,gho,indicator,legacy,ORALHEALTH_UHC_REHABILITATION,ORALHEALTH_UHC_REHABILITATION,Oral health interventions as part of health benefit packages: Rehabilitatative oral health care,,,pending_verification
+packages,gho,indicator,legacy,W1_HW_law_A,W1_HW_law_A,Law mandates that health warnings appear on tobacco packages,,,pending_verification
+packages,gho,indicator,legacy,W1_HW_law_B,W1_HW_law_B,Law mandates that health warnings appear on other smoked tobacco packages,,,pending_verification
+packages,gho,indicator,legacy,W1_HW_law_C,W1_HW_law_C,Law mandates that health warnings appear on smokeless tobacco packages,,,pending_verification
+packaging,gho,indicator,legacy,TOBACCO_0000000386,TOBACCO_0000000386,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,,,pending_verification
+packaging,gho,indicator,legacy,TOBACCO_0000000387,TOBACCO_0000000387,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,,,pending_verification
+packaging,gho,indicator,legacy,TOBACCO_0000000388,TOBACCO_0000000388,Specific health warnings are mandated for other smoked tobacco packaging,,,pending_verification
+packaging,gho,indicator,legacy,TOBACCO_0000000389,TOBACCO_0000000389,Number of health warnings approved by the law for other smoked tobacco packaging,,,pending_verification
+packaging,gho,indicator,legacy,TOBACCO_0000000390,TOBACCO_0000000390,Health warnings on other smoked tobacco packaging must be rotated,,,pending_verification
+packaging,gho,indicator,legacy,TOBACCO_0000000391,TOBACCO_0000000391,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,,,pending_verification
+packaging,gho,indicator,legacy,TOBACCO_0000000392,TOBACCO_0000000392,Health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale,,,pending_verification
+packaging,gho,indicator,legacy,TOBACCO_0000000393,TOBACCO_0000000393,Health warnings on other smoked tobacco packaging describe the harmful effects of tobacco use on health,,,pending_verification

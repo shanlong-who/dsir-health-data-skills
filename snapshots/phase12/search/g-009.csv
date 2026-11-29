@@ -1,0 +1,58 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+ghed_gghe-dche_sha2011,gho,indicator,legacy,GHED_GGHE-DCHE_SHA2011,GHED_GGHE-DCHE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of current health expenditure (CHE) (%),,,pending_verification
+ghed_gghe-dgdp_sha2011,gho,indicator,legacy,GHED_GGHE-DGDP_SHA2011,GHED_GGHE-DGDP_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of gross domestic product (GDP) (%),,,pending_verification
+ghed_gghe-dgge_sha2011,gho,indicator,xmart,GHED_GGHE-DGGE_SHA2011,GHED_GGHE-DGGE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of general government expenditure (GGE) (%),,,pending_verification
+ghed_gghe-dgge_sha2011,gho,indicator,legacy,GHED_GGHE-DGGE_SHA2011,GHED_GGHE-DGGE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of general government expenditure (GGE) (%),,,pending_verification
+ghed_oop_pc_ppp_sha2011,gho,indicator,legacy,GHED_OOP_pc_PPP_SHA2011,GHED_OOP_pc_PPP_SHA2011,Out-of-pocket expenditure (OOP) per capita in PPP int$,,,pending_verification
+ghed_oop_pc_us_sha2011,gho,indicator,legacy,GHED_OOP_pc_US_SHA2011,GHED_OOP_pc_US_SHA2011,Out-of-pocket expenditure (OOP) per capita in US$,,,pending_verification
+ghed_oopsche_sha2011,gho,indicator,xmart,GHED_OOPSCHE_SHA2011,GHED_OOPSCHE_SHA2011,Out-of-pocket expenditure as percentage of current health expenditure (CHE) (%),,,pending_verification
+ghed_oopsche_sha2011,gho,indicator,legacy,GHED_OOPSCHE_SHA2011,GHED_OOPSCHE_SHA2011,Out-of-pocket expenditure as percentage of current health expenditure (CHE) (%),,,pending_verification
+ghed_phc_gghe-d_phc_sha2011,gho,indicator,legacy,GHED_PHC_GGHE-D_PHC_SHA2011,GHED_PHC_GGHE-D_PHC_SHA2011,Domestic general government expenditure on PHC as % of primary health care expenditure (PHCE) (%),,,pending_verification
+ghed_phc_pc_us_sha2011,gho,indicator,legacy,GHED_PHC_pc_US_SHA2011,GHED_PHC_pc_US_SHA2011,Primary health care expenditure (PHCE) per сapita in US$,,,pending_verification
+ghed_pvt-d_pc_ppp_sha2011,gho,indicator,legacy,GHED_PVT-D_pc_PPP_SHA2011,GHED_PVT-D_pc_PPP_SHA2011,Domestic private health expenditure (PVT-D) per capita in PPP int$,,,pending_verification
+ghed_pvt-d_pc_us_sha2011,gho,indicator,legacy,GHED_PVT-D_pc_US_SHA2011,GHED_PVT-D_pc_US_SHA2011,Domestic private health expenditure (PVT-D) per capita in US$,,,pending_verification
+ghed_pvt-dche_sha2011,gho,indicator,legacy,GHED_PVT-DCHE_SHA2011,GHED_PVT-DCHE_SHA2011,Domestic private health expenditure (PVT-D) as percentage of current health expenditure (CHE) (%),,,pending_verification
+gini,gho,indicator,xmart,TB_wb_gini_index,TB_wb_gini_index,GINI index,,,pending_verification
+gini,sdg,indicator,unsdg,10.4.2,10.4.2,Redistributive impact of fiscal policy on the Gini index,,,pending_verification
+gini,sdg,series,unsdg,SI_DST_FISP,10.4.2,"Redistributive impact of fiscal policy, Gini index (%)",,,pending_verification
+girls,gho,indicator,legacy,MDG_0000000005_AGE1519,MDG_0000000005_AGE1519,"Contraceptive prevalence, among girls aged 15-19 (%)",,,pending_verification
+girls,gho,indicator,legacy,MDG_0000000006_AGE1519,MDG_0000000006_AGE1519,"Unmet need for family planning, among girls aged 15-19 (%)",,,pending_verification
+girls,gho,indicator,legacy,MDG_0000000025_AGE1519,MDG_0000000025_AGE1519,"Births attended by skilled health personnel, among girls aged 15-19 (%)",,,pending_verification
+girls,gho,indicator,legacy,RHR_NPSV,RHR_NPSV,Proportion of women and girls aged 15 years and older who have been subjected to sexual violence by someone other than a partner in their lifetime since age 15 (%),,,pending_verification
+girls,gho,indicator,legacy,RHR_NPSV12M,RHR_NPSV12M,Proportion of women and girls aged 15 years or older who have been subjected to sexual violence by someone other than a partner in the past 12 months (%) – related to SDG 5.2.2,,,pending_verification
+girls,gho,indicator,xmart,SDGHPVRECEIVED,SDGHPVRECEIVED,Percentage of 15 years old girls received the recommended doses of HPV vaccine,,,pending_verification
+girls,gho,indicator,legacy,SDGHPVRECEIVED,SDGHPVRECEIVED,HPV immunization coverage estimates among primary target cohort (9-14 years old girls) (%),,,pending_verification
+girls,gho,indicator,xmart,SDGIPV,SDGIPV,"Proportion of ever-partnered women and girls aged 15 and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months (SDG 5.2.1)",,,pending_verification
+girls,gho,indicator,xmart,SDGIPV12M,SDGIPV12M,Proportion of ever-partnered women and girls aged 15– 49 years subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months (%),,,pending_verification
+girls,gho,indicator,legacy,SDGIPV12M,SDGIPV12M,Proportion of ever-partnered women and girls aged 15 years or older subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months,,,pending_verification
+girls,gho,indicator,xmart,SDGIPVLT,SDGIPVLT,Proportion of ever- partnered women and girls aged 15– 49 years subjected to physical and/or sexual violence by a current or former intimate partner in their lifetime (%),,,pending_verification
+girls,gho,indicator,legacy,SDGIPVLT,SDGIPVLT,Proportion of ever-partnered women and girls aged 15–49 years subjected to physical and/or sexual violence by a current or former intimate partner in their lifetime,,,pending_verification
+girls,gho,indicator,xmart,SH_STA_FGMS,SH_STA_FGMS,Proportion of women and girls aged 15-49 who have undergone female genital mutilation/cutting (SDG 5.3.2),,,pending_verification
+girls,gho,indicator,legacy,SH_STA_FGMS,SH_STA_FGMS,Proportion of girls and women aged 15-49 years who have undergone female genital mutilation/cutting (FMG/C) (%),,,pending_verification
+girls,gho,indicator,legacy,WHS4_111_AGE1519,WHS4_111_AGE1519,"Antenatal care coverage - at least one visit, among girls aged 15-19 (%)",,,pending_verification
+girls,sdg,indicator,unsdg,5.2.1,5.2.1,"Proportion of ever-partnered women and girls aged 15 years and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months, by form of violence and by age",,,pending_verification
+girls,sdg,indicator,unsdg,5.2.2,5.2.2,"Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months, by age and place of occurrence",,,pending_verification
+girls,sdg,indicator,unsdg,5.3.2,5.3.2,"Proportion of girls and women aged 15-49 years who have undergone female genital mutilation, by age",,,pending_verification
+girls,sdg,series,unsdg,SH_STA_FGMS,5.3.2,"Proportion of girls and women aged 15-49 years who have undergone female genital mutilation, by age (%)",,,pending_verification
+girls,sdg,series,unsdg,VC_VAW_MARR,5.2.1,"Proportion of ever-partnered women and girls subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months, by age (%)",,,pending_verification
+girls,sdg,series,unsdg,VC_VAW_NONMARR,5.2.2,Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months (%),,,pending_verification
+given,gho,indicator,xmart,MN_HEPB_BD,MN_HEPB_BD,Hepatitis B first dose vaccine given within 24 hours after birth (%),,,pending_verification
+given,gho,indicator,legacy,TB_Notification_agesex_num,TB_Notification_agesex_num,The number of new and relapse cases of tuberculosis detected in a given year by age and sex,,,pending_verification
+given,gho,indicator,xmart,TB_is_e_inc_100k,TB_is_e_inc_100k,The estimated number of new and recurrent TB cases arising in a given year per 100 000 population,,,pending_verification
+given,gho,indicator,legacy,TB_notif_num,TB_notif_num,Number of people notified with new episode of TB in a given year,,,pending_verification
+glass,gho,indicator,legacy,AMR_GI_001,AMR_GI_001,Status of countries enrolled in GLASS,,,pending_verification
+glassamc_aware,gho,indicator,xmart,GLASSAMC_AWARE,GLASSAMC_AWARE,Pattern of antibiotic consumption at national level (relative consumption by AWaRe classification),,,pending_verification
+glassamc_aware,gho,indicator,legacy,GLASSAMC_AWARE,GLASSAMC_AWARE,Pattern of antibiotic consumption at national level (relative use by AWaRe classification),,,pending_verification
+glassamc_gpw13_t4b,gho,indicator,legacy,GLASSAMC_GPW13_T4B,GLASSAMC_GPW13_T4B,≥70% of total antibiotic use being from WHO AWaRe Access group antibiotics (70% Access target),,,pending_verification
+glassamc_gpw13_t4b,gho,indicator,xmart,GLASSAMC_GPW13_t4b,GLASSAMC_GPW13_t4b,Antibacterial consumption: Target ≥60% of total antibiotic consumption being Access group antibiotics (GPW13 target 4b),,,pending_verification
+glassamc_tc,gho,indicator,xmart,GLASSAMC_TC,GLASSAMC_TC,Total consumption of antibacterials expressed as DDD per 1000 inhabitants per day,,,pending_verification
+glassamc_tc,gho,indicator,legacy,GLASSAMC_TC,GLASSAMC_TC,Total use of antibacterials expressed as DDD per 1000 inhabitants per day,,,pending_verification
+glaucoma,ghe,cause,xmart,1030,1030,Glaucoma,,,pending_verification
+global,gho,indicator,xmart,ABORTION_INDUCED,ABORTION_INDUCED,National guidelines for induced abortion<br>(WHO Global Abortion Policies Database),,,pending_verification
+global,gho,indicator,xmart,ABORTION_POSTCARE,ABORTION_POSTCARE,National guidelines for post-abortion care<br>(WHO Global Abortion Policies Database),,,pending_verification
+global,gho,indicator,xmart,AD_DALY_TOP20,AD_DALY_TOP20,Adolescent DALYs - top 20 causes (global and regions),,,pending_verification
+global,gho,indicator,xmart,AD_MORT_TOP20,AD_MORT_TOP20,Adolescent mortality rate - top 20 causes (global and regions),,,pending_verification
+global,gho,indicator,xmart,AGE_GS_FRIENDCITY,AGE_GS_FRIENDCITY,Percentage of countries that have a national programme to support activities in line with the WHO Global Network for Age-friendly Cities and Communities,,,pending_verification
+global,gho,indicator,xmart,AGE_MORT_TOP20,AGE_MORT_TOP20,Mortality rate in older people - top 20 causes (global and regions),,,pending_verification
+global,gho,indicator,legacy,FINPROTECTION_IMP_NP_215_LEVEL_MILLION,FINPROTECTION_IMP_NP_215_LEVEL_MILLION,"Total population pushed below the $2.15 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+global,gho,indicator,legacy,FINPROTECTION_IMP_NP_215_LEVEL_SH,FINPROTECTION_IMP_NP_215_LEVEL_SH,"Total population pushed below the $2.15 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification

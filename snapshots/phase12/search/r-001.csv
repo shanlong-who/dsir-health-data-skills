@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+r_ad_val,gho,indicator,legacy,R_Ad_val,R_Ad_val,Taxes as a % of price: ad valorem excise,,,pending_verification
+r_ad_val_average,gho,indicator,legacy,R_Ad_val_average,R_Ad_val_average,Average - taxes as a % of cigarette price - ad valorem excise,,,pending_verification
+r_ad_val_estimate,gho,indicator,legacy,R_Ad_val_estimate,R_Ad_val_estimate,Most sold brand of cigarettes - taxes as a % of price - ad valorem excise,,,pending_verification
+r_admin_covert_marking,gho,indicator,legacy,R_admin_covert_marking,R_admin_covert_marking,Tobacco tax administration: Marking is covert,,,pending_verification
+r_admin_duty_free_allowance,gho,indicator,legacy,R_admin_duty_free_allowance,R_admin_duty_free_allowance,"Tax administration: If duty free imports are limited, duty free allowance (number of cigarette sticks)",,,pending_verification
+r_admin_duty_free_banned,gho,indicator,legacy,R_admin_duty_free_banned,R_admin_duty_free_banned,Tobacco tax administration: Sales of duty (or excise) free cigarettes banned,,,pending_verification
+r_admin_duty_free_limited,gho,indicator,legacy,R_admin_duty_free_limited,R_admin_duty_free_limited,Tax administration: Bans or limits on duty free imports by travellers,,,pending_verification
+r_admin_identifier_track_and_trace,gho,indicator,legacy,R_admin_identifier_track_and_trace,R_admin_identifier_track_and_trace,Tobacco tax administration: Marking/unique identifier contains data for track and tracing purposes,,,pending_verification
+r_admin_overt_marking,gho,indicator,legacy,R_admin_overt_marking,R_admin_overt_marking,Tobacco tax administration: Marking is overt,,,pending_verification
+r_admin_tax_stamps,gho,indicator,legacy,R_admin_tax_stamps,R_admin_tax_stamps,Tax administration: Tax stamps applied on tobacco products,,,pending_verification
+r_admin_tax_stamps_cig,gho,indicator,legacy,R_admin_tax_stamps_cig,R_admin_tax_stamps_cig,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on cigarettes",,,pending_verification
+r_admin_tax_stamps_other,gho,indicator,legacy,R_admin_tax_stamps_other,R_admin_tax_stamps_other,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on other tobacco products",,,pending_verification
+r_admin_unique_identifier,gho,indicator,legacy,R_admin_unique_identifier,R_admin_unique_identifier,Tobacco tax administration: Unique identifier,,,pending_verification
+r_afford_cat,gho,indicator,legacy,R_afford_cat,R_afford_cat,"Affordability of cigarettes: category of change in the last 10 years (Yes (less affordable), No (more affordable), No change)",,,pending_verification
+r_afford_cat_2,gho,indicator,legacy,R_afford_cat_2,R_afford_cat_2,Affordability of cigarettes: category of change over past 2 years,,,pending_verification
+r_afford_gdp,gho,indicator,legacy,R_afford_gdp,R_afford_gdp,Affordability - percentage of GDP per capita required to purchase 2000 cigarettes of the most sold brand,,,pending_verification
+r_afford_inflation_adjusted_price_lcu,gho,indicator,legacy,R_afford_inflation_adjusted_price_lcu,R_afford_inflation_adjusted_price_lcu,Inflation-adjusted prices for most sold brand of cigarettes: Price in local currency adjusted by year on year changes in average consumer prices in each country,,,pending_verification
+r_afford_inflation_adjusted_price_ppp,gho,indicator,legacy,R_afford_inflation_adjusted_price_ppp,R_afford_inflation_adjusted_price_ppp,Inflation-adjusted prices for most sold brand of cigarettes: Prices in purchasing power parity adjusted by year on year changes in average consumer prices in the United States of America,,,pending_verification
+r_afford_price_dispersion,gho,indicator,legacy,R_afford_price_dispersion,R_afford_price_dispersion,Tobacco tax structure: Price dispersion: Share of cheapest brand price in premium brand price (%) (the higher the % the smaller the gap),,,pending_verification
+r_afford_price_gap_decreased,gho,indicator,legacy,R_afford_price_gap_decreased,R_afford_price_gap_decreased,Tobacco tax structure: Price gap decreased over the last two years (cheapest brand of cigarettes versus the premium brand),,,pending_verification
+r_afford_tax_auto_adjust,gho,indicator,legacy,R_afford_tax_auto_adjust,R_afford_tax_auto_adjust,Tobacco tax structure: Specific tax component automatically adjusted for inflation (or other),,,pending_verification
+r_afford_trend_growth_rate,gho,indicator,legacy,R_afford_trend_growth_rate,R_afford_trend_growth_rate,Affordability - trend growth rate,,,pending_verification
+r_contains_nicotine,gho,indicator,legacy,R_contains_nicotine,R_contains_nicotine,Cheapest breand of e-liquid contains nicotine or not,,,pending_verification
+r_curr_lowest_cost,gho,indicator,legacy,R_Curr_lowest_cost,R_Curr_lowest_cost,Cheapest brand of cigarettes - currency reported,,,pending_verification
+r_curr_mp,gho,indicator,legacy,R_Curr_mp,R_Curr_mp,Most sold brand of cigarettes - currency reported,,,pending_verification
+r_curr_premium_cost,gho,indicator,legacy,R_Curr_premium_cost,R_Curr_premium_cost,Premium brand of cigarettes - currency reported,,,pending_verification
+r_earmarking,gho,indicator,legacy,R_earmarking,R_earmarking,Reported use of earmarked tobacco taxes,,,pending_verification
+r_excise_incr,gho,indicator,legacy,R_excise_incr,R_excise_incr,Tobacco excises increased over the survey period,,,pending_verification
+r_excise_min_specific,gho,indicator,legacy,R_excise_min_specific,R_excise_min_specific,Tax structure: Minimum specific tax applied in ad valorem or mixed excise regime,,,pending_verification
+r_excise_proportion,gho,indicator,legacy,R_excise_proportion,R_excise_proportion,Tax structure: Excise tax proportion of price,,,pending_verification
+r_excise_retail_price_base,gho,indicator,legacy,R_excise_retail_price_base,R_excise_retail_price_base,Tax structure: Retail price used as base of ad valorem component in ad valorem or mixed excise regime (or retail price exclusive of VAT),,,pending_verification
+r_excise_specific_reliance,gho,indicator,legacy,R_excise_specific_reliance,R_excise_specific_reliance,Tax structure: Greater reliance on specific tax in mixed excise regime,,,pending_verification
+r_excise_type,gho,indicator,legacy,R_excise_type,R_excise_type,Tax structure: Type of excise tax applied,,,pending_verification
+r_excise_uniform_varied,gho,indicator,legacy,R_excise_uniform_varied,R_excise_uniform_varied,Tax structure: Uniform excise tax,,,pending_verification
+r_group,gho,indicator,legacy,R_Group,R_Group,Raising taxes on tobacco,,,pending_verification
+r_imp_duty,gho,indicator,legacy,R_Imp_duty,R_Imp_duty,Taxes as a % of price: import duties,,,pending_verification
+r_imp_duty_average,gho,indicator,legacy,R_imp_duty_average,R_imp_duty_average,Average - taxes as a % of cigarette price - import duties,,,pending_verification
+r_imp_duty_estimate,gho,indicator,legacy,R_imp_duty_estimate,R_imp_duty_estimate,Most sold brand of cigarettes - taxes as a % of price - import duties,,,pending_verification
+r_min_price_policy,gho,indicator,legacy,R_min_price_policy,R_min_price_policy,Tobacco tax structure: A minimum price policy is implemented,,,pending_verification
+r_other_average,gho,indicator,legacy,R_Other_average,R_Other_average,Average - taxes as a % of cigarette price - other taxes,,,pending_verification
+r_other_estimate,gho,indicator,legacy,R_Other_estimate,R_Other_estimate,Most sold brand of cigarettes - taxes as a % of price - other taxes,,,pending_verification
+r_price_lowest_cost_estimate,gho,indicator,legacy,R_Price_lowest_cost_estimate,R_Price_lowest_cost_estimate,Cheapest brand of cigarettes - price in currency reported,,,pending_verification
+r_price_lowest_cost_ppp,gho,indicator,legacy,R_Price_lowest_cost_ppp,R_Price_lowest_cost_ppp,Cheapest brand of cigarettes - price in PPP$,,,pending_verification
+r_price_lowest_cost_usd,gho,indicator,legacy,R_Price_lowest_cost_usd,R_Price_lowest_cost_usd,Cheapest brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+r_price_mp_estimate,gho,indicator,legacy,R_Price_mp_estimate,R_Price_mp_estimate,Most sold brand of cigarettes - price in currency reported,,,pending_verification
+r_price_mp_estimate_ppp,gho,indicator,legacy,R_Price_mp_estimate_ppp,R_Price_mp_estimate_ppp,Most sold brand of cigarettes - price in PPP$,,,pending_verification
+r_price_mp_estimate_usd,gho,indicator,legacy,R_Price_mp_estimate_usd,R_Price_mp_estimate_usd,Most sold brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+r_price_premium_estimate,gho,indicator,legacy,R_Price_premium_estimate,R_Price_premium_estimate,Premium brand of cigarettes - price in currency reported,,,pending_verification
+r_price_premium_ppp,gho,indicator,legacy,R_Price_premium_ppp,R_Price_premium_ppp,Premium brand of cigarettes - price in international dollars,,,pending_verification
+r_price_premium_usd,gho,indicator,legacy,R_Price_premium_usd,R_Price_premium_usd,Premium brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+r_sp_excise,gho,indicator,legacy,R_Sp_excise,R_Sp_excise,Taxes as a % of price: specific excise,,,pending_verification
+r_sp_excise_average,gho,indicator,legacy,R_Sp_excise_average,R_Sp_excise_average,Average - taxes as a % of cigarette price - specific excise,,,pending_verification
+r_sp_excise_estimate,gho,indicator,legacy,R_Sp_excise_estimate,R_Sp_excise_estimate,Most sold brand of cigarettes - taxes as a % of price - specific excise,,,pending_verification
+r_tax_other,gho,indicator,legacy,R_tax_other,R_tax_other,Taxes as a % of price: other taxes,,,pending_verification
+r_total_tax,gho,indicator,legacy,R_Total_tax,R_Total_tax,Taxes as a % of price: total tax,,,pending_verification
+r_total_tax_average,gho,indicator,legacy,R_total_tax_average,R_total_tax_average,Average - taxes as a % of cigarette price - total tax,,,pending_verification
+r_total_tax_estimate,gho,indicator,legacy,R_total_tax_estimate,R_total_tax_estimate,Most sold brand of cigarettes - taxes as a % of price - total tax,,,pending_verification
+r_type_variant,gho,indicator,legacy,R_type_variant,R_type_variant,Most sold brand of other tobacco type,,,pending_verification
+r_vat,gho,indicator,legacy,R_VAT,R_VAT,Taxes as a % of price: value added tax,,,pending_verification
+r_vat_average,gho,indicator,legacy,R_VAT_average,R_VAT_average,Average - taxes as a % of cigarette price - value added tax,,,pending_verification
+r_vat_estimate,gho,indicator,legacy,R_VAT_estimate,R_VAT_estimate,Most sold brand of cigarettes - taxes as a % of price - value added tax,,,pending_verification
+rabies,ghe,cause,xmart,320,320,Rabies,,,pending_verification

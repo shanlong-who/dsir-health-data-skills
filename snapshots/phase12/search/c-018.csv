@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+change,gho,indicator,legacy,SA_0000001798,SA_0000001798,"Licenses issued for retail sale, change since 2010",,,pending_verification
+change,gho,indicator,legacy,SA_0000001799,SA_0000001799,"Licenses issued for wholesale/distribution, change since 2010",,,pending_verification
+change,gho,indicator,xmart,TB_e_inc_change_1520_prct,TB_e_inc_change_1520_prct,Percent of change in incidence rate between 2015 and 2024,,,pending_verification
+change,gho,indicator,xmart,TB_e_mort_change_1520_prct,TB_e_mort_change_1520_prct,change in number of TB deaths between 2015 and 2024,,,pending_verification
+change,gho,indicator,xmart,TB_pcs_income_change_prct,TB_pcs_income_change_prct,Percent of change in self-reported household Income change before TB to during TB,,,pending_verification
+change,gho,indicator,xmart,TB_sb_annual_change_prct,TB_sb_annual_change_prct,Year-to-year change in TB notification rates: all forms vs bacteriologically confirmed pulmonary TB,,,pending_verification
+change,gho,indicator,xmart,TB_sb_cngbcptb_prct,TB_sb_cngbcptb_prct,Year-to-year change in the case notification rate for new bacteriologically confirmed TB,,,pending_verification
+change,gho,indicator,xmart,TB_sb_cngtbrate_prct,TB_sb_cngtbrate_prct,Year-to-year change in the case notification rate for all forms of TB (new episode: new and recurrent),,,pending_verification
+change,sdg,indicator,unsdg,13.2.1,13.2.1,"Number of countries with reports under the Paris Agreement, as submitted to the secretariat of the United Nations Framework Convention on Climate Change",,,pending_verification
+change,sdg,indicator,unsdg,13.b.1,13.b.1,"Number of least developed countries and small island developing States with reports under the Paris Agreement, as submitted to the secretariat of the United Nations Framework Convention on Climate Change",,,pending_verification
+change,sdg,indicator,unsdg,6.4.1,6.4.1,Change in water-use efficiency over time,,,pending_verification
+change,sdg,indicator,unsdg,6.6.1,6.6.1,Change in the extent of water-related ecosystems over time,,,pending_verification
+change,sdg,series,unsdg,AG_LND_FRSTCHG,15.2.1,Annual forest area change rate (%),,,pending_verification
+change,sdg,series,unsdg,EN_LKRV_PWAC,6.6.1,Lakes and rivers permanent water area change (%),,,pending_verification
+change,sdg,series,unsdg,EN_LKRV_SWAC,6.6.1,Lakes and rivers seasonal water area change (%),,,pending_verification
+change,sdg,series,unsdg,EN_RSRV_MNWAC,6.6.1,Reservoir minimum water area change (%),,,pending_verification
+change,sdg,series,unsdg,EN_RVR_MNRVFLC,6.6.1,Change in minimum river flow (%),,,pending_verification
+change,sdg,series,unsdg,EN_RVR_MXRVFLC,6.6.1,Change in maximum river flow (%),,,pending_verification
+change,sdg,series,unsdg,EN_WBE_MANGC,6.6.1,Mangrove total area change (%),,,pending_verification
+change,sdg,series,unsdg,SE_SGE_CLIMCH,4.7.1,Score on greening education in climate change (%),,,pending_verification
+change,sdg,series,unsdg,SE_SGE_CLIMCH,12.8.1,Score on greening education in climate change (%),,,pending_verification
+change,sdg,series,unsdg,SE_SGE_CLIMCH,13.3.1,Score on greening education in climate change (%),,,pending_verification
+change,sdg,series,unsdg,SE_SGE_OVERALL,4.7.1,"Score on greening education in environment and sustainability, climate change, and biodiversity (%)",,,pending_verification
+change,sdg,series,unsdg,SE_SGE_OVERALL,12.8.1,"Score on greening education in environment and sustainability, climate change, and biodiversity (%)",,,pending_verification
+change,sdg,series,unsdg,SE_SGE_OVERALL,13.3.1,"Score on greening education in environment and sustainability, climate change, and biodiversity (%)",,,pending_verification
+changes,gho,indicator,xmart,2022_OH_2.3.g,2022_OH_2.3.g,Is the data analysed and used by the AMR multisector coordination mechanism for decision making across all relevant sectors and to advocate for policy changes and allocation of adequate resources?,,,pending_verification
+changes,gho,indicator,legacy,R_afford_inflation_adjusted_price_lcu,R_afford_inflation_adjusted_price_lcu,Inflation-adjusted prices for most sold brand of cigarettes: Price in local currency adjusted by year on year changes in average consumer prices in each country,,,pending_verification
+changes,gho,indicator,legacy,R_afford_inflation_adjusted_price_ppp,R_afford_inflation_adjusted_price_ppp,Inflation-adjusted prices for most sold brand of cigarettes: Prices in purchasing power parity adjusted by year on year changes in average consumer prices in the United States of America,,,pending_verification
+channels,sdg,series,unsdg,DC_FIN_CLIMB,13.a.1,"Climate-specific financial support provided via bilateral, regional and other channels, by type of support (Billions of current United States dollars)",,,pending_verification
+channels,sdg,series,unsdg,DC_FIN_CLIMM,13.a.1,"Climate-specific financial support provided via multilateral channels, by type of support (Billions of current United States dollars)",,,pending_verification
+characteristics,gho,indicator,legacy,TOBACCO_MPOWER_P2_SMOKEFREEPLACEDETAILS,TOBACCO_MPOWER_P2_SMOKEFREEPLACEDETAILS,"Tobacco MPOWER Protect people: P2 smoke-free places, additional characteristics",,,pending_verification
+characteristics,gho,indicator,legacy,TOBACCO_MPOWER_W2A_CIGARETTES,TOBACCO_MPOWER_W2A_CIGARETTES,"Tobacco Warning: W2a cigarette packaging health warnings, other characteristics",,,pending_verification
+characteristics,gho,indicator,legacy,TOBACCO_MPOWER_W2B_TOBACCOSMOKED,TOBACCO_MPOWER_W2B_TOBACCOSMOKED,"Tobacco Warning: W2b smoked tobacco packaging health warnings, other characteristics",,,pending_verification
+characteristics,gho,indicator,legacy,TOBACCO_MPOWER_W2C_TOBACCOSMOKELESS,TOBACCO_MPOWER_W2C_TOBACCOSMOKELESS,"Tobacco Warning: W2c smokeless tobacco packaging health warnings, other characteristics",,,pending_verification
+characteristics,sdg,series,unsdg,SH_OOP_XPD_EARNNET40,3.8.2,"Proportion of the population with positive out-of-pocket household expenditure on health exceeding 40% of household discretionary budget, by location, quintile, type of household and characteristics of the head of household (%)",,,pending_verification
+charge,gho,indicator,xmart,AGE_GS_FREEASSISTIVE,AGE_GS_FREEASSISTIVE,Percentage of countries that provide assistive devices and technologies free of charge in the public sector for older persons,,,pending_verification
+charge,gho,indicator,xmart,AGE_GS_FREEPHARM,AGE_GS_FREEPHARM,Percentage of countries that provide pharmaceutical products and/or other medical supplies free of charge in the public sector for older persons,,,pending_verification
+charge,gho,indicator,xmart,AGE_GS_OUTPATIENT,AGE_GS_OUTPATIENT,Percentage of countries that provide out-patient-service free of charge in the public sector for older persons,,,pending_verification
+charge,gho,indicator,xmart,CC_22_a,CC_22_a,Family planning provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+charge,gho,indicator,xmart,CC_22_b,CC_22_b,Antenatal care provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+charge,gho,indicator,xmart,CC_22_c,CC_22_c,Childbirth (normal delivery) provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+charge,gho,indicator,xmart,CC_22_f,CC_22_f,Postnatal care for women provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+charge,gho,indicator,xmart,CC_22_g,CC_22_g,Testing and treatment for sexually transmitted infections provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+charge,gho,indicator,xmart,CC_22_i,CC_22_i,Screening for cervical cancer provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+charge,gho,indicator,xmart,CC_23_b,CC_23_b,Postnatal care for newborns provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+charge,gho,indicator,xmart,CC_23_c,CC_23_c,Care for sick newborns provided free of charge at point of care in public sector,,,pending_verification
+charge,gho,indicator,legacy,PRISON_C8_CONDOMS,PRISON_C8_CONDOMS,In-prison condoms free of charge,,,pending_verification
+charge,gho,indicator,legacy,PRISON_C8_NEEDLES,PRISON_C8_NEEDLES,In-prison needles free of charge,,,pending_verification
+che,gho,indicator,legacy,GHED_CHEGDP_SHA2011,GHED_CHEGDP_SHA2011,Current health expenditure (CHE) as percentage of gross domestic product (GDP) (%),,,pending_verification
+che,gho,indicator,legacy,GHED_CHE_pc_PPP_SHA2011,GHED_CHE_pc_PPP_SHA2011,Current health expenditure (CHE) per capita in PPP int$,,,pending_verification
+che,gho,indicator,legacy,GHED_CHE_pc_US_SHA2011,GHED_CHE_pc_US_SHA2011,Current health expenditure (CHE) per capita in US$,,,pending_verification
+che,gho,indicator,legacy,GHED_EXTCHE_SHA2011,GHED_EXTCHE_SHA2011,External health expenditure (EXT) as percentage of current health expenditure (CHE) (%),,,pending_verification
+che,gho,indicator,legacy,GHED_GGHE-DCHE_SHA2011,GHED_GGHE-DCHE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of current health expenditure (CHE) (%),,,pending_verification
+che,gho,indicator,xmart,GHED_OOPSCHE_SHA2011,GHED_OOPSCHE_SHA2011,Out-of-pocket expenditure as percentage of current health expenditure (CHE) (%),,,pending_verification
+che,gho,indicator,legacy,GHED_OOPSCHE_SHA2011,GHED_OOPSCHE_SHA2011,Out-of-pocket expenditure as percentage of current health expenditure (CHE) (%),,,pending_verification
+che,gho,indicator,legacy,GHED_PVT-DCHE_SHA2011,GHED_PVT-DCHE_SHA2011,Domestic private health expenditure (PVT-D) as percentage of current health expenditure (CHE) (%),,,pending_verification
+che,gho,indicator,xmart,HE_FP_CHE,HE_FP_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+che,gho,indicator,xmart,HE_MATERNAL_CHE,HE_MATERNAL_CHE,"Health expenditures on Maternal Conditions, as % of current health expenditure (CHE)",,,pending_verification
+che,gho,indicator,xmart,HE_RH_CHE,HE_RH_CHE,"Health expenditures on Reproductive Health, as % of current health expenditure (CHE)",,,pending_verification
+che,gho,indicator,xmart,HE_UNDER5_CHE,HE_UNDER5_CHE,"Health expenditures on the less than five-year-old population (<5-y), as % of current health expenditure (CHE)",,,pending_verification
+cheapest,gho,indicator,legacy,R_Curr_lowest_cost,R_Curr_lowest_cost,Cheapest brand of cigarettes - currency reported,,,pending_verification

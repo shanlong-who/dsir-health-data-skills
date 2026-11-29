@@ -1,0 +1,68 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+dental,gho,indicator,legacy,ORALHEALTH_HWF_DENTALPROSTHETICTECH_10K,ORALHEALTH_HWF_DENTALPROSTHETICTECH_10K,Dental prosthetic technicians (per 10 000 population),,,pending_verification
+dentistry,gho,indicator,legacy,HRH_21,HRH_21,Number of dentistry personnel,,,pending_verification
+dentistry,gho,indicator,legacy,HRH_28,HRH_28,Dentistry personnel density (per 1000 population),,,pending_verification
+dentistry,gho,indicator,xmart,HWF_0010,HWF_0010,Density of dentistry personnel (per 10 000 population),,,pending_verification
+dentistry,gho,indicator,legacy,WHS6_123,WHS6_123,Number of dentistry personnel,,,pending_verification
+dentistry,gho,indicator,legacy,WHS6_144,WHS6_144,Dentistry personnel density (per 10 000 population),,,pending_verification
+dentists,gho,indicator,legacy,HRH_15,HRH_15,Number of dentists,,,pending_verification
+dentists,gho,indicator,legacy,HWF_0010,HWF_0010,"Dentists (per 10,000)",,,pending_verification
+dentists,gho,indicator,legacy,HWF_0011,HWF_0011,Dentists (number),,,pending_verification
+dentists,gho,indicator,legacy,PRISON_B9_1_DENTISTS_RATIO,PRISON_B9_1_DENTISTS_RATIO,Dentists in prisons (FTEs per 1000 prisoners),,,pending_verification
+departments,gho,indicator,legacy,NCD_CCS_CANCER_DEPT,NCD_CCS_CANCER_DEPT,General availability of cancer centres or cancer departments at tertiary level in the public sector,,,pending_verification
+dependence,gho,indicator,legacy,NCD_CCS_TOB_MGMT_GUIDE,NCD_CCS_TOB_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of tobacco dependence,,,pending_verification
+dependence,gho,indicator,legacy,O_Avail_community,O_Avail_community,Treatment for tobacco dependence available in the community,,,pending_verification
+dependence,gho,indicator,legacy,O_Avail_hlthSPACEclin,O_Avail_hlthSPACEclin,Treatment for tobacco dependence available in health clinics or other primary care facilities,,,pending_verification
+dependence,gho,indicator,legacy,O_Avail_hlth_clin,O_Avail_hlth_clin,Treatment for tobacco dependence available in health clinics or other primary care facilities,,,pending_verification
+dependence,gho,indicator,legacy,O_Avail_hosp,O_Avail_hosp,Treatment for tobacco dependence available in hospitals,,,pending_verification
+dependence,gho,indicator,legacy,O_Avail_off_hlth_prof,O_Avail_off_hlth_prof,Treatment for tobacco dependence available in offices of health professionals,,,pending_verification
+dependence,gho,indicator,legacy,O_Avail_other,O_Avail_other,Treatment for tobacco dependence available in other settings,,,pending_verification
+dependence,gho,indicator,legacy,O_Ins_community,O_Ins_community,Treatment for tobacco dependence in the community cost covered,,,pending_verification
+dependence,gho,indicator,legacy,O_Ins_hlth_clin,O_Ins_hlth_clin,Treatment for tobacco dependence in health clinics or other primary care facilities cost covered,,,pending_verification
+dependence,gho,indicator,legacy,O_Ins_hosp,O_Ins_hosp,Treatment for tobacco dependence in hospitals cost covered,,,pending_verification
+dependence,gho,indicator,legacy,O_Ins_off_hlth_prof,O_Ins_off_hlth_prof,Treatment for tobacco dependence in offices of health professionals cost covered,,,pending_verification
+dependence,gho,indicator,legacy,O_Ins_other,O_Ins_other,Treatment for tobacco dependence in other settings cost covered,,,pending_verification
+dependence,gho,indicator,legacy,RSUD_30,RSUD_30,Sector for inpatient treatment of alcohol dependence,,,pending_verification
+dependence,gho,indicator,legacy,RSUD_31,RSUD_31,Sector for outpatient treatment of alcohol dependence,,,pending_verification
+dependence,gho,indicator,legacy,RSUD_35,RSUD_35,Sector for inpatient treatment of drug dependence,,,pending_verification
+dependence,gho,indicator,legacy,RSUD_36,RSUD_36,Sector for outpatient treatment of drug dependence,,,pending_verification
+dependence,gho,indicator,legacy,RSUD_37,RSUD_37,Sector for substitution maintenance therapy of opioid dependence,,,pending_verification
+dependence,gho,indicator,legacy,RSUD_410,RSUD_410,Reported treatment coverage for substance dependence,,,pending_verification
+dependence,gho,indicator,legacy,RSUD_470,RSUD_470,Timeframe for maintenance treatment of opioid dependence,,,pending_verification
+dependence,gho,indicator,legacy,RSUD_480,RSUD_480,Registration of medications for alcohol dependence and withdrawal,,,pending_verification
+dependence,gho,indicator,legacy,RSUD_49,RSUD_49,Opioid agonist pharmacotherapy for the treatment of opioid dependence (detoxification or maintenance),,,pending_verification
+dependence,gho,indicator,legacy,RSUD_490,RSUD_490,Registration of medications for opioid dependence,,,pending_verification
+dependence,gho,indicator,legacy,RSUD_51,RSUD_51,Methadone used for the treatment of opioid dependence,,,pending_verification
+dependence,gho,indicator,legacy,RSUD_53,RSUD_53,Methadone formulation used for the treatment of opiod dependence,,,pending_verification
+dependence,gho,indicator,legacy,RSUD_54,RSUD_54,Buprenorphine used for the treatment of opioid dependence,,,pending_verification
+dependence,gho,indicator,legacy,RSUD_56,RSUD_56,Buprenorphine/naloxone used for the treatment of opioid dependence,,,pending_verification
+dependence,gho,indicator,legacy,RSUD_89,RSUD_89,Opioid agonist pharmacotherapy for the treatment of opioid dependence (maintenance),,,pending_verification
+dependence,gho,indicator,legacy,SA_0000001461,SA_0000001461,"Alcohol dependence (15+ ), 12-month prevalence (%) with 95%CI",,,pending_verification
+dependence,gho,indicator,legacy,SA_0000001461_ARCHIVED,SA_0000001461_ARCHIVED,"Alcohol dependence (15+ ), 12-month prevalence (%) with 95%CI",,,pending_verification
+dependence,gho,indicator,legacy,SA_0000001468,SA_0000001468,"Treatment admissions (inpatient), alcohol dependence, per 100,000",,,pending_verification
+dependence,gho,indicator,legacy,SA_0000001744,SA_0000001744,"Alcohol, regional prevalence of alcohol dependence (%)",,,pending_verification
+dependence,gho,indicator,legacy,SA_0000001744_ARCHIVED,SA_0000001744_ARCHIVED,"Alcohol, regional prevalence of alcohol dependence (%)",,,pending_verification
+dependence,gho,indicator,legacy,TOBACCO_MPOWER_O1_TREATMENTSUPPORT,TOBACCO_MPOWER_O1_TREATMENTSUPPORT,Tobacco Offer help: O1 Support for treatment of tobacco dependence / Availability of smoking cessation support,,,pending_verification
+depicting,gho,indicator,legacy,W20_flavours_A,W20_flavours_A,Cigarette packaging and labelling must not use descriptors depicting flavours,,,pending_verification
+depicting,gho,indicator,legacy,W20_flavours_B,W20_flavours_B,Other smoked tobacco packaging and labelling must not use descriptors depicting flavours,,,pending_verification
+depicting,gho,indicator,legacy,W20_flavours_C,W20_flavours_C,Smokeless tobacco packaging and labelling must not use descriptors depicting flavours,,,pending_verification
+depicts,gho,indicator,legacy,E14b_movies_anti_tob_ads,E14b_movies_anti_tob_ads,"Requirement to present prescribed anti-tobacco ads before, during or after the broadcasting or showing of any visual entertainment media product that depicts tobacco products, use or images",,,pending_verification
+depicts,gho,indicator,legacy,E19_movies_anti_tob_ads,E19_movies_anti_tob_ads,"Required anti-tobacco ads for any visual entertainment media product that depicts tobacco products, use or images",,,pending_verification
+depression,gho,indicator,legacy,GDO_q35,GDO_q35,Estimated population-based prevalence of depression,,,pending_verification
+depressive,ghe,cause,xmart,830,830,Depressive disorders,,,pending_verification
+depressive,ghe,cause,xmart,831,831,Major depressive disorder,,,pending_verification
+deprivations,sdg,series,unsdg,SD_MDP_ANDI,1.2.2,Average proportion of deprivations for people multidimensionally poor (%),,,pending_verification
+deprivations,sdg,series,unsdg,SD_MDP_ANDIHH,1.2.2,Average share of weighted deprivations of total households (intensity) (%),,,pending_verification
+dept,gho,indicator,legacy,NCD_CCS_NCDUnit_Operational,NCD_CCS_NCDUnit_Operational,"Existence of an Operational Unit, Branch, or Dept. in Ministry of Health with responsibility for NCDs",,,pending_verification
+derived,sdg,series,unsdg,EN_WBE_NDQTGRW,6.6.1,Nationally derived quantity of groundwater (millions of cubic metres per annum),,,pending_verification
+dermatitis,ghe,cause,xmart,1331,1331,Dermatitis,,,pending_verification
+describe,gho,indicator,legacy,TOBACCO_0000000393,TOBACCO_0000000393,Health warnings on other smoked tobacco packaging describe the harmful effects of tobacco use on health,,,pending_verification
+describe,gho,indicator,legacy,W14_harm_effects_A,W14_harm_effects_A,Do health warnings on cigarette packaging describe the harmful effects of tobacco use on health?,,,pending_verification
+describe,gho,indicator,legacy,W14_harm_effects_B,W14_harm_effects_B,Do health warnings on other smoked tobacco packaging describe the harmful effects of tobacco use on health?,,,pending_verification
+describe,gho,indicator,legacy,W14_harm_effects_C,W14_harm_effects_C,Do health warnings on smokeless tobacco packaging describe the harmful effects of tobacco use on health?,,,pending_verification
+descriptors,gho,indicator,legacy,W19_colours_numbers_A,W19_colours_numbers_A,Cigarette packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,,,pending_verification
+descriptors,gho,indicator,legacy,W19_colours_numbers_B,W19_colours_numbers_B,Other smoked tobacco packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,,,pending_verification
+descriptors,gho,indicator,legacy,W19_colours_numbers_C,W19_colours_numbers_C,Smokeless tobacco packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,,,pending_verification
+descriptors,gho,indicator,legacy,W20_flavours_A,W20_flavours_A,Cigarette packaging and labelling must not use descriptors depicting flavours,,,pending_verification
+descriptors,gho,indicator,legacy,W20_flavours_B,W20_flavours_B,Other smoked tobacco packaging and labelling must not use descriptors depicting flavours,,,pending_verification
+descriptors,gho,indicator,legacy,W20_flavours_C,W20_flavours_C,Smokeless tobacco packaging and labelling must not use descriptors depicting flavours,,,pending_verification

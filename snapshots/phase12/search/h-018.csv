@@ -1,0 +1,70 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+hep,gho,indicator,xmart,SDGHEPHBSAGPRV,SDGHEPHBSAGPRV,"Hepatitis, Hep B surface antigen (HBsAg) prevalence",,,pending_verification
+hep_emtct_hbv_voltron,gho,indicator,xmart,HEP_EMTCT_HBV_VOLTRON,HEP_EMTCT_HBV_VOLTRON,HBV surface antigen (HBsAg) testing among women attending antenatal care services,,,pending_verification
+hep_emtct_voltron,gho,indicator,legacy,HEP_EMTCT_VOLTRON,HEP_EMTCT_VOLTRON,Hepatitis EMTCT voltron indicator,,,pending_verification
+hep_gam_voltron,gho,indicator,xmart,HEP_GAM_VOLTRON,HEP_GAM_VOLTRON,"Hepatitis, HIV Co-infection",,,pending_verification
+hep_gam_voltron,gho,indicator,legacy,HEP_GAM_VOLTRON,HEP_GAM_VOLTRON,Hepatitis GAM-sourced indicator,,,pending_verification
+hep_hbv_birth_dose_coverage,gho,indicator,xmart,HEP_HBV_BIRTH_DOSE_COVERAGE,HEP_HBV_BIRTH_DOSE_COVERAGE,Hepatitis B birth dose vaccination coverage,,,pending_verification
+hep_idx,gho,indicator,xmart,HEP_IDX,HEP_IDX,HEP index,,,pending_verification
+hep_idx_contribution,gho,indicator,xmart,HEP_IDX_CONTRIBUTION,HEP_IDX_CONTRIBUTION,HEP index,,,pending_verification
+hep_idx_percent,gho,indicator,xmart,HEP_IDX_PERCENT,HEP_IDX_PERCENT,HEPI (Percent),,,pending_verification
+hep_overview_voltron,gho,indicator,xmart,HEP_OVERVIEW_VOLTRON,HEP_OVERVIEW_VOLTRON,Overview of Hepatitis Indicators,,,pending_verification
+hep_overview_voltron,gho,indicator,legacy,HEP_OVERVIEW_VOLTRON,HEP_OVERVIEW_VOLTRON,Hepatitis overview voltron indicator,,,pending_verification
+hep_prevention_voltron,gho,indicator,xmart,HEP_PREVENTION_VOLTRON,HEP_PREVENTION_VOLTRON,"Hepatitis, Prevention voltron",,,pending_verification
+hep_test_treat_num_voltron,gho,indicator,legacy,HEP_TEST_TREAT_NUM_VOLTRON,HEP_TEST_TREAT_NUM_VOLTRON,Hepatitis testing and treatment indicator (number),,,pending_verification
+hep_test_treat_pct_voltron,gho,indicator,legacy,HEP_TEST_TREAT_PCT_VOLTRON,HEP_TEST_TREAT_PCT_VOLTRON,Hepatitis testing and treatment indicator (percent),,,pending_verification
+hepatitis,ghe,cause,xmart,1231,1231,Cirrhosis due to hepatitis B,,,pending_verification
+hepatitis,ghe,cause,xmart,1232,1232,Cirrhosis due to hepatitis C,,,pending_verification
+hepatitis,ghe,cause,xmart,185,185,Hepatitis,,,pending_verification
+hepatitis,ghe,cause,xmart,186,186,Acute hepatitis A,,,pending_verification
+hepatitis,ghe,cause,xmart,190,190,Acute hepatitis B,,,pending_verification
+hepatitis,ghe,cause,xmart,200,200,Acute hepatitis C,,,pending_verification
+hepatitis,ghe,cause,xmart,205,205,Acute hepatitis E,,,pending_verification
+hepatitis,ghe,cause,xmart,661,661,Liver cancer secondary to hepatitis B,,,pending_verification
+hepatitis,ghe,cause,xmart,662,662,Liver cancer secondary to hepatitis C,,,pending_verification
+hepatitis,gho,indicator,xmart,AGE_HEPB,AGE_HEPB,Incidence rate of acute hepatitis B in older people (per 100 000 population) (SDG 3.3.4),,,pending_verification
+hepatitis,gho,indicator,xmart,HBV_DIAG_AND_TEST_COVERAGE_TOTAL_VOLTRON,HBV_DIAG_AND_TEST_COVERAGE_TOTAL_VOLTRON,"Hepatitis, Coverage of Hep B testing and treatment",,,pending_verification
+hepatitis,gho,indicator,xmart,HBV_TEST_AND_TREAT_CASCADE_VOLTRON,HBV_TEST_AND_TREAT_CASCADE_VOLTRON,Hepatitis testing and treatment cascade (number),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_DEATHS_NUM,HEPATITIS_DEATHS_NUM,Hepatitis - Deaths caused by chronic hepatitis B and C,,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_DEATHS_RATE,HEPATITIS_DEATHS_RATE,Hepatitis - Deaths caused by chronic hepatitis B and C (per 100 000 population),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HBV_DEATHS_NUM,HEPATITIS_HBV_DEATHS_NUM,Deaths caused by chronic hepatitis B (HBV) infection (number),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HBV_DIAGNOSED_NUM,HEPATITIS_HBV_DIAGNOSED_NUM,Chronic hepatitis B (HBV) infected persons diagnosed (number),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,Chronic hepatitis B (HBV) diagnosis coverage as a percentage of infected (%),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HBV_INFECTIONS_NEW_NUM,HEPATITIS_HBV_INFECTIONS_NEW_NUM,New chronic hepatitis B (HBV) infections (number),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HBV_LIVINGWITH_NUM,HEPATITIS_HBV_LIVINGWITH_NUM,People living with chronic hepatitis B (HBV) (number),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HBV_PREVALENCE_PER100,HEPATITIS_HBV_PREVALENCE_PER100,Prevalence of chronic hepatitis B (HBV) in the general population (%),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_NUM,HEPATITIS_HBV_TREATMENT_NUM,Persons on chronic hepatitis B (HBV) treatment (number),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of diagnosed (%),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of total infected (%),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_DEATHS_NUM,HEPATITIS_HCV_DEATHS_NUM,Deaths caused by chronic hepatitis C (HCV) infection (number),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,HEPATITIS_HCV_DIAGNOSED_CRD_NUM,"Chronic hepatitis C (HCV) infected persons diagnosed, including cured (number)",,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSED_NUM,HEPATITIS_HCV_DIAGNOSED_NUM,Chronic hepatitis C (HCV) infected persons diagnosed (number),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) diagnosis coverage as percentage of total HCV infected, including cured (%)",,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_INFECTIONS_NEW_NUM,HEPATITIS_HCV_INFECTIONS_NEW_NUM,New chronic hepatitis C (HCV) infections (number),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,People living with chronic hepatitis C (HCV) including cured (all ages) (adjusted number),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_LIVINGWITH_NUM,HEPATITIS_HCV_LIVINGWITH_NUM,People living with chronic hepatitis C (HCV) (number),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_PREVALENCE_PER100,HEPATITIS_HCV_PREVALENCE_PER100,Prevalence of chronic hepatitis C (HCV) ) in the general population (%),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_TESTING_HIV_PERCENT,HEPATITIS_HCV_TESTING_HIV_PERCENT,People living with HIV diagnosed with chronic hepatitis C infection (percent),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_TESTING_PWID_PERCENT,HEPATITIS_HCV_TESTING_PWID_PERCENT,"People living with HIV who inject drugs, diagnosed with chronic hepatitis C infection (percent)",,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_NUM,HEPATITIS_HCV_TREATMENT_CUM_NUM,"Persons on chronic hepatitis C (HCV) treatment, cumulative (number)",,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) cumulative treatment rate as percentage of total infected, including cured  (%)",,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_HIV_PERCENT,HEPATITIS_HCV_TREATMENT_HIV_PERCENT,People living with HIV treated for chronic hepatitis C infection (percent),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_INITIATED_NUM,HEPATITIS_HCV_TREATMENT_INITIATED_NUM,Persons initiated chronic hepatitis C(HCV) treatment (number),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100,HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100,Chronic hepatitis C (HCV) treatment rate as percentage of diagnosed (%),,,pending_verification
+hepatitis,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,"People living with HIV who inject drugs, treated for chronic hepatitis C infection (percent)",,,pending_verification
+hepatitis,gho,indicator,legacy,HEPB_HBSAG_CARRIER,HEPB_HBSAG_CARRIER,Hepatitis B surface antigen (HBsAG) carriers (per 100 000 population),,,pending_verification
+hepatitis,gho,indicator,legacy,HEP_EMTCT_VOLTRON,HEP_EMTCT_VOLTRON,Hepatitis EMTCT voltron indicator,,,pending_verification
+hepatitis,gho,indicator,xmart,HEP_GAM_VOLTRON,HEP_GAM_VOLTRON,"Hepatitis, HIV Co-infection",,,pending_verification
+hepatitis,gho,indicator,legacy,HEP_GAM_VOLTRON,HEP_GAM_VOLTRON,Hepatitis GAM-sourced indicator,,,pending_verification
+hepatitis,gho,indicator,xmart,HEP_HBV_BIRTH_DOSE_COVERAGE,HEP_HBV_BIRTH_DOSE_COVERAGE,Hepatitis B birth dose vaccination coverage,,,pending_verification
+hepatitis,gho,indicator,xmart,HEP_OVERVIEW_VOLTRON,HEP_OVERVIEW_VOLTRON,Overview of Hepatitis Indicators,,,pending_verification
+hepatitis,gho,indicator,legacy,HEP_OVERVIEW_VOLTRON,HEP_OVERVIEW_VOLTRON,Hepatitis overview voltron indicator,,,pending_verification
+hepatitis,gho,indicator,xmart,HEP_PREVENTION_VOLTRON,HEP_PREVENTION_VOLTRON,"Hepatitis, Prevention voltron",,,pending_verification
+hepatitis,gho,indicator,legacy,HEP_TEST_TREAT_NUM_VOLTRON,HEP_TEST_TREAT_NUM_VOLTRON,Hepatitis testing and treatment indicator (number),,,pending_verification
+hepatitis,gho,indicator,legacy,HEP_TEST_TREAT_PCT_VOLTRON,HEP_TEST_TREAT_PCT_VOLTRON,Hepatitis testing and treatment indicator (percent),,,pending_verification
+hepatitis,gho,indicator,legacy,HHS_LAWPOLICY,HHS_LAWPOLICY,"HIV, Hepatitis, and STI-related laws and policies",,,pending_verification
+hepatitis,gho,indicator,xmart,MN_HEPB_BD,MN_HEPB_BD,Hepatitis B first dose vaccine given within 24 hours after birth (%),,,pending_verification
+hepatitis,gho,indicator,legacy,PRISON_B11_VACPREV_HEPA,PRISON_B11_VACPREV_HEPA,In-prison vaccination for Hepatitis A,,,pending_verification
+hepatitis,gho,indicator,legacy,PRISON_B11_VACPREV_HEPB,PRISON_B11_VACPREV_HEPB,In-prison vaccination for Hepatitis B,,,pending_verification
+hepatitis,gho,indicator,legacy,PRISON_D4_HEPB_DIAG_TOT,PRISON_D4_HEPB_DIAG_TOT,In-prison Hepatitis B diagnosis (number of diagnoses),,,pending_verification
+hepatitis,gho,indicator,legacy,PRISON_D4_HEPC_DIAG_TOT,PRISON_D4_HEPC_DIAG_TOT,In-prison Hepatitis C diagnosis (number of diagnoses),,,pending_verification

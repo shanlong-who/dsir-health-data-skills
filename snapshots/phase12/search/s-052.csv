@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+statistical,sdg,series,unsdg,IQ_SPI_PIL4,17.18.1,Data Sources performance index (Statistical Performance Indicators Pillar 4) (Index),,,pending_verification
+statistical,sdg,series,unsdg,IQ_SPI_PIL5,17.18.1,Data Infrastructure performance index (Statistical Performance Indicators Pillar 5) (Index),,,pending_verification
+statistical,sdg,series,unsdg,SG_STT_CAPTY,17.19.1,Dollar value of all resources made available to strengthen statistical capacity in developing countries (current United States dollars),,,pending_verification
+statistical,sdg,series,unsdg,SG_STT_FPOS,17.18.2,Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),,,pending_verification
+statistical,sdg,series,unsdg,SG_STT_NSDSFDDNR,17.18.3,Countries with national statistical plans with funding from donors (1 = YES; 0 = NO),,,pending_verification
+statistical,sdg,series,unsdg,SG_STT_NSDSFDGVT,17.18.3,Countries with national statistical plans with funding from Government (1 = YES; 0 = NO),,,pending_verification
+statistical,sdg,series,unsdg,SG_STT_NSDSFDOTHR,17.18.3,Countries with national statistical plans with funding from others (1 = YES; 0 = NO),,,pending_verification
+statistical,sdg,series,unsdg,SG_STT_NSDSFND,17.18.3,Countries with national statistical plans that are fully funded (1 = YES; 0 = NO),,,pending_verification
+statistical,sdg,series,unsdg,SG_STT_NSDSIMPL,17.18.3,Countries with national statistical plans that are under implementation (1 = YES; 0 = NO),,,pending_verification
+statistics,sdg,indicator,unsdg,17.18.2,17.18.2,Number of countries that have national statistical legislation that complies with the Fundamental Principles of Official Statistics,,,pending_verification
+statistics,sdg,series,unsdg,SG_STT_FPOS,17.18.2,Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),,,pending_verification
+status,gho,indicator,xmart,AGE_GS_INDDATA,AGE_GS_INDDATA,"Percentage of countries with cross-sectional, nationally representative, publicly available and anonymous individual level data on older persons and their health status and needs collected since 2010",,,pending_verification
+status,gho,indicator,xmart,AGE_GS_SURVEYDATA,AGE_GS_SURVEYDATA,"Percentage of countries with longitudinal, nationally representative surveys (cohort or panel) on older persons and their health status and needs available in the public domain",,,pending_verification
+status,gho,indicator,legacy,AMR_GI_001,AMR_GI_001,Status of countries enrolled in GLASS,,,pending_verification
+status,gho,indicator,legacy,AMR_GI_002,AMR_GI_002,Status of National coordination center establishment,,,pending_verification
+status,gho,indicator,legacy,AMR_GI_003,AMR_GI_003,Status of National plans to implement and strengthen antimicrobial surveillance,,,pending_verification
+status,gho,indicator,legacy,EMFSTATUS,EMFSTATUS,Legislative status,,,pending_verification
+status,gho,indicator,xmart,GDHM_SURVEY_COUNTRYRESPONSE_SCORE,GDHM_SURVEY_COUNTRYRESPONSE_SCORE,Status of digital maturity phase for each of the indicators in the GDHM survey.,,,pending_verification
+status,gho,indicator,legacy,GDO_q16x3,GDO_q16x3,Availability and status of dementia reporting in the past two years,,,pending_verification
+status,gho,indicator,legacy,HIV_STATUSKNOWNART,HIV_STATUSKNOWNART,Percentage of people living with HIV who know their status receiving antiretroviral therapy,,,pending_verification
+status,gho,indicator,legacy,HIV_STATUSKNOWNHIV,HIV_STATUSKNOWNHIV,Percentage of people living with HIV who know their HIV status,,,pending_verification
+status,gho,indicator,xmart,MALARIA_INDIG_STATUS,MALARIA_INDIG_STATUS,Status of indigenous malaria cases,,,pending_verification
+status,gho,indicator,legacy,MALARIA_INDIG_STATUS,MALARIA_INDIG_STATUS,Status of indigenous malaria cases,,,pending_verification
+status,gho,indicator,legacy,NTD_2,NTD_2,Dracunculiasis certification status of countries at the beginning of the year,,,pending_verification
+status,gho,indicator,legacy,NTD_6,NTD_6,Status of elimination of trachoma as a public health problem,,,pending_verification
+status,gho,indicator,legacy,NTD_BEJELSTATUS,NTD_BEJELSTATUS,Status of bejel endemicity,,,pending_verification
+status,gho,indicator,legacy,NTD_BU_END,NTD_BU_END,Buruli ulcer: status of endemicity of Buruli ulcer,,,pending_verification
+status,gho,indicator,legacy,NTD_LEISHCEND,NTD_LEISHCEND,Status of endemicity of cutaneous leishmaniasis,,,pending_verification
+status,gho,indicator,legacy,NTD_LEISHVEND,NTD_LEISHVEND,Status of endemicity of visceral leishmaniasis,,,pending_verification
+status,gho,indicator,legacy,NTD_ONCHSTATUS,NTD_ONCHSTATUS,Status of endemicity of onchocerciasis,,,pending_verification
+status,gho,indicator,legacy,NTD_PINTASTATUS,NTD_PINTASTATUS,Status of pinta endemicity,,,pending_verification
+status,gho,indicator,legacy,NTD_TSOL1,NTD_TSOL1,Status of endemicity of Taenia solium,,,pending_verification
+status,gho,indicator,legacy,NTD_YAWSEND,NTD_YAWSEND,Status of yaws endemicity,,,pending_verification
+status,gho,indicator,legacy,TAXBEV_ALCOHOLSALESTATUS,TAXBEV_ALCOHOLSALESTATUS,Status of alcohol sale,,,pending_verification
+status,gho,indicator,xmart,TB_drs_risk_factors_or,TB_drs_risk_factors_or,"Risk factors associated with RR/MDR-TB, including treatment history, age, HIV status and sex",,,pending_verification
+status,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+status,gho,indicator,xmart,TB_hivtest_hivpos_prct,TB_hivtest_hivpos_prct,"Percentage of people diagnosed with a new episode of TB whose HIV status was documented, among them percentage of people who were HIV-positive.",,,pending_verification
+status,gho,indicator,legacy,TB_hivtest_pct,TB_hivtest_pct,TB patients with known HIV status (%),,,pending_verification
+status,gho,indicator,xmart,TB_is_risk_factors_or,TB_is_risk_factors_or,"Risk factors associated with under-reporting, including age, HIV status, sex, site of disease, bacteriological confirmation and type of provider",,,pending_verification
+status,sdg,indicator,unsdg,1.1.1,1.1.1,"Proportion of the population living below the international poverty line by sex, age, employment status and geographic location (urban/rural)",,,pending_verification
+status,sdg,indicator,unsdg,11.7.2,11.7.2,"Proportion of persons victim of non-sexual or sexual harassment, by sex, age, disability status and place of occurrence, in the previous 12 months",,,pending_verification
+status,sdg,indicator,unsdg,2.2.3,2.2.3,"Prevalence of anaemia in women aged 15 to 49 years, by pregnancy status (percentage)",,,pending_verification
+status,sdg,indicator,unsdg,2.3.2,2.3.2,"Average income of small-scale food producers, by sex and indigenous status",,,pending_verification
+status,sdg,indicator,unsdg,4.5.1,4.5.1,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",,,pending_verification
+status,sdg,indicator,unsdg,8.8.1,8.8.1,"Fatal and non-fatal occupational injuries per 100,000 workers, by sex and migrant status",,,pending_verification
+status,sdg,indicator,unsdg,8.8.2,8.8.2,"Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation, by sex and migrant status",,,pending_verification
+status,sdg,series,unsdg,AG_LND_SUST_PRXCSS,2.4.1,"[PROXY] Progress toward productive and sustainable agriculture, current status score",,,pending_verification
+status,sdg,series,unsdg,ER_UNK_LBREDN,2.5.2,Number of local breeds with unknown risk status (number),,,pending_verification
+status,sdg,series,unsdg,ER_UNK_TRBBREDN,2.5.2,Number of transboundary breeds with unknown risk status (number),,,pending_verification
+status,sdg,series,unsdg,SE_ADT_AMP_LITR,4.5.1,Adjusted immigration status parity index for youth/adult literacy rate (ratio),,,pending_verification
+status,sdg,series,unsdg,SE_NAP_ACHI,4.5.1,Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+status,sdg,series,unsdg,SG_NHR_CMPLNC,16.a.1,"Countries with National Human Rights Institutions in compliance with the Paris Principles (0 = No status; 1 = Status B, partially compliant; 2 = Status A, fully compliant)",,,pending_verification
+status,sdg,series,unsdg,SL_EMP_FTLINJUR,8.8.1,"Fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+status,sdg,series,unsdg,SL_EMP_INJUR,8.8.1,"Non-fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+status,sdg,series,unsdg,TM_TAX_DMFN,17.12.1,"Average tariff applied by developed countries, most-favored nation status, by type of product (%)",,,pending_verification
+status,sdg,series,unsdg,TM_TAX_DPRF,17.12.1,"Average tariff applied by developed countries, preferential status, by type of product (%)",,,pending_verification
+status,sdg,series,unsdg,TM_TAX_WMFN,17.10.1,"Worldwide weighted tariff-average, most-favoured-nation status, by type of product (%)",,,pending_verification
+status,sdg,series,unsdg,TM_TAX_WMPS,17.10.1,"Worldwide weighted tariff-average, preferential status, by type of product (%)",,,pending_verification
+statutory,sdg,indicator,unsdg,16.10.2,16.10.2,"Number of countries that adopt and implement constitutional, statutory and/or policy guarantees for public access to information",,,pending_verification
+statutory,sdg,series,unsdg,SG_INF_ACCSS,16.10.2,"Countries that adopt and implement constitutional, statutory and/or policy guarantees for public access to information",,,pending_verification
+statutory,sdg,series,unsdg,SI_COV_PENSN,1.3.1,"[ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",,,pending_verification
+stay,gho,indicator,legacy,RSUD_46,RSUD_46,"Length of stay for inpatient detoxification, days",,,pending_verification
+stay,gho,indicator,legacy,RSUD_47,RSUD_47,"Length of stay for inpatient short-term treatment, days",,,pending_verification
+stay,gho,indicator,legacy,RSUD_48,RSUD_48,"Length of stay for inpatient long-term residential treatment, days",,,pending_verification

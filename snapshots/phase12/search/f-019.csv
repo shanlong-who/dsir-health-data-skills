@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+functions,gho,indicator,xmart,WCO_KEYFUNCTIONS,WCO_KEYFUNCTIONS,Key Functions,,,pending_verification
+functions,gho,indicator,legacy,WCO_KEYFUNCTIONS,WCO_KEYFUNCTIONS,Key functions,,,pending_verification
+functions,gho,indicator,xmart,WCO_KEYFUNCTIONS_GROUPED_PER100,WCO_KEYFUNCTIONS_GROUPED_PER100,Key functions by groups (%),,,pending_verification
+functions,gho,indicator,legacy,WCO_KEYFUNCTIONS_GROUPED_PER100,WCO_KEYFUNCTIONS_GROUPED_PER100,Key functions by groups (%),,,pending_verification
+fund,gho,indicator,xmart,TB_fund_rcvd_exp_money,TB_fund_rcvd_exp_money,TB_fund_rcvd_exp_money,,,pending_verification
+fund,gho,indicator,xmart,TB_fund_rcvd_money,TB_fund_rcvd_money,TB_fund_rcvd_money,,,pending_verification
+fundamental,sdg,indicator,unsdg,17.18.2,17.18.2,Number of countries that have national statistical legislation that complies with the Fundamental Principles of Official Statistics,,,pending_verification
+fundamental,sdg,series,unsdg,SG_STT_FPOS,17.18.2,Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),,,pending_verification
+funded,gho,indicator,legacy,SA_0000001710,SA_0000001710,Public-funded alcohol research/monitoring programmes,,,pending_verification
+funded,sdg,indicator,unsdg,17.1.2,17.1.2,Proportion of domestic budget funded by domestic taxes,,,pending_verification
+funded,sdg,indicator,unsdg,17.18.3,17.18.3,"Number of countries with a national statistical plan that is fully funded and under implementation, by source of funding",,,pending_verification
+funded,sdg,series,unsdg,GC_GOB_TAXD,17.1.2,Proportion of domestic budget funded by domestic taxes (%),,,pending_verification
+funded,sdg,series,unsdg,SG_STT_NSDSFND,17.18.3,Countries with national statistical plans that are fully funded (1 = YES; 0 = NO),,,pending_verification
+funding,gho,indicator,xmart,ASSISTIVETECH_PAYERSAT,ASSISTIVETECH_PAYERSAT,Funding for assistive products (%),,,pending_verification
+funding,gho,indicator,legacy,ASSISTIVETECH_PAYERSAT,ASSISTIVETECH_PAYERSAT,Funding for assistive products (%),,,pending_verification
+funding,gho,indicator,xmart,ASSISTIVETECH_Q03,ASSISTIVETECH_Q03,Availability of public funding for assistive technology,,,pending_verification
+funding,gho,indicator,legacy,ASSISTIVETECH_Q03,ASSISTIVETECH_Q03,Availability of public funding for assistive technology,,,pending_verification
+funding,gho,indicator,legacy,E18_csr_anti_tobacco_media,E18_csr_anti_tobacco_media,"Ban on tobacco companies funding or making contributions (including in-kind contributions) to smoking prevention media campaigns, including those directed at youth",,,pending_verification
+funding,gho,indicator,legacy,GDO_q11x2x5,GDO_q11x2x5,Provision of governmental funding to dementia nongovernmental organization for activities/services,,,pending_verification
+funding,gho,indicator,legacy,GDO_q18x2,GDO_q18x2,Availability of funding for dementia-specific research plan/programme,,,pending_verification
+funding,gho,indicator,legacy,GDO_q2x1x2,GDO_q2x1x2,Availability of funding for dementia national plan,,,pending_verification
+funding,gho,indicator,legacy,GOE_Q007,GOE_Q007,Public funding for eHealth,,,pending_verification
+funding,gho,indicator,legacy,GOE_Q008,GOE_Q008,Private funding for eHealth,,,pending_verification
+funding,gho,indicator,legacy,GOE_Q009,GOE_Q009,Donor/ non-public development funding for eHealth,,,pending_verification
+funding,gho,indicator,legacy,GOE_Q011,GOE_Q011,Strategy implementation funding available for eHealth,,,pending_verification
+funding,gho,indicator,legacy,GOE_Q012,GOE_Q012,Proportion of public funding,,,pending_verification
+funding,gho,indicator,legacy,GOE_Q013,GOE_Q013,Proportion of private funding,,,pending_verification
+funding,gho,indicator,legacy,GOE_Q014,GOE_Q014,Proportion of donor/non public development funding,,,pending_verification
+funding,gho,indicator,legacy,GOE_Q015,GOE_Q015,Proportion ofpublic private partnerships funding,,,pending_verification
+funding,gho,indicator,legacy,GOE_Q059,GOE_Q059,Funding,,,pending_verification
+funding,gho,indicator,legacy,GOE_Q133,GOE_Q133,Lack of funding,,,pending_verification
+funding,gho,indicator,legacy,GOE_Q155,GOE_Q155,Lack of funding,,,pending_verification
+funding,gho,indicator,legacy,RSUD_75,RSUD_75,Funding method for substance use disorder prevention,,,pending_verification
+funding,gho,indicator,legacy,RS_229,RS_229,Availability of funding for national road safety strategy,,,pending_verification
+funding,sdg,indicator,unsdg,11.4.1,11.4.1,"Total per capita expenditure on the preservation, protection and conservation of all cultural and natural heritage, by source of funding (public, private), type of heritage (cultural, natural) and level of government (national, regional, and local/municipal)",,,pending_verification
+funding,sdg,indicator,unsdg,17.18.3,17.18.3,"Number of countries with a national statistical plan that is fully funded and under implementation, by source of funding",,,pending_verification
+funding,sdg,indicator,unsdg,17.7.1,17.7.1,"Total amount of funding for developing and developed countries to promote the development, transfer, dissemination and diffusion of environmentally sound technologies",,,pending_verification
+funding,sdg,series,unsdg,ER_IAS_GLOFUN,15.8.1,"Recipient countries of global funding with access to any funding from global financial mechanisms for projects related to invasive alien species  management (1 = YES, 0 = NO)",,,pending_verification
+funding,sdg,series,unsdg,ER_IAS_GLOFUNP,15.8.1,Proportion of recipient countries of global funding with access to any funding from global financial mechanisms for projects related to invasive alien species  management (%),,,pending_verification
+funding,sdg,series,unsdg,ER_RDE_OSEX,14.a.1,National ocean science expenditure as a share of total research and development funding (%),,,pending_verification
+funding,sdg,series,unsdg,SG_STT_NSDSFDDNR,17.18.3,Countries with national statistical plans with funding from donors (1 = YES; 0 = NO),,,pending_verification
+funding,sdg,series,unsdg,SG_STT_NSDSFDGVT,17.18.3,Countries with national statistical plans with funding from Government (1 = YES; 0 = NO),,,pending_verification
+funding,sdg,series,unsdg,SG_STT_NSDSFDOTHR,17.18.3,Countries with national statistical plans with funding from others (1 = YES; 0 = NO),,,pending_verification
+funds,gho,indicator,legacy,P14_funds_for_enforce,P14_funds_for_enforce,National smoking ban: DEDICATED FUNDS FOR ENFORCEMENT,,,pending_verification
+funds,gho,indicator,legacy,SA_0000001711,SA_0000001711,"Public funds designated for alcohol research/monitoring programmes, in Euros",,,pending_verification
+funds,gho,indicator,legacy,TOBACCO_0000000212,TOBACCO_0000000212,Dedicated funds for enforcement,,,pending_verification
+funds,gho,indicator,legacy,WCO_FUNDING_LEVEL_PER100,WCO_FUNDING_LEVEL_PER100,Funds available per level of the Organization (%),,,pending_verification
+funds,gho,indicator,legacy,WCO_FUNDING_TYPE_STRATEGY_PER100,WCO_FUNDING_TYPE_STRATEGY_PER100,Funds available per type of country office by Strategy (%),,,pending_verification
+fundus,gho,indicator,legacy,NCD_CCS_dilated_fundus,NCD_CCS_dilated_fundus,General availability of dilated fundus examination at the primary health care level,,,pending_verification
+fungal,ghe,cause,xmart,1333,1333,Fungal skin diseases,,,pending_verification
+fungi,gho,indicator,xmart,2022_HH_3.4.3,2022_HH_3.4.3,Capacity to perform AST for critically important fungi,,,pending_verification
+fungicides,gho,indicator,xmart,2020_FA_9.3,2020_FA_9.3,Optimizing antimicrobial pesticide such as bactericides and fungicides use in plant production,,,pending_verification
+fungicides,gho,indicator,xmart,2022_FA_5.2,2022_FA_5.2,National monitoring system for antimicrobial- pesticide use in plant production including bactericides and fungicides,,,pending_verification
+fungicides,gho,indicator,xmart,2022_OH_2.8.6,2022_OH_2.8.6,"Country has legislation on the registration and use of applicable pesticides with antimicrobial effects, such as bactericides and fungicides used in plant production.",,,pending_verification
+further,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_P_HH,FINPROTECTION_IMP_BNLFHU_P_HH,"Households further impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+further,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_TOT_HH,FINPROTECTION_IMP_BNLFHU_TOT_HH,"Households pushed below or further below a relative poverty line (reflecting basic needs: food, housing, utilities - developed by WHO/Europe) by out-of-pocket payments (%, national)",,,pending_verification
+further,gho,indicator,legacy,FINPROTECTION_IMP_P190_LEVEL_MILLION,FINPROTECTION_IMP_P190_LEVEL_MILLION,"Total population pushed further below the $1.90 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+further,gho,indicator,legacy,FINPROTECTION_IMP_P190_LEVEL_SH,FINPROTECTION_IMP_P190_LEVEL_SH,"Total population pushed further below the $1.90 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+further,gho,indicator,legacy,FINPROTECTION_IMP_P190_POP,FINPROTECTION_IMP_P190_POP,"Population pushed further below the $1.90 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+further,gho,indicator,legacy,FINPROTECTION_IMP_P215_POP,FINPROTECTION_IMP_P215_POP,"Population pushed further below the $2.15 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+further,gho,indicator,legacy,FINPROTECTION_IMP_P310_LEVEL_MILLION,FINPROTECTION_IMP_P310_LEVEL_MILLION,"Total population pushed further below the $3.20 a day poverty line by household health expenditures (millions, regional, global)",,,pending_verification
+further,gho,indicator,legacy,FINPROTECTION_IMP_P310_LEVEL_SH,FINPROTECTION_IMP_P310_LEVEL_SH,"Total population pushed further below the $3.20 a day poverty line by household health expenditures (%, regional, global)",,,pending_verification
+further,gho,indicator,legacy,FINPROTECTION_IMP_P310_POP,FINPROTECTION_IMP_P310_POP,"Population pushed further below the $3.20 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+further,gho,indicator,legacy,FINPROTECTION_IMP_P365_POP,FINPROTECTION_IMP_P365_POP,"Population pushed further below the $3.65 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification

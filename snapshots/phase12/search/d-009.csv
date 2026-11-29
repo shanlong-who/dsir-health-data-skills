@@ -1,0 +1,81 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+death_rate,ghe,measure,xmart,death_rate,death_rate,Death rate,,,pending_verification
+death_rate,ghe,selection,xmart,death_rate,GHE/death_estimates,Death rate,ghe_extended,,published
+death_rate,ghe,selection,xmart,death_rate,1130,Ischaemic heart disease crude death rate,ghe_ihd,,published
+death_rate,ghe,selection,xmart,death_rate,800,Diabetes mellitus crude death rate,ghe_diabetes,,published
+death_rate_hosp_per1000,gho,indicator,xmart,DEATH_RATE_HOSP_PER1000,DEATH_RATE_HOSP_PER1000,Rate of deaths due to SARS-CoV-2 (per 1000),,,pending_verification
+deathado,gho,indicator,xmart,DEATHADO,DEATHADO,Number of deaths among adolescents (10 to 19 years of age),,,pending_verification
+deathado,gho,indicator,legacy,DEATHADO,DEATHADO,Number of deaths among adolescents (10 to 19 years of age),,,pending_verification
+deaths,ghe,measure,xmart,deaths,deaths,Deaths,,,pending_verification
+deaths,ghe,selection,xmart,deaths,0,All-cause deaths by sex,ghe,,published
+deaths,ghe,selection,xmart,deaths,GHE/death_estimates,Deaths,ghe_extended,,published
+deaths,ghe,selection,xmart,deaths,1130,Ischaemic heart disease deaths,ghe_ihd,,published
+deaths,ghe,selection,xmart,deaths,800,Diabetes mellitus deaths,ghe_diabetes,,published
+deaths,ghe,measure,xmart,deaths_percent,deaths_percent,Share of deaths,,,pending_verification
+deaths,gho,indicator,xmart,AIR_11,AIR_11,Household air pollution attributable deaths,,,pending_verification
+deaths,gho,indicator,legacy,AIR_11,AIR_11,Household air pollution attributable deaths,,,pending_verification
+deaths,gho,indicator,legacy,AIR_12,AIR_12,Household air pollution attributable deaths in children under 5 years,,,pending_verification
+deaths,gho,indicator,legacy,AIR_13,AIR_13,Household air pollution attributable deaths per 100'000 capita,,,pending_verification
+deaths,gho,indicator,legacy,AIR_14,AIR_14,Household air pollution attributable deaths per 100'000 children under 5 years,,,pending_verification
+deaths,gho,indicator,xmart,AIR_35,AIR_35,Household and ambient air pollution attributable deaths,,,pending_verification
+deaths,gho,indicator,legacy,AIR_35,AIR_35,Joint effects of air pollution attributable deaths,,,pending_verification
+deaths,gho,indicator,legacy,AIR_36,AIR_36,Joint effects of air pollution attributable deaths in children under 5 years,,,pending_verification
+deaths,gho,indicator,legacy,AIR_4,AIR_4,Ambient air pollution attributable deaths in children under 5 years,,,pending_verification
+deaths,gho,indicator,xmart,AIR_41,AIR_41,Ambient air pollution attributable deaths,,,pending_verification
+deaths,gho,indicator,legacy,AIR_41,AIR_41,Ambient air pollution attributable deaths,,,pending_verification
+deaths,gho,indicator,legacy,AIR_50,AIR_50,"Ambient air pollution attributable deaths (per 100 000 population, age-standardized)",,,pending_verification
+deaths,gho,indicator,legacy,AIR_6,AIR_6,Ambient air pollution attributable deaths per 100'000 children under 5 years,,,pending_verification
+deaths,gho,indicator,xmart,BD_NODC,BD_NODC,Crude death rate (deaths per 1000 population),,,pending_verification
+deaths,gho,indicator,legacy,CC_1,CC_1,Climate change attributable deaths,,,pending_verification
+deaths,gho,indicator,legacy,CC_3,CC_3,Climate change attributable deaths per 100'000 capita,,,pending_verification
+deaths,gho,indicator,legacy,CC_5,CC_5,Climate change attributable deaths ('000) in children under 5 years,,,pending_verification
+deaths,gho,indicator,legacy,CC_6,CC_6,Climate change attributable deaths per 100'000 children under 5 years,,,pending_verification
+deaths,gho,indicator,xmart,CHILDDEATH5TO14,CHILDDEATH5TO14,Number of deaths among children 5 to 14 years of age,,,pending_verification
+deaths,gho,indicator,legacy,CHILDDEATH5TO14,CHILDDEATH5TO14,Number of deaths among children 5 to 14 years of age,,,pending_verification
+deaths,gho,indicator,legacy,CHILDMORT_DEATHS_10TO14,CHILDMORT_DEATHS_10TO14,Number of deaths among children ages 10 to 14 years,,,pending_verification
+deaths,gho,indicator,legacy,CHOLERA_0000000002,CHOLERA_0000000002,Number of reported deaths from cholera,,,pending_verification
+deaths,gho,indicator,xmart,CM_01,CM_01,Number of deaths among children under-five,,,pending_verification
+deaths,gho,indicator,legacy,CM_01,CM_01,Number of under-five deaths,,,pending_verification
+deaths,gho,indicator,xmart,CM_02,CM_02,Number of infant deaths (between birth and 11 months),,,pending_verification
+deaths,gho,indicator,legacy,CM_02,CM_02,Number of infant deaths,,,pending_verification
+deaths,gho,indicator,xmart,CM_03,CM_03,Number of neonatal deaths (0 to 27 days),,,pending_verification
+deaths,gho,indicator,legacy,CM_03,CM_03,Number of neonatal deaths,,,pending_verification
+deaths,gho,indicator,xmart,CM_04,CM_04,Number of deaths among children ages 5 to 9 years,,,pending_verification
+deaths,gho,indicator,legacy,CM_04,CM_04,Number of deaths among children ages 5 to 9 years,,,pending_verification
+deaths,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE,COVID_DEATHS_CUMULATIVE,Number of COVID-19 deaths reported to WHO (cumulative total),,,pending_verification
+deaths,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE_PER_100K,COVID_DEATHS_CUMULATIVE_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population (cumulative total),,,pending_verification
+deaths,gho,indicator,xmart,COVID_DEATHS_LAST_REPORTED,COVID_DEATHS_LAST_REPORTED,Date of last SARS-CoV-2 deaths reported,,,pending_verification
+deaths,gho,indicator,xmart,COVID_DEATHS_NEW,COVID_DEATHS_NEW,Number of COVID-19 deaths reported to WHO,,,pending_verification
+deaths,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK,COVID_DEATHS_NEW_EPIWEEK,Number of weekly COVID-19 deaths reported to WHO,,,pending_verification
+deaths,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK_PER_100K,COVID_DEATHS_NEW_EPIWEEK_PER_100K,Weekly COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+deaths,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_28DAYS,COVID_DEATHS_NEW_LAST_28DAYS,Number of COVID-19 deaths reported to WHO,,,pending_verification
+deaths,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+deaths,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_7DAYS,COVID_DEATHS_NEW_LAST_7DAYS,Number of COVID-19 deaths reported to WHO,,,pending_verification
+deaths,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+deaths,gho,indicator,xmart,COVID_DEATHS_NEW_PREVIOUS_28DAYS,COVID_DEATHS_NEW_PREVIOUS_28DAYS,Number of New COVID-19 deaths (in the previous 28 days),,,pending_verification
+deaths,gho,indicator,xmart,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+deaths,gho,indicator,xmart,COVID_DEATHS_PERCENT_CHANGE_LAST_28DAYS,COVID_DEATHS_PERCENT_CHANGE_LAST_28DAYS,Percentage change in COVID-19 deaths (in the last 28 days),,,pending_verification
+deaths,gho,indicator,xmart,COVID_DEATHS_PERCENT_CHANGE_LAST_7DAYS,COVID_DEATHS_PERCENT_CHANGE_LAST_7DAYS,Percentage change in COVID-19 deaths (in the last 7 days),,,pending_verification
+deaths,gho,indicator,xmart,DEATHADO,DEATHADO,Number of deaths among adolescents (10 to 19 years of age),,,pending_verification
+deaths,gho,indicator,legacy,DEATHADO,DEATHADO,Number of deaths among adolescents (10 to 19 years of age),,,pending_verification
+deaths,gho,indicator,xmart,DEATH_RATE_HOSP_PER1000,DEATH_RATE_HOSP_PER1000,Rate of deaths due to SARS-CoV-2 (per 1000),,,pending_verification
+deaths,gho,indicator,legacy,FOODBORNE_DTH,FOODBORNE_DTH,Foodborne deaths,,,pending_verification
+deaths,gho,indicator,legacy,FOODBORNE_DTH_100K,FOODBORNE_DTH_100K,Foodborne deaths per 100 000,,,pending_verification
+deaths,gho,indicator,legacy,FOODBORNE_DTH_100K_GE5,FOODBORNE_DTH_100K_GE5,"Foodborne deaths per 100 000, aged 5 years and above",,,pending_verification
+deaths,gho,indicator,legacy,FOODBORNE_DTH_100K_LT5,FOODBORNE_DTH_100K_LT5,"Foodborne deaths per 100 000, aged less than 5 years",,,pending_verification
+deaths,gho,indicator,legacy,FOODBORNE_DTH_100K_TOTAL,FOODBORNE_DTH_100K_TOTAL,"Foodborne deaths per 100 000, all ages",,,pending_verification
+deaths,gho,indicator,legacy,FOODBORNE_DTH_CASE,FOODBORNE_DTH_CASE,Foodborne deaths per case,,,pending_verification
+deaths,gho,indicator,legacy,FOODBORNE_DTH_GE5,FOODBORNE_DTH_GE5,"Foodborne deaths, aged 5 years and above",,,pending_verification
+deaths,gho,indicator,legacy,FOODBORNE_DTH_LT5,FOODBORNE_DTH_LT5,"Foodborne deaths, aged less than 5 years",,,pending_verification
+deaths,gho,indicator,legacy,FOODBORNE_DTH_TOTAL,FOODBORNE_DTH_TOTAL,"Foodborne deaths, all ages",,,pending_verification
+deaths,gho,indicator,legacy,HAZARD_DTH_GE5,HAZARD_DTH_GE5,"Deaths caused by hazards, aged 5 years and above",,,pending_verification
+deaths,gho,indicator,legacy,HAZARD_DTH_LT5,HAZARD_DTH_LT5,"Deaths caused by hazards, aged less than 5 years",,,pending_verification
+deaths,gho,indicator,legacy,HAZARD_DTH_TOTAL,HAZARD_DTH_TOTAL,"Deaths caused by hazards, all ages",,,pending_verification
+deaths,gho,indicator,legacy,HEPATITIS_DEATHS_NUM,HEPATITIS_DEATHS_NUM,Hepatitis - Deaths caused by chronic hepatitis B and C,,,pending_verification
+deaths,gho,indicator,legacy,HEPATITIS_DEATHS_RATE,HEPATITIS_DEATHS_RATE,Hepatitis - Deaths caused by chronic hepatitis B and C (per 100 000 population),,,pending_verification
+deaths,gho,indicator,legacy,HEPATITIS_HBV_DEATHS_NUM,HEPATITIS_HBV_DEATHS_NUM,Deaths caused by chronic hepatitis B (HBV) infection (number),,,pending_verification
+deaths,gho,indicator,legacy,HEPATITIS_HCV_DEATHS_NUM,HEPATITIS_HCV_DEATHS_NUM,Deaths caused by chronic hepatitis C (HCV) infection (number),,,pending_verification
+deaths,gho,indicator,xmart,LAST_UPDATE_MERS_DEATHS,LAST_UPDATE_MERS_DEATHS,Date of Last Update for MERS Deaths,,,pending_verification
+deaths,gho,indicator,legacy,LEAD_5,LEAD_5,Lead attributable deaths,,,pending_verification
+deaths,gho,indicator,legacy,LEAD_7,LEAD_7,Lead attributable deaths per 100'000 capita,,,pending_verification
+deaths,gho,indicator,legacy,LEPTO_MORTALITY,LEPTO_MORTALITY,Estimated leptospirosis deaths (per 100 000 population),,,pending_verification

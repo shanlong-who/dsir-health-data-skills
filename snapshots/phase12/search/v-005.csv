@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+violations,gho,indicator,legacy,E21b_indirect_ad_fines,E21b_indirect_ad_fines,Law requires fines for violations of promotion and sponsorship bans,,,pending_verification
+violations,gho,indicator,legacy,E26_direct_ad_fines,E26_direct_ad_fines,Law requires fines for violations of direct advertising bans,,,pending_verification
+violations,gho,indicator,legacy,E27_indirect_ad_fines,E27_indirect_ad_fines,Law requires fines for violations of indirect advertising bans,,,pending_verification
+violations,gho,indicator,legacy,E8_direct_ad_fines,E8_direct_ad_fines,Law requires fines for violations of direct advertising bans,,,pending_verification
+violations,gho,indicator,legacy,P11_fines_any,P11_fines_any,National smoking ban: FINES FOR VIOLATIONS,,,pending_verification
+violations,gho,indicator,legacy,TOBACCO_0000000209,TOBACCO_0000000209,Fines for violations,,,pending_verification
+violations,gho,indicator,legacy,W17_fines_A,W17_fines_A,Health warnings on cigarette packaging law requires or establishes fines for violations,,,pending_verification
+violations,gho,indicator,legacy,W17_fines_B,W17_fines_B,Health warnings on other smoked tobacco packaging law requires or establishes fines for violations,,,pending_verification
+violations,gho,indicator,legacy,W17_fines_C,W17_fines_C,Health warnings on smokeless tobacco packaging law requires or establishes fines for violations,,,pending_verification
+violence,ghe,cause,xmart,1620,1620,Interpersonal violence,,,pending_verification
+violence,ghe,cause,xmart,1630,1630,Collective violence and legal intervention,,,pending_verification
+violence,gho,indicator,legacy,RHR_IPV,RHR_IPV,Intimate partner violence prevalence among ever partnered women (%),,,pending_verification
+violence,gho,indicator,legacy,RHR_NPSV,RHR_NPSV,Proportion of women and girls aged 15 years and older who have been subjected to sexual violence by someone other than a partner in their lifetime since age 15 (%),,,pending_verification
+violence,gho,indicator,legacy,RHR_NPSV12M,RHR_NPSV12M,Proportion of women and girls aged 15 years or older who have been subjected to sexual violence by someone other than a partner in the past 12 months (%) – related to SDG 5.2.2,,,pending_verification
+violence,gho,indicator,legacy,SA_0000001436,SA_0000001436,"Age-standardized DALYs, violence, per 100,000",,,pending_verification
+violence,gho,indicator,legacy,SA_0000001455,SA_0000001455,"Age-standardized death rates, violence, per 100,000",,,pending_verification
+violence,gho,indicator,legacy,SA_0000001460,SA_0000001460,"Age-standardized death rates (15+ years), violence, per 100,000",,,pending_verification
+violence,gho,indicator,xmart,SDGIPV,SDGIPV,"Proportion of ever-partnered women and girls aged 15 and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months (SDG 5.2.1)",,,pending_verification
+violence,gho,indicator,xmart,SDGIPV12M,SDGIPV12M,Proportion of ever-partnered women and girls aged 15– 49 years subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months (%),,,pending_verification
+violence,gho,indicator,legacy,SDGIPV12M,SDGIPV12M,Proportion of ever-partnered women and girls aged 15 years or older subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months,,,pending_verification
+violence,gho,indicator,xmart,SDGIPVLT,SDGIPVLT,Proportion of ever- partnered women and girls aged 15– 49 years subjected to physical and/or sexual violence by a current or former intimate partner in their lifetime (%),,,pending_verification
+violence,gho,indicator,legacy,SDGIPVLT,SDGIPVLT,Proportion of ever-partnered women and girls aged 15–49 years subjected to physical and/or sexual violence by a current or former intimate partner in their lifetime,,,pending_verification
+violence,gho,indicator,xmart,VC_VAW_SXVLN,VC_VAW_SXVLN,Proportion of young women and men aged 18-29 who experienced sexual violence by age 18 (SDG 16.2.3),,,pending_verification
+violence,gho,indicator,legacy,VIOLENCE_EXTENTIMP_ALLTYPES,VIOLENCE_EXTENTIMP_ALLTYPES,Extent of implementation of mental health services for victims of all types of violence,,,pending_verification
+violence,gho,indicator,legacy,VIOLENCE_EXTENTIMP_PARTNERVIOLPREVENTION,VIOLENCE_EXTENTIMP_PARTNERVIOLPREVENTION,Intimate partner violence: Extent of implementation of dating violence prevention programmes,,,pending_verification
+violence,gho,indicator,legacy,VIOLENCE_EXTENTIMP_VICTIMSMEDICOLEGAL,VIOLENCE_EXTENTIMP_VICTIMSMEDICOLEGAL,Extent of implementation of medico-legal services for victims of sexual violence,,,pending_verification
+violence,gho,indicator,legacy,VIOLENCE_EXTENTIMP_YOUTHLIFESKILLS,VIOLENCE_EXTENTIMP_YOUTHLIFESKILLS,Youth violence: Extent of implementation of life-skills and social development programmes,,,pending_verification
+violence,sdg,indicator,unsdg,16.1.3,16.1.3,"Proportion of population subjected to (a) physical violence, (b) psychological violence and/or (c) sexual violence in the previous 12 months",,,pending_verification
+violence,sdg,indicator,unsdg,16.2.3,16.2.3,Proportion of young women and men aged 18-29 years who experienced sexual violence by age 18,,,pending_verification
+violence,sdg,indicator,unsdg,16.3.1,16.3.1,"Proportion of victims of (a) physical, (b) psychological and/or (c) sexual violence in the previous 12 months who reported their victimization to competent authorities or other officially recognized conflict resolution mechanisms",,,pending_verification
+violence,sdg,indicator,unsdg,5.2.1,5.2.1,"Proportion of ever-partnered women and girls aged 15 years and older subjected to physical, sexual or psychological violence by a current or former intimate partner in the previous 12 months, by form of violence and by age",,,pending_verification
+violence,sdg,indicator,unsdg,5.2.2,5.2.2,"Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months, by age and place of occurrence",,,pending_verification
+violence,sdg,series,unsdg,SG_LGL_GENEQVAW,5.1.1,"Legal frameworks that promote, enforce and monitor gender equality (percentage of achievement, 0 - 100) -- Area 2: violence against women",,,pending_verification
+violence,sdg,series,unsdg,VC_PRR_PHY_VIO,16.3.1,"Police reporting rate for physical violence in the previous 12 months, by sex (%)",,,pending_verification
+violence,sdg,series,unsdg,VC_PRR_PSYCHV,16.3.1,"Police reporting rate for psychological violence in the previous 12 months, by sex (%)",,,pending_verification
+violence,sdg,series,unsdg,VC_PRR_SEX_VIO,16.3.1,"Police reporting rate for sexual violence in the previous 12 months, by sex (%)",,,pending_verification
+violence,sdg,series,unsdg,VC_VAW_MARR,5.2.1,"Proportion of ever-partnered women and girls subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months, by age (%)",,,pending_verification
+violence,sdg,series,unsdg,VC_VAW_NONMARR,5.2.2,Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months (%),,,pending_verification
+violence,sdg,series,unsdg,VC_VAW_SXVLN,16.2.3,"Proportion of population aged 18-29 years who experienced sexual violence by age 18, by sex (% of population aged 18-29)",,,pending_verification
+violence,sdg,series,unsdg,VC_VOV_PHYL,16.1.3,"Proportion of population subjected to physical violence in the previous 12 months, by sex (%)",,,pending_verification
+violence,sdg,series,unsdg,VC_VOV_PSYCHL,16.1.3,"Proportion of population subjected to psychological violence in the previous 12 months, by sex (%)",,,pending_verification
+violence,sdg,series,unsdg,VC_VOV_SEXL,16.1.3,"Proportion of population subjected to sexual violence in the previous 12 months, by sex (%)",,,pending_verification
+violence_bullied,gho,indicator,legacy,VIOLENCE_BULLIED,VIOLENCE_BULLIED,"Bullied, past 30 days (%)",,,pending_verification
+violence_child_emotional,gho,indicator,legacy,VIOLENCE_CHILD_EMOTIONAL,VIOLENCE_CHILD_EMOTIONAL,Lifetime prevalence of child emotional abuse (%),,,pending_verification
+violence_child_neglect,gho,indicator,legacy,VIOLENCE_CHILD_NEGLECT,VIOLENCE_CHILD_NEGLECT,Lifetime prevalence of child physical neglect (%),,,pending_verification
+violence_child_physical,gho,indicator,legacy,VIOLENCE_CHILD_PHYSICAL,VIOLENCE_CHILD_PHYSICAL,Lifetime prevalence of child physical abuse (%),,,pending_verification
+violence_child_sexual,gho,indicator,legacy,VIOLENCE_CHILD_SEXUAL,VIOLENCE_CHILD_SEXUAL,Lifetime prevalence of child sexual abuse (%),,,pending_verification
+violence_extentimp_alltypes,gho,indicator,legacy,VIOLENCE_EXTENTIMP_ALLTYPES,VIOLENCE_EXTENTIMP_ALLTYPES,Extent of implementation of mental health services for victims of all types of violence,,,pending_verification
+violence_extentimp_childhomevisit,gho,indicator,legacy,VIOLENCE_EXTENTIMP_CHILDHOMEVISIT,VIOLENCE_EXTENTIMP_CHILDHOMEVISIT,Child maltreatment: Extent of implementation of home-visiting programmes,,,pending_verification
+violence_extentimp_childprotection,gho,indicator,legacy,VIOLENCE_EXTENTIMP_CHILDPROTECTION,VIOLENCE_EXTENTIMP_CHILDPROTECTION,Extent of implementation of child protection services,,,pending_verification
+violence_extentimp_eldercaregiver,gho,indicator,legacy,VIOLENCE_EXTENTIMP_ELDERCAREGIVER,VIOLENCE_EXTENTIMP_ELDERCAREGIVER,Elder abuse: Extent of implementation of caregiver-support programmes,,,pending_verification
+violence_extentimp_partnerviolprevention,gho,indicator,legacy,VIOLENCE_EXTENTIMP_PARTNERVIOLPREVENTION,VIOLENCE_EXTENTIMP_PARTNERVIOLPREVENTION,Intimate partner violence: Extent of implementation of dating violence prevention programmes,,,pending_verification
+violence_extentimp_victimsmedicolegal,gho,indicator,legacy,VIOLENCE_EXTENTIMP_VICTIMSMEDICOLEGAL,VIOLENCE_EXTENTIMP_VICTIMSMEDICOLEGAL,Extent of implementation of medico-legal services for victims of sexual violence,,,pending_verification
+violence_extentimp_youthlifeskills,gho,indicator,legacy,VIOLENCE_EXTENTIMP_YOUTHLIFESKILLS,VIOLENCE_EXTENTIMP_YOUTHLIFESKILLS,Youth violence: Extent of implementation of life-skills and social development programmes,,,pending_verification
+violence_homicidenum,gho,indicator,legacy,VIOLENCE_HOMICIDENUM,VIOLENCE_HOMICIDENUM,Estimates of number of homicides,,,pending_verification
+violence_homiciderate,gho,indicator,xmart,VIOLENCE_HOMICIDERATE,VIOLENCE_HOMICIDERATE,Mortality rate due to homicide (per 100 000 population),,,pending_verification
+violence_homiciderate,gho,indicator,legacy,VIOLENCE_HOMICIDERATE,VIOLENCE_HOMICIDERATE,Estimates of rates of homicides per 100 000 population,,,pending_verification
+violence_physical_fighting,gho,indicator,legacy,VIOLENCE_PHYSICAL_FIGHTING,VIOLENCE_PHYSICAL_FIGHTING,"Physical fighting, past 12 months (%)",,,pending_verification

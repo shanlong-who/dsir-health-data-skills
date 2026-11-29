@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+consumption,gho,indicator,legacy,SA_0000001748_ARCHIVED,SA_0000001748_ARCHIVED,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001749,SA_0000001749,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001749_ARCHIVED,SA_0000001749_ARCHIVED,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001752,SA_0000001752,"Alcohol, total (recorded + unrecorded) per capita (15+) consumption, projected estimates for 2016",,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001752_ARCHIVED,SA_0000001752_ARCHIVED,"Alcohol, total (recorded + unrecorded) per capita (15+) consumption, projected estimates for 2016",,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001760,SA_0000001760,15-19 years old total alcohol consumption in litres of pure alcohol,,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001760_ARCHIVED,SA_0000001760_ARCHIVED,15-19 years old total alcohol consumption in litres of pure alcohol,,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001769,SA_0000001769,National systems for monitoring alcohol consumption and harms,,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001769_ARCHIVED,SA_0000001769_ARCHIVED,National systems for monitoring alcohol consumption and harms,,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001773,SA_0000001773,National surveys on adult alcohol consumption,,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001773_ARCHIVED,SA_0000001773_ARCHIVED,National surveys on adult alcohol consumption,,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001774,SA_0000001774,National surveys on youth alcohol consumption,,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001774_ARCHIVED,SA_0000001774_ARCHIVED,National surveys on youth alcohol consumption,,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001818,SA_0000001818,"Alcohol, total  (recorded + unrecorded) per capita (15+) consumption, projections",,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001821,SA_0000001821,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001821_ARCHIVED,SA_0000001821_ARCHIVED,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001822,SA_0000001822,"Alcohol, total per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001822_ARCHIVED,SA_0000001822_ARCHIVED,"Alcohol, total per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001823,SA_0000001823,"Alcohol, tourist consumption (in litres of pure alcohol), three-year average",,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001823_ARCHIVED,SA_0000001823_ARCHIVED,"Alcohol, tourist consumption (in litres of pure alcohol)",,,pending_verification
+consumption,gho,indicator,legacy,SA_0000001824,SA_0000001824,"Alcohol, regional alcohol per capita (15+) consumption (in litres of pure alcohol)",,,pending_verification
+consumption,sdg,indicator,unsdg,11.3.1,11.3.1,Ratio of land consumption rate to population growth rate,,,pending_verification
+consumption,sdg,indicator,unsdg,12.1.1,12.1.1,"Number of countries developing, adopting or implementing policy instruments aimed at supporting the shift to sustainable consumption and production",,,pending_verification
+consumption,sdg,indicator,unsdg,12.2.2,12.2.2,"Domestic material consumption, domestic material consumption per capita, and domestic material consumption per GDP",,,pending_verification
+consumption,sdg,indicator,unsdg,12.c.1,12.c.1,Amount of fossil-fuel subsidies (production and consumption) per unit of GDP,,,pending_verification
+consumption,sdg,indicator,unsdg,3.5.2,3.5.2,Alcohol per capita consumption (aged 15 years and older) within a calendar year in litres of pure alcohol,,,pending_verification
+consumption,sdg,indicator,unsdg,7.2.1,7.2.1,Renewable energy share in the total final energy consumption,,,pending_verification
+consumption,sdg,indicator,unsdg,8.4.2,8.4.2,"Domestic material consumption, domestic material consumption per capita, and domestic material consumption per GDP",,,pending_verification
+consumption,sdg,series,unsdg,EG_FEC_RNEW,7.2.1,Renewable energy share in the total final energy consumption (%),,,pending_verification
+consumption,sdg,series,unsdg,EN_LND_CNSPOP,11.3.1,Ratio of land consumption rate to population growth rate,,,pending_verification
+consumption,sdg,series,unsdg,EN_MAT_DOMCMPC,8.4.2,"Domestic material consumption per capita, by type of raw material (tonnes)",,,pending_verification
+consumption,sdg,series,unsdg,EN_MAT_DOMCMPC,12.2.2,"Domestic material consumption per capita, by type of raw material (tonnes)",,,pending_verification
+consumption,sdg,series,unsdg,EN_MAT_DOMCMPG,8.4.2,"Domestic material consumption per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollars)",,,pending_verification
+consumption,sdg,series,unsdg,EN_MAT_DOMCMPG,12.2.2,"Domestic material consumption per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollars)",,,pending_verification
+consumption,sdg,series,unsdg,EN_MAT_DOMCMPT,8.4.2,"Domestic material consumption, by type of raw material (tonnes)",,,pending_verification
+consumption,sdg,series,unsdg,EN_MAT_DOMCMPT,12.2.2,"Domestic material consumption, by type of raw material (tonnes)",,,pending_verification
+consumption,sdg,series,unsdg,ER_FFS_CMPT_CD,12.c.1,Fossil-fuel subsidies (consumption and production) (billions of nominal United States dollars),,,pending_verification
+consumption,sdg,series,unsdg,ER_FFS_CMPT_GDP,12.c.1,Fossil-fuel subsidies (consumption and production) as a proportion of total GDP (%),,,pending_verification
+consumption,sdg,series,unsdg,ER_FFS_CMPT_PC_CD,12.c.1,Fossil-fuel subsidies (consumption and production) per capita (nominal United States dollars),,,pending_verification
+consumption,sdg,series,unsdg,NE_CON_GOVT_KD_ZG,17.13.1,Annual growth of the general government final consumption expenditure (%),,,pending_verification
+consumption,sdg,series,unsdg,NE_CON_PRVT_KD_ZG,17.13.1,Annual growth of households and NPISHs final consumption expenditure (%),,,pending_verification
+consumption,sdg,series,unsdg,SG_SCP_CNTRY,12.1.1,Countries with sustainable consumption and production (SCP) national action plans or SCP mainstreamed as a priority or target into national policies (1 = YES; 0 = NO),,,pending_verification
+consumption,sdg,series,unsdg,SG_SCP_POLINS,12.1.1,Countries with policy instrument for sustainable consumption and production (1 = YES; 0 = NO),,,pending_verification
+consumption,sdg,series,unsdg,SG_SCP_TOTLN,12.1.1,"Number of policies, instruments and mechanism in place for sustainable consumption and production (Number)",,,pending_verification
+consumption,sdg,series,unsdg,SH_ALC_CONSPT,3.5.2,Alcohol consumption per capita (aged 15 years and older) within a calendar year (litres of pure alcohol),,,pending_verification
+contact,gho,indicator,xmart,GSWCAH08?,GSWCAH08?,Proportion of newborns who had postnatal contact with a health provider within 2 days of delivery,,,pending_verification
+contact,gho,indicator,xmart,MN_10_summary,MN_10_summary,Recommended timing of first ANC contact as indicated in national policy/guideline,,,pending_verification
+contact,gho,indicator,legacy,SUD_TREATMENTSERVICES_COVERAGE,SUD_TREATMENTSERVICES_COVERAGE,Contact coverage of treatment services for substance use disorders (%),,,pending_verification
+contact,gho,indicator,xmart,UNICEF_PNCMOTHER?,UNICEF_PNCMOTHER?,Proportion of mothers who had postnatal contact with a health provider within 2 days of delivery,,,pending_verification
+contact,gho,indicator,legacy,UNICEF_PNCNEWBORN,UNICEF_PNCNEWBORN,Proportion of newborns who have postnatal contact with a health provider within 2 days of delivery (%),,,pending_verification
+contact,sdg,indicator,unsdg,16.5.1,16.5.1,"Proportion of persons who had at least one contact with a public official and who paid a bribe to a public official, or were asked for a bribe by those public officials, during the previous 12 months",,,pending_verification
+contact,sdg,indicator,unsdg,16.5.2,16.5.2,"Proportion of businesses that had at least one contact with a public official and that paid a bribe to a public official, or were asked for a bribe by those public officials during the previous 12 months",,,pending_verification
+contacts,gho,indicator,xmart,MN_09_summary,MN_09_summary,Recommended number of antenatal care contacts for a normal pregnancy as indicated in policy/guideline,,,pending_verification
+contacts,gho,indicator,xmart,MN_29_summary,MN_29_summary,Recommended number of routine postnatal care contacts as indicated in national policy/guideline,,,pending_verification
+contacts,gho,indicator,xmart,MN_30,MN_30,National policy/guideline recommends the timings of routine postnatal contacts for women or newborns,,,pending_verification
+contacts,gho,indicator,xmart,TB_e_prevtx_hh_contacts_prct,TB_e_prevtx_hh_contacts_prct,TPT coverage among household contacts,,,pending_verification
+contacts,gho,indicator,xmart,TB_newinc_con_screen_prct,TB_newinc_con_screen_prct,Percentage of household contacts (or all close contacts) who were evaluated for TB (disease or infection),,,pending_verification
+contacts,gho,indicator,xmart,TB_ppm_prevtx_prct,TB_ppm_prevtx_prct,"Percentage of household contacts (or all close contacts) of a positive TB case who were started on TB preventive treatment, out of those eligible",,,pending_verification
+contacts,gho,indicator,xmart,TB_prevtx_cmplt_prct,TB_prevtx_cmplt_prct,Percentage of household contacts (or all close contacts) who completed TB preventive treatment during the reporting period,,,pending_verification
+container,gho,indicator,legacy,SA_0000001549,SA_0000001549,Duty paid or excise stamp on alcohol container,,,pending_verification
+container,gho,indicator,legacy,SA_0000001549_ARCHIVED,SA_0000001549_ARCHIVED,Duty paid or excise stamp on alcohol container,,,pending_verification
+container,sdg,series,unsdg,IS_RDP_PORFVOL,9.1.2,"Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",,,pending_verification

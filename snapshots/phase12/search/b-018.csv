@@ -1,0 +1,71 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+budget,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_POP,FINPROTECTION_CATA_TOT_10_POP,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, reported data) (%)",,,pending_verification
+budget,gho,indicator,legacy,FINPROTECTION_CATA_TOT_25_LEVEL_MILLION,FINPROTECTION_CATA_TOT_25_LEVEL_MILLION,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, estimated data) (millions)",,,pending_verification
+budget,gho,indicator,xmart,FINPROTECTION_CATA_TOT_25_LEVEL_SH,FINPROTECTION_CATA_TOT_25_LEVEL_SH,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+budget,gho,indicator,legacy,FINPROTECTION_CATA_TOT_25_LEVEL_SH,FINPROTECTION_CATA_TOT_25_LEVEL_SH,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+budget,gho,indicator,legacy,FINPROTECTION_CATA_TOT_25_POP,FINPROTECTION_CATA_TOT_25_POP,"Population with household spending on health greater than 25% of total household budget (SDG 3.8.2, reported data) (%)",,,pending_verification
+budget,gho,indicator,legacy,NTCP_budget_year,NTCP_budget_year,Budget year,,,pending_verification
+budget,gho,indicator,legacy,NTCP_govt_exp,NTCP_govt_exp,Annual budget for tobacco control in currency reported,,,pending_verification
+budget,gho,indicator,legacy,RSUD_22,RSUD_22,Budget line for substance use disorder treatment,,,pending_verification
+budget,gho,indicator,legacy,RSUD_74,RSUD_74,Budget line for substance use disorder prevention,,,pending_verification
+budget,gho,indicator,xmart,TB_budget_gap_money,TB_budget_gap_money,TB_budget_gap_money,,,pending_verification
+budget,gho,indicator,xmart,TB_budget_source_money,TB_budget_source_money,TB_budget_source_money,,,pending_verification
+budget,gho,indicator,xmart,TB_budget_source_prct,TB_budget_source_prct,TB_budget_source_prct,,,pending_verification
+budget,gho,indicator,xmart,WCO_PROGRAMBUDGET_NUM,WCO_PROGRAMBUDGET_NUM,Programme budget (in US$ million),,,pending_verification
+budget,gho,indicator,legacy,WCO_PROGRAMBUDGET_NUM,WCO_PROGRAMBUDGET_NUM,Programme budget (in US$ million),,,pending_verification
+budget,gho,indicator,xmart,WCO_PROGRAMBUDGET_PER100,WCO_PROGRAMBUDGET_PER100,Programme budget (%),,,pending_verification
+budget,gho,indicator,legacy,WCO_PROGRAMBUDGET_PER100,WCO_PROGRAMBUDGET_PER100,Programme budget (%),,,pending_verification
+budget,sdg,indicator,unsdg,14.a.1,14.a.1,Proportion of total research budget allocated to research in the field of marine technology,,,pending_verification
+budget,sdg,indicator,unsdg,16.6.1,16.6.1,"Primary government expenditures as a proportion of original approved budget, by sector (or by budget codes or similar)",,,pending_verification
+budget,sdg,indicator,unsdg,17.1.2,17.1.2,Proportion of domestic budget funded by domestic taxes,,,pending_verification
+budget,sdg,indicator,unsdg,3.8.2,3.8.2,Proportion of population with positive out-of-pocket household expenditures on health exceeding 40 per cent of household discretionary budget,,,pending_verification
+budget,sdg,series,unsdg,ER_IAS_NATBUD,15.8.1,"Countries with an allocation from the national budget to manage the threat of invasive alien species (1 = YES, 0 = NO)",,,pending_verification
+budget,sdg,series,unsdg,ER_IAS_NATBUDP,15.8.1,Proportion of countries with allocation from the national budget to manage the threat of invasive alien species (%),,,pending_verification
+budget,sdg,series,unsdg,GC_GOB_TAXD,17.1.2,Proportion of domestic budget funded by domestic taxes (%),,,pending_verification
+budget,sdg,series,unsdg,GF_XPD_GBPC,16.6.1,Primary government expenditures as a proportion of original approved budget (%),,,pending_verification
+budget,sdg,series,unsdg,SH_OOP_XPD_EARNNET40,3.8.2,"Proportion of the population with positive out-of-pocket household expenditure on health exceeding 40% of household discretionary budget, by location, quintile, type of household and characteristics of the head of household (%)",,,pending_verification
+budgetary,sdg,series,unsdg,GR_G14_GDP,17.1.1,Total government revenue (budgetary central government) as a proportion of GDP (%),,,pending_verification
+building,gho,indicator,xmart,AGE_GS_CAPBUILGERIC,AGE_GS_CAPBUILGERIC,Percentage of countries with capacity-building plans to strengthen the geriatric and gerontology workforce,,,pending_verification
+building,gho,indicator,legacy,GOE_Q200,GOE_Q200,Capacity building required for new skills,,,pending_verification
+building,gho,indicator,legacy,RADON_Q403,RADON_Q403,Radon in building regulations for new buildings,,,pending_verification
+building,gho,indicator,legacy,RADON_Q404,RADON_Q404,Radon in building regulations for existing buildings i.e. renovation/remodeling/major alteration,,,pending_verification
+building,gho,indicator,legacy,RADON_Q707,RADON_Q707,Inclusion of radon education for building professionals,,,pending_verification
+buildings,gho,indicator,legacy,RADON_Q403,RADON_Q403,Radon in building regulations for new buildings,,,pending_verification
+buildings,gho,indicator,legacy,RADON_Q404,RADON_Q404,Radon in building regulations for existing buildings i.e. renovation/remodeling/major alteration,,,pending_verification
+buildings,gho,indicator,legacy,RADON_Q501,RADON_Q501,Existence of national reference level for dwellings and buildings with high public occupancy,,,pending_verification
+buildings,gho,indicator,legacy,RADON_Q502,RADON_Q502,Existence of national reference level for buildings with high public occupancy,,,pending_verification
+buildings,gho,indicator,legacy,RADON_Q502_1,RADON_Q502_1,Reference level for buildings with high public occupancy (Bq/m3),,,pending_verification
+buildings,gho,indicator,legacy,RADON_Q602,RADON_Q602,Radon concentration measurements for new buildings,,,pending_verification
+buildings,gho,indicator,legacy,RADON_Q603,RADON_Q603,Radon concentration measurements for existing buildings,,,pending_verification
+buildings,gho,indicator,legacy,RADON_Q701,RADON_Q701,Mandatory preventive measures (new buildings),,,pending_verification
+buildings,gho,indicator,legacy,RADON_Q702,RADON_Q702,Mandatory mitigation measures if legal value is exceeded (existing buildings),,,pending_verification
+built,sdg,indicator,unsdg,11.7.1,11.7.1,"Average share of the built-up area of cities that is open space for public use for all, by sex, age and persons with disabilities",,,pending_verification
+built,sdg,series,unsdg,EN_URB_OPENSP,11.7.1,Average share of the built-up area of cities that is open space for public use for all (%),,,pending_verification
+bullied,gho,indicator,legacy,VIOLENCE_BULLIED,VIOLENCE_BULLIED,"Bullied, past 30 days (%)",,,pending_verification
+bullied,gho,indicator,xmart,WCAH_SBOMD30D,WCAH_SBOMD30D,Proportion of students who were bullied on one or more days during the past 30 days,,,pending_verification
+buprenorphine,gho,indicator,legacy,RSUD_440,RSUD_440,Pharmacotherapy with buprenorphine,,,pending_verification
+buprenorphine,gho,indicator,legacy,RSUD_450,RSUD_450,Pharmacotherapy with buprenorphine/naloxone,,,pending_verification
+buprenorphine,gho,indicator,legacy,RSUD_54,RSUD_54,Buprenorphine used for the treatment of opioid dependence,,,pending_verification
+buprenorphine,gho,indicator,legacy,RSUD_55,RSUD_55,Buprenorphine used for detoxification or maintenance,,,pending_verification
+buprenorphine,gho,indicator,legacy,RSUD_56,RSUD_56,Buprenorphine/naloxone used for the treatment of opioid dependence,,,pending_verification
+buprenorphine,gho,indicator,legacy,RSUD_57,RSUD_57,Buprenorphine/naloxone used for detoxification or maintenance,,,pending_verification
+buprenorphine,gho,indicator,legacy,RSUD_59,RSUD_59,Buprenorphine provision in clinical and community-based settings,,,pending_verification
+buprenorphine,gho,indicator,legacy,RSUD_60,RSUD_60,Buprenorphine/naloxone provision in clinical and community-based settings,,,pending_verification
+buprenorphine,gho,indicator,legacy,RSUD_62,RSUD_62,Supervision requirements for buprenorphine administration,,,pending_verification
+buprenorphine,gho,indicator,legacy,RSUD_63,RSUD_63,Supervision requirements for buprenorphine/naloxone administration,,,pending_verification
+buprenorphine,gho,indicator,legacy,RSUD_65,RSUD_65,Prescription requirements for buprenorphine,,,pending_verification
+buprenorphine,gho,indicator,legacy,RSUD_66,RSUD_66,Prescription requirements for buprenorphine/naloxone,,,pending_verification
+bupropion,gho,indicator,legacy,O_Bup_ins,O_Bup_ins,Bupropion - cost covered,,,pending_verification
+bupropion,gho,indicator,legacy,O_Bup_sold,O_Bup_sold,Bupropion - legally sold,,,pending_verification
+bupropion,gho,indicator,legacy,O_Bup_where,O_Bup_where,Bupropion - place available,,,pending_verification
+bupropion,gho,indicator,legacy,TOBACCO_0000000369,TOBACCO_0000000369,Bupropion - legally sold,,,pending_verification
+bupropion,gho,indicator,legacy,TOBACCO_0000000370,TOBACCO_0000000370,Bupropion - place available,,,pending_verification
+burden,gho,indicator,legacy,DEVICES07,DEVICES07,Types of lists recommending health technology for high burden diseases,,,pending_verification
+buruli,gho,indicator,legacy,NTD_1,NTD_1,Number of new reported cases of Buruli ulcer,,,pending_verification
+buruli,gho,indicator,legacy,NTD_BU_CONF,NTD_BU_CONF,"Buruli ulcer: reported confirmed cases of Buruli ulcer, number",,,pending_verification
+buruli,gho,indicator,legacy,NTD_BU_END,NTD_BU_END,Buruli ulcer: status of endemicity of Buruli ulcer,,,pending_verification
+buruli,gho,indicator,legacy,NTD_BU_SUSP,NTD_BU_SUSP,"Buruli ulcer: reported suspected cases of Buruli ulcer, number",,,pending_verification
+businesses,sdg,indicator,unsdg,16.5.2,16.5.2,"Proportion of businesses that had at least one contact with a public official and that paid a bribe to a public official, or were asked for a bribe by those public officials during the previous 12 months",,,pending_verification
+but,gho,indicator,xmart,ANOTSUBTYPED,ANOTSUBTYPED,"Influenza A virus detected, but subtype not yet determined.",,,pending_verification
+but,gho,indicator,xmart,TB_is_e_dx_prct,TB_is_e_dx_prct,"Estimated proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP among estimated incident number of TB patients in the same period.Indicator name ​",,,pending_verification
+but,gho,indicator,xmart,TB_is_nrep_prct,TB_is_nrep_prct,"Proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP",,,pending_verification

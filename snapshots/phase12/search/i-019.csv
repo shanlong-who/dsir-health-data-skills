@@ -1,0 +1,57 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+inpatient,gho,indicator,legacy,RSUD_34,RSUD_34,Sector for inpatient detoxification of drug use disorders,,,pending_verification
+inpatient,gho,indicator,legacy,RSUD_35,RSUD_35,Sector for inpatient treatment of drug dependence,,,pending_verification
+inpatient,gho,indicator,legacy,RSUD_46,RSUD_46,"Length of stay for inpatient detoxification, days",,,pending_verification
+inpatient,gho,indicator,legacy,RSUD_47,RSUD_47,"Length of stay for inpatient short-term treatment, days",,,pending_verification
+inpatient,gho,indicator,legacy,RSUD_48,RSUD_48,"Length of stay for inpatient long-term residential treatment, days",,,pending_verification
+inpatient,gho,indicator,legacy,SA_0000001468,SA_0000001468,"Treatment admissions (inpatient), alcohol dependence, per 100,000",,,pending_verification
+inpatient,gho,indicator,legacy,SA_0000001469,SA_0000001469,"Treatment admissions (inpatient), alcoholic psychosis, per 100,000",,,pending_verification
+insecticide,gho,indicator,legacy,IR_INSECTICIDERESISTANCE_PREV,IR_INSECTICIDERESISTANCE_PREV,Number of insecticide classes to which resistance was reported,,,pending_verification
+insecticide,gho,indicator,xmart,MALARIA_HOUSEHOLDITNIRS,MALARIA_HOUSEHOLDITNIRS,Proportion of households with at least one insecticide-treated net (ITN) for every 2 people and/or sprayed by indoor residual spray (IRS) within the last 12 months,,,pending_verification
+insecticide,gho,indicator,xmart,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+insecticide,gho,indicator,legacy,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+insecticide,gho,indicator,legacy,MALARIA_ITN_USE,MALARIA_ITN_USE,Malaria ITN use: Population in malaria-endemic areas who slept under an insecticide-treated bed net (ITN) the previous night (%),,,pending_verification
+insecticide,gho,indicator,legacy,MDG_0000000013,MDG_0000000013,Children aged <5 years sleeping under insecticide-treated nets (%),,,pending_verification
+insecticide,gho,indicator,xmart,MN_PW_SUIT,MN_PW_SUIT,Proportion of pregnant women aged 15-49 years old who slept under an insecticide-treated net the previous night,,,pending_verification
+insecticide,gho,indicator,xmart,WCAH_U5ITMN,WCAH_U5ITMN,Proportion of children under five years of age who slept under an insecticide-treated mosquito net,,,pending_verification
+insecticide,gho,indicator,legacy,itnch,itnch,Children aged < 5 years sleeping under insecticide-treated nets (%),,,pending_verification
+insecticide,gho,indicator,legacy,itnwm,itnwm,Pregnant women sleeping under insecticide-treated nets (%),,,pending_verification
+insecurity,gho,indicator,xmart,TB_pcs_socialeffect_prct,TB_pcs_socialeffect_prct,"Percent of TB-affected households experiencing social and economic consequences including food insecurity, divorce, job loss, interrupted schooling, social exclusion and any of them.",,,pending_verification
+insecurity,sdg,indicator,unsdg,2.1.2,2.1.2,"Prevalence of moderate or severe food insecurity in the population, based on the Food Insecurity Experience Scale (FIES)",,,pending_verification
+insecurity,sdg,series,unsdg,AG_PRD_FIESMS,2.1.2,Prevalence of moderate or severe food insecurity in the population (%),,,pending_verification
+insecurity,sdg,series,unsdg,AG_PRD_FIESMSN,2.1.2,Population in moderate or severe food insecurity (thousands of people),,,pending_verification
+insecurity,sdg,series,unsdg,AG_PRD_FIESS,2.1.2,Prevalence of severe food insecurity in the population (%),,,pending_verification
+insecurity,sdg,series,unsdg,AG_PRD_FIESSN,2.1.2,Population in severe food insecurity (thousands of people),,,pending_verification
+insitutional,gho,indicator,legacy,GOE_Q139,GOE_Q139,Insitutional educational policy does not include eLearning as an approach to teaching health sciences,,,pending_verification
+inspection,gho,indicator,legacy,SUNBEDREG_CONTROL,SUNBEDREG_CONTROL,Restriction and inspection of facilities,,,pending_verification
+inspectors,gho,indicator,legacy,HWF_0018,HWF_0018,Environmental and Occupational Health Inspectors and Associates (number),,,pending_verification
+installed,sdg,indicator,unsdg,12.a.1,12.a.1,Installed renewable energy-generating capacity in developing and developed countries (in watts per capita),,,pending_verification
+installed,sdg,indicator,unsdg,7.b.1,7.b.1,Installed renewable energy-generating capacity in developing and developed countries (in watts per capita),,,pending_verification
+installed,sdg,series,unsdg,EG_EGY_RNEW,7.b.1,Installed renewable electricity-generating capacity (watts per capita),,,pending_verification
+installed,sdg,series,unsdg,EG_EGY_RNEW,12.a.1,Installed renewable electricity-generating capacity (watts per capita),,,pending_verification
+institution,gho,indicator,xmart,AGE_GS_HUMANLEGAL,AGE_GS_HUMANLEGAL,"Percentage of countries with specific legal, administrative, or other effective remedies (anti-discrimination body; national human rights institution) to older persons who have been subject to discrimination",,,pending_verification
+institution,sdg,indicator,unsdg,8.10.2,8.10.2,Proportion of adults (15 years and older) with an account at a bank or other financial institution or with a mobile-money-service provider,,,pending_verification
+institution,sdg,series,unsdg,FB_BNK_ACCSS,8.10.2,"Proportion of adults (15 years and older) with an account at a financial institution or mobile-money-service provider, by sex (% of adults aged 15 years and older)",,,pending_verification
+institution,sdg,series,unsdg,FB_BNK_ACCSS_ILF,8.10.2,Proportion of adults (15 years and older) active in labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),,,pending_verification
+institution,sdg,series,unsdg,FB_BNK_ACCSS_OLF,8.10.2,Proportion of adults (15 years and older) out of labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),,,pending_verification
+institutional,sdg,indicator,unsdg,14.b.1,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries,,,pending_verification
+institutional,sdg,indicator,unsdg,14.c.1,14.c.1,"Number of countries making progress in ratifying, accepting and implementing through legal, policy and institutional frameworks, ocean-related instruments that implement international law, as reflected in the United Nations Convention on the Law of the Sea, for the conservation and sustainable use of the oceans and their resources",,,pending_verification
+institutional,sdg,series,unsdg,ER_REG_SSFRAR,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries (level of implementation: 1 lowest to 5 highest),,,pending_verification
+institutions,gho,indicator,xmart,AGE_LTCWORK,AGE_LTCWORK,Formal long-term care workers in institutions per 100 population aged 65 years old and over,,,pending_verification
+institutions,gho,indicator,legacy,GOE_Q018,GOE_Q018,Tertiary institutions provide students of health sciences with training on eHealth,,,pending_verification
+institutions,gho,indicator,legacy,GOE_Q022,GOE_Q022,Institutions offer in-service training to health professionals on ICT for health,,,pending_verification
+institutions,sdg,indicator,unsdg,16.7.1,16.7.1,"Proportions of positions in national and local institutions, including (a) the legislatures; (b) the public service; and (c) the judiciary, compared to national distributions, by sex, age, persons with disabilities and population groups",,,pending_verification
+institutions,sdg,indicator,unsdg,16.a.1,16.a.1,Existence of independent national human rights institutions in compliance with the Paris Principles,,,pending_verification
+institutions,sdg,series,unsdg,DC_FIN_GEN,13.a.1,Core/general contributions provided to multilateral institutions (Billions of current United States dollars),,,pending_verification
+institutions,sdg,series,unsdg,ER_H2O_IWRMD_IP,6.5.1,"Degree of integrated water resources management implementation, institutions and participation (%)",,,pending_verification
+institutions,sdg,series,unsdg,SG_NHR_CMPLNC,16.a.1,"Countries with National Human Rights Institutions in compliance with the Paris Principles (0 = No status; 1 = Status B, partially compliant; 2 = Status A, fully compliant)",,,pending_verification
+institutions,sdg,series,unsdg,SG_NHR_IMPL,16.a.1,Proportion of countries with independent National Human Rights Institutions in compliance with the Paris Principles (%),,,pending_verification
+instrument,sdg,series,unsdg,SG_SCP_POLINS,12.1.1,Countries with policy instrument for sustainable consumption and production (1 = YES; 0 = NO),,,pending_verification
+instruments,gho,indicator,legacy,IHRSPAR2_C01,IHRSPAR2_C01,"Policy, Legal and normative Instruments to implement IHR",,,pending_verification
+instruments,gho,indicator,legacy,OHS_POLICYSTATUS,OHS_POLICYSTATUS,Existence of national policy instruments for occupational health and safety for health workers,,,pending_verification
+instruments,sdg,indicator,unsdg,12.1.1,12.1.1,"Number of countries developing, adopting or implementing policy instruments aimed at supporting the shift to sustainable consumption and production",,,pending_verification
+instruments,sdg,indicator,unsdg,14.6.1,14.6.1,"Degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing",,,pending_verification
+instruments,sdg,indicator,unsdg,14.c.1,14.c.1,"Number of countries making progress in ratifying, accepting and implementing through legal, policy and institutional frameworks, ocean-related instruments that implement international law, as reflected in the United Nations Convention on the Law of the Sea, for the conservation and sustainable use of the oceans and their resources",,,pending_verification
+instruments,sdg,indicator,unsdg,15.a.1,15.a.1,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,,,pending_verification
+instruments,sdg,indicator,unsdg,15.b.1,15.b.1,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,,,pending_verification
+instruments,sdg,indicator,unsdg,16.4.2,16.4.2,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",,,pending_verification

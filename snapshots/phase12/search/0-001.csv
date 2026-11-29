@@ -1,0 +1,72 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+0,ghe,cause,xmart,0,0,All Causes,,,pending_verification
+0,ghe,selection,xmart,deaths,0,All-cause deaths by sex,ghe,,published
+000,gho,indicator,xmart,AGE_FALL,AGE_FALL,Incidence rate of falls in older people (per 100 000 population),,,pending_verification
+000,gho,indicator,xmart,AGE_HEPB,AGE_HEPB,Incidence rate of acute hepatitis B in older people (per 100 000 population) (SDG 3.3.4),,,pending_verification
+000,gho,indicator,xmart,AGE_MORT_ALL,AGE_MORT_ALL,All-cause mortality rate in older people (per 100 000 population),,,pending_verification
+000,gho,indicator,xmart,AGE_SUICIDE,AGE_SUICIDE,Suicide mortality rate (per 100 000 population) among older people (SDG 3.4.2),,,pending_verification
+000,gho,indicator,xmart,AGE_TB,AGE_TB,Incidence rate of tuberculosis in older people (per 100 000 population) (SDG 3.3.2),,,pending_verification
+000,gho,indicator,legacy,AIR_10,AIR_10,Ambient air pollution attributable DALYs per 100'000 children under 5 years,,,pending_verification
+000,gho,indicator,legacy,AIR_13,AIR_13,Household air pollution attributable deaths per 100'000 capita,,,pending_verification
+000,gho,indicator,legacy,AIR_14,AIR_14,Household air pollution attributable deaths per 100'000 children under 5 years,,,pending_verification
+000,gho,indicator,legacy,AIR_17,AIR_17,Household air pollution attributable DALYs (per 100 000 population),,,pending_verification
+000,gho,indicator,legacy,AIR_18,AIR_18,Household air pollution attributable DALYs per 100'000 children under 5 years,,,pending_verification
+000,gho,indicator,legacy,AIR_3,AIR_3,Percentage of the total population living in cities > 100'000 inhabitants,,,pending_verification
+000,gho,indicator,xmart,AIR_39,AIR_39,"Household air pollution attributable DALYs (per 100 000, age-standardized)",,,pending_verification
+000,gho,indicator,legacy,AIR_39,AIR_39,"Household air pollution attributable DALYs (per 100 000, age-standardized)",,,pending_verification
+000,gho,indicator,xmart,AIR_42,AIR_42,"Ambient air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+000,gho,indicator,legacy,AIR_42,AIR_42,"Ambient air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+000,gho,indicator,legacy,AIR_5,AIR_5,Ambient air pollution attributable death rate (per 100 000 population),,,pending_verification
+000,gho,indicator,legacy,AIR_50,AIR_50,"Ambient air pollution attributable deaths (per 100 000 population, age-standardized)",,,pending_verification
+000,gho,indicator,legacy,AIR_51,AIR_51,Household air pollution attributable death rate (per 100 000 population),,,pending_verification
+000,gho,indicator,xmart,AIR_52,AIR_52,"Household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+000,gho,indicator,legacy,AIR_52,AIR_52,"Household air pollution attributable death rate (per 100 000 population, age-standardized)",,,pending_verification
+000,gho,indicator,legacy,AIR_6,AIR_6,Ambient air pollution attributable deaths per 100'000 children under 5 years,,,pending_verification
+000,gho,indicator,legacy,AIR_61,AIR_61,Household and ambient air pollution attributable DALYs (per 100 000 capita),,,pending_verification
+000,gho,indicator,xmart,AIR_62,AIR_62,"Household and ambient air pollution attributable DALYs (per 100 000 capita, age-standardized)",,,pending_verification
+000,gho,indicator,legacy,AIR_62,AIR_62,"Household and ambient air pollution attributable DALYs (per 100 000 capita, age-standardized)",,,pending_verification
+000,gho,indicator,legacy,AIR_63,AIR_63,Household and ambient air pollution attributable DALYs in children under 5 years ('000),,,pending_verification
+000,gho,indicator,legacy,AIR_9,AIR_9,Ambient air pollution attributable DALYs (per 100 000 population),,,pending_verification
+000,gho,indicator,xmart,AIR_90,AIR_90,"Ambient air pollution attributable DALYs (per 100 000 population, age-standardized)",,,pending_verification
+000,gho,indicator,legacy,AIR_90,AIR_90,"Ambient air pollution attributable DALYs (per 100 000 population, age-standardized)",,,pending_verification
+000,gho,indicator,legacy,CC_2,CC_2,Climate change attributable DALYs ('000),,,pending_verification
+000,gho,indicator,legacy,CC_3,CC_3,Climate change attributable deaths per 100'000 capita,,,pending_verification
+000,gho,indicator,legacy,CC_4,CC_4,Climate change attributable DALYs per 100'000 capita,,,pending_verification
+000,gho,indicator,legacy,CC_5,CC_5,Climate change attributable deaths ('000) in children under 5 years,,,pending_verification
+000,gho,indicator,legacy,CC_6,CC_6,Climate change attributable deaths per 100'000 children under 5 years,,,pending_verification
+000,gho,indicator,legacy,CC_7,CC_7,Climate change attributable DALYs ('000) in children under 5 years,,,pending_verification
+000,gho,indicator,legacy,CC_8,CC_8,Climate change attributable DALYs per 100'000 children under 5 years,,,pending_verification
+000,gho,indicator,legacy,CHILDMORT10TO19,CHILDMORT10TO19,Adolescent mortality rate (per 1 000 age specific cohort),,,pending_verification
+000,gho,indicator,xmart,COVID_CASES_CONFIRMED_CUMULATIVE_PER_100K,COVID_CASES_CONFIRMED_CUMULATIVE_PER_100K,COVID-19 cases reported to WHO per 100 000 population (cumulative total),,,pending_verification
+000,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_EPIWEEK_PER_100K,COVID_CASES_CONFIRMED_NEW_EPIWEEK_PER_100K,Weekly COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+000,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS_PER_100K,COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+000,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+000,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,Number of New COVID-19 cases (in the previous 28 days per 100 000 population),,,pending_verification
+000,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,Percentage change in number of COVID-19 cases last 7 days vs previous 7 days (per 100 000),,,pending_verification
+000,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE_PER_100K,COVID_DEATHS_CUMULATIVE_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population (cumulative total),,,pending_verification
+000,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK_PER_100K,COVID_DEATHS_NEW_EPIWEEK_PER_100K,Weekly COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+000,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+000,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+000,gho,indicator,xmart,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+000,gho,indicator,legacy,DEVICES00,DEVICES00,Total density per 100 000 population: Hospitals,,,pending_verification
+000,gho,indicator,legacy,DEVICES01,DEVICES01,Total density per 100 000 population: Health posts,,,pending_verification
+000,gho,indicator,legacy,DEVICES02,DEVICES02,Total density per 100 000 population: Health centres,,,pending_verification
+000,gho,indicator,legacy,DEVICES03,DEVICES03,Total density per 100 000 population: District/rural hospitals,,,pending_verification
+000,gho,indicator,legacy,DEVICES04,DEVICES04,Total density per 100 000 population: Provincial hospitals,,,pending_verification
+000,gho,indicator,legacy,DEVICES05,DEVICES05,Total density per 100 000 population: Specialized hospitals,,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_DALY_100k,FOODBORNE_DALY_100k,Foodborne disability-adjusted life years per 100 000,,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_DALY_100k_GE5,FOODBORNE_DALY_100k_GE5,"Foodborne disability-adjusted life years per 100 000, aged 5 years and above",,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_DALY_100k_LT5,FOODBORNE_DALY_100k_LT5,"Foodborne disability-adjusted life years per 100 000, aged less than 5 years",,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_DALY_100k_TOTAL,FOODBORNE_DALY_100k_TOTAL,"Foodborne disability-adjusted life years per 100 000, all ages",,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_DTH_100K,FOODBORNE_DTH_100K,Foodborne deaths per 100 000,,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_DTH_100K_GE5,FOODBORNE_DTH_100K_GE5,"Foodborne deaths per 100 000, aged 5 years and above",,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_DTH_100K_LT5,FOODBORNE_DTH_100K_LT5,"Foodborne deaths per 100 000, aged less than 5 years",,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_DTH_100K_TOTAL,FOODBORNE_DTH_100K_TOTAL,"Foodborne deaths per 100 000, all ages",,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_ILL_100K,FOODBORNE_ILL_100K,Foodborne illnesses per 100 000,,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_ILL_100K_GE5,FOODBORNE_ILL_100K_GE5,"Foodborne illnesses per 100 000, aged 5 years and above",,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_ILL_100K_LT5,FOODBORNE_ILL_100K_LT5,"Foodborne illnesses per 100 000, aged less than 5 years",,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_ILL_100K_TOTAL,FOODBORNE_ILL_100K_TOTAL,"Foodborne illnesses per 100 000, all ages",,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_YLD_100K,FOODBORNE_YLD_100K,Foodborne years lived with disability per 100 000,,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_YLD_100K_GE5,FOODBORNE_YLD_100K_GE5,"Foodborne years lived with disability per 100 000, aged 5 years and above",,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_YLD_100K_LT5,FOODBORNE_YLD_100K_LT5,"Foodborne years lived with disability per 100 000, aged less than 5 years",,,pending_verification
+000,gho,indicator,legacy,FOODBORNE_YLD_100K_TOTAL,FOODBORNE_YLD_100K_TOTAL,"Foodborne years lived with disability per 100 000, all ages",,,pending_verification

@@ -1,0 +1,27 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+nutrition_wasting_treatment,gho,indicator,legacy,NUTRITION_WASTING_TREATMENT,NUTRITION_WASTING_TREATMENT,Treatment of acutely malnourished children,,,pending_verification
+nutrition_wh_2,gho,indicator,xmart,NUTRITION_WH_2,NUTRITION_WH_2,Prevalence of wasting in children under 5 (%),,,pending_verification
+nutrition_wh_2,gho,indicator,legacy,NUTRITION_WH_2,NUTRITION_WH_2,"Wasting prevalence among children under 5 years of age (% weight-for-height <-2 SD), survey-based estimates",,,pending_verification
+nutrition_wh_2_num,gho,indicator,legacy,NUTRITION_WH_2_NUM,NUTRITION_WH_2_NUM,"Wasting among children under 5 years of age (weight-for-height <-2 SD), number (in thousands), survey-based estimates",,,pending_verification
+nutrition_wh_3,gho,indicator,legacy,NUTRITION_WH_3,NUTRITION_WH_3,"Severe wasted prevalence among children under 5 years of age (% weight-for-height <-3 SD), survey-based estimates",,,pending_verification
+nutritional,ghe,cause,xmart,10,10,"Communicable, maternal, perinatal and nutritional conditions",,,pending_verification
+nutritional,ghe,cause,xmart,540,540,Nutritional deficiencies,,,pending_verification
+nutritional,ghe,cause,xmart,590,590,Other nutritional deficiencies,,,pending_verification
+nutsevwastingnum,gho,indicator,legacy,NUTSEVWASTINGNUM,NUTSEVWASTINGNUM,"Severe wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+nutsevwastingprev,gho,indicator,legacy,NUTSEVWASTINGPREV,NUTSEVWASTINGPREV,"Severe wasted prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+nutstuntingnum,gho,indicator,legacy,NUTSTUNTINGNUM,NUTSTUNTINGNUM,"Stunting numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+nutstuntingprev,gho,indicator,xmart,NUTSTUNTINGPREV,NUTSTUNTINGPREV,Prevalence of stunting in children under 5 (%),,,pending_verification
+nutstuntingprev,gho,indicator,legacy,NUTSTUNTINGPREV,NUTSTUNTINGPREV,"Stunting prevalence among children under 5 years of age (% height-for-age <-2 SD), model-based estimates",,,pending_verification
+nutunderweightnum,gho,indicator,legacy,NUTUNDERWEIGHTNUM,NUTUNDERWEIGHTNUM,"Underweight numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+nutunderweightprev,gho,indicator,xmart,NUTUNDERWEIGHTPREV,NUTUNDERWEIGHTPREV,"Underweight prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+nutunderweightprev,gho,indicator,legacy,NUTUNDERWEIGHTPREV,NUTUNDERWEIGHTPREV,"Underweight prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+nutwastingnum,gho,indicator,legacy,NUTWASTINGNUM,NUTWASTINGNUM,"Wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+nutwastingprev,gho,indicator,legacy,NUTWASTINGPREV,NUTWASTINGPREV,"Wasted prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+nv_ind_manf,sdg,series,unsdg,NV_IND_MANF,9.2.1,Manufacturing value added (constant 2020 United States dollars) as a proportion of GDP (%),,,pending_verification
+nv_ind_manf_cd,sdg,series,unsdg,NV_IND_MANF_CD,9.2.1,Manufacturing value added (current United States dollars) as a proportion of GDP (%),,,pending_verification
+nv_ind_manfpc,sdg,series,unsdg,NV_IND_MANFPC,9.2.1,Manufacturing value added per capita (constant 2020 United States dollars),,,pending_verification
+nv_ind_ssis,sdg,series,unsdg,NV_IND_SSIS,9.3.1,Proportion of small-scale manufacturing industries in total manufacturing value added based on international classification (%),,,pending_verification
+nv_ind_ssis_nc,sdg,series,unsdg,NV_IND_SSIS_NC,9.3.1,Proportion of small-scale industries in total industry value added based on national classification (%),,,pending_verification
+nv_ind_tech,sdg,series,unsdg,NV_IND_TECH,9.b.1,Proportion of medium and high-tech manufacturing value added in total value added (%),,,pending_verification
+ny_gdp_mktp_kd_zg,sdg,series,unsdg,NY_GDP_MKTP_KD_ZG,17.13.1,Annual GDP growth (%),,,pending_verification
+ny_gdp_pcap,sdg,series,unsdg,NY_GDP_PCAP,8.1.1,Annual growth rate of real GDP per capita (%),,,pending_verification

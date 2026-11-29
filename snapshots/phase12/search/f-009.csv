@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+five,gho,indicator,xmart,WCAH_U5ITMN,WCAH_U5ITMN,Proportion of children under five years of age who slept under an insecticide-treated mosquito net,,,pending_verification
+five,gho,indicator,legacy,anc15,anc15,Antenatal care coverage - at least one visit (in the five years preceding the survey) (%),,,pending_verification
+five,gho,indicator,legacy,anc45,anc45,Antenatal care coverage - at least four visits (in the five years preceding the survey) (%),,,pending_verification
+five,gho,indicator,legacy,csection5,csection5,Births by caesarean section (in the five years preceding the survey) (%),,,pending_verification
+five,gho,indicator,legacy,ebreast5,ebreast5,Early initiation of breastfeeding (in the five years preceding the survey) (%),,,pending_verification
+five,gho,indicator,legacy,overwgt5,overwgt5,Overweight prevalence in children aged <five years (%),,,pending_verification
+five,gho,indicator,legacy,pncall5,pncall5,Postnatal care visit within two days of birth (in the five years preceding the survey) (%),,,pending_verification
+five,gho,indicator,legacy,pnchome5,pnchome5,Postnatal care visit within two days of birth - born outside a health facility (in the five years preceding the survey) (%),,,pending_verification
+five,gho,indicator,legacy,sba5,sba5,Births attended by skilled health personnel (in the five years preceding the survey) (%),,,pending_verification
+five,gho,indicator,legacy,u5mr,u5mr,Under-five mortality rate (deaths per 1000 live births),,,pending_verification
+five,sdg,series,unsdg,SH_DYN_MORT,3.2.1,"Under-five mortality rate, by sex (deaths per 1,000 live births)",child,,published
+five,sdg,series,unsdg,SH_DYN_MORTN,3.2.1,Under-five deaths (number),child,,published
+fixed,gho,indicator,legacy,NCD_CCS_LIS_AML_COMBO,NCD_CCS_LIS_AML_COMBO,General availability of Fixed dose combination avail (lisinopril + amlodipine) in the public health sector,,,pending_verification
+fixed,gho,indicator,legacy,NCD_CCS_LIS_HYDRO_COMBO,NCD_CCS_LIS_HYDRO_COMBO,General availability of Fixed dose combination avail (lisinopril + hydrochlorothiazide) in the public health sector,,,pending_verification
+fixed,gho,indicator,legacy,NCD_CCS_TEL_AML_COMBO,NCD_CCS_TEL_AML_COMBO,General availability of Fixed dose combination avail (telmisartan + amlodipine) in the public health sector,,,pending_verification
+fixed,gho,indicator,legacy,NCD_CCS_TEL_HYDRO_COMBO,NCD_CCS_TEL_HYDRO_COMBO,General availability of Fixed dose combination avail (telmisartan + hydrochlorothiazide) in the public health sector,,,pending_verification
+fixed,sdg,indicator,unsdg,17.6.1,17.6.1,"Fixed broadband subscriptions per 100 inhabitants, by speed",,,pending_verification
+fixed,sdg,series,unsdg,IT_NET_BBND,17.6.1,"Fixed broadband subscriptions per 100 inhabitants, by speed (per 100 inhabitants)",,,pending_verification
+fixed,sdg,series,unsdg,IT_NET_BBNDN,17.6.1,"Number of fixed broadband subscriptions, by speed (number)",,,pending_verification
+flavours,gho,indicator,legacy,W20_flavours_A,W20_flavours_A,Cigarette packaging and labelling must not use descriptors depicting flavours,,,pending_verification
+flavours,gho,indicator,legacy,W20_flavours_B,W20_flavours_B,Other smoked tobacco packaging and labelling must not use descriptors depicting flavours,,,pending_verification
+flavours,gho,indicator,legacy,W20_flavours_C,W20_flavours_C,Smokeless tobacco packaging and labelling must not use descriptors depicting flavours,,,pending_verification
+flesh,gho,indicator,legacy,NUT_CF_EFF,NUT_CF_EFF,Egg and/or Flesh Food Consumption 6-23 months,,,pending_verification
+floating,sdg,series,unsdg,EN_MAR_PLASDD,14.1.1,Floating plastic debris density (count per km2),,,pending_verification
+flooding,gho,indicator,xmart,2022_EV_6.1.17,2022_EV_6.1.17,"Have risk assessments been conducted? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+flooding,gho,indicator,xmart,2022_EV_6.2.17,2022_EV_6.2.17,"Are there legislation and/or regulation and policies to mitigate risks? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+floors,sdg,indicator,unsdg,1.3.1,1.3.1,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",,,pending_verification
+flow,gho,indicator,legacy,NCD_CCS_PeakFlow,NCD_CCS_PeakFlow,General availability of peak flow measurement at the primary health care level,,,pending_verification
+flow,sdg,series,unsdg,EN_RVR_MNRVFLC,6.6.1,Change in minimum river flow (%),,,pending_verification
+flow,sdg,series,unsdg,EN_RVR_MNRVFLN,6.6.1,River flow minimum (m3/s),,,pending_verification
+flow,sdg,series,unsdg,EN_RVR_MXRVFLC,6.6.1,Change in maximum river flow (%),,,pending_verification
+flow,sdg,series,unsdg,EN_RVR_MXRVFLN,6.6.1,River flow maximum (m3/s),,,pending_verification
+flows,gho,indicator,xmart,WSH_DOMESTIC_WASTE_SAFELY_TREATED,WSH_DOMESTIC_WASTE_SAFELY_TREATED,Proportion of safely treated domestic wastewater flows (%),,,pending_verification
+flows,gho,indicator,legacy,WSH_DOMESTIC_WASTE_SAFELY_TREATED,WSH_DOMESTIC_WASTE_SAFELY_TREATED,SDG 6.3.1 Proportion of safely treated domestic wastewater flows (%),,,pending_verification
+flows,sdg,indicator,unsdg,10.b.1,10.b.1,"Total resource flows for development (e.g. official development assistance, foreign direct investment and other flows)",,,pending_verification
+flows,sdg,indicator,unsdg,11.c.1,11.c.1,"Total official development assistance and other official flows in support of urban infrastructure or urban infrastructure projects, by sector",,,pending_verification
+flows,sdg,indicator,unsdg,16.4.1,16.4.1,Total value of inward and outward illicit financial flows (in current United States dollars),,,pending_verification
+flows,sdg,indicator,unsdg,2.a.2,2.a.2,Total official flows (official development assistance plus other official flows) to the agriculture sector,,,pending_verification
+flows,sdg,indicator,unsdg,4.b.1,4.b.1,Volume of official development assistance flows for scholarships,,,pending_verification
+flows,sdg,indicator,unsdg,6.3.1,6.3.1,Proportion of domestic and industrial wastewater flows safely treated,,,pending_verification
+flows,sdg,indicator,unsdg,7.a.1,7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems",,,pending_verification
+flows,sdg,indicator,unsdg,9.a.1,9.a.1,Total official international support (official development assistance plus other official flows) to infrastructure,,,pending_verification
+flows,sdg,series,unsdg,DC_TOF_AGRL,2.a.2,"Total official flows (disbursements) for agriculture, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+flows,sdg,series,unsdg,DC_TOF_INFRAL,9.a.1,"Total official flows for infrastructure, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+flows,sdg,series,unsdg,DC_TOF_SCHIPSL,4.b.1,"Total official flows for scholarships, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+flows,sdg,series,unsdg,DC_TOF_TRDCMDL,8.a.1,"Total official flows (commitments) for Aid for Trade, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+flows,sdg,series,unsdg,DC_TOF_TRDCML,8.a.1,"Total official flows (commitments) for Aid for Trade, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+flows,sdg,series,unsdg,DC_TOF_TRDDBMDL,8.a.1,"Total official flows (disbursement) for Aid for Trade, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+flows,sdg,series,unsdg,DC_TOF_TRDDBML,8.a.1,"Total official flows (disbursement) for Aid for Trade, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+flows,sdg,series,unsdg,DC_TOF_URBINFRA,11.c.1,Total official development assistance and other official flows in support of urban infrastructure or urban infrastructure projects (millions of constant 2023 United States dollars),,,pending_verification
+flows,sdg,series,unsdg,DC_TRF_TFDV,10.b.1,"Total resource flows for development, by recipient and donor countries (millions of current United States dollars)",,,pending_verification
+flows,sdg,series,unsdg,DI_ILL_IN,16.4.1,Total value of inward illicit financial flows,,,pending_verification
+flows,sdg,series,unsdg,DI_ILL_OUT,16.4.1,Total value of outward illicit financial flows,,,pending_verification
+flows,sdg,series,unsdg,EG_IFF_RANDN,7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems (millions of constant 2023 United States dollars)",,,pending_verification
+flows,sdg,series,unsdg,EN_WWT_WWDS,6.3.1,Proportion of safely treated domestic wastewater flows (%),,,pending_verification
+flu,gho,indicator,legacy,PRISON_B11_VACPREV_FLU,PRISON_B11_VACPREV_FLU,In-prison vaccination for seasonal flu,,,pending_verification
+fluoride,gho,indicator,legacy,ORALHEALTH_AFFORDABILITY_FLUORIDETOOTHPASTE,ORALHEALTH_AFFORDABILITY_FLUORIDETOOTHPASTE,Affordability of fluoride toothpaste,,,pending_verification
+fluoride,gho,indicator,legacy,ORALHEALTH_FLUORIDETOOTHPHASTE_LABOURDAYS,ORALHEALTH_FLUORIDETOOTHPHASTE_LABOURDAYS,Number of labour days needed to buy annual supply of fluoride toothpaste per person,,,pending_verification
+fluoroquinolone,gho,indicator,xmart,TB_drs_dr_h_nr_oth_r_prct,TB_drs_dr_h_nr_oth_r_prct,"Prevalence additional drug resistance among pulmonary INH-resistant TB cases who are RIF-susceptible, including levofloxacin resistance, moxifloxacin resistance and any fluoroquinolone resistance",,,pending_verification
+fluoroquinolone,gho,indicator,xmart,TB_drs_fqr_prct,TB_drs_fqr_prct,Prevalence of resistance to any fluoroquinolone among all pulmonary TB patients (95%CI),,,pending_verification
+fluoroquinolone,gho,indicator,xmart,TB_drs_rr_oth_r_prct,TB_drs_rr_oth_r_prct,"Prevalence additional drug resistance among RR-TB cases, including levofloxacin resistance, moxifloxacin resistance, any fluoroquinolone resistance, bedaquiline resistance and resistance to any fluoroquinolone and at least one other Group A drug.",,,pending_verification
+fluoroquinolone,gho,indicator,xmart,TB_fqr_num,TB_fqr_num,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification

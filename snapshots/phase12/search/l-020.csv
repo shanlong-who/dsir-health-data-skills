@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+living,gho,indicator,legacy,HEPATITIS_HCV_LIVINGWITH_NUM,HEPATITIS_HCV_LIVINGWITH_NUM,People living with chronic hepatitis C (HCV) (number),,,pending_verification
+living,gho,indicator,legacy,HEPATITIS_HCV_TESTING_HIV_PERCENT,HEPATITIS_HCV_TESTING_HIV_PERCENT,People living with HIV diagnosed with chronic hepatitis C infection (percent),,,pending_verification
+living,gho,indicator,legacy,HEPATITIS_HCV_TESTING_PWID_PERCENT,HEPATITIS_HCV_TESTING_PWID_PERCENT,"People living with HIV who inject drugs, diagnosed with chronic hepatitis C infection (percent)",,,pending_verification
+living,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_HIV_PERCENT,HEPATITIS_HCV_TREATMENT_HIV_PERCENT,People living with HIV treated for chronic hepatitis C infection (percent),,,pending_verification
+living,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,"People living with HIV who inject drugs, treated for chronic hepatitis C infection (percent)",,,pending_verification
+living,gho,indicator,xmart,HIV_0000000001,HIV_0000000001,Estimated number of people (all ages) living with HIV,,,pending_verification
+living,gho,indicator,legacy,HIV_0000000001,HIV_0000000001,Estimated number of people (all ages) living with HIV,,,pending_verification
+living,gho,indicator,legacy,HIV_0000000015,HIV_0000000015,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+living,gho,indicator,legacy,HIV_0000000016,HIV_0000000016,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+living,gho,indicator,legacy,HIV_0000000020,HIV_0000000020,Estimated number of pregnant women living with HIV,,,pending_verification
+living,gho,indicator,legacy,HIV_0000000021,HIV_0000000021,Estimated number of pregnant women living with HIV needing antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+living,gho,indicator,xmart,HIV_ARTCOVERAGE,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%),,,pending_verification
+living,gho,indicator,legacy,HIV_ARTCOVERAGE,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%),,,pending_verification
+living,gho,indicator,legacy,HIV_STATUSKNOWNART,HIV_STATUSKNOWNART,Percentage of people living with HIV who know their status receiving antiretroviral therapy,,,pending_verification
+living,gho,indicator,legacy,HIV_STATUSKNOWNHIV,HIV_STATUSKNOWNHIV,Percentage of people living with HIV who know their HIV status,,,pending_verification
+living,gho,indicator,legacy,HIV_VIRALLOADSUPPRESSED,HIV_VIRALLOADSUPPRESSED,Percentage of people living with HIV who have suppressed viral loads,,,pending_verification
+living,gho,indicator,legacy,HIV_VIRALLOADSUPPRESSEDART,HIV_VIRALLOADSUPPRESSEDART,Percentage of people living with HIV receiving treatment who have suppressed viral loads,,,pending_verification
+living,gho,indicator,xmart,MN_ARV_PMTCT,MN_ARV_PMTCT,Estimated pregnant women living with HIV who received antiretroviral medicine for preventing mother-to-child transmission (%),,,pending_verification
+living,gho,indicator,xmart,TB_hiv_all_tpt_completed_prct,TB_hiv_all_tpt_completed_prct,Percentage of people living with HIV who completed TB preventive treatment,,,pending_verification
+living,gho,indicator,xmart,TB_pcs_below_poverty_prct,TB_pcs_below_poverty_prct,Percentage of TB-affected households living below international poverty line - before TB episode and during TB episode,,,pending_verification
+living,gho,indicator,xmart,TB_plhiv_all_screen_prct,TB_plhiv_all_screen_prct,Percentage of people living with HIV who were screened for TB,,,pending_verification
+living,gho,indicator,xmart,TB_sdg_pop_slum_prct,TB_sdg_pop_slum_prct,Percentage of urban population living in slums,,,pending_verification
+living,gho,indicator,xmart,TB_sdg_pov_int_prct,TB_sdg_pov_int_prct,Percentage of population living below international poverty line,,,pending_verification
+living,gho,indicator,xmart,TB_wb_pov_heacount_nat_prct,TB_wb_pov_heacount_nat_prct,Poverty headcount ratio national: Percentage of population living below the national poverty line.,,,pending_verification
+living,gho,indicator,legacy,URBAN_POP_SLUM,URBAN_POP_SLUM,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+living,gho,indicator,xmart,WCAH_HIVU14LVG,WCAH_HIVU14LVG,Number of 0-14 year olds living with HIV,,,pending_verification
+living,gho,indicator,xmart,WCAH_NOPHIV,WCAH_NOPHIV,Number of adolescents aged 10-19 years living with HIV,,,pending_verification
+living,gho,indicator,legacy,WHS9_90,WHS9_90,Population living on <$1 (PPP int. $) a day (%),,,pending_verification
+living,gho,indicator,legacy,WHS9_96,WHS9_96,Population living in urban areas (%),,,pending_verification
+living,sdg,indicator,unsdg,1.1.1,1.1.1,"Proportion of the population living below the international poverty line by sex, age, employment status and geographic location (urban/rural)",,,pending_verification
+living,sdg,indicator,unsdg,1.2.1,1.2.1,"Proportion of population living below the national poverty line, by sex and age",,,pending_verification
+living,sdg,indicator,unsdg,1.2.2,1.2.2,"Proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions",,,pending_verification
+living,sdg,indicator,unsdg,1.4.1,1.4.1,Proportion of population living in households with access to basic services,,,pending_verification
+living,sdg,indicator,unsdg,10.2.1,10.2.1,"Proportion of people living below 50 per cent of median income, by sex, age and persons with disabilities",,,pending_verification
+living,sdg,indicator,unsdg,11.1.1,11.1.1,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+living,sdg,series,unsdg,EN_LND_INDQTHSNG,11.1.1,Proportion of urban population living in inadequate housing (%),,,pending_verification
+living,sdg,series,unsdg,EN_LND_SLUM,11.1.1,Proportion of urban population living in slums (%),,,pending_verification
+living,sdg,series,unsdg,SD_MDP_CSMP,1.2.2,Proportion of children living in child-specific multidimensional poverty (%),,,pending_verification
+living,sdg,series,unsdg,SD_MDP_MUHC,1.2.2,Proportion of population living in multidimensional poverty (%),,,pending_verification
+living,sdg,series,unsdg,SD_MDP_MUHHC,1.2.2,Proportion of households living in multidimensional poverty (%),,,pending_verification
+living,sdg,series,unsdg,SI_POV_50MI,10.2.1,Proportion of people living below 50 percent of median income (%),,,pending_verification
+living,sdg,series,unsdg,SI_POV_NAHC,1.2.1,Proportion of population living below the national poverty line (%),,,pending_verification
+loaded,sdg,series,unsdg,IS_RDP_LULFRG,9.1.2,"Freight loaded and unloaded, maritime transport (metric tons)",,,pending_verification
+loads,gho,indicator,legacy,HIV_VIRALLOADSUPPRESSED,HIV_VIRALLOADSUPPRESSED,Percentage of people living with HIV who have suppressed viral loads,,,pending_verification
+loads,gho,indicator,legacy,HIV_VIRALLOADSUPPRESSEDART,HIV_VIRALLOADSUPPRESSEDART,Percentage of people living with HIV receiving treatment who have suppressed viral loads,,,pending_verification
+loan,sdg,indicator,unsdg,9.3.2,9.3.2,Proportion of small-scale industries with a loan or line of credit,,,pending_verification
+loan,sdg,series,unsdg,FC_ACC_SSID,9.3.2,Proportion of small-scale industries with a loan or line of credit (%),,,pending_verification
+loans,gho,indicator,xmart,TB_pcs_coping_prct,TB_pcs_coping_prct,"Percent of TB-affected household that adopted coping mechanisms including dissaving, taking loans, selling household assets, and any coping mechanism",,,pending_verification
+loans,sdg,series,unsdg,DC_OSSD_OFFCL,17.3.1,Gross receipts by developing countries of official concessional sustainable development loans (millions of United States dollars),,,pending_verification
+loans,sdg,series,unsdg,DC_OSSD_OFFNL,17.3.1,Gross receipts by developing countries of official non-concessional sustainable development loans (millions of United States dollars),,,pending_verification
+loans,sdg,series,unsdg,FI_FSI_FSANL,10.5.1,Non-performing loans to total gross loans (%),,,pending_verification
+loans,sdg,series,unsdg,FI_FSI_FSKNL,10.5.1,Non-performing loans net of provisions to capital (%),,,pending_verification
+local,gho,indicator,legacy,E3_compliance,E3_compliance,Compliance of ban on advertising on local magazines and newspapers,,,pending_verification
+local,gho,indicator,legacy,E3_nat_print,E3_nat_print,Ban on advertising: Local magazines and newspapers,,,pending_verification
+local,gho,indicator,legacy,E_compl_e3,E_compl_e3,Compliance with ban on advertising in local magazines and newspapers (score),,,pending_verification
+local,gho,indicator,legacy,GDO_q11x2x2_2,GDO_q11x2x2_2,Dementia nongovernmental organization office branches (Local),,,pending_verification
+local,gho,indicator,legacy,GDO_q18x2x1_1,GDO_q18x2x1_1,"Total expenditure on dementia research (local currency, self-report)",,,pending_verification
+local,gho,indicator,legacy,GDO_q18x2x3_1,GDO_q18x2x3_1,"Total expenditure on dementia basic research (local currency, self-report)",,,pending_verification
+local,gho,indicator,legacy,GDO_q18x2x3_2,GDO_q18x2x3_2,"Total expenditure on dementia clinical/translational research (local currency, self-report)",,,pending_verification
+local,gho,indicator,legacy,GDO_q18x2x3_3,GDO_q18x2x3_3,"Total expenditure on dementia implementation research (local currency, self-report)",,,pending_verification
+local,gho,indicator,legacy,R_afford_inflation_adjusted_price_lcu,R_afford_inflation_adjusted_price_lcu,Inflation-adjusted prices for most sold brand of cigarettes: Price in local currency adjusted by year on year changes in average consumer prices in each country,,,pending_verification
+local,gho,indicator,legacy,SA_0000001510,SA_0000001510,Advertising restrictions on local radio,,,pending_verification
+local,gho,indicator,legacy,SA_0000001510_ARCHIVED,SA_0000001510_ARCHIVED,Advertising restrictions on local radio,,,pending_verification
+local,gho,indicator,legacy,WCO_DISTRIBUTION_INTANDLOC_PER100,WCO_DISTRIBUTION_INTANDLOC_PER100,Gender distribution between international and local WCO staff,,,pending_verification
+local,sdg,indicator,unsdg,1.5.4,1.5.4,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,,,pending_verification

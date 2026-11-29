@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+tb_pcs_unemployed_prct,gho,indicator,xmart,TB_pcs_unemployed_prct,TB_pcs_unemployed_prct,Proportion of TB patients who were unemployed before TB and during TB episode,,,pending_verification
+tb_phcf_num,gho,indicator,xmart,TB_phcf_num,TB_phcf_num,Number of Primary Health Care facilities,,,pending_verification
+tb_plhiv_all_screen_prct,gho,indicator,xmart,TB_plhiv_all_screen_prct,TB_plhiv_all_screen_prct,Percentage of people living with HIV who were screened for TB,,,pending_verification
+tb_ppm_bacconf_prct,gho,indicator,xmart,TB_ppm_bacconf_prct,TB_ppm_bacconf_prct,TB_ppm_bacconf_prct,,,pending_verification
+tb_ppm_dx_cascade_num,gho,indicator,xmart,TB_ppm_dx_cascade_num,TB_ppm_dx_cascade_num,PPM contribution to TB diagnosis by facility ownership and levels,,,pending_verification
+tb_ppm_enrol_tx_num,gho,indicator,xmart,TB_ppm_enrol_tx_num,TB_ppm_enrol_tx_num,TB_ppm_enrol_tx_num,,,pending_verification
+tb_ppm_enrol_tx_prct,gho,indicator,xmart,TB_ppm_enrol_tx_prct,TB_ppm_enrol_tx_prct,TB_ppm_enrol_tx_prct,,,pending_verification
+tb_ppm_newinc_pulm_rdx_num,gho,indicator,xmart,TB_ppm_newinc_pulm_rdx_num,TB_ppm_newinc_pulm_rdx_num,TB_ppm_newinc_pulm_rdx_num,,,pending_verification
+tb_ppm_newinc_pulm_rdx_prct,gho,indicator,xmart,TB_ppm_newinc_pulm_rdx_prct,TB_ppm_newinc_pulm_rdx_prct,TB_ppm_newinc_pulm_rdx_prct,,,pending_verification
+tb_ppm_newinc_rdx_num,gho,indicator,xmart,TB_ppm_newinc_rdx_num,TB_ppm_newinc_rdx_num,TB_ppm_newinc_rdx_num,,,pending_verification
+tb_ppm_newinc_rdx_prct,gho,indicator,xmart,TB_ppm_newinc_rdx_prct,TB_ppm_newinc_rdx_prct,TB_ppm_newinc_rdx_prct,,,pending_verification
+tb_ppm_newrel_num,gho,indicator,xmart,TB_ppm_newrel_num,TB_ppm_newrel_num,TB_ppm_newrel_num,,,pending_verification
+tb_ppm_pfp_prct,gho,indicator,xmart,TB_ppm_pfp_prct,TB_ppm_pfp_prct,percentage of contribution to TB notifications by the private for-profit sector,,,pending_verification
+tb_ppm_pnfp_prct,gho,indicator,xmart,TB_ppm_pnfp_prct,TB_ppm_pnfp_prct,percentage of contribution to TB notifications by private non-for-profit sector,,,pending_verification
+tb_ppm_prct,gho,indicator,xmart,TB_ppm_prct,TB_ppm_prct,Contribution of public-private mix and public-public mix initiatives to case notifications of people diagnosed with TB (%),,,pending_verification
+tb_ppm_presum_num,gho,indicator,xmart,TB_ppm_presum_num,TB_ppm_presum_num,TB_ppm_presum_num,,,pending_verification
+tb_ppm_prevtx_num,gho,indicator,xmart,TB_ppm_prevtx_num,TB_ppm_prevtx_num,TB_ppm_prevtx_num,,,pending_verification
+tb_ppm_prevtx_prct,gho,indicator,xmart,TB_ppm_prevtx_prct,TB_ppm_prevtx_prct,"Percentage of household contacts (or all close contacts) of a positive TB case who were started on TB preventive treatment, out of those eligible",,,pending_verification
+tb_ppm_providers_num,gho,indicator,xmart,TB_ppm_providers_num,TB_ppm_providers_num,TB_ppm_providers_num,,,pending_verification
+tb_ppm_providers_prct,gho,indicator,xmart,TB_ppm_providers_prct,TB_ppm_providers_prct,TB_ppm_providers_prct,,,pending_verification
+tb_ppm_pulm_num,gho,indicator,xmart,TB_ppm_pulm_num,TB_ppm_pulm_num,Number of notifications of people diagnosed with a new episode of pulmonary TB,,,pending_verification
+tb_ppm_rdst_num,gho,indicator,xmart,TB_ppm_rdst_num,TB_ppm_rdst_num,TB_ppm_rdst_num,,,pending_verification
+tb_ppm_rdst_prct,gho,indicator,xmart,TB_ppm_rdst_prct,TB_ppm_rdst_prct,TB_ppm_rdst_prct,,,pending_verification
+tb_ppm_rr_cascade_num,gho,indicator,xmart,TB_ppm_rr_cascade_num,TB_ppm_rr_cascade_num,Cascade of care for RR-TB (PPM),,,pending_verification
+tb_ppm_succ_newrel_prct,gho,indicator,xmart,TB_ppm_succ_newrel_prct,TB_ppm_succ_newrel_prct,TB_ppm_succ_newrel_prct,,,pending_verification
+tb_ppm_tot_providers_num,gho,indicator,xmart,TB_ppm_tot_providers_num,TB_ppm_tot_providers_num,Total number of provider,,,pending_verification
+tb_prevtx_cmplt_prct,gho,indicator,xmart,TB_prevtx_cmplt_prct,TB_prevtx_cmplt_prct,Percentage of household contacts (or all close contacts) who completed TB preventive treatment during the reporting period,,,pending_verification
+tb_prevtx_hiv_prct,gho,indicator,xmart,TB_prevtx_hiv_prct,TB_prevtx_hiv_prct,TPT coverage among PLHIV newly started on ART,,,pending_verification
+tb_prevtx_num,gho,indicator,xmart,TB_prevtx_num,TB_prevtx_num,Number of people started on TB preventive treatment,,,pending_verification
+tb_prevtx_short_rifamycin_num,gho,indicator,xmart,TB_prevtx_short_rifamycin_num,TB_prevtx_short_rifamycin_num,Number of individuals started on shorter TB preventive treatment regimens containing rifampicin or rifapentine,,,pending_verification
+tb_ps_current_tx_bctb_pct,gho,indicator,xmart,TB_ps_current_tx_bctb_pct,TB_ps_current_tx_bctb_pct,Percentage bacteriologically confirmed TB cases detected by the survey who were currently on TB treatment,,,pending_verification
+tb_ps_current_tx_bysector_pct,gho,indicator,xmart,TB_ps_current_tx_bysector_pct,TB_ps_current_tx_bysector_pct,"Percent of survey participants currently on TB treatment by public, private and other sectors among all who participants currenlty on TB treatment",,,pending_verification
+tb_ps_cxr_abn_pct,gho,indicator,xmart,TB_ps_cxr_abn_pct,TB_ps_cxr_abn_pct,Proportion of survey participants aged ≥15 years with radiological abnormalities from field reading,,,pending_verification
+tb_ps_hs_sympt_pos_noaction_pct,gho,indicator,xmart,TB_ps_hs_sympt_pos_noaction_pct,TB_ps_hs_sympt_pos_noaction_pct,Proportion of symptom-screen positive survey participants who did not seek care,,,pending_verification
+tb_ps_nsympt_tb_pct,gho,indicator,xmart,TB_ps_nsympt_tb_pct,TB_ps_nsympt_tb_pct,Percentage of people who were symptom-screen negative among prevalent TB patients,,,pending_verification
+tb_ps_pn_rr,gho,indicator,xmart,TB_ps_pn_rr,TB_ps_pn_rr,Rate Ratio of prevalent TB cases to notified TB patients,,,pending_verification
+tb_ps_prev_agegrp_casetype_100k,gho,indicator,xmart,TB_ps_prev_agegrp_casetype_100k,TB_ps_prev_agegrp_casetype_100k,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by sex and casetype",,,pending_verification
+tb_ps_prev_bc_100k,gho,indicator,xmart,TB_ps_prev_bc_100k,TB_ps_prev_bc_100k,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population",,,pending_verification
+tb_ps_prev_bc_100k,gho,indicator,legacy,TB_ps_prev_bc_100k,TB_ps_prev_bc_100k,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population",,,pending_verification
+tb_ps_prev_bc_100k_byagegroup,gho,indicator,legacy,TB_ps_prev_bc_100k_byagegroup,TB_ps_prev_bc_100k_byagegroup,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by age group",,,pending_verification
+tb_ps_prev_bc_100k_byagegroup_sp,gho,indicator,legacy,TB_ps_prev_bc_100k_byagegroup_sp,TB_ps_prev_bc_100k_byagegroup_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by age group",,,pending_verification
+tb_ps_prev_bc_100k_bysex,gho,indicator,legacy,TB_ps_prev_bc_100k_bysex,TB_ps_prev_bc_100k_bysex,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by sex.",,,pending_verification
+tb_ps_prev_bc_100k_bysex_sp,gho,indicator,legacy,TB_ps_prev_bc_100k_bysex_sp,TB_ps_prev_bc_100k_bysex_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by sex.",,,pending_verification
+tb_ps_prev_bc_100k_sp,gho,indicator,legacy,TB_ps_prev_bc_100k_sp,TB_ps_prev_bc_100k_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+tb_ps_prev_mf_rr,gho,indicator,xmart,TB_ps_prev_mf_rr,TB_ps_prev_mf_rr,"Male: Female prevalence rate ratio (bacteriologically confirmed, ≥15 years)",,,pending_verification
+tb_ps_prev_not_rr,gho,indicator,xmart,TB_ps_prev_not_rr,TB_ps_prev_not_rr,Rate ratio of prevalent TB cases to notified TB patients by age group,,,pending_verification
+tb_ps_prev_sp_100k,gho,indicator,xmart,TB_ps_prev_sp_100k,TB_ps_prev_sp_100k,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear-positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+tb_ps_sympt_pos_hs_by_facility_pct,gho,indicator,xmart,TB_ps_sympt_pos_hs_by_facility_pct,TB_ps_sympt_pos_hs_by_facility_pct,The proportion of symptomatic participants who sought care in a public facility/private facility/other,,,pending_verification
+tb_ps_sympt_pos_pct,gho,indicator,xmart,TB_ps_sympt_pos_pct,TB_ps_sympt_pos_pct,Proportion of survey participants aged ≥15 years with symptoms suggestive of pulmonary TB,,,pending_verification
+tb_rdst_num,gho,indicator,xmart,TB_rdst_num,TB_rdst_num,Testing for drug resistance: Number of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+tb_rdst_num,gho,indicator,legacy,TB_rdst_num,TB_rdst_num,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients.,,,pending_verification
+tb_rdst_num_prct,gho,indicator,legacy,TB_rdst_num_prct,TB_rdst_num_prct,The number of people with susceptibility test result for rifampicin among bacteriologically confirmed pulmonary TB patients expressed as percentage.,,,pending_verification
+tb_rdst_prct,gho,indicator,xmart,TB_rdst_prct,TB_rdst_prct,Testing for drug resistance: Percentage of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+tb_reregistered_num,gho,indicator,xmart,TB_reregistered_num,TB_reregistered_num,People re-registered with TB disease,,,pending_verification
+tb_reregistered_prct,gho,indicator,xmart,TB_reregistered_prct,TB_reregistered_prct,People re-registered with TB disease,,,pending_verification
+tb_ret_nrel,gho,indicator,legacy,TB_ret_nrel,TB_ret_nrel,"Previously treated cases, excluding relapse",,,pending_verification
+tb_ret_oth,gho,indicator,legacy,TB_ret_oth,TB_ret_oth,Retreatment cases: other,,,pending_verification
+tb_ret_rel,gho,indicator,legacy,TB_ret_rel,TB_ret_rel,Relapse cases (pre-2013 definition),,,pending_verification
+tb_ret_rel_clindx,gho,indicator,legacy,TB_ret_rel_clindx,TB_ret_rel_clindx,"Relapse cases: Pulmonary, clinically diagnosed",,,pending_verification
+tb_ret_rel_ep,gho,indicator,legacy,TB_ret_rel_ep,TB_ret_rel_ep,Relapse cases: extrapulmonary,,,pending_verification
+tb_ret_rel_labconf,gho,indicator,legacy,TB_ret_rel_labconf,TB_ret_rel_labconf,"Relapse cases: Pulmonary, bacteriologically confirmed",,,pending_verification

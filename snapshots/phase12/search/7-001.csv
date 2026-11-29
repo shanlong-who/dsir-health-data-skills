@@ -1,0 +1,48 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+7.1.1,sdg,indicator,unsdg,7.1.1,7.1.1,Proportion of population with access to electricity,,,pending_verification
+7.1.1,sdg,series,unsdg,EG_ACS_ELEC,7.1.1,"Proportion of population with access to electricity, by urban/rural (%)",,,pending_verification
+7.1.2,sdg,indicator,unsdg,7.1.2,7.1.2,Proportion of population with primary reliance on clean fuels and technology,,,pending_verification
+7.1.2,sdg,series,unsdg,EG_EGY_CLEAN,7.1.2,Proportion of population with primary reliance on clean fuels and technology (%),,,pending_verification
+7.2.1,sdg,indicator,unsdg,7.2.1,7.2.1,Renewable energy share in the total final energy consumption,,,pending_verification
+7.2.1,sdg,series,unsdg,EG_FEC_RNEW,7.2.1,Renewable energy share in the total final energy consumption (%),,,pending_verification
+7.3.1,sdg,indicator,unsdg,7.3.1,7.3.1,Energy intensity measured in terms of primary energy and GDP,,,pending_verification
+7.3.1,sdg,series,unsdg,EG_EGY_PRIM,7.3.1,Energy intensity level of primary energy (megajoules per constant 2021 purchasing power parity GDP),,,pending_verification
+7.a.1,sdg,indicator,unsdg,7.a.1,7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems",,,pending_verification
+7.a.1,sdg,series,unsdg,EG_IFF_RANDN,7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems (millions of constant 2023 United States dollars)",,,pending_verification
+7.b.1,sdg,indicator,unsdg,7.b.1,7.b.1,Installed renewable energy-generating capacity in developing and developed countries (in watts per capita),,,pending_verification
+7.b.1,sdg,series,unsdg,EG_EGY_RNEW,7.b.1,Installed renewable electricity-generating capacity (watts per capita),,,pending_verification
+70,ghe,cause,xmart,70,70,Gonorrhoea,,,pending_verification
+70,gho,indicator,legacy,GLASSAMC_GPW13_T4B,GLASSAMC_GPW13_T4B,≥70% of total antibiotic use being from WHO AWaRe Access group antibiotics (70% Access target),,,pending_verification
+70,gho,indicator,legacy,NCDMORT3070,NCDMORT3070,"Probability (%) of dying between age 30 and exact age 70 from any of cardiovascular disease, cancer, diabetes, or chronic respiratory disease",,,pending_verification
+700,ghe,cause,xmart,700,700,Breast cancer,,,pending_verification
+710,ghe,cause,xmart,710,710,Cervix uteri cancer,,,pending_verification
+720,ghe,cause,xmart,720,720,Corpus uteri cancer,,,pending_verification
+730,ghe,cause,xmart,730,730,Ovary cancer,,,pending_verification
+740,ghe,cause,xmart,740,740,Prostate cancer,,,pending_verification
+742,ghe,cause,xmart,742,742,Testicular cancer,,,pending_verification
+745,ghe,cause,xmart,745,745,Kidney cancer,,,pending_verification
+75,sdg,series,unsdg,SG_REG_DETH75,17.19.2,Proportion of countries with death registration data that are at least 75 percent complete (%),,,pending_verification
+75,sdg,series,unsdg,SG_REG_DETH75N,17.19.2,Countries with death registration data that are at least 75 percent complete (1 = YES; 0 = NO),,,pending_verification
+750,ghe,cause,xmart,750,750,Bladder cancer,,,pending_verification
+750,gho,indicator,legacy,SA_0000001830,SA_0000001830,Average price 750 mls Wine in US$,,,pending_verification
+751,ghe,cause,xmart,751,751,Brain and nervous system cancers,,,pending_verification
+752,ghe,cause,xmart,752,752,Gallbladder and biliary tract cancer,,,pending_verification
+753,ghe,cause,xmart,753,753,Larynx cancer,,,pending_verification
+754,ghe,cause,xmart,754,754,Thyroid cancer,,,pending_verification
+755,ghe,cause,xmart,755,755,Mesothelioma,,,pending_verification
+760,ghe,cause,xmart,760,760,"Lymphomas, multiple myeloma",,,pending_verification
+761,ghe,cause,xmart,761,761,Hodgkin lymphoma,,,pending_verification
+762,ghe,cause,xmart,762,762,Non-Hodgkin lymphoma,,,pending_verification
+763,ghe,cause,xmart,763,763,Multiple myeloma,,,pending_verification
+770,ghe,cause,xmart,770,770,Leukaemia,,,pending_verification
+780,ghe,cause,xmart,780,780,Other malignant neoplasms,,,pending_verification
+79,gho,indicator,legacy,NCD_HYP_CONTROL_A,NCD_HYP_CONTROL_A,"Hypertension effective treatment coverage (controlled hypertension )among adults aged 30-79, age-standardized (%)",,,pending_verification
+79,gho,indicator,legacy,NCD_HYP_CONTROL_C,NCD_HYP_CONTROL_C,"Hypertension: effective treatment coverage (controlled hypertension) among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+79,gho,indicator,legacy,NCD_HYP_DIAGNOSIS_A,NCD_HYP_DIAGNOSIS_A,"Hypertension: diagnosis coverage among adults aged 30-79 with hypertension, age-standardized (%)",,,pending_verification
+79,gho,indicator,legacy,NCD_HYP_DIAGNOSIS_C,NCD_HYP_DIAGNOSIS_C,"Hypertension: diagnosis coverage among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+79,gho,indicator,xmart,NCD_HYP_PREVALENCE_A,NCD_HYP_PREVALENCE_A,Age-standardized prevalence of hypertension among adults aged 30 to 79 years (%),,,pending_verification
+79,gho,indicator,legacy,NCD_HYP_PREVALENCE_A,NCD_HYP_PREVALENCE_A,"Hypertension among adults aged 30-79 years, prevalence, age-standardized",,,pending_verification
+79,gho,indicator,legacy,NCD_HYP_PREVALENCE_C,NCD_HYP_PREVALENCE_C,"Hypertension among adults aged 30-79 years, prevalence, crude",,,pending_verification
+79,gho,indicator,legacy,NCD_HYP_TREATMENT_A,NCD_HYP_TREATMENT_A,"Hypertension treatment coverage among adults aged 30-79 with hypertension, age-standardized (%)",,,pending_verification
+79,gho,indicator,legacy,NCD_HYP_TREATMENT_C,NCD_HYP_TREATMENT_C,"Hypertension treatment coverage among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+790,ghe,cause,xmart,790,790,Other neoplasms,,,pending_verification

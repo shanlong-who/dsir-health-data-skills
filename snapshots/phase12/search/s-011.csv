@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+saving,sdg,series,unsdg,SH_LGR_ACSRHEC2,5.6.2,"(S.1.C.2) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 2: Life Saving Commodities (%)",,,pending_verification
+say,sdg,series,unsdg,SP_PSR_OSATIS_GOV,16.6.2,Proportion of population who say that overall they are satisfied with the quality of government services (%),,,pending_verification
+say,sdg,series,unsdg,SP_PSR_OSATIS_HLTH,16.6.2,Proportion of population who say that overall they are satisfied with the quality of healthcare services (%),,,pending_verification
+say,sdg,series,unsdg,SP_PSR_OSATIS_PRM,16.6.2,Proportion of population who say that overall they are satisfied with the quality of primary education services (%),,,pending_verification
+say,sdg,series,unsdg,SP_PSR_OSATIS_SEC,16.6.2,Proportion of population who say that overall they are satisfied with the quality of secondary education services (%),,,pending_verification
+sba,gho,indicator,legacy,sba,sba,Births attended by skilled health personnel (in the two or three years preceding the survey) (%),,,pending_verification
+sba5,gho,indicator,legacy,sba5,sba5,Births attended by skilled health personnel (in the five years preceding the survey) (%),,,pending_verification
+sbp,gho,indicator,legacy,BP_03,BP_03,Raised blood pressure (SBP>=140 OR DBP>=90) (crude estimate),,,pending_verification
+sbp,gho,indicator,legacy,BP_04,BP_04,Raised blood pressure (SBP>=140 OR DBP>=90) (age-standardized estimate),,,pending_verification
+scale,gho,indicator,xmart,AGE_ABUSEPREVENT,AGE_ABUSEPREVENT,Proportion of countries implementing different types of programmes on a larger scale to prevent elder abuse,,,pending_verification
+scale,sdg,indicator,unsdg,14.b.1,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries,,,pending_verification
+scale,sdg,indicator,unsdg,2.1.2,2.1.2,"Prevalence of moderate or severe food insecurity in the population, based on the Food Insecurity Experience Scale (FIES)",,,pending_verification
+scale,sdg,indicator,unsdg,2.3.2,2.3.2,"Average income of small-scale food producers, by sex and indigenous status",,,pending_verification
+scale,sdg,indicator,unsdg,9.3.1,9.3.1,"Proportion of small-scale industries in total industry value added, based on (a) international classification and (b) national classifications",,,pending_verification
+scale,sdg,indicator,unsdg,9.3.2,9.3.2,Proportion of small-scale industries with a loan or line of credit,,,pending_verification
+scale,sdg,series,unsdg,ER_REG_SSFRAR,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries (level of implementation: 1 lowest to 5 highest),,,pending_verification
+scale,sdg,series,unsdg,FC_ACC_SSID,9.3.2,Proportion of small-scale industries with a loan or line of credit (%),,,pending_verification
+scale,sdg,series,unsdg,NV_IND_SSIS,9.3.1,Proportion of small-scale manufacturing industries in total manufacturing value added based on international classification (%),,,pending_verification
+scale,sdg,series,unsdg,NV_IND_SSIS_NC,9.3.1,Proportion of small-scale industries in total industry value added based on national classification (%),,,pending_verification
+scale,sdg,series,unsdg,PD_AGR_LSFP,2.3.1,"Productivity of large-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+scale,sdg,series,unsdg,PD_AGR_SSFP,2.3.1,"Productivity of small-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+scale,sdg,series,unsdg,SI_AGR_LSFP,2.3.2,"Average income of large-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+scale,sdg,series,unsdg,SI_AGR_SSFP,2.3.2,"Average income of small-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+scheme,gho,indicator,legacy,ORALHEALTH_UHC_GOVSCHEME,ORALHEALTH_UHC_GOVSCHEME,Oral health interventions as part of health benefit packages: Coverage of the largest government health financing scheme (%),,,pending_verification
+scheme,sdg,series,unsdg,AG_LND_FRSTCERT,15.2.1,Forest area certified under an independently verified certification scheme (thousands of hectares),,,pending_verification
+scheme,sdg,series,unsdg,SG_CPA_OFDI,17.5.1,"Number of countries with an outward investment promotion scheme which can benefit developing countries, including LDCs (1 = YES, 0 = NO)",,,pending_verification
+schemes,gho,indicator,legacy,TRAD_MED_CHE_SCHEME,TRAD_MED_CHE_SCHEME,"Traditional, Complementary, and Integrative Medicine Current Health Expenditure by financing schemes",,,pending_verification
+schistosomiasis,ghe,cause,xmart,250,250,Schistosomiasis,,,pending_verification
+schizophrenia,ghe,cause,xmart,850,850,Schizophrenia,,,pending_verification
+scholarships,sdg,indicator,unsdg,4.b.1,4.b.1,Volume of official development assistance flows for scholarships,,,pending_verification
+scholarships,sdg,series,unsdg,DC_TOF_SCHIPSL,4.b.1,"Total official flows for scholarships, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+school,gho,indicator,legacy,GDO_q15x2_6,GDO_q15x2_6,Existence of dementia training for school children,,,pending_verification
+school,gho,indicator,legacy,M4_youth_recent,M4_youth_recent,Most recent school-based survey among adolescents was recent (in the past 5 years),,,pending_verification
+school,gho,indicator,legacy,M5_youth_representative,M5_youth_representative,Most recent school-based survey among adolescents was representative of the national population,,,pending_verification
+school,gho,indicator,legacy,M6_youth_periodic,M6_youth_periodic,Survey previous to the most recent school-based survey among adolescents was within the 5 years prior,,,pending_verification
+school,gho,indicator,xmart,NCD_PAC_ADO,NCD_PAC_ADO,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years (%),,,pending_verification
+school,gho,indicator,xmart,NCD_PAC_ADO_NULL,NCD_PAC_ADO_NULL,Prevalence of insufficient physical activity among school going adolescents aged 11-17 years,,,pending_verification
+school,gho,indicator,legacy,SA_0000001701,SA_0000001701,Educational programmes involving target groups in school curriculum,,,pending_verification
+school,gho,indicator,legacy,TOBACCO_MPOWER_M3_PREVALENCE,TOBACCO_MPOWER_M3_PREVALENCE,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking, prevalence",,,pending_verification
+school,gho,indicator,legacy,TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL,TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking",,,pending_verification
+school,gho,indicator,legacy,TOBACCO_MPOWER_M4_PREVALENCE,TOBACCO_MPOWER_M4_PREVALENCE,"Tobacco Monitor: school-based national surveys, smokeless tobacco or e-cigarettes, prevalence",,,pending_verification
+school,gho,indicator,legacy,TOBACCO_MPOWER_M4_SMOKELESSECIGARETTESSCHOOL,TOBACCO_MPOWER_M4_SMOKELESSECIGARETTESSCHOOL,"Tobacco Monitor: school-based national surveys, smokeless tobacco or e-cigarettes",,,pending_verification
+school,gho,indicator,legacy,WHS9_87,WHS9_87,Net primary school enrolment ratio (%),,,pending_verification
+schooling,gho,indicator,xmart,TB_pcs_socialeffect_prct,TB_pcs_socialeffect_prct,"Percent of TB-affected households experiencing social and economic consequences including food insecurity, divorce, job loss, interrupted schooling, social exclusion and any of them.",,,pending_verification
+schools,gho,indicator,xmart,AD_12,AD_12,National standards for Health Promoting Schools,,,pending_verification
+schools,gho,indicator,xmart,AD_13,AD_13,Implementation of national standards for Health Promoting Schools is being monitored,,,pending_verification
+schools,gho,indicator,legacy,SA_0000001761,SA_0000001761,National guidelines for the prevention and reduction of alcohol-related harm in schools,,,pending_verification
+schools,gho,indicator,legacy,SA_0000001761_ARCHIVED,SA_0000001761_ARCHIVED,National guidelines for the prevention and reduction of alcohol-related harm in schools,,,pending_verification
+schools,gho,indicator,legacy,SA_0000001765,SA_0000001765,Legal obligation for schools to include alcohol use prevention,,,pending_verification
+schools,gho,indicator,legacy,SA_0000001765_ARCHIVED,SA_0000001765_ARCHIVED,Legal obligation for schools to include alcohol use prevention,,,pending_verification
+schools,gho,indicator,legacy,SA_0000001766,SA_0000001766,Legal obligation for schools to interact with parents regarding education and well-being,,,pending_verification
+schools,gho,indicator,legacy,SA_0000001766_ARCHIVED,SA_0000001766_ARCHIVED,Legal obligation for schools to interact with parents regarding education and well-being,,,pending_verification
+schools,sdg,indicator,unsdg,4.a.1,4.a.1,"Proportion of schools offering basic services, by type of service",,,pending_verification
+schools,sdg,series,unsdg,SE_ACC_HNDWSH,4.a.1,"Proportion of schools with basic handwashing facilities, by education level (%)",,,pending_verification
+schools,sdg,series,unsdg,SE_ACS_CMPTR,4.a.1,"Proportion of schools with access to computers for pedagogical purposes, by education level (%)",,,pending_verification
+schools,sdg,series,unsdg,SE_ACS_ELECT,4.a.1,"Proportion of schools with access to electricity, by education level (%)",,,pending_verification
+schools,sdg,series,unsdg,SE_ACS_H2O,4.a.1,"Proportion of schools with access to basic drinking water, by education level (%)",,,pending_verification
+schools,sdg,series,unsdg,SE_ACS_INTNT,4.a.1,"Proportion of schools with access to the internet for pedagogical purposes, by education level (%)",,,pending_verification
+schools,sdg,series,unsdg,SE_ACS_SANIT,4.a.1,"Proportion of schools with access to single-sex basic sanitation, by education level (%)",,,pending_verification
+schools,sdg,series,unsdg,SE_INF_DSBL,4.a.1,"Proportion of schools with access to adapted infrastructure and materials for students with disabilities, by education level (%)",,,pending_verification
+sci,gho,indicator,legacy,SUD_SERVICECAPACITYINDEX,SUD_SERVICECAPACITYINDEX,Service Capacity Index for Substance Use Disorders (SCI-SUD),,,pending_verification
+sci,gho,indicator,xmart,UHC_SCI_RMNCH,UHC_SCI_RMNCH,"UHC SCI components: Reproductive, maternal, newborn and child health (SDG 3.8.1)",,,pending_verification
+science,sdg,series,unsdg,ER_RDE_OSEX,14.a.1,National ocean science expenditure as a share of total research and development funding (%),,,pending_verification

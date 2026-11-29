@@ -1,0 +1,71 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+urine,gho,indicator,legacy,NCD_CCS_UrineAlbumin,NCD_CCS_UrineAlbumin,General availability of urine testing for albumin,,,pending_verification
+urine,gho,indicator,legacy,NCD_CCS_urine_strips_gluc_ketone,NCD_CCS_urine_strips_gluc_ketone,General availability of urine strips for glucose and ketone measurement at the primary health care level,,,pending_verification
+urolithiasis,ghe,cause,xmart,1290,1290,Urolithiasis,,,pending_verification
+us,gho,indicator,legacy,GHED_CHE_pc_US_SHA2011,GHED_CHE_pc_US_SHA2011,Current health expenditure (CHE) per capita in US$,,,pending_verification
+us,gho,indicator,legacy,GHED_EXT_pc_US_SHA2011,GHED_EXT_pc_US_SHA2011,External health expenditure (EXT) per capita in US$,,,pending_verification
+us,gho,indicator,legacy,GHED_GGHE-D_pc_US_SHA2011,GHED_GGHE-D_pc_US_SHA2011,Domestic general government health expenditure (GGHE-D) per capita in US$,,,pending_verification
+us,gho,indicator,legacy,GHED_OOP_pc_US_SHA2011,GHED_OOP_pc_US_SHA2011,Out-of-pocket expenditure (OOP) per capita in US$,,,pending_verification
+us,gho,indicator,legacy,GHED_PHC_pc_US_SHA2011,GHED_PHC_pc_US_SHA2011,Primary health care expenditure (PHCE) per сapita in US$,,,pending_verification
+us,gho,indicator,legacy,GHED_PVT-D_pc_US_SHA2011,GHED_PVT-D_pc_US_SHA2011,Domestic private health expenditure (PVT-D) per capita in US$,,,pending_verification
+us,gho,indicator,legacy,ODA_1,ODA_1,"Donor commitments (Million, constant 2009 US$)",,,pending_verification
+us,gho,indicator,legacy,ODA_2,ODA_2,"Commitments to recipient countries (Million, constant 2009 US$)",,,pending_verification
+us,gho,indicator,legacy,ODA_3,ODA_3,"Donor disbursements (Million, constant 2009 US$)",,,pending_verification
+us,gho,indicator,legacy,ODA_4,ODA_4,"Disbursements to recipient countries (Million, constant 2009 US$)",,,pending_verification
+us,gho,indicator,legacy,ORALHEALTH_DENTALHEALTHCARE_EXP_PERCAP,ORALHEALTH_DENTALHEALTHCARE_EXP_PERCAP,Per capita expenditure on dental healthcare (US$),,,pending_verification
+us,gho,indicator,legacy,ORALHEALTH_DENTALHEALTHCARE_EXP_TOTAL,ORALHEALTH_DENTALHEALTHCARE_EXP_TOTAL,Total expenditure on dental healthcare in million (US$),,,pending_verification
+us,gho,indicator,legacy,ORALHEALTH_PRODLOSS_ORALDISEASES,ORALHEALTH_PRODLOSS_ORALDISEASES,Total productivity losses due to 5 oral diseases in million (US$),,,pending_verification
+us,gho,indicator,legacy,R_Price_lowest_cost_usd,R_Price_lowest_cost_usd,Cheapest brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+us,gho,indicator,legacy,R_Price_mp_estimate_usd,R_Price_mp_estimate_usd,Most sold brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+us,gho,indicator,legacy,R_Price_premium_usd,R_Price_premium_usd,Premium brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+us,gho,indicator,legacy,SA_0000001475,SA_0000001475,Annual revenues from alcohol excise tax in millions US$,,,pending_verification
+us,gho,indicator,legacy,SA_0000001475_ARCHIVED,SA_0000001475_ARCHIVED,Annual revenues from alcohol excise tax in millions US$,,,pending_verification
+us,gho,indicator,legacy,SA_0000001477,SA_0000001477,Social costs of alcohol use in millions US$,,,pending_verification
+us,gho,indicator,legacy,SA_0000001477_ARCHIVED,SA_0000001477_ARCHIVED,Social costs of alcohol use in millions US$,,,pending_verification
+us,gho,indicator,legacy,SA_0000001523,SA_0000001523,"Prices for alcoholic beverages (average, US$)",,,pending_verification
+us,gho,indicator,legacy,SA_0000001523_ARCHIVED,SA_0000001523_ARCHIVED,"Prices for alcoholic beverages (average, US$)",,,pending_verification
+us,gho,indicator,legacy,SA_0000001829,SA_0000001829,Average price 500 mls Beer in US$,,,pending_verification
+us,gho,indicator,legacy,SA_0000001830,SA_0000001830,Average price 750 mls Wine in US$,,,pending_verification
+us,gho,indicator,legacy,SA_0000001831,SA_0000001831,Average price 500 mls Spirits in US$,,,pending_verification
+us,gho,indicator,legacy,SDGODA,SDGODA,"Total net official development assistance to medical research and basic health sectors per capita (constant 2014 US$), by recipient",,,pending_verification
+us,gho,indicator,xmart,SDGODA01,SDGODA01,"Total net official development assistance to medical research and basic health per capita (US$), by recipient country",,,pending_verification
+us,gho,indicator,legacy,SDGODA01,SDGODA01,"Total net official development assistance to medical research and basic health sectors per capita (US$), by recipient country",,,pending_verification
+us,gho,indicator,legacy,SDGODAWS,SDGODAWS,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan (constant 2024 US$ millions),,,pending_verification
+us,gho,indicator,legacy,SI_POV_DAY1,SI_POV_DAY1,Proportion of population below the international poverty line of US$1.90 per day (%),,,pending_verification
+us,gho,indicator,legacy,SI_POV_EMP1,SI_POV_EMP1,Employed population below the international poverty line of US$1.90 per day (the working poor) (%),,,pending_verification
+us,gho,indicator,legacy,WCO_FUNDING_TYPE,WCO_FUNDING_TYPE,Financing of WHO country offices - MTR (in US$ million),,,pending_verification
+us,gho,indicator,xmart,WCO_PROGRAMBUDGET_NUM,WCO_PROGRAMBUDGET_NUM,Programme budget (in US$ million),,,pending_verification
+us,gho,indicator,legacy,WCO_PROGRAMBUDGET_NUM,WCO_PROGRAMBUDGET_NUM,Programme budget (in US$ million),,,pending_verification
+us,gho,indicator,legacy,WHS7_104,WHS7_104,Per capita government expenditure on health at average exchange rate (US$),,,pending_verification
+us,gho,indicator,legacy,WHS7_156,WHS7_156,Per capita total expenditure on health at average exchange rate (US$),,,pending_verification
+usd,sdg,series,unsdg,GF_COM_PPPI,17.17.1,"Amount of United States dollars committed to public-private partnerships for infrastructure, million USD nominal",,,pending_verification
+usd,sdg,series,unsdg,GF_COM_PPPI_KD,17.17.1,"Amount of United States dollars committed to public-private partnerships for infrastructure, million USD real",,,pending_verification
+use,ghe,cause,xmart,1233,1233,Cirrhosis due to alcohol use,,,pending_verification
+use,ghe,cause,xmart,663,663,Liver cancer secondary to alcohol use,,,pending_verification
+use,ghe,cause,xmart,820,820,Mental and substance use disorders,,,pending_verification
+use,ghe,cause,xmart,860,860,Alcohol use disorders,,,pending_verification
+use,ghe,cause,xmart,870,870,Drug use disorders,,,pending_verification
+use,ghe,cause,xmart,871,871,Opioid use disorders,,,pending_verification
+use,ghe,cause,xmart,872,872,Cocaine use disorders,,,pending_verification
+use,ghe,cause,xmart,873,873,Amphetamine use disorders,,,pending_verification
+use,ghe,cause,xmart,874,874,Cannabis use disorders,,,pending_verification
+use,ghe,cause,xmart,875,875,Other drug use disorders,,,pending_verification
+use,gho,indicator,xmart,2017_HH_7.1,2017_HH_7.1,National monitoring system for consumption and rational use of antimicrobials in human health,,,pending_verification
+use,gho,indicator,xmart,2018_HH_9.1,2018_HH_9.1,Optimizing antimicrobial use in human health,,,pending_verification
+use,gho,indicator,xmart,2019_OH_5.4.1,2019_OH_5.4.1,"Country has laws or regulations on prescription and sale of antimicrobials, for human use.",,,pending_verification
+use,gho,indicator,xmart,2020_FA_9.3,2020_FA_9.3,Optimizing antimicrobial pesticide such as bactericides and fungicides use in plant production,,,pending_verification
+use,gho,indicator,xmart,2022_AH_4.10,2022_AH_4.10,Biosecurity and good animal husbandry practices to reduce the use of antimicrobials and minimize development and transmission of AMR in aquatic animal production,,,pending_verification
+use,gho,indicator,xmart,2022_AH_4.11,2022_AH_4.11,Optimizing antimicrobial use in terrestrial animal health,,,pending_verification
+use,gho,indicator,xmart,2022_AH_4.12,2022_AH_4.12,Optimizing antimicrobial use in aquatic animal health,,,pending_verification
+use,gho,indicator,xmart,2022_AH_4.5a,2022_AH_4.5a,National monitoring system for antimicrobials intended to be used in animals (terrestrial and aquatic) (sales/use),,,pending_verification
+use,gho,indicator,xmart,2022_AH_4.6,2022_AH_4.6,OIE Reporting Options for the antimicrobial use database,,,pending_verification
+use,gho,indicator,xmart,2022_AH_4.9,2022_AH_4.9,Biosecurity and good animal husbandry practices to reduce the use of antimicrobials and minimize development and transmission of AMR in terrestrial animal production,,,pending_verification
+use,gho,indicator,xmart,2022_EV_6.1.11,2022_EV_6.1.11,Have risk assessments been conducted? [Liquid and solid waste from intensive terrestrial animal production prior to use in agriculture],,,pending_verification
+use,gho,indicator,xmart,2022_EV_6.1.12,2022_EV_6.1.12,Have risk assessments been conducted? [Liquid and solid waste from intensive aquatic animal production prior to use in agriculture],,,pending_verification
+use,gho,indicator,xmart,2022_EV_6.1.4,2022_EV_6.1.4,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+use,gho,indicator,xmart,2022_EV_6.1.5,2022_EV_6.1.5,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+use,gho,indicator,xmart,2022_EV_6.2.11,2022_EV_6.2.11,Are there legislation and/or regulation and policies to mitigate risks? [Liquid and solid waste from intensive terrestrial animal production prior to use in agriculture],,,pending_verification
+use,gho,indicator,xmart,2022_EV_6.2.12,2022_EV_6.2.12,Are there legislation and/or regulation and policies to mitigate risks? [Liquid and solid waste from intensive aquatic animal production prior to use in agriculture],,,pending_verification
+use,gho,indicator,xmart,2022_EV_6.2.4,2022_EV_6.2.4,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+use,gho,indicator,xmart,2022_EV_6.2.5,2022_EV_6.2.5,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+use,gho,indicator,xmart,2022_FA_5.2,2022_FA_5.2,National monitoring system for antimicrobial- pesticide use in plant production including bactericides and fungicides,,,pending_verification

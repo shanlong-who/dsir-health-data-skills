@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+moxifloxacin,gho,indicator,xmart,TB_drs_dr_h_nr_oth_r_prct,TB_drs_dr_h_nr_oth_r_prct,"Prevalence additional drug resistance among pulmonary INH-resistant TB cases who are RIF-susceptible, including levofloxacin resistance, moxifloxacin resistance and any fluoroquinolone resistance",,,pending_verification
+moxifloxacin,gho,indicator,xmart,TB_drs_rr_oth_r_prct,TB_drs_rr_oth_r_prct,"Prevalence additional drug resistance among RR-TB cases, including levofloxacin resistance, moxifloxacin resistance, any fluoroquinolone resistance, bedaquiline resistance and resistance to any fluoroquinolone and at least one other Group A drug.",,,pending_verification
+mpdsr,gho,indicator,xmart,MN_61,MN_61,National guideline/policy/law requiring the MPDSR Committee at health facilities or the MoH to develop a response plan on quality improvements based on the analysed death reviews,,,pending_verification
+mpf,sdg,series,unsdg,DC_OSSD_MPF,17.3.1,Gross receipts by developing countries of mobilised private finance (MPF) - on an experimental basis (millions of United States dollars),,,pending_verification
+mpower,gho,indicator,legacy,TOBACCO_MPOWER_NTCP,TOBACCO_MPOWER_NTCP,Tobacco MPOWER: National tobacco control programmes (NTCP),,,pending_verification
+mpower,gho,indicator,legacy,TOBACCO_MPOWER_OVERVIEW,TOBACCO_MPOWER_OVERVIEW,"Tobacco MPOWER overview: Monitor, Protect people, Offer help, Warn of dangers, Enforce bans, Raise taxes",,,pending_verification
+mpower,gho,indicator,legacy,TOBACCO_MPOWER_P1_SMOKEFREEPLACES,TOBACCO_MPOWER_P1_SMOKEFREEPLACES,Tobacco MPOWER Protect people: P1 smoke-free places (national legislation),,,pending_verification
+mpower,gho,indicator,legacy,TOBACCO_MPOWER_P2_SMOKEFREEPLACEDETAILS,TOBACCO_MPOWER_P2_SMOKEFREEPLACEDETAILS,"Tobacco MPOWER Protect people: P2 smoke-free places, additional characteristics",,,pending_verification
+mrl,gho,indicator,xmart,2022_EV_6.1.9,2022_EV_6.1.9,"Have risk assessments been conducted? [Disposal of food, plant or animal products contaminated with antimicrobial residues over the MRL (maximum residue limit) ]",,,pending_verification
+mrl,gho,indicator,xmart,2022_EV_6.2.9,2022_EV_6.2.9,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of food, plant or animal products contaminated with antimicrobial residues over the MRL (maximum residue limit) ]",,,pending_verification
+mrsa,gho,indicator,xmart,AMR_INFECT_MRSA,AMR_INFECT_MRSA,Proportion of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) (%),,,pending_verification
+mrsa,gho,indicator,legacy,AMR_INFECT_MRSA,AMR_INFECT_MRSA,Proportion of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) (%),,,pending_verification
+mrsa,sdg,series,unsdg,SH_BLD_MRSA,3.d.2,Percentage of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) among patients seeking care and whose blood sample is taken and tested (%),,,pending_verification
+mslv,gho,indicator,legacy,mslv,mslv,Measles immunization coverage among one-year-olds (%),,,pending_verification
+msm,gho,indicator,legacy,PercposMSM,PercposMSM,Men who have sex with men (MSM) with active syphilis (%),,,pending_verification
+msm_condomuse_percent,gho,indicator,legacy,MSM_CONDOMUSE_PERCENT,MSM_CONDOMUSE_PERCENT,Men who have sex with men: Condom use (percent),,,pending_verification
+msm_pse_num,gho,indicator,xmart,MSM_PSE_NUM,MSM_PSE_NUM,Men who have sex with men: Population size estimate (number),,,pending_verification
+msm_pse_num,gho,indicator,legacy,MSM_PSE_NUM,MSM_PSE_NUM,Men who have sex with men: Population size estimate (number),,,pending_verification
+msm_syphilisprev_percent,gho,indicator,legacy,MSM_SYPHILISPREV_PERCENT,MSM_SYPHILISPREV_PERCENT,Men who have sex with men: Syphilis prevalence (percent),,,pending_verification
+mt,sdg,series,unsdg,EN_ATM_GHGT_WLU,13.2.2,Total greenhouse gas emissions with LULUCF (Mt CO₂ equivalent),,,pending_verification
+mt,sdg,series,unsdg,EN_ATM_GHGT_WOLU,13.2.2,Total greenhouse gas emissions without LULUCF (Mt CO₂ equivalent),,,pending_verification
+mtr,gho,indicator,legacy,WCO_FUNDING_TYPE,WCO_FUNDING_TYPE,Financing of WHO country offices - MTR (in US$ million),,,pending_verification
+mucocutaneous,ghe,cause,xmart,262,262,Cutaneous and mucocutaneous leishmaniasis,,,pending_verification
+multi,gho,indicator,xmart,2017_OH_Q4.1,2017_OH_Q4.1,Multi-sector and One Health collaboration/coordination,,,pending_verification
+multi,gho,indicator,xmart,AGE_GS_FORUM,AGE_GS_FORUM,Percentage of countries with a national multi-stakeholder forum or committee on ageing and health,,,pending_verification
+multi,gho,indicator,legacy,CCH_SURVEY_MULTISTAKEHOLDER_MECHANISM_EXISTS,CCH_SURVEY_MULTISTAKEHOLDER_MECHANISM_EXISTS,Existence of a multi-stakeholder mechanism on health and climate change,,,pending_verification
+multi,sdg,indicator,unsdg,17.16.1,17.16.1,Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals,,,pending_verification
+multi,sdg,series,unsdg,SG_PLN_MSTKSDG_P,17.16.1,"Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals, Provider (1 = YES; 0 = NO)",,,pending_verification
+multi,sdg,series,unsdg,SG_PLN_MSTKSDG_R,17.16.1,"Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals, Recipient (1 = YES; 0 = NO)",,,pending_verification
+multidimensional,sdg,series,unsdg,SD_MDP_CSMP,1.2.2,Proportion of children living in child-specific multidimensional poverty (%),,,pending_verification
+multidimensional,sdg,series,unsdg,SD_MDP_MUHC,1.2.2,Proportion of population living in multidimensional poverty (%),,,pending_verification
+multidimensional,sdg,series,unsdg,SD_MDP_MUHHC,1.2.2,Proportion of households living in multidimensional poverty (%),,,pending_verification
+multidimensionally,sdg,series,unsdg,SD_MDP_ANDI,1.2.2,Average proportion of deprivations for people multidimensionally poor (%),,,pending_verification
+multilateral,sdg,indicator,unsdg,12.4.1,12.4.1,"Number of parties to international multilateral environmental agreements on hazardous waste, and other chemicals that meet their commitments and obligations in transmitting information as required by each relevant agreement",,,pending_verification
+multilateral,sdg,series,unsdg,DC_FIN_CLIMM,13.a.1,"Climate-specific financial support provided via multilateral channels, by type of support (Billions of current United States dollars)",,,pending_verification
+multilateral,sdg,series,unsdg,DC_FIN_GEN,13.a.1,Core/general contributions provided to multilateral institutions (Billions of current United States dollars),,,pending_verification
+multiple,ghe,cause,xmart,760,760,"Lymphomas, multiple myeloma",,,pending_verification
+multiple,ghe,cause,xmart,763,763,Multiple myeloma,,,pending_verification
+multiple,ghe,cause,xmart,980,980,Multiple sclerosis,,,pending_verification
+multiple,gho,indicator,legacy,GOE_Q017,GOE_Q017,Government-supported health internet sites provide information in multiple languages,,,pending_verification
+multiple,sdg,indicator,unsdg,17.3.1,17.3.1,Additional financial resources mobilized for developing countries from multiple sources,,,pending_verification
+multisector,gho,indicator,xmart,2022_OH_2.3.g,2022_OH_2.3.g,Is the data analysed and used by the AMR multisector coordination mechanism for decision making across all relevant sectors and to advocate for policy changes and allocation of adequate resources?,,,pending_verification
+multisector,gho,indicator,xmart,2022_OH_2.4.a,2022_OH_2.4.a,Does the multisector coordination mechanism meet to discuss the response to the TrACSS questionnaire before submission?,,,pending_verification
+multisector,gho,indicator,xmart,2022_OH_2.4.b,2022_OH_2.4.b,Does the multisector coordination mechanism review current and previous year data from TrACSS as a way to monitor progress of AMR national action plan implementation?,,,pending_verification
+multisector,gho,indicator,xmart,2022_OH_Q2.2.1,2022_OH_Q2.2.1,[Human Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+multisector,gho,indicator,xmart,2022_OH_Q2.2.2,2022_OH_Q2.2.2,[Terrestrial Animal Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+multisector,gho,indicator,xmart,2022_OH_Q2.2.3,2022_OH_Q2.2.3,[Aquatic Animal Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+multisector,gho,indicator,xmart,2022_OH_Q2.2.4,2022_OH_Q2.2.4,[Plant Health] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+multisector,gho,indicator,xmart,2022_OH_Q2.2.5,2022_OH_Q2.2.5,[Food Production] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+multisector,gho,indicator,xmart,2022_OH_Q2.2.6,2022_OH_Q2.2.6,[Food Safety] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+multisector,gho,indicator,xmart,2022_OH_Q2.2.7,2022_OH_Q2.2.7,[Environment] Which sectors are actively involved in the multisector coordination mechanism?,,,pending_verification
+multisectoral,gho,indicator,legacy,GDO_q2x4_4,GDO_q2x4_4,Inclusion of multisectoral collaboration as a guiding principles of the dementia plan,,,pending_verification
+multisectoral,gho,indicator,legacy,NCD_CCS_MultisecComm,NCD_CCS_MultisecComm,"Existence of a national multisectoral commission, agency or mechanism for NCDs",,,pending_verification
+multisectoral,gho,indicator,legacy,NCD_CCS_integNCDplan,NCD_CCS_integNCDplan,"Existence of an operational, multisectoral national NCD policy, strategy or action plan that integrates several NCDs and their risk factors",,,pending_verification
+multistakeholder,gho,indicator,xmart,GS_SG_PLN_MSTKSDG,GS_SG_PLN_MSTKSDG,Number of countries reporting progress in multistakeholder development effectiveness monitoring frameworks that support the achievement of the SDGs (SDG 17.16.1),,,pending_verification
+mumps,gho,indicator,legacy,WHS3_53,WHS3_53,Mumps - number of reported cases,,,pending_verification
+municipal,sdg,indicator,unsdg,11.4.1,11.4.1,"Total per capita expenditure on the preservation, protection and conservation of all cultural and natural heritage, by source of funding (public, private), type of heritage (cultural, natural) and level of government (national, regional, and local/municipal)",,,pending_verification
+municipal,sdg,indicator,unsdg,11.6.1,11.6.1,"Proportion of municipal solid waste collected and managed in controlled facilities out of total municipal waste generated, by cities",,,pending_verification

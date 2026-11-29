@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+needles,gho,indicator,legacy,PRISON_C8_NEEDLES,PRISON_C8_NEEDLES,In-prison needles free of charge,,,pending_verification
+needs,gho,indicator,xmart,AGE_GS_COMPASSESS,AGE_GS_COMPASSESS,Percentage of countries with national policies in place to support comprehensive assessments of the health and social care needs of older people,,,pending_verification
+needs,gho,indicator,xmart,AGE_GS_INDDATA,AGE_GS_INDDATA,"Percentage of countries with cross-sectional, nationally representative, publicly available and anonymous individual level data on older persons and their health status and needs collected since 2010",,,pending_verification
+needs,gho,indicator,xmart,AGE_GS_SURVEYDATA,AGE_GS_SURVEYDATA,"Percentage of countries with longitudinal, nationally representative surveys (cohort or panel) on older persons and their health status and needs available in the public domain",,,pending_verification
+needs,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,"Households impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+needs,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_P_HH,FINPROTECTION_IMP_BNLFHU_P_HH,"Households further impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+needs,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_TOT_HH,FINPROTECTION_IMP_BNLFHU_TOT_HH,"Households pushed below or further below a relative poverty line (reflecting basic needs: food, housing, utilities - developed by WHO/Europe) by out-of-pocket payments (%, national)",,,pending_verification
+needs,gho,indicator,legacy,GOE_Q202,GOE_Q202,Research into new analytical methods needs occur to meet the challenges of working with big data,,,pending_verification
+negative,gho,indicator,xmart,2022_OH_2.7.3,2022_OH_2.7.3,COVID-19 Impact on AMR National Action Plan implementation: Negative governance and administrative impact,,,pending_verification
+negative,gho,indicator,xmart,2022_OH_2.7.4,2022_OH_2.7.4,COVID-19 Impact on AMR National Action Plan implementation: Negative Operational impact,,,pending_verification
+negative,gho,indicator,xmart,COVID_SC2_NEGATIVE,COVID_SC2_NEGATIVE,Number of SARS-CoV-2 negative samples,,,pending_verification
+negative,gho,indicator,xmart,MDG_0000000017,MDG_0000000017,Estimated TB mortality rates in HIV-negative people (per 100 000 population),,,pending_verification
+negative,gho,indicator,legacy,MDG_0000000017,MDG_0000000017,Deaths due to tuberculosis among HIV-negative people (per 100 000 population),,,pending_verification
+negative,gho,indicator,legacy,TB_c_new_snep_tsr,TB_c_new_snep_tsr,Treatment success rate for new pulmonary smear-negative and extrapulmonary tuberculosis cases,,,pending_verification
+negative,gho,indicator,xmart,TB_e_mort_100k,TB_e_mort_100k,HIV-negative TB mortality,,,pending_verification
+negative,gho,indicator,xmart,TB_e_mort_num,TB_e_mort_num,HIV-negative TB mortality,,,pending_verification
+negative,gho,indicator,legacy,TB_new_sn,TB_new_sn,New cases: pulmonary smear-negative,,,pending_verification
+negative,gho,indicator,legacy,TB_new_snsuoth,TB_new_snsuoth,"New cases: Pulmonary, smear-negative/unknown/not done and other new cases",,,pending_verification
+negative,gho,indicator,xmart,TB_ps_nsympt_tb_pct,TB_ps_nsympt_tb_pct,Percentage of people who were symptom-screen negative among prevalent TB patients,,,pending_verification
+neglect,gho,indicator,legacy,VIOLENCE_CHILD_NEGLECT,VIOLENCE_CHILD_NEGLECT,Lifetime prevalence of child physical neglect (%),,,pending_verification
+neglected,gho,indicator,xmart,NTD_REDUCTION_RATE,NTD_REDUCTION_RATE,Percentage reduction in people requiring interventions against neglected tropical diseases-Neglected tropical diseases,,,pending_verification
+neglected,gho,indicator,xmart,SDGNTDTREATMENT,SDGNTDTREATMENT,Reported number of people requiring interventions against Neglected Tropical Diseases (NTDs),,,pending_verification
+neglected,sdg,indicator,unsdg,3.3.5,3.3.5,Number of people requiring interventions against neglected tropical diseases,,,pending_verification
+neglected,sdg,series,unsdg,SH_TRP_INTVN,3.3.5,Number of people requiring interventions against neglected tropical diseases (number),,,pending_verification
+neisseria,gho,indicator,legacy,GASP_ISOLATESDSR_PROPORTION,GASP_ISOLATESDSR_PROPORTION,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials in Neisseria gonorrhoea isolates (WHO-GASP) (proportion),,,pending_verification
+neisseria,gho,indicator,legacy,GASP_ISOLATESTESTED_NUMBER,GASP_ISOLATESTESTED_NUMBER,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials testing in Neisseria gonorrhoea isolates (WHO-GASP) (number),,,pending_verification
+nematode,ghe,cause,xmart,330,330,Intestinal nematode infections,,,pending_verification
+nematode,sdg,series,unsdg,SH_STA_WASHARI,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene from diarrhoea, intestinal nematode infections, malnutrition and acute respiratory infections (deaths per 100,000 population)",,,pending_verification
+neonatal,ghe,cause,xmart,490,490,Neonatal conditions,,,pending_verification
+neonatal,ghe,cause,xmart,520,520,Neonatal sepsis and infections,,,pending_verification
+neonatal,ghe,cause,xmart,530,530,Other neonatal conditions,,,pending_verification
+neonatal,gho,indicator,xmart,CM_03,CM_03,Number of neonatal deaths (0 to 27 days),,,pending_verification
+neonatal,gho,indicator,legacy,CM_03,CM_03,Number of neonatal deaths,,,pending_verification
+neonatal,gho,indicator,xmart,WHOSIS_000003,WHOSIS_000003,Neonatal mortality rate (per 1000 live births),,,pending_verification
+neonatal,gho,indicator,legacy,WHOSIS_000003,WHOSIS_000003,Neonatal mortality rate (per 1000 live births),,,pending_verification
+neonatal,gho,indicator,legacy,WHS2_515,WHS2_515,Distribution of causes of death among children aged <5 years (%) - Neonatal sepsis,,,pending_verification
+neonatal,gho,indicator,legacy,WHS3_56,WHS3_56,Neonatal tetanus - number of reported cases,,,pending_verification
+neonatal,gho,indicator,xmart,WHS4_128,WHS4_128,Neonates protected at birth against neonatal tetanus (%),,,pending_verification
+neonatal,gho,indicator,legacy,WHS4_128,WHS4_128,Neonates protected at birth against neonatal tetanus (PAB) (%),,,pending_verification
+neonatal,gho,indicator,legacy,nmr,nmr,Neonatal mortality rate (deaths per 1000 live births),,,pending_verification
+neonatal,sdg,indicator,unsdg,3.2.2,3.2.2,Neonatal mortality rate,,,pending_verification
+neonatal,sdg,series,unsdg,SH_DYN_NMRT,3.2.2,"Neonatal mortality rate (deaths per 1,000 live births)",neonatal,,published
+neonatal,sdg,series,unsdg,SH_DYN_NMRTN,3.2.2,Neonatal deaths (number),neonatal,,published
+neonates,gho,indicator,xmart,WHS4_128,WHS4_128,Neonates protected at birth against neonatal tetanus (%),,,pending_verification
+neonates,gho,indicator,legacy,WHS4_128,WHS4_128,Neonates protected at birth against neonatal tetanus (PAB) (%),,,pending_verification
+neoplasms,ghe,cause,xmart,610,610,Malignant neoplasms,,,pending_verification
+neoplasms,ghe,cause,xmart,780,780,Other malignant neoplasms,,,pending_verification
+neoplasms,ghe,cause,xmart,790,790,Other neoplasms,,,pending_verification
+nervous,ghe,cause,xmart,751,751,Brain and nervous system cancers,,,pending_verification
+net,gho,indicator,legacy,CANCERSURVIVAL_BREASTCANCER,CANCERSURVIVAL_BREASTCANCER,"Cancer survival for those diagnosed with breast cancer, 5-year net survival (%)",,,pending_verification
+net,gho,indicator,legacy,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,CANCERSURVIVAL_CHILDREN_LEUKAEMIA,"Childhood cancer survival for lymphoid leukaemia, age-standardized 5-year net survival (%)",,,pending_verification
+net,gho,indicator,xmart,MALARIA_HOUSEHOLDITNIRS,MALARIA_HOUSEHOLDITNIRS,Proportion of households with at least one insecticide-treated net (ITN) for every 2 people and/or sprayed by indoor residual spray (IRS) within the last 12 months,,,pending_verification
+net,gho,indicator,xmart,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+net,gho,indicator,legacy,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+net,gho,indicator,legacy,MALARIA_ITN_USE,MALARIA_ITN_USE,Malaria ITN use: Population in malaria-endemic areas who slept under an insecticide-treated bed net (ITN) the previous night (%),,,pending_verification
+net,gho,indicator,xmart,MN_PW_SUIT,MN_PW_SUIT,Proportion of pregnant women aged 15-49 years old who slept under an insecticide-treated net the previous night,,,pending_verification
+net,gho,indicator,legacy,SDGODA,SDGODA,"Total net official development assistance to medical research and basic health sectors per capita (constant 2014 US$), by recipient",,,pending_verification
+net,gho,indicator,xmart,SDGODA01,SDGODA01,"Total net official development assistance to medical research and basic health per capita (US$), by recipient country",,,pending_verification
+net,gho,indicator,legacy,SDGODA01,SDGODA01,"Total net official development assistance to medical research and basic health sectors per capita (US$), by recipient country",,,pending_verification
+net,gho,indicator,xmart,WCAH_U5ITMN,WCAH_U5ITMN,Proportion of children under five years of age who slept under an insecticide-treated mosquito net,,,pending_verification
+net,gho,indicator,legacy,WHS9_87,WHS9_87,Net primary school enrolment ratio (%),,,pending_verification
+net,sdg,indicator,unsdg,17.2.1,17.2.1,"Net official development assistance, total and to least developed countries, as a proportion of the Organization for Economic Cooperation and Development (OECD) Development Assistance Committee donors’ gross national income (GNI)",,,pending_verification
+net,sdg,indicator,unsdg,3.b.2,3.b.2,Total net official development assistance to medical research and basic health sectors,,,pending_verification
+net,sdg,series,unsdg,AG_LND_NFI,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of net farm income (%),,,pending_verification
+net,sdg,series,unsdg,BN_KLT_PTXL_CD,17.13.1,"Portfolio investment, net (Balance of Payments, current United States dollars)",,,pending_verification
+net,sdg,series,unsdg,BX_KLT_DINV_WD_GD_ZS,17.13.1,"Foreign direct investment, net inflows, as a proportion of GDP (%)",,,pending_verification

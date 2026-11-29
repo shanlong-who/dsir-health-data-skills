@@ -1,0 +1,61 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+nbsap,sdg,series,unsdg,ER_IAS_NBSAP,15.8.1,"National Biodiversity Strategy and Action Plan (NBSAP) targets alignment to Aichi Biodiversity target 9 set out in the Strategic Plan for Biodiversity 2011-2020 (1 = YES, 0 = NO)",,,pending_verification
+nbsap,sdg,series,unsdg,ER_IAS_NBSAPP,15.8.1,Proportion of countries with National Biodiversity Strategy and Action Plan (NBSAP) targets alignment to Aichi Biodiversity target 9 set out in the Strategic Plan for Biodiversity 2011-2020 (%),,,pending_verification
+ncd,gho,indicator,legacy,GDO_Q2x2x1_NCD,GDO_Q2x2x1_NCD,Identification of other plans in which dementia is integrated (NCD),,,pending_verification
+ncd,gho,indicator,legacy,GDO_q17x2x1_4,GDO_q17x2x1_4,Identification of other research plans in which dementia is integrated (NCD),,,pending_verification
+ncd,gho,indicator,xmart,NCDCCS_COUNTRYRESPONSE,NCDCCS_COUNTRYRESPONSE,NCD Country Capacity Survey responses,,,pending_verification
+ncd,gho,indicator,legacy,NCDCCS_COUNTRYRESPONSE,NCDCCS_COUNTRYRESPONSE,NCD country capacity survey response,,,pending_verification
+ncd,gho,indicator,legacy,NCDMORTPERCENT,NCDMORTPERCENT,Percentage of total deaths due to NCDs overall and percentage of total deaths due to 7 main categories (5 different NCD categories plus 2 non-NCD categories which together total all deaths),,,pending_verification
+ncd,gho,indicator,legacy,NCD_CCS_MORT_TARGET,NCD_CCS_MORT_TARGET,Existence of a national target on NCD mortality,,,pending_verification
+ncd,gho,indicator,legacy,NCD_CCS_NCDIndicators,NCD_CCS_NCDIndicators,Existence of a set of national NCD indicators and has set time-bound national targets for these indicators,,,pending_verification
+ncd,gho,indicator,legacy,NCD_CCS_SurvMonRep9NCD,NCD_CCS_SurvMonRep9NCD,Existence of an NCD surveillance and monitoring system in place to enable reporting against the nine global NCD targets,,,pending_verification
+ncd,gho,indicator,legacy,NCD_CCS_integNCDplan,NCD_CCS_integNCDplan,"Existence of an operational, multisectoral national NCD policy, strategy or action plan that integrates several NCDs and their risk factors",,,pending_verification
+ncd,gho,indicator,legacy,NCD_DTH_TOT,NCD_DTH_TOT,Total NCD Deaths,,,pending_verification
+ncd,gho,indicator,legacy,NCD_UNDER70,NCD_UNDER70,Premature deaths due to noncommunicable diseases (NCD) as a proportion of all NCD deaths,,,pending_verification
+ncd,gho,indicator,legacy,WHS2_131,WHS2_131,Age-standardized NCD mortality rate (per 100 000 population),,,pending_verification
+ncd_bmi_18a,gho,indicator,xmart,NCD_BMI_18A,NCD_BMI_18A,"Prevalence of underweight among adults, BMI < 18.5 (age-standardized estimate) (%)",,,pending_verification
+ncd_bmi_18a,gho,indicator,legacy,NCD_BMI_18A,NCD_BMI_18A,"Underweight among adults, BMI < 18.5 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+ncd_bmi_18c,gho,indicator,xmart,NCD_BMI_18C,NCD_BMI_18C,"Prevalence of underweight among adults, BMI < 18 (crude estimate) (%)",,,pending_verification
+ncd_bmi_18c,gho,indicator,legacy,NCD_BMI_18C,NCD_BMI_18C,"Underweight among adults, BMI < 18.5 kg/m2 (crude estimate) (%)",,,pending_verification
+ncd_bmi_25a,gho,indicator,legacy,NCD_BMI_25A,NCD_BMI_25A,"Overweight among adults, BMI ≥ 25 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+ncd_bmi_25c,gho,indicator,legacy,NCD_BMI_25C,NCD_BMI_25C,"Overweight among adults, BMI ≥ 25 kg/m2 (crude estimate) (%)",,,pending_verification
+ncd_bmi_30a,gho,indicator,xmart,NCD_BMI_30A,NCD_BMI_30A,Age-standardized prevalence of obesity among adults (18+ years),,,pending_verification
+ncd_bmi_30a,gho,indicator,legacy,NCD_BMI_30A,NCD_BMI_30A,"Obesity among adults, BMI ≥ 30 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+ncd_bmi_30c,gho,indicator,legacy,NCD_BMI_30C,NCD_BMI_30C,"Obesity among adults, BMI ≥ 30 kg/m2 (crude estimate) (%)",,,pending_verification
+ncd_bmi_mean,gho,indicator,legacy,NCD_BMI_MEAN,NCD_BMI_MEAN,Mean BMI (kg/m²) (age-standardized estimate),,,pending_verification
+ncd_bmi_meanc,gho,indicator,legacy,NCD_BMI_MEANC,NCD_BMI_MEANC,Mean BMI (kg/m&#xb2;) (crude estimate),,,pending_verification
+ncd_bmi_minus2a,gho,indicator,legacy,NCD_BMI_MINUS2A,NCD_BMI_MINUS2A,"Prevalence of thinness among children and adolescents, BMI < -2 standard deviations below the median (age-standardized estimate) (%)",,,pending_verification
+ncd_bmi_minus2c,gho,indicator,xmart,NCD_BMI_MINUS2C,NCD_BMI_MINUS2C,"Prevalence of thinness among children and adolescents, BMI < -2 standard deviations below the median (crude estimate) (%)",,,pending_verification
+ncd_bmi_minus2c,gho,indicator,legacy,NCD_BMI_MINUS2C,NCD_BMI_MINUS2C,"Thinness among children and adolescents, BMI-for-age < -2 standard deviations below the median (%)",,,pending_verification
+ncd_bmi_plus1a,gho,indicator,legacy,NCD_BMI_PLUS1A,NCD_BMI_PLUS1A,"Prevalence of overweight among children and adolescents, BMI > +1 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+ncd_bmi_plus1c,gho,indicator,xmart,NCD_BMI_PLUS1C,NCD_BMI_PLUS1C,Prevalence of overweight among adolescents aged 10-19 years (BMI > +1 standard deviations above the median (crude estimate)),,,pending_verification
+ncd_bmi_plus1c,gho,indicator,legacy,NCD_BMI_PLUS1C,NCD_BMI_PLUS1C,"Overweight among children and adolescents, BMI-for-age > +1 standard deviations above the median (crude estimate) (%)",,,pending_verification
+ncd_bmi_plus2a,gho,indicator,legacy,NCD_BMI_PLUS2A,NCD_BMI_PLUS2A,"Prevalence of obesity among children and adolescents, BMI > +2 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+ncd_bmi_plus2c,gho,indicator,xmart,NCD_BMI_PLUS2C,NCD_BMI_PLUS2C,Prevalence of obesity among children and adolescents aged 5 to 19 years,,,pending_verification
+ncd_bmi_plus2c,gho,indicator,legacy,NCD_BMI_PLUS2C,NCD_BMI_PLUS2C,"Obesity among children and adolescents, BMI-for-age > +2 standard deviations above the median (crude estimate) (%)",,,pending_verification
+ncd_ccs_ace,gho,indicator,legacy,NCD_CCS_ACE,NCD_CCS_ACE,General availability of ACE inhibitors in the public health sector,,,pending_verification
+ncd_ccs_alc_mgmt_guide,gho,indicator,legacy,NCD_CCS_ALC_MGMT_GUIDE,NCD_CCS_ALC_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of alcohol use disorders,,,pending_verification
+ncd_ccs_alc_svy,gho,indicator,legacy,NCD_CCS_ALC_SVY,NCD_CCS_ALC_SVY,"Has conducted a recent, national adult risk factor survey covering harmful alcohol use",,,pending_verification
+ncd_ccs_alc_target,gho,indicator,legacy,NCD_CCS_ALC_TARGET,NCD_CCS_ALC_TARGET,Existence of a national target on alcohol,,,pending_verification
+ncd_ccs_alcplan,gho,indicator,legacy,NCD_CCS_AlcPlan,NCD_CCS_AlcPlan,Existence of operational policy/strategy/action plan to reduce the harmful use of alcohol,,,pending_verification
+ncd_ccs_alteplase,gho,indicator,legacy,NCD_CCS_alteplase,NCD_CCS_alteplase,General availability of alteplase for acute stroke management in the public health system,,,pending_verification
+ncd_ccs_arb,gho,indicator,legacy,NCD_CCS_ARB,NCD_CCS_ARB,General availability of Angiotensin II receptor blockers (ARBs) in the public health sector,,,pending_verification
+ncd_ccs_aspirin,gho,indicator,legacy,NCD_CCS_Aspirin,NCD_CCS_Aspirin,General availability of aspirin (100 mg) in the public health sector,,,pending_verification
+ncd_ccs_betablockers,gho,indicator,legacy,NCD_CCS_betablockers,NCD_CCS_betablockers,General availability of beta blockers in the public health sector,,,pending_verification
+ncd_ccs_bone_marrow,gho,indicator,legacy,NCD_CCS_bone_marrow,NCD_CCS_bone_marrow,General availability of bone marrow transplantation in the public health system,,,pending_verification
+ncd_ccs_bowelcancer,gho,indicator,legacy,NCD_CCS_BowelCancer,NCD_CCS_BowelCancer,General availability of colon cancer screening at the primary health care level,,,pending_verification
+ncd_ccs_bp_svy,gho,indicator,legacy,NCD_CCS_BP_SVY,NCD_CCS_BP_SVY,"Has conducted a recent, national adult risk factor survey covering raised blood pressure/hypertension",,,pending_verification
+ncd_ccs_bp_target,gho,indicator,legacy,NCD_CCS_BP_TARGET,NCD_CCS_BP_TARGET,Existence of a national target on blood pressure / hypertension,,,pending_verification
+ncd_ccs_bpmsmt,gho,indicator,legacy,NCD_CCS_BPmsmt,NCD_CCS_BPmsmt,General availability of blood pressure measurement at the primary health care level,,,pending_verification
+ncd_ccs_breastcancer,gho,indicator,legacy,NCD_CCS_BreastCancer,NCD_CCS_BreastCancer,General availability of breast cancer screening (by palpation or mammogram) at the primary health care level,,,pending_verification
+ncd_ccs_breastcancerscreening,gho,indicator,legacy,NCD_CCS_breastcancerscreening,NCD_CCS_breastcancerscreening,Existence of national screening program for breast cancer,,,pending_verification
+ncd_ccs_bronchodilators,gho,indicator,legacy,NCD_CCS_Bronchodilators,NCD_CCS_Bronchodilators,General availability of bronchodilators in the public health sector,,,pending_verification
+ncd_ccs_cancer_dept,gho,indicator,legacy,NCD_CCS_CANCER_DEPT,NCD_CCS_CANCER_DEPT,General availability of cancer centres or cancer departments at tertiary level in the public sector,,,pending_verification
+ncd_ccs_cancer_guide,gho,indicator,legacy,NCD_CCS_CANCER_GUIDE,NCD_CCS_CANCER_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of cancer,,,pending_verification
+ncd_ccs_cancer_surgery,gho,indicator,legacy,NCD_CCS_cancer_surgery,NCD_CCS_cancer_surgery,General availability of cancer surgery in the public sector,,,pending_verification
+ncd_ccs_cancerplan,gho,indicator,legacy,NCD_CCS_CancerPlan,NCD_CCS_CancerPlan,Existence of operational policy/strategy/action plan for cancer,,,pending_verification
+ncd_ccs_cancerregnational,gho,indicator,legacy,NCD_CCS_CancerRegNational,NCD_CCS_CancerRegNational,Existence of population-based cancer registry,,,pending_verification
+ncd_ccs_ccblkrs,gho,indicator,legacy,NCD_CCS_CCBlkrs,NCD_CCS_CCBlkrs,General availability of CC blockers in the public health sector,,,pending_verification
+ncd_ccs_cervcy,gho,indicator,legacy,NCD_CCS_CervCy,NCD_CCS_CervCy,General availability of cervical cytology at the primary health care level,,,pending_verification
+ncd_ccs_cervicalcancermethod,gho,indicator,legacy,NCD_CCS_cervicalcancermethod,NCD_CCS_cervicalcancermethod,Most widely used screening method in national cervical cancer screening program,,,pending_verification
+ncd_ccs_cervicalcancerpgmcvg,gho,indicator,xmart,NCD_CCS_CERVICALCANCERPGMCVG,NCD_CCS_CERVICALCANCERPGMCVG,Proportion of women aged 20-49 who report they were screened for cervical cancer,,,pending_verification

@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+financial,sdg,indicator,unsdg,16.4.1,16.4.1,Total value of inward and outward illicit financial flows (in current United States dollars),,,pending_verification
+financial,sdg,indicator,unsdg,17.3.1,17.3.1,Additional financial resources mobilized for developing countries from multiple sources,,,pending_verification
+financial,sdg,indicator,unsdg,7.a.1,7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems",,,pending_verification
+financial,sdg,indicator,unsdg,8.10.2,8.10.2,Proportion of adults (15 years and older) with an account at a bank or other financial institution or with a mobile-money-service provider,,,pending_verification
+financial,sdg,series,unsdg,DC_FIN_CLIMB,13.a.1,"Climate-specific financial support provided via bilateral, regional and other channels, by type of support (Billions of current United States dollars)",,,pending_verification
+financial,sdg,series,unsdg,DC_FIN_CLIMM,13.a.1,"Climate-specific financial support provided via multilateral channels, by type of support (Billions of current United States dollars)",,,pending_verification
+financial,sdg,series,unsdg,DC_FIN_CLIMT,13.a.1,Total climate-specific financial support provided (Billions of current United States dollars),,,pending_verification
+financial,sdg,series,unsdg,DC_FIN_TOT,13.a.1,Total financial support provided (Billions of current United States dollars),,,pending_verification
+financial,sdg,series,unsdg,DI_ILL_IN,16.4.1,Total value of inward illicit financial flows,,,pending_verification
+financial,sdg,series,unsdg,DI_ILL_OUT,16.4.1,Total value of outward illicit financial flows,,,pending_verification
+financial,sdg,series,unsdg,EG_IFF_RANDN,7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems (millions of constant 2023 United States dollars)",,,pending_verification
+financial,sdg,series,unsdg,ER_IAS_GLOFUN,15.8.1,"Recipient countries of global funding with access to any funding from global financial mechanisms for projects related to invasive alien species  management (1 = YES, 0 = NO)",,,pending_verification
+financial,sdg,series,unsdg,ER_IAS_GLOFUNP,15.8.1,Proportion of recipient countries of global funding with access to any funding from global financial mechanisms for projects related to invasive alien species  management (%),,,pending_verification
+financial,sdg,series,unsdg,FB_BNK_ACCSS,8.10.2,"Proportion of adults (15 years and older) with an account at a financial institution or mobile-money-service provider, by sex (% of adults aged 15 years and older)",,,pending_verification
+financial,sdg,series,unsdg,FB_BNK_ACCSS_ILF,8.10.2,Proportion of adults (15 years and older) active in labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),,,pending_verification
+financial,sdg,series,unsdg,FB_BNK_ACCSS_OLF,8.10.2,Proportion of adults (15 years and older) out of labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),,,pending_verification
+financialhardship_millionofpop,gho,indicator,legacy,FINANCIALHARDSHIP_MILLIONOFPOP,FINANCIALHARDSHIP_MILLIONOFPOP,"Financial hardship in health and components (SDG 3.8.2, 2025 definition): population (millions)",,,pending_verification
+financialhardship_proportionofpop,gho,indicator,legacy,FINANCIALHARDSHIP_PROPORTIONOFPOP,FINANCIALHARDSHIP_PROPORTIONOFPOP,"Financial hardship in health and components (SDG 3.8.2, 2025 definition): population (%)",,,pending_verification
+financing,gho,indicator,xmart,AGE_GS_PALLIATIVE,AGE_GS_PALLIATIVE,"Percentage of countries with policy, legislation, strategy, or programme to support the integration of palliative care services into the structure and financing of national healthcare systems at all levels of care",,,pending_verification
+financing,gho,indicator,legacy,IHRSPAR2_C03,IHRSPAR2_C03,Financing,,,pending_verification
+financing,gho,indicator,legacy,IHRSPAR_CAPACITY01,IHRSPAR_CAPACITY01,Legislation and Financing,,,pending_verification
+financing,gho,indicator,legacy,ORALHEALTH_UHC_GOVSCHEME,ORALHEALTH_UHC_GOVSCHEME,Oral health interventions as part of health benefit packages: Coverage of the largest government health financing scheme (%),,,pending_verification
+financing,gho,indicator,legacy,RSUD_23,RSUD_23,Financing method for substance use disorder treatment,,,pending_verification
+financing,gho,indicator,legacy,RSUD_270,RSUD_270,Financing methods for treatment for alcohol use disorders,,,pending_verification
+financing,gho,indicator,legacy,RSUD_280,RSUD_280,Financing methods for treatment for drug use disorders,,,pending_verification
+financing,gho,indicator,legacy,SCSUD_FINANCINGPROGRESS,SCSUD_FINANCINGPROGRESS,"Substance use disorders service coverage, financing progress",,,pending_verification
+financing,gho,indicator,legacy,TRAD_MED_CHE_SCHEME,TRAD_MED_CHE_SCHEME,"Traditional, Complementary, and Integrative Medicine Current Health Expenditure by financing schemes",,,pending_verification
+financing,gho,indicator,legacy,WCO_FUNDING_TYPE,WCO_FUNDING_TYPE,Financing of WHO country offices - MTR (in US$ million),,,pending_verification
+financing,sdg,series,unsdg,ER_H2O_IWRMD_FI,6.5.1,"Degree of integrated water resources management implementation, financing (%)",,,pending_verification
+fine,gho,indicator,xmart,SDGPM25,SDGPM25,Annual mean concentrations of fine particulate matter (PM2.5) in urban areas (µg/m3),,,pending_verification
+fine,gho,indicator,legacy,SDGPM25,SDGPM25,Concentrations of fine particulate matter (PM2.5),,,pending_verification
+fine,sdg,indicator,unsdg,11.6.2,11.6.2,Annual mean levels of fine particulate matter (e.g. PM2.5 and PM10) in cities (population weighted),,,pending_verification
+fine,sdg,series,unsdg,EN_ATM_PM25,11.6.2,"Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",,,pending_verification
+fines,gho,indicator,legacy,E19_indirect_ad_fines,E19_indirect_ad_fines,Law requires fines for violations of indirect advertising bans,,,pending_verification
+fines,gho,indicator,legacy,E21a_direct_ad_fines,E21a_direct_ad_fines,Law requires fines for violations of advertising bans,,,pending_verification
+fines,gho,indicator,legacy,E21b_indirect_ad_fines,E21b_indirect_ad_fines,Law requires fines for violations of promotion and sponsorship bans,,,pending_verification
+fines,gho,indicator,legacy,E26_direct_ad_fines,E26_direct_ad_fines,Law requires fines for violations of direct advertising bans,,,pending_verification
+fines,gho,indicator,legacy,E27_indirect_ad_fines,E27_indirect_ad_fines,Law requires fines for violations of indirect advertising bans,,,pending_verification
+fines,gho,indicator,legacy,E8_direct_ad_fines,E8_direct_ad_fines,Law requires fines for violations of direct advertising bans,,,pending_verification
+fines,gho,indicator,legacy,P11_fines_any,P11_fines_any,National smoking ban: FINES FOR VIOLATIONS,,,pending_verification
+fines,gho,indicator,legacy,P12_fines_establishment,P12_fines_establishment,National smoking ban: FINES ON THE ESTABLISHMENT,,,pending_verification
+fines,gho,indicator,legacy,P13_fines_smoker,P13_fines_smoker,National smoking ban: FINES ON THE PATRON,,,pending_verification
+fines,gho,indicator,legacy,TOBACCO_0000000209,TOBACCO_0000000209,Fines for violations,,,pending_verification
+fines,gho,indicator,legacy,TOBACCO_0000000210,TOBACCO_0000000210,Fines on the establishment,,,pending_verification
+fines,gho,indicator,legacy,TOBACCO_0000000211,TOBACCO_0000000211,Fines on the patron,,,pending_verification
+fines,gho,indicator,legacy,W17_fines_A,W17_fines_A,Health warnings on cigarette packaging law requires or establishes fines for violations,,,pending_verification
+fines,gho,indicator,legacy,W17_fines_B,W17_fines_B,Health warnings on other smoked tobacco packaging law requires or establishes fines for violations,,,pending_verification
+fines,gho,indicator,legacy,W17_fines_C,W17_fines_C,Health warnings on smokeless tobacco packaging law requires or establishes fines for violations,,,pending_verification
+finger,gho,indicator,xmart,WCAH_U5FHSM,WCAH_U5FHSM,Proportion of children under five years of age who had a fever and who had a finger or heel stick for malaria testing,,,pending_verification
+finished,gho,indicator,xmart,2022_EV_6.1.8,2022_EV_6.1.8,Have risk assessments been conducted? [Wastewater discharges from manufacturing sites for antimicrobial agents (either as Active Pharmaceutical Ingredient (API) or finished products). ],,,pending_verification
+finished,gho,indicator,xmart,2022_EV_6.2.8,2022_EV_6.2.8,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from manufacturing sites for antimicrobial agents (either as Active Pharmaceutical Ingredient (API) or finished products). ],,,pending_verification
+finprotection_cata_ctpfhu_40_hh,gho,indicator,legacy,FINPROTECTION_CATA_CTPFHU_40_HH,FINPROTECTION_CATA_CTPFHU_40_HH,"Households with out-of-pocket payments greater than 40% of capacity to pay for health care (food, housing and utilities approach - developed by WHO/Europe) (%, national)",,,pending_verification
+finprotection_cata_estimate_available,gho,indicator,legacy,FINPROTECTION_CATA_ESTIMATE_AVAILABLE,FINPROTECTION_CATA_ESTIMATE_AVAILABLE,Availability of estimates on large health expenditures as a share of total expenditure or income,,,pending_verification
+finprotection_cata_tot_10_level_million,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_LEVEL_MILLION,FINPROTECTION_CATA_TOT_10_LEVEL_MILLION,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (millions)",,,pending_verification
+finprotection_cata_tot_10_level_sh,gho,indicator,xmart,FINPROTECTION_CATA_TOT_10_LEVEL_SH,FINPROTECTION_CATA_TOT_10_LEVEL_SH,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+finprotection_cata_tot_10_level_sh,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_LEVEL_SH,FINPROTECTION_CATA_TOT_10_LEVEL_SH,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, estimated data) (%)",,,pending_verification
+finprotection_cata_tot_10_pop,gho,indicator,xmart,FINPROTECTION_CATA_TOT_10_POP,FINPROTECTION_CATA_TOT_10_POP,Population with household expenditures on health > 10% of total household expenditure or income (%),,,pending_verification
+finprotection_cata_tot_10_pop,gho,indicator,legacy,FINPROTECTION_CATA_TOT_10_POP,FINPROTECTION_CATA_TOT_10_POP,"Population with household spending on health greater than 10% of total household budget (SDG 3.8.2, reported data) (%)",,,pending_verification

@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+gb_xpd_cul_pbpv,sdg,series,unsdg,GB_XPD_CUL_PBPV,11.4.1,"Total expenditure per capita spent on cultural heritage, public and private (PPP, constant 2017 United States dollars)",,,pending_verification
+gb_xpd_culnat_pb,sdg,series,unsdg,GB_XPD_CULNAT_PB,11.4.1,"Total expenditure per capita spent on cultural and natural heritage, public (PPP, constant 2017 United States dollars)",,,pending_verification
+gb_xpd_culnat_pbpv,sdg,series,unsdg,GB_XPD_CULNAT_PBPV,11.4.1,"Total expenditure per capita spent on cultural and natural heritage, public and private (PPP, constant 2017 United States dollars)",,,pending_verification
+gb_xpd_culnat_pv,sdg,series,unsdg,GB_XPD_CULNAT_PV,11.4.1,"Total expenditure per capita spent on cultural and natural heritage, private (PPP, constant 2017 United States dollars)",,,pending_verification
+gb_xpd_nat_pbpv,sdg,series,unsdg,GB_XPD_NAT_PBPV,11.4.1,"Total expenditure per capita spent on natural heritage, public and private (PPP, constant 2017 United States dollars)",,,pending_verification
+gb_xpd_rsdv,gho,indicator,legacy,GB_XPD_RSDV,GB_XPD_RSDV,Research and development (R&amp;D) expenditure as a proportion of GDP,,,pending_verification
+gb_xpd_rsdv,sdg,series,unsdg,GB_XPD_RSDV,9.5.1,Research and development expenditure as a proportion of GDP (%),,,pending_verification
+gbd_dalyrtage,gho,indicator,legacy,GBD_DALYRTAGE,GBD_DALYRTAGE,"Age-standardized DALYs (per 100,000)",,,pending_verification
+gc_bal_cash_gd_zs,sdg,series,unsdg,GC_BAL_CASH_GD_ZS,17.13.1,Cash surplus/deficit as a proportion of GDP (%),,,pending_verification
+gc_gob_taxd,sdg,series,unsdg,GC_GOB_TAXD,17.1.2,Proportion of domestic budget funded by domestic taxes (%),,,pending_verification
+gc_tax_totl_gd_zs,sdg,series,unsdg,GC_TAX_TOTL_GD_ZS,17.13.1,Tax revenue as a proportion of GDP (%),,,pending_verification
+gdhm,gho,indicator,xmart,GDHM_SURVEY_COUNTRYRESPONSE_SCORE,GDHM_SURVEY_COUNTRYRESPONSE_SCORE,Status of digital maturity phase for each of the indicators in the GDHM survey.,,,pending_verification
+gdhm_survey_category_avg,gho,indicator,xmart,GDHM_SURVEY_CATEGORY_AVG,GDHM_SURVEY_CATEGORY_AVG,An average of the phases for each category of indicators.,,,pending_verification
+gdhm_survey_countryresponse_score,gho,indicator,xmart,GDHM_SURVEY_COUNTRYRESPONSE_SCORE,GDHM_SURVEY_COUNTRYRESPONSE_SCORE,Status of digital maturity phase for each of the indicators in the GDHM survey.,,,pending_verification
+gdhm_survey_overall_avg,gho,indicator,xmart,GDHM_SURVEY_OVERALL_AVG,GDHM_SURVEY_OVERALL_AVG,An average of the digital health maturity phases for all categories.,,,pending_verification
+gdo_q10x1,gho,indicator,legacy,GDO_q10x1,GDO_q10x1,National regulator approval of anti-dementia medication,,,pending_verification
+gdo_q10x1x1,gho,indicator,legacy,GDO_q10x1x1,GDO_q10x1x1,Availability of generic anti-dementia medication,,,pending_verification
+gdo_q10x1x2,gho,indicator,legacy,GDO_q10x1x2,GDO_q10x1x2,Availability of at least one anti-dementia medication approved for on-label use reimbursement,,,pending_verification
+gdo_q10x2_1avail,gho,indicator,legacy,GDO_q10x2_1AVAIL,GDO_q10x2_1AVAIL,Availability of atleast one adult hygiene products for people with dementia,,,pending_verification
+gdo_q10x2_hosue,gho,indicator,legacy,GDO_q10x2_HOSUE,GDO_q10x2_HOSUE,Availability of atleast one housing adjustment for people with dementia,,,pending_verification
+gdo_q10x2_tech,gho,indicator,legacy,GDO_q10x2_TECH,GDO_q10x2_TECH,Availability of atleast one assistive technology for people with dementia,,,pending_verification
+gdo_q11x1,gho,indicator,legacy,GDO_q11x1,GDO_q11x1,Existence of dementia national nongovernmental organization,,,pending_verification
+gdo_q11x2x1,gho,indicator,legacy,GDO_q11x2x1,GDO_q11x2x1,Dementia nongovernmental organization equipped with office,,,pending_verification
+gdo_q11x2x2_1,gho,indicator,legacy,GDO_q11x2x2_1,GDO_q11x2x2_1,Dementia nongovernmental organization office branches (Sub-national),,,pending_verification
+gdo_q11x2x2_2,gho,indicator,legacy,GDO_q11x2x2_2,GDO_q11x2x2_2,Dementia nongovernmental organization office branches (Local),,,pending_verification
+gdo_q11x2x2_3,gho,indicator,legacy,GDO_q11x2x2_3,GDO_q11x2x2_3,Dementia nongovernmental organization office branches (National only),,,pending_verification
+gdo_q11x2x3,gho,indicator,legacy,GDO_q11x2x3,GDO_q11x2x3,Dementia nongovernmental organization staff primarily salaried/volunteer,,,pending_verification
+gdo_q11x2x5,gho,indicator,legacy,GDO_q11x2x5,GDO_q11x2x5,Provision of governmental funding to dementia nongovernmental organization for activities/services,,,pending_verification
+gdo_q11x2x6,gho,indicator,legacy,GDO_q11x2x6,GDO_q11x2x6,Dementia nongovernmental organization's involvement in policy development,,,pending_verification
+gdo_q12x1,gho,indicator,legacy,GDO_q12x1,GDO_q12x1,Existence of dementia carer support services,,,pending_verification
+gdo_q12x1x1,gho,indicator,legacy,GDO_q12x1x1,GDO_q12x1x1,Implementation level [national/subnational] of dementia carer support services,,,pending_verification
+gdo_q12x1x2,gho,indicator,legacy,GDO_q12x1x2,GDO_q12x1x2,Existence of dedicated resources for dementia carer support services,,,pending_verification
+gdo_q12x1x3,gho,indicator,legacy,GDO_q12x1x3,GDO_q12x1x3,Existence of implementation plan for dementia carer support services,,,pending_verification
+gdo_q12x2_2,gho,indicator,legacy,GDO_q12x2_2,GDO_q12x2_2,Existence of psycho-social supports for dementia carers,,,pending_verification
+gdo_q12x2_3,gho,indicator,legacy,GDO_q12x2_3,GDO_q12x2_3,Existence of respite care for dementia carers,,,pending_verification
+gdo_q12x2_4,gho,indicator,legacy,GDO_q12x2_4,GDO_q12x2_4,Existence of information on legal rights for dementia carers,,,pending_verification
+gdo_q12x2_5,gho,indicator,legacy,GDO_q12x2_5,GDO_q12x2_5,Existence of financial benefits/social protection for dementia carers,,,pending_verification
+gdo_q12x2x1x1_1,gho,indicator,legacy,GDO_q12x2x1x1_1,GDO_q12x2x1x1_1,"Accessibility of dementia carer training and education [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+gdo_q12x2x1x1_1ngo,gho,indicator,legacy,GDO_q12x2x1x1_1NGO,GDO_q12x2x1x1_1NGO,Majority provider of dementia carer training and education (NGO),,,pending_verification
+gdo_q12x2x1x1_1prv,gho,indicator,legacy,GDO_q12x2x1x1_1PRV,GDO_q12x2x1x1_1PRV,Majority provider of dementia carer training and education (Private sector),,,pending_verification
+gdo_q12x2x1x1_1pub,gho,indicator,legacy,GDO_q12x2x1x1_1PUB,GDO_q12x2x1x1_1PUB,Majority provider of dementia carer training and education (Public sector),,,pending_verification
+gdo_q12x2x1x1_2,gho,indicator,legacy,GDO_q12x2x1x1_2,GDO_q12x2x1x1_2,"Accessibility of psycho-social supports for dementia carers [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+gdo_q12x2x1x1_2ngo,gho,indicator,legacy,GDO_q12x2x1x1_2NGO,GDO_q12x2x1x1_2NGO,Majority provider of psycho-social supports for dementia carers (NGO),,,pending_verification
+gdo_q12x2x1x1_2prv,gho,indicator,legacy,GDO_q12x2x1x1_2PRV,GDO_q12x2x1x1_2PRV,Majority provider of psycho-social supports for dementia carers (Private sector),,,pending_verification
+gdo_q12x2x1x1_2pub,gho,indicator,legacy,GDO_q12x2x1x1_2PUB,GDO_q12x2x1x1_2PUB,Majority provider of psycho-social supports for dementia carers (Public sector),,,pending_verification
+gdo_q12x2x1x1_3,gho,indicator,legacy,GDO_q12x2x1x1_3,GDO_q12x2x1x1_3,"Accessibility of respite care for dementia carers [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+gdo_q12x2x1x1_3ngo,gho,indicator,legacy,GDO_q12x2x1x1_3NGO,GDO_q12x2x1x1_3NGO,Majority provider of respite care for dementia carers (NGO),,,pending_verification
+gdo_q12x2x1x1_3prv,gho,indicator,legacy,GDO_q12x2x1x1_3PRV,GDO_q12x2x1x1_3PRV,Majority provider of respite care for dementia carers (Private sector),,,pending_verification
+gdo_q12x2x1x1_3pub,gho,indicator,legacy,GDO_q12x2x1x1_3PUB,GDO_q12x2x1x1_3PUB,Majority provider of respite care for dementia carers (Public sector),,,pending_verification
+gdo_q12x2x1x1_4,gho,indicator,legacy,GDO_q12x2x1x1_4,GDO_q12x2x1x1_4,"Accessibility of information on legal rights for dementia carers [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+gdo_q12x2x1x1_4ngo,gho,indicator,legacy,GDO_q12x2x1x1_4NGO,GDO_q12x2x1x1_4NGO,Majority provider of information on legal rights for dementia carers (NGO),,,pending_verification
+gdo_q12x2x1x1_4prv,gho,indicator,legacy,GDO_q12x2x1x1_4PRV,GDO_q12x2x1x1_4PRV,Majority provider of information on legal rights for dementia carers (Private sector),,,pending_verification
+gdo_q12x2x1x1_4pub,gho,indicator,legacy,GDO_q12x2x1x1_4PUB,GDO_q12x2x1x1_4PUB,Majority provider of information on legal rights for dementia carers (Public sector),,,pending_verification
+gdo_q12x2x1x1_5,gho,indicator,legacy,GDO_q12x2x1x1_5,GDO_q12x2x1x1_5,"Accessibility of financial benefits/social protection for dementia carers [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+gdo_q12x2x1x1_5ngo,gho,indicator,legacy,GDO_q12x2x1x1_5NGO,GDO_q12x2x1x1_5NGO,Majority provider of information on financial benefits/social protection for dementia carers (NGO),,,pending_verification
+gdo_q12x2x1x1_5prv,gho,indicator,legacy,GDO_q12x2x1x1_5PRV,GDO_q12x2x1x1_5PRV,Majority provider of information on financial benefits/social protection for dementia carers (Private sector),,,pending_verification
+gdo_q12x2x1x1_5pub,gho,indicator,legacy,GDO_q12x2x1x1_5PUB,GDO_q12x2x1x1_5PUB,Majority provider of information on financial benefits/social protection for dementia carers (Public sector),,,pending_verification
+gdo_q12x2x1x3,gho,indicator,legacy,GDO_q12x2x1x3,GDO_q12x2x1x3,Estimated number of dementia carers receiving training and education,,,pending_verification
+gdo_q12x2x2x3,gho,indicator,legacy,GDO_q12x2x2x3,GDO_q12x2x2x3,Estimated number of dementia carers receiving psycho-social supports,,,pending_verification
+gdo_q12x2x3x3,gho,indicator,legacy,GDO_q12x2x3x3,GDO_q12x2x3x3,Estimated number of dementia carers receiving respite care,,,pending_verification
+gdo_q12x2x4x3,gho,indicator,legacy,GDO_q12x2x4x3,GDO_q12x2x4x3,Estimated number of dementia carers receiving information on legal rights,,,pending_verification
+gdo_q12x2x5x3,gho,indicator,legacy,GDO_q12x2x5x3,GDO_q12x2x5x3,Estimated number of dementia carers receiving financial benefits/social protection,,,pending_verification
+gdo_q13x1,gho,indicator,legacy,GDO_q13x1,GDO_q13x1,Existence of at least one functioning dementia awareness campaign,,,pending_verification

@@ -1,0 +1,72 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+100,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_EPIWEEK_PER_100K,COVID_CASES_CONFIRMED_NEW_EPIWEEK_PER_100K,Weekly COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+100,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS_PER_100K,COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+100,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+100,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,Number of New COVID-19 cases (in the previous 28 days per 100 000 population),,,pending_verification
+100,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,Percentage change in number of COVID-19 cases last 7 days vs previous 7 days (per 100 000),,,pending_verification
+100,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE_PER_100K,COVID_DEATHS_CUMULATIVE_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population (cumulative total),,,pending_verification
+100,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK_PER_100K,COVID_DEATHS_NEW_EPIWEEK_PER_100K,Weekly COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+100,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+100,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+100,gho,indicator,xmart,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+100,gho,indicator,xmart,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,Total COVID-19 vaccine doses administered per 100 population,,,pending_verification
+100,gho,indicator,legacy,DEVICES00,DEVICES00,Total density per 100 000 population: Hospitals,,,pending_verification
+100,gho,indicator,legacy,DEVICES01,DEVICES01,Total density per 100 000 population: Health posts,,,pending_verification
+100,gho,indicator,legacy,DEVICES02,DEVICES02,Total density per 100 000 population: Health centres,,,pending_verification
+100,gho,indicator,legacy,DEVICES03,DEVICES03,Total density per 100 000 population: District/rural hospitals,,,pending_verification
+100,gho,indicator,legacy,DEVICES04,DEVICES04,Total density per 100 000 population: Provincial hospitals,,,pending_verification
+100,gho,indicator,legacy,DEVICES05,DEVICES05,Total density per 100 000 population: Specialized hospitals,,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_DALY_100k,FOODBORNE_DALY_100k,Foodborne disability-adjusted life years per 100 000,,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_DALY_100k_GE5,FOODBORNE_DALY_100k_GE5,"Foodborne disability-adjusted life years per 100 000, aged 5 years and above",,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_DALY_100k_LT5,FOODBORNE_DALY_100k_LT5,"Foodborne disability-adjusted life years per 100 000, aged less than 5 years",,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_DALY_100k_TOTAL,FOODBORNE_DALY_100k_TOTAL,"Foodborne disability-adjusted life years per 100 000, all ages",,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_DTH_100K,FOODBORNE_DTH_100K,Foodborne deaths per 100 000,,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_DTH_100K_GE5,FOODBORNE_DTH_100K_GE5,"Foodborne deaths per 100 000, aged 5 years and above",,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_DTH_100K_LT5,FOODBORNE_DTH_100K_LT5,"Foodborne deaths per 100 000, aged less than 5 years",,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_DTH_100K_TOTAL,FOODBORNE_DTH_100K_TOTAL,"Foodborne deaths per 100 000, all ages",,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_ILL_100K,FOODBORNE_ILL_100K,Foodborne illnesses per 100 000,,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_ILL_100K_GE5,FOODBORNE_ILL_100K_GE5,"Foodborne illnesses per 100 000, aged 5 years and above",,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_ILL_100K_LT5,FOODBORNE_ILL_100K_LT5,"Foodborne illnesses per 100 000, aged less than 5 years",,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_ILL_100K_TOTAL,FOODBORNE_ILL_100K_TOTAL,"Foodborne illnesses per 100 000, all ages",,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_YLD_100K,FOODBORNE_YLD_100K,Foodborne years lived with disability per 100 000,,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_YLD_100K_GE5,FOODBORNE_YLD_100K_GE5,"Foodborne years lived with disability per 100 000, aged 5 years and above",,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_YLD_100K_LT5,FOODBORNE_YLD_100K_LT5,"Foodborne years lived with disability per 100 000, aged less than 5 years",,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_YLD_100K_TOTAL,FOODBORNE_YLD_100K_TOTAL,"Foodborne years lived with disability per 100 000, all ages",,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_YLL_100K,FOODBORNE_YLL_100K,Foodborne years of life lost per 100 000,,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_YLL_100K_GE5,FOODBORNE_YLL_100K_GE5,"Foodborne years of life lost per 100 000, aged 5 years and above",,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_YLL_100K_LT5,FOODBORNE_YLL_100K_LT5,"Foodborne years of life lost per 100 000, aged less than 5 years",,,pending_verification
+100,gho,indicator,legacy,FOODBORNE_YLL_100K_TOTAL,FOODBORNE_YLL_100K_TOTAL,"Foodborne years of life lost per 100 000, all ages",,,pending_verification
+100,gho,indicator,legacy,GBD_DALYRTAGE,GBD_DALYRTAGE,"Age-standardized DALYs (per 100,000)",,,pending_verification
+100,gho,indicator,legacy,GDO_q6x1_2,GDO_q6x1_2,"Number of neurologists (per 100,000)",,,pending_verification
+100,gho,indicator,legacy,GDO_q6x1_3,GDO_q6x1_3,"Number of geriatricians or psychogeriatricians (per 100,000)",,,pending_verification
+100,gho,indicator,legacy,GDO_q9x1_5,GDO_q9x1_5,"Total dementia hospital admissions (per 100,000)",,,pending_verification
+100,gho,indicator,legacy,GDO_q9x2_1,GDO_q9x2_1,"Density of residential long-term care facilities (per 100,000 population)",,,pending_verification
+100,gho,indicator,legacy,GDO_q9x3_1,GDO_q9x3_1,"Density of hospice centres (per 100,000 population)",,,pending_verification
+100,gho,indicator,legacy,GDO_q9x4_1,GDO_q9x4_1,"Density of adult day centres (per 100,000 population)",,,pending_verification
+100,gho,indicator,legacy,GDO_q9x5_1,GDO_q9x5_1,"Density of outpatient health centres (per 100,000 population)",,,pending_verification
+100,gho,indicator,legacy,GDO_q9x6_1,GDO_q9x6_1,"Density of outpatient social centres (per 100,000 population)",,,pending_verification
+100,gho,indicator,legacy,GHE_DALYRATE,GHE_DALYRATE,Disability-adjusted life years (DALYs) (per 100 000 population),,,pending_verification
+100,gho,indicator,legacy,GHE_YLDRATE,GHE_YLDRATE,Years of healthy life lost due to disability (YLDs) (per 100 000 population),,,pending_verification
+100,gho,indicator,legacy,GHE_YLLRATE,GHE_YLLRATE,Years of life lost from mortality (YLLs) (per 100 000 population),,,pending_verification
+100,gho,indicator,legacy,HEPATITIS_DEATHS_RATE,HEPATITIS_DEATHS_RATE,Hepatitis - Deaths caused by chronic hepatitis B and C (per 100 000 population),,,pending_verification
+100,gho,indicator,legacy,HEPB_HBSAG_CARRIER,HEPB_HBSAG_CARRIER,Hepatitis B surface antigen (HBsAG) carriers (per 100 000 population),,,pending_verification
+100,gho,indicator,legacy,HIV_0000000008,HIV_0000000008,"Testing and counselling facilities, estimated number per 100 000 adult population",,,pending_verification
+100,gho,indicator,xmart,INF_PER_POS,INF_PER_POS,Influenza percent positivity in a week (Influenza positive proportion per 100 specimen tested cases),,,pending_verification
+100,gho,indicator,legacy,ITU_ICT_2,ITU_ICT_2,Mobile-cellular telephone subscriptions per 100 inhabitants,,,pending_verification
+100,gho,indicator,legacy,LEAD_10,LEAD_10,Lead attributable DALYs per 100'000 children under 5 years,,,pending_verification
+100,gho,indicator,legacy,LEAD_7,LEAD_7,Lead attributable deaths per 100'000 capita,,,pending_verification
+100,gho,indicator,legacy,LEAD_8,LEAD_8,Lead attributable DALYs per 100'000 capita,,,pending_verification
+100,gho,indicator,legacy,LEPTO_DALY100K,LEPTO_DALY100K,Disability-adjusted life years (DALYs) (per 100 000 population) due to leptospirosis,,,pending_verification
+100,gho,indicator,legacy,LEPTO_MORBIDITY,LEPTO_MORBIDITY,Estimated leptospirosis incidence (per 100 000 population),,,pending_verification
+100,gho,indicator,legacy,LEPTO_MORTALITY,LEPTO_MORTALITY,Estimated leptospirosis deaths (per 100 000 population),,,pending_verification
+100,gho,indicator,legacy,LEPTO_YLD100K,LEPTO_YLD100K,Years of healthy life lost to disability (YLDs) (per 100 000 population) due to leptospirosis,,,pending_verification
+100,gho,indicator,legacy,LEPTO_YLL100K,LEPTO_YLL100K,Years of life lost (YLLs) (per 100 000 population) due to leptospirosis,,,pending_verification
+100,gho,indicator,legacy,MALARIA005,MALARIA005,Malaria incidence per 100 000 population,,,pending_verification
+100,gho,indicator,xmart,MALARIA_EST_MORTALITY,MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),,,pending_verification
+100,gho,indicator,legacy,MALARIA_EST_MORTALITY,MALARIA_EST_MORTALITY,Estimated malaria mortality rate (per 100 000 population),,,pending_verification
+100,gho,indicator,legacy,MDG_0000000016,MDG_0000000016,Deaths due to malaria (per 100 000 population),,,pending_verification
+100,gho,indicator,xmart,MDG_0000000017,MDG_0000000017,Estimated TB mortality rates in HIV-negative people (per 100 000 population),,,pending_verification
+100,gho,indicator,legacy,MDG_0000000017,MDG_0000000017,Deaths due to tuberculosis among HIV-negative people (per 100 000 population),,,pending_verification
+100,gho,indicator,legacy,MDG_0000000018,MDG_0000000018,Deaths due to tuberculosis among HIV-positive people (per 100 000 population),,,pending_verification
+100,gho,indicator,legacy,MDG_0000000019,MDG_0000000019,Prevalence of HIV among adults aged >=15 years (per 100 000 population),,,pending_verification
+100,gho,indicator,xmart,MDG_0000000020,MDG_0000000020,Tuberculosis incidence (per 100 000 population),tb,,published

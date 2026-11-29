@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+is,gho,indicator,legacy,W26_plain_packaging_B,W26_plain_packaging_B,Plain packaging of other smoked tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+is,gho,indicator,legacy,W26_plain_packaging_C,W26_plain_packaging_C,Plain packaging of smokeless tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+is,gho,indicator,legacy,W27_smokeless_prod_ban,W27_smokeless_prod_ban,The sale of all smokeless tobacco products is completely banned,,,pending_verification
+is,sdg,indicator,unsdg,11.7.1,11.7.1,"Average share of the built-up area of cities that is open space for public use for all, by sex, age and persons with disabilities",,,pending_verification
+is,sdg,indicator,unsdg,15.3.1,15.3.1,Proportion of land that is degraded over total land area,,,pending_verification
+is,sdg,indicator,unsdg,16.7.2,16.7.2,"Proportion of population who believe decision-making is inclusive and responsive, by sex, age, disability and population group",,,pending_verification
+is,sdg,indicator,unsdg,17.18.3,17.18.3,"Number of countries with a national statistical plan that is fully funded and under implementation, by source of funding",,,pending_verification
+is,sdg,indicator,unsdg,6.a.1,6.a.1,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+is,sdg,series,unsdg,AG_LND_DGRD,15.3.1,Proportion of land that is degraded over total land area (%),,,pending_verification
+is,sdg,series,unsdg,EN_URB_OPENSP,11.7.1,Average share of the built-up area of cities that is open space for public use for all (%),,,pending_verification
+is,sdg,series,unsdg,IU_DMK_ICRS,16.7.2,Proportion of population who believe decision-making is inclusive and responsive (%),,,pending_verification
+is,sdg,series,unsdg,IU_DMK_INCL,16.7.2,Proportion of population who believe decision-making is inclusive (%),,,pending_verification
+is,sdg,series,unsdg,IU_DMK_RESP,16.7.2,Proportion of population who believe decision-making is responsive (%),,,pending_verification
+is,sdg,series,unsdg,SG_DSR_SFDRR,1.5.3,Number of countries that reported having a National DRR Strategy which is aligned to the Sendai Framework,,,pending_verification
+is,sdg,series,unsdg,SG_DSR_SFDRR,11.b.1,Number of countries that reported having a National DRR Strategy which is aligned to the Sendai Framework,,,pending_verification
+is,sdg,series,unsdg,SG_DSR_SFDRR,13.1.2,Number of countries that reported having a National DRR Strategy which is aligned to the Sendai Framework,,,pending_verification
+is,sdg,series,unsdg,SH_BLD_ECOLI,3.d.2,"Percentage of bloodstream infection due to Escherichia coli resistant to 3rd-generation cephalosporin (e.g., ESBL- E. coli) among patients seeking care and whose blood sample is taken and tested (%)",,,pending_verification
+is,sdg,series,unsdg,SH_BLD_MRSA,3.d.2,Percentage of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) among patients seeking care and whose blood sample is taken and tested (%),,,pending_verification
+is_rdp_frgvol,sdg,series,unsdg,IS_RDP_FRGVOL,9.1.2,"Freight volume, by mode of transport (tonne kilometres)",,,pending_verification
+is_rdp_lulfrg,sdg,series,unsdg,IS_RDP_LULFRG,9.1.2,"Freight loaded and unloaded, maritime transport (metric tons)",,,pending_verification
+is_rdp_pfvol,sdg,series,unsdg,IS_RDP_PFVOL,9.1.2,"Passenger volume (passenger kilometres), by mode of transport",,,pending_verification
+is_rdp_porfvol,sdg,series,unsdg,IS_RDP_PORFVOL,9.1.2,"Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",,,pending_verification
+ischaemic,ghe,cause,xmart,1130,1130,Ischaemic heart disease,,,pending_verification
+ischaemic,ghe,cause,xmart,1141,1141,Ischaemic stroke,,,pending_verification
+ischaemic,ghe,selection,xmart,death_rate,1130,Ischaemic heart disease crude death rate,ghe_ihd,,published
+ischaemic,ghe,selection,xmart,deaths,1130,Ischaemic heart disease deaths,ghe_ihd,,published
+ischaemic,gho,indicator,legacy,SA_0000001425,SA_0000001425,"Age-standardized DALYs, ischaemic heart disease, per 100,000",,,pending_verification
+ischaemic,gho,indicator,legacy,SA_0000001444,SA_0000001444,"Age-standardized death rates, ischaemic heart disease, per 100,000",,,pending_verification
+island,sdg,indicator,unsdg,13.b.1,13.b.1,"Number of least developed countries and small island developing States with reports under the Paris Agreement, as submitted to the secretariat of the United Nations Framework Convention on Climate Change",,,pending_verification
+island,sdg,indicator,unsdg,14.7.1,14.7.1,"Sustainable fisheries as a proportion of GDP in small island developing States, least developed countries and all countries",,,pending_verification
+island,sdg,indicator,unsdg,17.12.1,17.12.1,"Weighted average tariffs faced by developing countries, least developed countries and small island developing States",,,pending_verification
+island,sdg,series,unsdg,DC_ODA_SIDS,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+island,sdg,series,unsdg,DC_ODA_SIDSG,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+island,sdg,series,unsdg,EN_ADAP_COM_DV,13.b.1,Number of least developed countries and small island developing States with adaptation communications (Number),,,pending_verification
+island,sdg,series,unsdg,EN_BITR_REP_DV,13.b.1,Number of least developed countries and small island developing States with biennial transparency reports (Number),,,pending_verification
+island,sdg,series,unsdg,EN_LGHG_STR_DV,13.b.1,Number of least developed countries and small island developing States with long-term low greenhouse gas emission development strategies (Number),,,pending_verification
+island,sdg,series,unsdg,EN_NAA_PLAN_DV,13.b.1,Number of least developed countries and small island developing States with national adaptation plans (Number),,,pending_verification
+island,sdg,series,unsdg,EN_NAD_CONTR_DV,13.b.1,Number of least developed countries and small island developing States with nationally determined contributions (Number),,,pending_verification
+isolates,gho,indicator,xmart,2022_AH_4.7.1.a,2022_AH_4.7.1.a,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Terrestrial animal isolates linked to animal disease.],,,pending_verification
+isolates,gho,indicator,xmart,2022_AH_4.7.1.c,2022_AH_4.7.1.c,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Commensal isolates (e.g. E. coli for terrestrial animals)],,,pending_verification
+isolates,gho,indicator,xmart,2022_AH_4.8.1.a,2022_AH_4.8.1.a,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Aquatic animal isolates linked to animal disease (e.g. Aeromonas spp.).,,,pending_verification
+isolates,gho,indicator,xmart,2022_AH_4.8.1.c,2022_AH_4.8.1.c,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Commensal isolates (e.g. non-pathogenic Aeromonas hydrophila),,,pending_verification
+isolates,gho,indicator,xmart,GASPRSAZM,GASPRSAZM,Proportion of isolates with resistance to azithromycin reported to WHO-GASP,,,pending_verification
+isolates,gho,indicator,legacy,GASPRSAZM,GASPRSAZM,Proportion of isolates with resistance to azithromycin reported to WHO-GASP,,,pending_verification
+isolates,gho,indicator,xmart,GASPRSCFM,GASPRSCFM,Proportion of isolates with decreased susceptibility or resistance (DS/R) to cefixime reported to WHO-GASP,,,pending_verification
+isolates,gho,indicator,legacy,GASPRSCFM,GASPRSCFM,Proportion of isolates with decreased susceptibility or resistance (DS/R) to cefixime reported to WHO-GASP,,,pending_verification
+isolates,gho,indicator,xmart,GASPRSCIP,GASPRSCIP,Proportion of isolates with resistance to ciprofloxacin reported to WHO-GASP,,,pending_verification
+isolates,gho,indicator,legacy,GASPRSCIP,GASPRSCIP,Proportion of isolates with resistance to ciprofloxacin reported to WHO-GASP,,,pending_verification
+isolates,gho,indicator,xmart,GASPRSCRO,GASPRSCRO,Proportion of isolates with decreased susceptibility or resistance (DS/R) to ceftriaxone reported to WHO-GASP,,,pending_verification
+isolates,gho,indicator,legacy,GASPRSCRO,GASPRSCRO,Proportion of isolates with decreased susceptibility or resistance (DS/R) to ceftriaxone reported to WHO-GASP,,,pending_verification
+isolates,gho,indicator,xmart,GASPRSESC,GASPRSESC,Proportion of isolates with decreased susceptibility or resistance (DS/R) to extended-spectrum cephalosporins reported to WHO-GASP,,,pending_verification
+isolates,gho,indicator,legacy,GASPRSESC,GASPRSESC,Proportion of isolates with decreased susceptibility or resistance (DS/R) to extended-spectrum cephalosporins reported to WHO-GASP,,,pending_verification
+isolates,gho,indicator,xmart,GASPTIAZM,GASPTIAZM,Number of isolates tested for azithromycin,,,pending_verification
+isolates,gho,indicator,legacy,GASPTIAZM,GASPTIAZM,Number of isolates tested for azithromycin,,,pending_verification
+isolates,gho,indicator,xmart,GASPTICFM,GASPTICFM,Number of isolates tested for cefixime,,,pending_verification
+isolates,gho,indicator,legacy,GASPTICFM,GASPTICFM,Number of isolates tested for cefixime,,,pending_verification
+isolates,gho,indicator,xmart,GASPTICIP,GASPTICIP,Number of isolates tested for ciprofloxacin,,,pending_verification
+isolates,gho,indicator,legacy,GASPTICIP,GASPTICIP,Number of isolates tested for ciprofloxacin,,,pending_verification
+isolates,gho,indicator,xmart,GASPTICRO,GASPTICRO,Number of isolates tested for ceftriaxone,,,pending_verification
+isolates,gho,indicator,legacy,GASPTICRO,GASPTICRO,Number of isolates tested for ceftriaxone,,,pending_verification
+isolates,gho,indicator,xmart,GASPTIESC,GASPTIESC,Number of isolates tested for extended-spectrum cephalosporins,,,pending_verification
+isolates,gho,indicator,legacy,GASPTIESC,GASPTIESC,Number of isolates tested for extended-spectrum cephalosporins,,,pending_verification
+isolates,gho,indicator,legacy,GASP_ISOLATESDSR_PROPORTION,GASP_ISOLATESDSR_PROPORTION,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials in Neisseria gonorrhoea isolates (WHO-GASP) (proportion),,,pending_verification

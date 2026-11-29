@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+tobacco,gho,indicator,legacy,W26_plain_packaging_C,W26_plain_packaging_C,Plain packaging of smokeless tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,,,pending_verification
+tobacco,gho,indicator,legacy,W27_smokeless_prod_ban,W27_smokeless_prod_ban,The sale of all smokeless tobacco products is completely banned,,,pending_verification
+tobacco,gho,indicator,legacy,W2_pc_front_back_B,W2_pc_front_back_B,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,,,pending_verification
+tobacco,gho,indicator,legacy,W2_pc_front_back_C,W2_pc_front_back_C,Percentage of principal display area mandated to be covered by health warnings - front and back of smokeless tobacco packaging,,,pending_verification
+tobacco,gho,indicator,legacy,W3_pc_front_B,W3_pc_front_B,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,,,pending_verification
+tobacco,gho,indicator,legacy,W3_pc_front_C,W3_pc_front_C,Percentage of principal display area mandated to be covered by health warnings - front of smokeless tobacco packaging,,,pending_verification
+tobacco,gho,indicator,legacy,W4_pc_back_B,W4_pc_back_B,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,,,pending_verification
+tobacco,gho,indicator,legacy,W4_pc_back_C,W4_pc_back_C,Percentage of principal display area mandated to be covered by health warnings - back of smokeless tobacco packaging,,,pending_verification
+tobacco,gho,indicator,legacy,W5_top_side_B,W5_top_side_B,Health warnings on other smoked tobacco packaging must be placed at the top of the principal display areas of the package,,,pending_verification
+tobacco,gho,indicator,legacy,W5_top_side_C,W5_top_side_C,Health warnings on smokeless tobacco packaging must be placed at the top of the principal display areas of the package,,,pending_verification
+tobacco,gho,indicator,legacy,W6_font_B,W6_font_B,"Does the law mandate font style, font size and colour of health warnings on other smoked tobacco packaging?",,,pending_verification
+tobacco,gho,indicator,legacy,W6_font_C,W6_font_C,"Does the law mandate font style, font size and colour of health warnings on smokeless tobacco packaging?",,,pending_verification
+tobacco,gho,indicator,legacy,W7_rotation_B,W7_rotation_B,Are the health warnings on other smoked tobacco packaging rotating?,,,pending_verification
+tobacco,gho,indicator,legacy,W7_rotation_C,W7_rotation_C,Are the health warnings on smokeless tobacco packaging rotating?,,,pending_verification
+tobacco,gho,indicator,legacy,W8_princ_langs_B,W8_princ_langs_B,Are the health warnings on other smoked tobacco packaging written in the principal language(s) of the country?,,,pending_verification
+tobacco,gho,indicator,legacy,W8_princ_langs_C,W8_princ_langs_C,Are the health warnings on smokeless tobacco packaging written in the principal language(s) of the country?,,,pending_verification
+tobacco,gho,indicator,legacy,W9_no_obscure_B,W9_no_obscure_B,Health warnings on other smoked tobacco packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+tobacco,gho,indicator,legacy,W9_no_obscure_C,W9_no_obscure_C,Health warnings on smokeless tobacco packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+tobacco,gho,indicator,xmart,WCAH_SUTB,WCAH_SUTB,Prevalence of current tobacco use among adolescents,,,pending_verification
+tobacco,gho,indicator,legacy,WHOSIS_000012,WHOSIS_000012,Prevalence of smoking any tobacco product among adults (&#8805;15 years) (%),,,pending_verification
+tobacco,gho,indicator,legacy,WHOSIS_000013,WHOSIS_000013,Prevalence of current tobacco use among adolescents (13-15 years) (%),,,pending_verification
+tobacco,gho,indicator,legacy,W_Group,W_Group,Warning about the dangers of tobacco,,,pending_verification
+tobacco,gho,indicator,legacy,Yth_curr_smokeless,Yth_curr_smokeless,Prevalence of current smokeless tobacco use among adolescents (%),,,pending_verification
+tobacco,gho,indicator,legacy,Yth_curr_tob_smoking,Yth_curr_tob_smoking,Prevalence of current tobacco smoking among adolescents (%),,,pending_verification
+tobacco,gho,indicator,legacy,Yth_curr_tob_use,Yth_curr_tob_use,Prevalence of current tobacco use among adolescents (%),,,pending_verification
+tobacco,gho,indicator,legacy,Yth_daily_smokeless,Yth_daily_smokeless,Prevalence of daily smokeless tobacco use among adolescents (%),,,pending_verification
+tobacco,gho,indicator,legacy,Yth_daily_tob_smoking,Yth_daily_tob_smoking,Prevalence of daily tobacco smoking among adolescents (%),,,pending_verification
+tobacco,gho,indicator,legacy,Yth_daily_tob_use,Yth_daily_tob_use,Prevalence of daily tobacco use among adolescents (%),,,pending_verification
+tobacco,sdg,indicator,unsdg,3.a.1,3.a.1,Age-standardized prevalence of current tobacco use among persons aged 15 years and older,,,pending_verification
+tobacco,sdg,series,unsdg,SH_PRV_SMOK,3.a.1,"Age-standardized prevalence of current tobacco use among persons aged 15 years and older, by sex (%)",,,pending_verification
+tobacco_0000000192,gho,indicator,legacy,TOBACCO_0000000192,TOBACCO_0000000192,Prevalence of smoking any tobacco product among persons aged >= 15 years,,,pending_verification
+tobacco_0000000209,gho,indicator,legacy,TOBACCO_0000000209,TOBACCO_0000000209,Fines for violations,,,pending_verification
+tobacco_0000000210,gho,indicator,legacy,TOBACCO_0000000210,TOBACCO_0000000210,Fines on the establishment,,,pending_verification
+tobacco_0000000211,gho,indicator,legacy,TOBACCO_0000000211,TOBACCO_0000000211,Fines on the patron,,,pending_verification
+tobacco_0000000212,gho,indicator,legacy,TOBACCO_0000000212,TOBACCO_0000000212,Dedicated funds for enforcement,,,pending_verification
+tobacco_0000000213,gho,indicator,legacy,TOBACCO_0000000213,TOBACCO_0000000213,Citizen complaints and investigations,,,pending_verification
+tobacco_0000000342,gho,indicator,legacy,TOBACCO_0000000342,TOBACCO_0000000342,Daily users of any smokeless tobacco product (crude rate),,,pending_verification
+tobacco_0000000344,gho,indicator,legacy,TOBACCO_0000000344,TOBACCO_0000000344,Prevalence of current tobacco use among adolescents aged 13-15 years,,,pending_verification
+tobacco_0000000345,gho,indicator,legacy,TOBACCO_0000000345,TOBACCO_0000000345,Current smokers of cigarettes (youth rate),,,pending_verification
+tobacco_0000000346,gho,indicator,legacy,TOBACCO_0000000346,TOBACCO_0000000346,Exposure to smoke at home,,,pending_verification
+tobacco_0000000347,gho,indicator,legacy,TOBACCO_0000000347,TOBACCO_0000000347,Exposure to smoke outside home,,,pending_verification
+tobacco_0000000361,gho,indicator,legacy,TOBACCO_0000000361,TOBACCO_0000000361,Access to a toll-free quit line,,,pending_verification
+tobacco_0000000362,gho,indicator,legacy,TOBACCO_0000000362,TOBACCO_0000000362,Smoking cessation support is available in hospitals,,,pending_verification
+tobacco_0000000363,gho,indicator,legacy,TOBACCO_0000000363,TOBACCO_0000000363,Smoking cessation support is available in health clinics or other primary care facilities,,,pending_verification
+tobacco_0000000364,gho,indicator,legacy,TOBACCO_0000000364,TOBACCO_0000000364,Smoking cessation support is available in offices of health professionals,,,pending_verification
+tobacco_0000000365,gho,indicator,legacy,TOBACCO_0000000365,TOBACCO_0000000365,Smoking cessation support is available in the community,,,pending_verification
+tobacco_0000000366,gho,indicator,legacy,TOBACCO_0000000366,TOBACCO_0000000366,Smoking cessation support is available in other settings,,,pending_verification
+tobacco_0000000367,gho,indicator,legacy,TOBACCO_0000000367,TOBACCO_0000000367,Nicotine replacement therapy - legally sold,,,pending_verification
+tobacco_0000000368,gho,indicator,legacy,TOBACCO_0000000368,TOBACCO_0000000368,Nicotine replacement therapy - place available,,,pending_verification
+tobacco_0000000369,gho,indicator,legacy,TOBACCO_0000000369,TOBACCO_0000000369,Bupropion - legally sold,,,pending_verification
+tobacco_0000000370,gho,indicator,legacy,TOBACCO_0000000370,TOBACCO_0000000370,Bupropion - place available,,,pending_verification
+tobacco_0000000371,gho,indicator,legacy,TOBACCO_0000000371,TOBACCO_0000000371,Varenicline - legally sold,,,pending_verification
+tobacco_0000000372,gho,indicator,legacy,TOBACCO_0000000372,TOBACCO_0000000372,Varenicline - place available,,,pending_verification
+tobacco_0000000386,gho,indicator,legacy,TOBACCO_0000000386,TOBACCO_0000000386,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,,,pending_verification
+tobacco_0000000387,gho,indicator,legacy,TOBACCO_0000000387,TOBACCO_0000000387,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,,,pending_verification
+tobacco_0000000388,gho,indicator,legacy,TOBACCO_0000000388,TOBACCO_0000000388,Specific health warnings are mandated for other smoked tobacco packaging,,,pending_verification
+tobacco_0000000389,gho,indicator,legacy,TOBACCO_0000000389,TOBACCO_0000000389,Number of health warnings approved by the law for other smoked tobacco packaging,,,pending_verification
+tobacco_0000000390,gho,indicator,legacy,TOBACCO_0000000390,TOBACCO_0000000390,Health warnings on other smoked tobacco packaging must be rotated,,,pending_verification
+tobacco_0000000391,gho,indicator,legacy,TOBACCO_0000000391,TOBACCO_0000000391,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,,,pending_verification
+tobacco_0000000392,gho,indicator,legacy,TOBACCO_0000000392,TOBACCO_0000000392,Health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale,,,pending_verification
+tobacco_0000000393,gho,indicator,legacy,TOBACCO_0000000393,TOBACCO_0000000393,Health warnings on other smoked tobacco packaging describe the harmful effects of tobacco use on health,,,pending_verification
+tobacco_0000000394,gho,indicator,legacy,TOBACCO_0000000394,TOBACCO_0000000394,"Font style, font size and colour of health warnings are mandated for other smoked tobacco packaging",,,pending_verification
+tobacco_0000000395,gho,indicator,legacy,TOBACCO_0000000395,TOBACCO_0000000395,Health warnings on other smoked tobacco packaging must be written in the principal language(s) of the country,,,pending_verification

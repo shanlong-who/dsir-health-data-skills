@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+teci_ors,gho,indicator,xmart,TECI_ORS,TECI_ORS,Proportion of children under five years old with diarrhoea receiving oral rehydration salts,,,pending_verification
+teci_orszinc,gho,indicator,xmart,TECI_ORSZINC,TECI_ORSZINC,Proportion of children under five years old with diarrhoea receiving oral rehydration salts and Zinc,,,pending_verification
+teeth,gho,indicator,legacy,OA_DMFT,OA_DMFT,"Decayed, missing, or filled teeth",,,pending_verification
+teeth,gho,indicator,legacy,ORALHEALTH_UNTREATEDCARIESDECIDUOUS,ORALHEALTH_UNTREATEDCARIESDECIDUOUS,Prevalence of untreated caries of deciduous teeth in children 1-9 years (%),,,pending_verification
+teeth,gho,indicator,legacy,ORALHEALTH_UNTREATEDCARIESPERMANENT,ORALHEALTH_UNTREATEDCARIESPERMANENT,Prevalence of untreated caries of permanent teeth in people 5+ years (%),,,pending_verification
+telecobalt,gho,indicator,legacy,DEVICES21,DEVICES21,Total density per million population: Telecobalt Unit,,,pending_verification
+telehealth,gho,indicator,legacy,GOE_Q069,GOE_Q069,Country has telehealth policy or strategy,,,pending_verification
+telehealth,gho,indicator,legacy,GOE_Q070,GOE_Q070,Strategy includes objectives as to how telehealth contributes to UHC,,,pending_verification
+telehealth,gho,indicator,legacy,GOE_Q081,GOE_Q081,Evaluation of any government-sponsored telehealth programmes,,,pending_verification
+telehealth,gho,indicator,legacy,GOE_Q168,GOE_Q168,"To define medical jurisdiction, liability or reimbursement of eHealth services such as telehealth",,,pending_verification
+telephone,gho,indicator,legacy,ITU_ICT_2,ITU_ICT_2,Mobile-cellular telephone subscriptions per 100 inhabitants,,,pending_verification
+telephone,gho,indicator,legacy,RS_238,RS_238,Existence of a universal access telephone number for pre-hospital care,,,pending_verification
+telephone,sdg,indicator,unsdg,5.b.1,5.b.1,"Proportion of individuals who own a mobile telephone, by sex",,,pending_verification
+telephone,sdg,series,unsdg,IT_MOB_OWN,5.b.1,"Proportion of individuals who own a mobile telephone, by sex (%)",,,pending_verification
+television,gho,indicator,legacy,Camp_tv_radio,Camp_tv_radio,Campaign aired on television and/or radio,,,pending_verification
+television,gho,indicator,legacy,E_compl_e1,E_compl_e1,Compliance with ban on advertising on national television and radio (score),,,pending_verification
+television,gho,indicator,legacy,SA_0000001507,SA_0000001507,Advertising restrictions on national television,,,pending_verification
+television,gho,indicator,legacy,SA_0000001507_ARCHIVED,SA_0000001507_ARCHIVED,Advertising restrictions on national television,,,pending_verification
+television,gho,indicator,legacy,SA_0000001508,SA_0000001508,Advertising restrictions on cable television,,,pending_verification
+television,gho,indicator,legacy,SA_0000001508_ARCHIVED,SA_0000001508_ARCHIVED,Advertising restrictions on cable television,,,pending_verification
+television,gho,indicator,legacy,SA_0000001516,SA_0000001516,Restrictions on product placement on national television,,,pending_verification
+television,gho,indicator,legacy,SA_0000001516_ARCHIVED,SA_0000001516_ARCHIVED,Restrictions on product placement on national television,,,pending_verification
+television,gho,indicator,legacy,SA_0000001517,SA_0000001517,Restrictions on product placement on cable television,,,pending_verification
+television,gho,indicator,legacy,SA_0000001517_ARCHIVED,SA_0000001517_ARCHIVED,Restrictions on product placement on cable television,,,pending_verification
+teller,sdg,indicator,unsdg,8.10.1,8.10.1,"(a) Number of commercial bank branches per 100,000 adults and (b) number of automated teller machines (ATMs) per 100,000 adults",,,pending_verification
+teller,sdg,series,unsdg,FB_ATM_TOTL,8.10.1,"Number of automated teller machines (ATMs) per 100,000 adults",,,pending_verification
+telmisartan,gho,indicator,legacy,NCD_CCS_TEL_AML_COMBO,NCD_CCS_TEL_AML_COMBO,General availability of Fixed dose combination avail (telmisartan + amlodipine) in the public health sector,,,pending_verification
+telmisartan,gho,indicator,legacy,NCD_CCS_TEL_HYDRO_COMBO,NCD_CCS_TEL_HYDRO_COMBO,General availability of Fixed dose combination avail (telmisartan + hydrochlorothiazide) in the public health sector,,,pending_verification
+tenure,sdg,indicator,unsdg,1.4.2,1.4.2,"Proportion of total adult population with secure tenure rights to land, (a) with legally recognized documentation, and (b) who perceive their rights to land as secure, by sex and type of tenure",,,pending_verification
+tenure,sdg,indicator,unsdg,5.a.1,5.a.1,"(a) Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex; and (b) share of women among owners or rights-bearers of agricultural land, by type of tenure",,,pending_verification
+tenure,sdg,series,unsdg,AG_LND_LNDSTR,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of secure tenure rights to agricultural land (%),,,pending_verification
+tenure,sdg,series,unsdg,SP_GNP_WNOWNS,5.a.1,"Share of women among owners or rights-bearers of agricultural land, by type of tenure (%)",,,pending_verification
+tenure,sdg,series,unsdg,SP_LGL_LNDSTR,1.4.2,"Proportion of people with secure tenure rights to land out of total adult population, by sex (%)",,,pending_verification
+term,gho,indicator,xmart,AGE_GS_LTCPOLICY,AGE_GS_LTCPOLICY,Percentage of countries that have a long-term care policy / plan / strategy / framework (stand-alone or integrated within an ageing and health plan),,,pending_verification
+term,gho,indicator,xmart,AGE_GS_RESOURCES_LTC,AGE_GS_RESOURCES_LTC,Availability of resources (human and finance) to implement actions on long-term care for older persons,,,pending_verification
+term,gho,indicator,xmart,AGE_LTCWORK,AGE_LTCWORK,Formal long-term care workers in institutions per 100 population aged 65 years old and over,,,pending_verification
+term,gho,indicator,xmart,AGE_LTCWORKHOME,AGE_LTCWORKHOME,Formal long-term care workers at home per 100 population aged 65 years old and over,,,pending_verification
+term,gho,indicator,xmart,AGE_RESIDELTA,AGE_RESIDELTA,Percentage of older people receiving long-term care at a residential care facility and at home,,,pending_verification
+term,gho,indicator,legacy,GDO_q9_2,GDO_q9_2,Care facilities [long-term care],,,pending_verification
+term,gho,indicator,legacy,GDO_q9x2_1,GDO_q9x2_1,"Density of residential long-term care facilities (per 100,000 population)",,,pending_verification
+term,gho,indicator,legacy,GDO_q9x2_2,GDO_q9x2_2,Residential long-term care beds (per 10 000 population),,,pending_verification
+term,gho,indicator,legacy,GDO_q9x2_3,GDO_q9x2_3,"Dementia-specific residential long-term care beds (per 10,000 population)",,,pending_verification
+term,gho,indicator,legacy,GDO_q9x2_4,GDO_q9x2_4,Estimated number of people with dementia living in residential long-term care,,,pending_verification
+term,gho,indicator,legacy,GDO_q9x2_5,GDO_q9x2_5,Estimated percentage of residential long-term care facilities following national dementia standards,,,pending_verification
+term,gho,indicator,legacy,LTC_OLDER_PEOPLE,LTC_OLDER_PEOPLE,Percentage of older people receiving long-term care at a residential care facility and home,,,pending_verification
+term,gho,indicator,xmart,MN_40,MN_40,National policy/guideline that recommends pre-term/low birthweight newborns should be fed breastmilk,,,pending_verification
+term,gho,indicator,legacy,NCD_CCS_rheumfollowup,NCD_CCS_rheumfollowup,Has systems for follow-up/recall to deliver long-term penicillin prophylaxis to patients with rheumatic fever and rheumatic heart disease,,,pending_verification
+term,gho,indicator,legacy,RSUD_33,RSUD_33,Sector for residential long-term rehabilitation of alcohol use disorders,,,pending_verification
+term,gho,indicator,legacy,RSUD_38,RSUD_38,Sector for residential long-term rehabilitation of drug use disorders,,,pending_verification
+term,gho,indicator,legacy,RSUD_47,RSUD_47,"Length of stay for inpatient short-term treatment, days",,,pending_verification
+term,gho,indicator,legacy,RSUD_48,RSUD_48,"Length of stay for inpatient long-term residential treatment, days",,,pending_verification
+term,sdg,indicator,unsdg,2.5.1,2.5.1,Number of (a) plant and (b) animal genetic resources for food and agriculture secured in either medium- or long-term conservation facilities,,,pending_verification
+term,sdg,series,unsdg,AG_LND_FRSTMGT,15.2.1,Proportion of forest area with a long-term management plan (%),,,pending_verification
+term,sdg,series,unsdg,EN_LGHG_STR,13.2.1,Number of countries with long-term low greenhouse gas emission development strategies (Number),,,pending_verification
+term,sdg,series,unsdg,EN_LGHG_STR_DV,13.b.1,Number of least developed countries and small island developing States with long-term low greenhouse gas emission development strategies (Number),,,pending_verification
+term,sdg,series,unsdg,FI_FSI_FSLS,10.5.1,Liquid assets to short term liabilities (%),,,pending_verification
+terms,gho,indicator,legacy,W18_misleading_terms_A,W18_misleading_terms_A,Ban on deceitful terms on cigarette packaging,,,pending_verification
+terms,gho,indicator,legacy,W18_misleading_terms_B,W18_misleading_terms_B,Ban on deceitful terms on other smoked tobacco packaging,,,pending_verification
+terms,gho,indicator,legacy,W18_misleading_terms_C,W18_misleading_terms_C,Ban on deceitful terms on smokeless tobacco packaging,,,pending_verification
+terms,gho,indicator,legacy,W19_colours_numbers_A,W19_colours_numbers_A,Cigarette packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,,,pending_verification
+terms,gho,indicator,legacy,W19_colours_numbers_B,W19_colours_numbers_B,Other smoked tobacco packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,,,pending_verification
+terms,gho,indicator,legacy,W19_colours_numbers_C,W19_colours_numbers_C,Smokeless tobacco packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,,,pending_verification
+terms,sdg,indicator,unsdg,7.3.1,7.3.1,Energy intensity measured in terms of primary energy and GDP,,,pending_verification
+terrestrial,gho,indicator,xmart,2022_AH_4.11,2022_AH_4.11,Optimizing antimicrobial use in terrestrial animal health,,,pending_verification
+terrestrial,gho,indicator,xmart,2022_AH_4.5a,2022_AH_4.5a,National monitoring system for antimicrobials intended to be used in animals (terrestrial and aquatic) (sales/use),,,pending_verification

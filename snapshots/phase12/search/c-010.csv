@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+carers,gho,indicator,legacy,GDO_q12x2x1x1_5PRV,GDO_q12x2x1x1_5PRV,Majority provider of information on financial benefits/social protection for dementia carers (Private sector),,,pending_verification
+carers,gho,indicator,legacy,GDO_q12x2x1x1_5PUB,GDO_q12x2x1x1_5PUB,Majority provider of information on financial benefits/social protection for dementia carers (Public sector),,,pending_verification
+carers,gho,indicator,legacy,GDO_q12x2x1x3,GDO_q12x2x1x3,Estimated number of dementia carers receiving training and education,,,pending_verification
+carers,gho,indicator,legacy,GDO_q12x2x2x3,GDO_q12x2x2x3,Estimated number of dementia carers receiving psycho-social supports,,,pending_verification
+carers,gho,indicator,legacy,GDO_q12x2x3x3,GDO_q12x2x3x3,Estimated number of dementia carers receiving respite care,,,pending_verification
+carers,gho,indicator,legacy,GDO_q12x2x4x3,GDO_q12x2x4x3,Estimated number of dementia carers receiving information on legal rights,,,pending_verification
+carers,gho,indicator,legacy,GDO_q12x2x5x3,GDO_q12x2x5x3,Estimated number of dementia carers receiving financial benefits/social protection,,,pending_verification
+carers,gho,indicator,legacy,GDO_q2x5_5,GDO_q2x5_5,Inclusion of support for dementia carers and families as a specific action of the dementia plan,,,pending_verification
+carers,gho,indicator,legacy,GDO_q3x4_3,GDO_q3x4_3,Existence of legislation to end discrimination against carers of people with dementia,,,pending_verification
+carers,gho,indicator,legacy,GDO_q4x2_5,GDO_q4x2_5,Existence of standards/ guidelines/ protocols for treatment and support of carers and families of people with dementia,,,pending_verification
+caries,ghe,cause,xmart,1480,1480,Dental caries,,,pending_verification
+caries,gho,indicator,legacy,ORALHEALTH_UNTREATEDCARIESDECIDUOUS,ORALHEALTH_UNTREATEDCARIESDECIDUOUS,Prevalence of untreated caries of deciduous teeth in children 1-9 years (%),,,pending_verification
+caries,gho,indicator,legacy,ORALHEALTH_UNTREATEDCARIESPERMANENT,ORALHEALTH_UNTREATEDCARIESPERMANENT,Prevalence of untreated caries of permanent teeth in people 5+ years (%),,,pending_verification
+carried,gho,indicator,legacy,DEVICES17,DEVICES17,Procurement of medical devices carried out at the national level,,,pending_verification
+carriers,gho,indicator,legacy,HEPB_HBSAG_CARRIER,HEPB_HBSAG_CARRIER,Hepatitis B surface antigen (HBsAG) carriers (per 100 000 population),,,pending_verification
+cascade,gho,indicator,xmart,HBV_TEST_AND_TREAT_CASCADE_VOLTRON,HBV_TEST_AND_TREAT_CASCADE_VOLTRON,Hepatitis testing and treatment cascade (number),,,pending_verification
+cascade,gho,indicator,xmart,TB_ppm_rr_cascade_num,TB_ppm_rr_cascade_num,Cascade of care for RR-TB (PPM),,,pending_verification
+cascade,gho,indicator,xmart,TB_rr_care_cascade_num,TB_rr_care_cascade_num,Cascade of care for RR-TB,,,pending_verification
+case,gho,indicator,xmart,2022_EV_6.1.17,2022_EV_6.1.17,"Have risk assessments been conducted? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+case,gho,indicator,xmart,2022_EV_6.2.17,2022_EV_6.2.17,"Are there legislation and/or regulation and policies to mitigate risks? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+case,gho,indicator,legacy,CHOLERA_0000000003,CHOLERA_0000000003,Cholera case fatality rate,,,pending_verification
+case,gho,indicator,xmart,CH_40,CH_40,National policy/guideline on integrated community case management,,,pending_verification
+case,gho,indicator,xmart,COVID_CASES_COUNTRIES_REPORTING,COVID_CASES_COUNTRIES_REPORTING,Number of countries reporting COVID-19 case data to WHO (time series),,,pending_verification
+case,gho,indicator,legacy,FOODBORNE_DALY_CASE,FOODBORNE_DALY_CASE,Foodborne disability-adjusted life years per case,,,pending_verification
+case,gho,indicator,legacy,FOODBORNE_DALY_CASE_GE5,FOODBORNE_DALY_CASE_GE5,"Foodborne disability-adjusted life years per case, aged 5 years and above",,,pending_verification
+case,gho,indicator,legacy,FOODBORNE_DALY_CASE_LT5,FOODBORNE_DALY_CASE_LT5,"Foodborne disability-adjusted life years per case, aged less than 5 years",,,pending_verification
+case,gho,indicator,legacy,FOODBORNE_DALY_CASE_TOTAL,FOODBORNE_DALY_CASE_TOTAL,"Foodborne disability-adjusted life years per case, all ages",,,pending_verification
+case,gho,indicator,legacy,FOODBORNE_DTH_CASE,FOODBORNE_DTH_CASE,Foodborne deaths per case,,,pending_verification
+case,gho,indicator,legacy,FOODBORNE_YLD_CASE,FOODBORNE_YLD_CASE,Foodborne years lived with disability per case,,,pending_verification
+case,gho,indicator,legacy,FOODBORNE_YLD_CASE_GE5,FOODBORNE_YLD_CASE_GE5,"Foodborne years lived with disability per case, aged 5 years and above",,,pending_verification
+case,gho,indicator,legacy,FOODBORNE_YLD_CASE_LT5,FOODBORNE_YLD_CASE_LT5,"Foodborne years lived with disability per case, aged less than 5 years",,,pending_verification
+case,gho,indicator,legacy,FOODBORNE_YLD_CASE_TOTAL,FOODBORNE_YLD_CASE_TOTAL,"Foodborne years lived with disability per case, all ages",,,pending_verification
+case,gho,indicator,legacy,FOODBORNE_YLL_CASE,FOODBORNE_YLL_CASE,Foodborne years of life lost per case,,,pending_verification
+case,gho,indicator,legacy,FOODBORNE_YLL_CASE_GE5,FOODBORNE_YLL_CASE_GE5,"Foodborne years of life lost per case, aged 5 years and above",,,pending_verification
+case,gho,indicator,legacy,FOODBORNE_YLL_CASE_LT5,FOODBORNE_YLL_CASE_LT5,"Foodborne years of life lost per case, aged less than 5 years",,,pending_verification
+case,gho,indicator,legacy,FOODBORNE_YLL_CASE_TOTAL,FOODBORNE_YLL_CASE_TOTAL,"Foodborne years of life lost per case, all ages",,,pending_verification
+case,gho,indicator,legacy,MDG_0000000030,MDG_0000000030,Smear-positive tuberculosis case-detection rate (%),,,pending_verification
+case,gho,indicator,xmart,MERS_CASES_CUM_CASE_TYPE,MERS_CASES_CUM_CASE_TYPE,MERS Cases by case type (Cumulative),,,pending_verification
+case,gho,indicator,xmart,MERS_CFR,MERS_CFR,MERS Case Fatality Rate,,,pending_verification
+case,gho,indicator,xmart,MERS_CFR_COM,MERS_CFR_COM,MERS Case Fatality Rate (Comorbidities),,,pending_verification
+case,gho,indicator,xmart,MERS_CFR_ICU,MERS_CFR_ICU,MERS Case Fatality Rate (ICU),,,pending_verification
+case,gho,indicator,legacy,NTD_LEPR13,NTD_LEPR13,New leprosy child case detection rate (less than 15 years of age) per 1 000 000 child population,,,pending_verification
+case,gho,indicator,legacy,NTD_LEPR2,NTD_LEPR2,New leprosy case detection rate per 1 000 000 population,,,pending_verification
+case,gho,indicator,xmart,TB_adm1_enrol_tx_prct,TB_adm1_enrol_tx_prct,Percentage of people diagnosed with TB and registered as a TB case who started on TB treatment,,,pending_verification
+case,gho,indicator,xmart,TB_ppm_prct,TB_ppm_prct,Contribution of public-private mix and public-public mix initiatives to case notifications of people diagnosed with TB (%),,,pending_verification
+case,gho,indicator,xmart,TB_ppm_prevtx_prct,TB_ppm_prevtx_prct,"Percentage of household contacts (or all close contacts) of a positive TB case who were started on TB preventive treatment, out of those eligible",,,pending_verification
+case,gho,indicator,xmart,TB_sb_cngbcptb_prct,TB_sb_cngbcptb_prct,Year-to-year change in the case notification rate for new bacteriologically confirmed TB,,,pending_verification
+case,gho,indicator,xmart,TB_sb_cngtbrate_prct,TB_sb_cngtbrate_prct,Year-to-year change in the case notification rate for all forms of TB (new episode: new and recurrent),,,pending_verification
+case,sdg,series,unsdg,VC_VAW_MTUHRAN,16.10.1,"Countries with at least one verified case of killings of human rights defenders, journalists, and trade unionists (1 = YES, 0 = NO)",,,pending_verification
+case,sdg,series,unsdg,VC_VOC_ENFDISN,16.10.1,"Countries with at least one verified case of enforced disappearance of human rights defenders, journalists, and trade unionists (1 = YES, 0 = NO)",,,pending_verification
+casecs,gho,indicator,legacy,CaseCS,CaseCS,"Congenital syphilis number of cases, reported",,,pending_verification
+cases,gho,indicator,xmart,CASES_90D,CASES_90D,MERS Cases (Last 90 days),,,pending_verification
+cases,gho,indicator,legacy,CHOLERA_0000000001,CHOLERA_0000000001,Number of reported cases of cholera,,,pending_verification
+cases,gho,indicator,xmart,COVID_CASES_CONFIRMED_CUMULATIVE,COVID_CASES_CONFIRMED_CUMULATIVE,Number of COVID-19 cases reported to WHO (cumulative total),,,pending_verification
+cases,gho,indicator,xmart,COVID_CASES_CONFIRMED_CUMULATIVE_PER_100K,COVID_CASES_CONFIRMED_CUMULATIVE_PER_100K,COVID-19 cases reported to WHO per 100 000 population (cumulative total),,,pending_verification
+cases,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW,COVID_CASES_CONFIRMED_NEW,Number of COVID-19 cases reported to WHO,,,pending_verification
+cases,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_EPIWEEK,COVID_CASES_CONFIRMED_NEW_EPIWEEK,Number of weekly COVID-19 cases reported to WHO,,,pending_verification
+cases,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_EPIWEEK_PER_100K,COVID_CASES_CONFIRMED_NEW_EPIWEEK_PER_100K,Weekly COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+cases,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS,Number of COVID-19 cases reported to WHO,,,pending_verification
+cases,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS_PER_100K,COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+cases,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS,Number of COVID-19 cases reported to WHO,,,pending_verification
+cases,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+cases,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS,Number of New COVID-19 cases (in the previous 28 days),,,pending_verification
+cases,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,Number of New COVID-19 cases (in the previous 28 days per 100 000 population),,,pending_verification
+cases,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_28DAYS,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_28DAYS,Percentage change in the new COVID-19 cases (in the last 28 days),,,pending_verification
+cases,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS,Percentage change in the newly COVID-19 cases (in the last 7 days),,,pending_verification

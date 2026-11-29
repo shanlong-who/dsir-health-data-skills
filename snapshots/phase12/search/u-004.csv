@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+unemployed,gho,indicator,xmart,TB_pcs_unemployed_prct,TB_pcs_unemployed_prct,Proportion of TB patients who were unemployed before TB and during TB episode,,,pending_verification
+unemployed,sdg,indicator,unsdg,1.3.1,1.3.1,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",,,pending_verification
+unemployed,sdg,series,unsdg,SI_COV_UEMP,1.3.1,"[ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",,,pending_verification
+unemployment,sdg,indicator,unsdg,8.5.2,8.5.2,"Unemployment rate, by sex, age and persons with disabilities",,,pending_verification
+unemployment,sdg,series,unsdg,SI_COV_UEMP,1.3.1,"[ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",,,pending_verification
+unemployment,sdg,series,unsdg,SL_TLF_UEM,8.5.2,"Unemployment rate, by sex and age - 13th ICLS (%)",,,pending_verification
+unemployment,sdg,series,unsdg,SL_TLF_UEMDIS,8.5.2,"Unemployment rate, by sex and disability - 13th ICLS (%)",,,pending_verification
+unemployment,sdg,series,unsdg,SL_TLF_UEMDIS_19ICLS,8.5.2,"Unemployment rate, by sex and disability - 19th ICLS (%)",,,pending_verification
+unemployment,sdg,series,unsdg,SL_TLF_UEM_19ICLS,8.5.2,"Unemployment rate, by sex and age - 19th ICLS (%)",,,pending_verification
+unhealthy,gho,indicator,legacy,NCD_CCS_DIET_SVY,NCD_CCS_DIET_SVY,"Has conducted a recent, national adult risk factor survey covering unhealthy diet",,,pending_verification
+unhealthy,gho,indicator,legacy,NCD_CCS_DietPlan,NCD_CCS_DietPlan,Existence of operational policy/strategy/action plan to reduce unhealthy diet related to NCDs,,,pending_verification
+unicameral,sdg,series,unsdg,SG_DMK_PARLCC_LC,16.7.1,"Number of chairs of permanent committees, by age sex and focus of the committee, Lower Chamber or Unicameral",,,pending_verification
+unicameral,sdg,series,unsdg,SG_DMK_PARLMP_LC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+unicameral,sdg,series,unsdg,SG_DMK_PARLSP_LC,16.7.1,"Number of speakers in parliament, by age and sex , Lower Chamber or Unicameral",,,pending_verification
+unicameral,sdg,series,unsdg,SG_DMK_PARLYTHN_LC,16.7.1,"Number of youth in parliament, Lower Chamber or Unicameral (Number)",,,pending_verification
+unicameral,sdg,series,unsdg,SG_DMK_PARLYTHP_LC,16.7.1,"Proportion of youth in parliament, Lower Chamber or Unicameral (%)",,,pending_verification
+unicameral,sdg,series,unsdg,SG_DMK_PARLYTHR_LC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+unicef_ors,gho,indicator,legacy,UNICEF_ORS,UNICEF_ORS,Children aged <5 years with diarrhoea receiving ORS (%),,,pending_verification
+unicef_pncmother,gho,indicator,legacy,UNICEF_PNCMOTHER,UNICEF_PNCMOTHER,Women age 15-49 years who received a health check within 2 days after delivery of their most recent live birth in the last 2 years (%),,,pending_verification
+unicef_pncmother?,gho,indicator,xmart,UNICEF_PNCMOTHER?,UNICEF_PNCMOTHER?,Proportion of mothers who had postnatal contact with a health provider within 2 days of delivery,,,pending_verification
+unicef_pncnewborn,gho,indicator,legacy,UNICEF_PNCNEWBORN,UNICEF_PNCNEWBORN,Proportion of newborns who have postnatal contact with a health provider within 2 days of delivery (%),,,pending_verification
+uniform,gho,indicator,legacy,R_excise_uniform_varied,R_excise_uniform_varied,Tax structure: Uniform excise tax,,,pending_verification
+uniform,gho,indicator,legacy,TAXBEV_EXCISE_UNIFORMTIERED_ALCOHOLIC,TAXBEV_EXCISE_UNIFORMTIERED_ALCOHOLIC,Uniform or tiered excise tax system applied on alcoholic beverage,,,pending_verification
+uniform,gho,indicator,legacy,TAXBEV_EXCISE_UNIFORMTIERED_NONALCOHOLIC,TAXBEV_EXCISE_UNIFORMTIERED_NONALCOHOLIC,Uniform or tiered excise tax system applied on non-alcoholic beverage,,,pending_verification
+uninfected,gho,indicator,xmart,SDGHIV,SDGHIV,New HIV infections (per 1000 uninfected population),,,pending_verification
+uninfected,gho,indicator,legacy,SDGHIV,SDGHIV,New HIV infections (per 1000 uninfected population),,,pending_verification
+uninfected,gho,indicator,legacy,SDGHIV1524,SDGHIV1524,New HIV infections among adults 15-24 years old (per 1000 uninfected population),,,pending_verification
+uninfected,sdg,indicator,unsdg,3.3.1,3.3.1,"Number of new HIV infections per 1,000 uninfected population, by sex, age and key populations",,,pending_verification
+uninfected,sdg,series,unsdg,SH_HIV_INCD,3.3.1,"Number of new HIV infections per 1,000 uninfected population, by sex and age (per 1,000 uninfected population)",,,pending_verification
+unintended,gho,indicator,legacy,SRH_PREGNANCY_UNINTENDED_RATE,SRH_PREGNANCY_UNINTENDED_RATE,Unintended pregnancy rate (model-estimated),,,pending_verification
+unintentional,ghe,cause,xmart,1520,1520,Unintentional injuries,,,pending_verification
+unintentional,ghe,cause,xmart,1590,1590,Other unintentional injuries,,,pending_verification
+unintentional,gho,indicator,legacy,SA_0000001435,SA_0000001435,"Age-standardized DALYs, other unintentional injuries, per 100,000",,,pending_verification
+unintentional,gho,indicator,legacy,SA_0000001454,SA_0000001454,"Age-standardized death rates, other unintentional injuries, per 100,000",,,pending_verification
+unintentional,gho,indicator,xmart,SDGPOISON,SDGPOISON,Mortality rate from unintentional poisoning (per 100 000 population),,,pending_verification
+unintentional,gho,indicator,legacy,SDGPOISON,SDGPOISON,Mortality rate attributed to unintentional poisoning (per 100 000 population),,,pending_verification
+unintentional,sdg,indicator,unsdg,3.9.3,3.9.3,Mortality rate attributed to unintentional poisoning,,,pending_verification
+unintentional,sdg,series,unsdg,SH_STA_POISN,3.9.3,"Mortality rate attributed to unintentional poisonings, by sex (deaths per 100,000 population)",,,pending_verification
+union,gho,indicator,legacy,SP_DYN_MRBF15,SP_DYN_MRBF15,Proportion of women aged 20-24 years who were married or in a union by age 15 (%),,,pending_verification
+union,gho,indicator,legacy,SP_DYN_MRBF18,SP_DYN_MRBF18,Proportion of women aged 20-24 years who were married or in a union by age 18 (%),,,pending_verification
+union,gho,indicator,xmart,WCAH_POWMIU,WCAH_POWMIU,Percentage of women aged 20-24 who were married or in a union before age 15 and before age 18 (SDG 5.3.1),,,pending_verification
+union,gho,indicator,xmart,WCAH_POWMIU_15,WCAH_POWMIU_15,Proportion of women aged 20-24 years who were married or in a union before age 15 (SDG 5.3.1),,,pending_verification
+union,gho,indicator,xmart,WCAH_POWMIU_18,WCAH_POWMIU_18,Proportion of women aged 20-24 years who were married or in a union before age 18 (SDG 5.3.1),,,pending_verification
+union,sdg,indicator,unsdg,5.3.1,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 15 and before age 18,,,pending_verification
+union,sdg,series,unsdg,SP_DYN_MRBF15,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 15 (%),,,pending_verification
+union,sdg,series,unsdg,SP_DYN_MRBF18,5.3.1,Proportion of women aged 20-24 years who were married or in a union before age 18 (%),,,pending_verification
+unionists,sdg,indicator,unsdg,16.10.1,16.10.1,"Number of verified cases of killing, kidnapping, enforced disappearance, arbitrary detention and torture of journalists, associated media personnel, trade unionists and human rights advocates in the previous 12 months",,,pending_verification
+unionists,sdg,series,unsdg,VC_VAW_MTUHRA,16.10.1,"Number of cases of killings of human rights defenders, journalists and trade unionists",,,pending_verification
+unionists,sdg,series,unsdg,VC_VAW_MTUHRAN,16.10.1,"Countries with at least one verified case of killings of human rights defenders, journalists, and trade unionists (1 = YES, 0 = NO)",,,pending_verification
+unionists,sdg,series,unsdg,VC_VOC_ENFDIS,16.10.1,"Number of cases of enforced disappearance of human rights defenders, journalists and trade unionists (Number)",,,pending_verification
+unionists,sdg,series,unsdg,VC_VOC_ENFDISN,16.10.1,"Countries with at least one verified case of enforced disappearance of human rights defenders, journalists, and trade unionists (1 = YES, 0 = NO)",,,pending_verification
+unique,gho,indicator,legacy,R_admin_identifier_track_and_trace,R_admin_identifier_track_and_trace,Tobacco tax administration: Marking/unique identifier contains data for track and tracing purposes,,,pending_verification
+unique,gho,indicator,legacy,R_admin_unique_identifier,R_admin_unique_identifier,Tobacco tax administration: Unique identifier,,,pending_verification
+unit,gho,indicator,legacy,DEVICES16,DEVICES16,Unit in the Ministry of Health responsible for the management of medical devices,,,pending_verification
+unit,gho,indicator,legacy,DEVICES21,DEVICES21,Total density per million population: Telecobalt Unit,,,pending_verification
+unit,gho,indicator,legacy,DEVICES25,DEVICES25,"National Health Technology Assessment (HTA) unit including the assessment of medical devices, and diagnostics",,,pending_verification
+unit,gho,indicator,legacy,NCD_CCS_NCDUnit_Operational,NCD_CCS_NCDUnit_Operational,"Existence of an Operational Unit, Branch, or Dept. in Ministry of Health with responsibility for NCDs",,,pending_verification
+unit,gho,indicator,legacy,RSUD_100,RSUD_100,Government unit/official responsible for prevention for substance use,,,pending_verification
+unit,gho,indicator,legacy,RSUD_130,RSUD_130,Government unit/official responsible for treatment of substance use disorders,,,pending_verification
+unit,gho,indicator,legacy,RSUD_21,RSUD_21,Government unit for substance use disorder treatment,,,pending_verification
+unit,gho,indicator,legacy,RSUD_73,RSUD_73,Government unit for substance use disorder prevention,,,pending_verification
+unit,gho,indicator,legacy,SA_0000001650,SA_0000001650,"Standard drink measures, in grams per unit",,,pending_verification
+unit,gho,indicator,legacy,SA_0000001650_ARCHIVED,SA_0000001650_ARCHIVED,"Standard drink measures, in grams per unit",,,pending_verification
+unit,sdg,indicator,unsdg,12.c.1,12.c.1,Amount of fossil-fuel subsidies (production and consumption) per unit of GDP,,,pending_verification
+unit,sdg,indicator,unsdg,2.3.1,2.3.1,Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size,,,pending_verification

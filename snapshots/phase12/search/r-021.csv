@@ -1,0 +1,73 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+reported,gho,indicator,legacy,IR_ORGANOCHLORINE_EXTENT,IR_ORGANOCHLORINE_EXTENT,Percentage of sites for which organochlorine resistance was reported,,,pending_verification
+reported,gho,indicator,legacy,IR_ORGANOCHLORINE_PRESENCE,IR_ORGANOCHLORINE_PRESENCE,Organochlorine resistance reported for at least one site,,,pending_verification
+reported,gho,indicator,legacy,IR_ORGANOPHOSPHATE_EXTENT,IR_ORGANOPHOSPHATE_EXTENT,Percentage of sites for which organophosphate resistance was reported,,,pending_verification
+reported,gho,indicator,legacy,IR_ORGANOPHOSPHATE_PRESENCE,IR_ORGANOPHOSPHATE_PRESENCE,Organophosphate resistance reported for at least one site,,,pending_verification
+reported,gho,indicator,legacy,IR_PYRETHROID_EXTENT,IR_PYRETHROID_EXTENT,Percentage of sites for which pyrethroid resistance was reported,,,pending_verification
+reported,gho,indicator,legacy,IR_PYRETHROID_PRESENCE,IR_PYRETHROID_PRESENCE,Pyrethroid resistance reported for at least one site,,,pending_verification
+reported,gho,indicator,legacy,MALARIA001,MALARIA001,Malaria - number of reported deaths,,,pending_verification
+reported,gho,indicator,legacy,MDG_0000000032,MDG_0000000032,Maternal mortality ratio (per 100 000 live births) - Country reported estimates,,,pending_verification
+reported,gho,indicator,legacy,MENING_1,MENING_1,Number of suspected meningitis deaths reported,,,pending_verification
+reported,gho,indicator,legacy,MENING_2,MENING_2,Number of suspected meningitis cases reported,,,pending_verification
+reported,gho,indicator,legacy,NTCP_curr,NTCP_curr,Reported currency,,,pending_verification
+reported,gho,indicator,legacy,NTCP_govt_exp,NTCP_govt_exp,Annual budget for tobacco control in currency reported,,,pending_verification
+reported,gho,indicator,legacy,NTD_1,NTD_1,Number of new reported cases of Buruli ulcer,,,pending_verification
+reported,gho,indicator,legacy,NTD_4,NTD_4,Number of new reported cases of human African trypanosomiasis (T.b. gambiense),,,pending_verification
+reported,gho,indicator,legacy,NTD_5,NTD_5,Number of new reported cases of human African trypanosomiasis (T.b. rhodesiense),,,pending_verification
+reported,gho,indicator,legacy,NTD_BU_CONF,NTD_BU_CONF,"Buruli ulcer: reported confirmed cases of Buruli ulcer, number",,,pending_verification
+reported,gho,indicator,legacy,NTD_BU_SUSP,NTD_BU_SUSP,"Buruli ulcer: reported suspected cases of Buruli ulcer, number",,,pending_verification
+reported,gho,indicator,legacy,NTD_LEISHCNUM,NTD_LEISHCNUM,Number of cases of cutaneous leishmaniasis reported,,,pending_verification
+reported,gho,indicator,legacy,NTD_LEISHCNUM_IM,NTD_LEISHCNUM_IM,Number of imported cases of cutaneous leishmaniasis reported,,,pending_verification
+reported,gho,indicator,legacy,NTD_LEISHVNUM,NTD_LEISHVNUM,Number of cases of visceral leishmaniasis reported,,,pending_verification
+reported,gho,indicator,legacy,NTD_LEISHVNUM_IM,NTD_LEISHVNUM_IM,Number of imported cases of visceral leishmaniasis reported,,,pending_verification
+reported,gho,indicator,legacy,NTD_ONCTREAT,NTD_ONCTREAT,Reported number of individuals treated for onchocerciasis,,,pending_verification
+reported,gho,indicator,legacy,NTD_RAB2,NTD_RAB2,Reported number of human rabies deaths,,,pending_verification
+reported,gho,indicator,legacy,NTD_YAWSNUM,NTD_YAWSNUM,Number of cases of yaws reported,,,pending_verification
+reported,gho,indicator,legacy,NTD_YAWSNUM_CONF,NTD_YAWSNUM_CONF,Number of confirmed yaws cases reported,,,pending_verification
+reported,gho,indicator,legacy,NTD_YAWSNUM_SUSP,NTD_YAWSNUM_SUSP,Number of suspected yaws cases reported,,,pending_verification
+reported,gho,indicator,legacy,PercposANC,PercposANC,"Antenatal care attendees who were positive for syphilis (%), reported",,,pending_verification
+reported,gho,indicator,legacy,PerctestedANC,PerctestedANC,"Women accessing antenatal care (ANC) services who were tested for syphilis (%), reported",,,pending_verification
+reported,gho,indicator,legacy,PerctreatedANC,PerctreatedANC,"Antenatal care attendees positive for syphilis who received treatment (%), reported",,,pending_verification
+reported,gho,indicator,legacy,RSUD_410,RSUD_410,Reported treatment coverage for substance dependence,,,pending_verification
+reported,gho,indicator,legacy,R_Curr_lowest_cost,R_Curr_lowest_cost,Cheapest brand of cigarettes - currency reported,,,pending_verification
+reported,gho,indicator,legacy,R_Curr_mp,R_Curr_mp,Most sold brand of cigarettes - currency reported,,,pending_verification
+reported,gho,indicator,legacy,R_Curr_premium_cost,R_Curr_premium_cost,Premium brand of cigarettes - currency reported,,,pending_verification
+reported,gho,indicator,legacy,R_Price_lowest_cost_estimate,R_Price_lowest_cost_estimate,Cheapest brand of cigarettes - price in currency reported,,,pending_verification
+reported,gho,indicator,legacy,R_Price_mp_estimate,R_Price_mp_estimate,Most sold brand of cigarettes - price in currency reported,,,pending_verification
+reported,gho,indicator,legacy,R_Price_premium_estimate,R_Price_premium_estimate,Premium brand of cigarettes - price in currency reported,,,pending_verification
+reported,gho,indicator,legacy,R_earmarking,R_earmarking,Reported use of earmarked tobacco taxes,,,pending_verification
+reported,gho,indicator,legacy,RateCS,RateCS,"Congenital syphilis rate per 100 000 live births, reported",,,pending_verification
+reported,gho,indicator,xmart,SDGNTDTREATMENT,SDGNTDTREATMENT,Reported number of people requiring interventions against Neglected Tropical Diseases (NTDs),,,pending_verification
+reported,gho,indicator,legacy,SDGNTDTREATMENT,SDGNTDTREATMENT,Reported number of people requiring interventions against NTDs,,,pending_verification
+reported,gho,indicator,legacy,STI_CHLAMYDIA_CASES_NUM,STI_CHLAMYDIA_CASES_NUM,Reported cases of chlamydia (number),,,pending_verification
+reported,gho,indicator,legacy,STI_GONORRHEA_CASES_NUM,STI_GONORRHEA_CASES_NUM,Reported cases of gonorrhea (number),,,pending_verification
+reported,gho,indicator,legacy,STI_SYPHILIS_CASES_NUM,STI_SYPHILIS_CASES_NUM,Reported cases of syphilis (number),,,pending_verification
+reported,gho,indicator,legacy,STI_URETHRAL_CASES_NUM,STI_URETHRAL_CASES_NUM,Reported cases of urethral discharge among men (number),,,pending_verification
+reported,gho,indicator,xmart,TB_pcs_income_change_prct,TB_pcs_income_change_prct,Percent of change in self-reported household Income change before TB to during TB,,,pending_verification
+reported,gho,indicator,xmart,TB_pcs_income_hh_mean,TB_pcs_income_hh_mean,Mean self-reported monthly household income before and during TB episode,,,pending_verification
+reported,gho,indicator,legacy,TOBACCO_MPOWER_R_EARMARKED,TOBACCO_MPOWER_R_EARMARKED,Tobacco Raise taxes: Reported use of earmarked tobacco taxes,,,pending_verification
+reported,gho,indicator,legacy,VACCINEPREVENTABLE_WILDPOLIO,VACCINEPREVENTABLE_WILDPOLIO,Number of reported cases of poliomyelitis by wild poliovirus (WPV),,,pending_verification
+reported,gho,indicator,legacy,WHS3_40,WHS3_40,Cholera - number of reported cases,,,pending_verification
+reported,gho,indicator,legacy,WHS3_41,WHS3_41,Diphtheria - number of reported cases,,,pending_verification
+reported,gho,indicator,legacy,WHS3_42,WHS3_42,Japanese encephalitis - number of reported cases,,,pending_verification
+reported,gho,indicator,legacy,WHS3_43,WHS3_43,Pertussis - number of reported cases,,,pending_verification
+reported,gho,indicator,legacy,WHS3_46,WHS3_46,Total tetanus - number of reported cases,,,pending_verification
+reported,gho,indicator,legacy,WHS3_47,WHS3_47,Meningitis - number of reported cases,,,pending_verification
+reported,gho,indicator,legacy,WHS3_48,WHS3_48,Malaria - number of reported confirmed cases,,,pending_verification
+reported,gho,indicator,legacy,WHS3_49,WHS3_49,Poliomyelitis - number of reported cases,,,pending_verification
+reported,gho,indicator,legacy,WHS3_50,WHS3_50,Yellow fever - number of reported cases,,,pending_verification
+reported,gho,indicator,legacy,WHS3_51,WHS3_51,H5N1 influenza - number of reported cases,,,pending_verification
+reported,gho,indicator,legacy,WHS3_52,WHS3_52,Plague - number of reported cases,,,pending_verification
+reported,gho,indicator,legacy,WHS3_522,WHS3_522,Number of reported cases of tuberculosis,,,pending_verification
+reported,gho,indicator,legacy,WHS3_53,WHS3_53,Mumps - number of reported cases,,,pending_verification
+reported,gho,indicator,legacy,WHS3_54,WHS3_54,Number of reported cases of tuberculosis (DOTS),,,pending_verification
+reported,gho,indicator,legacy,WHS3_55,WHS3_55,Congenital Rubella Syndrome - number of reported cases,,,pending_verification
+reported,gho,indicator,legacy,WHS3_56,WHS3_56,Neonatal tetanus - number of reported cases,,,pending_verification
+reported,gho,indicator,legacy,WHS3_57,WHS3_57,Rubella - number of reported cases,,,pending_verification
+reported,gho,indicator,legacy,WHS3_62,WHS3_62,Measles - number of reported cases,,,pending_verification
+reported,sdg,indicator,unsdg,15.9.1,15.9.1,"(a) Number of countries that have established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans and the progress reported towards these targets; and (b) integration of biodiversity into national accounting and reporting systems, defined as implementation of the System of Environmental-Economic Accounting",,,pending_verification
+reported,sdg,indicator,unsdg,16.3.1,16.3.1,"Proportion of victims of (a) physical, (b) psychological and/or (c) sexual violence in the previous 12 months who reported their victimization to competent authorities or other officially recognized conflict resolution mechanisms",,,pending_verification
+reported,sdg,series,unsdg,ER_CBD_ABSCLRHS,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported to the Access and Benefit-Sharing Clearing-House (1 = YES; 0 = NO)",,,pending_verification
+reported,sdg,series,unsdg,ER_CBD_ORSPGRFA,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported through the Online Reporting System on Compliance of the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO)",,,pending_verification
+reported,sdg,series,unsdg,ER_CBD_SMTA,15.6.1,Total reported number of Standard Material Transfer Agreements (SMTAs) transferring plant genetic resources for food and agriculture to the country (number),,,pending_verification
+reported,sdg,series,unsdg,SG_DSR_SFDRR,1.5.3,Number of countries that reported having a National DRR Strategy which is aligned to the Sendai Framework,,,pending_verification

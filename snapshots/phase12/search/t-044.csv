@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+two,gho,indicator,legacy,sba,sba,Births attended by skilled health personnel (in the two or three years preceding the survey) (%),,,pending_verification
+two,sdg,indicator,unsdg,16.3.3,16.3.3,"Proportion of the population who have experienced a dispute in the past two years and who accessed a formal or informal dispute resolution mechanism, by type of mechanism",,,pending_verification
+two,sdg,series,unsdg,ER_UNCLOS_IMPLE,14.c.1,Score for the implementation of UNCLOS and its two implementing agreements (%),,,pending_verification
+two,sdg,series,unsdg,ER_UNCLOS_RATACC,14.c.1,Score for the ratification of and accession to UNCLOS and its two implementing agreements (%),,,pending_verification
+two,sdg,series,unsdg,SP_DISP_RESOL,16.3.3,Proportion of the population who have experienced a dispute in the past two years who accessed a formal or informal dispute resolution mechanism (%),,,pending_verification
+tx,gho,indicator,legacy,LIFE_0000000034,LIFE_0000000034,Tx - person-years lived above age x,,,pending_verification
+tx,gho,indicator,xmart,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+tx,gho,indicator,legacy,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+tx,gho,indicator,xmart,TB_enrol_tx_prct,TB_enrol_tx_prct,TB_enrol_tx_prct,,,pending_verification
+tx,gho,indicator,xmart,TB_ppm_enrol_tx_num,TB_ppm_enrol_tx_num,TB_ppm_enrol_tx_num,,,pending_verification
+tx,gho,indicator,xmart,TB_ppm_enrol_tx_prct,TB_ppm_enrol_tx_prct,TB_ppm_enrol_tx_prct,,,pending_verification
+tx_exp_gbmrch,sdg,series,unsdg,TX_EXP_GBMRCH,17.11.1,Developing countries’ and least developed countries’ share of global merchandise exports (%),,,pending_verification
+tx_exp_gbsvr,sdg,series,unsdg,TX_EXP_GBSVR,17.11.1,Developing countries’ and least developed countries’ share of global services exports (%),,,pending_verification
+tx_imp_gbmrch,sdg,series,unsdg,TX_IMP_GBMRCH,17.11.1,Developing countries’ and least developed countries’ share of global merchandise imports (%),,,pending_verification
+tx_imp_gbsvr,sdg,series,unsdg,TX_IMP_GBSVR,17.11.1,Developing countries’ and least developed countries’ share of global services imports (%),,,pending_verification
+type,gho,indicator,xmart,AGE_ABUSE,AGE_ABUSE,Proportion of older people who experienced any type of abuse (SDG 16.1.3),,,pending_verification
+type,gho,indicator,legacy,CARE_SEEK,CARE_SEEK,Care-seeking by type of patient and source of care (%) (see CARE_SOURCE),,,pending_verification
+type,gho,indicator,legacy,CARE_SOURCE,CARE_SOURCE,Care-seeking by type of patient and source of care (%),,,pending_verification
+type,gho,indicator,legacy,DEVICES13,DEVICES13,Type of nomenclature system,,,pending_verification
+type,gho,indicator,xmart,MERS_CASES_CUM_CASE_TYPE,MERS_CASES_CUM_CASE_TYPE,MERS Cases by case type (Cumulative),,,pending_verification
+type,gho,indicator,legacy,NCD_CCS_cervicalcancerpgmtype,NCD_CCS_cervicalcancerpgmtype,Type of national cervical cancer screening program,,,pending_verification
+type,gho,indicator,xmart,PHE_HHAIR_POP_CATEGORY_FUELS,PHE_HHAIR_POP_CATEGORY_FUELS,"Population with primary reliance on fuels and technologies for cooking, by fuel type (in millions)",,,pending_verification
+type,gho,indicator,legacy,PHE_HHAIR_POP_CATEGORY_FUELS,PHE_HHAIR_POP_CATEGORY_FUELS,"Population with primary reliance on fuels and technologies for cooking, by fuel type (in millions)",,,pending_verification
+type,gho,indicator,xmart,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,"Proportion of population with primary reliance on fuels and technologies for cooking, by fuel type (%)",,,pending_verification
+type,gho,indicator,legacy,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,PHE_HHAIR_PROP_POP_CATEGORY_FUELS,"Proportion of population with primary reliance on fuels and technologies for cooking, by fuel type (%)",,,pending_verification
+type,gho,indicator,legacy,RS_246,RS_246,Distribution of road traffic deaths by type of road user (%),,,pending_verification
+type,gho,indicator,legacy,R_excise_type,R_excise_type,Tax structure: Type of excise tax applied,,,pending_verification
+type,gho,indicator,legacy,R_type_variant,R_type_variant,Most sold brand of other tobacco type,,,pending_verification
+type,gho,indicator,legacy,SA_0000001398,SA_0000001398,"Alcohol, consumption of pure alcohol by type of beverage (%)",,,pending_verification
+type,gho,indicator,legacy,SA_0000001398_ARCHIVED,SA_0000001398_ARCHIVED,"Alcohol, consumption of pure alcohol by type of beverage (%)",,,pending_verification
+type,gho,indicator,legacy,SA_0000001400,SA_0000001400,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), by beverage type",,,pending_verification
+type,gho,indicator,legacy,SDG_SH_DTH_RNCOM,SDG_SH_DTH_RNCOM,"Number of deaths attributed to non-communicable diseases, by type of disease and sex",,,pending_verification
+type,gho,indicator,legacy,TAXBEV_EXCISE_TYPE,TAXBEV_EXCISE_TYPE,Type of excise tax applied on beverage,,,pending_verification
+type,gho,indicator,legacy,TAXBEV_MOSTSOLDSPIRIT,TAXBEV_MOSTSOLDSPIRIT,Most sold type of spirit,,,pending_verification
+type,gho,indicator,xmart,TB_is_risk_factors_or,TB_is_risk_factors_or,"Risk factors associated with under-reporting, including age, HIV status, sex, site of disease, bacteriological confirmation and type of provider",,,pending_verification
+type,gho,indicator,legacy,WCO_FUNDING_TYPE_STRATEGY_PER100,WCO_FUNDING_TYPE_STRATEGY_PER100,Funds available per type of country office by Strategy (%),,,pending_verification
+type,gho,indicator,legacy,WCO_TYPEOFSTAFF_CO_PER100,WCO_TYPEOFSTAFF_CO_PER100,"Type of staff in country office, according to WCO typology (%)",,,pending_verification
+type,gho,indicator,xmart,carep,carep,"Children aged < 5 years with pneumonia symptoms taken to a health facility (%) (by wealth quintile, age group, sex, educational level, resistence- area type)",,,pending_verification
+type,sdg,indicator,unsdg,1.4.2,1.4.2,"Proportion of total adult population with secure tenure rights to land, (a) with legally recognized documentation, and (b) who perceive their rights to land as secure, by sex and type of tenure",,,pending_verification
+type,sdg,indicator,unsdg,11.4.1,11.4.1,"Total per capita expenditure on the preservation, protection and conservation of all cultural and natural heritage, by source of funding (public, private), type of heritage (cultural, natural) and level of government (national, regional, and local/municipal)",,,pending_verification
+type,sdg,indicator,unsdg,12.4.2,12.4.2,"(a) Hazardous waste generated per capita; and (b) proportion of hazardous waste treated, by type of treatment",,,pending_verification
+type,sdg,indicator,unsdg,15.1.2,15.1.2,"Proportion of important sites for terrestrial and freshwater biodiversity that are covered by protected areas, by ecosystem type",,,pending_verification
+type,sdg,indicator,unsdg,16.3.3,16.3.3,"Proportion of the population who have experienced a dispute in the past two years and who accessed a formal or informal dispute resolution mechanism, by type of mechanism",,,pending_verification
+type,sdg,indicator,unsdg,2.2.2,2.2.2,"Prevalence of malnutrition (weight for height >+2 or <-2 standard deviation from the median of the WHO Child Growth Standards) among children under 5 years of age, by type (wasting and overweight)",,,pending_verification
+type,sdg,indicator,unsdg,4.4.1,4.4.1,"Proportion of youth and adults with information and communications technology (ICT) skills, by type of skill",,,pending_verification
+type,sdg,indicator,unsdg,4.a.1,4.a.1,"Proportion of schools offering basic services, by type of service",,,pending_verification
+type,sdg,indicator,unsdg,5.a.1,5.a.1,"(a) Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex; and (b) share of women among owners or rights-bearers of agricultural land, by type of tenure",,,pending_verification
+type,sdg,series,unsdg,AG_FPA_COMM,2.c.1,"Indicator of Food Price Anomalies (IFPA), by type of product",,,pending_verification
+type,sdg,series,unsdg,DC_FIN_CLIMB,13.a.1,"Climate-specific financial support provided via bilateral, regional and other channels, by type of support (Billions of current United States dollars)",,,pending_verification
+type,sdg,series,unsdg,DC_FIN_CLIMM,13.a.1,"Climate-specific financial support provided via multilateral channels, by type of support (Billions of current United States dollars)",,,pending_verification
+type,sdg,series,unsdg,EN_HAZ_TREATV,12.4.2,"Hazardous waste treated, by type of treatment (Tonnes)",,,pending_verification
+type,sdg,series,unsdg,EN_MAT_DOMCMPC,8.4.2,"Domestic material consumption per capita, by type of raw material (tonnes)",,,pending_verification
+type,sdg,series,unsdg,EN_MAT_DOMCMPC,12.2.2,"Domestic material consumption per capita, by type of raw material (tonnes)",,,pending_verification
+type,sdg,series,unsdg,EN_MAT_DOMCMPG,8.4.2,"Domestic material consumption per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollars)",,,pending_verification
+type,sdg,series,unsdg,EN_MAT_DOMCMPG,12.2.2,"Domestic material consumption per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollars)",,,pending_verification
+type,sdg,series,unsdg,EN_MAT_DOMCMPT,8.4.2,"Domestic material consumption, by type of raw material (tonnes)",,,pending_verification
+type,sdg,series,unsdg,EN_MAT_DOMCMPT,12.2.2,"Domestic material consumption, by type of raw material (tonnes)",,,pending_verification
+type,sdg,series,unsdg,EN_MAT_FTPRPC,8.4.1,"Material footprint per capita, by type of raw material (tonnes)",,,pending_verification
+type,sdg,series,unsdg,EN_MAT_FTPRPC,12.2.1,"Material footprint per capita, by type of raw material (tonnes)",,,pending_verification
+type,sdg,series,unsdg,EN_MAT_FTPRPG,8.4.1,"Material footprint per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollar)",,,pending_verification
+type,sdg,series,unsdg,EN_MAT_FTPRPG,12.2.1,"Material footprint per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollar)",,,pending_verification
+type,sdg,series,unsdg,EN_MAT_FTPRTN,8.4.1,"Material footprint, by type of raw material (tonnes)",,,pending_verification
+type,sdg,series,unsdg,EN_MAT_FTPRTN,12.2.1,"Material footprint, by type of raw material (tonnes)",,,pending_verification
+type,sdg,series,unsdg,EN_MWT_TREATR,12.4.2,"Proportion of municipal waste treated, by type of treatment (%)",,,pending_verification

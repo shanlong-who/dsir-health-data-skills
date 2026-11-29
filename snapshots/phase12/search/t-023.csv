@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+those,gho,indicator,legacy,TB_ps_prev_bc_100k_byagegroup,TB_ps_prev_bc_100k_byagegroup,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by age group",,,pending_verification
+those,gho,indicator,legacy,TB_ps_prev_bc_100k_byagegroup_sp,TB_ps_prev_bc_100k_byagegroup_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by age group",,,pending_verification
+those,gho,indicator,legacy,TB_ps_prev_bc_100k_bysex,TB_ps_prev_bc_100k_bysex,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by sex.",,,pending_verification
+those,gho,indicator,legacy,TB_ps_prev_bc_100k_bysex_sp,TB_ps_prev_bc_100k_bysex_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by sex.",,,pending_verification
+those,gho,indicator,legacy,TB_ps_prev_bc_100k_sp,TB_ps_prev_bc_100k_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+those,gho,indicator,xmart,TB_ps_prev_sp_100k,TB_ps_prev_sp_100k,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear-positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+those,sdg,indicator,unsdg,16.5.1,16.5.1,"Proportion of persons who had at least one contact with a public official and who paid a bribe to a public official, or were asked for a bribe by those public officials, during the previous 12 months",,,pending_verification
+those,sdg,indicator,unsdg,16.5.2,16.5.2,"Proportion of businesses that had at least one contact with a public official and that paid a bribe to a public official, or were asked for a bribe by those public officials during the previous 12 months",,,pending_verification
+thousands,gho,indicator,xmart,AGE_OVER60,AGE_OVER60,Number of persons aged over 60 years or over (thousands),,,pending_verification
+thousands,gho,indicator,xmart,BD_NOB,BD_NOB,Number of births (thousands),,,pending_verification
+thousands,gho,indicator,legacy,LBW_NUMBER,LBW_NUMBER,Low birth weight number (in thousands),,,pending_verification
+thousands,gho,indicator,legacy,NUTOVERWEIGHTNUM,NUTOVERWEIGHTNUM,"Overweight numbers among children under 5 years of age (thousands), model-based estimates",,,pending_verification
+thousands,gho,indicator,legacy,NUTRITION_ANAEMIA_CHILDREN_NUM,NUTRITION_ANAEMIA_CHILDREN_NUM,Number of children aged 6-59 months with anaemia (thousands),,,pending_verification
+thousands,gho,indicator,legacy,NUTRITION_ANAEMIA_NONPREGNANT_NUM,NUTRITION_ANAEMIA_NONPREGNANT_NUM,Number of non-pregnant women (aged 15-49 years) with anaemia (thousands),,,pending_verification
+thousands,gho,indicator,legacy,NUTRITION_ANAEMIA_PREGNANT_NUM,NUTRITION_ANAEMIA_PREGNANT_NUM,Number of pregnant women (aged 15-49 years) with anaemia (thousands),,,pending_verification
+thousands,gho,indicator,legacy,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_NUM,NUTRITION_ANAEMIA_REPRODUCTIVEAGE_NUM,Number of women of reproductive age (aged 15-49 years) with anaemia (thousands),,,pending_verification
+thousands,gho,indicator,legacy,NUTRITION_WH_2_NUM,NUTRITION_WH_2_NUM,"Wasting among children under 5 years of age (weight-for-height <-2 SD), number (in thousands), survey-based estimates",,,pending_verification
+thousands,gho,indicator,legacy,NUT_BF_EBF_NUMTH,NUT_BF_EBF_NUMTH,Exclusive breastfeeding under six months (in thousands),,,pending_verification
+thousands,gho,indicator,legacy,ORALHEALTH_DENOMINATOR_TTLPOP,ORALHEALTH_DENOMINATOR_TTLPOP,Total population in thousands (oral health),,,pending_verification
+thousands,gho,indicator,xmart,POP_ADL,POP_ADL,Adolescent population (thousands),,,pending_verification
+thousands,gho,indicator,xmart,POP_U5P,POP_U5P,Under-five population (thousands),,,pending_verification
+thousands,gho,indicator,xmart,POP_WRA,POP_WRA,Women of reproductive age (15-49 years) population (thousands),,,pending_verification
+thousands,gho,indicator,legacy,STI_CHLAMYDIA_INCIDENTCASES,STI_CHLAMYDIA_INCIDENTCASES,Incident cases of chlamydia in individuals (in thousands),,,pending_verification
+thousands,gho,indicator,legacy,STI_CHLAMYDIA_PREVALENTCASES,STI_CHLAMYDIA_PREVALENTCASES,Prevalent cases of chlamydia in individuals (in thousands),,,pending_verification
+thousands,gho,indicator,legacy,STI_GONORRHOEA_INCIDENTCASES,STI_GONORRHOEA_INCIDENTCASES,Incident cases of gonorrhoea in individuals (in thousands),,,pending_verification
+thousands,gho,indicator,legacy,STI_GONORRHOEA_PREVALENTCASES,STI_GONORRHOEA_PREVALENTCASES,Prevalent cases of gonorrhoea in individuals (in thousands),,,pending_verification
+thousands,gho,indicator,legacy,STI_SYPHILIS_INCIDENTCASES,STI_SYPHILIS_INCIDENTCASES,Incident cases of active syphilis in 15-49 year olds (in thousands),,,pending_verification
+thousands,gho,indicator,legacy,STI_SYPHILIS_PREVALENTCASES,STI_SYPHILIS_PREVALENTCASES,Prevalent cases of active syphilis (in thousands),,,pending_verification
+thousands,gho,indicator,legacy,STI_TRICHOMONIASIS_INCIDENTCASES,STI_TRICHOMONIASIS_INCIDENTCASES,Incident cases of trichomoniasis in individuals (in thousands),,,pending_verification
+thousands,gho,indicator,legacy,STI_TRICHOMONIASIS_PREVALENTCASES,STI_TRICHOMONIASIS_PREVALENTCASES,Prevalent cases of trichomoniasis in individuals (in thousands),,,pending_verification
+thousands,gho,indicator,legacy,WHS9_86,WHS9_86,Population (in thousands) total,,,pending_verification
+thousands,gho,indicator,xmart,WHS9_86?,WHS9_86?,Total population (thousands),,,pending_verification
+thousands,sdg,series,unsdg,AG_LND_FRSTCERT,15.2.1,Forest area certified under an independently verified certification scheme (thousands of hectares),,,pending_verification
+thousands,sdg,series,unsdg,AG_LND_FRSTN,15.1.1,Forest area (thousands of hectares),,,pending_verification
+thousands,sdg,series,unsdg,AG_LND_TOTL,15.1.1,Land area (thousands of hectares),,,pending_verification
+thousands,sdg,series,unsdg,AG_PRD_FIESMSN,2.1.2,Population in moderate or severe food insecurity (thousands of people),,,pending_verification
+thousands,sdg,series,unsdg,AG_PRD_FIESSN,2.1.2,Population in severe food insecurity (thousands of people),,,pending_verification
+thousands,sdg,series,unsdg,SH_STA_STNTN,2.2.1,Children moderately or severely stunted (thousands),,,pending_verification
+thousands,sdg,series,unsdg,SH_STA_WASTN,2.2.2,Children moderately or severely wasted (thousands),,,pending_verification
+thousands,sdg,series,unsdg,SN_STA_OVWGTN,2.2.2,Children moderately or severely overweight (thousands),,,pending_verification
+threat,sdg,series,unsdg,ER_IAS_NATBUD,15.8.1,"Countries with an allocation from the national budget to manage the threat of invasive alien species (1 = YES, 0 = NO)",,,pending_verification
+threat,sdg,series,unsdg,ER_IAS_NATBUDP,15.8.1,Proportion of countries with allocation from the national budget to manage the threat of invasive alien species (%),,,pending_verification
+three,gho,indicator,legacy,SA_0000001401,SA_0000001401,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+three,gho,indicator,legacy,SA_0000001401_ARCHIVED,SA_0000001401_ARCHIVED,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+three,gho,indicator,legacy,SA_0000001404,SA_0000001404,"Alcohol, drinkers only per capita (15+) consumption in litres of pure alcohol, three-year average",,,pending_verification
+three,gho,indicator,legacy,SA_0000001688,SA_0000001688,"Alcohol, total per capita (15+) consumption (in litres of pure alcohol) (SDG Indicator 3.5.2), three-year average",,,pending_verification
+three,gho,indicator,legacy,SA_0000001747,SA_0000001747,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+three,gho,indicator,legacy,SA_0000001747_ARCHIVED,SA_0000001747_ARCHIVED,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average with 95%CI",,,pending_verification
+three,gho,indicator,legacy,SA_0000001751,SA_0000001751,"Alcohol, average daily intake in grams among drinkers, three-year average",,,pending_verification
+three,gho,indicator,legacy,SA_0000001821,SA_0000001821,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+three,gho,indicator,legacy,SA_0000001823,SA_0000001823,"Alcohol, tourist consumption (in litres of pure alcohol), three-year average",,,pending_verification
+three,gho,indicator,legacy,SE_DEV_ONTRK,SE_DEV_ONTRK,"Children aged 36-59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development and learning (%)",,,pending_verification
+three,gho,indicator,legacy,anc4,anc4,Antenatal care coverage - at least four visits (in the two or three years preceding the survey) (%),,,pending_verification
+three,gho,indicator,legacy,csection,csection,Births by caesarean section (in the two or three years preceding the survey) (%),,,pending_verification
+three,gho,indicator,legacy,ebreast,ebreast,Early initiation of breastfeeding (in the two or three years preceding the survey) (%),,,pending_verification
+three,gho,indicator,legacy,overwgt3,overwgt3,Overweight prevalence in children aged <three years (%),,,pending_verification
+three,gho,indicator,legacy,pncall3,pncall3,Postnatal care visit within two days of birth (in the three years preceding the survey) (%),,,pending_verification
+three,gho,indicator,legacy,pnchome3,pnchome3,Postnatal care visit within two days of birth - born outside a health facility (in the three years preceding the survey) (%),,,pending_verification
+three,gho,indicator,legacy,sba,sba,Births attended by skilled health personnel (in the two or three years preceding the survey) (%),,,pending_verification
+three,sdg,series,unsdg,SE_DEV_ONTRK,4.2.1,"Proportion of children aged 36−59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development, and learning (% of children aged 36-59 months)",,,pending_verification
+thrombolytic,gho,indicator,legacy,NCD_CCS_thrombolytic,NCD_CCS_thrombolytic,General availability of thrombolytic therapy in the public health system,,,pending_verification
+through,gho,indicator,legacy,E9_compliance,E9_compliance,Compliance of ban on free distribution of tobacco products in the mail or through other means,,,pending_verification
+through,gho,indicator,legacy,E9_free_distrib,E9_free_distrib,Ban on free distribution of tobacco products in the mail or through other means,,,pending_verification

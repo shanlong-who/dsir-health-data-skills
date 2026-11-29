@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+mass,gho,indicator,legacy,Camp_nat,Camp_nat,At least one national mass media campaign ran during the survey period,,,pending_verification
+mass,gho,indicator,legacy,NCD_CCS_PA_MASS_PART,NCD_CCS_PA_MASS_PART,Implementation of a recent mass participation event,,,pending_verification
+mass,gho,indicator,legacy,TOBACCO_MPOWER_W3_MASSMEDIA,TOBACCO_MPOWER_W3_MASSMEDIA,Tobacco Warning: W3 anti-tobacco mass-media campaigns,,,pending_verification
+mass,gho,indicator,legacy,W-MM_Group,W-MM_Group,Anti-tobacco mass media campaigns,,,pending_verification
+material,sdg,indicator,unsdg,12.2.1,12.2.1,"Material footprint, material footprint per capita, and material footprint per GDP",,,pending_verification
+material,sdg,indicator,unsdg,12.2.2,12.2.2,"Domestic material consumption, domestic material consumption per capita, and domestic material consumption per GDP",,,pending_verification
+material,sdg,indicator,unsdg,12.5.1,12.5.1,"National recycling rate, tons of material recycled",,,pending_verification
+material,sdg,indicator,unsdg,8.4.1,8.4.1,"Material footprint, material footprint per capita, and material footprint per GDP",,,pending_verification
+material,sdg,indicator,unsdg,8.4.2,8.4.2,"Domestic material consumption, domestic material consumption per capita, and domestic material consumption per GDP",,,pending_verification
+material,sdg,series,unsdg,EN_MAT_DOMCMPC,8.4.2,"Domestic material consumption per capita, by type of raw material (tonnes)",,,pending_verification
+material,sdg,series,unsdg,EN_MAT_DOMCMPC,12.2.2,"Domestic material consumption per capita, by type of raw material (tonnes)",,,pending_verification
+material,sdg,series,unsdg,EN_MAT_DOMCMPG,8.4.2,"Domestic material consumption per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollars)",,,pending_verification
+material,sdg,series,unsdg,EN_MAT_DOMCMPG,12.2.2,"Domestic material consumption per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollars)",,,pending_verification
+material,sdg,series,unsdg,EN_MAT_DOMCMPT,8.4.2,"Domestic material consumption, by type of raw material (tonnes)",,,pending_verification
+material,sdg,series,unsdg,EN_MAT_DOMCMPT,12.2.2,"Domestic material consumption, by type of raw material (tonnes)",,,pending_verification
+material,sdg,series,unsdg,EN_MAT_FTPRPC,8.4.1,"Material footprint per capita, by type of raw material (tonnes)",,,pending_verification
+material,sdg,series,unsdg,EN_MAT_FTPRPC,12.2.1,"Material footprint per capita, by type of raw material (tonnes)",,,pending_verification
+material,sdg,series,unsdg,EN_MAT_FTPRPG,8.4.1,"Material footprint per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollar)",,,pending_verification
+material,sdg,series,unsdg,EN_MAT_FTPRPG,12.2.1,"Material footprint per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollar)",,,pending_verification
+material,sdg,series,unsdg,EN_MAT_FTPRTN,8.4.1,"Material footprint, by type of raw material (tonnes)",,,pending_verification
+material,sdg,series,unsdg,EN_MAT_FTPRTN,12.2.1,"Material footprint, by type of raw material (tonnes)",,,pending_verification
+material,sdg,series,unsdg,ER_CBD_SMTA,15.6.1,Total reported number of Standard Material Transfer Agreements (SMTAs) transferring plant genetic resources for food and agriculture to the country (number),,,pending_verification
+materials,sdg,series,unsdg,SE_INF_DSBL,4.a.1,"Proportion of schools with access to adapted infrastructure and materials for students with disabilities, by education level (%)",,,pending_verification
+maternal,ghe,cause,xmart,10,10,"Communicable, maternal, perinatal and nutritional conditions",,,pending_verification
+maternal,ghe,cause,xmart,420,420,Maternal conditions,,,pending_verification
+maternal,gho,indicator,xmart,CC_20_b,CC_20_b,National quality of care standards and protocols for delivery of services in health facilities developed for maternal health,,,pending_verification
+maternal,gho,indicator,xmart,HE_MATERNAL_CHE,HE_MATERNAL_CHE,"Health expenditures on Maternal Conditions, as % of current health expenditure (CHE)",,,pending_verification
+maternal,gho,indicator,xmart,HE_MATERNAL_PPP,HE_MATERNAL_PPP,"Health expenditures on Maternal Conditions,in constant (2020) international $ (PPP) per capita",,,pending_verification
+maternal,gho,indicator,xmart,MDG_0000000026,MDG_0000000026,Maternal mortality ratio (per 100 000 live births),,,pending_verification
+maternal,gho,indicator,legacy,MDG_0000000026,MDG_0000000026,Maternal mortality ratio (per 100 000 live births),,,pending_verification
+maternal,gho,indicator,legacy,MDG_0000000032,MDG_0000000032,Maternal mortality ratio (per 100 000 live births) - Country reported estimates,,,pending_verification
+maternal,gho,indicator,xmart,MN_07,MN_07,Strategic plan exists for maternal and newborn health,,,pending_verification
+maternal,gho,indicator,xmart,MN_54,MN_54,National guideline/policy/law that requires audit and/or review of maternal or perinatal death,,,pending_verification
+maternal,gho,indicator,xmart,MORT_MATERNALNUM,MORT_MATERNALNUM,Number of maternal deaths,,,pending_verification
+maternal,gho,indicator,legacy,MORT_MATERNALNUM,MORT_MATERNALNUM,Number of maternal deaths,,,pending_verification
+maternal,gho,indicator,xmart,UHC_SCI_RMNCH,UHC_SCI_RMNCH,"UHC SCI components: Reproductive, maternal, newborn and child health (SDG 3.8.1)",,,pending_verification
+maternal,gho,indicator,legacy,UHC_SCI_RMNCH,UHC_SCI_RMNCH,"UHC Service Coverage sub-index on reproductive, maternal, newborn and child health",,,pending_verification
+maternal,gho,indicator,legacy,WHS10_5,WHS10_5,Number of national population surveys - maternal mortality,,,pending_verification
+maternal,sdg,indicator,unsdg,3.1.1,3.1.1,Maternal mortality ratio,,,pending_verification
+maternal,sdg,series,unsdg,SH_STA_MORT,3.1.1,Maternal mortality ratio,maternal,,published
+maternity,sdg,series,unsdg,SH_LGR_ACSRHEC1,5.6.2,"(S.1.C.1) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 1: Maternity Care (%)",,,pending_verification
+maternity,sdg,series,unsdg,SH_LGR_ACSRHES1,5.6.2,"(S.1) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Section 1: Maternity Care (%)",,,pending_verification
+maternity,sdg,series,unsdg,SI_COV_MATNL,1.3.1,[ILO] Proportion of mothers with newborns receiving maternity cash benefit (%),,,pending_verification
+mathematics,gho,indicator,legacy,SE_G23_MATH,SE_G23_MATH,Proportion of children in grades 2/3 achieving at least a minimum proficiency level in mathematics (%),,,pending_verification
+mathematics,gho,indicator,legacy,SE_LSC_MATH,SE_LSC_MATH,Proportion of children at the end of lower secondary achieving at least a minimum proficiency level in mathematics (%),,,pending_verification
+mathematics,gho,indicator,legacy,SE_PRM_MATH,SE_PRM_MATH,Proportion of children at the end of primary achieving at least a minimum proficiency level in mathematics (%),,,pending_verification
+mathematics,sdg,indicator,unsdg,4.1.1,4.1.1,"Proportion of children and young people (a) in grades 2/3; (b) at the end of primary; and (c) at the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex",,,pending_verification
+mathematics,sdg,series,unsdg,SE_LGP_ACHI,4.5.1,Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+mathematics,sdg,series,unsdg,SE_NAP_ACHI,4.5.1,Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+mathematics,sdg,series,unsdg,SE_TOT_GPI,4.5.1,Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+mathematics,sdg,series,unsdg,SE_TOT_PRFL,4.1.1,Proportion of children and young people achieving a minimum proficiency level in reading and mathematics (%),,,pending_verification
+mathematics,sdg,series,unsdg,SE_TOT_RUPI,4.5.1,Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+mathematics,sdg,series,unsdg,SE_TOT_SESPI,4.5.1,Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+matter,gho,indicator,xmart,SDGPM25,SDGPM25,Annual mean concentrations of fine particulate matter (PM2.5) in urban areas (µg/m3),,,pending_verification
+matter,gho,indicator,legacy,SDGPM25,SDGPM25,Concentrations of fine particulate matter (PM2.5),,,pending_verification
+matter,sdg,indicator,unsdg,11.6.2,11.6.2,Annual mean levels of fine particulate matter (e.g. PM2.5 and PM10) in cities (population weighted),,,pending_verification
+matter,sdg,series,unsdg,EN_ATM_PM25,11.6.2,"Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",,,pending_verification
+maturity,gho,indicator,xmart,GDHM_SURVEY_COUNTRYRESPONSE_SCORE,GDHM_SURVEY_COUNTRYRESPONSE_SCORE,Status of digital maturity phase for each of the indicators in the GDHM survey.,,,pending_verification
+maturity,gho,indicator,xmart,GDHM_SURVEY_OVERALL_AVG,GDHM_SURVEY_OVERALL_AVG,An average of the digital health maturity phases for all categories.,,,pending_verification
+maximum,gho,indicator,xmart,2022_EV_6.1.9,2022_EV_6.1.9,"Have risk assessments been conducted? [Disposal of food, plant or animal products contaminated with antimicrobial residues over the MRL (maximum residue limit) ]",,,pending_verification
+maximum,gho,indicator,xmart,2022_EV_6.2.9,2022_EV_6.2.9,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of food, plant or animal products contaminated with antimicrobial residues over the MRL (maximum residue limit) ]",,,pending_verification
+maximum,gho,indicator,legacy,RS_217,RS_217,Maximum speed limits,,,pending_verification
+maximum,sdg,series,unsdg,EN_RSRV_MXWAN,6.6.1,Reservoir maximum water area (square kilometres),,,pending_verification
+maximum,sdg,series,unsdg,EN_RSRV_MXWAP,6.6.1,Reservoir maximum water area (% of total land area),,,pending_verification
+maximum,sdg,series,unsdg,EN_RVR_MXRVFLC,6.6.1,Change in maximum river flow (%),,,pending_verification
+maximum,sdg,series,unsdg,EN_RVR_MXRVFLN,6.6.1,River flow maximum (m3/s),,,pending_verification

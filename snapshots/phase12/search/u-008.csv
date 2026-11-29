@@ -1,0 +1,58 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+up,gho,indicator,xmart,TB_outcome_rr_prct,TB_outcome_rr_prct,Percentage of RR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+up,gho,indicator,xmart,TB_outcome_tbhiv_prct,TB_outcome_tbhiv_prct,Percentage of TB/HIV patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+up,sdg,indicator,unsdg,11.7.1,11.7.1,"Average share of the built-up area of cities that is open space for public use for all, by sex, age and persons with disabilities",,,pending_verification
+up,sdg,series,unsdg,EN_URB_OPENSP,11.7.1,Average share of the built-up area of cities that is open space for public use for all (%),,,pending_verification
+update,gho,indicator,xmart,COVID_TPR_LAST_UPDATE,COVID_TPR_LAST_UPDATE,Date of last update of SARS-CoV-2 test positivity rate,,,pending_verification
+update,gho,indicator,xmart,LAST_UPDATE_MERS_CASES,LAST_UPDATE_MERS_CASES,Date of Last Update for MERS Cases,,,pending_verification
+update,gho,indicator,xmart,LAST_UPDATE_MERS_DEATHS,LAST_UPDATE_MERS_DEATHS,Date of Last Update for MERS Deaths,,,pending_verification
+updated,gho,indicator,legacy,HSS_COMPREHENSIVEHEALTHPOLICY,HSS_COMPREHENSIVEHEALTHPOLICY,Countries that have a comprehensive national health sector policy/ strategy/ plan with goals and targets updated within the last 5 years,,,pending_verification
+upper,ghe,cause,xmart,400,400,Upper respiratory infections,,,pending_verification
+upper,sdg,indicator,unsdg,4.1.2,4.1.2,"Completion rate (primary education, lower secondary education, upper secondary education)",,,pending_verification
+upper,sdg,series,unsdg,SG_DMK_PARLCC_UC,16.7.1,"Number of chairs of permanent committees, by age sex and focus of the committee, Upper Chamber",,,pending_verification
+upper,sdg,series,unsdg,SG_DMK_PARLMP_UC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+upper,sdg,series,unsdg,SG_DMK_PARLSP_UC,16.7.1,"Number of speakers in parliament, by age and sex, Upper Chamber",,,pending_verification
+upper,sdg,series,unsdg,SG_DMK_PARLYTHN_UC,16.7.1,"Number of youth in parliament, Upper Chamber (Number)",,,pending_verification
+upper,sdg,series,unsdg,SG_DMK_PARLYTHP_UC,16.7.1,"Proportion of youth in parliament, Upper Chamber (%)",,,pending_verification
+upper,sdg,series,unsdg,SG_DMK_PARLYTHR_UC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+urban,gho,indicator,xmart,AGE_OVER60PCTRES,AGE_OVER60PCTRES,Percentage of older people aged 60 or over living in rural and urban areas,,,pending_verification
+urban,gho,indicator,legacy,AIR_3_1,AIR_3_1,Percent of urban inhabitants living in cities covered by PM measurements,,,pending_verification
+urban,gho,indicator,legacy,FINPROTECTION_IMP_NP215_POP,FINPROTECTION_IMP_NP215_POP,"Population pushed below the $2.15 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+urban,gho,indicator,legacy,FINPROTECTION_IMP_NP310_POP,FINPROTECTION_IMP_NP310_POP,"Population pushed below the $3.20 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+urban,gho,indicator,legacy,FINPROTECTION_IMP_NP365_POP,FINPROTECTION_IMP_NP365_POP,"Population pushed below the $3.65 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+urban,gho,indicator,legacy,FINPROTECTION_IMP_NPRELPL_POP,FINPROTECTION_IMP_NPRELPL_POP,"Population pushed below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+urban,gho,indicator,legacy,FINPROTECTION_IMP_P190_POP,FINPROTECTION_IMP_P190_POP,"Population pushed further below the $1.90 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+urban,gho,indicator,legacy,FINPROTECTION_IMP_P215_POP,FINPROTECTION_IMP_P215_POP,"Population pushed further below the $2.15 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+urban,gho,indicator,legacy,FINPROTECTION_IMP_P310_POP,FINPROTECTION_IMP_P310_POP,"Population pushed further below the $3.20 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+urban,gho,indicator,legacy,FINPROTECTION_IMP_P365_POP,FINPROTECTION_IMP_P365_POP,"Population pushed further below the $3.65 a day poverty line by household health expenditures (%, national, rural, urban)",,,pending_verification
+urban,gho,indicator,legacy,FINPROTECTION_IMP_PG_215_STD,FINPROTECTION_IMP_PG_215_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $2.15 a-day poverty line (%, national, rural, urban)",,,pending_verification
+urban,gho,indicator,legacy,FINPROTECTION_IMP_PG_310_STD,FINPROTECTION_IMP_PG_310_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $3.20 a-day poverty line (%, national, rural, urban)",,,pending_verification
+urban,gho,indicator,legacy,FINPROTECTION_IMP_PG_365_STD,FINPROTECTION_IMP_PG_365_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of the $3.65 a-day poverty line (%, national, rural, urban)",,,pending_verification
+urban,gho,indicator,legacy,FINPROTECTION_IMP_PG_RELPL_STD,FINPROTECTION_IMP_PG_RELPL_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of a relative poverty line - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+urban,gho,indicator,legacy,FINPROTECTION_IMP_PRELPL_POP,FINPROTECTION_IMP_PRELPL_POP,"Population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+urban,gho,indicator,xmart,SDGPM25,SDGPM25,Annual mean concentrations of fine particulate matter (PM2.5) in urban areas (µg/m3),,,pending_verification
+urban,gho,indicator,xmart,TB_sdg_pop_slum_prct,TB_sdg_pop_slum_prct,Percentage of urban population living in slums,,,pending_verification
+urban,gho,indicator,legacy,URBAN_POP_SLUM,URBAN_POP_SLUM,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+urban,gho,indicator,legacy,WHS9_96,WHS9_96,Population living in urban areas (%),,,pending_verification
+urban,sdg,indicator,unsdg,1.1.1,1.1.1,"Proportion of the population living below the international poverty line by sex, age, employment status and geographic location (urban/rural)",,,pending_verification
+urban,sdg,indicator,unsdg,11.1.1,11.1.1,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+urban,sdg,indicator,unsdg,11.3.2,11.3.2,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,,,pending_verification
+urban,sdg,indicator,unsdg,11.a.1,11.a.1,Number of countries that have national urban policies or regional development plans that (a) respond to population dynamics; (b) ensure balanced territorial development; and (c) increase local fiscal space,,,pending_verification
+urban,sdg,indicator,unsdg,11.c.1,11.c.1,"Total official development assistance and other official flows in support of urban infrastructure or urban infrastructure projects, by sector",,,pending_verification
+urban,sdg,indicator,unsdg,4.5.1,4.5.1,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",,,pending_verification
+urban,sdg,series,unsdg,DC_TOF_URBINFRA,11.c.1,Total official development assistance and other official flows in support of urban infrastructure or urban infrastructure projects (millions of constant 2023 United States dollars),,,pending_verification
+urban,sdg,series,unsdg,EG_ACS_ELEC,7.1.1,"Proportion of population with access to electricity, by urban/rural (%)",,,pending_verification
+urban,sdg,series,unsdg,EN_ACS_URB_OPENSP,11.7.1,Average share of urban population with convenient access to open public spaces (%),,,pending_verification
+urban,sdg,series,unsdg,EN_LND_INDQTHSNG,11.1.1,Proportion of urban population living in inadequate housing (%),,,pending_verification
+urban,sdg,series,unsdg,EN_LND_SLUM,11.1.1,Proportion of urban population living in slums (%),,,pending_verification
+urban,sdg,series,unsdg,SD_CPA_UPRDP,11.a.1,Countries that have national urban policies or regional development plans that respond to population dynamics; ensure balanced territorial development; and increase local fiscal space (1 = YES; 0 = NO),,,pending_verification
+urban,sdg,series,unsdg,SE_TOT_RUPI,4.5.1,Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+urban,sdg,series,unsdg,SG_URB_CSPART,11.3.2,Proportion of cities with a direct participation structure of civil society in urban planning and management that operate regularly and democratically,,,pending_verification
+urban,sdg,series,unsdg,SH_H2O_SAFE,6.1.1,"Proportion of population using safely managed drinking water services, by urban/rural (%)",,,pending_verification
+urban,sdg,series,unsdg,SH_SAN_DEFECT,6.2.1,"Proportion of population practicing open defecation, by urban/rural (%)",,,pending_verification
+urban,sdg,series,unsdg,SH_SAN_HNDWSH,6.2.1,"Proportion of population with basic handwashing facilities on premises, by urban/rural (%)",,,pending_verification
+urban,sdg,series,unsdg,SH_SAN_SAFE,6.2.1,"Proportion of population using safely managed sanitation services, by urban/rural (%)",,,pending_verification
+urban_pop_slum,gho,indicator,legacy,URBAN_POP_SLUM,URBAN_POP_SLUM,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+urethral,gho,indicator,legacy,STI_URETHRAL_CASES_NUM,STI_URETHRAL_CASES_NUM,Reported cases of urethral discharge among men (number),,,pending_verification
+urgent,gho,indicator,legacy,ORALHEALTH_AVAILABILITY_URGENTCARE,ORALHEALTH_AVAILABILITY_URGENTCARE,Oral health: Urgent treatment for providing emergency oral care and pain relief,,,pending_verification
+urinary,ghe,cause,xmart,1300,1300,Other urinary diseases,,,pending_verification

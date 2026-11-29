@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+requirements,gho,indicator,legacy,SUNBEDREG_INFO,SUNBEDREG_INFO,Information requirements,,,pending_verification
+requirements,gho,indicator,legacy,SUNBEDREG_SAFETY,SUNBEDREG_SAFETY,Safety requirements,,,pending_verification
+requirements,gho,indicator,legacy,SUNBEDREG_TRAINING,SUNBEDREG_TRAINING,Training requirements,,,pending_verification
+requires,gho,indicator,xmart,CC_32,CC_32,National guideline/policy/law requires every birth to be registered,,,pending_verification
+requires,gho,indicator,xmart,CC_40,CC_40,National guideline/policy/law requires proof of a birth certificate as a precondition for access to health services,,,pending_verification
+requires,gho,indicator,legacy,E19_indirect_ad_fines,E19_indirect_ad_fines,Law requires fines for violations of indirect advertising bans,,,pending_verification
+requires,gho,indicator,legacy,E21a_direct_ad_fines,E21a_direct_ad_fines,Law requires fines for violations of advertising bans,,,pending_verification
+requires,gho,indicator,legacy,E21b_indirect_ad_fines,E21b_indirect_ad_fines,Law requires fines for violations of promotion and sponsorship bans,,,pending_verification
+requires,gho,indicator,legacy,E26_direct_ad_fines,E26_direct_ad_fines,Law requires fines for violations of direct advertising bans,,,pending_verification
+requires,gho,indicator,legacy,E27_indirect_ad_fines,E27_indirect_ad_fines,Law requires fines for violations of indirect advertising bans,,,pending_verification
+requires,gho,indicator,legacy,E8_direct_ad_fines,E8_direct_ad_fines,Law requires fines for violations of direct advertising bans,,,pending_verification
+requires,gho,indicator,xmart,MN_54,MN_54,National guideline/policy/law that requires audit and/or review of maternal or perinatal death,,,pending_verification
+requires,gho,indicator,legacy,RS_223_BIS,RS_223_BIS,Law requires helmet to be fastened,,,pending_verification
+requires,gho,indicator,legacy,W17_fines_A,W17_fines_A,Health warnings on cigarette packaging law requires or establishes fines for violations,,,pending_verification
+requires,gho,indicator,legacy,W17_fines_B,W17_fines_B,Health warnings on other smoked tobacco packaging law requires or establishes fines for violations,,,pending_verification
+requires,gho,indicator,legacy,W17_fines_C,W17_fines_C,Health warnings on smokeless tobacco packaging law requires or establishes fines for violations,,,pending_verification
+requires,sdg,series,unsdg,SG_CPA_MIGRS,10.7.2,"Countries with migration policies to facilitate orderly, safe, regular and responsible migration and mobility of people, by policy domain (1 = Requires further progress; 2 = Partially meets; 3 = Meets; 4 = Fully meets)",,,pending_verification
+requiring,gho,indicator,xmart,MN_61,MN_61,National guideline/policy/law requiring the MPDSR Committee at health facilities or the MoH to develop a response plan on quality improvements based on the analysed death reviews,,,pending_verification
+requiring,gho,indicator,legacy,NTD_ONCHEMO,NTD_ONCHEMO,Number of individuals in the country requiring preventive chemotherapy for onchocerciasis,,,pending_verification
+requiring,gho,indicator,xmart,NTD_REDUCTION_RATE,NTD_REDUCTION_RATE,Percentage reduction in people requiring interventions against neglected tropical diseases-Neglected tropical diseases,,,pending_verification
+requiring,gho,indicator,xmart,SDGNTDTREATMENT,SDGNTDTREATMENT,Reported number of people requiring interventions against Neglected Tropical Diseases (NTDs),,,pending_verification
+requiring,gho,indicator,legacy,SDGNTDTREATMENT,SDGNTDTREATMENT,Reported number of people requiring interventions against NTDs,,,pending_verification
+requiring,sdg,indicator,unsdg,3.3.5,3.3.5,Number of people requiring interventions against neglected tropical diseases,,,pending_verification
+requiring,sdg,series,unsdg,SH_TRP_INTVN,3.3.5,Number of people requiring interventions against neglected tropical diseases (number),,,pending_verification
+research,gho,indicator,legacy,Camp_aud_research,Camp_aud_research,Formative research was conducted,,,pending_verification
+research,gho,indicator,legacy,GB_XPD_RSDV,GB_XPD_RSDV,Research and development (R&amp;D) expenditure as a proportion of GDP,,,pending_verification
+research,gho,indicator,legacy,GDO_q17x1,GDO_q17x1,Existence of a current dementia research plan/programme,,,pending_verification
+research,gho,indicator,legacy,GDO_q17x1x1,GDO_q17x1x1,Implementation level [national/subnational] of dementia research plan/programme,,,pending_verification
+research,gho,indicator,legacy,GDO_q17x2,GDO_q17x2,Dementia integrated into other national research plan/programme,,,pending_verification
+research,gho,indicator,legacy,GDO_q17x2x1_1,GDO_q17x2x1_1,Identification of other research plans in which dementia is integrated (Mental health),,,pending_verification
+research,gho,indicator,legacy,GDO_q17x2x1_2,GDO_q17x2x1_2,Identification of other research plans in which dementia is integrated (Ageing),,,pending_verification
+research,gho,indicator,legacy,GDO_q17x2x1_3,GDO_q17x2x1_3,Identification of other research plans in which dementia is integrated (Neuro or neurodegenerative disease),,,pending_verification
+research,gho,indicator,legacy,GDO_q17x2x1_4,GDO_q17x2x1_4,Identification of other research plans in which dementia is integrated (NCD),,,pending_verification
+research,gho,indicator,legacy,GDO_q17x2x2,GDO_q17x2x2,Implementation level [national/subnational] of research plan in which dementia is integrated,,,pending_verification
+research,gho,indicator,legacy,GDO_q18x2,GDO_q18x2,Availability of funding for dementia-specific research plan/programme,,,pending_verification
+research,gho,indicator,legacy,GDO_q18x2x1_1,GDO_q18x2x1_1,"Total expenditure on dementia research (local currency, self-report)",,,pending_verification
+research,gho,indicator,legacy,GDO_q18x2x3_1,GDO_q18x2x3_1,"Total expenditure on dementia basic research (local currency, self-report)",,,pending_verification
+research,gho,indicator,legacy,GDO_q18x2x3_2,GDO_q18x2x3_2,"Total expenditure on dementia clinical/translational research (local currency, self-report)",,,pending_verification
+research,gho,indicator,legacy,GDO_q18x2x3_3,GDO_q18x2x3_3,"Total expenditure on dementia implementation research (local currency, self-report)",,,pending_verification
+research,gho,indicator,legacy,GDO_q19x2,GDO_q19x2,Number of people with dementia involved in research routinely monitored,,,pending_verification
+research,gho,indicator,legacy,GDO_q20,GDO_q20,Total number of published dementia research output,,,pending_verification
+research,gho,indicator,legacy,GDO_q2x5_7,GDO_q2x5_7,Inclusion of research and innovation as a specific action of the dementia plan,,,pending_verification
+research,gho,indicator,legacy,GOE_Q032,GOE_Q032,Providing incentives and guidance for innovation research and evaluation of health,,,pending_verification
+research,gho,indicator,legacy,GOE_Q174,GOE_Q174,Which allows for the sharing of personal and health data between research entities,,,pending_verification
+research,gho,indicator,legacy,GOE_Q202,GOE_Q202,Research into new analytical methods needs occur to meet the challenges of working with big data,,,pending_verification
+research,gho,indicator,xmart,GS_RDEXPHEALTH,GS_RDEXPHEALTH,Research and development expenditure on health as a proportion of GDP (SDG 9.5.1),,,pending_verification
+research,gho,indicator,legacy,SA_0000001654,SA_0000001654,"Surveys, research",,,pending_verification
+research,gho,indicator,legacy,SA_0000001710,SA_0000001710,Public-funded alcohol research/monitoring programmes,,,pending_verification
+research,gho,indicator,legacy,SA_0000001711,SA_0000001711,"Public funds designated for alcohol research/monitoring programmes, in Euros",,,pending_verification
+research,gho,indicator,legacy,SDGODA,SDGODA,"Total net official development assistance to medical research and basic health sectors per capita (constant 2014 US$), by recipient",,,pending_verification
+research,gho,indicator,xmart,SDGODA01,SDGODA01,"Total net official development assistance to medical research and basic health per capita (US$), by recipient country",,,pending_verification
+research,gho,indicator,legacy,SDGODA01,SDGODA01,"Total net official development assistance to medical research and basic health sectors per capita (US$), by recipient country",,,pending_verification
+research,gho,indicator,legacy,SDGODA02,SDGODA02,"Official development assistance for medical research and basic health sectors as a percentage of GNI (%), by donor country",,,pending_verification
+research,sdg,indicator,unsdg,14.a.1,14.a.1,Proportion of total research budget allocated to research in the field of marine technology,,,pending_verification
+research,sdg,indicator,unsdg,3.b.2,3.b.2,Total net official development assistance to medical research and basic health sectors,,,pending_verification
+research,sdg,indicator,unsdg,7.a.1,7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems",,,pending_verification
+research,sdg,indicator,unsdg,9.5.1,9.5.1,Research and development expenditure as a proportion of GDP,,,pending_verification
+research,sdg,series,unsdg,DC_TOF_HLTHL,3.b.2,"Total official development assistance to medical research and basic health sectors, gross disbursement, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+research,sdg,series,unsdg,DC_TOF_HLTHNT,3.b.2,"Total official development assistance to medical research and basic health sectors, net disbursement, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+research,sdg,series,unsdg,EG_IFF_RANDN,7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems (millions of constant 2023 United States dollars)",,,pending_verification
+research,sdg,series,unsdg,ER_RDE_OSEX,14.a.1,National ocean science expenditure as a share of total research and development funding (%),,,pending_verification
+research,sdg,series,unsdg,GB_XPD_RSDV,9.5.1,Research and development expenditure as a proportion of GDP (%),,,pending_verification
+researchers,sdg,indicator,unsdg,9.5.2,9.5.2,Researchers (in full-time equivalent) per million inhabitants,,,pending_verification
+researchers,sdg,series,unsdg,GB_POP_SCIERD,9.5.2,"Researchers (in full-time equivalent) per million inhabitants (per 1,000,000 population)",,,pending_verification
+reserves,sdg,series,unsdg,FI_RES_TOTL_MO,17.13.1,Total reserves in months of imports (ratio),,,pending_verification

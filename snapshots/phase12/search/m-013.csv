@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+median,sdg,indicator,unsdg,10.2.1,10.2.1,"Proportion of people living below 50 per cent of median income, by sex, age and persons with disabilities",,,pending_verification
+median,sdg,indicator,unsdg,2.2.1,2.2.1,Prevalence of stunting (height for age <-2 standard deviation from the median of the World Health Organization (WHO) Child Growth Standards) among children under 5 years of age,,,pending_verification
+median,sdg,indicator,unsdg,2.2.2,2.2.2,"Prevalence of malnutrition (weight for height >+2 or <-2 standard deviation from the median of the WHO Child Growth Standards) among children under 5 years of age, by type (wasting and overweight)",,,pending_verification
+median,sdg,series,unsdg,SI_POV_50MI,10.2.1,Proportion of people living below 50 percent of median income (%),,,pending_verification
+medica,gho,indicator,xmart,TB_pcs_cost_category_prct,TB_pcs_cost_category_prct,Total cost by cost categories (including Direct medical costs for TB care of care expressed as percentage of total cost Direct non-medica costs of care seeking and TB treatment expressed as percentage of total cost Indirect costs of care seeking and TB treatment expressed as percentage of total costs),,,pending_verification
+medical,gho,indicator,xmart,AGE_GS_FREEPHARM,AGE_GS_FREEPHARM,Percentage of countries that provide pharmaceutical products and/or other medical supplies free of charge in the public sector for older persons,,,pending_verification
+medical,gho,indicator,legacy,DEVICES06,DEVICES06,Availability of national standards or recommended lists of medical devices,,,pending_verification
+medical,gho,indicator,legacy,DEVICES15,DEVICES15,Health technology (medical device) national policy,,,pending_verification
+medical,gho,indicator,legacy,DEVICES16,DEVICES16,Unit in the Ministry of Health responsible for the management of medical devices,,,pending_verification
+medical,gho,indicator,legacy,DEVICES17,DEVICES17,Procurement of medical devices carried out at the national level,,,pending_verification
+medical,gho,indicator,legacy,DEVICES18,DEVICES18,Availability of national list of approved medical devices for procurement or reimbursement,,,pending_verification
+medical,gho,indicator,legacy,DEVICES19,DEVICES19,"National guidelines, policies or recommendations on the procurement of medical devices",,,pending_verification
+medical,gho,indicator,legacy,DEVICES20,DEVICES20,Availability of technical specifications of medical devices to support procurement or donations,,,pending_verification
+medical,gho,indicator,legacy,DEVICES24,DEVICES24,National authority responsible for regulating medical devices,,,pending_verification
+medical,gho,indicator,legacy,DEVICES25,DEVICES25,"National Health Technology Assessment (HTA) unit including the assessment of medical devices, and diagnostics",,,pending_verification
+medical,gho,indicator,legacy,GOE_Q120,GOE_Q120,eLearning courses accredited by continuing medical education or professional licensing bodies,,,pending_verification
+medical,gho,indicator,legacy,GOE_Q168,GOE_Q168,"To define medical jurisdiction, liability or reimbursement of eHealth services such as telehealth",,,pending_verification
+medical,gho,indicator,legacy,HRH_17,HRH_17,Number of medical assistants,,,pending_verification
+medical,gho,indicator,legacy,HWF_0001,HWF_0001,"Medical doctors (per 10,000)",,,pending_verification
+medical,gho,indicator,legacy,HWF_0002,HWF_0002,Medical doctors (number),,,pending_verification
+medical,gho,indicator,legacy,HWF_0003,HWF_0003,Generalist medical practitioners (number),,,pending_verification
+medical,gho,indicator,legacy,HWF_0004,HWF_0004,Specialist medical practitioners (number),,,pending_verification
+medical,gho,indicator,legacy,HWF_0005,HWF_0005,Medical doctors not further defined (number),,,pending_verification
+medical,gho,indicator,legacy,HWF_0019,HWF_0019,Medical and Pathology Laboratory scientists (number),,,pending_verification
+medical,gho,indicator,legacy,HWF_0020,HWF_0020,Medical and Pathology Laboratory Technicians (number),,,pending_verification
+medical,gho,indicator,legacy,HWF_0025,HWF_0025,Medical doctors (%),,,pending_verification
+medical,gho,indicator,legacy,SDGODA,SDGODA,"Total net official development assistance to medical research and basic health sectors per capita (constant 2014 US$), by recipient",,,pending_verification
+medical,gho,indicator,xmart,SDGODA01,SDGODA01,"Total net official development assistance to medical research and basic health per capita (US$), by recipient country",,,pending_verification
+medical,gho,indicator,legacy,SDGODA01,SDGODA01,"Total net official development assistance to medical research and basic health sectors per capita (US$), by recipient country",,,pending_verification
+medical,gho,indicator,legacy,SDGODA02,SDGODA02,"Official development assistance for medical research and basic health sectors as a percentage of GNI (%), by donor country",,,pending_verification
+medical,gho,indicator,xmart,TB_pcs_cost_category_prct,TB_pcs_cost_category_prct,Total cost by cost categories (including Direct medical costs for TB care of care expressed as percentage of total cost Direct non-medica costs of care seeking and TB treatment expressed as percentage of total cost Indirect costs of care seeking and TB treatment expressed as percentage of total costs),,,pending_verification
+medical,sdg,indicator,unsdg,3.b.2,3.b.2,Total net official development assistance to medical research and basic health sectors,,,pending_verification
+medical,sdg,series,unsdg,DC_TOF_HLTHL,3.b.2,"Total official development assistance to medical research and basic health sectors, gross disbursement, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+medical,sdg,series,unsdg,DC_TOF_HLTHNT,3.b.2,"Total official development assistance to medical research and basic health sectors, net disbursement, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+medicated,gho,indicator,xmart,2022_OH_2.8.4,2022_OH_2.8.4,Country has laws or regulations on prescription and sale of medicated feed .,,,pending_verification
+medication,gho,indicator,legacy,GDO_q10x1,GDO_q10x1,National regulator approval of anti-dementia medication,,,pending_verification
+medication,gho,indicator,legacy,GDO_q10x1x1,GDO_q10x1x1,Availability of generic anti-dementia medication,,,pending_verification
+medication,gho,indicator,legacy,GDO_q10x1x2,GDO_q10x1x2,Availability of at least one anti-dementia medication approved for on-label use reimbursement,,,pending_verification
+medication,gho,indicator,legacy,PRISON_B14_ERRORS,PRISON_B14_ERRORS,In-prison standardized process for medication errors,,,pending_verification
+medications,gho,indicator,legacy,RSUD_480,RSUD_480,Registration of medications for alcohol dependence and withdrawal,,,pending_verification
+medications,gho,indicator,legacy,RSUD_490,RSUD_490,Registration of medications for opioid dependence,,,pending_verification
+medications,gho,indicator,legacy,RSUD_500,RSUD_500,Registration of medications for opioid withdrawal,,,pending_verification
+medications,gho,indicator,legacy,TOBACCO_MPOWER_O2_MEDICATIONAVAILABILITY,TOBACCO_MPOWER_O2_MEDICATIONAVAILABILITY,Tobacco Offer help: O2 Availability of tobacco cessation medications,,,pending_verification
+medicine,gho,indicator,legacy,DEVICES11,DEVICES11,Total density per million population: Gamma camera or Nuclear medicine,,,pending_verification
+medicine,gho,indicator,legacy,HRH_16,HRH_16,Number of traditional medicine practitioners,,,pending_verification
+medicine,gho,indicator,legacy,HWF_0023,HWF_0023,Traditional and Complementary Medicine Professionals (number),,,pending_verification
+medicine,gho,indicator,xmart,MN_ARV_PMTCT,MN_ARV_PMTCT,Estimated pregnant women living with HIV who received antiretroviral medicine for preventing mother-to-child transmission (%),,,pending_verification
+medicine,gho,indicator,legacy,SCSUD_MEDACCESSPROGRESS,SCSUD_MEDACCESSPROGRESS,"Substance use disorders service coverage, access to medicine progress",,,pending_verification
+medicine,gho,indicator,legacy,SCSUD_MEDBIS,SCSUD_MEDBIS,"Substance use disorders service coverage, medicine included in basic insurance package",,,pending_verification
+medicine,gho,indicator,legacy,SCSUD_MEDDF,SCSUD_MEDDF,"Substance use disorders service coverage, medicine included in drug formulary",,,pending_verification
+medicine,gho,indicator,legacy,SCSUD_MEDNTG,SCSUD_MEDNTG,"Substance use disorders service coverage, medicine included into official manual/ national treatment guidelines",,,pending_verification
+medicine,gho,indicator,legacy,SCSUD_MEDNUM,SCSUD_MEDNUM,"Substance use disorders service coverage, medicine quantitative data on the number of prescriptions/sales is available",,,pending_verification
+medicine,gho,indicator,legacy,SCSUD_MEDPUBLIC,SCSUD_MEDPUBLIC,"Substance use disorders service coverage, medicine provided for free in public health care",,,pending_verification
+medicine,gho,indicator,legacy,SCSUD_MEDREG,SCSUD_MEDREG,"Substance use disorders service coverage, medicine registered in the country",,,pending_verification
+medicine,gho,indicator,legacy,TRAD_MED_CHE_PROVIDER,TRAD_MED_CHE_PROVIDER,"Traditional, Complementary, and Integrative Medicine Current Health Expenditure by health care providers",,,pending_verification
+medicine,gho,indicator,legacy,TRAD_MED_CHE_SCHEME,TRAD_MED_CHE_SCHEME,"Traditional, Complementary, and Integrative Medicine Current Health Expenditure by financing schemes",,,pending_verification
+medicine,gho,indicator,legacy,TRAD_MED_HWF_DENSITY,TRAD_MED_HWF_DENSITY,"Traditional, Complementary, and Integrative Medicine Healthworkforce Density (per 10,000 population)",,,pending_verification
+medicine,gho,indicator,legacy,TRAD_MED_HWF_DIST,TRAD_MED_HWF_DIST,"Traditional, Complementary, and Integrative Medicine Healthworkforce Distribution",,,pending_verification
+medicine,gho,indicator,legacy,TRAD_MED_SHARE_CHE,TRAD_MED_SHARE_CHE,"Traditional, Complementary, and Integrative Medicine Share of Current Health Expenditure",,,pending_verification
+medicines,gho,indicator,xmart,2020_HH_9.1.1,2020_HH_9.1.1,Adoption of “AWaRe” classification of antibiotics in the National Essential Medicines List,,,pending_verification
+medicines,gho,indicator,xmart,2022_EV_6.1.4,2022_EV_6.1.4,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+medicines,gho,indicator,xmart,2022_EV_6.1.5,2022_EV_6.1.5,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification

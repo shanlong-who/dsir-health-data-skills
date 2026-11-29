@@ -1,0 +1,69 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+share,sdg,series,unsdg,EG_FEC_RNEW,7.2.1,Renewable energy share in the total final energy consumption (%),,,pending_verification
+share,sdg,series,unsdg,EN_ACS_URB_OPENSP,11.7.1,Average share of urban population with convenient access to open public spaces (%),,,pending_verification
+share,sdg,series,unsdg,EN_URB_OPENSP,11.7.1,Average share of the built-up area of cities that is open space for public use for all (%),,,pending_verification
+share,sdg,series,unsdg,ER_RDE_OSEX,14.a.1,National ocean science expenditure as a share of total research and development funding (%),,,pending_verification
+share,sdg,series,unsdg,ER_RSK_LBREDS,2.5.2,Proportion of local breeds classified as being at risk of extinction as a share of local breeds with known level of extinction risk (%),,,pending_verification
+share,sdg,series,unsdg,ER_RSK_TRBBREDS,2.5.2,Proportion of transboundary breeds classified as being at risk of extinction as a share of local breeds with known level of extinction risk (%),,,pending_verification
+share,sdg,series,unsdg,SD_MDP_ANDIHH,1.2.2,Average share of weighted deprivations of total households (intensity) (%),,,pending_verification
+share,sdg,series,unsdg,SL_EMP_GTOTL,10.4.1,Labour share of GDP (%),,,pending_verification
+share,sdg,series,unsdg,SP_GNP_WNOWNS,5.a.1,"Share of women among owners or rights-bearers of agricultural land, by type of tenure (%)",,,pending_verification
+share,sdg,series,unsdg,TX_EXP_GBMRCH,17.11.1,Developing countries’ and least developed countries’ share of global merchandise exports (%),,,pending_verification
+share,sdg,series,unsdg,TX_EXP_GBSVR,17.11.1,Developing countries’ and least developed countries’ share of global services exports (%),,,pending_verification
+share,sdg,series,unsdg,TX_IMP_GBMRCH,17.11.1,Developing countries’ and least developed countries’ share of global merchandise imports (%),,,pending_verification
+share,sdg,series,unsdg,TX_IMP_GBSVR,17.11.1,Developing countries’ and least developed countries’ share of global services imports (%),,,pending_verification
+shared,gho,indicator,legacy,GOE_Q178,GOE_Q178,Individuals have the legal right to specify which health-related data from their EHR can be shared with health professionals of their choice,,,pending_verification
+shared,gho,indicator,xmart,WAS_ISF,WAS_ISF,Proportion of population using improved sanitation facilities (excluding shared),,,pending_verification
+sharing,gho,indicator,legacy,GOE_Q172,GOE_Q172,Which governs the sharing of digital data between health professionals in other health services in the same country through the use of an EHR,,,pending_verification
+sharing,gho,indicator,legacy,GOE_Q173,GOE_Q173,Which governs the sharing of digital data between health professionals in health services in other countries through the use of an EHR,,,pending_verification
+sharing,gho,indicator,legacy,GOE_Q174,GOE_Q174,Which allows for the sharing of personal and health data between research entities,,,pending_verification
+sharing,gho,indicator,legacy,GOE_Q199,GOE_Q199,Insufficient incentives for data sharing,,,pending_verification
+sharing,sdg,indicator,unsdg,15.6.1,15.6.1,"Number of countries that have adopted legislative, administrative and policy frameworks to ensure fair and equitable sharing of benefits",,,pending_verification
+sharing,sdg,series,unsdg,ER_CBD_ABSCLRHS,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported to the Access and Benefit-Sharing Clearing-House (1 = YES; 0 = NO)",,,pending_verification
+shift,sdg,indicator,unsdg,12.1.1,12.1.1,"Number of countries developing, adopting or implementing policy instruments aimed at supporting the shift to sustainable consumption and production",,,pending_verification
+short,gho,indicator,legacy,RSUD_47,RSUD_47,"Length of stay for inpatient short-term treatment, days",,,pending_verification
+short,sdg,series,unsdg,FI_FSI_FSLS,10.5.1,Liquid assets to short term liabilities (%),,,pending_verification
+shorter,gho,indicator,xmart,TB_prevtx_short_rifamycin_num,TB_prevtx_short_rifamycin_num,Number of individuals started on shorter TB preventive treatment regimens containing rifampicin or rifapentine,,,pending_verification
+should,gho,indicator,xmart,MN_40,MN_40,National policy/guideline that recommends pre-term/low birthweight newborns should be fed breastmilk,,,pending_verification
+show,gho,indicator,legacy,NUTRITION_VOLTRON,NUTRITION_VOLTRON,Chimera voltron indicator to show summary table,,,pending_verification
+showing,gho,indicator,legacy,E14b_movies_anti_tob_ads,E14b_movies_anti_tob_ads,"Requirement to present prescribed anti-tobacco ads before, during or after the broadcasting or showing of any visual entertainment media product that depicts tobacco products, use or images",,,pending_verification
+showing,gho,indicator,legacy,GOE_Q156,GOE_Q156,lack of evidence showing effectiveness of EHR,,,pending_verification
+showing,gho,indicator,legacy,GOE_Q157,GOE_Q157,Lack of evidence showing cost-effectiveness or EHR,,,pending_verification
+shs_1,gho,indicator,legacy,SHS_1,SHS_1,Percentage of children under 15 years exposed to second-hand smoke,,,pending_verification
+shs_10,gho,indicator,legacy,SHS_10,SHS_10,Second-hand smoke attributable DALYs ('000) in children under 5 years,,,pending_verification
+shs_11,gho,indicator,legacy,SHS_11,SHS_11,Second-hand smoke attributable DALYs per 100'000 children under 5 years,,,pending_verification
+shs_2,gho,indicator,legacy,SHS_2,SHS_2,Percentage of women (15+ years) exposed to second-hand smoke,,,pending_verification
+shs_3,gho,indicator,legacy,SHS_3,SHS_3,Percentage of men (15+ years) exposed to second-hand smoke,,,pending_verification
+shs_4,gho,indicator,legacy,SHS_4,SHS_4,Second-hand smoke attributable deaths,,,pending_verification
+shs_5,gho,indicator,legacy,SHS_5,SHS_5,Second-hand smoke attributable DALYs ('000),,,pending_verification
+shs_6,gho,indicator,legacy,SHS_6,SHS_6,Second-hand smoke attributable deaths per 100'000 capita,,,pending_verification
+shs_7,gho,indicator,legacy,SHS_7,SHS_7,Second-hand smoke attributable DALYs per 100'000 capita,,,pending_verification
+shs_8,gho,indicator,legacy,SHS_8,SHS_8,Second-hand smoke attributable deaths ('000) in children under 5 years,,,pending_verification
+shs_9,gho,indicator,legacy,SHS_9,SHS_9,Second-hand smoke attributable deaths per 100'000 children under 5 years,,,pending_verification
+si_agr_lsfp,sdg,series,unsdg,SI_AGR_LSFP,2.3.2,"Average income of large-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+si_agr_ssfp,sdg,series,unsdg,SI_AGR_SSFP,2.3.2,"Average income of small-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+si_cov_benfts,sdg,series,unsdg,SI_COV_BENFTS,1.3.1,"[ILO] Proportion of population covered by at least one social protection benefit, by sex (%)",,,pending_verification
+si_cov_chld,sdg,series,unsdg,SI_COV_CHLD,1.3.1,"[ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",,,pending_verification
+si_cov_disab,sdg,series,unsdg,SI_COV_DISAB,1.3.1,"[ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",,,pending_verification
+si_cov_lmkt,sdg,series,unsdg,SI_COV_LMKT,1.3.1,[World Bank] Proportion of population covered by labour market programs (%),,,pending_verification
+si_cov_matnl,sdg,series,unsdg,SI_COV_MATNL,1.3.1,[ILO] Proportion of mothers with newborns receiving maternity cash benefit (%),,,pending_verification
+si_cov_pensn,sdg,series,unsdg,SI_COV_PENSN,1.3.1,"[ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",,,pending_verification
+si_cov_poor,sdg,series,unsdg,SI_COV_POOR,1.3.1,"[ILO] Proportion of poor population receiving social assistance cash benefit, by sex (%)",,,pending_verification
+si_cov_socast,sdg,series,unsdg,SI_COV_SOCAST,1.3.1,[World Bank] Proportion of population covered by social assistance programs (%),,,pending_verification
+si_cov_socins,sdg,series,unsdg,SI_COV_SOCINS,1.3.1,[World Bank] Proportion of population covered by social insurance programs (%),,,pending_verification
+si_cov_uemp,sdg,series,unsdg,SI_COV_UEMP,1.3.1,"[ILO] Proportion of unemployed persons receiving unemployment cash benefit, by sex (%)",,,pending_verification
+si_cov_vuln,sdg,series,unsdg,SI_COV_VULN,1.3.1,"[ILO] Proportion of vulnerable population receiving social assistance cash benefit, by sex (%)",,,pending_verification
+si_cov_wkinjry,sdg,series,unsdg,SI_COV_WKINJRY,1.3.1,"[ILO] Proportion of employed population covered in the event of work injury, by sex (%)",,,pending_verification
+si_dst_fisp,sdg,series,unsdg,SI_DST_FISP,10.4.2,"Redistributive impact of fiscal policy, Gini index (%)",,,pending_verification
+si_hei_totl,sdg,series,unsdg,SI_HEI_TOTL,10.1.1,Growth rates of household expenditure or income per capita (%),,,pending_verification
+si_pov_50mi,sdg,series,unsdg,SI_POV_50MI,10.2.1,Proportion of people living below 50 percent of median income (%),,,pending_verification
+si_pov_day1,gho,indicator,xmart,SI_POV_DAY1,SI_POV_DAY1,Proportion of population below the international poverty line (SDG 1.1.1 ),,,pending_verification
+si_pov_day1,gho,indicator,legacy,SI_POV_DAY1,SI_POV_DAY1,Proportion of population below the international poverty line of US$1.90 per day (%),,,pending_verification
+si_pov_day1,sdg,series,unsdg,SI_POV_DAY1,1.1.1,Proportion of population below international poverty line (%),,,pending_verification
+si_pov_emp1,gho,indicator,legacy,SI_POV_EMP1,SI_POV_EMP1,Employed population below the international poverty line of US$1.90 per day (the working poor) (%),,,pending_verification
+si_pov_emp1,sdg,series,unsdg,SI_POV_EMP1,1.1.1,"Employed population below international poverty line, by sex and age (%)",,,pending_verification
+si_pov_nahc,sdg,series,unsdg,SI_POV_NAHC,1.2.1,Proportion of population living below the national poverty line (%),,,pending_verification
+si_rmt_cost,sdg,series,unsdg,SI_RMT_COST,10.c.1,Average remittance costs of sending $200 to a receiving country as a proportion of the amount remitted (%),,,pending_verification
+si_rmt_cost_bc,sdg,series,unsdg,SI_RMT_COST_BC,10.c.1,Average remittance costs of sending $200 in a corridor as a proportion of the amount remitted (%),,,pending_verification
+si_rmt_cost_sc,sdg,series,unsdg,SI_RMT_COST_SC,10.c.1,SmaRT average remittance costs of sending $200 in a corridor as a proportion of the amount remitted (%),,,pending_verification
+si_rmt_cost_snd,sdg,series,unsdg,SI_RMT_COST_SND,10.c.1,Average remittance costs of sending $200 for a sending country as a proportion of the amount remitted (%),,,pending_verification

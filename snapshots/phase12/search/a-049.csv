@@ -1,0 +1,60 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+antimicrobials,gho,indicator,xmart,2022_OH_2.8.2,2022_OH_2.8.2,Country has laws or regulations on prescription and sale of antimicrobials for terrestrial animal use.,,,pending_verification
+antimicrobials,gho,indicator,xmart,2022_OH_2.8.3,2022_OH_2.8.3,Country has laws or regulations on prescription and sale of antimicrobials for aquatic animals.,,,pending_verification
+antimicrobials,gho,indicator,legacy,GASP_ISOLATESDSR_PROPORTION,GASP_ISOLATESDSR_PROPORTION,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials in Neisseria gonorrhoea isolates (WHO-GASP) (proportion),,,pending_verification
+antimicrobials,gho,indicator,legacy,GASP_ISOLATESTESTED_NUMBER,GASP_ISOLATESTESTED_NUMBER,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials testing in Neisseria gonorrhoea isolates (WHO-GASP) (number),,,pending_verification
+antipsychotic,gho,indicator,legacy,GDO_q16x2_5,GDO_q16x2_5,Availability of routine antipsychotic prescription records for people with dementia for monitoring purposes,,,pending_verification
+antiretroviral,gho,indicator,legacy,HIV_0000000009,HIV_0000000009,Reported number of people receiving antiretroviral therapy,,,pending_verification
+antiretroviral,gho,indicator,legacy,HIV_0000000011,HIV_0000000011,Reported number of children receiving antiretroviral therapy,,,pending_verification
+antiretroviral,gho,indicator,legacy,HIV_0000000012,HIV_0000000012,"Reported number of children receiving antiretroviral therapy, month and year of report",,,pending_verification
+antiretroviral,gho,indicator,legacy,HIV_0000000022,HIV_0000000022,Estimated number of people eligible for antiretroviral therapy according to 2010 guidelines,,,pending_verification
+antiretroviral,gho,indicator,legacy,HIV_0000000023,HIV_0000000023,Estimated number of children needing antiretroviral therapy based on WHO methods,,,pending_verification
+antiretroviral,gho,indicator,legacy,HIV_0000000024,HIV_0000000024,Estimated antiretroviral therapy coverage among children,,,pending_verification
+antiretroviral,gho,indicator,xmart,HIV_ARTCOVERAGE,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%),,,pending_verification
+antiretroviral,gho,indicator,legacy,HIV_ARTCOVERAGE,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%),,,pending_verification
+antiretroviral,gho,indicator,legacy,HIV_STATUSKNOWNART,HIV_STATUSKNOWNART,Percentage of people living with HIV who know their status receiving antiretroviral therapy,,,pending_verification
+antiretroviral,gho,indicator,legacy,MDG_0000000033,MDG_0000000033,Antiretroviral therapy coverage among people with HIV infection eligible for ART according to 2010 guidelines (%),,,pending_verification
+antiretroviral,gho,indicator,legacy,MDG_0000000034,MDG_0000000034,"Antiretroviral therapy coverage among people with advanced HIV infection (%), WHO 2006 guidelines",,,pending_verification
+antiretroviral,gho,indicator,xmart,MN_ARV_PMTCT,MN_ARV_PMTCT,Estimated pregnant women living with HIV who received antiretroviral medicine for preventing mother-to-child transmission (%),,,pending_verification
+antiretroviral,gho,indicator,legacy,TB_hiv_art_pct,TB_hiv_art_pct,HIV-positive TB patients on ART (antiretroviral therapy) (%),,,pending_verification
+antiretroviral,gho,indicator,legacy,WHS4_99,WHS4_99,Antiretroviral therapy coverage among HIV-infected pregnant women for PMTCT (%),,,pending_verification
+antiretrovirals,gho,indicator,legacy,HIV_0000000015,HIV_0000000015,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+antiretrovirals,gho,indicator,legacy,HIV_0000000016,HIV_0000000016,Number of pregnant women living with HIV who received antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+antiretrovirals,gho,indicator,legacy,HIV_0000000021,HIV_0000000021,Estimated number of pregnant women living with HIV needing antiretrovirals for preventing mother-to-child transmission,,,pending_verification
+anxiety,ghe,cause,xmart,880,880,Anxiety disorders,,,pending_verification
+any,gho,indicator,xmart,AGE_ABUSE,AGE_ABUSE,Proportion of older people who experienced any type of abuse (SDG 16.1.3),,,pending_verification
+any,gho,indicator,xmart,BC_CPAMM,BC_CPAMM,Contraceptive prevalence - any modern method (among women aged 15-49 years),,,pending_verification
+any,gho,indicator,xmart,CC_10,CC_10,"National coordinating body that is responsible for developing, implementing or oversight of any SRMNCAH strategy, policy or plans",,,pending_verification
+any,gho,indicator,xmart,CC_18,CC_18,National policy/guideline to improve quality of care that includes or is specific to any SRMNCAH services,,,pending_verification
+any,gho,indicator,legacy,CHILDVIOL,CHILDVIOL,Indicator 16.2.1: Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,,,pending_verification
+any,gho,indicator,legacy,E14b_movies_anti_tob_ads,E14b_movies_anti_tob_ads,"Requirement to present prescribed anti-tobacco ads before, during or after the broadcasting or showing of any visual entertainment media product that depicts tobacco products, use or images",,,pending_verification
+any,gho,indicator,legacy,E15b_sponsor_contribution,E15b_sponsor_contribution,"Ban on any form of contribution (financial or other support) to any event, activity or individual",,,pending_verification
+any,gho,indicator,legacy,E19_movies_anti_tob_ads,E19_movies_anti_tob_ads,"Required anti-tobacco ads for any visual entertainment media product that depicts tobacco products, use or images",,,pending_verification
+any,gho,indicator,legacy,GOE_Q081,GOE_Q081,Evaluation of any government-sponsored telehealth programmes,,,pending_verification
+any,gho,indicator,legacy,HCF_NO_ELECTRICITY,HCF_NO_ELECTRICITY,Percentage of health-care facilities with no access to any electricity supply (%),,,pending_verification
+any,gho,indicator,xmart,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+any,gho,indicator,legacy,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+any,gho,indicator,legacy,MDG_0000000014,MDG_0000000014,Children aged <5 years with fever who received treatment with any antimalarial (%),,,pending_verification
+any,gho,indicator,legacy,NCDMORT3070,NCDMORT3070,"Probability (%) of dying between age 30 and exact age 70 from any of cardiovascular disease, cancer, diabetes, or chronic respiratory disease",,,pending_verification
+any,gho,indicator,legacy,NCD_CCS_Mkting,NCD_CCS_Mkting,Existence of any policies on marketing of foods to children,,,pending_verification
+any,gho,indicator,legacy,NCD_CCS_SaltPol,NCD_CCS_SaltPol,Existence of any policies to reduce population salt consumption,,,pending_verification
+any,gho,indicator,legacy,RADON_Q201,RADON_Q201,Existence of any national radon activity,,,pending_verification
+any,gho,indicator,legacy,RADON_Q202,RADON_Q202,Existence of any subnational radon activity,,,pending_verification
+any,gho,indicator,legacy,SA_0000001781,SA_0000001781,"15-years old any alcoholic beverage consumed in past 12 months, (%)",,,pending_verification
+any,gho,indicator,legacy,SA_0000001781_ARCHIVED,SA_0000001781_ARCHIVED,"15-years old any alcoholic beverage consumed in past 12 months, (%)",,,pending_verification
+any,gho,indicator,legacy,SA_0000001783,SA_0000001783,"15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+any,gho,indicator,legacy,SA_0000001783_ARCHIVED,SA_0000001783_ARCHIVED,"15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+any,gho,indicator,legacy,SA_0000001784,SA_0000001784,"15-years old, any alcoholic beverage consumed at least once a week, (%)",,,pending_verification
+any,gho,indicator,legacy,SA_0000001784_ARCHIVED,SA_0000001784_ARCHIVED,"15-years old, any alcoholic beverage consumed at least once a week, (%)",,,pending_verification
+any,gho,indicator,legacy,SA_0000001786,SA_0000001786,"13-15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+any,gho,indicator,legacy,SA_0000001786_ARCHIVED,SA_0000001786_ARCHIVED,"13-15-years old any alcoholic beverage consumed in past 30 days, (%)",,,pending_verification
+any,gho,indicator,xmart,TB_drs_dr_h_nr_oth_r_prct,TB_drs_dr_h_nr_oth_r_prct,"Prevalence additional drug resistance among pulmonary INH-resistant TB cases who are RIF-susceptible, including levofloxacin resistance, moxifloxacin resistance and any fluoroquinolone resistance",,,pending_verification
+any,gho,indicator,xmart,TB_drs_fqr_prct,TB_drs_fqr_prct,Prevalence of resistance to any fluoroquinolone among all pulmonary TB patients (95%CI),,,pending_verification
+any,gho,indicator,xmart,TB_drs_rr_oth_r_prct,TB_drs_rr_oth_r_prct,"Prevalence additional drug resistance among RR-TB cases, including levofloxacin resistance, moxifloxacin resistance, any fluoroquinolone resistance, bedaquiline resistance and resistance to any fluoroquinolone and at least one other Group A drug.",,,pending_verification
+any,gho,indicator,xmart,TB_pcs_coping_prct,TB_pcs_coping_prct,"Percent of TB-affected household that adopted coping mechanisms including dissaving, taking loans, selling household assets, and any coping mechanism",,,pending_verification
+any,gho,indicator,xmart,TB_pcs_socialeffect_prct,TB_pcs_socialeffect_prct,"Percent of TB-affected households experiencing social and economic consequences including food insecurity, divorce, job loss, interrupted schooling, social exclusion and any of them.",,,pending_verification
+any,gho,indicator,legacy,TOBACCO_0000000192,TOBACCO_0000000192,Prevalence of smoking any tobacco product among persons aged >= 15 years,,,pending_verification
+any,gho,indicator,legacy,TOBACCO_0000000342,TOBACCO_0000000342,Daily users of any smokeless tobacco product (crude rate),,,pending_verification
+any,gho,indicator,legacy,TOBACCO_0000000392,TOBACCO_0000000392,Health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale,,,pending_verification
+any,gho,indicator,legacy,W11_outside_pack_A,W11_outside_pack_A,Do health warnings appear on each cigarette package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+any,gho,indicator,legacy,W11_outside_pack_B,W11_outside_pack_B,Do health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale?,,,pending_verification

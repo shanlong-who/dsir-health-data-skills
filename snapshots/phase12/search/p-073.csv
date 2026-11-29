@@ -1,0 +1,57 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+protocols,gho,indicator,xmart,VAW_clinicalguideline,VAW_clinicalguideline,Existence of clinical guidelines or protocols to guide health sector response to VAW,,,pending_verification
+provide,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+provide,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+provide,gho,indicator,xmart,AD_23_a,AD_23_a,National policy/law to provide graduated licensing for novice drivers,,,pending_verification
+provide,gho,indicator,xmart,AGE_GS_ASSISTDEV,AGE_GS_ASSISTDEV,Percentage of countries with legislation / regulations that provide older adults with access to assistive devices from the WHO Priority Assistive Products List,,,pending_verification
+provide,gho,indicator,xmart,AGE_GS_FREEASSISTIVE,AGE_GS_FREEASSISTIVE,Percentage of countries that provide assistive devices and technologies free of charge in the public sector for older persons,,,pending_verification
+provide,gho,indicator,xmart,AGE_GS_FREEPHARM,AGE_GS_FREEPHARM,Percentage of countries that provide pharmaceutical products and/or other medical supplies free of charge in the public sector for older persons,,,pending_verification
+provide,gho,indicator,xmart,AGE_GS_OUTPATIENT,AGE_GS_OUTPATIENT,Percentage of countries that provide out-patient-service free of charge in the public sector for older persons,,,pending_verification
+provide,gho,indicator,legacy,GOE_Q017,GOE_Q017,Government-supported health internet sites provide information in multiple languages,,,pending_verification
+provide,gho,indicator,legacy,GOE_Q018,GOE_Q018,Tertiary institutions provide students of health sciences with training on eHealth,,,pending_verification
+provide,gho,indicator,legacy,HEALTH_FACILITIES_POST_RAPE_CARE,HEALTH_FACILITIES_POST_RAPE_CARE,Proportion of health facilities that provide comprehensive post-rape care as per WHO guidelines,,,pending_verification
+provide,gho,indicator,legacy,NONNATIONAL_HEALTHCARE_ACCESS,NONNATIONAL_HEALTHCARE_ACCESS,Does the government provide non-national (including refugees and migrants) equal access to (i) essential and/or (ii) emergency health care,,,pending_verification
+provided,gho,indicator,xmart,2018_FA_6.4,2018_FA_6.4,"Training and professional education on AMR provided to the agriculture (animal and plant), food production, food safety and the environment sectors",,,pending_verification
+provided,gho,indicator,xmart,CC_22_a,CC_22_a,Family planning provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+provided,gho,indicator,xmart,CC_22_b,CC_22_b,Antenatal care provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+provided,gho,indicator,xmart,CC_22_c,CC_22_c,Childbirth (normal delivery) provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+provided,gho,indicator,xmart,CC_22_f,CC_22_f,Postnatal care for women provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+provided,gho,indicator,xmart,CC_22_g,CC_22_g,Testing and treatment for sexually transmitted infections provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+provided,gho,indicator,xmart,CC_22_i,CC_22_i,Screening for cervical cancer provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+provided,gho,indicator,xmart,CC_23_b,CC_23_b,Postnatal care for newborns provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+provided,gho,indicator,xmart,CC_23_c,CC_23_c,Care for sick newborns provided free of charge at point of care in public sector,,,pending_verification
+provided,gho,indicator,legacy,RADON_Q703,RADON_Q703,Financial support provided for mitigation (existing dwellings),,,pending_verification
+provided,gho,indicator,legacy,SCSUD_MEDPUBLIC,SCSUD_MEDPUBLIC,"Substance use disorders service coverage, medicine provided for free in public health care",,,pending_verification
+provided,gho,indicator,xmart,TB_sb_vrs_prct,TB_sb_vrs_prct,Vital registration data (provided by) CRVS,,,pending_verification
+provided,sdg,indicator,unsdg,13.a.1,13.a.1,Amounts provided and mobilized in United States dollars per year in relation to the continued existing collective mobilization goal of the $100 billion commitment through to 2025,,,pending_verification
+provided,sdg,series,unsdg,DC_FIN_CLIMB,13.a.1,"Climate-specific financial support provided via bilateral, regional and other channels, by type of support (Billions of current United States dollars)",,,pending_verification
+provided,sdg,series,unsdg,DC_FIN_CLIMM,13.a.1,"Climate-specific financial support provided via multilateral channels, by type of support (Billions of current United States dollars)",,,pending_verification
+provided,sdg,series,unsdg,DC_FIN_CLIMT,13.a.1,Total climate-specific financial support provided (Billions of current United States dollars),,,pending_verification
+provided,sdg,series,unsdg,DC_FIN_GEN,13.a.1,Core/general contributions provided to multilateral institutions (Billions of current United States dollars),,,pending_verification
+provided,sdg,series,unsdg,DC_FIN_TOT,13.a.1,Total financial support provided (Billions of current United States dollars),,,pending_verification
+provider,gho,indicator,legacy,GDO_q12x2x1x1_1NGO,GDO_q12x2x1x1_1NGO,Majority provider of dementia carer training and education (NGO),,,pending_verification
+provider,gho,indicator,legacy,GDO_q12x2x1x1_1PRV,GDO_q12x2x1x1_1PRV,Majority provider of dementia carer training and education (Private sector),,,pending_verification
+provider,gho,indicator,legacy,GDO_q12x2x1x1_1PUB,GDO_q12x2x1x1_1PUB,Majority provider of dementia carer training and education (Public sector),,,pending_verification
+provider,gho,indicator,legacy,GDO_q12x2x1x1_2NGO,GDO_q12x2x1x1_2NGO,Majority provider of psycho-social supports for dementia carers (NGO),,,pending_verification
+provider,gho,indicator,legacy,GDO_q12x2x1x1_2PRV,GDO_q12x2x1x1_2PRV,Majority provider of psycho-social supports for dementia carers (Private sector),,,pending_verification
+provider,gho,indicator,legacy,GDO_q12x2x1x1_2PUB,GDO_q12x2x1x1_2PUB,Majority provider of psycho-social supports for dementia carers (Public sector),,,pending_verification
+provider,gho,indicator,legacy,GDO_q12x2x1x1_3NGO,GDO_q12x2x1x1_3NGO,Majority provider of respite care for dementia carers (NGO),,,pending_verification
+provider,gho,indicator,legacy,GDO_q12x2x1x1_3PRV,GDO_q12x2x1x1_3PRV,Majority provider of respite care for dementia carers (Private sector),,,pending_verification
+provider,gho,indicator,legacy,GDO_q12x2x1x1_3PUB,GDO_q12x2x1x1_3PUB,Majority provider of respite care for dementia carers (Public sector),,,pending_verification
+provider,gho,indicator,legacy,GDO_q12x2x1x1_4NGO,GDO_q12x2x1x1_4NGO,Majority provider of information on legal rights for dementia carers (NGO),,,pending_verification
+provider,gho,indicator,legacy,GDO_q12x2x1x1_4PRV,GDO_q12x2x1x1_4PRV,Majority provider of information on legal rights for dementia carers (Private sector),,,pending_verification
+provider,gho,indicator,legacy,GDO_q12x2x1x1_4PUB,GDO_q12x2x1x1_4PUB,Majority provider of information on legal rights for dementia carers (Public sector),,,pending_verification
+provider,gho,indicator,legacy,GDO_q12x2x1x1_5NGO,GDO_q12x2x1x1_5NGO,Majority provider of information on financial benefits/social protection for dementia carers (NGO),,,pending_verification
+provider,gho,indicator,legacy,GDO_q12x2x1x1_5PRV,GDO_q12x2x1x1_5PRV,Majority provider of information on financial benefits/social protection for dementia carers (Private sector),,,pending_verification
+provider,gho,indicator,legacy,GDO_q12x2x1x1_5PUB,GDO_q12x2x1x1_5PUB,Majority provider of information on financial benefits/social protection for dementia carers (Public sector),,,pending_verification
+provider,gho,indicator,legacy,GDO_q8x4_1,GDO_q8x4_1,"Majority provider of diagnostic services in community for dementia [public, private]",,,pending_verification
+provider,gho,indicator,legacy,GDO_q8x4_2,GDO_q8x4_2,"Majority provider of behaviour and psychological management in community for dementia [public, private]",,,pending_verification
+provider,gho,indicator,legacy,GDO_q8x4_3,GDO_q8x4_3,"Majority provider of psychosocial and rehabilitation services in community for dementia [public, private]",,,pending_verification
+provider,gho,indicator,legacy,GDO_q8x4_4,GDO_q8x4_4,"Majority provider of activities of daily living support services in community for dementia [public, private]",,,pending_verification
+provider,gho,indicator,legacy,GDO_q8x4_5,GDO_q8x4_5,"Majority provider of palliative and end-of-life care services in community for dementia [public, private]",,,pending_verification
+provider,gho,indicator,legacy,GDO_q8x4_6,GDO_q8x4_6,"Majority provider of social and financial protection for dementia [public, private]",,,pending_verification
+provider,gho,indicator,xmart,GSWCAH08?,GSWCAH08?,Proportion of newborns who had postnatal contact with a health provider within 2 days of delivery,,,pending_verification
+provider,gho,indicator,xmart,TB_is_risk_factors_or,TB_is_risk_factors_or,"Risk factors associated with under-reporting, including age, HIV status, sex, site of disease, bacteriological confirmation and type of provider",,,pending_verification
+provider,gho,indicator,xmart,TB_ppm_tot_providers_num,TB_ppm_tot_providers_num,Total number of provider,,,pending_verification
+provider,gho,indicator,xmart,UNICEF_PNCMOTHER?,UNICEF_PNCMOTHER?,Proportion of mothers who had postnatal contact with a health provider within 2 days of delivery,,,pending_verification
+provider,gho,indicator,legacy,UNICEF_PNCNEWBORN,UNICEF_PNCNEWBORN,Proportion of newborns who have postnatal contact with a health provider within 2 days of delivery (%),,,pending_verification

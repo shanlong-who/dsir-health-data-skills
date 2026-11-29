@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+essential,gho,indicator,legacy,NONNATIONAL_HEALTHCARE_ACCESS,NONNATIONAL_HEALTHCARE_ACCESS,Does the government provide non-national (including refugees and migrants) equal access to (i) essential and/or (ii) emergency health care,,,pending_verification
+essential,gho,indicator,legacy,ORALHEALTH_UHC_ESSENTIAL_CURATIVE,ORALHEALTH_UHC_ESSENTIAL_CURATIVE,Oral health interventions as part of health benefit packages: Essential curative oral health care,,,pending_verification
+essential,gho,indicator,legacy,O_NRT_EML,O_NRT_EML,Nicotine replacement therapy on the Essential Medicines List,,,pending_verification
+essential,gho,indicator,legacy,PRISON_B13_ASSESSMENTS,PRISON_B13_ASSESSMENTS,In-prison regular assessments of essential medicines,,,pending_verification
+essential,gho,indicator,legacy,RSUD_71,RSUD_71,Essential list of medicines,,,pending_verification
+essential,gho,indicator,legacy,RSUD_72,RSUD_72,"Essential list of medicines, pharmacotherapy for substance use disorders",,,pending_verification
+essential,gho,indicator,xmart,SDGHEALTHFACILITIESESSENTIALMEDS,SDGHEALTHFACILITIESESSENTIALMEDS,Proportion of health facilities that have a core set of relevant essential medicines available and affordable on a sustainable basis,,,pending_verification
+essential,gho,indicator,legacy,SDGHEALTHFACILITIESESSENTIALMEDS,SDGHEALTHFACILITIESESSENTIALMEDS,Proportion of health facilities with a core set of relevant essential medicines available and affordable on a sustainable basis,,,pending_verification
+essential,gho,indicator,legacy,UHC_DATA_AVAIL_CODE,UHC_DATA_AVAIL_CODE,Data availability for UHC index of essential service coverage (ranking),,,pending_verification
+essential,gho,indicator,legacy,UHC_INDEX_ACTUAL,UHC_INDEX_ACTUAL,Index of Essential Service Coverage (Actual),,,pending_verification
+essential,sdg,indicator,unsdg,1.a.2,1.a.2,"Proportion of total government spending on essential services (education, health and social protection)",,,pending_verification
+essential,sdg,indicator,unsdg,3.8.1,3.8.1,Coverage of essential health services,,,pending_verification
+essential,sdg,series,unsdg,SD_XPD_ESED,1.a.2,"Proportion of total government spending on essential services, education [UIS methodology] (%)",,,pending_verification
+essential,sdg,series,unsdg,SG_XPD_EDUC,1.a.2,"Proportion of total government spending on essential services, education (%)",,,pending_verification
+essential,sdg,series,unsdg,SG_XPD_ESSRV,1.a.2,Proportion of total government spending on essential services (%),,,pending_verification
+essential,sdg,series,unsdg,SG_XPD_HLTH,1.a.2,"Proportion of total government spending on essential services, health (%)",,,pending_verification
+essential,sdg,series,unsdg,SG_XPD_PROT,1.a.2,"Proportion of total government spending on essential services, social protection (%)",,,pending_verification
+essential,sdg,series,unsdg,SH_HLF_EMED,3.b.3,Proportion of health facilities that have a core set of relevant essential medicines available and affordable on a sustainable basis (%),,,pending_verification
+essential_health_services_coverage,gho,indicator,legacy,ESSENTIAL_HEALTH_SERVICES_COVERAGE,ESSENTIAL_HEALTH_SERVICES_COVERAGE,Coverage of essential health services,,,pending_verification
+established,gho,indicator,xmart,2022_OH_2.13,2022_OH_2.13,Has the country established or starting the implementation of an Integrated Surveillance System for Antimicrobial Resistance,,,pending_verification
+established,gho,indicator,xmart,2022_OH_2.13.1,2022_OH_2.13.1,[Human Health]Country has established/started the implementation of an Integrated Surveillance System for AMR,,,pending_verification
+established,gho,indicator,xmart,2022_OH_2.13.2,2022_OH_2.13.2,[Terrestrial Animal Health]Country has established/started the implementation of an Integrated Surveillance System for AMR,,,pending_verification
+established,gho,indicator,xmart,2022_OH_2.13.3,2022_OH_2.13.3,[Aquatic Animal Health] Country has established/started the implementation of an Integrated Surveillance System for AMR,,,pending_verification
+established,gho,indicator,xmart,2022_OH_2.13.4,2022_OH_2.13.4,[Plant Health] Country has established/started the implementation of an Integrated Surveillance System for AMR,,,pending_verification
+established,gho,indicator,xmart,2022_OH_2.13.5,2022_OH_2.13.5,[Food Production] Country has established/started the implementation of an Integrated Surveillance System for AMR,,,pending_verification
+established,gho,indicator,xmart,2022_OH_2.13.6,2022_OH_2.13.6,[Food Safety] Country has established/started the implementation of an Integrated Surveillance System for AMR,,,pending_verification
+established,gho,indicator,xmart,2022_OH_2.13.7,2022_OH_2.13.7,[Environment] Country has established/started the implementation of an Integrated Surveillance System for AMR,,,pending_verification
+established,gho,indicator,xmart,2022_OH_2.3.e,2022_OH_2.3.e,"Do you have adequate technical capacity, resources and established systems in the country to collect data across all relevant sectors?",,,pending_verification
+established,gho,indicator,legacy,GOE_Q198,GOE_Q198,Effective standards and best practices for data capture not fully established,,,pending_verification
+established,sdg,indicator,unsdg,15.9.1,15.9.1,"(a) Number of countries that have established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans and the progress reported towards these targets; and (b) integration of biodiversity into national accounting and reporting systems, defined as implementation of the System of Environmental-Economic Accounting",,,pending_verification
+established,sdg,indicator,unsdg,16.4.2,16.4.2,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",,,pending_verification
+established,sdg,indicator,unsdg,6.b.1,6.b.1,Proportion of local administrative units with established and operational policies and procedures for participation of local communities in water and sanitation management,,,pending_verification
+established,sdg,series,unsdg,AG_LND_FRSTPRCT,15.2.1,Proportion of forest area within legally established protected areas (%),,,pending_verification
+established,sdg,series,unsdg,ER_BDY_ABT2NP,15.9.1,Countries that established national targets in accordance with Aichi Biodiversity Target 2 of the Strategic Plan for Biodiversity 2011-2020 in their National Biodiversity Strategy and Action Plans (1 = YES; 0 = NO),,,pending_verification
+established,sdg,series,unsdg,ER_BDY_KMGBFT14,15.9.1,Countries that established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans (1 = YES; 0 = NO),,,pending_verification
+established,sdg,series,unsdg,VC_ARM_SZTRACE,16.4.2,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",,,pending_verification
+establishes,gho,indicator,legacy,W17_fines_A,W17_fines_A,Health warnings on cigarette packaging law requires or establishes fines for violations,,,pending_verification
+establishes,gho,indicator,legacy,W17_fines_B,W17_fines_B,Health warnings on other smoked tobacco packaging law requires or establishes fines for violations,,,pending_verification
+establishes,gho,indicator,legacy,W17_fines_C,W17_fines_C,Health warnings on smokeless tobacco packaging law requires or establishes fines for violations,,,pending_verification
+establishment,gho,indicator,legacy,AMR_GI_002,AMR_GI_002,Status of National coordination center establishment,,,pending_verification
+establishment,gho,indicator,legacy,P12_fines_establishment,P12_fines_establishment,National smoking ban: FINES ON THE ESTABLISHMENT,,,pending_verification
+establishment,gho,indicator,legacy,TOBACCO_0000000210,TOBACCO_0000000210,Fines on the establishment,,,pending_verification
+estimate,gho,indicator,legacy,BP_03,BP_03,Raised blood pressure (SBP>=140 OR DBP>=90) (crude estimate),,,pending_verification
+estimate,gho,indicator,legacy,BP_04,BP_04,Raised blood pressure (SBP>=140 OR DBP>=90) (age-standardized estimate),,,pending_verification
+estimate,gho,indicator,legacy,BP_05,BP_05,Mean systolic blood pressure (crude estimate),,,pending_verification
+estimate,gho,indicator,legacy,BP_06,BP_06,Mean systolic blood pressure (age-standardized estimate),,,pending_verification
+estimate,gho,indicator,xmart,MSM_PSE_NUM,MSM_PSE_NUM,Men who have sex with men: Population size estimate (number),,,pending_verification
+estimate,gho,indicator,legacy,MSM_PSE_NUM,MSM_PSE_NUM,Men who have sex with men: Population size estimate (number),,,pending_verification
+estimate,gho,indicator,legacy,M_Est_cig_curr,M_Est_cig_curr,Estimate of current cigarette smoking prevalence (%),,,pending_verification
+estimate,gho,indicator,legacy,M_Est_cig_curr_std,M_Est_cig_curr_std,Estimate of current cigarette smoking prevalence (%) (age-standardized),,,pending_verification
+estimate,gho,indicator,legacy,M_Est_cig_curr_users,M_Est_cig_curr_users,"Number of current cigarette smokers, estimate",,,pending_verification
+estimate,gho,indicator,legacy,M_Est_cig_daily,M_Est_cig_daily,Estimate of daily cigarette smoking prevalence (%),,,pending_verification
+estimate,gho,indicator,legacy,M_Est_cig_daily_std,M_Est_cig_daily_std,Estimate of daily cigarette smoking prevalence (%) (age-standardized),,,pending_verification
+estimate,gho,indicator,xmart,M_Est_smk_curr,M_Est_smk_curr,Estimate of current tobacco smoking prevalence (%),,,pending_verification
+estimate,gho,indicator,legacy,M_Est_smk_curr,M_Est_smk_curr,Estimate of current tobacco smoking prevalence (%),,,pending_verification
+estimate,gho,indicator,xmart,M_Est_smk_curr_std,M_Est_smk_curr_std,Estimate of current tobacco smoking prevalence (%) (age-standardized rate),,,pending_verification
+estimate,gho,indicator,legacy,M_Est_smk_curr_std,M_Est_smk_curr_std,Estimate of current tobacco smoking prevalence (%) (age-standardized),,,pending_verification
+estimate,gho,indicator,legacy,M_Est_smk_curr_users,M_Est_smk_curr_users,"Number of current tobacco smokers, estimate",,,pending_verification
+estimate,gho,indicator,legacy,M_Est_smk_daily,M_Est_smk_daily,Estimate of daily tobacco smoking prevalence (%),,,pending_verification
+estimate,gho,indicator,legacy,M_Est_smk_daily_std,M_Est_smk_daily_std,Estimate of daily tobacco smoking prevalence (%) (age-standardized),,,pending_verification
+estimate,gho,indicator,legacy,M_Est_tob_curr,M_Est_tob_curr,Estimate of current tobacco use prevalence (%),,,pending_verification
+estimate,gho,indicator,legacy,M_Est_tob_curr_std,M_Est_tob_curr_std,Estimate of current tobacco use prevalence (%) (age-standardized),,,pending_verification

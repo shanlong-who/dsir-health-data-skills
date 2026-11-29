@@ -1,0 +1,1463 @@
+{
+  "release": "0.12.0",
+  "dataset": "sdg_adolescent_births",
+  "product": "United Nations Global SDG Indicators Database",
+  "indicator": "3.7.2",
+  "backend": "unsdg",
+  "scope": "global_country_area",
+  "geography": "geography.csv",
+  "retrieved_from": "2026-11-29T04:05:57Z",
+  "retrieved_through": "2026-11-29T04:06:37Z",
+  "area_count": 230,
+  "row_count": 7289,
+  "key_dimensions": [
+    "age",
+    "dim_location",
+    "sex",
+    "dim_reporting_type"
+  ],
+  "coverage_by_stratum": [
+    {
+      "series_code": "SP_DYN_ADKL",
+      "age": "10-14",
+      "dim_location": "ALLAREA",
+      "sex": "FEMALE",
+      "dim_reporting_type": "G",
+      "areas": 223,
+      "first_year": 2000,
+      "last_year": 2023,
+      "rows": 3505,
+      "valid_estimates": 3505
+    },
+    {
+      "series_code": "SP_DYN_ADKL",
+      "age": "15-19",
+      "dim_location": "ALLAREA",
+      "sex": "FEMALE",
+      "dim_reporting_type": "G",
+      "areas": 230,
+      "first_year": 2000,
+      "last_year": 2023,
+      "rows": 3784,
+      "valid_estimates": 3784
+    }
+  ],
+  "series": [
+    {
+      "code": "SP_DYN_ADKL",
+      "name": "Adolescent birth rate",
+      "unit": "Births per 1000 women",
+      "source_unit": "PER_1000_POP",
+      "denominator": "Women in the same age group",
+      "dimensions": {
+        "age": [
+          "10-14",
+          "15-19"
+        ],
+        "dim_location": [
+          "ALLAREA"
+        ],
+        "sex": [
+          "FEMALE"
+        ],
+        "dim_reporting_type": [
+          "G"
+        ]
+      },
+      "first_year": 2000,
+      "last_year": 2023,
+      "areas": 230,
+      "rows": 7289,
+      "value_missing": 0,
+      "lower_missing": 7289,
+      "upper_missing": 7289
+    }
+  ],
+  "areas": {
+    "ABW": {
+      "path": "sdg_adolescent_births/areas/ABW.csv",
+      "sha256": "9d98eeb0da8bf876a34ebb54759fc0138baefb819c5a9d628b5c41879b5d09ac",
+      "bytes": 3771,
+      "rows": 48
+    },
+    "AFG": {
+      "path": "sdg_adolescent_births/areas/AFG.csv",
+      "sha256": "11e6f4a5a4351050b48e46687ce3015af1fbf54e773109cf312679edee77a37a",
+      "bytes": 1702,
+      "rows": 21
+    },
+    "AGO": {
+      "path": "sdg_adolescent_births/areas/AGO.csv",
+      "sha256": "ac2eeb3e5e0d63a234e1ff1aeeb0b0b94fe8ba7cd388c47cd0cfe3ef5680b6ea",
+      "bytes": 1658,
+      "rows": 20
+    },
+    "AIA": {
+      "path": "sdg_adolescent_births/areas/AIA.csv",
+      "sha256": "9ce34e2ed3a1784435402c2da04431c4ce9020c5652cc711122b973bc62a51bc",
+      "bytes": 1334,
+      "rows": 16
+    },
+    "ALB": {
+      "path": "sdg_adolescent_births/areas/ALB.csv",
+      "sha256": "ce0785d64f933ae46e0ed54c1f71e5107db1a86f9398aeec1fad581fff5765df",
+      "bytes": 3459,
+      "rows": 46
+    },
+    "AND": {
+      "path": "sdg_adolescent_births/areas/AND.csv",
+      "sha256": "91ffbb5c4dc6b4159a6ae862a60f4ebb61915addbf8e7fb7e7224c031e0e3543",
+      "bytes": 3159,
+      "rows": 42
+    },
+    "ARE": {
+      "path": "sdg_adolescent_births/areas/ARE.csv",
+      "sha256": "94c3da0240993a60b17c37861c32dad8745044d91e301cff14b4446664a6542e",
+      "bytes": 2181,
+      "rows": 28
+    },
+    "ARG": {
+      "path": "sdg_adolescent_births/areas/ARG.csv",
+      "sha256": "423af0dda00ef6a6f6d05d75f5a98022dad56a72b2e957c98c39ac883a7f3160",
+      "bytes": 3653,
+      "rows": 46
+    },
+    "ARM": {
+      "path": "sdg_adolescent_births/areas/ARM.csv",
+      "sha256": "16dcd5408ec518ace3f9cce50d382a8bff92b1b8075fa1d04a2886c3f54108ac",
+      "bytes": 2978,
+      "rows": 39
+    },
+    "ASM": {
+      "path": "sdg_adolescent_births/areas/ASM.csv",
+      "sha256": "18b61c99fea7f6777d0086876e50ca0cfdf1b452384c0b41bdaabf37169d7b23",
+      "bytes": 3626,
+      "rows": 46
+    },
+    "ATG": {
+      "path": "sdg_adolescent_births/areas/ATG.csv",
+      "sha256": "9b342e31a8eb71f0fe34837976e2557944e4a3f1744e5c88fc7f42e41a56e256",
+      "bytes": 1784,
+      "rows": 22
+    },
+    "AUS": {
+      "path": "sdg_adolescent_births/areas/AUS.csv",
+      "sha256": "54e057753195f82d0eb843e0758b2427a46851e9c5ebc38adf1a0e8aa3083b30",
+      "bytes": 3592,
+      "rows": 46
+    },
+    "AUT": {
+      "path": "sdg_adolescent_births/areas/AUT.csv",
+      "sha256": "5ded871a8a9c8beee4935f278bd6ba02d30274c5955f2567338c51c78a6f5680",
+      "bytes": 3462,
+      "rows": 46
+    },
+    "AZE": {
+      "path": "sdg_adolescent_births/areas/AZE.csv",
+      "sha256": "00797a2a3c57c5bf3ee60ba5a81d0ab70c3d03f25a034129acfc89dfbd1b4498",
+      "bytes": 3337,
+      "rows": 44
+    },
+    "BDI": {
+      "path": "sdg_adolescent_births/areas/BDI.csv",
+      "sha256": "15dd1efe148eaade3d34976f51ea9ea26a25fa37470ba127222a55305232fb8e",
+      "bytes": 1646,
+      "rows": 20
+    },
+    "BEL": {
+      "path": "sdg_adolescent_births/areas/BEL.csv",
+      "sha256": "e6fe5a512f3ee0b1f5339d29edcf6b28f1abcdca9df5ddf595e2cf9dcfbdc6dd",
+      "bytes": 3449,
+      "rows": 46
+    },
+    "BEN": {
+      "path": "sdg_adolescent_births/areas/BEN.csv",
+      "sha256": "1c1825502d192d113e3a18b6467f6b0bcf2374797611c9e4f7e9409a33837416",
+      "bytes": 3018,
+      "rows": 38
+    },
+    "BES": {
+      "path": "sdg_adolescent_births/areas/BES.csv",
+      "sha256": "37f746f069a08dba5c381cda978b4f7e5f72e053954d5c50f5678707521facb0",
+      "bytes": 1592,
+      "rows": 20
+    },
+    "BFA": {
+      "path": "sdg_adolescent_births/areas/BFA.csv",
+      "sha256": "34fd957f04b525af0c3ce8e3334ee339ef687d62a79882bbf14c95c08d66a6a0",
+      "bytes": 2343,
+      "rows": 29
+    },
+    "BGD": {
+      "path": "sdg_adolescent_births/areas/BGD.csv",
+      "sha256": "ae3e382bec6c1743408bd305cb66ca6187eb1ebceaf1744819ad468b461ee21a",
+      "bytes": 3313,
+      "rows": 42
+    },
+    "BGR": {
+      "path": "sdg_adolescent_births/areas/BGR.csv",
+      "sha256": "f8e637d272c0a1412bf374e92b128b93503fcb40b6b8daa4ab32a6c9468a28dd",
+      "bytes": 3530,
+      "rows": 46
+    },
+    "BHR": {
+      "path": "sdg_adolescent_births/areas/BHR.csv",
+      "sha256": "600ec99635d8bff6aa0b2fcae2015fca00313ae96f4b6e5076b55fd40d7bb514",
+      "bytes": 3248,
+      "rows": 41
+    },
+    "BHS": {
+      "path": "sdg_adolescent_births/areas/BHS.csv",
+      "sha256": "1cc357aeb60456193f973cefd63786006f42927dfdddd8490901a133dabbd231",
+      "bytes": 2215,
+      "rows": 28
+    },
+    "BIH": {
+      "path": "sdg_adolescent_births/areas/BIH.csv",
+      "sha256": "0d996164cb54c949cee78a44897f0084d32cd0ee3fdf051327826bf207a521e6",
+      "bytes": 2894,
+      "rows": 37
+    },
+    "BLM": {
+      "path": "sdg_adolescent_births/areas/BLM.csv",
+      "sha256": "d9cf8177cf3074052b20127408ad613f110318ae2eaf17544894320dbea62237",
+      "bytes": 677,
+      "rows": 8
+    },
+    "BLR": {
+      "path": "sdg_adolescent_births/areas/BLR.csv",
+      "sha256": "c301f881028e55874e76b5e643f3fbac01d8fea76a92ce6d2af962143628b97d",
+      "bytes": 2901,
+      "rows": 38
+    },
+    "BLZ": {
+      "path": "sdg_adolescent_births/areas/BLZ.csv",
+      "sha256": "5d95a3b7c3871690aa54e147dd328547647c1d58547871a48997f91f4be56ff8",
+      "bytes": 2713,
+      "rows": 34
+    },
+    "BMU": {
+      "path": "sdg_adolescent_births/areas/BMU.csv",
+      "sha256": "a146161319bb0668024df611d881c3668c3239ba6b8ab4a0500b781b40c827ab",
+      "bytes": 3216,
+      "rows": 42
+    },
+    "BOL": {
+      "path": "sdg_adolescent_births/areas/BOL.csv",
+      "sha256": "d34d593c891eccc44ebbcb28428db8116da05e41aa213a5f552c1564d7f70417",
+      "bytes": 942,
+      "rows": 11
+    },
+    "BRA": {
+      "path": "sdg_adolescent_births/areas/BRA.csv",
+      "sha256": "b7748f0a17a662a6590368643e8fa463c63316dee390e1b823f816f7fb342230",
+      "bytes": 3659,
+      "rows": 46
+    },
+    "BRB": {
+      "path": "sdg_adolescent_births/areas/BRB.csv",
+      "sha256": "55961aeb5fe23a195ccba47a0dea23307360f2540a2d0c791ac0550cb0b9b20c",
+      "bytes": 1083,
+      "rows": 13
+    },
+    "BRN": {
+      "path": "sdg_adolescent_births/areas/BRN.csv",
+      "sha256": "445e2391557f5574308220b2b641bb58678a4889827d0a32cb9ae15316f4d58e",
+      "bytes": 2870,
+      "rows": 36
+    },
+    "BTN": {
+      "path": "sdg_adolescent_births/areas/BTN.csv",
+      "sha256": "9f515ad7ce6c767fdf46c825e40e578dd2cc0b980ada614f4cfbfd349d5c938e",
+      "bytes": 1212,
+      "rows": 15
+    },
+    "BWA": {
+      "path": "sdg_adolescent_births/areas/BWA.csv",
+      "sha256": "b171edb5f8995765197c59e3b1fe5360623a98858e45fd9a2859c4fa8518a7f9",
+      "bytes": 1696,
+      "rows": 21
+    },
+    "CAF": {
+      "path": "sdg_adolescent_births/areas/CAF.csv",
+      "sha256": "e693060855b0a4dabd6b4c9521fb16f0546b4356dd944b9462d786cb8ba0ccba",
+      "bytes": 1423,
+      "rows": 17
+    },
+    "CAN": {
+      "path": "sdg_adolescent_births/areas/CAN.csv",
+      "sha256": "b56c47f998ff0252849b5d3fe81c585fe84687d19991f64366d4c06ab17c9cc3",
+      "bytes": 3499,
+      "rows": 46
+    },
+    "CHE": {
+      "path": "sdg_adolescent_births/areas/CHE.csv",
+      "sha256": "b2554131d783eca5442be926d32ec1f906ba63290756f141a5ad8eb3ed5200e8",
+      "bytes": 3434,
+      "rows": 46
+    },
+    "CHL": {
+      "path": "sdg_adolescent_births/areas/CHL.csv",
+      "sha256": "856e9a587c27c057130d7d42e49c991218d717f0b971ff89b592302f949d79ad",
+      "bytes": 3753,
+      "rows": 48
+    },
+    "CHN": {
+      "path": "sdg_adolescent_births/areas/CHN.csv",
+      "sha256": "9a2d26daf233e01171483cbc1533d7ae764bf3164ac53630909e4187da037fd4",
+      "bytes": 1484,
+      "rows": 19
+    },
+    "CIV": {
+      "path": "sdg_adolescent_births/areas/CIV.csv",
+      "sha256": "d8b4ca7026b988a97dc08080299b572abccee937a4569935af02579abb5b37e9",
+      "bytes": 2820,
+      "rows": 35
+    },
+    "CMR": {
+      "path": "sdg_adolescent_births/areas/CMR.csv",
+      "sha256": "335f269fbdee498c55a048899895a19f4cf7e3d3b7969de3dcf09b3c245333e5",
+      "bytes": 2755,
+      "rows": 34
+    },
+    "COD": {
+      "path": "sdg_adolescent_births/areas/COD.csv",
+      "sha256": "10fb8040d278c4e3f0156f509c01d700bb82b2c749417beff9251dda428b75ab",
+      "bytes": 2265,
+      "rows": 28
+    },
+    "COG": {
+      "path": "sdg_adolescent_births/areas/COG.csv",
+      "sha256": "5bf4db85df69324f81a243c225406cb6d555dbd9961633b05b231dd7b4252441",
+      "bytes": 1499,
+      "rows": 18
+    },
+    "COK": {
+      "path": "sdg_adolescent_births/areas/COK.csv",
+      "sha256": "2bc8bda9058a9d21a8b500ca78ccc0dc8ad9f961aba03c60abf7124da4d22166",
+      "bytes": 2371,
+      "rows": 30
+    },
+    "COL": {
+      "path": "sdg_adolescent_births/areas/COL.csv",
+      "sha256": "2c52fbdeb74c08bfe42afe3679b8f56f58c5350713d448a02e24556a597ae2a1",
+      "bytes": 2883,
+      "rows": 36
+    },
+    "COM": {
+      "path": "sdg_adolescent_births/areas/COM.csv",
+      "sha256": "0c2c12596d885d222b62431a0567e040d879d69ef72d1d2f5a4b54651c610a8e",
+      "bytes": 1020,
+      "rows": 12
+    },
+    "CPV": {
+      "path": "sdg_adolescent_births/areas/CPV.csv",
+      "sha256": "b70ddaf38ace011eb40021ef254217f6523297780c35f167ca53a1a5d2538e37",
+      "bytes": 2254,
+      "rows": 28
+    },
+    "CRI": {
+      "path": "sdg_adolescent_births/areas/CRI.csv",
+      "sha256": "04145c22e6c9a148d737f6319db4c692f4b752d085b5719fb2b8361c30065698",
+      "bytes": 3657,
+      "rows": 46
+    },
+    "CUB": {
+      "path": "sdg_adolescent_births/areas/CUB.csv",
+      "sha256": "c996f0c979c76f7101c3bc47a05d42ae9b8b0b432caeb93d220c90d310190beb",
+      "bytes": 3652,
+      "rows": 46
+    },
+    "CUW": {
+      "path": "sdg_adolescent_births/areas/CUW.csv",
+      "sha256": "f0c4cee414a78d30d734deaa15a8aeade3b2f0d96d19e338d92860494f498acf",
+      "bytes": 1854,
+      "rows": 23
+    },
+    "CYM": {
+      "path": "sdg_adolescent_births/areas/CYM.csv",
+      "sha256": "cbc667a8936ffef21cf4689d9a4e316a5b2fefcaeffaa058d847ed6195983c87",
+      "bytes": 1325,
+      "rows": 16
+    },
+    "CYP": {
+      "path": "sdg_adolescent_births/areas/CYP.csv",
+      "sha256": "e706510ea49afca358583ef25322a73f8290914aa8d3d46511b35e2a062b25e0",
+      "bytes": 3409,
+      "rows": 46
+    },
+    "CZE": {
+      "path": "sdg_adolescent_births/areas/CZE.csv",
+      "sha256": "21d7d36091738c7fbe5723e67ae5ea2d96126c2e6e70701fd0091fb0aef28e63",
+      "bytes": 3468,
+      "rows": 46
+    },
+    "DEU": {
+      "path": "sdg_adolescent_births/areas/DEU.csv",
+      "sha256": "94af2bdf567e4809d66febedb432e37970a1b7133962ada08219751a497447e9",
+      "bytes": 3459,
+      "rows": 46
+    },
+    "DJI": {
+      "path": "sdg_adolescent_births/areas/DJI.csv",
+      "sha256": "59ab2d2f7224aa2a95a1f55038ed97c633fc12b56dca4d24eecd0c79ec5796e9",
+      "bytes": 942,
+      "rows": 11
+    },
+    "DMA": {
+      "path": "sdg_adolescent_births/areas/DMA.csv",
+      "sha256": "51723848e84b60f081e59ac555f4925843378e9168a33abedf61abd4a789537c",
+      "bytes": 926,
+      "rows": 11
+    },
+    "DNK": {
+      "path": "sdg_adolescent_births/areas/DNK.csv",
+      "sha256": "87e002d837a2af3339cc469fde57570c922e2adc6d62e3e2161127fcbd72ec5b",
+      "bytes": 3435,
+      "rows": 46
+    },
+    "DOM": {
+      "path": "sdg_adolescent_births/areas/DOM.csv",
+      "sha256": "0f4d26cf8efff205fec02d6c9e8de9de9eb0d46c0ef64f3f7b50c7f9ff833891",
+      "bytes": 2268,
+      "rows": 28
+    },
+    "DZA": {
+      "path": "sdg_adolescent_births/areas/DZA.csv",
+      "sha256": "4108984ed9d65c836e3642815425edb82f7f033bf82d24989a2df24a7a57b530",
+      "bytes": 1948,
+      "rows": 25
+    },
+    "ECU": {
+      "path": "sdg_adolescent_births/areas/ECU.csv",
+      "sha256": "f69521f2d32da54d45be22c6639b77f4e5987125ccbbaec55a451ad73191a6c0",
+      "bytes": 3658,
+      "rows": 46
+    },
+    "EGY": {
+      "path": "sdg_adolescent_births/areas/EGY.csv",
+      "sha256": "4d5c31322290560e73389e0ca3cdd3fdb6a0a42b54945d192158d492346f9576",
+      "bytes": 1561,
+      "rows": 19
+    },
+    "ERI": {
+      "path": "sdg_adolescent_births/areas/ERI.csv",
+      "sha256": "c1e0a88769b3e5cf29ff7bdff2582f60fdca52e5a2092826818a529b4879413a",
+      "bytes": 716,
+      "rows": 8
+    },
+    "ESP": {
+      "path": "sdg_adolescent_births/areas/ESP.csv",
+      "sha256": "171940a1e2cf30f7c69bd5d4b67466e2e11648354dbdc94915cb67f012662651",
+      "bytes": 3455,
+      "rows": 46
+    },
+    "EST": {
+      "path": "sdg_adolescent_births/areas/EST.csv",
+      "sha256": "2c71f01a1bc770e3f5ba9f4b48dc36b3f72462dfacadcf0ebfaae277f9b9ba43",
+      "bytes": 3496,
+      "rows": 46
+    },
+    "ETH": {
+      "path": "sdg_adolescent_births/areas/ETH.csv",
+      "sha256": "3a774fcac6a1275a72d4d91d36e64ac4332457a8481eaa5744c57b3c3b8b6aaa",
+      "bytes": 1955,
+      "rows": 24
+    },
+    "FIN": {
+      "path": "sdg_adolescent_births/areas/FIN.csv",
+      "sha256": "37ec966e16c8a8e8454e6bccde86383f1310f34284a67ed12144a0c2b1d26898",
+      "bytes": 3445,
+      "rows": 46
+    },
+    "FJI": {
+      "path": "sdg_adolescent_births/areas/FJI.csv",
+      "sha256": "c3608f04b35ba0a262025555e22dc9451a2e7b4eea5968da90cfb775146b9d6c",
+      "bytes": 1618,
+      "rows": 20
+    },
+    "FRA": {
+      "path": "sdg_adolescent_births/areas/FRA.csv",
+      "sha256": "a2e6c22d31e6cba13ce2b5d3b8a269a8704c353392a79f8d66c5210b434a21fc",
+      "bytes": 3532,
+      "rows": 47
+    },
+    "FRO": {
+      "path": "sdg_adolescent_births/areas/FRO.csv",
+      "sha256": "b4d2e8c3ae92194f0dc4ce6a19fb48a59526d03262a61eb6cc55425445b9089b",
+      "bytes": 2705,
+      "rows": 36
+    },
+    "FSM": {
+      "path": "sdg_adolescent_births/areas/FSM.csv",
+      "sha256": "7f88660c1a38a6892dae77adb060d0cae54cc9f87acccdd5d35e1b91461934bf",
+      "bytes": 1086,
+      "rows": 13
+    },
+    "GAB": {
+      "path": "sdg_adolescent_births/areas/GAB.csv",
+      "sha256": "cbc26f0b1dcfef821c82d6fc0ae5372846a2bab0ee99c3df5e821ba062e33a78",
+      "bytes": 1806,
+      "rows": 22
+    },
+    "GBR": {
+      "path": "sdg_adolescent_births/areas/GBR.csv",
+      "sha256": "799e765096bea026d4f458797fdfb52a7eb89a1831d236d838ced0cfcbbed4be",
+      "bytes": 3534,
+      "rows": 46
+    },
+    "GEO": {
+      "path": "sdg_adolescent_births/areas/GEO.csv",
+      "sha256": "558aab7d11bccca3b8e85481cab645e1c0b20b610156cc11aa2a57b23a18b414",
+      "bytes": 3569,
+      "rows": 46
+    },
+    "GGY": {
+      "path": "sdg_adolescent_births/areas/GGY.csv",
+      "sha256": "02bde0e895fba13f7b1b37895fe544c492ca88f28897083733e586f32d58123c",
+      "bytes": 244,
+      "rows": 2
+    },
+    "GHA": {
+      "path": "sdg_adolescent_births/areas/GHA.csv",
+      "sha256": "3c33e2a85b35e92d56db5dafe1d3d4f077055129f152e3815422f554122a4500",
+      "bytes": 2627,
+      "rows": 33
+    },
+    "GIB": {
+      "path": "sdg_adolescent_births/areas/GIB.csv",
+      "sha256": "3cbf595a769ff501872fabae9a836230157dd4493d6ac6c73bda7b24fa5c989c",
+      "bytes": 835,
+      "rows": 10
+    },
+    "GIN": {
+      "path": "sdg_adolescent_births/areas/GIN.csv",
+      "sha256": "6ca2c6cb308abd962a6ca6090e58012fd9f0f9917e45cebc36bf218a02b1af39",
+      "bytes": 2909,
+      "rows": 36
+    },
+    "GLP": {
+      "path": "sdg_adolescent_births/areas/GLP.csv",
+      "sha256": "44463b447d6ab14a736cbc0a9d5e2c6122ba918fbb598393dc77a2a2185e928e",
+      "bytes": 2720,
+      "rows": 35
+    },
+    "GMB": {
+      "path": "sdg_adolescent_births/areas/GMB.csv",
+      "sha256": "7c5e5aa17c24e11b2b4adfc260bb1d337c01b91e70f5f8c0a733785e998abdfb",
+      "bytes": 2734,
+      "rows": 34
+    },
+    "GNB": {
+      "path": "sdg_adolescent_births/areas/GNB.csv",
+      "sha256": "1e9a6f761e9927df2336470e33986b769054d9836db08eea429940b866a80ee5",
+      "bytes": 1813,
+      "rows": 22
+    },
+    "GNQ": {
+      "path": "sdg_adolescent_births/areas/GNQ.csv",
+      "sha256": "3fcc34e677c5d1c56159e8db215bb201f4c7628f18f6a1f859bdc0f6f2093cf8",
+      "bytes": 384,
+      "rows": 4
+    },
+    "GRC": {
+      "path": "sdg_adolescent_births/areas/GRC.csv",
+      "sha256": "28be64060929b5d211597cdb90ba810132f4e1871fa215f5fd7bb9173da410f7",
+      "bytes": 3454,
+      "rows": 46
+    },
+    "GRD": {
+      "path": "sdg_adolescent_births/areas/GRD.csv",
+      "sha256": "1429fc17050adc6b200a8c3e73be603e1d7cd62b6fe62cb66647c05dab6aa4b5",
+      "bytes": 1025,
+      "rows": 12
+    },
+    "GRL": {
+      "path": "sdg_adolescent_births/areas/GRL.csv",
+      "sha256": "f36cc9389b33fbac6f25a83929aaaf37b6de33c309a0ecaddb4fbf1fa45604b5",
+      "bytes": 3456,
+      "rows": 44
+    },
+    "GTM": {
+      "path": "sdg_adolescent_births/areas/GTM.csv",
+      "sha256": "12f656612a87b1d535e47978e8dae23653e473fbdfcfaaa1de76a2cc230de09c",
+      "bytes": 2962,
+      "rows": 37
+    },
+    "GUF": {
+      "path": "sdg_adolescent_births/areas/GUF.csv",
+      "sha256": "4a69a7fd6391a35a4274bce1659725b7b19f04d719111d7ab4039d9268b99fd4",
+      "bytes": 3247,
+      "rows": 41
+    },
+    "GUM": {
+      "path": "sdg_adolescent_births/areas/GUM.csv",
+      "sha256": "a672579427c8374f879cf51d0086d076e4d6ec371466926458e6e3ba1261d587",
+      "bytes": 3102,
+      "rows": 39
+    },
+    "GUY": {
+      "path": "sdg_adolescent_births/areas/GUY.csv",
+      "sha256": "2c43f3e2d94a534d4dfa78b5d2d5314be0814b370af4d431e46a10fc5674e8bf",
+      "bytes": 2026,
+      "rows": 25
+    },
+    "HKG": {
+      "path": "sdg_adolescent_births/areas/HKG.csv",
+      "sha256": "b9d56cc9ffcc93a128be8cd924598f50337afac2acc43e015bbcb72f4cd2d470",
+      "bytes": 3531,
+      "rows": 46
+    },
+    "HND": {
+      "path": "sdg_adolescent_births/areas/HND.csv",
+      "sha256": "9d9ae0eb59e8ca505f78dad99e0b722fad9e6fb3052bf86b8de30fd20e8f06b1",
+      "bytes": 1876,
+      "rows": 23
+    },
+    "HRV": {
+      "path": "sdg_adolescent_births/areas/HRV.csv",
+      "sha256": "28b8007b0848bc69e86c24b90ab0dfe91491756d533d87896e6925d695afa584",
+      "bytes": 3629,
+      "rows": 48
+    },
+    "HTI": {
+      "path": "sdg_adolescent_births/areas/HTI.csv",
+      "sha256": "040c0b4d8c3ef4b1f29f2f596172e43599045a426a52e96fe5f65674e300ad9c",
+      "bytes": 1707,
+      "rows": 21
+    },
+    "HUN": {
+      "path": "sdg_adolescent_births/areas/HUN.csv",
+      "sha256": "d8e14dc03efe6266eedf14ca9002bc33243f2544ace2d8973d7eb5676ff5aa34",
+      "bytes": 3529,
+      "rows": 46
+    },
+    "IDN": {
+      "path": "sdg_adolescent_births/areas/IDN.csv",
+      "sha256": "53f8422f58b7c91d048cf1b0e0e325350eeb610615ecb0ecad113ec119d79b15",
+      "bytes": 2108,
+      "rows": 26
+    },
+    "IND": {
+      "path": "sdg_adolescent_births/areas/IND.csv",
+      "sha256": "0ab70b5297fefb03fb0a210eb63de2c8090d5bfc1522b61baa168b89e9439a3d",
+      "bytes": 2894,
+      "rows": 37
+    },
+    "IRL": {
+      "path": "sdg_adolescent_births/areas/IRL.csv",
+      "sha256": "5616cdec56c57f24142932370bc3395db5005be4a6a4b1b4868bfcf96b063850",
+      "bytes": 3479,
+      "rows": 46
+    },
+    "IRN": {
+      "path": "sdg_adolescent_births/areas/IRN.csv",
+      "sha256": "fb93ef5cdb6fbd540f523521c1b85cd3ad5a0a95df5ebb3e44a216d55751f5ed",
+      "bytes": 1645,
+      "rows": 20
+    },
+    "IRQ": {
+      "path": "sdg_adolescent_births/areas/IRQ.csv",
+      "sha256": "0fa320fd419690302415cfc557648dd7c02c61a13802aac9d914379bdb09fceb",
+      "bytes": 1956,
+      "rows": 24
+    },
+    "ISL": {
+      "path": "sdg_adolescent_births/areas/ISL.csv",
+      "sha256": "ee9802f8482d58024bcf6852eaa9e8e592189afcfb9594207ae52cafff61eb3e",
+      "bytes": 3420,
+      "rows": 46
+    },
+    "ISR": {
+      "path": "sdg_adolescent_births/areas/ISR.csv",
+      "sha256": "48222908b31529ae8395fedd9064a1116b1977f5edeff2f131041ea8545f0720",
+      "bytes": 3511,
+      "rows": 46
+    },
+    "ITA": {
+      "path": "sdg_adolescent_births/areas/ITA.csv",
+      "sha256": "06eeaa5293c8ca0b03c7331d36033df045843167eb8332a829440d990f44dae3",
+      "bytes": 3433,
+      "rows": 46
+    },
+    "JAM": {
+      "path": "sdg_adolescent_births/areas/JAM.csv",
+      "sha256": "ddc29879394ce0b62bb0cd9755a8d1d577378afaafd789113dc326b61d561c1a",
+      "bytes": 2948,
+      "rows": 38
+    },
+    "JEY": {
+      "path": "sdg_adolescent_births/areas/JEY.csv",
+      "sha256": "a3646a99608ac52d938f435faed9d045bf11ae26ffbdbbf5d3281d45ef3d6051",
+      "bytes": 538,
+      "rows": 6
+    },
+    "JOR": {
+      "path": "sdg_adolescent_births/areas/JOR.csv",
+      "sha256": "f73932ce1737c72a879fc024d989b2b845065794972bf060df14b0113b7b6799",
+      "bytes": 2007,
+      "rows": 25
+    },
+    "JPN": {
+      "path": "sdg_adolescent_births/areas/JPN.csv",
+      "sha256": "c80f9d8dd3f2f5fcdc645525ae5019ad25530b7b7a935590dc6baa7629fe4a48",
+      "bytes": 3333,
+      "rows": 45
+    },
+    "KAZ": {
+      "path": "sdg_adolescent_births/areas/KAZ.csv",
+      "sha256": "5594f1bbe410c4d36ed3eeb539667afb2043fb9622da7854793399bb252b56f0",
+      "bytes": 3662,
+      "rows": 48
+    },
+    "KEN": {
+      "path": "sdg_adolescent_births/areas/KEN.csv",
+      "sha256": "f099c5f43271cfd067385e87c81f199116c9aa38f0da5e474e865b9227de7d8d",
+      "bytes": 2431,
+      "rows": 30
+    },
+    "KGZ": {
+      "path": "sdg_adolescent_births/areas/KGZ.csv",
+      "sha256": "687aa00416736006541397c188a4c70c7ce014a83b96a2b152e8a16932ea9f4e",
+      "bytes": 3789,
+      "rows": 48
+    },
+    "KHM": {
+      "path": "sdg_adolescent_births/areas/KHM.csv",
+      "sha256": "7e962754858f205f1bd2063e22271bdcd7e4bbb9dfdfbd1a64e7ad21ad1dfeec",
+      "bytes": 2553,
+      "rows": 32
+    },
+    "KIR": {
+      "path": "sdg_adolescent_births/areas/KIR.csv",
+      "sha256": "379e2c330d8c07056acc828a3131a80a11abaa5d71e0ee85d813081acb56be8b",
+      "bytes": 1410,
+      "rows": 17
+    },
+    "KNA": {
+      "path": "sdg_adolescent_births/areas/KNA.csv",
+      "sha256": "2da1c481812a6805b7eb550f552a40443c812ff755343d7813e0234b7841b5e9",
+      "bytes": 329,
+      "rows": 3
+    },
+    "KOR": {
+      "path": "sdg_adolescent_births/areas/KOR.csv",
+      "sha256": "68f98f20ea128a6f412a20b62472d410493b14e1e4431302f502344548c19a53",
+      "bytes": 3394,
+      "rows": 46
+    },
+    "KWT": {
+      "path": "sdg_adolescent_births/areas/KWT.csv",
+      "sha256": "1be1726b166a8d040e70ff104a93861c6592a3c94747633b5f50ac1e51a1774e",
+      "bytes": 3478,
+      "rows": 46
+    },
+    "LAO": {
+      "path": "sdg_adolescent_births/areas/LAO.csv",
+      "sha256": "f13ca09b6524dd8e95027279609b5b9cb74f8bd4a8b8fa58ab2cee1c2f99f810",
+      "bytes": 1330,
+      "rows": 16
+    },
+    "LBN": {
+      "path": "sdg_adolescent_births/areas/LBN.csv",
+      "sha256": "469b9c11cacef920ade5a59c3712431317d283d67e8feb0e50810419cd6609d8",
+      "bytes": 244,
+      "rows": 2
+    },
+    "LBR": {
+      "path": "sdg_adolescent_births/areas/LBR.csv",
+      "sha256": "b6f53a02602ee72d3f4c9c22704cea0742524aa6ea1a1f311317e81559830a29",
+      "bytes": 2837,
+      "rows": 35
+    },
+    "LBY": {
+      "path": "sdg_adolescent_births/areas/LBY.csv",
+      "sha256": "1c9a702fe5bdcdef597da7cc2469c83be195f29e5bd059a40b31d9742141a134",
+      "bytes": 683,
+      "rows": 8
+    },
+    "LCA": {
+      "path": "sdg_adolescent_births/areas/LCA.csv",
+      "sha256": "1446ee860a79fb688143aefeef890daccef9b38d11abc859803d9b52ea1a637c",
+      "bytes": 1628,
+      "rows": 20
+    },
+    "LIE": {
+      "path": "sdg_adolescent_births/areas/LIE.csv",
+      "sha256": "72f3fed657e685cd2a3ecdc330eaa0111aeb1d95dd299327a967a5919c633eae",
+      "bytes": 3377,
+      "rows": 46
+    },
+    "LKA": {
+      "path": "sdg_adolescent_births/areas/LKA.csv",
+      "sha256": "47e65544650e4723a27325388f6e148315d83da24425deca30b456407dd2b5b1",
+      "bytes": 2406,
+      "rows": 30
+    },
+    "LSO": {
+      "path": "sdg_adolescent_births/areas/LSO.csv",
+      "sha256": "8da3ad530bedd1c896dcf7438384e02b02335d698f6ba2643d9c22c24f61a4d6",
+      "bytes": 2772,
+      "rows": 35
+    },
+    "LTU": {
+      "path": "sdg_adolescent_births/areas/LTU.csv",
+      "sha256": "7729981ebba029fbc814e4efbc827c10139d8b4b191052c2942dd03b64b0b712",
+      "bytes": 3486,
+      "rows": 46
+    },
+    "LUX": {
+      "path": "sdg_adolescent_births/areas/LUX.csv",
+      "sha256": "365318aa9e4cd2201fa5b354168a85849e000b431364958751a20a635502da40",
+      "bytes": 3415,
+      "rows": 46
+    },
+    "LVA": {
+      "path": "sdg_adolescent_births/areas/LVA.csv",
+      "sha256": "760ea36e5427497548c108a8d347d998b3344e3a1f96b7776ae42a7d1d3248f3",
+      "bytes": 3505,
+      "rows": 46
+    },
+    "MAC": {
+      "path": "sdg_adolescent_births/areas/MAC.csv",
+      "sha256": "5b13a47c63c8b7db545d2787624293d88d8722c8bcdff027208d803cfd753bfe",
+      "bytes": 3202,
+      "rows": 42
+    },
+    "MAF": {
+      "path": "sdg_adolescent_births/areas/MAF.csv",
+      "sha256": "14d5248da2c7a948ee88d71890afb240d05cd15eabbf549161678643b6e91397",
+      "bytes": 1300,
+      "rows": 16
+    },
+    "MAR": {
+      "path": "sdg_adolescent_births/areas/MAR.csv",
+      "sha256": "995b11822cadd04e54e787bf2c0caa4f87cffcb6b3c406cdba1d8ff419e873fc",
+      "bytes": 1026,
+      "rows": 12
+    },
+    "MDA": {
+      "path": "sdg_adolescent_births/areas/MDA.csv",
+      "sha256": "f9b3b32410855c106a6983cacce86f83af1f2b3ef0fbaadfd8ccc57dbfb338d4",
+      "bytes": 3301,
+      "rows": 42
+    },
+    "MDG": {
+      "path": "sdg_adolescent_births/areas/MDG.csv",
+      "sha256": "dd3bc66cf41450a546842f61e63abc8d7c33747bf4490447279baa135dfd6941",
+      "bytes": 2755,
+      "rows": 34
+    },
+    "MDV": {
+      "path": "sdg_adolescent_births/areas/MDV.csv",
+      "sha256": "07f512526230c43de7672a40f86432c2a85ec53f1cb5d5e99acb86974cd9c1f5",
+      "bytes": 2844,
+      "rows": 36
+    },
+    "MEX": {
+      "path": "sdg_adolescent_births/areas/MEX.csv",
+      "sha256": "a322f61841125cae03be25a61617f5d412fd43545ce7dd54cf578b33bedd757e",
+      "bytes": 3504,
+      "rows": 44
+    },
+    "MHL": {
+      "path": "sdg_adolescent_births/areas/MHL.csv",
+      "sha256": "5249dcfba77f849497fb73163f55c0ec1b74c01831043e82c521740dc37d5b1e",
+      "bytes": 802,
+      "rows": 9
+    },
+    "MKD": {
+      "path": "sdg_adolescent_births/areas/MKD.csv",
+      "sha256": "d8641384d0e40595ab6aace696ee7570f071f82b13986ccda26bbf5b2c5481b1",
+      "bytes": 3494,
+      "rows": 46
+    },
+    "MLI": {
+      "path": "sdg_adolescent_births/areas/MLI.csv",
+      "sha256": "220ae55f7868ca491171a14c997f51b0b9b36cfeb1197ea8a4ee24797596c2b9",
+      "bytes": 2194,
+      "rows": 27
+    },
+    "MLT": {
+      "path": "sdg_adolescent_births/areas/MLT.csv",
+      "sha256": "5270c9a263fc5309dd519ca02e58843a8bd194319a0f5d22748d06da9d8293ba",
+      "bytes": 3474,
+      "rows": 46
+    },
+    "MMR": {
+      "path": "sdg_adolescent_births/areas/MMR.csv",
+      "sha256": "73e24c9d649cf2f05dee874c20b66271d172ec31fa8221df83784f6185a42419",
+      "bytes": 1181,
+      "rows": 14
+    },
+    "MNE": {
+      "path": "sdg_adolescent_births/areas/MNE.csv",
+      "sha256": "3e759e3659fcee4a49adf4c0ca9a76713459b541aa560f41b743dd0ab784d13f",
+      "bytes": 3342,
+      "rows": 44
+    },
+    "MNG": {
+      "path": "sdg_adolescent_births/areas/MNG.csv",
+      "sha256": "21e95f1a274ba35201169c63f1c535aed80bfcdc2265f1813231132b0da6ece6",
+      "bytes": 3642,
+      "rows": 48
+    },
+    "MNP": {
+      "path": "sdg_adolescent_births/areas/MNP.csv",
+      "sha256": "1dbac6713b5f68265bd6c8fc91e7a43ce3db90a03e039a6187e8e40c2ff7e7a2",
+      "bytes": 2405,
+      "rows": 30
+    },
+    "MOZ": {
+      "path": "sdg_adolescent_births/areas/MOZ.csv",
+      "sha256": "cda6a4983070de5bcae4952e8d712c93113dd5a3d9e185652582404cfdac2b0b",
+      "bytes": 1878,
+      "rows": 23
+    },
+    "MRT": {
+      "path": "sdg_adolescent_births/areas/MRT.csv",
+      "sha256": "20c0d19c8c60ffc46e655fb427ec1c386b86209f48c86fdf42281c1fd59c5c50",
+      "bytes": 2357,
+      "rows": 29
+    },
+    "MSR": {
+      "path": "sdg_adolescent_births/areas/MSR.csv",
+      "sha256": "394f10f04f86c296d4b3a800d088f4916b80663bb5918417bd2df7b9d415a43f",
+      "bytes": 2279,
+      "rows": 29
+    },
+    "MTQ": {
+      "path": "sdg_adolescent_births/areas/MTQ.csv",
+      "sha256": "c4da2aed03b8eef1b051bb0188a2b8bed1e1f11f2691c0c5297b07466a0460d6",
+      "bytes": 3188,
+      "rows": 41
+    },
+    "MUS": {
+      "path": "sdg_adolescent_births/areas/MUS.csv",
+      "sha256": "1bb1756c105c2a357d19f2ca6df019637ece1aa85076c04195b937ab69a8b120",
+      "bytes": 3802,
+      "rows": 48
+    },
+    "MWI": {
+      "path": "sdg_adolescent_births/areas/MWI.csv",
+      "sha256": "ff4c792d1f84e16ec4716081b545d8db9154ecafa0a4957da4410d1475aa47e4",
+      "bytes": 2592,
+      "rows": 32
+    },
+    "MYS": {
+      "path": "sdg_adolescent_births/areas/MYS.csv",
+      "sha256": "3249051ee1a9f10d227d18c1cf3ca322c15c0b8cac4cb9402005ff9d62418b8c",
+      "bytes": 3470,
+      "rows": 44
+    },
+    "MYT": {
+      "path": "sdg_adolescent_births/areas/MYT.csv",
+      "sha256": "1be1ff6cb589927b7b01b231d7439fd85d2aadf13b789b2a03b0ea1b86dc05b6",
+      "bytes": 1806,
+      "rows": 23
+    },
+    "NAM": {
+      "path": "sdg_adolescent_births/areas/NAM.csv",
+      "sha256": "a6a4992017fea098fb55c02d33af9d21768b787be7ffe5cdafd3f5b38be5b52e",
+      "bytes": 1793,
+      "rows": 22
+    },
+    "NCL": {
+      "path": "sdg_adolescent_births/areas/NCL.csv",
+      "sha256": "b584b45bcd7013091e60af28bb814c8290ad1da18b7ce8e233ec62b6676d4f1e",
+      "bytes": 2695,
+      "rows": 35
+    },
+    "NER": {
+      "path": "sdg_adolescent_births/areas/NER.csv",
+      "sha256": "3684b8dd32a864224a636f450e4553324950e3b540b8b40cb5bacd68a8754001",
+      "bytes": 1405,
+      "rows": 17
+    },
+    "NGA": {
+      "path": "sdg_adolescent_births/areas/NGA.csv",
+      "sha256": "92b8e48be06333ec5fd339a618e3c24e4e89a8d7202b87e9a1eda1f664a29f22",
+      "bytes": 3058,
+      "rows": 38
+    },
+    "NIC": {
+      "path": "sdg_adolescent_births/areas/NIC.csv",
+      "sha256": "d8591ad54b50c71abba5806a4002524a6e8233249252bb31adb1057b6dff7231",
+      "bytes": 2427,
+      "rows": 30
+    },
+    "NIU": {
+      "path": "sdg_adolescent_births/areas/NIU.csv",
+      "sha256": "b6adc3cd8d9c3219b3aa129c57813f568b82cb04cfa69aa8d7c68c619ba2841a",
+      "bytes": 2064,
+      "rows": 27
+    },
+    "NLD": {
+      "path": "sdg_adolescent_births/areas/NLD.csv",
+      "sha256": "34f21d7281c9584505c49066f5acefc17eb5ec31594926668e5aaf0ff4dac9ba",
+      "bytes": 3400,
+      "rows": 46
+    },
+    "NOR": {
+      "path": "sdg_adolescent_births/areas/NOR.csv",
+      "sha256": "ed2a4da20e0cf1c0fef14c4030c9f1b17b1a23e837a4fa5c282d1cbc73fe0986",
+      "bytes": 3440,
+      "rows": 46
+    },
+    "NPL": {
+      "path": "sdg_adolescent_births/areas/NPL.csv",
+      "sha256": "90ac17d9b59c7216e0e4222fcd9e122ff7b44f32182a4366fda2129c0a0dbee7",
+      "bytes": 2709,
+      "rows": 34
+    },
+    "NRU": {
+      "path": "sdg_adolescent_births/areas/NRU.csv",
+      "sha256": "b5e4769e83e8970763dc54a9715d247db8becb391aa017ef268765bc2c95f971",
+      "bytes": 2385,
+      "rows": 31
+    },
+    "NZL": {
+      "path": "sdg_adolescent_births/areas/NZL.csv",
+      "sha256": "004f656f70e5cf78672c8e08cb7ecc8123800bc7e614849840849f6a9d003a9a",
+      "bytes": 3729,
+      "rows": 48
+    },
+    "OMN": {
+      "path": "sdg_adolescent_births/areas/OMN.csv",
+      "sha256": "f6d611d69c46d81fd89cca2af4ca9d8d8a5f95376b5aca688b5d2d4da4613e6f",
+      "bytes": 2967,
+      "rows": 39
+    },
+    "PAK": {
+      "path": "sdg_adolescent_births/areas/PAK.csv",
+      "sha256": "01926b1d79416a4a416af6961e70c63e5e88a9f9b1fc56eee2f2ce17bafb2265",
+      "bytes": 1928,
+      "rows": 24
+    },
+    "PAN": {
+      "path": "sdg_adolescent_births/areas/PAN.csv",
+      "sha256": "937dc87ec14123f0e66ebc35fa230e385af4a555c42c9c2086e990f9aa9e12d9",
+      "bytes": 3488,
+      "rows": 44
+    },
+    "PER": {
+      "path": "sdg_adolescent_births/areas/PER.csv",
+      "sha256": "b7060366e2a801ca02b8c052bcca4ba55bb748834eddc98c7e992b06e8e2b807",
+      "bytes": 3487,
+      "rows": 44
+    },
+    "PHL": {
+      "path": "sdg_adolescent_births/areas/PHL.csv",
+      "sha256": "adf7d523f23bdd673ba9d74c9b22464483d44d626980e5be59bc4e6db3ccf022",
+      "bytes": 2941,
+      "rows": 37
+    },
+    "PLW": {
+      "path": "sdg_adolescent_births/areas/PLW.csv",
+      "sha256": "b8c86f0402ef5cc28cb2aec52ac24672e4c8f9d85d15ed38424723ff0f77efff",
+      "bytes": 2245,
+      "rows": 29
+    },
+    "PNG": {
+      "path": "sdg_adolescent_births/areas/PNG.csv",
+      "sha256": "c13ea4248e9602421be6a527f2675ff680919488496726bfa1e246cf44423b32",
+      "bytes": 1179,
+      "rows": 14
+    },
+    "POL": {
+      "path": "sdg_adolescent_births/areas/POL.csv",
+      "sha256": "fb0de74ca89c6e792fe60667e8715ae3bfdb3420f38e7edf279c22e04ea5a94e",
+      "bytes": 3476,
+      "rows": 46
+    },
+    "PRI": {
+      "path": "sdg_adolescent_births/areas/PRI.csv",
+      "sha256": "e6470e76b41ffe40ac74a5f6e4331ec6434b9392386f3a8864b3a8f6f31daf0c",
+      "bytes": 3814,
+      "rows": 48
+    },
+    "PRK": {
+      "path": "sdg_adolescent_births/areas/PRK.csv",
+      "sha256": "ff07ef1d893570a86e798e224f7f8cae69fb0dd9d280a651f451c4803f0a8065",
+      "bytes": 453,
+      "rows": 5
+    },
+    "PRT": {
+      "path": "sdg_adolescent_births/areas/PRT.csv",
+      "sha256": "2b957567ab6c33f5d1652817941f71263f9fbbaa110e737f58ef83e11b2c4af9",
+      "bytes": 3481,
+      "rows": 46
+    },
+    "PRY": {
+      "path": "sdg_adolescent_births/areas/PRY.csv",
+      "sha256": "4f5d2f8dc94559bb57983fa635c881e7cefeaea3b85b89502a8ad47e824ccb94",
+      "bytes": 1486,
+      "rows": 18
+    },
+    "PSE": {
+      "path": "sdg_adolescent_births/areas/PSE.csv",
+      "sha256": "aa746e80e438e97a47317be93cb0b31622a5996511fc5f650fa26d9ab92ea6c1",
+      "bytes": 1978,
+      "rows": 25
+    },
+    "PYF": {
+      "path": "sdg_adolescent_births/areas/PYF.csv",
+      "sha256": "302a265fd19996e4b54d00b29b4ec7c10893adbac12a6b50b293dfb2002a55e7",
+      "bytes": 2266,
+      "rows": 29
+    },
+    "QAT": {
+      "path": "sdg_adolescent_births/areas/QAT.csv",
+      "sha256": "b06e44f5877e99eaefac3568e31d1fee6ddc29b53ed56b7cda147f46078e24f7",
+      "bytes": 3415,
+      "rows": 45
+    },
+    "REU": {
+      "path": "sdg_adolescent_births/areas/REU.csv",
+      "sha256": "97386c6642eade7d8844f886f9865557d3acb5fcd660b92e6c2ac820fd9646d2",
+      "bytes": 3166,
+      "rows": 41
+    },
+    "ROU": {
+      "path": "sdg_adolescent_births/areas/ROU.csv",
+      "sha256": "18d4461e011d52fed394a0e22d6742c2c12d71b5bd5653d9230023ddd5cfdac9",
+      "bytes": 3539,
+      "rows": 46
+    },
+    "RUS": {
+      "path": "sdg_adolescent_births/areas/RUS.csv",
+      "sha256": "3d5c358910659542939347409c611fa084d2734f5b3bd06bb3ab8c1cc2f9755b",
+      "bytes": 3462,
+      "rows": 46
+    },
+    "RWA": {
+      "path": "sdg_adolescent_births/areas/RWA.csv",
+      "sha256": "f8e74427d7ddeec8243815043a547d7ef4ea5e27a794892f2ad04647e8bd13b7",
+      "bytes": 3018,
+      "rows": 38
+    },
+    "SAU": {
+      "path": "sdg_adolescent_births/areas/SAU.csv",
+      "sha256": "0532728bb1307d9e54db65a3ea5c0917b64d3ada4d099483018dbea1b1efdfe3",
+      "bytes": 701,
+      "rows": 8
+    },
+    "SDG-158": {
+      "path": "sdg_adolescent_births/areas/SDG-158.csv",
+      "sha256": "5cd9bd8338ab7efffb10e406bbfc1fe3e31b2a50b5fee8f1b3c74129445b44ca",
+      "bytes": 3343,
+      "rows": 43
+    },
+    "SDG-412": {
+      "path": "sdg_adolescent_births/areas/SDG-412.csv",
+      "sha256": "dfcd692e91b8941745bc3303546fea32bc7f8ed234f807fd77c65a55baba0367",
+      "bytes": 3230,
+      "rows": 40
+    },
+    "SDN": {
+      "path": "sdg_adolescent_births/areas/SDN.csv",
+      "sha256": "2a4c44398034316963a5c7be889b0c1cf08b0af7ed82974077c97a5da7c5aff2",
+      "bytes": 1498,
+      "rows": 18
+    },
+    "SEN": {
+      "path": "sdg_adolescent_births/areas/SEN.csv",
+      "sha256": "162e66fd7f2911e7bf7dfc07e7701e8aea43c5de5438cb3db4f72dfd0e32c2c3",
+      "bytes": 3019,
+      "rows": 38
+    },
+    "SGP": {
+      "path": "sdg_adolescent_births/areas/SGP.csv",
+      "sha256": "b9718e850f4c44b04d1856c80fc1be5b44cc2ec62f6becad9e68d9d48c109c6c",
+      "bytes": 3555,
+      "rows": 46
+    },
+    "SLB": {
+      "path": "sdg_adolescent_births/areas/SLB.csv",
+      "sha256": "ee2962e82a483f64b5f0edf7ff085b850c7050f563c4e12e54e688a987d2ca56",
+      "bytes": 465,
+      "rows": 5
+    },
+    "SLE": {
+      "path": "sdg_adolescent_births/areas/SLE.csv",
+      "sha256": "35b512ef4a71d1fc2f7d77f1efbb4769861cc4e7371f4e5315152cf1c3f8b1be",
+      "bytes": 2604,
+      "rows": 32
+    },
+    "SLV": {
+      "path": "sdg_adolescent_births/areas/SLV.csv",
+      "sha256": "c570b347ce16b5c6cd0d5a57012a380f556f7b084fb2fa174a195464ede510b1",
+      "bytes": 2642,
+      "rows": 33
+    },
+    "SMR": {
+      "path": "sdg_adolescent_births/areas/SMR.csv",
+      "sha256": "58a22b6528b6d7935ee7a2b2b68589d4b050e007356f469cf989f28a66b08bb9",
+      "bytes": 1410,
+      "rows": 18
+    },
+    "SOM": {
+      "path": "sdg_adolescent_births/areas/SOM.csv",
+      "sha256": "8dd79080989bc748689e3dfa682ec48736baa19a4550f0305dc0d69ac009aade",
+      "bytes": 1500,
+      "rows": 18
+    },
+    "SPM": {
+      "path": "sdg_adolescent_births/areas/SPM.csv",
+      "sha256": "4b1732ba0fcedb6033bb94db3d726afb73854ffede10f897e2a90419cb6a005b",
+      "bytes": 1267,
+      "rows": 16
+    },
+    "SRB": {
+      "path": "sdg_adolescent_births/areas/SRB.csv",
+      "sha256": "60a3c6c4b8905b625bf84dcddae50ad51d720226c02ea7f42ca90f0d339b218e",
+      "bytes": 3511,
+      "rows": 46
+    },
+    "SSD": {
+      "path": "sdg_adolescent_births/areas/SSD.csv",
+      "sha256": "69165101630c121cb6e01a4b97813c38cc9d80d29349fdbbae97662a32119a99",
+      "bytes": 721,
+      "rows": 8
+    },
+    "STP": {
+      "path": "sdg_adolescent_births/areas/STP.csv",
+      "sha256": "68e23d1e4f9a60a548249fe2a95fe3fb46240c014d31bfa2c01838e9016fc2d2",
+      "bytes": 1870,
+      "rows": 23
+    },
+    "SUR": {
+      "path": "sdg_adolescent_births/areas/SUR.csv",
+      "sha256": "ea1ce3376dcdcf57345d611a40549cf12b585e7d7ee34cccd4fa9d5d3bb43889",
+      "bytes": 3186,
+      "rows": 40
+    },
+    "SVK": {
+      "path": "sdg_adolescent_births/areas/SVK.csv",
+      "sha256": "5093c3043114c0f0ee23a94c07cc8958ffb5ff7e17f8540838f03fe838bfe6c9",
+      "bytes": 3516,
+      "rows": 46
+    },
+    "SVN": {
+      "path": "sdg_adolescent_births/areas/SVN.csv",
+      "sha256": "648337a17b5076159764f34291a5f4a7194c21a4812620d4e82baaa23669435c",
+      "bytes": 3446,
+      "rows": 46
+    },
+    "SWE": {
+      "path": "sdg_adolescent_births/areas/SWE.csv",
+      "sha256": "0f2823d3d6f21649ea3d71cd9eaba3dcd5a6112130db332d520af0422198cb9b",
+      "bytes": 3448,
+      "rows": 46
+    },
+    "SWZ": {
+      "path": "sdg_adolescent_births/areas/SWZ.csv",
+      "sha256": "b1de955eb0aa6d4eb4bc8fc96aaa5b6df8e1b07dcd7e0ac9fed708466848f800",
+      "bytes": 1797,
+      "rows": 22
+    },
+    "SYC": {
+      "path": "sdg_adolescent_births/areas/SYC.csv",
+      "sha256": "264fffcede3ffd3e70f803c65e1af67a6312433740177996742e2f5e0f1ce1da",
+      "bytes": 3578,
+      "rows": 48
+    },
+    "SYR": {
+      "path": "sdg_adolescent_births/areas/SYR.csv",
+      "sha256": "76778ced1d81c2b7c496e85eb18f50e9d0cfe0824f09472046d880ce38900201",
+      "bytes": 245,
+      "rows": 2
+    },
+    "TCA": {
+      "path": "sdg_adolescent_births/areas/TCA.csv",
+      "sha256": "65e99f23af4a26ced3b01e521582254785311f88f9827b210eaf24b69fd267fd",
+      "bytes": 3463,
+      "rows": 44
+    },
+    "TCD": {
+      "path": "sdg_adolescent_births/areas/TCD.csv",
+      "sha256": "7cb55217189f1c37aa34c0136c2c5814b7d271e2ab84bfc2bb72b5735457a228",
+      "bytes": 2132,
+      "rows": 26
+    },
+    "TGO": {
+      "path": "sdg_adolescent_births/areas/TGO.csv",
+      "sha256": "f5b68a6c98c5652b3cba0ff8dc4991409ad8977cdd6c88288fe4c81d3d9bc239",
+      "bytes": 1935,
+      "rows": 24
+    },
+    "THA": {
+      "path": "sdg_adolescent_births/areas/THA.csv",
+      "sha256": "c976e29bc091cf27d76bee84e8e81fc354bf6b326175f067eec8f5532ba483ad",
+      "bytes": 3524,
+      "rows": 46
+    },
+    "TJK": {
+      "path": "sdg_adolescent_births/areas/TJK.csv",
+      "sha256": "07a2a3eca8b6e3463fca4f5ab9ab54c6f7d0a9af642fea77835252f02f4ee889",
+      "bytes": 1786,
+      "rows": 23
+    },
+    "TKL": {
+      "path": "sdg_adolescent_births/areas/TKL.csv",
+      "sha256": "9fb2aa78b2d487ae3dc6234d7dfdd7c5fca301689c2a24b7b02a6e3f259d695a",
+      "bytes": 174,
+      "rows": 1
+    },
+    "TKM": {
+      "path": "sdg_adolescent_births/areas/TKM.csv",
+      "sha256": "ff857f8d7a62c6a1bd10689d2f9d25c26b3f8dc774ca9d82b0f92c92dad7c171",
+      "bytes": 2016,
+      "rows": 26
+    },
+    "TLS": {
+      "path": "sdg_adolescent_births/areas/TLS.csv",
+      "sha256": "29b7a7a23a052a7a26708697c817b150c6359a5eb9ea5db9241dcd3aedfb07a1",
+      "bytes": 1858,
+      "rows": 23
+    },
+    "TON": {
+      "path": "sdg_adolescent_births/areas/TON.csv",
+      "sha256": "302097a8569fde2c94df52193e8d274cd3d275ec73108c3e1413a981a859b00c",
+      "bytes": 903,
+      "rows": 11
+    },
+    "TTO": {
+      "path": "sdg_adolescent_births/areas/TTO.csv",
+      "sha256": "6855253aa2ec3a91e67e1bc240e94c2e5a559e61dcdca212bae5c545e936bfb2",
+      "bytes": 1159,
+      "rows": 14
+    },
+    "TUN": {
+      "path": "sdg_adolescent_births/areas/TUN.csv",
+      "sha256": "d5454c042da98dd07491f1cec7f8d996108c696fa3ab3a857e891c87e49e0c6f",
+      "bytes": 2945,
+      "rows": 39
+    },
+    "TUR": {
+      "path": "sdg_adolescent_births/areas/TUR.csv",
+      "sha256": "21781304dff8df9395f047ffba9da404de27c9fe504d3f6ae22571f69773e920",
+      "bytes": 2899,
+      "rows": 38
+    },
+    "TUV": {
+      "path": "sdg_adolescent_births/areas/TUV.csv",
+      "sha256": "6cb3992b2d1f8d8771ef14365f4d43ec52822af88f519a3152336b9c38025bb2",
+      "bytes": 2117,
+      "rows": 27
+    },
+    "TZA": {
+      "path": "sdg_adolescent_births/areas/TZA.csv",
+      "sha256": "8b9a6fc5415393ebc6a193ffd1254fb443dc6bff9ce9fdf99593733c6d8771f3",
+      "bytes": 2736,
+      "rows": 34
+    },
+    "UGA": {
+      "path": "sdg_adolescent_births/areas/UGA.csv",
+      "sha256": "9c227bf1bebabecf65b0758209bf7b871107dbea37b40a1faf24f2c1f5affa76",
+      "bytes": 2432,
+      "rows": 30
+    },
+    "UKR": {
+      "path": "sdg_adolescent_births/areas/UKR.csv",
+      "sha256": "2105295141d084cfccedfa9dd2685fd9fcf0c0715c5c742ae635bbc3e899f494",
+      "bytes": 3336,
+      "rows": 44
+    },
+    "URY": {
+      "path": "sdg_adolescent_births/areas/URY.csv",
+      "sha256": "b82cd9746be394a31bd11e3125e2fcb5b0a5632488d6a26b3fb6e2f24dc0f20c",
+      "bytes": 2883,
+      "rows": 36
+    },
+    "USA": {
+      "path": "sdg_adolescent_births/areas/USA.csv",
+      "sha256": "0cfd6703791ed5f94b7d4766539d9fd6dad845caeec5cc4af9e94815798a793a",
+      "bytes": 2548,
+      "rows": 33
+    },
+    "UZB": {
+      "path": "sdg_adolescent_births/areas/UZB.csv",
+      "sha256": "47d5a79d602558c97879865311d8e419d5902769aada975aebb96694e2a34708",
+      "bytes": 3598,
+      "rows": 47
+    },
+    "VCT": {
+      "path": "sdg_adolescent_births/areas/VCT.csv",
+      "sha256": "8cff6214da0a3848cefe0e32efe58ea6bf396ea640041c7ca84d652a404e3be0",
+      "bytes": 3190,
+      "rows": 40
+    },
+    "VEN": {
+      "path": "sdg_adolescent_births/areas/VEN.csv",
+      "sha256": "f1cc05273712e5c44797bd0ed36e2db090b4d2b7a64f3f0bbcdc0cbbe3c672b1",
+      "bytes": 2883,
+      "rows": 36
+    },
+    "VGB": {
+      "path": "sdg_adolescent_births/areas/VGB.csv",
+      "sha256": "365e294c6086ad69208761e759a61439e458f95d452af0a6c42961c8a2a39e0c",
+      "bytes": 705,
+      "rows": 8
+    },
+    "VIR": {
+      "path": "sdg_adolescent_births/areas/VIR.csv",
+      "sha256": "860aa6aecf590e3ca5d555869ab25b1a2082abc743afed4b529f01d0c6911ecb",
+      "bytes": 2253,
+      "rows": 28
+    },
+    "VNM": {
+      "path": "sdg_adolescent_births/areas/VNM.csv",
+      "sha256": "1c6366d1238eb4123d53232d07d1087bd29d4f56d449eec1cb78eb0ae3837977",
+      "bytes": 2542,
+      "rows": 33
+    },
+    "VUT": {
+      "path": "sdg_adolescent_births/areas/VUT.csv",
+      "sha256": "40c1e2d699b449c15983496538f3537a0be786a924298f392ab610a336f962c8",
+      "bytes": 387,
+      "rows": 4
+    },
+    "WLF": {
+      "path": "sdg_adolescent_births/areas/WLF.csv",
+      "sha256": "2e81b3810d8ab0e0987853d7544cf2999c4f2351453c3ac1237d642beba74b04",
+      "bytes": 3207,
+      "rows": 42
+    },
+    "WSM": {
+      "path": "sdg_adolescent_births/areas/WSM.csv",
+      "sha256": "ad4aac4bb7bed2b9c828c3876cdbf31f70d4187bdd166f60404bf507c15f3ee2",
+      "bytes": 1767,
+      "rows": 22
+    },
+    "YEM": {
+      "path": "sdg_adolescent_births/areas/YEM.csv",
+      "sha256": "35c084357f2fefa6ce9ce72157844984fa86e10ce5cf7f98107591802236ff25",
+      "bytes": 942,
+      "rows": 11
+    },
+    "ZAF": {
+      "path": "sdg_adolescent_births/areas/ZAF.csv",
+      "sha256": "933cdcb11d8880da5fc8b6f73b8b277bc4ff6ac12b5ce2808ab39bafc0e5f9c1",
+      "bytes": 1936,
+      "rows": 24
+    },
+    "ZMB": {
+      "path": "sdg_adolescent_births/areas/ZMB.csv",
+      "sha256": "36cc093f40e08d0c3e33370f73cc5328d49441b56bfb656182f9a908e6615787",
+      "bytes": 1887,
+      "rows": 23
+    },
+    "ZWE": {
+      "path": "sdg_adolescent_births/areas/ZWE.csv",
+      "sha256": "d918c03baf2888fd1eba49b5a1d21465b851340c0b982345f52723d13b0b1b32",
+      "bytes": 2509,
+      "rows": 31
+    }
+  },
+  "provenance": {
+    "path": "sdg_adolescent_births/provenance.json",
+    "sha256": "f025c776ceef17e20b30b0da3d12233a9df949852ba4254ef577cc9655d2ede0",
+    "bytes": 23941
+  }
+}

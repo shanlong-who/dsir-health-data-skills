@@ -1,0 +1,72 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+deaths,gho,indicator,legacy,WHS2_138,WHS2_138,Deaths due to HIV/AIDS (per 100 000 population),,,pending_verification
+deaths,gho,indicator,legacy,WHS2_152,WHS2_152,Deaths due to malaria (per 100 000 population),,,pending_verification
+deaths,gho,indicator,legacy,WHS9_94,WHS9_94,Civil registration coverage of causes of deaths (%),,,pending_verification
+deaths,gho,indicator,legacy,WSH_1,WSH_1,SDG 3.9.2 WASH deaths,,,pending_verification
+deaths,gho,indicator,legacy,WSH_10,WSH_10,"Number of diarrhoea deaths from inadequate water, sanitation and hygiene",,,pending_verification
+deaths,gho,indicator,legacy,WSH_10_HYG,WSH_10_HYG,Number of diarrhoea deaths from inadequate hygiene,,,pending_verification
+deaths,gho,indicator,legacy,WSH_10_SAN,WSH_10_SAN,Number of diarrhoea deaths from inadequate sanitation,,,pending_verification
+deaths,gho,indicator,legacy,WSH_10_WAT,WSH_10_WAT,Number of diarrhoea deaths from inadequate water,,,pending_verification
+deaths,gho,indicator,legacy,WSH_2,WSH_2,"Water, sanitation and hygiene attributable deaths ('000) in children under 5 years",,,pending_verification
+deaths,gho,indicator,legacy,WSH_3,WSH_3,"Water, sanitation and hygiene attributable deaths per 100'000 capita",,,pending_verification
+deaths,gho,indicator,legacy,WSH_4,WSH_4,"Water, sanitation and hygiene attributable deaths per 100'000 children under 5 years",,,pending_verification
+deaths,gho,indicator,legacy,imr,imr,Infant mortality rate (deaths per 1000 live births),,,pending_verification
+deaths,gho,indicator,legacy,nmr,nmr,Neonatal mortality rate (deaths per 1000 live births),,,pending_verification
+deaths,gho,indicator,legacy,u5mr,u5mr,Under-five mortality rate (deaths per 1000 live births),,,pending_verification
+deaths,sdg,indicator,unsdg,1.5.1,1.5.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+deaths,sdg,indicator,unsdg,11.5.1,11.5.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+deaths,sdg,indicator,unsdg,13.1.1,13.1.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+deaths,sdg,indicator,unsdg,16.1.2,16.1.2,"Conflict-related deaths per 100,000 population, by sex, age and cause",,,pending_verification
+deaths,sdg,series,unsdg,SH_AAP_ASMORT,3.9.1,"Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)",,,pending_verification
+deaths,sdg,series,unsdg,SH_DYN_IMRT,3.2.1,"Infant mortality rate (deaths per 1,000 live births)",child,,published
+deaths,sdg,series,unsdg,SH_DYN_IMRTN,3.2.1,Infant deaths (number),child,,published
+deaths,sdg,series,unsdg,SH_DYN_MORT,3.2.1,"Under-five mortality rate, by sex (deaths per 1,000 live births)",child,,published
+deaths,sdg,series,unsdg,SH_DYN_MORTN,3.2.1,Under-five deaths (number),child,,published
+deaths,sdg,series,unsdg,SH_DYN_NMRT,3.2.2,"Neonatal mortality rate (deaths per 1,000 live births)",neonatal,,published
+deaths,sdg,series,unsdg,SH_DYN_NMRTN,3.2.2,Neonatal deaths (number),neonatal,,published
+deaths,sdg,series,unsdg,SH_HAP_ASMORT,3.9.1,"Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)",,,pending_verification
+deaths,sdg,series,unsdg,SH_STA_ASAIRP,3.9.1,"Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)",,,pending_verification
+deaths,sdg,series,unsdg,SH_STA_POISN,3.9.3,"Mortality rate attributed to unintentional poisonings, by sex (deaths per 100,000 population)",,,pending_verification
+deaths,sdg,series,unsdg,SH_STA_SCIDE,3.4.2,"Suicide mortality rate, by sex (deaths per 100,000 population)",,,pending_verification
+deaths,sdg,series,unsdg,SH_STA_TRAFN,3.6.1,Number of deaths rate due to road traffic injuries,road,,published
+deaths,sdg,series,unsdg,SH_STA_WASHARI,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene from diarrhoea, intestinal nematode infections, malnutrition and acute respiratory infections (deaths per 100,000 population)",,,pending_verification
+deaths,sdg,series,unsdg,SM_DTH_MIGR,10.7.3,Total deaths and disappearances recorded during migration (number),,,pending_verification
+deaths,sdg,series,unsdg,VC_DSR_MMHN,1.5.1,Number of deaths and missing persons attributed to disasters (number),,,pending_verification
+deaths,sdg,series,unsdg,VC_DSR_MMHN,11.5.1,Number of deaths and missing persons attributed to disasters (number),,,pending_verification
+deaths,sdg,series,unsdg,VC_DSR_MMHN,13.1.1,Number of deaths and missing persons attributed to disasters (number),,,pending_verification
+deaths,sdg,series,unsdg,VC_DSR_MORT,1.5.1,Number of deaths due to disaster (number),,,pending_verification
+deaths,sdg,series,unsdg,VC_DSR_MORT,11.5.1,Number of deaths due to disaster (number),,,pending_verification
+deaths,sdg,series,unsdg,VC_DSR_MORT,13.1.1,Number of deaths due to disaster (number),,,pending_verification
+deaths,sdg,series,unsdg,VC_DSR_MTMP,1.5.1,"Number of deaths and missing persons attributed to disasters per 100,000 population (number)",,,pending_verification
+deaths,sdg,series,unsdg,VC_DSR_MTMP,11.5.1,"Number of deaths and missing persons attributed to disasters per 100,000 population (number)",,,pending_verification
+deaths,sdg,series,unsdg,VC_DSR_MTMP,13.1.1,"Number of deaths and missing persons attributed to disasters per 100,000 population (number)",,,pending_verification
+deaths,sdg,series,unsdg,VC_DTH_TOCVN,16.1.2,"Number of conflict-related deaths (civilians), by sex, age and cause of death (Number)",,,pending_verification
+deaths,sdg,series,unsdg,VC_DTH_TONCVN,16.1.2,"Number of conflict-related deaths (non-civilians), by sex, age and cause of death (Number)",,,pending_verification
+deaths,sdg,series,unsdg,VC_DTH_TOTN,16.1.2,"Number of total conflict-related deaths, by sex, age and cause of death (Number)",,,pending_verification
+deaths,sdg,series,unsdg,VC_DTH_TOTR,16.1.2,"Number of total conflict-related deaths per 100,000 population (Per 100,000 population)",,,pending_verification
+deaths,sdg,series,unsdg,VC_DTH_TOUNN,16.1.2,"Number of conflict-related deaths (unknown), by sex, age and cause of death (Number)",,,pending_verification
+deaths_percent,ghe,measure,xmart,deaths_percent,deaths_percent,Share of deaths,,,pending_verification
+debris,sdg,indicator,unsdg,14.1.1,14.1.1,(a) Index of coastal eutrophication; and (b) plastic debris density,,,pending_verification
+debris,sdg,series,unsdg,EN_MAR_PLASDD,14.1.1,Floating plastic debris density (count per km2),,,pending_verification
+debt,sdg,indicator,unsdg,17.4.1,17.4.1,"Debt service as a proportion of exports of goods, services and primary income",,,pending_verification
+debt,sdg,series,unsdg,DP_DOD_DLD2_CR_CG_Z1,17.13.1,"Gross public sector debt, Central Government, as a proportion of GDP (%)",,,pending_verification
+debt,sdg,series,unsdg,DT_DOD_DECT_GN_ZS,17.13.1,External debt stocks as a proportion of GNI (%),,,pending_verification
+debt,sdg,series,unsdg,DT_TDS_DECT,17.4.1,"Debt service as a proportion of exports of goods, services and primary income (%)",,,pending_verification
+dec,sdg,series,unsdg,PA_NUS_ATLS,17.13.1,DEC alternative conversion factor (in local currency unit per United States dollar),,,pending_verification
+decay,gho,indicator,legacy,ORALHEALTH_AVAILABILITY_RESTORATIVE,ORALHEALTH_AVAILABILITY_RESTORATIVE,Oral health: Basic restorative dental procedures to treat existing dental decay,,,pending_verification
+decayed,gho,indicator,legacy,OA_DMFT,OA_DMFT,"Decayed, missing, or filled teeth",,,pending_verification
+deceased,gho,indicator,legacy,ORGANTOTALDECNUM,ORGANTOTALDECNUM,Total actual deceased donors (absolute number),,,pending_verification
+deceased,gho,indicator,legacy,ORGANTOTALDECRATE,ORGANTOTALDECRATE,Total actual deceased donors (per million),,,pending_verification
+deceitful,gho,indicator,legacy,W18_misleading_terms_A,W18_misleading_terms_A,Ban on deceitful terms on cigarette packaging,,,pending_verification
+deceitful,gho,indicator,legacy,W18_misleading_terms_B,W18_misleading_terms_B,Ban on deceitful terms on other smoked tobacco packaging,,,pending_verification
+deceitful,gho,indicator,legacy,W18_misleading_terms_C,W18_misleading_terms_C,Ban on deceitful terms on smokeless tobacco packaging,,,pending_verification
+deciduous,gho,indicator,legacy,ORALHEALTH_UNTREATEDCARIESDECIDUOUS,ORALHEALTH_UNTREATEDCARIESDECIDUOUS,Prevalence of untreated caries of deciduous teeth in children 1-9 years (%),,,pending_verification
+decision,gho,indicator,xmart,2022_OH_2.11,2022_OH_2.11,Is the country using relevant antimicrobial consumption/use data to inform operational decision making and amend policies?,,,pending_verification
+decision,gho,indicator,xmart,2022_OH_2.11.1,2022_OH_2.11.1,[Human Health] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+decision,gho,indicator,xmart,2022_OH_2.11.2,2022_OH_2.11.2,[Terrestrial animal health] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+decision,gho,indicator,xmart,2022_OH_2.11.3,2022_OH_2.11.3,[Aquatic animal health]Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+decision,gho,indicator,xmart,2022_OH_2.11.4,2022_OH_2.11.4,[Plant health] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+decision,gho,indicator,xmart,2022_OH_2.11.5,2022_OH_2.11.5,[Food Production] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+decision,gho,indicator,xmart,2022_OH_2.11.6,2022_OH_2.11.6,[Food Safety] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+decision,gho,indicator,xmart,2022_OH_2.11.7,2022_OH_2.11.7,[Environment] Country using relevant AMC/AMU data to inform operational decision making and amend policies,,,pending_verification
+decision,gho,indicator,xmart,2022_OH_2.12,2022_OH_2.12,Is the country using relevant antimicrobial resistance surveillance data to inform operational decision making and amend policies,,,pending_verification

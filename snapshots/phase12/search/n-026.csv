@@ -1,0 +1,74 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+number,gho,indicator,legacy,TOBACCO_0000000389,TOBACCO_0000000389,Number of health warnings approved by the law for other smoked tobacco packaging,,,pending_verification
+number,gho,indicator,xmart,VACCINEPREVENTABLE_WILDPOLIO,VACCINEPREVENTABLE_WILDPOLIO,Number of cases of poliomyelitis caused by wild poliovirus (WPV),,,pending_verification
+number,gho,indicator,legacy,VACCINEPREVENTABLE_WILDPOLIO,VACCINEPREVENTABLE_WILDPOLIO,Number of reported cases of poliomyelitis by wild poliovirus (WPV),,,pending_verification
+number,gho,indicator,legacy,VIOLENCE_HOMICIDENUM,VIOLENCE_HOMICIDENUM,Estimates of number of homicides,,,pending_verification
+number,gho,indicator,legacy,W25_quitline_number_A,W25_quitline_number_A,The quit line number must appear on cigarette packaging or labelling,,,pending_verification
+number,gho,indicator,legacy,W25_quitline_number_B,W25_quitline_number_B,The quit line number must appear on other smoked tobacco packaging or labelling,,,pending_verification
+number,gho,indicator,legacy,W25_quitline_number_C,W25_quitline_number_C,The quit line number must appear on smokeless tobacco packaging or labelling,,,pending_verification
+number,gho,indicator,xmart,WCAH_HIVU14,WCAH_HIVU14,Number of new HIV infections among 0-14 year olds,,,pending_verification
+number,gho,indicator,xmart,WCAH_HIVU14LVG,WCAH_HIVU14LVG,Number of 0-14 year olds living with HIV,,,pending_verification
+number,gho,indicator,xmart,WCAH_NNIHIV,WCAH_NNIHIV,Number of new HIV infections among adolescents aged 10-19 years,,,pending_verification
+number,gho,indicator,xmart,WCAH_NOPHIV,WCAH_NOPHIV,Number of adolescents aged 10-19 years living with HIV,,,pending_verification
+number,gho,indicator,legacy,WCO_CORESTAFFCPCP_NUM,WCO_CORESTAFFCPCP_NUM,Number of WCO staff considered as core by the CPCP initiative,,,pending_verification
+number,gho,indicator,legacy,WCO_CORESTAFFCPCP_PER100,WCO_CORESTAFFCPCP_PER100,Number of WCO staff considered as core by the CPCP initiative (%),,,pending_verification
+number,gho,indicator,legacy,WCO_HEADSWHO_WRS_NUM,WCO_HEADSWHO_WRS_NUM,Number of Heads of WHO Country Offices/WRs,,,pending_verification
+number,gho,indicator,xmart,WCO_TEAMCOMPOSITION_NUM,WCO_TEAMCOMPOSITION_NUM,"Team composition, number of staff",,,pending_verification
+number,gho,indicator,legacy,WCO_TEAMCOMPOSITION_NUM,WCO_TEAMCOMPOSITION_NUM,"Team composition, number of staff",,,pending_verification
+number,gho,indicator,legacy,WCO_TOTALCO_NUM,WCO_TOTALCO_NUM,"Total number country offices, by region",,,pending_verification
+number,gho,indicator,legacy,WCO_TOTALSTAFFCO_NUM,WCO_TOTALSTAFFCO_NUM,"Total number of staff in country offices, by region",,,pending_verification
+number,gho,indicator,legacy,WCO_TOTALSTAFFCO_PER100,WCO_TOTALSTAFFCO_PER100,"Total number of staff in country offices, by region (%)",,,pending_verification
+number,gho,indicator,legacy,WHS10_2,WHS10_2,Number of cause-of-death registration years available,,,pending_verification
+number,gho,indicator,legacy,WHS10_3,WHS10_3,Number of national population surveys - child anthropometry,,,pending_verification
+number,gho,indicator,legacy,WHS10_4,WHS10_4,Number of national population surveys - child mortality,,,pending_verification
+number,gho,indicator,legacy,WHS10_5,WHS10_5,Number of national population surveys - maternal mortality,,,pending_verification
+number,gho,indicator,legacy,WHS10_6,WHS10_6,Number of national population surveys - HIV prevalence,,,pending_verification
+number,gho,indicator,legacy,WHS10_7,WHS10_7,Number of national population surveys - adult health,,,pending_verification
+number,gho,indicator,legacy,WHS3_40,WHS3_40,Cholera - number of reported cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_41,WHS3_41,Diphtheria - number of reported cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_42,WHS3_42,Japanese encephalitis - number of reported cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_43,WHS3_43,Pertussis - number of reported cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_45,WHS3_45,Number of new leprosy cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_46,WHS3_46,Total tetanus - number of reported cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_47,WHS3_47,Meningitis - number of reported cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_48,WHS3_48,Malaria - number of reported confirmed cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_49,WHS3_49,Poliomyelitis - number of reported cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_50,WHS3_50,Yellow fever - number of reported cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_51,WHS3_51,H5N1 influenza - number of reported cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_52,WHS3_52,Plague - number of reported cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_522,WHS3_522,Number of reported cases of tuberculosis,,,pending_verification
+number,gho,indicator,legacy,WHS3_53,WHS3_53,Mumps - number of reported cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_54,WHS3_54,Number of reported cases of tuberculosis (DOTS),,,pending_verification
+number,gho,indicator,legacy,WHS3_55,WHS3_55,Congenital Rubella Syndrome - number of reported cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_56,WHS3_56,Neonatal tetanus - number of reported cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_57,WHS3_57,Rubella - number of reported cases,,,pending_verification
+number,gho,indicator,legacy,WHS3_62,WHS3_62,Measles - number of reported cases,,,pending_verification
+number,gho,indicator,legacy,WHS6_123,WHS6_123,Number of dentistry personnel,,,pending_verification
+number,gho,indicator,legacy,WHS6_127,WHS6_127,Number of nursing and midwifery personnel,,,pending_verification
+number,gho,indicator,legacy,WHS6_140,WHS6_140,Number of community health workers,,,pending_verification
+number,gho,indicator,legacy,WHS6_517,WHS6_517,Number of pharmaceutical personnel,,,pending_verification
+number,gho,indicator,legacy,WHS6_518,WHS6_518,Number of environment and public health workers,,,pending_verification
+number,gho,indicator,legacy,WSH_10,WSH_10,"Number of diarrhoea deaths from inadequate water, sanitation and hygiene",,,pending_verification
+number,gho,indicator,legacy,WSH_10_HYG,WSH_10_HYG,Number of diarrhoea deaths from inadequate hygiene,,,pending_verification
+number,gho,indicator,legacy,WSH_10_SAN,WSH_10_SAN,Number of diarrhoea deaths from inadequate sanitation,,,pending_verification
+number,gho,indicator,legacy,WSH_10_WAT,WSH_10_WAT,Number of diarrhoea deaths from inadequate water,,,pending_verification
+number,gho,indicator,legacy,WSH_30,WSH_30,"Number of diarrhoea DALYs from inadequate water, sanitation and hygiene",,,pending_verification
+number,gho,indicator,legacy,WSH_30_HYG,WSH_30_HYG,Number of diarrhoea DALYs from inadequate hygiene,,,pending_verification
+number,gho,indicator,legacy,WSH_30_SAN,WSH_30_SAN,Number of diarrhoea DALYs from inadequate sanitation,,,pending_verification
+number,gho,indicator,legacy,WSH_30_WAT,WSH_30_WAT,Number of diarrhoea DALYs from inadequate water,,,pending_verification
+number,sdg,indicator,unsdg,1.5.1,1.5.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+number,sdg,indicator,unsdg,1.5.3,1.5.3,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015-2030,,,pending_verification
+number,sdg,indicator,unsdg,10.7.3,10.7.3,Number of people who died or disappeared in the process of migration towards an international destination,,,pending_verification
+number,sdg,indicator,unsdg,11.5.1,11.5.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+number,sdg,indicator,unsdg,11.5.3,11.5.3,"(a) Damage to critical infrastructure and (b) number of disruptions to basic services, attributed to disasters",,,pending_verification
+number,sdg,indicator,unsdg,11.a.1,11.a.1,Number of countries that have national urban policies or regional development plans that (a) respond to population dynamics; (b) ensure balanced territorial development; and (c) increase local fiscal space,,,pending_verification
+number,sdg,indicator,unsdg,11.b.1,11.b.1,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015-2030,,,pending_verification
+number,sdg,indicator,unsdg,12.1.1,12.1.1,"Number of countries developing, adopting or implementing policy instruments aimed at supporting the shift to sustainable consumption and production",,,pending_verification
+number,sdg,indicator,unsdg,12.4.1,12.4.1,"Number of parties to international multilateral environmental agreements on hazardous waste, and other chemicals that meet their commitments and obligations in transmitting information as required by each relevant agreement",,,pending_verification
+number,sdg,indicator,unsdg,12.6.1,12.6.1,Number of companies publishing sustainability reports,,,pending_verification
+number,sdg,indicator,unsdg,12.7.1,12.7.1,Number of countries implementing sustainable public procurement policies and action plans,,,pending_verification
+number,sdg,indicator,unsdg,13.1.1,13.1.1,"Number of deaths, missing persons and directly affected persons attributed to disasters per 100,000 population",,,pending_verification
+number,sdg,indicator,unsdg,13.1.2,13.1.2,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015-2030,,,pending_verification
+number,sdg,indicator,unsdg,13.2.1,13.2.1,"Number of countries with reports under the Paris Agreement, as submitted to the secretariat of the United Nations Framework Convention on Climate Change",,,pending_verification
+number,sdg,indicator,unsdg,13.b.1,13.b.1,"Number of least developed countries and small island developing States with reports under the Paris Agreement, as submitted to the secretariat of the United Nations Framework Convention on Climate Change",,,pending_verification
+number,sdg,indicator,unsdg,14.2.1,14.2.1,Number of countries using ecosystem-based approaches to managing marine areas,,,pending_verification

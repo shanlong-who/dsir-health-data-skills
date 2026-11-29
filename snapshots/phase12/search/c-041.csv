@@ -1,0 +1,58 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+containers,gho,indicator,xmart,2022_EV_6.1.4,2022_EV_6.1.4,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+containers,gho,indicator,xmart,2022_EV_6.1.5,2022_EV_6.1.5,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+containers,gho,indicator,xmart,2022_EV_6.2.4,2022_EV_6.2.4,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+containers,gho,indicator,xmart,2022_EV_6.2.5,2022_EV_6.2.5,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+containers,gho,indicator,legacy,SA_0000001555,SA_0000001555,Health warning labels on alcohol containers,,,pending_verification
+containers,gho,indicator,legacy,SA_0000001555_ARCHIVED,SA_0000001555_ARCHIVED,Health warning labels on alcohol containers,,,pending_verification
+containers,gho,indicator,legacy,SA_0000001733,SA_0000001733,"Consumer information about calories, additives, etc on containers",,,pending_verification
+containers,gho,indicator,legacy,SA_0000001733_ARCHIVED,SA_0000001733_ARCHIVED,"Consumer information about calories, additives, etc on containers",,,pending_verification
+containers,gho,indicator,legacy,SA_0000001734,SA_0000001734,Number of standard alcoholic drinks displayed on containers,,,pending_verification
+containers,gho,indicator,legacy,SA_0000001734_ARCHIVED,SA_0000001734_ARCHIVED,Number of standard alcoholic drinks displayed on containers,,,pending_verification
+containers,gho,indicator,legacy,SA_0000001735,SA_0000001735,Alcohol content displayed on containers,,,pending_verification
+containers,gho,indicator,legacy,SA_0000001735_ARCHIVED,SA_0000001735_ARCHIVED,Alcohol content displayed on containers,,,pending_verification
+containing,gho,indicator,xmart,MCV2,MCV2,Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%),mcv2,,published
+containing,gho,indicator,legacy,MCV2,MCV2,Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+containing,gho,indicator,legacy,NUTRITION_ANE_IFA_W_90P,NUTRITION_ANE_IFA_W_90P,Percentage of women consuming at least 90 iron-containing supplements during pregnancy,,,pending_verification
+containing,gho,indicator,xmart,TB_prevtx_short_rifamycin_num,TB_prevtx_short_rifamycin_num,Number of individuals started on shorter TB preventive treatment regimens containing rifampicin or rifapentine,,,pending_verification
+containing,gho,indicator,legacy,WHS8_110,WHS8_110,Measles-containing-vaccine first-dose (MCV1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+containing,sdg,series,unsdg,SH_ACS_MCV2,3.b.1,Proportion of the target population who received measles-containing-vaccine second-dose (MCV2) (%),,,pending_verification
+contains,gho,indicator,legacy,R_admin_identifier_track_and_trace,R_admin_identifier_track_and_trace,Tobacco tax administration: Marking/unique identifier contains data for track and tracing purposes,,,pending_verification
+contains,gho,indicator,legacy,R_contains_nicotine,R_contains_nicotine,Cheapest breand of e-liquid contains nicotine or not,,,pending_verification
+contaminated,gho,indicator,xmart,2022_EV_6.1.9,2022_EV_6.1.9,"Have risk assessments been conducted? [Disposal of food, plant or animal products contaminated with antimicrobial residues over the MRL (maximum residue limit) ]",,,pending_verification
+contaminated,gho,indicator,xmart,2022_EV_6.2.9,2022_EV_6.2.9,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of food, plant or animal products contaminated with antimicrobial residues over the MRL (maximum residue limit) ]",,,pending_verification
+contamination,gho,indicator,xmart,2021_EV_10.b,2021_EV_10.b,Country has legislation and/or regulations to prevent contamination of the environment with antimicrobials- antimicrobial compounds and their metabolites discharged to the environment,,,pending_verification
+content,gho,indicator,legacy,GOE_Q104_1,GOE_Q104_1,Reducing cost of delivering content,,,pending_verification
+content,gho,indicator,legacy,GOE_Q104_2,GOE_Q104_2,Improving access to content and experts,,,pending_verification
+content,gho,indicator,legacy,GOE_Q119_1,GOE_Q119_1,Reducing cost of delivering content,,,pending_verification
+content,gho,indicator,legacy,GOE_Q119_2,GOE_Q119_2,Improving access to content and experts,,,pending_verification
+content,gho,indicator,legacy,SA_0000001735,SA_0000001735,Alcohol content displayed on containers,,,pending_verification
+content,gho,indicator,legacy,SA_0000001735_ARCHIVED,SA_0000001735_ARCHIVED,Alcohol content displayed on containers,,,pending_verification
+content,gho,indicator,legacy,SA_0000001816,SA_0000001816,Tax incentives for production low/no alcohol content beer,,,pending_verification
+content,gho,indicator,legacy,TAXBEV_ABV,TAXBEV_ABV,"Alcohol content in beverage in percent of volume, (alcohol by volume) (ABV %)",,,pending_verification
+content,gho,indicator,legacy,TAXBEV_SUGARBASEDTIERED,TAXBEV_SUGARBASEDTIERED,"If tiered on the beverage, the tiers are sugar-content-based",,,pending_verification
+content,gho,indicator,legacy,TAXBEV_SUGARCONTENT,TAXBEV_SUGARCONTENT,Sugar-content of beverage (g/100ml),,,pending_verification
+context,sdg,indicator,unsdg,16.4.2,16.4.2,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",,,pending_verification
+context,sdg,series,unsdg,VC_ARM_SZTRACE,16.4.2,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",,,pending_verification
+continued,gho,indicator,legacy,NLIS_NU_CA_041,NLIS_NU_CA_041,NLIS: Children with diarrhoea <5 y receiving oral rehydration therapy (ORT) and continued feeding (%),,,pending_verification
+continued,gho,indicator,legacy,NLIS_NU_CA_114,NLIS_NU_CA_114,NLIS: Continued breastfeeding at 1 year in infants 12-15 months (%),,,pending_verification
+continued,gho,indicator,legacy,NLIS_NU_CA_115,NLIS_NU_CA_115,NLIS: Continued breastfeeding at 2 years in infants 20-23 months (%),,,pending_verification
+continued,gho,indicator,legacy,NUT_BF_CBF,NUT_BF_CBF,Continued breastfeeding 12-23 months,,,pending_verification
+continued,gho,indicator,xmart,TB_hiv_art_prct,TB_hiv_art_prct,"Percentage of HIV-positive TB patients started or continued on ART during the reporting period, among new and recurrent TB patients recorded as HIV-positive during the reporting period.",,,pending_verification
+continued,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+continued,gho,indicator,legacy,ort,ort,Children aged < 5 years with diarrhoea receiving oral rehydration therapy and continued feeding (%),,,pending_verification
+continued,sdg,indicator,unsdg,13.a.1,13.a.1,Amounts provided and mobilized in United States dollars per year in relation to the continued existing collective mobilization goal of the $100 billion commitment through to 2025,,,pending_verification
+continuing,gho,indicator,legacy,GOE_Q120,GOE_Q120,eLearning courses accredited by continuing medical education or professional licensing bodies,,,pending_verification
+continuing,gho,indicator,legacy,RSUD_780,RSUD_780,Continuing professional development in prevention,,,pending_verification
+continuing,gho,indicator,legacy,RSUD_810,RSUD_810,Continuing professional development in treatment,,,pending_verification
+continuity,gho,indicator,xmart,2022_HH_3.4.5,2022_HH_3.4.5,Continuity of services for clinical bacteriology labs - mechanism to report stockouts,,,pending_verification
+continuous,gho,indicator,xmart,AD_17,AD_17,Continuous professional education system in place for primary health-care clinicians and/or nurses to receive specific training for adolescent health,,,pending_verification
+continuous,gho,indicator,xmart,RH_11,RH_11,Continuous professional education system in place for primary health-care clinicians and/or nurses to receive specific training for sexual and reproductive health care,,,pending_verification
+continuous,gho,indicator,legacy,SA_0000001839,SA_0000001839,"Alcohol, heavy continuous drinkers past year (%)",,,pending_verification
+continuous,gho,indicator,legacy,SA_0000001840,SA_0000001840,"Alcohol, heavy continuous drinkers, drinkers only, past year (%)",,,pending_verification
+continuous,gho,indicator,legacy,SA_0000001841,SA_0000001841,"Alcohol, 15-19 years heavy continuous drinkers past year (%)",,,pending_verification
+continuous,gho,indicator,legacy,SA_0000001842,SA_0000001842,"Alcohol, 15-19 years heavy continuous drinkers, drinkers only, past year (%)",,,pending_verification
+contraception,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+contraception,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+contraception,gho,indicator,xmart,RH_13,RH_13,National policy/guideline on family planning/contraception,,,pending_verification
+contraception,sdg,series,unsdg,SH_LGR_ACSRHEC7,5.6.2,"(S.2.C.7) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 7: Emergency Contraception (%)",,,pending_verification

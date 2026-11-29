@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+service,gho,indicator,legacy,SCSUD_MEDACCESSPROGRESS,SCSUD_MEDACCESSPROGRESS,"Substance use disorders service coverage, access to medicine progress",,,pending_verification
+service,gho,indicator,legacy,SCSUD_MEDBIS,SCSUD_MEDBIS,"Substance use disorders service coverage, medicine included in basic insurance package",,,pending_verification
+service,gho,indicator,legacy,SCSUD_MEDDF,SCSUD_MEDDF,"Substance use disorders service coverage, medicine included in drug formulary",,,pending_verification
+service,gho,indicator,legacy,SCSUD_MEDNTG,SCSUD_MEDNTG,"Substance use disorders service coverage, medicine included into official manual/ national treatment guidelines",,,pending_verification
+service,gho,indicator,legacy,SCSUD_MEDNUM,SCSUD_MEDNUM,"Substance use disorders service coverage, medicine quantitative data on the number of prescriptions/sales is available",,,pending_verification
+service,gho,indicator,legacy,SCSUD_MEDPUBLIC,SCSUD_MEDPUBLIC,"Substance use disorders service coverage, medicine provided for free in public health care",,,pending_verification
+service,gho,indicator,legacy,SCSUD_MEDREG,SCSUD_MEDREG,"Substance use disorders service coverage, medicine registered in the country",,,pending_verification
+service,gho,indicator,legacy,SCSUD_NSS,SCSUD_NSS,"Substance use disorders service coverage, non-structured services",,,pending_verification
+service,gho,indicator,legacy,SCSUD_NSSPROGRESS,SCSUD_NSSPROGRESS,"Substance use disorders service coverage, non-structured services progress",,,pending_verification
+service,gho,indicator,legacy,SCSUD_PHARM,SCSUD_PHARM,"Substance use disorders service coverage, pharmacological treatment services",,,pending_verification
+service,gho,indicator,legacy,SCSUD_PHARMPROGRESS,SCSUD_PHARMPROGRESS,"Substance use disorders service coverage, pharmacological treatment services progress",,,pending_verification
+service,gho,indicator,legacy,SCSUD_PSYCH,SCSUD_PSYCH,"Substance use disorders service coverage, psychosocial treatment services",,,pending_verification
+service,gho,indicator,legacy,SCSUD_PSYCHPROGRESS,SCSUD_PSYCHPROGRESS,"Substance use disorders service coverage, psychosocial treatment services progress",,,pending_verification
+service,gho,indicator,legacy,SCSUD_REHAB,SCSUD_REHAB,"Substance use disorders service coverage, rehabilitation programmes",,,pending_verification
+service,gho,indicator,legacy,SCSUD_REHABPROGRESS,SCSUD_REHABPROGRESS,"Substance use disorders service coverage, rehabilitation programmes progress",,,pending_verification
+service,gho,indicator,legacy,SCSUD_SBI,SCSUD_SBI,"Substance use disorders service coverage, screening and brief interventions",,,pending_verification
+service,gho,indicator,legacy,SCSUD_SBIPROGRESS,SCSUD_SBIPROGRESS,"Substance use disorders service coverage, screening and brief interventions progress",,,pending_verification
+service,gho,indicator,legacy,SCSUD_STS,SCSUD_STS,"Substance use disorders service coverage, specialized treatment services",,,pending_verification
+service,gho,indicator,legacy,SCSUD_STSPROGRESS,SCSUD_STSPROGRESS,"Substance use disorders service coverage, specialized treatment services progress",,,pending_verification
+service,gho,indicator,legacy,SUD_SERVICECAPACITYINDEX,SUD_SERVICECAPACITYINDEX,Service Capacity Index for Substance Use Disorders (SCI-SUD),,,pending_verification
+service,gho,indicator,legacy,UHC_AVAILABILITY_SCORE,UHC_AVAILABILITY_SCORE,Primary data availability for UHC Service Coverage Index (SDG 3.8.1) (%),,,pending_verification
+service,gho,indicator,legacy,UHC_DATA_AVAIL_CODE,UHC_DATA_AVAIL_CODE,Data availability for UHC index of essential service coverage (ranking),,,pending_verification
+service,gho,indicator,legacy,UHC_INDEX_ACTUAL,UHC_INDEX_ACTUAL,Index of Essential Service Coverage (Actual),,,pending_verification
+service,gho,indicator,xmart,UHC_INDEX_REPORTED,UHC_INDEX_REPORTED,UHC service coverage index,uhc,,published
+service,gho,indicator,legacy,UHC_INDEX_REPORTED,UHC_INDEX_REPORTED,UHC Service Coverage Index (SDG 3.8.1),,,pending_verification
+service,gho,indicator,legacy,UHC_SCI_CAPACITY,UHC_SCI_CAPACITY,UHC Service Coverage sub-index on service capacity and access,,,pending_verification
+service,gho,indicator,legacy,UHC_SCI_INFECT,UHC_SCI_INFECT,UHC Service Coverage sub-index on infectious diseases,,,pending_verification
+service,gho,indicator,legacy,UHC_SCI_NCD,UHC_SCI_NCD,UHC Service Coverage sub-index on noncommunicable diseases,,,pending_verification
+service,gho,indicator,legacy,UHC_SCI_RMNCH,UHC_SCI_RMNCH,"UHC Service Coverage sub-index on reproductive, maternal, newborn and child health",,,pending_verification
+service,sdg,indicator,unsdg,16.7.1,16.7.1,"Proportions of positions in national and local institutions, including (a) the legislatures; (b) the public service; and (c) the judiciary, compared to national distributions, by sex, age, persons with disabilities and population groups",,,pending_verification
+service,sdg,indicator,unsdg,17.4.1,17.4.1,"Debt service as a proportion of exports of goods, services and primary income",,,pending_verification
+service,sdg,indicator,unsdg,4.a.1,4.a.1,"Proportion of schools offering basic services, by type of service",,,pending_verification
+service,sdg,indicator,unsdg,8.10.2,8.10.2,Proportion of adults (15 years and older) with an account at a bank or other financial institution or with a mobile-money-service provider,,,pending_verification
+service,sdg,series,unsdg,DT_TDS_DECT,17.4.1,"Debt service as a proportion of exports of goods, services and primary income (%)",,,pending_verification
+service,sdg,series,unsdg,ER_H2O_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in rural drinking-water supply, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+service,sdg,series,unsdg,ER_H2O_PROCED,6.b.1,Proportion of countries with clearly defined procedures in law or policy for participation by service users/communities in planning program in rural drinking-water supply (%),,,pending_verification
+service,sdg,series,unsdg,ER_WAT_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in water resources planning and management, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+service,sdg,series,unsdg,ER_WAT_PROCED,6.b.1,Proportion of countries with clearly defined procedures in law or policy for participation by service users/communities in planning program in water resources planning and management (%),,,pending_verification
+service,sdg,series,unsdg,FB_BNK_ACCSS,8.10.2,"Proportion of adults (15 years and older) with an account at a financial institution or mobile-money-service provider, by sex (% of adults aged 15 years and older)",,,pending_verification
+service,sdg,series,unsdg,FB_BNK_ACCSS_ILF,8.10.2,Proportion of adults (15 years and older) active in labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),,,pending_verification
+service,sdg,series,unsdg,FB_BNK_ACCSS_OLF,8.10.2,Proportion of adults (15 years and older) out of labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),,,pending_verification
+service,sdg,series,unsdg,SG_DMK_PSRVC,16.7.1,Proportions of positions in the public service compared to national distributions (ratio),,,pending_verification
+service,sdg,series,unsdg,SH_ACS_UNHC_25,3.8.1,"Universal health coverage (UHC) service coverage index, 2025 methodology",,,pending_verification
+services,gho,indicator,xmart,2017_AH_6.5,2017_AH_6.5,Progress with strengthening veterinary services,,,pending_verification
+services,gho,indicator,xmart,2022_AH_4.4,2022_AH_4.4,Progress with strengthening aquatic animal health services,,,pending_verification
+services,gho,indicator,xmart,2022_HH_3.4.5,2022_HH_3.4.5,Continuity of services for clinical bacteriology labs - mechanism to report stockouts,,,pending_verification
+services,gho,indicator,xmart,2022_HH_3.4.7,2022_HH_3.4.7,External Quality-assured bacteriology laboratory services,,,pending_verification
+services,gho,indicator,xmart,AD_09,AD_09,National standards for delivery of health services to adolescents,,,pending_verification
+services,gho,indicator,xmart,AD_10,AD_10,Implementation of national standards for delivery of health services to adolescents is being monitored,,,pending_verification
+services,gho,indicator,xmart,AD_11,AD_11,National standards for delivery of health services to adolescents include clearly defined comprehensive package of health services,,,pending_verification
+services,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+services,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+services,gho,indicator,xmart,AGE_GS_PALLIATIVE,AGE_GS_PALLIATIVE,"Percentage of countries with policy, legislation, strategy, or programme to support the integration of palliative care services into the structure and financing of national healthcare systems at all levels of care",,,pending_verification
+services,gho,indicator,xmart,ASSISTIVETECH_Q05,ASSISTIVETECH_Q05,Availability of government/registered services for assistive technology,,,pending_verification
+services,gho,indicator,legacy,ASSISTIVETECH_Q05,ASSISTIVETECH_Q05,Availability of government/registered services for assistive technology,,,pending_verification
+services,gho,indicator,xmart,ASSISTIVETECH_SATISFACTIONSERVICES,ASSISTIVETECH_SATISFACTIONSERVICES,Satisfaction with assistive products and related services (%),,,pending_verification
+services,gho,indicator,legacy,ASSISTIVETECH_SATISFACTIONSERVICES,ASSISTIVETECH_SATISFACTIONSERVICES,Satisfaction with assistive products and related services (%),,,pending_verification
+services,gho,indicator,xmart,CC_18,CC_18,National policy/guideline to improve quality of care that includes or is specific to any SRMNCAH services,,,pending_verification

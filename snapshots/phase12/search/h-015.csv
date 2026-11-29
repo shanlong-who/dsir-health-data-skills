@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+health,gho,indicator,legacy,WHS7_139,WHS7_139,Out-of-pocket expenditure as a percentage of private expenditure on health,,,pending_verification
+health,gho,indicator,legacy,WHS7_143,WHS7_143,Total expenditure on health as a percentage of gross domestic product,,,pending_verification
+health,gho,indicator,legacy,WHS7_147,WHS7_147,Private expenditure on health as a percentage of total expenditure on health,,,pending_verification
+health,gho,indicator,legacy,WHS7_149,WHS7_149,General government expenditure on health as a percentage of total expenditure on health,,,pending_verification
+health,gho,indicator,legacy,WHS7_150,WHS7_150,Out-of-pocket expenditure as a percentage of total expenditure on health,,,pending_verification
+health,gho,indicator,legacy,WHS7_156,WHS7_156,Per capita total expenditure on health at average exchange rate (US$),,,pending_verification
+health,gho,indicator,legacy,bmi30wm,bmi30wm,"Archived, see health inequality website",,,pending_verification
+health,gho,indicator,xmart,carep,carep,"Children aged < 5 years with pneumonia symptoms taken to a health facility (%) (by wealth quintile, age group, sex, educational level, resistence- area type)",,,pending_verification
+health,gho,indicator,legacy,carep,carep,Children aged < 5 years with pneumonia symptoms taken to a health facility (%),,,pending_verification
+health,gho,indicator,legacy,cpmowho,cpmowho,"Archived, see health inequality website",,,pending_verification
+health,gho,indicator,legacy,fpsmowho,fpsmowho,"Archived, see health inequality website",,,pending_verification
+health,gho,indicator,legacy,pnchome,pnchome,Postnatal care visit within two days of birth - born outside a health facility (in the x years preceding the survey) (%),,,pending_verification
+health,gho,indicator,legacy,pnchome3,pnchome3,Postnatal care visit within two days of birth - born outside a health facility (in the three years preceding the survey) (%),,,pending_verification
+health,gho,indicator,legacy,pnchome5,pnchome5,Postnatal care visit within two days of birth - born outside a health facility (in the five years preceding the survey) (%),,,pending_verification
+health,gho,indicator,legacy,sba,sba,Births attended by skilled health personnel (in the two or three years preceding the survey) (%),,,pending_verification
+health,gho,indicator,legacy,sba5,sba5,Births attended by skilled health personnel (in the five years preceding the survey) (%),,,pending_verification
+health,gho,indicator,legacy,sevwast5,sevwast5,"Archived, see health inequality website",,,pending_verification
+health,gho,indicator,xmart,uwgt5,uwgt5,Underweight prevalence in children aged < 5 years (%) (Health inequality monitor),,,pending_verification
+health,gho,indicator,legacy,uwgt5,uwgt5,"Archived, see health inequality website",,,pending_verification
+health,gho,indicator,legacy,vbcg,vbcg,"Archived, see health inequality website",,,pending_verification
+health,gho,indicator,legacy,vdpt,vdpt,"Archived, see health inequality website",,,pending_verification
+health,gho,indicator,legacy,vfull,vfull,"Archived, see health inequality website",,,pending_verification
+health,gho,indicator,legacy,vmsl,vmsl,"Archived, see health inequality website",,,pending_verification
+health,gho,indicator,legacy,vpolio,vpolio,"Archived, see health inequality website",,,pending_verification
+health,gho,indicator,legacy,vzdpt,vzdpt,"Archived, see health inequality website",,,pending_verification
+health,sdg,indicator,unsdg,1.a.2,1.a.2,"Proportion of total government spending on essential services (education, health and social protection)",,,pending_verification
+health,sdg,indicator,unsdg,2.2.1,2.2.1,Prevalence of stunting (height for age <-2 standard deviation from the median of the World Health Organization (WHO) Child Growth Standards) among children under 5 years of age,,,pending_verification
+health,sdg,indicator,unsdg,3.1.2,3.1.2,Proportion of births attended by skilled health personnel,,,pending_verification
+health,sdg,indicator,unsdg,3.8.1,3.8.1,Coverage of essential health services,,,pending_verification
+health,sdg,indicator,unsdg,3.8.2,3.8.2,Proportion of population with positive out-of-pocket household expenditures on health exceeding 40 per cent of household discretionary budget,,,pending_verification
+health,sdg,indicator,unsdg,3.b.2,3.b.2,Total net official development assistance to medical research and basic health sectors,,,pending_verification
+health,sdg,indicator,unsdg,3.b.3,3.b.3,Health product access index,,,pending_verification
+health,sdg,indicator,unsdg,3.c.1,3.c.1,Health worker density and distribution,,,pending_verification
+health,sdg,indicator,unsdg,3.d.1,3.d.1,International Health Regulations (IHR) capacity and health emergency preparedness,,,pending_verification
+health,sdg,indicator,unsdg,4.2.1,4.2.1,"Proportion of children aged 24-59 months who are developmentally on track in health, learning and psychosocial well-being, by sex",,,pending_verification
+health,sdg,indicator,unsdg,5.6.1,5.6.1,"Proportion of women aged 15-49 years who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care",,,pending_verification
+health,sdg,indicator,unsdg,5.6.2,5.6.2,"Number of countries with laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education",,,pending_verification
+health,sdg,series,unsdg,DC_TOF_HLTHL,3.b.2,"Total official development assistance to medical research and basic health sectors, gross disbursement, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+health,sdg,series,unsdg,DC_TOF_HLTHNT,3.b.2,"Total official development assistance to medical research and basic health sectors, net disbursement, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+health,sdg,series,unsdg,SE_DEV_ONTRKWB,4.2.1,"Percentage of children aged 24-59 months of age who are developmentally on track in health, learning and psychosocial well-being (% of children aged 24-59 months)",,,pending_verification
+health,sdg,series,unsdg,SG_XPD_HLTH,1.a.2,"Proportion of total government spending on essential services, health (%)",,,pending_verification
+health,sdg,series,unsdg,SG_XPD_PR_HLTH,1.b.1,Proportion of government spending on health which benefits the poorest 20 percent (%),,,pending_verification
+health,sdg,series,unsdg,SH_ACS_UNHC_25,3.8.1,"Universal health coverage (UHC) service coverage index, 2025 methodology",,,pending_verification
+health,sdg,series,unsdg,SH_FPL_INFM,5.6.1,"Proportion of women who make their own informed decisions regarding sexual relations, contraceptive use and reproductive health care (% of women aged 15-49 years)",,,pending_verification
+health,sdg,series,unsdg,SH_FPL_INFMRH,5.6.1,Proportion of women who make their own informed decisions regarding reproductive health care (% of women aged 15-49 years),,,pending_verification
+health,sdg,series,unsdg,SH_HLF_EMED,3.b.3,Proportion of health facilities that have a core set of relevant essential medicines available and affordable on a sustainable basis (%),,,pending_verification
+health,sdg,series,unsdg,SH_IHR_CAPS,3.d.1,"International Health Regulations (IHR) capacity, by type of IHR capacity (%)",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHE,5.6.2,"Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education (%)",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHEC1,5.6.2,"(S.1.C.1) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 1: Maternity Care (%)",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHEC10,5.6.2,"(S.4.C.10) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 10: HIV Counselling and Test Services",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHEC11,5.6.2,"(S.4.C.11) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 11: HIV Treatment and Care Services (%)",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHEC12,5.6.2,"(S.4.C.12) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 12: HIV Confidentiality (%)",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHEC13,5.6.2,"(S.4.C.13) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 13: HPV Vaccine (%)",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHEC2,5.6.2,"(S.1.C.2) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 2: Life Saving Commodities (%)",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHEC3,5.6.2,"(S.1.C.3) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 3: Abortion",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHEC4,5.6.2,"(S.1.C.4) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 4: Post-Abortion Care (%)",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHEC5,5.6.2,"(S.2.C.5) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 5: Contraceptive Services (%)",,,pending_verification
+health,sdg,series,unsdg,SH_LGR_ACSRHEC6,5.6.2,"(S.2.C.6) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 6: Contraceptive Consent (%)",,,pending_verification

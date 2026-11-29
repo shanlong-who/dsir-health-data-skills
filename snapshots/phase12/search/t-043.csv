@@ -1,0 +1,73 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+tropical,gho,indicator,xmart,SDGNTDTREATMENT,SDGNTDTREATMENT,Reported number of people requiring interventions against Neglected Tropical Diseases (NTDs),,,pending_verification
+tropical,sdg,indicator,unsdg,3.3.5,3.3.5,Number of people requiring interventions against neglected tropical diseases,,,pending_verification
+tropical,sdg,series,unsdg,SH_TRP_INTVN,3.3.5,Number of people requiring interventions against neglected tropical diseases (number),,,pending_verification
+trypanosomiasis,ghe,cause,xmart,230,230,African trypanosomiasis,,,pending_verification
+trypanosomiasis,gho,indicator,legacy,NTD_4,NTD_4,Number of new reported cases of human African trypanosomiasis (T.b. gambiense),,,pending_verification
+trypanosomiasis,gho,indicator,legacy,NTD_5,NTD_5,Number of new reported cases of human African trypanosomiasis (T.b. rhodesiense),,,pending_verification
+tube,ghe,cause,xmart,1410,1410,Neural tube defects,,,pending_verification
+tuberculosis,ghe,cause,xmart,30,30,Tuberculosis,,,pending_verification
+tuberculosis,gho,indicator,xmart,AGE_TB,AGE_TB,Incidence rate of tuberculosis in older people (per 100 000 population) (SDG 3.3.2),,,pending_verification
+tuberculosis,gho,indicator,legacy,MDG_0000000017,MDG_0000000017,Deaths due to tuberculosis among HIV-negative people (per 100 000 population),,,pending_verification
+tuberculosis,gho,indicator,legacy,MDG_0000000018,MDG_0000000018,Deaths due to tuberculosis among HIV-positive people (per 100 000 population),,,pending_verification
+tuberculosis,gho,indicator,xmart,MDG_0000000020,MDG_0000000020,Tuberculosis incidence (per 100 000 population),tb,,published
+tuberculosis,gho,indicator,legacy,MDG_0000000020,MDG_0000000020,Incidence of tuberculosis (per 100 000 population per year),,,pending_verification
+tuberculosis,gho,indicator,legacy,MDG_0000000022,MDG_0000000022,Tuberculosis detection rate under DOTS (%),,,pending_verification
+tuberculosis,gho,indicator,legacy,MDG_0000000023,MDG_0000000023,Prevalence of tuberculosis (per 100 000 population),,,pending_verification
+tuberculosis,gho,indicator,legacy,MDG_0000000024,MDG_0000000024,Tuberculosis treatment success under DOTS (%),,,pending_verification
+tuberculosis,gho,indicator,legacy,MDG_0000000030,MDG_0000000030,Smear-positive tuberculosis case-detection rate (%),,,pending_verification
+tuberculosis,gho,indicator,legacy,MDG_0000000031,MDG_0000000031,Smear-positive tuberculosis treatment-success rate (%),,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_1,TB_1,Tuberculosis treatment coverage (%),,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_Notification_agesex_num,TB_Notification_agesex_num,The number of new and relapse cases of tuberculosis detected in a given year by age and sex,,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_c_lab_cul_5m,TB_c_lab_cul_5m,Laboratories providing tuberculosis diagnostic services using culture (per 5 million population),,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_c_lab_sm_100k,TB_c_lab_sm_100k,Laboratories providing tuberculosis diagnostic services using sputum smear microscopy (per 100 000 population),,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_c_mdr_tsr,TB_c_mdr_tsr,Tuberculosis treatment success rate: RR-TB treatment (%),,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_c_new_snep_tsr,TB_c_new_snep_tsr,Treatment success rate for new pulmonary smear-negative and extrapulmonary tuberculosis cases,,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_c_new_tsr,TB_c_new_tsr,Tuberculosis treatment success rate: new TB cases (%),,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_c_newinc,TB_c_newinc,Tuberculosis - new and relapse cases,,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_c_nrr_tsr,TB_c_nrr_tsr,Tuberculosis treatment success rate: rifampicin-susceptible TB treatment (%),,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_c_ret_tsr,TB_c_ret_tsr,Tuberculosis treatment success rate: previously treated TB cases (%),,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_c_tbhiv_tsr,TB_c_tbhiv_tsr,Tuberculosis treatment success rate: HIV-positive TB cases (%),,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_c_xdr_tsr,TB_c_xdr_tsr,Tuberculosis treatment success rate: XDR-TB cases (%),,,pending_verification
+tuberculosis,gho,indicator,xmart,TB_e_inc_100k,TB_e_inc_100k,Estimated number of incident tuberculosis cases per 100 000 population,,,pending_verification
+tuberculosis,gho,indicator,xmart,TB_e_inc_num,TB_e_inc_num,Estimated number of incident tuberculosis cases,,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_e_inc_num,TB_e_inc_num,Number of incident tuberculosis cases,,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_e_inc_num_014,TB_e_inc_num_014,Number of incident tuberculosis cases in children aged 0 - 14,,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_e_inc_rr_num,TB_e_inc_rr_num,"Tuberculosis: rifampicin-resistant TB incidence, number",,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_e_inc_tbhiv_100k,TB_e_inc_tbhiv_100k,Incidence of tuberculosis (per 100 000 population) (HIV-positive cases),,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_e_inc_tbhiv_num,TB_e_inc_tbhiv_num,"Number of incident tuberculosis cases, (HIV-positive cases)",,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_e_mort_exc_tbhiv_num,TB_e_mort_exc_tbhiv_num,"Number of deaths due to tuberculosis, excluding HIV",,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_e_prev_num,TB_e_prev_num,Number of prevalent tuberculosis cases,,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_effective_treatment_coverage,TB_effective_treatment_coverage,Tuberculosis effective treatment coverage (%),,,pending_verification
+tuberculosis,gho,indicator,legacy,TB_tot_newrel,TB_tot_newrel,Tuberculosis - new and relapse cases,,,pending_verification
+tuberculosis,gho,indicator,legacy,UHC_TB_DT,UHC_TB_DT,Tuberculosis detection and treatment,,,pending_verification
+tuberculosis,gho,indicator,legacy,WHS3_522,WHS3_522,Number of reported cases of tuberculosis,,,pending_verification
+tuberculosis,gho,indicator,legacy,WHS3_54,WHS3_54,Number of reported cases of tuberculosis (DOTS),,,pending_verification
+tuberculosis,sdg,indicator,unsdg,3.3.2,3.3.2,"Tuberculosis incidence per 100,000 population",,,pending_verification
+tuberculosis,sdg,series,unsdg,SH_TBS_INCD,3.3.2,"Tuberculosis incidence (per 100,000 population)",sdg_tb,,published
+tuning,gho,indicator,legacy,NCD_CCS_foot_vibr,NCD_CCS_foot_vibr,General availability of foot vibration perception by tuning fork at the primary health care level,,,pending_verification
+turbidity,sdg,series,unsdg,EN_LKW_QLTRB,6.6.1,Lake water quality turbidity (%),,,pending_verification
+tv,gho,indicator,legacy,E13_brand_placement,E13_brand_placement,Ban on appearance of tobacco brands in TV and/or films (product placement),,,pending_verification
+tv,gho,indicator,legacy,E13_compliance,E13_compliance,Compliance of ban on appearance of tobacco brands in TV and/or films (product placement),,,pending_verification
+tv,gho,indicator,legacy,E14_compliance,E14_compliance,Compliance of ban on appearance of tobacco products in TV and/or films,,,pending_verification
+tv,gho,indicator,legacy,E14_prod_tv_films,E14_prod_tv_films,Appearance of tobacco products in TV and/or films,,,pending_verification
+tv,gho,indicator,legacy,E14a_prod_tv_films,E14a_prod_tv_films,Ban on appearance of tobacco products in TV and/or films,,,pending_verification
+tv,gho,indicator,legacy,E1_compliance,E1_compliance,Compliance of ban on advertising on national TV and radio,,,pending_verification
+tv,gho,indicator,legacy,E1_nat_tv_radio,E1_nat_tv_radio,Ban on advertising: National TV and radio,,,pending_verification
+tv,gho,indicator,legacy,E2_intl_tv_radio,E2_intl_tv_radio,"Ban on advertising: International TV and radio (broadcast from abroad, including satellite)",,,pending_verification
+tv,gho,indicator,legacy,E_compl_e13,E_compl_e13,Compliance with ban on appearance of tobacco brands in TV and/or films (score),,,pending_verification
+tv,gho,indicator,legacy,E_compl_e14,E_compl_e14,Compliance with ban on appearance of tobacco products in TV and/or films (score),,,pending_verification
+twenty,sdg,series,unsdg,IS_RDP_PORFVOL,9.1.2,"Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",,,pending_verification
+two,gho,indicator,xmart,CANUT_TDC_VitA,CANUT_TDC_VitA,Proportion of 6 to 59 month-olds receiving two doses of vitamin A,,,pending_verification
+two,gho,indicator,legacy,GDO_q16x3,GDO_q16x3,Availability and status of dementia reporting in the past two years,,,pending_verification
+two,gho,indicator,legacy,NUT_BF_EBF2D,NUT_BF_EBF2D,Exclusively breastfed for the first two days after birth,,,pending_verification
+two,gho,indicator,legacy,R_afford_price_gap_decreased,R_afford_price_gap_decreased,Tobacco tax structure: Price gap decreased over the last two years (cheapest brand of cigarettes versus the premium brand),,,pending_verification
+two,gho,indicator,legacy,anc4,anc4,Antenatal care coverage - at least four visits (in the two or three years preceding the survey) (%),,,pending_verification
+two,gho,indicator,legacy,csection,csection,Births by caesarean section (in the two or three years preceding the survey) (%),,,pending_verification
+two,gho,indicator,legacy,ebreast,ebreast,Early initiation of breastfeeding (in the two or three years preceding the survey) (%),,,pending_verification
+two,gho,indicator,legacy,pncall,pncall,Postnatal care visit within two days of birth (in the x years preceding the survey) (%),,,pending_verification
+two,gho,indicator,legacy,pncall3,pncall3,Postnatal care visit within two days of birth (in the three years preceding the survey) (%),,,pending_verification
+two,gho,indicator,legacy,pncall5,pncall5,Postnatal care visit within two days of birth (in the five years preceding the survey) (%),,,pending_verification
+two,gho,indicator,legacy,pnchome,pnchome,Postnatal care visit within two days of birth - born outside a health facility (in the x years preceding the survey) (%),,,pending_verification
+two,gho,indicator,legacy,pnchome3,pnchome3,Postnatal care visit within two days of birth - born outside a health facility (in the three years preceding the survey) (%),,,pending_verification
+two,gho,indicator,legacy,pnchome5,pnchome5,Postnatal care visit within two days of birth - born outside a health facility (in the five years preceding the survey) (%),,,pending_verification

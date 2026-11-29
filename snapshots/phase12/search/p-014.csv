@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+percentage,gho,indicator,legacy,GHED_GGHE-DGDP_SHA2011,GHED_GGHE-DGDP_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of gross domestic product (GDP) (%),,,pending_verification
+percentage,gho,indicator,xmart,GHED_GGHE-DGGE_SHA2011,GHED_GGHE-DGGE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of general government expenditure (GGE) (%),,,pending_verification
+percentage,gho,indicator,legacy,GHED_GGHE-DGGE_SHA2011,GHED_GGHE-DGGE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of general government expenditure (GGE) (%),,,pending_verification
+percentage,gho,indicator,xmart,GHED_OOPSCHE_SHA2011,GHED_OOPSCHE_SHA2011,Out-of-pocket expenditure as percentage of current health expenditure (CHE) (%),,,pending_verification
+percentage,gho,indicator,legacy,GHED_OOPSCHE_SHA2011,GHED_OOPSCHE_SHA2011,Out-of-pocket expenditure as percentage of current health expenditure (CHE) (%),,,pending_verification
+percentage,gho,indicator,legacy,GHED_PVT-DCHE_SHA2011,GHED_PVT-DCHE_SHA2011,Domestic private health expenditure (PVT-D) as percentage of current health expenditure (CHE) (%),,,pending_verification
+percentage,gho,indicator,legacy,HCF_NO_ELECTRICITY,HCF_NO_ELECTRICITY,Percentage of health-care facilities with no access to any electricity supply (%),,,pending_verification
+percentage,gho,indicator,legacy,HCF_REL_ELECTRICITY,HCF_REL_ELECTRICITY,Percentage of health-care facilities with reliable electricity supply (%),,,pending_verification
+percentage,gho,indicator,legacy,HCF_UNREL_ELECTRICITY,HCF_UNREL_ELECTRICITY,Percentage of health-care facilities with unreliable electricity supply (%),,,pending_verification
+percentage,gho,indicator,legacy,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,Chronic hepatitis B (HBV) diagnosis coverage as a percentage of infected (%),,,pending_verification
+percentage,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of diagnosed (%),,,pending_verification
+percentage,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of total infected (%),,,pending_verification
+percentage,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) diagnosis coverage as percentage of total HCV infected, including cured (%)",,,pending_verification
+percentage,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,HEPATITIS_HCV_TREATMENT_CUM_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) cumulative treatment rate as percentage of total infected, including cured  (%)",,,pending_verification
+percentage,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100,HEPATITIS_HCV_TREATMENT_PERDIAGNOSED_PER100,Chronic hepatitis C (HCV) treatment rate as percentage of diagnosed (%),,,pending_verification
+percentage,gho,indicator,legacy,HIV_POSITIVITY,HIV_POSITIVITY,Percentage of HIV-positive results returned to people in the calendar year,,,pending_verification
+percentage,gho,indicator,legacy,HIV_STATUSKNOWNART,HIV_STATUSKNOWNART,Percentage of people living with HIV who know their status receiving antiretroviral therapy,,,pending_verification
+percentage,gho,indicator,legacy,HIV_STATUSKNOWNHIV,HIV_STATUSKNOWNHIV,Percentage of people living with HIV who know their HIV status,,,pending_verification
+percentage,gho,indicator,legacy,HIV_VIRALLOADSUPPRESSED,HIV_VIRALLOADSUPPRESSED,Percentage of people living with HIV who have suppressed viral loads,,,pending_verification
+percentage,gho,indicator,legacy,HIV_VIRALLOADSUPPRESSEDART,HIV_VIRALLOADSUPPRESSEDART,Percentage of people living with HIV receiving treatment who have suppressed viral loads,,,pending_verification
+percentage,gho,indicator,legacy,IR_CARBAMATE_EXTENT,IR_CARBAMATE_EXTENT,Percentage of sites for which carbamate resistance was reported,,,pending_verification
+percentage,gho,indicator,legacy,IR_ORGANOCHLORINE_EXTENT,IR_ORGANOCHLORINE_EXTENT,Percentage of sites for which organochlorine resistance was reported,,,pending_verification
+percentage,gho,indicator,legacy,IR_ORGANOPHOSPHATE_EXTENT,IR_ORGANOPHOSPHATE_EXTENT,Percentage of sites for which organophosphate resistance was reported,,,pending_verification
+percentage,gho,indicator,legacy,IR_PYRETHROID_EXTENT,IR_PYRETHROID_EXTENT,Percentage of sites for which pyrethroid resistance was reported,,,pending_verification
+percentage,gho,indicator,legacy,ITU_ICT_1,ITU_ICT_1,Percentage of individuals using the Internet,,,pending_verification
+percentage,gho,indicator,legacy,LEAD_1,LEAD_1,Percentage of the children under 15 years with blood lead levels above 5ug/dl,,,pending_verification
+percentage,gho,indicator,legacy,LEAD_2,LEAD_2,Percentage of the children under 15 years with blood lead levels above 10ug/dl,,,pending_verification
+percentage,gho,indicator,legacy,LEAD_3,LEAD_3,Percentage of the adults (15+ years) with blood lead levels above 5ug/dl,,,pending_verification
+percentage,gho,indicator,legacy,LEAD_4,LEAD_4,Percentage of the adults (15+ years) with blood lead levels above 10ug/dl,,,pending_verification
+percentage,gho,indicator,legacy,LTC_OLDER_PEOPLE,LTC_OLDER_PEOPLE,Percentage of older people receiving long-term care at a residential care facility and home,,,pending_verification
+percentage,gho,indicator,legacy,MH_4,MH_4,Government expenditures on mental health as a percentage of total government expenditures on health (%),,,pending_verification
+percentage,gho,indicator,legacy,MH_5,MH_5,Government expenditures on mental hospitals as a percentage of total government expenditures on mental health (%),,,pending_verification
+percentage,gho,indicator,legacy,MIN_IPC_REQTS_MET,MIN_IPC_REQTS_MET,"Percentage of WHO’s minimum requirements for IPC met at the national level, particularly to support outbreak preparedness, readiness, and response",,,pending_verification
+percentage,gho,indicator,legacy,NCDMORTPERCENT,NCDMORTPERCENT,Percentage of total deaths due to NCDs overall and percentage of total deaths due to 7 main categories (5 different NCD categories plus 2 non-NCD categories which together total all deaths),,,pending_verification
+percentage,gho,indicator,legacy,NHAGGHEGDP,NHAGGHEGDP,General government expenditure on health as percentage of gross domestic product,,,pending_verification
+percentage,gho,indicator,legacy,NHAOOPSTHE,NHAOOPSTHE,Out-of-Pocket expenditure on health as percentage of total health expenditure??,,,pending_verification
+percentage,gho,indicator,legacy,NHAPREPAIDTHE,NHAPREPAIDTHE,Prepaid plans as percentage of total health expenditure?,,,pending_verification
+percentage,gho,indicator,xmart,NTD_REDUCTION_RATE,NTD_REDUCTION_RATE,Percentage reduction in people requiring interventions against neglected tropical diseases-Neglected tropical diseases,,,pending_verification
+percentage,gho,indicator,legacy,NUTRITION_ANE_IFA_W_90P,NUTRITION_ANE_IFA_W_90P,Percentage of women consuming at least 90 iron-containing supplements during pregnancy,,,pending_verification
+percentage,gho,indicator,xmart,PERC_CHG_TPR,PERC_CHG_TPR,Percentage change in SARS-CoV-2 TPR over the last 7 days,,,pending_verification
+percentage,gho,indicator,xmart,POP_ADLPCT,POP_ADLPCT,Adolescent population as percentage of total population,,,pending_verification
+percentage,gho,indicator,legacy,POP_PERCEIVED_BARRIERS_CARE_DHS,POP_PERCEIVED_BARRIERS_CARE_DHS,"Percentage of population reporting perceived barriers to care (geographical, sociocultural, financial) [DHS]",,,pending_verification
+percentage,gho,indicator,legacy,POP_PERCEIVED_BARRIERS_CARE_EUROSTAT,POP_PERCEIVED_BARRIERS_CARE_EUROSTAT,"Percentage of population reporting perceived barriers to care (geographical, sociocultural, financial) [Eurostat]",,,pending_verification
+percentage,gho,indicator,legacy,R_afford_gdp,R_afford_gdp,Affordability - percentage of GDP per capita required to purchase 2000 cigarettes of the most sold brand,,,pending_verification
+percentage,gho,indicator,xmart,SDGHPVRECEIVED,SDGHPVRECEIVED,Percentage of 15 years old girls received the recommended doses of HPV vaccine,,,pending_verification
+percentage,gho,indicator,legacy,SDGODA02,SDGODA02,"Official development assistance for medical research and basic health sectors as a percentage of GNI (%), by donor country",,,pending_verification
+percentage,gho,indicator,legacy,SDGOOP,SDGOOP,Out-of-pocket expenditure as a percentage of total expenditure on health,,,pending_verification
+percentage,gho,indicator,legacy,SHS_1,SHS_1,Percentage of children under 15 years exposed to second-hand smoke,,,pending_verification
+percentage,gho,indicator,legacy,SHS_2,SHS_2,Percentage of women (15+ years) exposed to second-hand smoke,,,pending_verification
+percentage,gho,indicator,legacy,SHS_3,SHS_3,Percentage of men (15+ years) exposed to second-hand smoke,,,pending_verification
+percentage,gho,indicator,xmart,TB_adm1_enrol_tx_prct,TB_adm1_enrol_tx_prct,Percentage of people diagnosed with TB and registered as a TB case who started on TB treatment,,,pending_verification
+percentage,gho,indicator,xmart,TB_bacconf_prct,TB_bacconf_prct,Percentage of people diagnosed with a new episode of pulmonary TB who were bacteriologically confirmed,,,pending_verification
+percentage,gho,indicator,legacy,TB_cc_prct,TB_cc_prct,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB.,,,pending_verification
+percentage,gho,indicator,legacy,TB_cc_prct_DRTB,TB_cc_prct_DRTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DR-TB.,,,pending_verification
+percentage,gho,indicator,legacy,TB_cc_prct_DSTB,TB_cc_prct_DSTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DS-TB.,,,pending_verification
+percentage,gho,indicator,legacy,TB_cc_prct_Q1,TB_cc_prct_Q1,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q1 (lowest) income or expenditure quantile.,,,pending_verification
+percentage,gho,indicator,legacy,TB_cc_prct_Q2,TB_cc_prct_Q2,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q2 income or expenditure quantile.,,,pending_verification
+percentage,gho,indicator,legacy,TB_cc_prct_Q3,TB_cc_prct_Q3,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q3 income or expenditure quantile.,,,pending_verification

@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+o1,gho,indicator,legacy,TOBACCO_MPOWER_O1_TREATMENTSUPPORT,TOBACCO_MPOWER_O1_TREATMENTSUPPORT,Tobacco Offer help: O1 Support for treatment of tobacco dependence / Availability of smoking cessation support,,,pending_verification
+o2,gho,indicator,legacy,TOBACCO_MPOWER_O2_MEDICATIONAVAILABILITY,TOBACCO_MPOWER_O2_MEDICATIONAVAILABILITY,Tobacco Offer help: O2 Availability of tobacco cessation medications,,,pending_verification
+o_avail_community,gho,indicator,legacy,O_Avail_community,O_Avail_community,Treatment for tobacco dependence available in the community,,,pending_verification
+o_avail_hlth_clin,gho,indicator,legacy,O_Avail_hlth_clin,O_Avail_hlth_clin,Treatment for tobacco dependence available in health clinics or other primary care facilities,,,pending_verification
+o_avail_hlthspaceclin,gho,indicator,legacy,O_Avail_hlthSPACEclin,O_Avail_hlthSPACEclin,Treatment for tobacco dependence available in health clinics or other primary care facilities,,,pending_verification
+o_avail_hosp,gho,indicator,legacy,O_Avail_hosp,O_Avail_hosp,Treatment for tobacco dependence available in hospitals,,,pending_verification
+o_avail_off_hlth_prof,gho,indicator,legacy,O_Avail_off_hlth_prof,O_Avail_off_hlth_prof,Treatment for tobacco dependence available in offices of health professionals,,,pending_verification
+o_avail_other,gho,indicator,legacy,O_Avail_other,O_Avail_other,Treatment for tobacco dependence available in other settings,,,pending_verification
+o_bup_ins,gho,indicator,legacy,O_Bup_ins,O_Bup_ins,Bupropion - cost covered,,,pending_verification
+o_bup_sold,gho,indicator,legacy,O_Bup_sold,O_Bup_sold,Bupropion - legally sold,,,pending_verification
+o_bup_where,gho,indicator,legacy,O_Bup_where,O_Bup_where,Bupropion - place available,,,pending_verification
+o_cytisine_ins,gho,indicator,legacy,O_Cytisine_ins,O_Cytisine_ins,Cytisine - cost covered,,,pending_verification
+o_cytisine_sold,gho,indicator,legacy,O_Cytisine_sold,O_Cytisine_sold,Cytisine - legally sold,,,pending_verification
+o_cytisine_where,gho,indicator,legacy,O_Cytisine_where,O_Cytisine_where,Cytisine - place available,,,pending_verification
+o_group,gho,indicator,legacy,O_Group,O_Group,Offering help to quit tobacco use,,,pending_verification
+o_ins_community,gho,indicator,legacy,O_Ins_community,O_Ins_community,Treatment for tobacco dependence in the community cost covered,,,pending_verification
+o_ins_hlth_clin,gho,indicator,legacy,O_Ins_hlth_clin,O_Ins_hlth_clin,Treatment for tobacco dependence in health clinics or other primary care facilities cost covered,,,pending_verification
+o_ins_hosp,gho,indicator,legacy,O_Ins_hosp,O_Ins_hosp,Treatment for tobacco dependence in hospitals cost covered,,,pending_verification
+o_ins_off_hlth_prof,gho,indicator,legacy,O_Ins_off_hlth_prof,O_Ins_off_hlth_prof,Treatment for tobacco dependence in offices of health professionals cost covered,,,pending_verification
+o_ins_other,gho,indicator,legacy,O_Ins_other,O_Ins_other,Treatment for tobacco dependence in other settings cost covered,,,pending_verification
+o_mcessation,gho,indicator,legacy,O_mCessation,O_mCessation,Provision of a mobile cessation service,,,pending_verification
+o_nrt_eml,gho,indicator,legacy,O_NRT_EML,O_NRT_EML,Nicotine replacement therapy on the Essential Medicines List,,,pending_verification
+o_nrt_ins,gho,indicator,legacy,O_NRT_ins,O_NRT_ins,Nicotine replacement therapy - cost covered,,,pending_verification
+o_nrt_sold,gho,indicator,legacy,O_NRT_sold,O_NRT_sold,Nicotine replacement therapy - legally sold,,,pending_verification
+o_nrt_where,gho,indicator,legacy,O_NRT_where,O_NRT_where,Nicotine replacement therapy - place available,,,pending_verification
+o_quitline,gho,indicator,legacy,O_Quitline,O_Quitline,Access to a toll-free quit line,,,pending_verification
+o_varen_ins,gho,indicator,legacy,O_Varen_ins,O_Varen_ins,Varenicline - cost covered,,,pending_verification
+o_varen_sold,gho,indicator,legacy,O_Varen_sold,O_Varen_sold,Varenicline - legally sold,,,pending_verification
+o_varen_where,gho,indicator,legacy,O_Varen_where,O_Varen_where,Varenicline - place available,,,pending_verification
+oa_dmft,gho,indicator,legacy,OA_DMFT,OA_DMFT,"Decayed, missing, or filled teeth",,,pending_verification
+obese,gho,indicator,legacy,PRISON_F1_BMI30_TOT,PRISON_F1_BMI30_TOT,In-prison people who have BMI >= 30 (number of prisoners who are obese),,,pending_verification
+obese,gho,indicator,legacy,WHOSIS_000010,WHOSIS_000010,Adults aged &#8805; 20 years who are obese (%),,,pending_verification
+obesewm,gho,indicator,legacy,obesewm,obesewm,"Obesity prevalence in non-pregnant women aged 15-49 years, BMI >= 30 (%)",,,pending_verification
+obesity,gho,indicator,legacy,EQ_OVERWEIGHTADULT,EQ_OVERWEIGHTADULT,Prevalence of overweight and obesity,,,pending_verification
+obesity,gho,indicator,xmart,NCD_BMI_30A,NCD_BMI_30A,Age-standardized prevalence of obesity among adults (18+ years),,,pending_verification
+obesity,gho,indicator,legacy,NCD_BMI_30A,NCD_BMI_30A,"Obesity among adults, BMI ≥ 30 kg/m2 (age-standardized estimate) (%)",,,pending_verification
+obesity,gho,indicator,legacy,NCD_BMI_30C,NCD_BMI_30C,"Obesity among adults, BMI ≥ 30 kg/m2 (crude estimate) (%)",,,pending_verification
+obesity,gho,indicator,legacy,NCD_BMI_PLUS2A,NCD_BMI_PLUS2A,"Prevalence of obesity among children and adolescents, BMI > +2 standard deviations above the median (age-standardized estimate) (%)",,,pending_verification
+obesity,gho,indicator,xmart,NCD_BMI_PLUS2C,NCD_BMI_PLUS2C,Prevalence of obesity among children and adolescents aged 5 to 19 years,,,pending_verification
+obesity,gho,indicator,legacy,NCD_BMI_PLUS2C,NCD_BMI_PLUS2C,"Obesity among children and adolescents, BMI-for-age > +2 standard deviations above the median (crude estimate) (%)",,,pending_verification
+obesity,gho,indicator,legacy,NCD_CCS_OBES_MGMT_GUIDE,NCD_CCS_OBES_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of overweight/obesity,,,pending_verification
+obesity,gho,indicator,legacy,NCD_CCS_OBES_TARGET,NCD_CCS_OBES_TARGET,Existence of a national target on obesity,,,pending_verification
+obesity,gho,indicator,legacy,NCD_CCS_OVWT_SVY,NCD_CCS_OVWT_SVY,"Has conducted a recent, national adult risk factor survey covering overweight and obesity",,,pending_verification
+obesity,gho,indicator,legacy,NCD_CCS_OvwtPlan,NCD_CCS_OvwtPlan,Existence of operational policy/strategy/action plan to reduce overweight/obesity,,,pending_verification
+obesity,gho,indicator,legacy,obesewm,obesewm,"Obesity prevalence in non-pregnant women aged 15-49 years, BMI >= 30 (%)",,,pending_verification
+obgyn_admissions_abortion,gho,indicator,legacy,OBGYN_ADMISSIONS_ABORTION,OBGYN_ADMISSIONS_ABORTION,Obstetric and gynaecological admissions owing to abortion,,,pending_verification
+objective,gho,indicator,legacy,PATIENTSAFETY_STRATEGICOBJECTIVEAGGREGATE,PATIENTSAFETY_STRATEGICOBJECTIVEAGGREGATE,Patient safety strategic objective (%),,,pending_verification
+objectives,gho,indicator,legacy,GOE_Q004,GOE_Q004,National eHealth strategy refers to objectives of UHC,,,pending_verification
+objectives,gho,indicator,legacy,GOE_Q070,GOE_Q070,Strategy includes objectives as to how telehealth contributes to UHC,,,pending_verification
+objectives,gho,indicator,legacy,NTCP_govt_obj,NTCP_govt_obj,Government objectives on tobacco control exist,,,pending_verification
+objectives,sdg,series,unsdg,SG_PLN_PRVNDI,17.15.1,Proportion of project objectives of new development interventions drawn from country-led result frameworks - data by provider (%),,,pending_verification
+objectives,sdg,series,unsdg,SG_PLN_RECNDI,17.15.1,Proportion of project objectives in new development interventions drawn from country-led result frameworks - data by recipient (%),,,pending_verification
+obligation,gho,indicator,legacy,SA_0000001765,SA_0000001765,Legal obligation for schools to include alcohol use prevention,,,pending_verification
+obligation,gho,indicator,legacy,SA_0000001765_ARCHIVED,SA_0000001765_ARCHIVED,Legal obligation for schools to include alcohol use prevention,,,pending_verification
+obligation,gho,indicator,legacy,SA_0000001766,SA_0000001766,Legal obligation for schools to interact with parents regarding education and well-being,,,pending_verification
+obligation,gho,indicator,legacy,SA_0000001766_ARCHIVED,SA_0000001766_ARCHIVED,Legal obligation for schools to interact with parents regarding education and well-being,,,pending_verification
+obligations,sdg,indicator,unsdg,12.4.1,12.4.1,"Number of parties to international multilateral environmental agreements on hazardous waste, and other chemicals that meet their commitments and obligations in transmitting information as required by each relevant agreement",,,pending_verification
+obligations,sdg,series,unsdg,SG_HAZ_CMRBASEL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Basel Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+obligations,sdg,series,unsdg,SG_HAZ_CMRMNMT,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Minamata Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+obligations,sdg,series,unsdg,SG_HAZ_CMRMNTRL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Montreal Protocol on hazardous waste, and other chemicals (%)",,,pending_verification
+obligations,sdg,series,unsdg,SG_HAZ_CMRROTDAM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Rotterdam Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+obligations,sdg,series,unsdg,SG_HAZ_CMRSTHOLM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Stockholm Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+obscured,gho,indicator,legacy,W9_no_obscure_A,W9_no_obscure_A,Health warnings on cigarette packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+obscured,gho,indicator,legacy,W9_no_obscure_B,W9_no_obscure_B,Health warnings on other smoked tobacco packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification
+obscured,gho,indicator,legacy,W9_no_obscure_C,W9_no_obscure_C,Health warnings on smokeless tobacco packaging must not be obscured in any way including by required markings such as tax stamps,,,pending_verification

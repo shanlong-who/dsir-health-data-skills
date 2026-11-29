@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+coverage,gho,indicator,legacy,CATARACTSURGICAL,CATARACTSURGICAL,Cataract surgical coverage of adults aged 50 and over (%),,,pending_verification
+coverage,gho,indicator,legacy,CATARACTSURGICALEFFECTIVE,CATARACTSURGICALEFFECTIVE,Effective cataract surgical coverage of adults aged 50 and over (%),,,pending_verification
+coverage,gho,indicator,legacy,ESSENTIAL_HEALTH_SERVICES_COVERAGE,ESSENTIAL_HEALTH_SERVICES_COVERAGE,Coverage of essential health services,,,pending_verification
+coverage,gho,indicator,legacy,GDO_q2x4_5,GDO_q2x4_5,Inclusion of universal health coverage as a guiding principle of the dementia plan,,,pending_verification
+coverage,gho,indicator,legacy,GOE_Q001,GOE_Q001,National universal health coverage strategy,,,pending_verification
+coverage,gho,indicator,xmart,HBV_DIAG_AND_TEST_COVERAGE_TOTAL_VOLTRON,HBV_DIAG_AND_TEST_COVERAGE_TOTAL_VOLTRON,"Hepatitis, Coverage of Hep B testing and treatment",,,pending_verification
+coverage,gho,indicator,legacy,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,Chronic hepatitis B (HBV) diagnosis coverage as a percentage of infected (%),,,pending_verification
+coverage,gho,indicator,legacy,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,HEPATITIS_HCV_DIAGNOSIS_PERINFECTED_CRD_PER100,"Chronic hepatitis C (HCV) diagnosis coverage as percentage of total HCV infected, including cured (%)",,,pending_verification
+coverage,gho,indicator,xmart,HEP_HBV_BIRTH_DOSE_COVERAGE,HEP_HBV_BIRTH_DOSE_COVERAGE,Hepatitis B birth dose vaccination coverage,,,pending_verification
+coverage,gho,indicator,legacy,HIV_0000000024,HIV_0000000024,Estimated antiretroviral therapy coverage among children,,,pending_verification
+coverage,gho,indicator,xmart,HIV_ARTCOVERAGE,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%),,,pending_verification
+coverage,gho,indicator,legacy,HIV_ARTCOVERAGE,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%),,,pending_verification
+coverage,gho,indicator,legacy,HIV_NSP_COVERAGE_RATE,HIV_NSP_COVERAGE_RATE,NSP coverage among PWID per year (rate),,,pending_verification
+coverage,gho,indicator,legacy,HIV_OAMT_COVERAGE_PERCENT,HIV_OAMT_COVERAGE_PERCENT,Coverage of opioid agonist maintenance therapy (percent),,,pending_verification
+coverage,gho,indicator,legacy,HSS_UHCLEGISLATION,HSS_UHCLEGISLATION,Countries that have passed legislation on Universal Health Coverage (UHC),,,pending_verification
+coverage,gho,indicator,legacy,MALARIA_TREATMENT_COVERAGE,MALARIA_TREATMENT_COVERAGE,Malaria treatment coverage (%),,,pending_verification
+coverage,gho,indicator,xmart,MCV2,MCV2,Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%),mcv2,,published
+coverage,gho,indicator,legacy,MCV2,MCV2,Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+coverage,gho,indicator,legacy,MDG_0000000033,MDG_0000000033,Antiretroviral therapy coverage among people with HIV infection eligible for ART according to 2010 guidelines (%),,,pending_verification
+coverage,gho,indicator,legacy,MDG_0000000034,MDG_0000000034,"Antiretroviral therapy coverage among people with advanced HIV infection (%), WHO 2006 guidelines",,,pending_verification
+coverage,gho,indicator,legacy,MENTAL_HEALTH_SERVICE_COVERAGE,MENTAL_HEALTH_SERVICE_COVERAGE,Service coverage for people with mental health and neurological conditions,,,pending_verification
+coverage,gho,indicator,legacy,NCD_CCS_cervicalcancerpgmcvg,NCD_CCS_cervicalcancerpgmcvg,Coverage of national cervical cancer screening program (%),,,pending_verification
+coverage,gho,indicator,legacy,NCD_DIABETES_TREATMENT_AGESTD,NCD_DIABETES_TREATMENT_AGESTD,"Diabetes treatment coverage, age-standardized",,,pending_verification
+coverage,gho,indicator,legacy,NCD_DIABETES_TREATMENT_CRUDE,NCD_DIABETES_TREATMENT_CRUDE,"Diabetes treatment coverage, crude",,,pending_verification
+coverage,gho,indicator,legacy,NCD_HYP_CONTROL_A,NCD_HYP_CONTROL_A,"Hypertension effective treatment coverage (controlled hypertension )among adults aged 30-79, age-standardized (%)",,,pending_verification
+coverage,gho,indicator,legacy,NCD_HYP_CONTROL_C,NCD_HYP_CONTROL_C,"Hypertension: effective treatment coverage (controlled hypertension) among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+coverage,gho,indicator,legacy,NCD_HYP_DIAGNOSIS_A,NCD_HYP_DIAGNOSIS_A,"Hypertension: diagnosis coverage among adults aged 30-79 with hypertension, age-standardized (%)",,,pending_verification
+coverage,gho,indicator,legacy,NCD_HYP_DIAGNOSIS_C,NCD_HYP_DIAGNOSIS_C,"Hypertension: diagnosis coverage among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+coverage,gho,indicator,legacy,NCD_HYP_TREATMENT_A,NCD_HYP_TREATMENT_A,"Hypertension treatment coverage among adults aged 30-79 with hypertension, age-standardized (%)",,,pending_verification
+coverage,gho,indicator,legacy,NCD_HYP_TREATMENT_C,NCD_HYP_TREATMENT_C,"Hypertension treatment coverage among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+coverage,gho,indicator,legacy,NCD_SENSORYFUNCTION_VISION_EREC,NCD_SENSORYFUNCTION_VISION_EREC,Vision and eyecare: Effective refractive error coverage (eREC) (%),,,pending_verification
+coverage,gho,indicator,legacy,ORALHEALTH_UHC_GOVSCHEME,ORALHEALTH_UHC_GOVSCHEME,Oral health interventions as part of health benefit packages: Coverage of the largest government health financing scheme (%),,,pending_verification
+coverage,gho,indicator,xmart,PCV3,PCV3,Pneumococcal conjugate 3rd dose (PCV3) immunization coverage among 1 year olds (%),pcv3,pcv3,published
+coverage,gho,indicator,legacy,PCV3,PCV3,Pneumococcal conjugate second or third-dose vaccines (PCVc) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+coverage,gho,indicator,xmart,RC_CBR,RC_CBR,Coverage of birth registration (%),,,pending_verification
+coverage,gho,indicator,xmart,RC_CDR,RC_CDR,Coverage of death registration (%),,,pending_verification
+coverage,gho,indicator,legacy,ROTAC,ROTAC,Rotavirus vaccines completed dose (RotaC) immunization coverage among 1-year-olds (%),,,pending_verification
+coverage,gho,indicator,legacy,RSUD_410,RSUD_410,Reported treatment coverage for substance dependence,,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_DATAPREV,SCSUD_DATAPREV,"Substance use disorders service coverage, data on prevalence of substance use/ substance use disorders",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_DATASERVPROV,SCSUD_DATASERVPROV,"Substance use disorders service coverage, data on service provision",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_DATASERVUTIL,SCSUD_DATASERVUTIL,"Substance use disorders service coverage, data on service utilization",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_FINANCINGEXP,SCSUD_FINANCINGEXP,"Substance use disorders service coverage, information on governmental expenditures",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_FINANCINGPROGRESS,SCSUD_FINANCINGPROGRESS,"Substance use disorders service coverage, financing progress",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_FINANCINGSUPPORT,SCSUD_FINANCINGSUPPORT,"Substance use disorders service coverage, information on governmental support available",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_GOVGUIDELINES,SCSUD_GOVGUIDELINES,"Substance use disorders service coverage, national guidelines",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_GOVPAL,SCSUD_GOVPAL,"Substance use disorders service coverage, availability of policy, action plan and legislation",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_GOVPROGRESS,SCSUD_GOVPROGRESS,"Substance use disorders service coverage, governance progress",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_HEALTHINFOPROGRESS,SCSUD_HEALTHINFOPROGRESS,"Substance use disorders service coverage, health information system progress",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_HWFAVAILABILITY,SCSUD_HWFAVAILABILITY,"Substance use disorders service coverage, availability and quantity of specialized human workforce",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_HWFDEV,SCSUD_HWFDEV,"Substance use disorders service coverage, health workforce access to professional development and education",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_HWFPROGRESS,SCSUD_HWFPROGRESS,"Substance use disorders service coverage, health workforce progress",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_HWFSUPPORT,SCSUD_HWFSUPPORT,"Substance use disorders service coverage, system of ongoing support for health workforce",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_MEDACCESSPROGRESS,SCSUD_MEDACCESSPROGRESS,"Substance use disorders service coverage, access to medicine progress",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_MEDBIS,SCSUD_MEDBIS,"Substance use disorders service coverage, medicine included in basic insurance package",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_MEDDF,SCSUD_MEDDF,"Substance use disorders service coverage, medicine included in drug formulary",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_MEDNTG,SCSUD_MEDNTG,"Substance use disorders service coverage, medicine included into official manual/ national treatment guidelines",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_MEDNUM,SCSUD_MEDNUM,"Substance use disorders service coverage, medicine quantitative data on the number of prescriptions/sales is available",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_MEDPUBLIC,SCSUD_MEDPUBLIC,"Substance use disorders service coverage, medicine provided for free in public health care",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_MEDREG,SCSUD_MEDREG,"Substance use disorders service coverage, medicine registered in the country",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_NSS,SCSUD_NSS,"Substance use disorders service coverage, non-structured services",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_NSSPROGRESS,SCSUD_NSSPROGRESS,"Substance use disorders service coverage, non-structured services progress",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_PHARM,SCSUD_PHARM,"Substance use disorders service coverage, pharmacological treatment services",,,pending_verification
+coverage,gho,indicator,legacy,SCSUD_PHARMPROGRESS,SCSUD_PHARMPROGRESS,"Substance use disorders service coverage, pharmacological treatment services progress",,,pending_verification

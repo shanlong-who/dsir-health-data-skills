@@ -1,0 +1,69 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+taxes,gho,indicator,legacy,R_total_tax_average,R_total_tax_average,Average - taxes as a % of cigarette price - total tax,,,pending_verification
+taxes,gho,indicator,legacy,R_total_tax_estimate,R_total_tax_estimate,Most sold brand of cigarettes - taxes as a % of price - total tax,,,pending_verification
+taxes,gho,indicator,legacy,Rev_VAT,Rev_VAT,Annual tax revenues - value added tax (vat) and other sales taxes,,,pending_verification
+taxes,gho,indicator,legacy,Rev_imp_other,Rev_imp_other,Annual tax revenues - import duties and all other taxes (excluding corporate taxes on tobacco companies),,,pending_verification
+taxes,gho,indicator,legacy,TAXBEV_EXCISE,TAXBEV_EXCISE,Excise taxes on beverages (%),,,pending_verification
+taxes,gho,indicator,legacy,TAXBEV_EXCISE_APPLIED_YN,TAXBEV_EXCISE_APPLIED_YN,Excise taxes are applied on beverages,,,pending_verification
+taxes,gho,indicator,legacy,TAXBEV_OTHERTAXES,TAXBEV_OTHERTAXES,Other taxes on beverages (%),,,pending_verification
+taxes,gho,indicator,legacy,TAXBEV_TOTALTAXES,TAXBEV_TOTALTAXES,Total taxes on beverages (%),,,pending_verification
+taxes,gho,indicator,legacy,TOBACCO_MPOWER_OVERVIEW,TOBACCO_MPOWER_OVERVIEW,"Tobacco MPOWER overview: Monitor, Protect people, Offer help, Warn of dangers, Enforce bans, Raise taxes",,,pending_verification
+taxes,gho,indicator,legacy,TOBACCO_MPOWER_R_AFFORDABILITY,TOBACCO_MPOWER_R_AFFORDABILITY,Tobacco Raise taxes: Affordability,,,pending_verification
+taxes,gho,indicator,legacy,TOBACCO_MPOWER_R_EARMARKED,TOBACCO_MPOWER_R_EARMARKED,Tobacco Raise taxes: Reported use of earmarked tobacco taxes,,,pending_verification
+taxes,gho,indicator,legacy,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,Tobacco Raise taxes: Inflation-adjusted prices for most sold brand of cigarettes,,,pending_verification
+taxes,gho,indicator,legacy,TOBACCO_MPOWER_R_PRICE,TOBACCO_MPOWER_R_PRICE,Tobacco Raise taxes: Retail price for tobacco and nicotine products,,,pending_verification
+taxes,gho,indicator,legacy,TOBACCO_MPOWER_R_TAX,TOBACCO_MPOWER_R_TAX,Tobacco Raise taxes: National taxes for tobacco and nicotine products,,,pending_verification
+taxes,gho,indicator,legacy,TOBACCO_MPOWER_R_TAXADMINISTRATION,TOBACCO_MPOWER_R_TAXADMINISTRATION,Tobacco Raise taxes: Tax administration,,,pending_verification
+taxes,gho,indicator,legacy,TOBACCO_MPOWER_R_TAXREVENUELATEST,TOBACCO_MPOWER_R_TAXREVENUELATEST,"Tobacco Raise taxes: Annual tax revenues from tobacco products, latest reporting period",,,pending_verification
+taxes,gho,indicator,legacy,TOBACCO_MPOWER_R_TAXREVENUEPREVIOUS,TOBACCO_MPOWER_R_TAXREVENUEPREVIOUS,"Tobacco Raise taxes: Annual tax revenues from tobacco products, previous reporting period",,,pending_verification
+taxes,gho,indicator,legacy,TOBACCO_MPOWER_R_TAXSTRUCTURE,TOBACCO_MPOWER_R_TAXSTRUCTURE,Tobacco Raise taxes: Tobacco tax structure,,,pending_verification
+taxes,sdg,indicator,unsdg,17.1.2,17.1.2,Proportion of domestic budget funded by domestic taxes,,,pending_verification
+taxes,sdg,series,unsdg,GC_GOB_TAXD,17.1.2,Proportion of domestic budget funded by domestic taxes (%),,,pending_verification
+tb,gho,indicator,xmart,MDG_0000000017,MDG_0000000017,Estimated TB mortality rates in HIV-negative people (per 100 000 population),,,pending_verification
+tb,gho,indicator,legacy,PRISON_D4_MDRTB_DIAG_TOT,PRISON_D4_MDRTB_DIAG_TOT,In-prison MDR-TB diagnosis (number of diagnoses),,,pending_verification
+tb,gho,indicator,legacy,PRISON_D4_TB_DIAG_TOT,PRISON_D4_TB_DIAG_TOT,In-prison TB diagnosis (number of diagnoses),,,pending_verification
+tb,gho,indicator,legacy,RSUD_42,RSUD_42,Specialized treatment services for substance use disorders and TB,,,pending_verification
+tb,gho,indicator,xmart,TB_adm1_bacconf_num,TB_adm1_bacconf_num,TB_adm1_bacconf_num,,,pending_verification
+tb,gho,indicator,xmart,TB_adm1_enrol_tx_prct,TB_adm1_enrol_tx_prct,Percentage of people diagnosed with TB and registered as a TB case who started on TB treatment,,,pending_verification
+tb,gho,indicator,xmart,TB_adm1_hivart_num,TB_adm1_hivart_num,TB_adm1_hivart_num,,,pending_verification
+tb,gho,indicator,xmart,TB_adm1_hivpos_num,TB_adm1_hivpos_num,TB_adm1_hivpos_num,,,pending_verification
+tb,gho,indicator,xmart,TB_adm1_hivtest_num,TB_adm1_hivtest_num,TB_adm1_hivtest_num,,,pending_verification
+tb,gho,indicator,xmart,TB_adm1_newrel_to_prct,TB_adm1_newrel_to_prct,TB treatment outcome among people with episod of TB who started rifampicin-susceptible TB treatment,,,pending_verification
+tb,gho,indicator,xmart,TB_adm1_rdst_num,TB_adm1_rdst_num,TB_adm1_rdst_num,,,pending_verification
+tb,gho,indicator,xmart,TB_adm1_rr_num,TB_adm1_rr_num,Number of people diagnosed with bacteriologically confirmed pulmonary TB that is resistant to rifampicin,,,pending_verification
+tb,gho,indicator,xmart,TB_all_100k,TB_all_100k,"Total number of people notified with TB disease per 100,000 population",,,pending_verification
+tb,gho,indicator,xmart,TB_all_num,TB_all_num,Total number of people notified with TB disease,,,pending_verification
+tb,gho,indicator,xmart,TB_bacconf_num,TB_bacconf_num,People diagnosed with a new episode of pulmonary TB who were bacteriologically confirmed,,,pending_verification
+tb,gho,indicator,xmart,TB_bacconf_prct,TB_bacconf_prct,Percentage of people diagnosed with a new episode of pulmonary TB who were bacteriologically confirmed,,,pending_verification
+tb,gho,indicator,xmart,TB_budget_gap_money,TB_budget_gap_money,TB_budget_gap_money,,,pending_verification
+tb,gho,indicator,xmart,TB_budget_source_money,TB_budget_source_money,TB_budget_source_money,,,pending_verification
+tb,gho,indicator,xmart,TB_budget_source_prct,TB_budget_source_prct,TB_budget_source_prct,,,pending_verification
+tb,gho,indicator,legacy,TB_c_dst_rlt_new_pct,TB_c_dst_rlt_new_pct,New cases tested for RR-/MDR-TB (%),,,pending_verification
+tb,gho,indicator,legacy,TB_c_dst_rlt_ret_pct,TB_c_dst_rlt_ret_pct,Previously treated cases tested for RR-/MDR-TB (%),,,pending_verification
+tb,gho,indicator,legacy,TB_c_mdr_tsr,TB_c_mdr_tsr,Tuberculosis treatment success rate: RR-TB treatment (%),,,pending_verification
+tb,gho,indicator,legacy,TB_c_mdr_tx,TB_c_mdr_tx,Cases started on MDR-TB treatment,,,pending_verification
+tb,gho,indicator,legacy,TB_c_new_tsr,TB_c_new_tsr,Tuberculosis treatment success rate: new TB cases (%),,,pending_verification
+tb,gho,indicator,legacy,TB_c_notified,TB_c_notified,Total number of notified TB cases,,,pending_verification
+tb,gho,indicator,legacy,TB_c_nrr_tsr,TB_c_nrr_tsr,Tuberculosis treatment success rate: rifampicin-susceptible TB treatment (%),,,pending_verification
+tb,gho,indicator,legacy,TB_c_ret_tsr,TB_c_ret_tsr,Tuberculosis treatment success rate: previously treated TB cases (%),,,pending_verification
+tb,gho,indicator,legacy,TB_c_tbhiv_tsr,TB_c_tbhiv_tsr,Tuberculosis treatment success rate: HIV-positive TB cases (%),,,pending_verification
+tb,gho,indicator,legacy,TB_c_xdr_tsr,TB_c_xdr_tsr,Tuberculosis treatment success rate: XDR-TB cases (%),,,pending_verification
+tb,gho,indicator,legacy,TB_cc_prct,TB_cc_prct,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB.,,,pending_verification
+tb,gho,indicator,legacy,TB_cc_prct_DRTB,TB_cc_prct_DRTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DR-TB.,,,pending_verification
+tb,gho,indicator,legacy,TB_cc_prct_DSTB,TB_cc_prct_DSTB,Percentage of TB-affected households facing costs >20% of household income or expenditure due to DS-TB.,,,pending_verification
+tb,gho,indicator,legacy,TB_cc_prct_Q1,TB_cc_prct_Q1,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q1 (lowest) income or expenditure quantile.,,,pending_verification
+tb,gho,indicator,legacy,TB_cc_prct_Q2,TB_cc_prct_Q2,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q2 income or expenditure quantile.,,,pending_verification
+tb,gho,indicator,legacy,TB_cc_prct_Q3,TB_cc_prct_Q3,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q3 income or expenditure quantile.,,,pending_verification
+tb,gho,indicator,legacy,TB_cc_prct_Q4,TB_cc_prct_Q4,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q4 income or expenditure quantile.,,,pending_verification
+tb,gho,indicator,legacy,TB_cc_prct_Q5,TB_cc_prct_Q5,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q5 (highest) income or expenditure quantile.,,,pending_verification
+tb,gho,indicator,legacy,TB_conf_mdr_tx_pct,TB_conf_mdr_tx_pct,Confirmed cases of MDR-TB started treatment for MDR-TB (%),,,pending_verification
+tb,gho,indicator,xmart,TB_drs_dr_h_nr_oth_r_prct,TB_drs_dr_h_nr_oth_r_prct,"Prevalence additional drug resistance among pulmonary INH-resistant TB cases who are RIF-susceptible, including levofloxacin resistance, moxifloxacin resistance and any fluoroquinolone resistance",,,pending_verification
+tb,gho,indicator,xmart,TB_drs_dr_h_nr_prct,TB_drs_dr_h_nr_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases (95%CI)",,,pending_verification
+tb,gho,indicator,xmart,TB_drs_fqr_prct,TB_drs_fqr_prct,Prevalence of resistance to any fluoroquinolone among all pulmonary TB patients (95%CI),,,pending_verification
+tb,gho,indicator,xmart,TB_drs_hr_prct,TB_drs_hr_prct,Prevalence of isoniazid-resistant TB among new and retreated pulmonary TB cases (95%CI),,,pending_verification
+tb,gho,indicator,xmart,TB_drs_mdr_prct,TB_drs_mdr_prct,Prevalence of MDR-TB among new and retreated pulmonary TB cases (95%CI),,,pending_verification
+tb,gho,indicator,xmart,TB_drs_risk_factors_or,TB_drs_risk_factors_or,"Risk factors associated with RR/MDR-TB, including treatment history, age, HIV status and sex",,,pending_verification
+tb,gho,indicator,xmart,TB_drs_rr_oth_r_prct,TB_drs_rr_oth_r_prct,"Prevalence additional drug resistance among RR-TB cases, including levofloxacin resistance, moxifloxacin resistance, any fluoroquinolone resistance, bedaquiline resistance and resistance to any fluoroquinolone and at least one other Group A drug.",,,pending_verification
+tb,gho,indicator,xmart,TB_drs_rr_prct,TB_drs_rr_prct,Prevalence of rifampicin resistance among new and retreated treated pulmonary TB cases (95%CI),,,pending_verification
+tb,gho,indicator,legacy,TB_drs_rr_prct,TB_drs_rr_prct,Prevalence of rifampicin resistance among pulmonary TB cases.,,,pending_verification
+tb,gho,indicator,xmart,TB_dst_rlt_num,TB_dst_rlt_num,TB_dst_rlt_num,,,pending_verification

@@ -1,0 +1,58 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+universities,gho,indicator,legacy,P2_education,P2_education,National smoking ban in EDUCATIONAL FACILITIES EXCEPT UNIVERSITIES,,,pending_verification
+universities,gho,indicator,legacy,P3_compliance,P3_compliance,Compliance of ban on smoking in UNIVERSITIES,,,pending_verification
+universities,gho,indicator,legacy,P3_universities,P3_universities,National smoking ban in UNIVERSITIES,,,pending_verification
+universities,gho,indicator,legacy,P_compl_p2,P_compl_p2,Compliance with smoke-free education facilities except universities law (score),,,pending_verification
+universities,gho,indicator,legacy,P_compl_p3,P_compl_p3,Compliance with smoke-free universities law (score),,,pending_verification
+unknown,gho,indicator,legacy,TB_new_clindx,TB_new_clindx,"New or unknown treatment history cases: Pulmonary, clinically diagnosed",,,pending_verification
+unknown,gho,indicator,legacy,TB_new_labconf,TB_new_labconf,"New or unknown treatment history cases: Pulmonary, bacteriologically confirmed",,,pending_verification
+unknown,gho,indicator,legacy,TB_new_snsuoth,TB_new_snsuoth,"New cases: Pulmonary, smear-negative/unknown/not done and other new cases",,,pending_verification
+unknown,gho,indicator,legacy,TB_new_su,TB_new_su,New cases: pulmonary smear unknown/not done,,,pending_verification
+unknown,gho,indicator,legacy,TB_newret_oth,TB_newret_oth,Treatment history unknown,,,pending_verification
+unknown,sdg,series,unsdg,ER_UNK_LBREDN,2.5.2,Number of local breeds with unknown risk status (number),,,pending_verification
+unknown,sdg,series,unsdg,ER_UNK_TRBBREDN,2.5.2,Number of transboundary breeds with unknown risk status (number),,,pending_verification
+unknown,sdg,series,unsdg,VC_DTH_TOUNN,16.1.2,"Number of conflict-related deaths (unknown), by sex, age and cause of death (Number)",,,pending_verification
+unloaded,sdg,series,unsdg,IS_RDP_LULFRG,9.1.2,"Freight loaded and unloaded, maritime transport (metric tons)",,,pending_verification
+unmarried,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+unmet,gho,indicator,legacy,MDG_0000000006_AGE1519,MDG_0000000006_AGE1519,"Unmet need for family planning, among girls aged 15-19 (%)",,,pending_verification
+unpaid,sdg,indicator,unsdg,5.4.1,5.4.1,"Proportion of time spent on unpaid domestic and care work, by sex, age and location",,,pending_verification
+unpaid,sdg,series,unsdg,SL_DOM_TSPD,5.4.1,"Proportion of time spent on unpaid domestic chores and care work, by sex, age and location (%)",,,pending_verification
+unpaid,sdg,series,unsdg,SL_DOM_TSPDCW,5.4.1,"Proportion of time spent on unpaid care work, by sex, age and location (%)",,,pending_verification
+unpaid,sdg,series,unsdg,SL_DOM_TSPDDC,5.4.1,"Proportion of time spent on unpaid domestic chores, by sex, age and location (%)",,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001403,SA_0000001403,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol)",,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001403_ARCHIVED,SA_0000001403_ARCHIVED,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol)",,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001406,SA_0000001406,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol)",,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001406_ARCHIVED,SA_0000001406_ARCHIVED,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol)",,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001688_ARCHIVED,SA_0000001688_ARCHIVED,Total (recorded+unrecorded) alcohol per capita (15+) consumption,,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001746,SA_0000001746,"Alcohol, total (recorded + unrecorded) per capita (15+) consumption with 95%CI, projections to 2025",,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001746_ARCHIVED,SA_0000001746_ARCHIVED,"Alcohol, total (recorded + unrecorded) per capita (15+) consumption with 95%CI, projections to 2025",,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001748,SA_0000001748,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001748_ARCHIVED,SA_0000001748_ARCHIVED,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001749,SA_0000001749,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001749_ARCHIVED,SA_0000001749_ARCHIVED,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001752,SA_0000001752,"Alcohol, total (recorded + unrecorded) per capita (15+) consumption, projected estimates for 2016",,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001752_ARCHIVED,SA_0000001752_ARCHIVED,"Alcohol, total (recorded + unrecorded) per capita (15+) consumption, projected estimates for 2016",,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001818,SA_0000001818,"Alcohol, total  (recorded + unrecorded) per capita (15+) consumption, projections",,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001821,SA_0000001821,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+unrecorded,gho,indicator,legacy,SA_0000001821_ARCHIVED,SA_0000001821_ARCHIVED,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol) with 95%CI",,,pending_verification
+unregulated,sdg,indicator,unsdg,14.6.1,14.6.1,"Degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing",,,pending_verification
+unregulated,sdg,series,unsdg,ER_REG_UNFCIM,14.6.1,"Progress by countries in the degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing (level of implementation: 1 lowest to 5 highest)",,,pending_verification
+unreliable,gho,indicator,legacy,HCF_UNREL_ELECTRICITY,HCF_UNREL_ELECTRICITY,Percentage of health-care facilities with unreliable electricity supply (%),,,pending_verification
+unreported,sdg,indicator,unsdg,14.6.1,14.6.1,"Degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing",,,pending_verification
+unreported,sdg,series,unsdg,ER_REG_UNFCIM,14.6.1,"Progress by countries in the degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing (level of implementation: 1 lowest to 5 highest)",,,pending_verification
+unsafe,gho,indicator,xmart,SDGWSHBOD,SDGWSHBOD,Mortality rate attributed to exposure to unsafe WASH services (per 100 000 population),,,pending_verification
+unsafe,gho,indicator,legacy,SDGWSHBOD,SDGWSHBOD,Mortality rate attributed to exposure to unsafe WASH services (per 100 000 population) (SDG 3.9.2),,,pending_verification
+unsafe,sdg,indicator,unsdg,3.9.2,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (exposure to unsafe Water, Sanitation and Hygiene for All (WASH) services)",,,pending_verification
+unsafe,sdg,series,unsdg,SH_STA_WASHARI,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene from diarrhoea, intestinal nematode infections, malnutrition and acute respiratory infections (deaths per 100,000 population)",,,pending_verification
+unsdcf,gho,indicator,xmart,2022_OH_2.6.6,2022_OH_2.6.6,"[National development plans; United Nations Sustainable Development Coorporation Framework (UNSDCF)] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+unsentenced,sdg,indicator,unsdg,16.3.2,16.3.2,Unsentenced detainees as a proportion of overall prison population,,,pending_verification
+unsentenced,sdg,series,unsdg,VC_PRS_UNSNT,16.3.2,Unsentenced detainees as a proportion of overall prison population (%),,,pending_verification
+untreated,gho,indicator,legacy,ORALHEALTH_UNTREATEDCARIESDECIDUOUS,ORALHEALTH_UNTREATEDCARIESDECIDUOUS,Prevalence of untreated caries of deciduous teeth in children 1-9 years (%),,,pending_verification
+untreated,gho,indicator,legacy,ORALHEALTH_UNTREATEDCARIESPERMANENT,ORALHEALTH_UNTREATEDCARIESPERMANENT,Prevalence of untreated caries of permanent teeth in people 5+ years (%),,,pending_verification
+unused,gho,indicator,xmart,2022_EV_6.1.4,2022_EV_6.1.4,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+unused,gho,indicator,xmart,2022_EV_6.1.5,2022_EV_6.1.5,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+unused,gho,indicator,xmart,2022_EV_6.2.4,2022_EV_6.2.4,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+unused,gho,indicator,xmart,2022_EV_6.2.5,2022_EV_6.2.5,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+up,gho,indicator,legacy,NCD_CCS_rheumfollowup,NCD_CCS_rheumfollowup,Has systems for follow-up/recall to deliver long-term penicillin prophylaxis to patients with rheumatic fever and rheumatic heart disease,,,pending_verification
+up,gho,indicator,xmart,TB_outcome_all_prct,TB_outcome_all_prct,Percentage of all TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+up,gho,indicator,xmart,TB_outcome_prexdr_prct,TB_outcome_prexdr_prct,Percentage of pre-XDR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification

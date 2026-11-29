@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+factors,gho,indicator,legacy,OCC_3,OCC_3,Occupational risk factors attributable deaths per 100'000 capita,,,pending_verification
+factors,gho,indicator,legacy,OCC_4,OCC_4,Occupational risk factors attributable DALYs per 100'000 capita,,,pending_verification
+factors,gho,indicator,xmart,TB_drs_risk_factors_or,TB_drs_risk_factors_or,"Risk factors associated with RR/MDR-TB, including treatment history, age, HIV status and sex",,,pending_verification
+factors,gho,indicator,xmart,TB_is_risk_factors_or,TB_is_risk_factors_or,"Risk factors associated with under-reporting, including age, HIV status, sex, site of disease, bacteriological confirmation and type of provider",,,pending_verification
+factors,gho,indicator,xmart,TB_pcs_risk_factors_or,TB_pcs_risk_factors_or,Risk factors associated with facing costs >20% of household income or expenditure due to TB,,,pending_verification
+failed,gho,indicator,xmart,TB_outcome_all_prct,TB_outcome_all_prct,Percentage of all TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+failed,gho,indicator,xmart,TB_outcome_prexdr_prct,TB_outcome_prexdr_prct,Percentage of pre-XDR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+failed,gho,indicator,xmart,TB_outcome_rr_prct,TB_outcome_rr_prct,Percentage of RR-TB patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+failed,gho,indicator,xmart,TB_outcome_tbhiv_prct,TB_outcome_tbhiv_prct,Percentage of TB/HIV patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+failure,gho,indicator,xmart,2022_EV_6.1.17,2022_EV_6.1.17,"Have risk assessments been conducted? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+failure,gho,indicator,xmart,2022_EV_6.2.17,2022_EV_6.2.17,"Are there legislation and/or regulation and policies to mitigate risks? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+failure,gho,indicator,legacy,TB_ret_taf,TB_ret_taf,Retreatment cases: treatment after failure (pulmonary smear and/or culture positive),,,pending_verification
+fair,sdg,indicator,unsdg,15.6.1,15.6.1,"Number of countries that have adopted legislative, administrative and policy frameworks to ensure fair and equitable sharing of benefits",,,pending_verification
+falciparum,gho,indicator,xmart,MALARIA_PF_INDIG,MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,,,pending_verification
+falciparum,gho,indicator,legacy,MALARIA_PF_INDIG,MALARIA_PF_INDIG,Number of indigenous P. falciparum malaria cases,,,pending_verification
+falls,ghe,cause,xmart,1550,1550,Falls,,,pending_verification
+falls,gho,indicator,xmart,AGE_FALL,AGE_FALL,Incidence rate of falls in older people (per 100 000 population),,,pending_verification
+falls,gho,indicator,legacy,SA_0000001423,SA_0000001423,"Age-standardized DALYs, falls, per 100,000",,,pending_verification
+falls,gho,indicator,legacy,SA_0000001442,SA_0000001442,"Age-standardized death rates, falls, per 100,000",,,pending_verification
+families,gho,indicator,legacy,GDO_q2x5_5,GDO_q2x5_5,Inclusion of support for dementia carers and families as a specific action of the dementia plan,,,pending_verification
+families,gho,indicator,legacy,GDO_q4x2_5,GDO_q4x2_5,Existence of standards/ guidelines/ protocols for treatment and support of carers and families of people with dementia,,,pending_verification
+families,gho,indicator,legacy,SA_0000001715,SA_0000001715,Counselling to children in families with alcohol problems,,,pending_verification
+family,gho,indicator,xmart,BC_FPSMM,BC_FPSMM,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (SDG 3.7.1),,,pending_verification
+family,gho,indicator,xmart,CC_22_a,CC_22_a,Family planning provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+family,gho,indicator,legacy,FAMILYPLANNINGUNPDUHC,FAMILYPLANNINGUNPDUHC,Women who have their need for family planning satisfied with modern methods (%) - modelled estimates,,,pending_verification
+family,gho,indicator,legacy,MDG_0000000006_AGE1519,MDG_0000000006_AGE1519,"Unmet need for family planning, among girls aged 15-19 (%)",,,pending_verification
+family,gho,indicator,xmart,RH_13,RH_13,National policy/guideline on family planning/contraception,,,pending_verification
+family,gho,indicator,xmart,SDGFPALL,SDGFPALL,Proportion of women of reproductive age who have their need for family planning satisfied with modern methods (%),,,pending_verification
+family,gho,indicator,legacy,SDGFPALL,SDGFPALL,Women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (%),,,pending_verification
+family,gho,indicator,legacy,fps,fps,Demand for family planning satisfied - modern and traditional methods (%),,,pending_verification
+family,gho,indicator,legacy,fpsmo,fpsmo,Demand for family planning satisfied - modern methods (%),,,pending_verification
+family,sdg,indicator,unsdg,3.7.1,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods,,,pending_verification
+family,sdg,series,unsdg,SG_LGL_GENEQMAR,5.1.1,"Legal frameworks that promote, enforce and monitor gender equality (percentage of achievement, 0 - 100) -- Area 4: marriage and family",,,pending_verification
+family,sdg,series,unsdg,SH_FPL_MTMM,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (% of women aged 15-49 years),,,pending_verification
+family,sdg,series,unsdg,SH_LGR_ACSRHES2,5.6.2,"(S.2) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Section 2: Contraceptive and Family Planning (%)",,,pending_verification
+family,sdg,series,unsdg,SI_COV_CHLD,1.3.1,"[ILO] Proportion of children/households receiving child/family cash benefit, by sex (%)",,,pending_verification
+familyplanningunpduhc,gho,indicator,legacy,FAMILYPLANNINGUNPDUHC,FAMILYPLANNINGUNPDUHC,Women who have their need for family planning satisfied with modern methods (%) - modelled estimates,,,pending_verification
+fao,gho,indicator,xmart,TB_fao_foodinsecur_modsev_prct,TB_fao_foodinsecur_modsev_prct,TB_fao_foodinsecur_modsev_prct,,,pending_verification
+farm,sdg,series,unsdg,AG_LND_FOVH,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of farm output value per hectare (%),,,pending_verification
+farm,sdg,series,unsdg,AG_LND_NFI,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of net farm income (%),,,pending_verification
+farming,sdg,indicator,unsdg,2.3.1,2.3.1,Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size,,,pending_verification
+fastened,gho,indicator,legacy,RS_223_BIS,RS_223_BIS,Law requires helmet to be fastened,,,pending_verification
+fasting,gho,indicator,legacy,NCD_GLUC_01,NCD_GLUC_01,Mean fasting blood glucose (mmol/l) (age-standardized estimate),,,pending_verification
+fasting,gho,indicator,legacy,NCD_GLUC_02,NCD_GLUC_02,Mean fasting blood glucose (mmol/l) (crude estimate),,,pending_verification
+fasting,gho,indicator,xmart,NCD_GLUC_03,NCD_GLUC_03,Raised fasting blood glucose (>= 7.0 mmol/L) (crude estimate),,,pending_verification
+fasting,gho,indicator,legacy,NCD_GLUC_03,NCD_GLUC_03,Raised fasting blood glucose (>= 7.0 mmol/L) (crude estimate),,,pending_verification
+fasting,gho,indicator,xmart,NCD_GLUC_04,NCD_GLUC_04,Raised fasting blood glucose (>=7.0 mmol/L) (age-standardized estimate),,,pending_verification
+fasting,gho,indicator,legacy,NCD_GLUC_04,NCD_GLUC_04,Raised fasting blood glucose (>=7.0 mmol/L) (age-standardized estimate),,,pending_verification
+fasting,gho,indicator,legacy,UHC_NCD_FPG,UHC_NCD_FPG,Mean fasting plasma glucose,,,pending_verification
+fat,gho,indicator,legacy,NCD_CCS_FOOD_TAX,NCD_CCS_FOOD_TAX,"Existence of tax on foods high in fat, sugars or salt",,,pending_verification
+fatal,sdg,indicator,unsdg,8.8.1,8.8.1,"Fatal and non-fatal occupational injuries per 100,000 workers, by sex and migrant status",,,pending_verification
+fatal,sdg,series,unsdg,SL_EMP_FTLINJUR,8.8.1,"Fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+fatal,sdg,series,unsdg,SL_EMP_INJUR,8.8.1,"Non-fatal occupational injuries among employees, by sex and migrant status (per 100,000 employees)",,,pending_verification
+fatalities,gho,indicator,legacy,SA_0000001696,SA_0000001696,Alcohol-related road traffic crashes with fatalities (% of all road traffic crashes with fatalities),,,pending_verification
+fatalities,gho,indicator,legacy,SA_0000001696_ARCHIVED,SA_0000001696_ARCHIVED,Alcohol-related road traffic crashes with fatalities (% of all road traffic crashes with fatalities),,,pending_verification
+fatalities,gho,indicator,legacy,SA_0000001788,SA_0000001788,"Alcohol-related road traffic crashes with fatalities, per 100,000 population",,,pending_verification
+fatalities,gho,indicator,legacy,SA_0000001788_ARCHIVED,SA_0000001788_ARCHIVED,"Alcohol-related road traffic crashes with fatalities, per 100,000 population",,,pending_verification
+fatality,gho,indicator,legacy,CHOLERA_0000000003,CHOLERA_0000000003,Cholera case fatality rate,,,pending_verification
+fatality,gho,indicator,xmart,MERS_CFR,MERS_CFR,MERS Case Fatality Rate,,,pending_verification
+fatality,gho,indicator,xmart,MERS_CFR_COM,MERS_CFR_COM,MERS Case Fatality Rate (Comorbidities),,,pending_verification
+fatality,gho,indicator,xmart,MERS_CFR_ICU,MERS_CFR_ICU,MERS Case Fatality Rate (ICU),,,pending_verification
+fats,gho,indicator,legacy,NCD_CCS_SatFat,NCD_CCS_SatFat,Existence of national policies on saturated fatty acids / trans-fats,,,pending_verification
+fats,gho,indicator,legacy,NCD_CCS_SatTransFat,NCD_CCS_SatTransFat,Existence of national policies on saturated fatty acids / trans-fats,,,pending_verification
+fatty,gho,indicator,legacy,NCD_CCS_SatFat,NCD_CCS_SatFat,Existence of national policies on saturated fatty acids / trans-fats,,,pending_verification

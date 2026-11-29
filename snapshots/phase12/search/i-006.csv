@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+implementing,sdg,indicator,unsdg,12.7.1,12.7.1,Number of countries implementing sustainable public procurement policies and action plans,,,pending_verification
+implementing,sdg,indicator,unsdg,14.c.1,14.c.1,"Number of countries making progress in ratifying, accepting and implementing through legal, policy and institutional frameworks, ocean-related instruments that implement international law, as reflected in the United Nations Convention on the Law of the Sea, for the conservation and sustainable use of the oceans and their resources",,,pending_verification
+implementing,sdg,series,unsdg,ER_UNCLOS_IMPLE,14.c.1,Score for the implementation of UNCLOS and its two implementing agreements (%),,,pending_verification
+implementing,sdg,series,unsdg,ER_UNCLOS_RATACC,14.c.1,Score for the ratification of and accession to UNCLOS and its two implementing agreements (%),,,pending_verification
+implementing,sdg,series,unsdg,SG_SCP_PROCN,12.7.1,Number of countries implementing sustainable public procurement policies and action plans,,,pending_verification
+implementing,sdg,series,unsdg,SG_SCP_PROCN_HS,12.7.1,Number of countries implementing sustainable public procurement policies and action plans at higher subnational level by level of implementation (1 = YES; 0 = NO),,,pending_verification
+implementing,sdg,series,unsdg,SG_SCP_PROCN_LS,12.7.1,Number of countries implementing sustainable public procurement policies and action plans at lower subnational level by level of implementation (1 = YES; 0 = NO),,,pending_verification
+import,gho,indicator,legacy,R_Imp_duty,R_Imp_duty,Taxes as a % of price: import duties,,,pending_verification
+import,gho,indicator,legacy,R_imp_duty_average,R_imp_duty_average,Average - taxes as a % of cigarette price - import duties,,,pending_verification
+import,gho,indicator,legacy,R_imp_duty_estimate,R_imp_duty_estimate,Most sold brand of cigarettes - taxes as a % of price - import duties,,,pending_verification
+import,gho,indicator,legacy,Rev_imp_other,Rev_imp_other,Annual tax revenues - import duties and all other taxes (excluding corporate taxes on tobacco companies),,,pending_verification
+import,gho,indicator,legacy,Rev_import,Rev_import,Tobacco tax revenues - import duties,,,pending_verification
+import,gho,indicator,legacy,TAXBEV_IMPORTDUTIES,TAXBEV_IMPORTDUTIES,Import duties on beverages (%),,,pending_verification
+importance,gho,indicator,legacy,SA_0000001721,SA_0000001721,Importance of measures for enhancing compliance with age limits,,,pending_verification
+importance,gho,indicator,legacy,SA_0000001721_ARCHIVED,SA_0000001721_ARCHIVED,Importance of measures for enhancing compliance with age limits,,,pending_verification
+important,gho,indicator,xmart,2022_HH_3.4.2,2022_HH_3.4.2,Capacity to perform AST for critically important bacteria,,,pending_verification
+important,gho,indicator,xmart,2022_HH_3.4.3,2022_HH_3.4.3,Capacity to perform AST for critically important fungi,,,pending_verification
+important,sdg,indicator,unsdg,15.1.2,15.1.2,"Proportion of important sites for terrestrial and freshwater biodiversity that are covered by protected areas, by ecosystem type",,,pending_verification
+important,sdg,indicator,unsdg,15.4.1,15.4.1,Coverage by protected areas of important sites for mountain biodiversity,,,pending_verification
+imported,gho,indicator,xmart,MALARIA_IMPORTED,MALARIA_IMPORTED,Number of imported malaria cases,,,pending_verification
+imported,gho,indicator,legacy,MALARIA_IMPORTED,MALARIA_IMPORTED,Number of imported malaria cases,,,pending_verification
+imported,gho,indicator,legacy,NTD_LEISHCNUM_IM,NTD_LEISHCNUM_IM,Number of imported cases of cutaneous leishmaniasis reported,,,pending_verification
+imported,gho,indicator,legacy,NTD_LEISHVNUM_IM,NTD_LEISHVNUM_IM,Number of imported cases of visceral leishmaniasis reported,,,pending_verification
+imported,gho,indicator,legacy,W12_imports_dutyfree_A,W12_imports_dutyfree_A,Health warnings on cigarette packaging law applys to products whether manufactured domestically imported AND for duty-free sale,,,pending_verification
+imported,gho,indicator,legacy,W12_imports_dutyfree_B,W12_imports_dutyfree_B,Health warnings on other smoked tobacco packaging law applys to products whether manufactured domestically imported AND for duty-free sale,,,pending_verification
+imported,gho,indicator,legacy,W12_imports_dutyfree_C,W12_imports_dutyfree_C,Health warnings on smokeless tobacco packaging law applys to products whether manufactured domestically imported AND for duty-free sale,,,pending_verification
+imported,sdg,series,unsdg,DC_ENVTECH_IMP,17.7.1,Amount of tracked imported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+imported,sdg,series,unsdg,DC_ENVTECH_RIMP,17.7.1,Amount of tracked re-imported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+imported,sdg,series,unsdg,EN_HAZ_IMP,12.4.2,"Hazardous waste imported, (Tonnes)",,,pending_verification
+imported,sdg,series,unsdg,EN_MWT_IMP,12.4.2,Municipal waste imported (Tonnes),,,pending_verification
+imports,gho,indicator,legacy,R_admin_duty_free_allowance,R_admin_duty_free_allowance,"Tax administration: If duty free imports are limited, duty free allowance (number of cigarette sticks)",,,pending_verification
+imports,gho,indicator,legacy,R_admin_duty_free_limited,R_admin_duty_free_limited,Tax administration: Bans or limits on duty free imports by travellers,,,pending_verification
+imports,gho,indicator,legacy,SA_0000001677,SA_0000001677,Imports in 1000s hectolitres,,,pending_verification
+imports,gho,indicator,legacy,SA_0000001681,SA_0000001681,Perceived trend in imports,,,pending_verification
+imports,gho,indicator,legacy,SA_0000001795,SA_0000001795,Licensing required for imports of alcoholic beverages,,,pending_verification
+imports,gho,indicator,legacy,SA_0000001801,SA_0000001801,Monopoly on imports of alcoholic beverages,,,pending_verification
+imports,sdg,indicator,unsdg,10.a.1,10.a.1,Proportion of tariff lines applied to imports from least developed countries and developing countries with zero-tariff,,,pending_verification
+imports,sdg,series,unsdg,FI_RES_TOTL_MO,17.13.1,Total reserves in months of imports (ratio),,,pending_verification
+imports,sdg,series,unsdg,NE_IMP_GNFS_KD_ZG,17.13.1,Annual growth of imports of goods and services (%),,,pending_verification
+imports,sdg,series,unsdg,TM_TRF_ZERO,10.a.1,Proportion of tariff lines applied to imports with zero-tariff (%),,,pending_verification
+imports,sdg,series,unsdg,TX_IMP_GBMRCH,17.11.1,Developing countries’ and least developed countries’ share of global merchandise imports (%),,,pending_verification
+imports,sdg,series,unsdg,TX_IMP_GBSVR,17.11.1,Developing countries’ and least developed countries’ share of global services imports (%),,,pending_verification
+impoverished,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,"Households impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+impoverished,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_P_HH,FINPROTECTION_IMP_BNLFHU_P_HH,"Households further impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+impoverishment,gho,indicator,legacy,FINPROTECTION_IMPOV_ESTIMATE_AVAILABLE,FINPROTECTION_IMPOV_ESTIMATE_AVAILABLE,Availability of estimates on impoverishment due to out-of-pocket health expenditures,,,pending_verification
+improve,gho,indicator,xmart,CC_18,CC_18,National policy/guideline to improve quality of care that includes or is specific to any SRMNCAH services,,,pending_verification
+improve,gho,indicator,legacy,GDO_q14x1,GDO_q14x1,Availability of dementia-friendly initiatives that improve accessibility,,,pending_verification
+improve,gho,indicator,legacy,GDO_q14x2_1,GDO_q14x2_1,Existence of dementia-friendly initiative to improve accessibility of public spaces,,,pending_verification
+improve,gho,indicator,legacy,GDO_q14x2_2,GDO_q14x2_2,Existence of dementia-friendly initiative to improve accessibility of public transportation,,,pending_verification
+improved,gho,indicator,legacy,GDO_q2x5_6,GDO_q2x5_6,Inclusion of improved information system as a specific action of the dementia plan,,,pending_verification
+improved,gho,indicator,legacy,SCORE_INDEX_IMPROVED_HIS,SCORE_INDEX_IMPROVED_HIS,"Countries that improved health information systems, measured by the SCORE Index",,,pending_verification
+improved,gho,indicator,xmart,WAS_ISF,WAS_ISF,Proportion of population using improved sanitation facilities (excluding shared),,,pending_verification
+improved,gho,indicator,xmart,WAS_IWS,WAS_IWS,Proportion of population using improved water supplies,,,pending_verification
+improvement,gho,indicator,legacy,NTD_7,NTD_7,"Population in areas that warrant treatment with antibiotics, facial cleanliness and environmental improvement for elimination of trachoma as a public health problem",,,pending_verification
+improvements,gho,indicator,xmart,MN_61,MN_61,National guideline/policy/law requiring the MPDSR Committee at health facilities or the MoH to develop a response plan on quality improvements based on the analysed death reviews,,,pending_verification
+improving,gho,indicator,legacy,GOE_Q104_2,GOE_Q104_2,Improving access to content and experts,,,pending_verification
+improving,gho,indicator,legacy,GOE_Q119_2,GOE_Q119_2,Improving access to content and experts,,,pending_verification
+imr,gho,indicator,legacy,imr,imr,Infant mortality rate (deaths per 1000 live births),,,pending_verification
+inaccurate,gho,indicator,legacy,GOE_Q176,GOE_Q176,Which allows individuals to demand that their own data be corrected when held in an EHR if it is known to be inaccurate,,,pending_verification
+inactivated,gho,indicator,legacy,VACCINECOVERAGE_IPV1,VACCINECOVERAGE_IPV1,Inactivated first-dose polio vaccine (IPV1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+inactivated,gho,indicator,legacy,WHS4_544,WHS4_544,Polio vaccine: inactivated second or third-dose polio vaccine (IPVc) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+inactivity,gho,indicator,legacy,NCD_CCS_PAPlan,NCD_CCS_PAPlan,Existence of operational policy/strategy/action plan to reduce physical inactivity,,,pending_verification
+inactivity,gho,indicator,legacy,NCD_CCS_PA_MGMT_GUIDE,NCD_CCS_PA_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of physical inactivity,,,pending_verification

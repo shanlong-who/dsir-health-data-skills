@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+economic,sdg,series,unsdg,ST_EEV_ACCTSA,12.b.1,Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism (Tourism Satellite Account tables),,,pending_verification
+economic,sdg,series,unsdg,ST_EEV_STDACCT,12.b.1,Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism (number of tables),,,pending_verification
+economic,sdg,series,unsdg,VC_DSR_CHLN,1.5.2,Direct economic loss to cultural heritage damaged or destroyed attributed to disasters (millions of current United States dollars),,,pending_verification
+economic,sdg,series,unsdg,VC_DSR_CHLN,11.5.2,Direct economic loss to cultural heritage damaged or destroyed attributed to disasters (millions of current United States dollars),,,pending_verification
+economic,sdg,series,unsdg,VC_DSR_CILN,1.5.2,Direct economic loss resulting from damaged or destroyed critical infrastructure attributed to disasters (current United States dollars),,,pending_verification
+economic,sdg,series,unsdg,VC_DSR_CILN,11.5.2,Direct economic loss resulting from damaged or destroyed critical infrastructure attributed to disasters (current United States dollars),,,pending_verification
+economic,sdg,series,unsdg,VC_DSR_DDPA,1.5.2,Direct economic loss to other damaged or destroyed productive assets attributed to disasters (current United States dollars),,,pending_verification
+economic,sdg,series,unsdg,VC_DSR_DDPA,11.5.2,Direct economic loss to other damaged or destroyed productive assets attributed to disasters (current United States dollars),,,pending_verification
+economic,sdg,series,unsdg,VC_DSR_GDPLS,1.5.2,Direct economic loss attributed to disasters (current United States dollars),,,pending_verification
+economic,sdg,series,unsdg,VC_DSR_GDPLS,11.5.2,Direct economic loss attributed to disasters (current United States dollars),,,pending_verification
+economic,sdg,series,unsdg,VC_DSR_HOLH,1.5.2,Direct economic loss in the housing sector attributed to disasters (current United States dollars),,,pending_verification
+economic,sdg,series,unsdg,VC_DSR_HOLH,11.5.2,Direct economic loss in the housing sector attributed to disasters (current United States dollars),,,pending_verification
+economic,sdg,series,unsdg,VC_DSR_LSGP,1.5.2,Direct economic loss attributed to disasters relative to GDP (%),,,pending_verification
+economic,sdg,series,unsdg,VC_DSR_LSGP,11.5.2,Direct economic loss attributed to disasters relative to GDP (%),,,pending_verification
+ecosystem,sdg,indicator,unsdg,14.2.1,14.2.1,Number of countries using ecosystem-based approaches to managing marine areas,,,pending_verification
+ecosystem,sdg,indicator,unsdg,15.1.2,15.1.2,"Proportion of important sites for terrestrial and freshwater biodiversity that are covered by protected areas, by ecosystem type",,,pending_verification
+ecosystem,sdg,series,unsdg,EN_SCP_ECSYBA,14.2.1,Number of countries using ecosystem-based approaches to managing marine areas (1 = YES; 0 = NO),,,pending_verification
+ecosystems,sdg,indicator,unsdg,6.6.1,6.6.1,Change in the extent of water-related ecosystems over time,,,pending_verification
+edentulism,ghe,cause,xmart,1500,1500,Edentulism,,,pending_verification
+edentulism,gho,indicator,legacy,ORALHEALTH_EDENTULISM_PREVALENCE,ORALHEALTH_EDENTULISM_PREVALENCE,Prevalence of edentulism in people 20+ years (%),,,pending_verification
+edition,gho,indicator,legacy,SDGIHR2018,SDGIHR2018,"Average of 13 International Health Regulations core capacity scores, SPAR version, 1st edition",,,pending_verification
+edition,gho,indicator,legacy,SDGIHR2021,SDGIHR2021,"International Health Regulations core capacity scores, SPAR version, 2nd edition",,,pending_verification
+education,gho,indicator,xmart,2017_AH_6.3,2017_AH_6.3,Training and professional education on AMR in the veterinary sector,,,pending_verification
+education,gho,indicator,xmart,2017_HH_6.2,2017_HH_6.2,Training and professional education on AMR in the human health sector,,,pending_verification
+education,gho,indicator,xmart,2018_FA_6.4,2018_FA_6.4,"Training and professional education on AMR provided to the agriculture (animal and plant), food production, food safety and the environment sectors",,,pending_verification
+education,gho,indicator,xmart,2022_AH_4.2,2022_AH_4.2,Training and professional education on AMR in the aquatic animal health sector,,,pending_verification
+education,gho,indicator,xmart,2022_OH_2.10,2022_OH_2.10,Youth education and AMR,,,pending_verification
+education,gho,indicator,xmart,AD_17,AD_17,Continuous professional education system in place for primary health-care clinicians and/or nurses to receive specific training for adolescent health,,,pending_verification
+education,gho,indicator,xmart,ASSISTIVETECH_Q07,ASSISTIVETECH_Q07,Availability of education/training for assistive technology,,,pending_verification
+education,gho,indicator,legacy,ASSISTIVETECH_Q07,ASSISTIVETECH_Q07,Availability of education/training for assistive technology,,,pending_verification
+education,gho,indicator,legacy,FULL_EQUAL_ACCESS_SRHC,FULL_EQUAL_ACCESS_SRHC,"Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education (%)",,,pending_verification
+education,gho,indicator,legacy,GDO_q12x2x1x1_1,GDO_q12x2x1x1_1,"Accessibility of dementia carer training and education [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+education,gho,indicator,legacy,GDO_q12x2x1x1_1NGO,GDO_q12x2x1x1_1NGO,Majority provider of dementia carer training and education (NGO),,,pending_verification
+education,gho,indicator,legacy,GDO_q12x2x1x1_1PRV,GDO_q12x2x1x1_1PRV,Majority provider of dementia carer training and education (Private sector),,,pending_verification
+education,gho,indicator,legacy,GDO_q12x2x1x1_1PUB,GDO_q12x2x1x1_1PUB,Majority provider of dementia carer training and education (Public sector),,,pending_verification
+education,gho,indicator,legacy,GDO_q12x2x1x3,GDO_q12x2x1x3,Estimated number of dementia carers receiving training and education,,,pending_verification
+education,gho,indicator,legacy,GDO_q15x1,GDO_q15x1,Inclusion of dementia training and education for non-health workers,,,pending_verification
+education,gho,indicator,legacy,GDO_q5x1x1_3,GDO_q5x1x1_3,Identification of different sectors in dementia care coordination (Education),,,pending_verification
+education,gho,indicator,legacy,GOE_Q103,GOE_Q103,eLearning is used in pre-service education to teach health sciences students,,,pending_verification
+education,gho,indicator,legacy,GOE_Q104_3,GOE_Q104_3,Enabling access to education where learning facilities are limited,,,pending_verification
+education,gho,indicator,legacy,GOE_Q119_3,GOE_Q119_3,Enabling access to education where learning facilities are limited,,,pending_verification
+education,gho,indicator,legacy,GOE_Q120,GOE_Q120,eLearning courses accredited by continuing medical education or professional licensing bodies,,,pending_verification
+education,gho,indicator,xmart,GS_SH_LGR_ACSRHE,GS_SH_LGR_ACSRHE,"Extent to which countries have laws and regulations that guarantee women aged 15-49 access to sexual and reproductive health care, information and education (SDG 5.6.2)",,,pending_verification
+education,gho,indicator,xmart,MN_51,MN_51,"National policy/guideline on education of midwifery care providers that includes competencies in pre-pregnancy and antenatal care, care during labour and birth, and ongoing care of women and newborns",,,pending_verification
+education,gho,indicator,legacy,P_compl_p2,P_compl_p2,Compliance with smoke-free education facilities except universities law (score),,,pending_verification
+education,gho,indicator,legacy,RADON_Q706,RADON_Q706,Existence of training/education on prevention/mitigation,,,pending_verification
+education,gho,indicator,legacy,RADON_Q707,RADON_Q707,Inclusion of radon education for building professionals,,,pending_verification
+education,gho,indicator,xmart,RH_11,RH_11,Continuous professional education system in place for primary health-care clinicians and/or nurses to receive specific training for sexual and reproductive health care,,,pending_verification
+education,gho,indicator,xmart,RH_34,RH_34,Policies/laws/guidelines for mandatory Comprehensive Sexuality Education as part of the regular educational curriculum,,,pending_verification
+education,gho,indicator,legacy,SA_0000001648,SA_0000001648,"Information, education, prevention",,,pending_verification
+education,gho,indicator,legacy,SA_0000001766,SA_0000001766,Legal obligation for schools to interact with parents regarding education and well-being,,,pending_verification
+education,gho,indicator,legacy,SA_0000001766_ARCHIVED,SA_0000001766_ARCHIVED,Legal obligation for schools to interact with parents regarding education and well-being,,,pending_verification
+education,gho,indicator,legacy,SCSUD_HWFDEV,SCSUD_HWFDEV,"Substance use disorders service coverage, health workforce access to professional development and education",,,pending_verification
+education,gho,indicator,xmart,WCAH_YNIEET,WCAH_YNIEET,"Proportion of young people aged 15-24 years not in education, employment or training",,,pending_verification
+education,sdg,indicator,unsdg,1.a.2,1.a.2,"Proportion of total government spending on essential services (education, health and social protection)",,,pending_verification
+education,sdg,indicator,unsdg,12.8.1,12.8.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification
+education,sdg,indicator,unsdg,13.3.1,13.3.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification
+education,sdg,indicator,unsdg,4.1.2,4.1.2,"Completion rate (primary education, lower secondary education, upper secondary education)",,,pending_verification
+education,sdg,indicator,unsdg,4.3.1,4.3.1,"Participation rate of youth and adults in formal and non-formal education and training in the previous 12 months, by sex",,,pending_verification
+education,sdg,indicator,unsdg,4.5.1,4.5.1,"Parity indices (female/male, rural/urban, bottom/top wealth quintile and others such as disability status, indigenous peoples and conflict-affected, as data become available) for all education indicators on this list that can be disaggregated",,,pending_verification
+education,sdg,indicator,unsdg,4.7.1,4.7.1,Extent to which (i) global citizenship education and (ii) education for sustainable development are mainstreamed in (a) national education policies; (b) curricula; (c) teacher education; and (d) student assessment,,,pending_verification

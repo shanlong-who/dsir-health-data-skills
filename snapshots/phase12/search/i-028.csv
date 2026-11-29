@@ -1,0 +1,40 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+isolates,gho,indicator,legacy,GASP_ISOLATESTESTED_NUMBER,GASP_ISOLATESTESTED_NUMBER,Antimicrobial resistance or decreased susceptibiity (DS/R) to antimicrobials testing in Neisseria gonorrhoea isolates (WHO-GASP) (number),,,pending_verification
+isoniazid,gho,indicator,xmart,TB_adm1_dst_rlt_prct,TB_adm1_dst_rlt_prct,Subnational testing for both rifampicin and isoniazid susceptibility,,,pending_verification
+isoniazid,gho,indicator,xmart,TB_drs_dr_h_nr_prct,TB_drs_dr_h_nr_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases (95%CI)",,,pending_verification
+isoniazid,gho,indicator,xmart,TB_drs_hr_prct,TB_drs_hr_prct,Prevalence of isoniazid-resistant TB among new and retreated pulmonary TB cases (95%CI),,,pending_verification
+isoniazid,gho,indicator,xmart,TB_hdst_prct,TB_hdst_prct,People diagnosed with bacteriologically confirmed pulmonary TB who had isoniazid susceptibility testing performed,,,pending_verification
+isoniazid,gho,indicator,xmart,TB_hr_rs_num,TB_hr_rs_num,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+isoniazid,gho,indicator,xmart,TB_hr_rs_prct,TB_hr_rs_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+issued,gho,indicator,legacy,SA_0000001797,SA_0000001797,"Licenses issued for production, change since 2010",,,pending_verification
+issued,gho,indicator,legacy,SA_0000001798,SA_0000001798,"Licenses issued for retail sale, change since 2010",,,pending_verification
+issued,gho,indicator,legacy,SA_0000001799,SA_0000001799,"Licenses issued for wholesale/distribution, change since 2010",,,pending_verification
+it,gho,indicator,legacy,GOE_Q170,GOE_Q170,To protect privacy of personally identifiable data of individuals irrespective of whether it is paper or digital format,,,pending_verification
+it,gho,indicator,legacy,GOE_Q176,GOE_Q176,Which allows individuals to demand that their own data be corrected when held in an EHR if it is known to be inaccurate,,,pending_verification
+it_mob_2gntwk,sdg,series,unsdg,IT_MOB_2GNTWK,9.c.1,Proportion of population covered by at least a 2G mobile network (%),,,pending_verification
+it_mob_3gntwk,sdg,series,unsdg,IT_MOB_3GNTWK,9.c.1,Proportion of population covered by at least a 3G mobile network (%),,,pending_verification
+it_mob_4gntwk,sdg,series,unsdg,IT_MOB_4GNTWK,9.c.1,Proportion of population covered by at least a 4G mobile network (%),,,pending_verification
+it_mob_5gntwk,sdg,series,unsdg,IT_MOB_5GNTWK,9.c.1,Proportion of population covered by at least a 5G mobile network (%),,,pending_verification
+it_mob_own,sdg,series,unsdg,IT_MOB_OWN,5.b.1,"Proportion of individuals who own a mobile telephone, by sex (%)",,,pending_verification
+it_net_bbnd,sdg,series,unsdg,IT_NET_BBND,17.6.1,"Fixed broadband subscriptions per 100 inhabitants, by speed (per 100 inhabitants)",,,pending_verification
+it_net_bbndn,sdg,series,unsdg,IT_NET_BBNDN,17.6.1,"Number of fixed broadband subscriptions, by speed (number)",,,pending_verification
+it_use_ii99,sdg,series,unsdg,IT_USE_ii99,17.8.1,Proportion of individuals using the Internet (%),,,pending_verification
+items,sdg,series,unsdg,EN_MAR_BEALIT_PUSA,14.1.1,Beach litter items per unit of surface area (Number of items per 100 square meters),,,pending_verification
+itn,gho,indicator,xmart,MALARIA_HOUSEHOLDITNIRS,MALARIA_HOUSEHOLDITNIRS,Proportion of households with at least one insecticide-treated net (ITN) for every 2 people and/or sprayed by indoor residual spray (IRS) within the last 12 months,,,pending_verification
+itn,gho,indicator,xmart,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+itn,gho,indicator,legacy,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+itn,gho,indicator,legacy,MALARIA_ITN_USE,MALARIA_ITN_USE,Malaria ITN use: Population in malaria-endemic areas who slept under an insecticide-treated bed net (ITN) the previous night (%),,,pending_verification
+itnch,gho,indicator,legacy,itnch,itnch,Children aged < 5 years sleeping under insecticide-treated nets (%),,,pending_verification
+itnwm,gho,indicator,legacy,itnwm,itnwm,Pregnant women sleeping under insecticide-treated nets (%),,,pending_verification
+its,sdg,indicator,unsdg,1.2.2,1.2.2,"Proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions",,,pending_verification
+its,sdg,series,unsdg,ER_UNCLOS_IMPLE,14.c.1,Score for the implementation of UNCLOS and its two implementing agreements (%),,,pending_verification
+its,sdg,series,unsdg,ER_UNCLOS_RATACC,14.c.1,Score for the ratification of and accession to UNCLOS and its two implementing agreements (%),,,pending_verification
+itu_ict_1,gho,indicator,legacy,ITU_ICT_1,ITU_ICT_1,Percentage of individuals using the Internet,,,pending_verification
+itu_ict_2,gho,indicator,legacy,ITU_ICT_2,ITU_ICT_2,Mobile-cellular telephone subscriptions per 100 inhabitants,,,pending_verification
+itu_idi,gho,indicator,legacy,ITU_IDI,ITU_IDI,ICT Development Index (IDI),,,pending_verification
+itu_idi_rank,gho,indicator,legacy,ITU_IDI_RANK,ITU_IDI_RANK,ICT Development Index (IDI) rank,,,pending_verification
+iu_cor_brib,sdg,series,unsdg,IU_COR_BRIB,16.5.1,"Prevalence rate of bribery, by sex (%)",,,pending_verification
+iu_dmk_icrs,sdg,series,unsdg,IU_DMK_ICRS,16.7.2,Proportion of population who believe decision-making is inclusive and responsive (%),,,pending_verification
+iu_dmk_incl,sdg,series,unsdg,IU_DMK_INCL,16.7.2,Proportion of population who believe decision-making is inclusive (%),,,pending_verification
+iu_dmk_resp,sdg,series,unsdg,IU_DMK_RESP,16.7.2,Proportion of population who believe decision-making is responsive (%),,,pending_verification
+iwrm,sdg,series,unsdg,ER_H2O_IWRMP,6.5.1,Proportion of countries by IWRM implementation category (%),,,pending_verification

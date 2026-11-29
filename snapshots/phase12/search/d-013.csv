@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+defined,sdg,series,unsdg,ER_BDY_SEEA,15.9.1,"Countries with integrated biodiversity values into national accounting and reporting systems, defined as implementation of the System of Environmental-Economic Accounting (1 = YES; 0 = NO)",,,pending_verification
+defined,sdg,series,unsdg,ER_H2O_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in rural drinking-water supply, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+defined,sdg,series,unsdg,ER_H2O_PROCED,6.b.1,Proportion of countries with clearly defined procedures in law or policy for participation by service users/communities in planning program in rural drinking-water supply (%),,,pending_verification
+defined,sdg,series,unsdg,ER_WAT_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in water resources planning and management, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+defined,sdg,series,unsdg,ER_WAT_PROCED,6.b.1,Proportion of countries with clearly defined procedures in law or policy for participation by service users/communities in planning program in water resources planning and management (%),,,pending_verification
+definition,gho,indicator,legacy,FINANCIALHARDSHIP_MILLIONOFPOP,FINANCIALHARDSHIP_MILLIONOFPOP,"Financial hardship in health and components (SDG 3.8.2, 2025 definition): population (millions)",,,pending_verification
+definition,gho,indicator,legacy,FINANCIALHARDSHIP_PROPORTIONOFPOP,FINANCIALHARDSHIP_PROPORTIONOFPOP,"Financial hardship in health and components (SDG 3.8.2, 2025 definition): population (%)",,,pending_verification
+definition,gho,indicator,legacy,M_def_1_text_adult,M_def_1_text_adult,Adult indicator 1 definition,,,pending_verification
+definition,gho,indicator,legacy,M_def_1_text_youth,M_def_1_text_youth,Youth indicator 1 definition,,,pending_verification
+definition,gho,indicator,legacy,M_def_2_text_adult,M_def_2_text_adult,Adult indicator 2 definition,,,pending_verification
+definition,gho,indicator,legacy,M_def_2_text_youth,M_def_2_text_youth,Youth indicator 2 definition,,,pending_verification
+definition,gho,indicator,legacy,M_smkless_def_text_adult,M_smkless_def_text_adult,Adult smokeless tobacco use indicator definition,,,pending_verification
+definition,gho,indicator,legacy,M_smkless_def_text_youth,M_smkless_def_text_youth,Youth smokeless tobacco use indicator definition,,,pending_verification
+definition,gho,indicator,legacy,RS_205,RS_205,Definition of drink-driving by BAC,,,pending_verification
+definition,gho,indicator,legacy,TB_ret_rel,TB_ret_rel,Relapse cases (pre-2013 definition),,,pending_verification
+definition,sdg,series,unsdg,ER_H2O_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in rural drinking-water supply, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+definition,sdg,series,unsdg,ER_WAT_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in water resources planning and management, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+definitions,sdg,indicator,unsdg,1.2.2,1.2.2,"Proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions",,,pending_verification
+degeneration,ghe,cause,xmart,1060,1060,Macular degeneration,,,pending_verification
+degradation,sdg,series,unsdg,AG_LND_SDGRD,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of soil degradation (%),,,pending_verification
+degraded,sdg,indicator,unsdg,15.3.1,15.3.1,Proportion of land that is degraded over total land area,,,pending_verification
+degraded,sdg,indicator,unsdg,15.4.2,15.4.2,(a) Mountain Green Cover Index and (b) proportion of degraded mountain land,,,pending_verification
+degraded,sdg,series,unsdg,AG_LND_DGRD,15.3.1,Proportion of land that is degraded over total land area (%),,,pending_verification
+degraded,sdg,series,unsdg,ER_MTN_DGRDA,15.4.2,Area of degraded mountain land (square kilometres),,,pending_verification
+degraded,sdg,series,unsdg,ER_MTN_DGRDP,15.4.2,Proportion of degraded mountain land (%),,,pending_verification
+degree,gho,indicator,legacy,GOE_Q134,GOE_Q134,Not possible to gain a health sciences degree entirely through eLearning,,,pending_verification
+degree,sdg,indicator,unsdg,14.6.1,14.6.1,"Degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing",,,pending_verification
+degree,sdg,indicator,unsdg,14.b.1,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries,,,pending_verification
+degree,sdg,indicator,unsdg,6.5.1,6.5.1,Degree of integrated water resources management,,,pending_verification
+degree,sdg,series,unsdg,ER_H2O_IWRMD,6.5.1,Degree of integrated water resources management implementation (%),,,pending_verification
+degree,sdg,series,unsdg,ER_H2O_IWRMD_EE,6.5.1,"Degree of integrated water resources management implementation, enabling environment (%)",,,pending_verification
+degree,sdg,series,unsdg,ER_H2O_IWRMD_FI,6.5.1,"Degree of integrated water resources management implementation, financing (%)",,,pending_verification
+degree,sdg,series,unsdg,ER_H2O_IWRMD_IP,6.5.1,"Degree of integrated water resources management implementation, institutions and participation (%)",,,pending_verification
+degree,sdg,series,unsdg,ER_H2O_IWRMD_MI,6.5.1,"Degree of integrated water resources management implementation, management instruments (%)",,,pending_verification
+degree,sdg,series,unsdg,ER_REG_SSFRAR,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries (level of implementation: 1 lowest to 5 highest),,,pending_verification
+degree,sdg,series,unsdg,ER_REG_UNFCIM,14.6.1,"Progress by countries in the degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing (level of implementation: 1 lowest to 5 highest)",,,pending_verification
+degree,sdg,series,unsdg,SG_LGL_LNDFEMOD,5.a.2,Degree to which the legal framework (including customary law) guarantees women’s equal rights to land ownership and/or control (1=No evidence to 6=Highest levels of guarantees),,,pending_verification
+dehydration,gho,indicator,xmart,CH_17,CH_17,Recommended treatment for diarrhoea with dehydration,,,pending_verification
+delay,gho,indicator,xmart,TB_pcs_delay_prct,TB_pcs_delay_prct,Percentage of TB patients with diagnostic delay over 4 weeks,,,pending_verification
+deletion,gho,indicator,legacy,GOE_Q177,GOE_Q177,Which allows individuals to demand the deletion of health-related data from their EHR,,,pending_verification
+deliberative,sdg,series,unsdg,SG_GEN_LOCGELS,5.5.1,Proportion of elected seats held by women in deliberative bodies of local government (%),,,pending_verification
+deliver,gho,indicator,legacy,NCD_CCS_rheumfollowup,NCD_CCS_rheumfollowup,Has systems for follow-up/recall to deliver long-term penicillin prophylaxis to patients with rheumatic fever and rheumatic heart disease,,,pending_verification
+delivered,gho,indicator,xmart,BC_BHF,BC_BHF,Proportion of births delivered in a health facility,,,pending_verification
+delivered,gho,indicator,legacy,SRHINSTITUTIONALBIRTH,SRHINSTITUTIONALBIRTH,Proportion of births delivered in a health facility (Facility births) (%),,,pending_verification
+delivering,gho,indicator,legacy,GOE_Q104_1,GOE_Q104_1,Reducing cost of delivering content,,,pending_verification
+delivering,gho,indicator,legacy,GOE_Q119_1,GOE_Q119_1,Reducing cost of delivering content,,,pending_verification
+delivering,gho,indicator,legacy,PRISON_B3_DELIVHEALTHCARE,PRISON_B3_DELIVHEALTHCARE,Agencies responsible for delivering prison healthcare,,,pending_verification
+delivery,gho,indicator,xmart,AD_09,AD_09,National standards for delivery of health services to adolescents,,,pending_verification
+delivery,gho,indicator,xmart,AD_10,AD_10,Implementation of national standards for delivery of health services to adolescents is being monitored,,,pending_verification
+delivery,gho,indicator,xmart,AD_11,AD_11,National standards for delivery of health services to adolescents include clearly defined comprehensive package of health services,,,pending_verification
+delivery,gho,indicator,xmart,CC_20_a,CC_20_a,National quality of care standards and protocols for delivery of services in health facilities developed for sexual and reproductive health,,,pending_verification
+delivery,gho,indicator,xmart,CC_20_b,CC_20_b,National quality of care standards and protocols for delivery of services in health facilities developed for maternal health,,,pending_verification
+delivery,gho,indicator,xmart,CC_20_c,CC_20_c,National quality of care standards and protocols for delivery of services in health facilities developed for newborn health,,,pending_verification
+delivery,gho,indicator,xmart,CC_20_d,CC_20_d,National quality of care standards and protocols for delivery of services in health facilities developed for child health,,,pending_verification
+delivery,gho,indicator,xmart,CC_20_e,CC_20_e,National quality of care standards and protocols for delivery of services in health facilities developed for adolescent health,,,pending_verification
+delivery,gho,indicator,xmart,CC_22_c,CC_22_c,Childbirth (normal delivery) provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+delivery,gho,indicator,xmart,GSWCAH08?,GSWCAH08?,Proportion of newborns who had postnatal contact with a health provider within 2 days of delivery,,,pending_verification
+delivery,gho,indicator,xmart,MN_19,MN_19,National policy/guideline on assisted vaginal delivery,,,pending_verification
+delivery,gho,indicator,legacy,RSUD_830,RSUD_830,Service delivery data collection for substance use,,,pending_verification
+delivery,gho,indicator,legacy,RSUD_840,RSUD_840,Regular reports on epidemiological and service delivery data for substance use,,,pending_verification
+delivery,gho,indicator,legacy,RSUD_9,RSUD_9,Service delivery data collection system for substance use disorders,,,pending_verification
+delivery,gho,indicator,legacy,SA_0000001810,SA_0000001810,National system of data collection based on health service delivery,,,pending_verification

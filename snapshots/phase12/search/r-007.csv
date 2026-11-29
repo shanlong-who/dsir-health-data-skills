@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+rates,gho,indicator,legacy,SDGSUICIDE,SDGSUICIDE,Crude suicide rates (per 100 000 population),,,pending_verification
+rates,gho,indicator,xmart,TB_sb_annual_change_prct,TB_sb_annual_change_prct,Year-to-year change in TB notification rates: all forms vs bacteriologically confirmed pulmonary TB,,,pending_verification
+rates,gho,indicator,legacy,VIOLENCE_HOMICIDERATE,VIOLENCE_HOMICIDERATE,Estimates of rates of homicides per 100 000 population,,,pending_verification
+rates,sdg,indicator,unsdg,10.1.1,10.1.1,Growth rates of household expenditure or income per capita among the bottom 40 per cent of the population and the total population,,,pending_verification
+rates,sdg,series,unsdg,SI_HEI_TOTL,10.1.1,Growth rates of household expenditure or income per capita (%),,,pending_verification
+ratification,sdg,series,unsdg,ER_UNCLOS_RATACC,14.c.1,Score for the ratification of and accession to UNCLOS and its two implementing agreements (%),,,pending_verification
+ratified,gho,indicator,xmart,CRC,CRC,Country has ratified the Convention on the Rights of the Child<br>(UN Treaty Body Database),,,pending_verification
+ratifying,sdg,indicator,unsdg,14.c.1,14.c.1,"Number of countries making progress in ratifying, accepting and implementing through legal, policy and institutional frameworks, ocean-related instruments that implement international law, as reflected in the United Nations Convention on the Law of the Sea, for the conservation and sustainable use of the oceans and their resources",,,pending_verification
+ratio,gho,indicator,xmart,CCO_1,CCO_1,Poverty headcount ratio at $2.15 a day (2017 PPP) (% of population),,,pending_verification
+ratio,gho,indicator,legacy,CCO_1,CCO_1,Poverty headcount ratio at $1.25 a day (PPP) (% of population),,,pending_verification
+ratio,gho,indicator,legacy,MDG_0000000011,MDG_0000000011,Median consumer price ratio of selected generic medicines - Public,,,pending_verification
+ratio,gho,indicator,xmart,MDG_0000000026,MDG_0000000026,Maternal mortality ratio (per 100 000 live births),,,pending_verification
+ratio,gho,indicator,legacy,MDG_0000000026,MDG_0000000026,Maternal mortality ratio (per 100 000 live births),,,pending_verification
+ratio,gho,indicator,legacy,MDG_0000000032,MDG_0000000032,Maternal mortality ratio (per 100 000 live births) - Country reported estimates,,,pending_verification
+ratio,gho,indicator,xmart,POP_SRBM,POP_SRBM,Sex ratio at birth (male births per female births),,,pending_verification
+ratio,gho,indicator,xmart,TB_newrel_est_rr,TB_newrel_est_rr,Rate ratio of estimated TB incident cases to notified,,,pending_verification
+ratio,gho,indicator,xmart,TB_ps_pn_rr,TB_ps_pn_rr,Rate Ratio of prevalent TB cases to notified TB patients,,,pending_verification
+ratio,gho,indicator,xmart,TB_ps_prev_mf_rr,TB_ps_prev_mf_rr,"Male: Female prevalence rate ratio (bacteriologically confirmed, ≥15 years)",,,pending_verification
+ratio,gho,indicator,xmart,TB_ps_prev_not_rr,TB_ps_prev_not_rr,Rate ratio of prevalent TB cases to notified TB patients by age group,,,pending_verification
+ratio,gho,indicator,xmart,TB_sb_04to514_rr,TB_sb_04to514_rr,"Rate Ratio 0-4 to 5-14 year olds (new and relapse, all forms TB)",,,pending_verification
+ratio,gho,indicator,xmart,TB_sb_mf_ratio,TB_sb_mf_ratio,Male to Female ratio among new and relapse TB cases,,,pending_verification
+ratio,gho,indicator,xmart,TB_sb_presum_not_ratio,TB_sb_presum_not_ratio,Ratio of the number of people with presumptive TB to total notifications of TB cases,,,pending_verification
+ratio,gho,indicator,xmart,TB_wb_pov_heacount_nat_prct,TB_wb_pov_heacount_nat_prct,Poverty headcount ratio national: Percentage of population living below the national poverty line.,,,pending_verification
+ratio,gho,indicator,legacy,WHS6_116,WHS6_116,Median consumer price ratio of selected generic medicines - Private,,,pending_verification
+ratio,gho,indicator,legacy,WHS9_87,WHS9_87,Net primary school enrolment ratio (%),,,pending_verification
+ratio,sdg,indicator,unsdg,11.3.1,11.3.1,Ratio of land consumption rate to population growth rate,,,pending_verification
+ratio,sdg,indicator,unsdg,3.1.1,3.1.1,Maternal mortality ratio,,,pending_verification
+ratio,sdg,series,unsdg,EN_LND_CNSPOP,11.3.1,Ratio of land consumption rate to population growth rate,,,pending_verification
+ratio,sdg,series,unsdg,FB_BNK_CAPA_ZS,17.13.1,Bank capital to assets ratio (%),,,pending_verification
+ratio,sdg,series,unsdg,FI_RES_TOTL_MO,17.13.1,Total reserves in months of imports (ratio),,,pending_verification
+ratio,sdg,series,unsdg,FM_LBL_BMNY_IR_ZS,17.13.1,Broad money to total reserves ratio,,,pending_verification
+ratio,sdg,series,unsdg,SE_ADT_AGP_LITR,4.5.1,Adjusted gender parity index for youth/adult literacy rate (ratio),,,pending_verification
+ratio,sdg,series,unsdg,SE_ADT_ALP_LITR,4.5.1,Adjusted location parity index for youth/adult literacy rate (ratio),,,pending_verification
+ratio,sdg,series,unsdg,SE_ADT_AMP_LITR,4.5.1,Adjusted immigration status parity index for youth/adult literacy rate (ratio),,,pending_verification
+ratio,sdg,series,unsdg,SE_ADT_AWP_LITR,4.5.1,Adjusted wealth parity index for youth/adult literacy rate (ratio),,,pending_verification
+ratio,sdg,series,unsdg,SE_GPI_ICTS,4.5.1,"Gender parity index for youth/adults with information and communications technology (ICT) skills, by type of skill (ratio)",,,pending_verification
+ratio,sdg,series,unsdg,SE_GPI_PART,4.5.1,Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),,,pending_verification
+ratio,sdg,series,unsdg,SE_GPI_PTNPRE,4.5.1,"Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",,,pending_verification
+ratio,sdg,series,unsdg,SE_GPI_TCAQ,4.5.1,"Adjusted gender parity index for the proportion of teachers with the minimum required qualifications, by education level (ratio)",,,pending_verification
+ratio,sdg,series,unsdg,SE_LGP_ACHI,4.5.1,Adjusted language test parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+ratio,sdg,series,unsdg,SE_NAP_ACHI,4.5.1,Adjusted immigration status parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+ratio,sdg,series,unsdg,SE_TOT_GPI,4.5.1,Adjusted gender parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+ratio,sdg,series,unsdg,SE_TOT_RUPI,4.5.1,Adjusted rural to urban parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+ratio,sdg,series,unsdg,SE_TOT_SESPI,4.5.1,Adjusted low to high socio-economic parity index for achieving a minimum proficiency level in reading and mathematics (ratio),,,pending_verification
+ratio,sdg,series,unsdg,SG_DMK_JDC,16.7.1,Proportions of positions in the judiciary compared to national distributions (ratio),,,pending_verification
+ratio,sdg,series,unsdg,SG_DMK_JDC_CNS,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Constitutional Court (ratio)",,,pending_verification
+ratio,sdg,series,unsdg,SG_DMK_JDC_HGR,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Higher Courts (ratio)",,,pending_verification
+ratio,sdg,series,unsdg,SG_DMK_JDC_LWR,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Lower Courts (ratio)",,,pending_verification
+ratio,sdg,series,unsdg,SG_DMK_PARLMP_LC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+ratio,sdg,series,unsdg,SG_DMK_PARLMP_UC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+ratio,sdg,series,unsdg,SG_DMK_PARLYTHR_LC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+ratio,sdg,series,unsdg,SG_DMK_PARLYTHR_UC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+ratio,sdg,series,unsdg,SG_DMK_PSRVC,16.7.1,Proportions of positions in the public service compared to national distributions (ratio),,,pending_verification
+ratio,sdg,series,unsdg,SH_STA_MORT,3.1.1,Maternal mortality ratio,maternal,,published
+rational,gho,indicator,xmart,2017_HH_7.1,2017_HH_7.1,National monitoring system for consumption and rational use of antimicrobials in human health,,,pending_verification
+raw,sdg,series,unsdg,EN_MAT_DOMCMPC,8.4.2,"Domestic material consumption per capita, by type of raw material (tonnes)",,,pending_verification
+raw,sdg,series,unsdg,EN_MAT_DOMCMPC,12.2.2,"Domestic material consumption per capita, by type of raw material (tonnes)",,,pending_verification
+raw,sdg,series,unsdg,EN_MAT_DOMCMPG,8.4.2,"Domestic material consumption per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollars)",,,pending_verification
+raw,sdg,series,unsdg,EN_MAT_DOMCMPG,12.2.2,"Domestic material consumption per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollars)",,,pending_verification
+raw,sdg,series,unsdg,EN_MAT_DOMCMPT,8.4.2,"Domestic material consumption, by type of raw material (tonnes)",,,pending_verification
+raw,sdg,series,unsdg,EN_MAT_DOMCMPT,12.2.2,"Domestic material consumption, by type of raw material (tonnes)",,,pending_verification
+raw,sdg,series,unsdg,EN_MAT_FTPRPC,8.4.1,"Material footprint per capita, by type of raw material (tonnes)",,,pending_verification
+raw,sdg,series,unsdg,EN_MAT_FTPRPC,12.2.1,"Material footprint per capita, by type of raw material (tonnes)",,,pending_verification
+raw,sdg,series,unsdg,EN_MAT_FTPRPG,8.4.1,"Material footprint per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollar)",,,pending_verification
+raw,sdg,series,unsdg,EN_MAT_FTPRPG,12.2.1,"Material footprint per unit of GDP, by type of raw material (kilograms per constant 2020 United States dollar)",,,pending_verification
+raw,sdg,series,unsdg,EN_MAT_FTPRTN,8.4.1,"Material footprint, by type of raw material (tonnes)",,,pending_verification

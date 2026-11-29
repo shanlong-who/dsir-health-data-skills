@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+people,gho,indicator,legacy,GDO_q9x6_2,GDO_q9x6_2,Estimated number of people with dementia receiving services at outpatient social centre,,,pending_verification
+people,gho,indicator,legacy,HEPATITIS_HBV_LIVINGWITH_NUM,HEPATITIS_HBV_LIVINGWITH_NUM,People living with chronic hepatitis B (HBV) (number),,,pending_verification
+people,gho,indicator,legacy,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,HEPATITIS_HCV_LIVINGWITH_CRD_NUM,People living with chronic hepatitis C (HCV) including cured (all ages) (adjusted number),,,pending_verification
+people,gho,indicator,legacy,HEPATITIS_HCV_LIVINGWITH_NUM,HEPATITIS_HCV_LIVINGWITH_NUM,People living with chronic hepatitis C (HCV) (number),,,pending_verification
+people,gho,indicator,legacy,HEPATITIS_HCV_TESTING_HIV_PERCENT,HEPATITIS_HCV_TESTING_HIV_PERCENT,People living with HIV diagnosed with chronic hepatitis C infection (percent),,,pending_verification
+people,gho,indicator,legacy,HEPATITIS_HCV_TESTING_PWID_PERCENT,HEPATITIS_HCV_TESTING_PWID_PERCENT,"People living with HIV who inject drugs, diagnosed with chronic hepatitis C infection (percent)",,,pending_verification
+people,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_HIV_PERCENT,HEPATITIS_HCV_TREATMENT_HIV_PERCENT,People living with HIV treated for chronic hepatitis C infection (percent),,,pending_verification
+people,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,"People living with HIV who inject drugs, treated for chronic hepatitis C infection (percent)",,,pending_verification
+people,gho,indicator,xmart,HIV_0000000001,HIV_0000000001,Estimated number of people (all ages) living with HIV,,,pending_verification
+people,gho,indicator,legacy,HIV_0000000001,HIV_0000000001,Estimated number of people (all ages) living with HIV,,,pending_verification
+people,gho,indicator,xmart,HIV_0000000006,HIV_0000000006,Number of people dying from HIV-related causes,,,pending_verification
+people,gho,indicator,legacy,HIV_0000000006,HIV_0000000006,Number of people dying from HIV-related causes,,,pending_verification
+people,gho,indicator,legacy,HIV_0000000009,HIV_0000000009,Reported number of people receiving antiretroviral therapy,,,pending_verification
+people,gho,indicator,legacy,HIV_0000000022,HIV_0000000022,Estimated number of people eligible for antiretroviral therapy according to 2010 guidelines,,,pending_verification
+people,gho,indicator,xmart,HIV_ARTCOVERAGE,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%),,,pending_verification
+people,gho,indicator,legacy,HIV_ARTCOVERAGE,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%),,,pending_verification
+people,gho,indicator,legacy,HIV_POSITIVITY,HIV_POSITIVITY,Percentage of HIV-positive results returned to people in the calendar year,,,pending_verification
+people,gho,indicator,legacy,HIV_STATUSKNOWNART,HIV_STATUSKNOWNART,Percentage of people living with HIV who know their status receiving antiretroviral therapy,,,pending_verification
+people,gho,indicator,legacy,HIV_STATUSKNOWNHIV,HIV_STATUSKNOWNHIV,Percentage of people living with HIV who know their HIV status,,,pending_verification
+people,gho,indicator,legacy,HIV_VIRALLOADSUPPRESSED,HIV_VIRALLOADSUPPRESSED,Percentage of people living with HIV who have suppressed viral loads,,,pending_verification
+people,gho,indicator,legacy,HIV_VIRALLOADSUPPRESSEDART,HIV_VIRALLOADSUPPRESSEDART,Percentage of people living with HIV receiving treatment who have suppressed viral loads,,,pending_verification
+people,gho,indicator,legacy,LIFE_0000000031,LIFE_0000000031,lx - number of people left alive at age x,,,pending_verification
+people,gho,indicator,legacy,LIFE_0000000032,LIFE_0000000032,ndx - number of people dying between ages x and x+n,,,pending_verification
+people,gho,indicator,legacy,LTC_OLDER_PEOPLE,LTC_OLDER_PEOPLE,Percentage of older people receiving long-term care at a residential care facility and home,,,pending_verification
+people,gho,indicator,xmart,MALARIA_HOUSEHOLDITNIRS,MALARIA_HOUSEHOLDITNIRS,Proportion of households with at least one insecticide-treated net (ITN) for every 2 people and/or sprayed by indoor residual spray (IRS) within the last 12 months,,,pending_verification
+people,gho,indicator,xmart,MALARIA_IRS_COVERAGE,MALARIA_IRS_COVERAGE,Number of people protected from malaria by indoor residual spraying (IRS),,,pending_verification
+people,gho,indicator,legacy,MALARIA_IRS_COVERAGE,MALARIA_IRS_COVERAGE,Number of people protected from malaria by indoor residual spraying (IRS),,,pending_verification
+people,gho,indicator,xmart,MDG_0000000017,MDG_0000000017,Estimated TB mortality rates in HIV-negative people (per 100 000 population),,,pending_verification
+people,gho,indicator,legacy,MDG_0000000017,MDG_0000000017,Deaths due to tuberculosis among HIV-negative people (per 100 000 population),,,pending_verification
+people,gho,indicator,legacy,MDG_0000000018,MDG_0000000018,Deaths due to tuberculosis among HIV-positive people (per 100 000 population),,,pending_verification
+people,gho,indicator,legacy,MDG_0000000033,MDG_0000000033,Antiretroviral therapy coverage among people with HIV infection eligible for ART according to 2010 guidelines (%),,,pending_verification
+people,gho,indicator,legacy,MDG_0000000034,MDG_0000000034,"Antiretroviral therapy coverage among people with advanced HIV infection (%), WHO 2006 guidelines",,,pending_verification
+people,gho,indicator,legacy,MENTAL_HEALTH_SERVICE_COVERAGE,MENTAL_HEALTH_SERVICE_COVERAGE,Service coverage for people with mental health and neurological conditions,,,pending_verification
+people,gho,indicator,legacy,NTD_8,NTD_8,Number of people who received treatment with antibiotics for trachoma,,,pending_verification
+people,gho,indicator,xmart,NTD_REDUCTION_RATE,NTD_REDUCTION_RATE,Percentage reduction in people requiring interventions against neglected tropical diseases-Neglected tropical diseases,,,pending_verification
+people,gho,indicator,legacy,NTD_TRA5,NTD_TRA5,Number of people operated for trachomatous trichiasis,,,pending_verification
+people,gho,indicator,legacy,ORALHEALTH_EDENTULISM_PREVALENCE,ORALHEALTH_EDENTULISM_PREVALENCE,Prevalence of edentulism in people 20+ years (%),,,pending_verification
+people,gho,indicator,legacy,ORALHEALTH_SEVEREPERIODONTALDISEASE,ORALHEALTH_SEVEREPERIODONTALDISEASE,Prevalence of severe periodontal disease in people 15+ year (%),,,pending_verification
+people,gho,indicator,legacy,ORALHEALTH_UNTREATEDCARIESPERMANENT,ORALHEALTH_UNTREATEDCARIESPERMANENT,Prevalence of untreated caries of permanent teeth in people 5+ years (%),,,pending_verification
+people,gho,indicator,xmart,PHYSICALACTIVITY_ACTIVEPEOPLE,PHYSICALACTIVITY_ACTIVEPEOPLE,Physical activity active people,,,pending_verification
+people,gho,indicator,legacy,PHYSICALACTIVITY_ACTIVEPEOPLE,PHYSICALACTIVITY_ACTIVEPEOPLE,Physical activity policies focused on active people,,,pending_verification
+people,gho,indicator,legacy,PRISON_A4_NEWPRISONERS_PER100KPOP,PRISON_A4_NEWPRISONERS_PER100KPOP,Number of people newly-admitted to prison (per 100 000 inhabitants),,,pending_verification
+people,gho,indicator,legacy,PRISON_F1_ALCOHOL_TOT,PRISON_F1_ALCOHOL_TOT,"In-prison people who drink/drank alcohol (number of prisoners, in the last 12 months)",,,pending_verification
+people,gho,indicator,legacy,PRISON_F1_BMI25_TOT,PRISON_F1_BMI25_TOT,In-prison people who have BMI >= 25 (number of prisoners who are overweight),,,pending_verification
+people,gho,indicator,legacy,PRISON_F1_BMI30_TOT,PRISON_F1_BMI30_TOT,In-prison people who have BMI >= 30 (number of prisoners who are obese),,,pending_verification
+people,gho,indicator,legacy,PRISON_F1_DRUGUSERS_TOT,PRISON_F1_DRUGUSERS_TOT,"In-prison people who use/have used drugs (number of prisoners, in the last 12 months)",,,pending_verification
+people,gho,indicator,legacy,PRISON_F1_EXERCISE_TOT,PRISON_F1_EXERCISE_TOT,In-prison people who regularly exercise for a minimum of 150 minutes/week (number of prisoners),,,pending_verification
+people,gho,indicator,legacy,PRISON_F1_INJECTDRUGUSERS_TOT,PRISON_F1_INJECTDRUGUSERS_TOT,"In-prison people who inject/have injected drugs (number of prisoners, over the last 12 months)",,,pending_verification
+people,gho,indicator,legacy,PRISON_F1_TOBACCO_TOT,PRISON_F1_TOBACCO_TOT,In-prison people who currently use tobacco (number of prisoners),,,pending_verification
+people,gho,indicator,legacy,PWID_PSE_NUM,PWID_PSE_NUM,People who inject drugs: Population size estimates (number),,,pending_verification
+people,gho,indicator,legacy,P_Group,P_Group,Protecting people from tobacco smoke,,,pending_verification
+people,gho,indicator,legacy,RSUD_200,RSUD_200,Confidentiality of people in treatment for substance use disorders,,,pending_verification
+people,gho,indicator,legacy,RSUD_210,RSUD_210,Voluntary treatment for people with alcohol use disorders in the criminal justice system,,,pending_verification
+people,gho,indicator,legacy,RSUD_220,RSUD_220,Voluntary treatment for people with drug use disorders in the criminal justice system,,,pending_verification
+people,gho,indicator,legacy,RSUD_230,RSUD_230,Compulsory treatment for people with alcohol use disorders in the criminal justice system,,,pending_verification
+people,gho,indicator,legacy,RSUD_240,RSUD_240,Compulsory treatment for people with drug use disorders in the criminal justice system,,,pending_verification
+people,gho,indicator,legacy,RSUD_300,RSUD_300,Government benefits for people with alcohol use disorders,,,pending_verification
+people,gho,indicator,legacy,RSUD_310,RSUD_310,Government benefits for people with drug use disorders,,,pending_verification
+people,gho,indicator,legacy,SA_0000001713,SA_0000001713,Interventions/projects actively involving young people and civil society,,,pending_verification
+people,gho,indicator,legacy,SA_0000001725,SA_0000001725,National alcohol policy specifically involves young people activities,,,pending_verification
+people,gho,indicator,legacy,SA_0000001725_ARCHIVED,SA_0000001725_ARCHIVED,National alcohol policy specifically involves young people activities,,,pending_verification
+people,gho,indicator,legacy,SA_0000001833,SA_0000001833,"Alcohol-attributable DALYs per 100,000 people (age standardized)",,,pending_verification
+people,gho,indicator,xmart,SDGNTDTREATMENT,SDGNTDTREATMENT,Reported number of people requiring interventions against Neglected Tropical Diseases (NTDs),,,pending_verification
+people,gho,indicator,legacy,SDGNTDTREATMENT,SDGNTDTREATMENT,Reported number of people requiring interventions against NTDs,,,pending_verification

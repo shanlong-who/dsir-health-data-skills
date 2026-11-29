@@ -1,0 +1,58 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+international,gho,indicator,xmart,HE_MATERNAL_PPP,HE_MATERNAL_PPP,"Health expenditures on Maternal Conditions,in constant (2020) international $ (PPP) per capita",,,pending_verification
+international,gho,indicator,xmart,HE_RH_PPP,HE_RH_PPP,"Health expenditures on Reproductive Health,in constant (2020) international $ (PPP) per capita",,,pending_verification
+international,gho,indicator,xmart,HE_UNDER5_PPP,HE_UNDER5_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+international,gho,indicator,xmart,NLIS_NU_CA_046,NLIS_NU_CA_046,GDP per capita (current international $),,,pending_verification
+international,gho,indicator,legacy,RSUD_120,RSUD_120,Five years change in international cooperation for prevention for substance use,,,pending_verification
+international,gho,indicator,legacy,RSUD_190,RSUD_190,Five years change in international cooperation for treatment of substance use disorders,,,pending_verification
+international,gho,indicator,legacy,R_Price_premium_ppp,R_Price_premium_ppp,Premium brand of cigarettes - price in international dollars,,,pending_verification
+international,gho,indicator,legacy,SDGIHR,SDGIHR,Average of 13 International Health Regulations core capacity scores,,,pending_verification
+international,gho,indicator,legacy,SDGIHR2018,SDGIHR2018,"Average of 13 International Health Regulations core capacity scores, SPAR version, 1st edition",,,pending_verification
+international,gho,indicator,xmart,SDGIHR2021,SDGIHR2021,Average of 15 International Health Regulations core capacity scores,,,pending_verification
+international,gho,indicator,legacy,SDGIHR2021,SDGIHR2021,"International Health Regulations core capacity scores, SPAR version, 2nd edition",,,pending_verification
+international,gho,indicator,xmart,SI_POV_DAY1,SI_POV_DAY1,Proportion of population below the international poverty line (SDG 1.1.1 ),,,pending_verification
+international,gho,indicator,legacy,SI_POV_DAY1,SI_POV_DAY1,Proportion of population below the international poverty line of US$1.90 per day (%),,,pending_verification
+international,gho,indicator,legacy,SI_POV_EMP1,SI_POV_EMP1,Employed population below the international poverty line of US$1.90 per day (the working poor) (%),,,pending_verification
+international,gho,indicator,xmart,TB_pcs_below_poverty_prct,TB_pcs_below_poverty_prct,Percentage of TB-affected households living below international poverty line - before TB episode and during TB episode,,,pending_verification
+international,gho,indicator,xmart,TB_sdg_pov_int_prct,TB_sdg_pov_int_prct,Percentage of population living below international poverty line,,,pending_verification
+international,gho,indicator,xmart,TB_wb_chex_pp_money,TB_wb_chex_pp_money,"Health expenditure per capita, PPP (current international $)",,,pending_verification
+international,gho,indicator,xmart,TB_wb_gdp_pc_ppp,TB_wb_gdp_pc_ppp,GDP per capita (current international $),,,pending_verification
+international,gho,indicator,xmart,TB_wb_gdp_pc_ppp_21ci,TB_wb_gdp_pc_ppp_21ci,"GDP per capita, PPP (constant 2021 international $)",,,pending_verification
+international,gho,indicator,legacy,UHC_IHR,UHC_IHR,Compliance with international health regulations,,,pending_verification
+international,gho,indicator,legacy,WCO_DISTRIBUTION_INTANDLOC_PER100,WCO_DISTRIBUTION_INTANDLOC_PER100,Gender distribution between international and local WCO staff,,,pending_verification
+international,gho,indicator,legacy,WHS10_10,WHS10_10,International Statistical Classification of Diseases and Related Health Problems (ICD),,,pending_verification
+international,sdg,indicator,unsdg,1.1.1,1.1.1,"Proportion of the population living below the international poverty line by sex, age, employment status and geographic location (urban/rural)",,,pending_verification
+international,sdg,indicator,unsdg,10.3.1,10.3.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+international,sdg,indicator,unsdg,10.6.1,10.6.1,Proportion of members and voting rights of developing countries in international organizations,,,pending_verification
+international,sdg,indicator,unsdg,10.7.3,10.7.3,Number of people who died or disappeared in the process of migration towards an international destination,,,pending_verification
+international,sdg,indicator,unsdg,12.4.1,12.4.1,"Number of parties to international multilateral environmental agreements on hazardous waste, and other chemicals that meet their commitments and obligations in transmitting information as required by each relevant agreement",,,pending_verification
+international,sdg,indicator,unsdg,14.6.1,14.6.1,"Degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing",,,pending_verification
+international,sdg,indicator,unsdg,14.c.1,14.c.1,"Number of countries making progress in ratifying, accepting and implementing through legal, policy and institutional frameworks, ocean-related instruments that implement international law, as reflected in the United Nations Convention on the Law of the Sea, for the conservation and sustainable use of the oceans and their resources",,,pending_verification
+international,sdg,indicator,unsdg,16.4.2,16.4.2,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",,,pending_verification
+international,sdg,indicator,unsdg,16.8.1,16.8.1,Proportion of members and voting rights of developing countries in international organizations,,,pending_verification
+international,sdg,indicator,unsdg,16.b.1,16.b.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+international,sdg,indicator,unsdg,3.d.1,3.d.1,International Health Regulations (IHR) capacity and health emergency preparedness,,,pending_verification
+international,sdg,indicator,unsdg,7.a.1,7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems",,,pending_verification
+international,sdg,indicator,unsdg,8.8.2,8.8.2,"Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation, by sex and migrant status",,,pending_verification
+international,sdg,indicator,unsdg,9.3.1,9.3.1,"Proportion of small-scale industries in total industry value added, based on (a) international classification and (b) national classifications",,,pending_verification
+international,sdg,indicator,unsdg,9.a.1,9.a.1,Total official international support (official development assistance plus other official flows) to infrastructure,,,pending_verification
+international,sdg,series,unsdg,EG_IFF_RANDN,7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems (millions of constant 2023 United States dollars)",,,pending_verification
+international,sdg,series,unsdg,ER_CBD_ORSPGRFA,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported through the Online Reporting System on Compliance of the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO)",,,pending_verification
+international,sdg,series,unsdg,ER_CBD_PTYPGRFA,15.6.1,Countries that are contracting Parties to the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO),,,pending_verification
+international,sdg,series,unsdg,ER_REG_UNFCIM,14.6.1,"Progress by countries in the degree of implementation of international instruments aiming to combat illegal, unreported and unregulated fishing (level of implementation: 1 lowest to 5 highest)",,,pending_verification
+international,sdg,series,unsdg,NV_IND_SSIS,9.3.1,Proportion of small-scale manufacturing industries in total manufacturing value added based on international classification (%),,,pending_verification
+international,sdg,series,unsdg,PD_AGR_LSFP,2.3.1,"Productivity of large-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+international,sdg,series,unsdg,PD_AGR_SSFP,2.3.1,"Productivity of small-scale food producers (agricultural output per labour day, PPP) (constant 2017 international $)",,,pending_verification
+international,sdg,series,unsdg,SG_INT_MBRDEV,10.6.1,"Proportion of members of developing countries in international organizations, by organization (%)",,,pending_verification
+international,sdg,series,unsdg,SG_INT_MBRDEV,16.8.1,"Proportion of members of developing countries in international organizations, by organization (%)",,,pending_verification
+international,sdg,series,unsdg,SG_INT_VRTDEV,10.6.1,"Proportion of voting rights of developing countries in international organizations, by organization (%)",,,pending_verification
+international,sdg,series,unsdg,SG_INT_VRTDEV,16.8.1,"Proportion of voting rights of developing countries in international organizations, by organization (%)",,,pending_verification
+international,sdg,series,unsdg,SH_IHR_CAPS,3.d.1,"International Health Regulations (IHR) capacity, by type of IHR capacity (%)",,,pending_verification
+international,sdg,series,unsdg,SI_AGR_LSFP,2.3.2,"Average income of large-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+international,sdg,series,unsdg,SI_AGR_SSFP,2.3.2,"Average income of small-scale food producers, PPP (constant 2017 international $)",,,pending_verification
+international,sdg,series,unsdg,SI_POV_DAY1,1.1.1,Proportion of population below international poverty line (%),,,pending_verification
+international,sdg,series,unsdg,SI_POV_EMP1,1.1.1,"Employed population below international poverty line, by sex and age (%)",,,pending_verification
+international,sdg,series,unsdg,SL_LBR_NTLCPL,8.8.2,Level of national compliance with labour rights (freedom of association and collective bargaining) based on International Labour Organization (ILO) textual sources and national legislation,,,pending_verification
+international,sdg,series,unsdg,VC_ARM_SZTRACE,16.4.2,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",,,pending_verification
+internet,gho,indicator,legacy,E24_internet_sales_ban,E24_internet_sales_ban,Ban on internet sales of tobacco products,,,pending_verification
+internet,gho,indicator,legacy,E7_internet,E7_internet,Ban on advertising: Internet,,,pending_verification

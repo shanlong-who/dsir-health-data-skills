@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+annual,sdg,series,unsdg,NE_CON_GOVT_KD_ZG,17.13.1,Annual growth of the general government final consumption expenditure (%),,,pending_verification
+annual,sdg,series,unsdg,NE_CON_PRVT_KD_ZG,17.13.1,Annual growth of households and NPISHs final consumption expenditure (%),,,pending_verification
+annual,sdg,series,unsdg,NE_EXP_GNFS_KD_ZG,17.13.1,Annual growth of exports of goods and services (%),,,pending_verification
+annual,sdg,series,unsdg,NE_GDI_TOTL_KD_ZG,17.13.1,Annual growth of the gross capital formation (%),,,pending_verification
+annual,sdg,series,unsdg,NE_IMP_GNFS_KD_ZG,17.13.1,Annual growth of imports of goods and services (%),,,pending_verification
+annual,sdg,series,unsdg,NY_GDP_MKTP_KD_ZG,17.13.1,Annual GDP growth (%),,,pending_verification
+annual,sdg,series,unsdg,NY_GDP_PCAP,8.1.1,Annual growth rate of real GDP per capita (%),,,pending_verification
+annual,sdg,series,unsdg,SL_EMP_PCAP,8.2.1,Annual growth rate of real GDP per employed person (%),,,pending_verification
+annum,sdg,series,unsdg,EN_WBE_NDQTGRW,6.6.1,Nationally derived quantity of groundwater (millions of cubic metres per annum),,,pending_verification
+anomalies,ghe,cause,xmart,1400,1400,Congenital anomalies,,,pending_verification
+anomalies,ghe,cause,xmart,1440,1440,Congenital heart anomalies,,,pending_verification
+anomalies,ghe,cause,xmart,1450,1450,Other chromosomal anomalies,,,pending_verification
+anomalies,ghe,cause,xmart,1460,1460,Other congenital anomalies,,,pending_verification
+anomalies,gho,indicator,legacy,WHS2_516,WHS2_516,Distribution of causes of death among children aged <5 years (%) - Congenital anomalies,,,pending_verification
+anomalies,sdg,indicator,unsdg,2.c.1,2.c.1,Indicator of food price anomalies,,,pending_verification
+anomalies,sdg,series,unsdg,AG_FPA_CFPI,2.c.1,"Indicator of Food Price Anomalies (IFPA), by Consumer Food Price Index",,,pending_verification
+anomalies,sdg,series,unsdg,AG_FPA_COMM,2.c.1,"Indicator of Food Price Anomalies (IFPA), by type of product",,,pending_verification
+anomalies,sdg,series,unsdg,AG_FPA_HMFP,2.c.1,"Proportion of countries recording abnormally high or moderately high food prices, according to the Indicator of Food Price Anomalies (%)",,,pending_verification
+anomaly,sdg,series,unsdg,EN_MAR_CHLANM,14.1.1,"Chlorophyll-a anomaly, remote sensing (%)",,,pending_verification
+anonymous,gho,indicator,xmart,AGE_GS_INDDATA,AGE_GS_INDDATA,"Percentage of countries with cross-sectional, nationally representative, publicly available and anonymous individual level data on older persons and their health status and needs collected since 2010",,,pending_verification
+anotsubtyped,gho,indicator,xmart,ANOTSUBTYPED,ANOTSUBTYPED,"Influenza A virus detected, but subtype not yet determined.",,,pending_verification
+antenatal,gho,indicator,legacy,ANC_ATLEAST1VISIT_PERCENT,ANC_ATLEAST1VISIT_PERCENT,Antenatal care coverage - at least one visit (percent),,,pending_verification
+antenatal,gho,indicator,xmart,CC_22_b,CC_22_b,Antenatal care provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+antenatal,gho,indicator,legacy,HEPATITIS_HBV_ADDEDTEST_ANC_PERCENT,HEPATITIS_HBV_ADDEDTEST_ANC_PERCENT,Pregnant women attending antenatal care who received additional testing for HBV (percent),,,pending_verification
+antenatal,gho,indicator,legacy,HEPATITIS_HBV_TESTING_ANC_PERCENT,HEPATITIS_HBV_TESTING_ANC_PERCENT,"Pregnant women attending antenatal care, tested for HBsAg (percent)",,,pending_verification
+antenatal,gho,indicator,legacy,HEPATITIS_HBV_TESTPOSITIVE_ANC_PERCENT,HEPATITIS_HBV_TESTPOSITIVE_ANC_PERCENT,"Pregnant women attending antenatal care, tested positive for HBsAg (percent)",,,pending_verification
+antenatal,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_ANC_PERCENT,HEPATITIS_HBV_TREATMENT_ANC_PERCENT,Eligible women attending antenatal care who were treated for HBV,,,pending_verification
+antenatal,gho,indicator,xmart,HEP_EMTCT_HBV_VOLTRON,HEP_EMTCT_HBV_VOLTRON,HBV surface antigen (HBsAg) testing among women attending antenatal care services,,,pending_verification
+antenatal,gho,indicator,xmart,MALARIA_IPTP3_COVERAGE,MALARIA_IPTP3_COVERAGE,Pregnant women attending antenatal careÂ  at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%),,,pending_verification
+antenatal,gho,indicator,legacy,MALARIA_IPTP3_COVERAGE,MALARIA_IPTP3_COVERAGE,Pregnant women attending antenatal care  at least once and receiving at least 3 doses of Intermittent Preventive Treatment of Malaria for Pregnant Women (IPTp3) (%),,,pending_verification
+antenatal,gho,indicator,xmart,MN_09_summary,MN_09_summary,Recommended number of antenatal care contacts for a normal pregnancy as indicated in policy/guideline,,,pending_verification
+antenatal,gho,indicator,xmart,MN_51,MN_51,"National policy/guideline on education of midwifery care providers that includes competencies in pre-pregnancy and antenatal care, care during labour and birth, and ongoing care of women and newborns",,,pending_verification
+antenatal,gho,indicator,xmart,MN_IRTSYR,MN_IRTSYR,Proportion of women with a live birth who received iron tablets or syrup during antenatal care,,,pending_verification
+antenatal,gho,indicator,legacy,PercposANC,PercposANC,"Antenatal care attendees who were positive for syphilis (%), reported",,,pending_verification
+antenatal,gho,indicator,xmart,PerctestedANC,PerctestedANC,Proportion of women accessing antenatal care services who were tested for syphilis,,,pending_verification
+antenatal,gho,indicator,legacy,PerctestedANC,PerctestedANC,"Women accessing antenatal care (ANC) services who were tested for syphilis (%), reported",,,pending_verification
+antenatal,gho,indicator,legacy,PerctreatedANC,PerctreatedANC,"Antenatal care attendees positive for syphilis who received treatment (%), reported",,,pending_verification
+antenatal,gho,indicator,legacy,RSUD_540,RSUD_540,Screening and brief intervention for substance use in antenatal services,,,pending_verification
+antenatal,gho,indicator,legacy,RSUD_560,RSUD_560,Recommendations for screening and brief interventions for substance use in antenatal services,,,pending_verification
+antenatal,gho,indicator,legacy,WHS4_111,WHS4_111,Antenatal care coverage - at least one visit (%),,,pending_verification
+antenatal,gho,indicator,legacy,WHS4_111_AGE1519,WHS4_111_AGE1519,"Antenatal care coverage - at least one visit, among girls aged 15-19 (%)",,,pending_verification
+antenatal,gho,indicator,xmart,WHS4_154,WHS4_154,Antenatal care coverage - at least four visits (%),,,pending_verification
+antenatal,gho,indicator,legacy,WHS4_154,WHS4_154,Antenatal care coverage - at least four visits (%),,,pending_verification
+antenatal,gho,indicator,legacy,anc15,anc15,Antenatal care coverage - at least one visit (in the five years preceding the survey) (%),,,pending_verification
+antenatal,gho,indicator,legacy,anc4,anc4,Antenatal care coverage - at least four visits (in the two or three years preceding the survey) (%),,,pending_verification
+antenatal,gho,indicator,legacy,anc45,anc45,Antenatal care coverage - at least four visits (in the five years preceding the survey) (%),,,pending_verification
+anthropometry,gho,indicator,legacy,WHS10_3,WHS10_3,Number of national population surveys - child anthropometry,,,pending_verification
+anti,gho,indicator,xmart,AGE_GS_HUMANLEGAL,AGE_GS_HUMANLEGAL,"Percentage of countries with specific legal, administrative, or other effective remedies (anti-discrimination body; national human rights institution) to older persons who have been subject to discrimination",,,pending_verification
+anti,gho,indicator,legacy,E14b_movies_anti_tob_ads,E14b_movies_anti_tob_ads,"Requirement to present prescribed anti-tobacco ads before, during or after the broadcasting or showing of any visual entertainment media product that depicts tobacco products, use or images",,,pending_verification
+anti,gho,indicator,legacy,E19_movies_anti_tob_ads,E19_movies_anti_tob_ads,"Required anti-tobacco ads for any visual entertainment media product that depicts tobacco products, use or images",,,pending_verification
+anti,gho,indicator,legacy,GDO_q10x1,GDO_q10x1,National regulator approval of anti-dementia medication,,,pending_verification
+anti,gho,indicator,legacy,GDO_q10x1x1,GDO_q10x1x1,Availability of generic anti-dementia medication,,,pending_verification
+anti,gho,indicator,legacy,GDO_q10x1x2,GDO_q10x1x2,Availability of at least one anti-dementia medication approved for on-label use reimbursement,,,pending_verification
+anti,gho,indicator,xmart,TB_sb_drs_year,TB_sb_drs_year,latest nationally representative anti-TB drug resistance survey,,,pending_verification
+anti,gho,indicator,legacy,TOBACCO_MPOWER_W3_MASSMEDIA,TOBACCO_MPOWER_W3_MASSMEDIA,Tobacco Warning: W3 anti-tobacco mass-media campaigns,,,pending_verification
+anti,gho,indicator,legacy,W-MM_Group,W-MM_Group,Anti-tobacco mass media campaigns,,,pending_verification
+antibacterial,gho,indicator,xmart,GLASSAMC_GPW13_t4b,GLASSAMC_GPW13_t4b,Antibacterial consumption: Target ≥60% of total antibiotic consumption being Access group antibiotics (GPW13 target 4b),,,pending_verification
+antibacterials,gho,indicator,xmart,GLASSAMC_TC,GLASSAMC_TC,Total consumption of antibacterials expressed as DDD per 1000 inhabitants per day,,,pending_verification
+antibacterials,gho,indicator,legacy,GLASSAMC_TC,GLASSAMC_TC,Total use of antibacterials expressed as DDD per 1000 inhabitants per day,,,pending_verification
+antibiotic,gho,indicator,xmart,GLASSAMC_AWARE,GLASSAMC_AWARE,Pattern of antibiotic consumption at national level (relative consumption by AWaRe classification),,,pending_verification
+antibiotic,gho,indicator,legacy,GLASSAMC_AWARE,GLASSAMC_AWARE,Pattern of antibiotic consumption at national level (relative use by AWaRe classification),,,pending_verification
+antibiotic,gho,indicator,legacy,GLASSAMC_GPW13_T4B,GLASSAMC_GPW13_T4B,≥70% of total antibiotic use being from WHO AWaRe Access group antibiotics (70% Access target),,,pending_verification
+antibiotic,gho,indicator,xmart,GLASSAMC_GPW13_t4b,GLASSAMC_GPW13_t4b,Antibacterial consumption: Target ≥60% of total antibiotic consumption being Access group antibiotics (GPW13 target 4b),,,pending_verification
+antibiotic,gho,indicator,legacy,WHS4_108,WHS4_108,Children aged <5 years with ARI symptoms who took antibiotic treatment (%),,,pending_verification
+antibiotics,gho,indicator,xmart,2020_HH_9.1.1,2020_HH_9.1.1,Adoption of “AWaRe” classification of antibiotics in the National Essential Medicines List,,,pending_verification

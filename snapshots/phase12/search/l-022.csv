@@ -1,0 +1,71 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+long,gho,indicator,xmart,AGE_LTCWORK,AGE_LTCWORK,Formal long-term care workers in institutions per 100 population aged 65 years old and over,,,pending_verification
+long,gho,indicator,xmart,AGE_LTCWORKHOME,AGE_LTCWORKHOME,Formal long-term care workers at home per 100 population aged 65 years old and over,,,pending_verification
+long,gho,indicator,xmart,AGE_RESIDELTA,AGE_RESIDELTA,Percentage of older people receiving long-term care at a residential care facility and at home,,,pending_verification
+long,gho,indicator,legacy,GDO_q9_2,GDO_q9_2,Care facilities [long-term care],,,pending_verification
+long,gho,indicator,legacy,GDO_q9x2_1,GDO_q9x2_1,"Density of residential long-term care facilities (per 100,000 population)",,,pending_verification
+long,gho,indicator,legacy,GDO_q9x2_2,GDO_q9x2_2,Residential long-term care beds (per 10 000 population),,,pending_verification
+long,gho,indicator,legacy,GDO_q9x2_3,GDO_q9x2_3,"Dementia-specific residential long-term care beds (per 10,000 population)",,,pending_verification
+long,gho,indicator,legacy,GDO_q9x2_4,GDO_q9x2_4,Estimated number of people with dementia living in residential long-term care,,,pending_verification
+long,gho,indicator,legacy,GDO_q9x2_5,GDO_q9x2_5,Estimated percentage of residential long-term care facilities following national dementia standards,,,pending_verification
+long,gho,indicator,legacy,LTC_OLDER_PEOPLE,LTC_OLDER_PEOPLE,Percentage of older people receiving long-term care at a residential care facility and home,,,pending_verification
+long,gho,indicator,legacy,NCD_CCS_rheumfollowup,NCD_CCS_rheumfollowup,Has systems for follow-up/recall to deliver long-term penicillin prophylaxis to patients with rheumatic fever and rheumatic heart disease,,,pending_verification
+long,gho,indicator,legacy,RSUD_33,RSUD_33,Sector for residential long-term rehabilitation of alcohol use disorders,,,pending_verification
+long,gho,indicator,legacy,RSUD_38,RSUD_38,Sector for residential long-term rehabilitation of drug use disorders,,,pending_verification
+long,gho,indicator,legacy,RSUD_48,RSUD_48,"Length of stay for inpatient long-term residential treatment, days",,,pending_verification
+long,sdg,indicator,unsdg,2.5.1,2.5.1,Number of (a) plant and (b) animal genetic resources for food and agriculture secured in either medium- or long-term conservation facilities,,,pending_verification
+long,sdg,series,unsdg,AG_LND_FRSTMGT,15.2.1,Proportion of forest area with a long-term management plan (%),,,pending_verification
+long,sdg,series,unsdg,EN_LGHG_STR,13.2.1,Number of countries with long-term low greenhouse gas emission development strategies (Number),,,pending_verification
+long,sdg,series,unsdg,EN_LGHG_STR_DV,13.b.1,Number of least developed countries and small island developing States with long-term low greenhouse gas emission development strategies (Number),,,pending_verification
+longitudinal,gho,indicator,xmart,AGE_GS_SURVEYDATA,AGE_GS_SURVEYDATA,"Percentage of countries with longitudinal, nationally representative surveys (cohort or panel) on older persons and their health status and needs available in the public domain",,,pending_verification
+loss,ghe,cause,xmart,1070,1070,Other vision loss,,,pending_verification
+loss,ghe,cause,xmart,1080,1080,Other hearing loss,,,pending_verification
+loss,gho,indicator,legacy,GDO_q14x2_4,GDO_q14x2_4,Existence of dementia-friendly initiative with assistive technology for loss of capacity,,,pending_verification
+loss,gho,indicator,xmart,TB_pcs_socialeffect_prct,TB_pcs_socialeffect_prct,"Percent of TB-affected households experiencing social and economic consequences including food insecurity, divorce, job loss, interrupted schooling, social exclusion and any of them.",,,pending_verification
+loss,sdg,indicator,unsdg,1.5.2,1.5.2,Direct economic loss attributed to disasters in relation to global gross domestic product (GDP),,,pending_verification
+loss,sdg,indicator,unsdg,11.5.2,11.5.2,Direct economic loss attributed to disasters in relation to global gross domestic product (GDP),,,pending_verification
+loss,sdg,indicator,unsdg,12.3.1,12.3.1,(a) Food loss index and (b) food waste index,,,pending_verification
+loss,sdg,series,unsdg,AG_FLS_INDEX,12.3.1,Global food loss index,,,pending_verification
+loss,sdg,series,unsdg,AG_FLS_PCT,12.3.1,Food loss percentage (%),,,pending_verification
+loss,sdg,series,unsdg,VC_DSR_AGLH,1.5.2,Direct agriculture loss attributed to disasters (current United States dollars),,,pending_verification
+loss,sdg,series,unsdg,VC_DSR_AGLH,11.5.2,Direct agriculture loss attributed to disasters (current United States dollars),,,pending_verification
+loss,sdg,series,unsdg,VC_DSR_CHLN,1.5.2,Direct economic loss to cultural heritage damaged or destroyed attributed to disasters (millions of current United States dollars),,,pending_verification
+loss,sdg,series,unsdg,VC_DSR_CHLN,11.5.2,Direct economic loss to cultural heritage damaged or destroyed attributed to disasters (millions of current United States dollars),,,pending_verification
+loss,sdg,series,unsdg,VC_DSR_CILN,1.5.2,Direct economic loss resulting from damaged or destroyed critical infrastructure attributed to disasters (current United States dollars),,,pending_verification
+loss,sdg,series,unsdg,VC_DSR_CILN,11.5.2,Direct economic loss resulting from damaged or destroyed critical infrastructure attributed to disasters (current United States dollars),,,pending_verification
+loss,sdg,series,unsdg,VC_DSR_DDPA,1.5.2,Direct economic loss to other damaged or destroyed productive assets attributed to disasters (current United States dollars),,,pending_verification
+loss,sdg,series,unsdg,VC_DSR_DDPA,11.5.2,Direct economic loss to other damaged or destroyed productive assets attributed to disasters (current United States dollars),,,pending_verification
+loss,sdg,series,unsdg,VC_DSR_GDPLS,1.5.2,Direct economic loss attributed to disasters (current United States dollars),,,pending_verification
+loss,sdg,series,unsdg,VC_DSR_GDPLS,11.5.2,Direct economic loss attributed to disasters (current United States dollars),,,pending_verification
+loss,sdg,series,unsdg,VC_DSR_HOLH,1.5.2,Direct economic loss in the housing sector attributed to disasters (current United States dollars),,,pending_verification
+loss,sdg,series,unsdg,VC_DSR_HOLH,11.5.2,Direct economic loss in the housing sector attributed to disasters (current United States dollars),,,pending_verification
+loss,sdg,series,unsdg,VC_DSR_LSGP,1.5.2,Direct economic loss attributed to disasters relative to GDP (%),,,pending_verification
+loss,sdg,series,unsdg,VC_DSR_LSGP,11.5.2,Direct economic loss attributed to disasters relative to GDP (%),,,pending_verification
+losses,gho,indicator,legacy,ORALHEALTH_PRODLOSS_ORALDISEASES,ORALHEALTH_PRODLOSS_ORALDISEASES,Total productivity losses due to 5 oral diseases in million (US$),,,pending_verification
+lost,ghe,measure,xmart,yll,yll,Years of life lost,,,pending_verification
+lost,gho,indicator,xmart,AGE_YLD,AGE_YLD,Years of healthy life lost due to disability (YLD),,,pending_verification
+lost,gho,indicator,legacy,FOODBORNE_YLL,FOODBORNE_YLL,Foodborne years of life lost,,,pending_verification
+lost,gho,indicator,legacy,FOODBORNE_YLL_100K,FOODBORNE_YLL_100K,Foodborne years of life lost per 100 000,,,pending_verification
+lost,gho,indicator,legacy,FOODBORNE_YLL_100K_GE5,FOODBORNE_YLL_100K_GE5,"Foodborne years of life lost per 100 000, aged 5 years and above",,,pending_verification
+lost,gho,indicator,legacy,FOODBORNE_YLL_100K_LT5,FOODBORNE_YLL_100K_LT5,"Foodborne years of life lost per 100 000, aged less than 5 years",,,pending_verification
+lost,gho,indicator,legacy,FOODBORNE_YLL_100K_TOTAL,FOODBORNE_YLL_100K_TOTAL,"Foodborne years of life lost per 100 000, all ages",,,pending_verification
+lost,gho,indicator,legacy,FOODBORNE_YLL_CASE,FOODBORNE_YLL_CASE,Foodborne years of life lost per case,,,pending_verification
+lost,gho,indicator,legacy,FOODBORNE_YLL_CASE_GE5,FOODBORNE_YLL_CASE_GE5,"Foodborne years of life lost per case, aged 5 years and above",,,pending_verification
+lost,gho,indicator,legacy,FOODBORNE_YLL_CASE_LT5,FOODBORNE_YLL_CASE_LT5,"Foodborne years of life lost per case, aged less than 5 years",,,pending_verification
+lost,gho,indicator,legacy,FOODBORNE_YLL_CASE_TOTAL,FOODBORNE_YLL_CASE_TOTAL,"Foodborne years of life lost per case, all ages",,,pending_verification
+lost,gho,indicator,legacy,FOODBORNE_YLL_GE5,FOODBORNE_YLL_GE5,"Foodborne years of life lost, aged 5 years and above",,,pending_verification
+lost,gho,indicator,legacy,FOODBORNE_YLL_LT5,FOODBORNE_YLL_LT5,"Foodborne years of life lost, aged less than 5 years",,,pending_verification
+lost,gho,indicator,legacy,FOODBORNE_YLL_TOTAL,FOODBORNE_YLL_TOTAL,"Foodborne years of life lost, all ages",,,pending_verification
+lost,gho,indicator,legacy,GHE_YLDNUM,GHE_YLDNUM,Years of healthy life lost due to disability (YLDs),,,pending_verification
+lost,gho,indicator,legacy,GHE_YLDRATE,GHE_YLDRATE,Years of healthy life lost due to disability (YLDs) (per 100 000 population),,,pending_verification
+lost,gho,indicator,legacy,GHE_YLLNUM,GHE_YLLNUM,Years of life lost from mortality (YLLs),,,pending_verification
+lost,gho,indicator,legacy,GHE_YLLRATE,GHE_YLLRATE,Years of life lost from mortality (YLLs) (per 100 000 population),,,pending_verification
+lost,gho,indicator,legacy,HAZARD_YLL_GE5,HAZARD_YLL_GE5,"Years of life lost caused by hazards, aged 5 years and above",,,pending_verification
+lost,gho,indicator,legacy,HAZARD_YLL_LT5,HAZARD_YLL_LT5,"Years of life lost caused by hazards, aged less than 5 years",,,pending_verification
+lost,gho,indicator,legacy,HAZARD_YLL_TOTAL,HAZARD_YLL_TOTAL,"Years of life lost caused by hazards, all ages",,,pending_verification
+lost,gho,indicator,legacy,LEPTO_YLD,LEPTO_YLD,Years of healthy life lost to disability (YLDs) due to leptospirosis,,,pending_verification
+lost,gho,indicator,legacy,LEPTO_YLD100K,LEPTO_YLD100K,Years of healthy life lost to disability (YLDs) (per 100 000 population) due to leptospirosis,,,pending_verification
+lost,gho,indicator,legacy,LEPTO_YLL,LEPTO_YLL,Years of life lost (YLLs) due to leptospirosis,,,pending_verification
+lost,gho,indicator,legacy,LEPTO_YLL100K,LEPTO_YLL100K,Years of life lost (YLLs) (per 100 000 population) due to leptospirosis,,,pending_verification
+lost,gho,indicator,legacy,SA_0000001740,SA_0000001740,Alcohol-attributable Years of Life Lost (YLL) score,,,pending_verification
+lost,gho,indicator,legacy,SA_0000001740_ARCHIVED,SA_0000001740_ARCHIVED,Alcohol-attributable Years of Life Lost (YLL) score,,,pending_verification

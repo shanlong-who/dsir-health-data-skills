@@ -1,0 +1,56 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+risk,gho,indicator,legacy,NCD_CCS_BP_SVY,NCD_CCS_BP_SVY,"Has conducted a recent, national adult risk factor survey covering raised blood pressure/hypertension",,,pending_verification
+risk,gho,indicator,legacy,NCD_CCS_CHOL_SVY,NCD_CCS_CHOL_SVY,"Has conducted a recent, national adult risk factor survey covering raised total cholesterol",,,pending_verification
+risk,gho,indicator,legacy,NCD_CCS_DIAB_SVY,NCD_CCS_DIAB_SVY,"Has conducted a recent, national adult risk factor survey covering raised blood glucose/diabetes",,,pending_verification
+risk,gho,indicator,legacy,NCD_CCS_DIET_SVY,NCD_CCS_DIET_SVY,"Has conducted a recent, national adult risk factor survey covering unhealthy diet",,,pending_verification
+risk,gho,indicator,legacy,NCD_CCS_OVWT_SVY,NCD_CCS_OVWT_SVY,"Has conducted a recent, national adult risk factor survey covering overweight and obesity",,,pending_verification
+risk,gho,indicator,legacy,NCD_CCS_PA_SVY,NCD_CCS_PA_SVY,"Has conducted a recent, national adult risk factor survey covering physical inactivity",,,pending_verification
+risk,gho,indicator,legacy,NCD_CCS_SALT_SVY,NCD_CCS_SALT_SVY,"Has conducted a recent, national adult risk factor survey covering salt/sodium intake",,,pending_verification
+risk,gho,indicator,legacy,NCD_CCS_TOB_SVY,NCD_CCS_TOB_SVY,"Has conducted a recent, national adult risk factor survey covering tobacco use",,,pending_verification
+risk,gho,indicator,legacy,NCD_CCS_integNCDplan,NCD_CCS_integNCDplan,"Existence of an operational, multisectoral national NCD policy, strategy or action plan that integrates several NCDs and their risk factors",,,pending_verification
+risk,gho,indicator,legacy,NCD_CCS_riskstrat,NCD_CCS_riskstrat,Availability of cardiovascular risk stratification in 50% or more primary health care facilities,,,pending_verification
+risk,gho,indicator,legacy,OCC_1,OCC_1,Occupational risk factors attributable deaths,,,pending_verification
+risk,gho,indicator,legacy,OCC_2,OCC_2,Occupational risk factors attributable DALYs ('000),,,pending_verification
+risk,gho,indicator,legacy,OCC_3,OCC_3,Occupational risk factors attributable deaths per 100'000 capita,,,pending_verification
+risk,gho,indicator,legacy,OCC_4,OCC_4,Occupational risk factors attributable DALYs per 100'000 capita,,,pending_verification
+risk,gho,indicator,legacy,RADON_Q801,RADON_Q801,Existence of national radon risk communication strategy,,,pending_verification
+risk,gho,indicator,legacy,SDGMALARIA,SDGMALARIA,Malaria incidence (per 1 000 population at risk),,,pending_verification
+risk,gho,indicator,xmart,TB_drs_risk_factors_or,TB_drs_risk_factors_or,"Risk factors associated with RR/MDR-TB, including treatment history, age, HIV status and sex",,,pending_verification
+risk,gho,indicator,xmart,TB_e_attr_risk_num,TB_e_attr_risk_num,TB_e_attr_risk_num,,,pending_verification
+risk,gho,indicator,xmart,TB_is_risk_factors_or,TB_is_risk_factors_or,"Risk factors associated with under-reporting, including age, HIV status, sex, site of disease, bacteriological confirmation and type of provider",,,pending_verification
+risk,gho,indicator,xmart,TB_pcs_risk_factors_or,TB_pcs_risk_factors_or,Risk factors associated with facing costs >20% of household income or expenditure due to TB,,,pending_verification
+risk,sdg,indicator,unsdg,1.5.3,1.5.3,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015-2030,,,pending_verification
+risk,sdg,indicator,unsdg,1.5.4,1.5.4,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,,,pending_verification
+risk,sdg,indicator,unsdg,11.b.1,11.b.1,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015-2030,,,pending_verification
+risk,sdg,indicator,unsdg,11.b.2,11.b.2,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,,,pending_verification
+risk,sdg,indicator,unsdg,13.1.2,13.1.2,Number of countries that adopt and implement national disaster risk reduction strategies in line with the Sendai Framework for Disaster Risk Reduction 2015-2030,,,pending_verification
+risk,sdg,indicator,unsdg,13.1.3,13.1.3,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies,,,pending_verification
+risk,sdg,indicator,unsdg,2.5.2,2.5.2,Proportion of local and transboundary breeds classified as being at risk of extinction,,,pending_verification
+risk,sdg,series,unsdg,AG_LND_RMM,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of risk mitigation mechanisms (%),,,pending_verification
+risk,sdg,series,unsdg,ER_RSK_LBREDS,2.5.2,Proportion of local breeds classified as being at risk of extinction as a share of local breeds with known level of extinction risk (%),,,pending_verification
+risk,sdg,series,unsdg,ER_RSK_TRBBREDS,2.5.2,Proportion of transboundary breeds classified as being at risk of extinction as a share of local breeds with known level of extinction risk (%),,,pending_verification
+risk,sdg,series,unsdg,ER_UNK_LBREDN,2.5.2,Number of local breeds with unknown risk status (number),,,pending_verification
+risk,sdg,series,unsdg,ER_UNK_TRBBREDN,2.5.2,Number of transboundary breeds with unknown risk status (number),,,pending_verification
+risk,sdg,series,unsdg,FI_FSI_FSKRTC,10.5.1,Regulatory Tier 1 capital to risk-weighted assets (%),,,pending_verification
+risk,sdg,series,unsdg,SG_DSR_SILS,1.5.4,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies (%),,,pending_verification
+risk,sdg,series,unsdg,SG_DSR_SILS,11.b.2,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies (%),,,pending_verification
+risk,sdg,series,unsdg,SG_DSR_SILS,13.1.3,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies (%),,,pending_verification
+risk,sdg,series,unsdg,SH_STA_MALR,3.3.3,"Malaria incidence per 1,000 population at risk (per 1,000 population)",sdg_malaria,sdg_malaria,published
+risks,gho,indicator,xmart,2019_OH_6.1,2019_OH_6.1,Raising awareness and understanding of AMR risks and response,,,pending_verification
+risks,gho,indicator,xmart,2021_EV_10.a,2021_EV_10.a,Has a national assessment of risks for residues of antimicrobial compounds and antimicrobial resistant pathogens in the environment been conducted?,,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.1,2022_EV_6.2.1,"Are there legislation and/or regulation and policies to mitigate risks? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.10,2022_EV_6.2.10,"Are there legislation and/or regulation and policies to mitigate risks? [Runoff and solid waste from slaughterhouses (abattoirs), traditional markets and food processing plants.*]",,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.11,2022_EV_6.2.11,Are there legislation and/or regulation and policies to mitigate risks? [Liquid and solid waste from intensive terrestrial animal production prior to use in agriculture],,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.12,2022_EV_6.2.12,Are there legislation and/or regulation and policies to mitigate risks? [Liquid and solid waste from intensive aquatic animal production prior to use in agriculture],,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.13,2022_EV_6.2.13,Are there legislation and/or regulation and policies to mitigate risks? [Human solid waste that may be used for agricultural purposes],,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.14,2022_EV_6.2.14,"Are there legislation and/or regulation and policies to mitigate risks? [Overspray, drift, and leaching following pesticide applications ]",,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.15,2022_EV_6.2.15,"Are there legislation and/or regulation and policies to mitigate risks? [Dust, drift, and leaching following fertilizer applications]",,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.16,2022_EV_6.2.16,"Are there legislation and/or regulation and policies to mitigate risks? [Transnational and intercontinental transport and movement of food, goods, live animals and people ]",,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.17,2022_EV_6.2.17,"Are there legislation and/or regulation and policies to mitigate risks? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.2,2022_EV_6.2.2,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.3,2022_EV_6.2.3,Are there legislation and/or regulation and policies to mitigate risks? [Management of solid clinical waste from health facilities to be destroyed by incineration. ],,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.4,2022_EV_6.2.4,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.5,2022_EV_6.2.5,"Are there legislation and/or regulation and policies to mitigate risks? [Disposal of medicines, antimicrobial agents (unused, left-over product and/or also product containers) for animal use]",,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.6,2022_EV_6.2.6,Are there legislation and/or regulation and policies to mitigate risks? [Discharges from intensive terrestrial animal production (liquid and/or solid waste)],,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.7,2022_EV_6.2.7,Are there legislation and/or regulation and policies to mitigate risks? [Discharges from intensive aquatic animal production (liquid and solid waste)],,,pending_verification
+risks,gho,indicator,xmart,2022_EV_6.2.8,2022_EV_6.2.8,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from manufacturing sites for antimicrobial agents (either as Active Pharmaceutical Ingredient (API) or finished products). ],,,pending_verification

@@ -1,0 +1,61 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+transport,sdg,indicator,unsdg,11.2.1,11.2.1,"Proportion of population that has convenient access to public transport, by sex, age and persons with disabilities",,,pending_verification
+transport,sdg,indicator,unsdg,9.1.2,9.1.2,"Passenger and freight volumes, by mode of transport",,,pending_verification
+transport,sdg,series,unsdg,IS_RDP_FRGVOL,9.1.2,"Freight volume, by mode of transport (tonne kilometres)",,,pending_verification
+transport,sdg,series,unsdg,IS_RDP_LULFRG,9.1.2,"Freight loaded and unloaded, maritime transport (metric tons)",,,pending_verification
+transport,sdg,series,unsdg,IS_RDP_PFVOL,9.1.2,"Passenger volume (passenger kilometres), by mode of transport",,,pending_verification
+transport,sdg,series,unsdg,IS_RDP_PORFVOL,9.1.2,"Container port traffic, maritime transport (twenty-foot equivalent units - TEUs)",,,pending_verification
+transport,sdg,series,unsdg,SP_TRN_PUBL,11.2.1,Proportion of population that has convenient access to public transport (%),,,pending_verification
+transportation,gho,indicator,legacy,GDO_q14x2_2,GDO_q14x2_2,Existence of dementia-friendly initiative to improve accessibility of public transportation,,,pending_verification
+transported,gho,indicator,xmart,TB_dno_dist_km,TB_dno_dist_km,80% of samples referred for mWRD diagnostic testing (excluding on-site testing) were transported within a distance of,,,pending_verification
+trauma,ghe,cause,xmart,510,510,Birth asphyxia and birth trauma,,,pending_verification
+travel,gho,indicator,xmart,ASSISTIVETECH_TRAVELDISTANCEAT,ASSISTIVETECH_TRAVELDISTANCEAT,Travel distance to obtain assistive products (%),,,pending_verification
+travel,gho,indicator,legacy,ASSISTIVETECH_TRAVELDISTANCEAT,ASSISTIVETECH_TRAVELDISTANCEAT,Travel distance to obtain assistive products (%),,,pending_verification
+travel,gho,indicator,xmart,TB_dno_pop_os_dx_1h_prct,TB_dno_pop_os_dx_1h_prct,% pop within 1 hour travel time from HF on-site dx,,,pending_verification
+travel,gho,indicator,xmart,TB_dno_rdx_dist_min,TB_dno_rdx_dist_min,Number of health facilities within [0-15min] travel time of a mWRD testing site,,,pending_verification
+travellers,gho,indicator,legacy,R_admin_duty_free_limited,R_admin_duty_free_limited,Tax administration: Bans or limits on duty free imports by travellers,,,pending_verification
+treat,gho,indicator,legacy,ORALHEALTH_AVAILABILITY_RESTORATIVE,ORALHEALTH_AVAILABILITY_RESTORATIVE,Oral health: Basic restorative dental procedures to treat existing dental decay,,,pending_verification
+treated,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_ANC_PERCENT,HEPATITIS_HBV_TREATMENT_ANC_PERCENT,Eligible women attending antenatal care who were treated for HBV,,,pending_verification
+treated,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_HIV_PERCENT,HEPATITIS_HCV_TREATMENT_HIV_PERCENT,People living with HIV treated for chronic hepatitis C infection (percent),,,pending_verification
+treated,gho,indicator,legacy,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,HEPATITIS_HCV_TREATMENT_PWID_PERCENT,"People living with HIV who inject drugs, treated for chronic hepatitis C infection (percent)",,,pending_verification
+treated,gho,indicator,xmart,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+treated,gho,indicator,legacy,MALARIA_1STLINE_TREATED,MALARIA_1STLINE_TREATED,Number of malaria cases treated with any first  line tx courses (including artemisinin-based combination therapies (ACTs)),,,pending_verification
+treated,gho,indicator,xmart,MALARIA_ACT_TREATED,MALARIA_ACT_TREATED,Number of malaria cases treated with artemisinin-based combination therapies (ACTs),,,pending_verification
+treated,gho,indicator,legacy,MALARIA_ACT_TREATED,MALARIA_ACT_TREATED,Number of malaria cases treated with artemisinin-based combination therapies (ACTs),,,pending_verification
+treated,gho,indicator,xmart,MALARIA_HOUSEHOLDITNIRS,MALARIA_HOUSEHOLDITNIRS,Proportion of households with at least one insecticide-treated net (ITN) for every 2 people and/or sprayed by indoor residual spray (IRS) within the last 12 months,,,pending_verification
+treated,gho,indicator,xmart,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+treated,gho,indicator,legacy,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+treated,gho,indicator,legacy,MALARIA_ITN_USE,MALARIA_ITN_USE,Malaria ITN use: Population in malaria-endemic areas who slept under an insecticide-treated bed net (ITN) the previous night (%),,,pending_verification
+treated,gho,indicator,legacy,MDG_0000000013,MDG_0000000013,Children aged <5 years sleeping under insecticide-treated nets (%),,,pending_verification
+treated,gho,indicator,xmart,MN_PW_SUIT,MN_PW_SUIT,Proportion of pregnant women aged 15-49 years old who slept under an insecticide-treated net the previous night,,,pending_verification
+treated,gho,indicator,legacy,NTD_ONCTREAT,NTD_ONCTREAT,Reported number of individuals treated for onchocerciasis,,,pending_verification
+treated,gho,indicator,legacy,TB_c_dst_rlt_ret_pct,TB_c_dst_rlt_ret_pct,Previously treated cases tested for RR-/MDR-TB (%),,,pending_verification
+treated,gho,indicator,legacy,TB_c_ret_tsr,TB_c_ret_tsr,Tuberculosis treatment success rate: previously treated TB cases (%),,,pending_verification
+treated,gho,indicator,xmart,TB_drs_rr_prct,TB_drs_rr_prct,Prevalence of rifampicin resistance among new and retreated treated pulmonary TB cases (95%CI),,,pending_verification
+treated,gho,indicator,xmart,TB_outcome_newrel_prct,TB_outcome_newrel_prct,Treatment success rate among people diagnosed with a new episode of TB and treated for drug-susceptible TB,,,pending_verification
+treated,gho,indicator,legacy,TB_ret_nrel,TB_ret_nrel,"Previously treated cases, excluding relapse",,,pending_verification
+treated,gho,indicator,xmart,WCAH_U5ITMN,WCAH_U5ITMN,Proportion of children under five years of age who slept under an insecticide-treated mosquito net,,,pending_verification
+treated,gho,indicator,xmart,WSH_DOMESTIC_WASTE_SAFELY_TREATED,WSH_DOMESTIC_WASTE_SAFELY_TREATED,Proportion of safely treated domestic wastewater flows (%),,,pending_verification
+treated,gho,indicator,legacy,WSH_DOMESTIC_WASTE_SAFELY_TREATED,WSH_DOMESTIC_WASTE_SAFELY_TREATED,SDG 6.3.1 Proportion of safely treated domestic wastewater flows (%),,,pending_verification
+treated,gho,indicator,legacy,itnch,itnch,Children aged < 5 years sleeping under insecticide-treated nets (%),,,pending_verification
+treated,gho,indicator,legacy,itnwm,itnwm,Pregnant women sleeping under insecticide-treated nets (%),,,pending_verification
+treated,sdg,indicator,unsdg,12.4.2,12.4.2,"(a) Hazardous waste generated per capita; and (b) proportion of hazardous waste treated, by type of treatment",,,pending_verification
+treated,sdg,indicator,unsdg,6.3.1,6.3.1,Proportion of domestic and industrial wastewater flows safely treated,,,pending_verification
+treated,sdg,series,unsdg,EN_HAZ_TREATV,12.4.2,"Hazardous waste treated, by type of treatment (Tonnes)",,,pending_verification
+treated,sdg,series,unsdg,EN_HAZ_TRTDISR,12.4.2,Proportion of hazardous waste treated or disposed (%),,,pending_verification
+treated,sdg,series,unsdg,EN_HAZ_TRTDISV,12.4.2,Hazardous waste treated or disposed (Tonnes),,,pending_verification
+treated,sdg,series,unsdg,EN_MWT_TREATR,12.4.2,"Proportion of municipal waste treated, by type of treatment (%)",,,pending_verification
+treated,sdg,series,unsdg,EN_MWT_TREATV,12.4.2,Municipal waste treated by type of treatment (Tonnes),,,pending_verification
+treated,sdg,series,unsdg,EN_WWT_TREAT,6.3.1,Total wastewater treated (million m3/year),,,pending_verification
+treated,sdg,series,unsdg,EN_WWT_TREATR,6.3.1,"Proportion of wastewater treated, by activity and location (%)",,,pending_verification
+treated,sdg,series,unsdg,EN_WWT_TREATR_SF,6.3.1,"Proportion of wastewater safely treated, by activity and location (%)",,,pending_verification
+treated,sdg,series,unsdg,EN_WWT_TREAT_SF,6.3.1,Total wastewater safely treated (million m3/year),,,pending_verification
+treated,sdg,series,unsdg,EN_WWT_WWDS,6.3.1,Proportion of safely treated domestic wastewater flows (%),,,pending_verification
+treatment,gho,indicator,xmart,2022_EV_6.1.1,2022_EV_6.1.1,"Have risk assessments been conducted? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+treatment,gho,indicator,xmart,2022_EV_6.1.17,2022_EV_6.1.17,"Have risk assessments been conducted? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+treatment,gho,indicator,xmart,2022_EV_6.2.1,2022_EV_6.2.1,"Are there legislation and/or regulation and policies to mitigate risks? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+treatment,gho,indicator,xmart,2022_EV_6.2.17,2022_EV_6.2.17,"Are there legislation and/or regulation and policies to mitigate risks? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+treatment,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+treatment,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+treatment,gho,indicator,xmart,CC_22_g,CC_22_g,Testing and treatment for sexually transmitted infections provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+treatment,gho,indicator,xmart,CH_17,CH_17,Recommended treatment for diarrhoea with dehydration,,,pending_verification

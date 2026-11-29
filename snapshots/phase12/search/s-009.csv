@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+sales,gho,indicator,legacy,SA_0000001534,SA_0000001534,On-premise sales restrictions on outlet density,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001534_ARCHIVED,SA_0000001534_ARCHIVED,On-premise sales restrictions on outlet density,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001535,SA_0000001535,On-premise sales restrictions at specific events,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001535_ARCHIVED,SA_0000001535_ARCHIVED,On-premise sales restrictions at specific events,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001536,SA_0000001536,On-premise sales restrictions to intoxicated persons,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001536_ARCHIVED,SA_0000001536_ARCHIVED,On-premise sales restrictions to intoxicated persons,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001539,SA_0000001539,"Restrictions on sales promotion from producers (parties, events)",,,pending_verification
+sales,gho,indicator,legacy,SA_0000001539_ARCHIVED,SA_0000001539_ARCHIVED,"Restrictions on sales promotion from producers (parties, events)",,,pending_verification
+sales,gho,indicator,legacy,SA_0000001540,SA_0000001540,Restrictions on sales promotion from retailers (sales below cost),,,pending_verification
+sales,gho,indicator,legacy,SA_0000001540_ARCHIVED,SA_0000001540_ARCHIVED,Restrictions on sales promotion from retailers (sales below cost),,,pending_verification
+sales,gho,indicator,legacy,SA_0000001541,SA_0000001541,Restrictions on sales promotion from owners of pubs and bars (alcohol for free),,,pending_verification
+sales,gho,indicator,legacy,SA_0000001541_ARCHIVED,SA_0000001541_ARCHIVED,Restrictions on sales promotion from owners of pubs and bars (alcohol for free),,,pending_verification
+sales,gho,indicator,legacy,SA_0000001543,SA_0000001543,Government monopoly on retail sales,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001543_ARCHIVED,SA_0000001543_ARCHIVED,Government monopoly on retail sales,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001545,SA_0000001545,Licence required for retail sales,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001545_ARCHIVED,SA_0000001545_ARCHIVED,Licence required for retail sales,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001678,SA_0000001678,Sales of beer in 1000s hectolitres,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001682,SA_0000001682,Perceived trend in sales,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001684,SA_0000001684,Sales of wine in 1000s hectolitres,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001685,SA_0000001685,Sales of spirits in 1000s hectolitres,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001699,SA_0000001699,Age limits off-premise sales,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001699_ARCHIVED,SA_0000001699_ARCHIVED,Age limits off-premise sales,,,pending_verification
+sales,gho,indicator,legacy,SA_0000001792,SA_0000001792,National legislation to prevent illegal alcohol sales,,,pending_verification
+sales,gho,indicator,legacy,SCSUD_MEDNUM,SCSUD_MEDNUM,"Substance use disorders service coverage, medicine quantitative data on the number of prescriptions/sales is available",,,pending_verification
+sales,gho,indicator,legacy,TAXBEV_VATSALES,TAXBEV_VATSALES,Value-added/sales tax on beverages (%),,,pending_verification
+sales,gho,indicator,legacy,TAXBEV_VATSPECIAL_YN,TAXBEV_VATSPECIAL_YN,Special VAT (or sales tax) rate on non-alcoholic beverages (different from the standard VAT rate),,,pending_verification
+salmonella,gho,indicator,xmart,2022_AH_4.7.1.b,2022_AH_4.7.1.b,AMR surveillance is routinely undertaken in live terrestrial animals for the following categories: [Zoonotic pathogenic bacteria (e.g. Salmonella spp. in terrestrial animals.],,,pending_verification
+salt,gho,indicator,legacy,NCD_CCS_FOOD_TAX,NCD_CCS_FOOD_TAX,"Existence of tax on foods high in fat, sugars or salt",,,pending_verification
+salt,gho,indicator,legacy,NCD_CCS_SALT_SVY,NCD_CCS_SALT_SVY,"Has conducted a recent, national adult risk factor survey covering salt/sodium intake",,,pending_verification
+salt,gho,indicator,legacy,NCD_CCS_SALT_TARGET,NCD_CCS_SALT_TARGET,Existence of a national target on salt,,,pending_verification
+salt,gho,indicator,legacy,NCD_CCS_SaltPol,NCD_CCS_SaltPol,Existence of any policies to reduce population salt consumption,,,pending_verification
+salts,gho,indicator,xmart,TECI_ORS,TECI_ORS,Proportion of children under five years old with diarrhoea receiving oral rehydration salts,,,pending_verification
+salts,gho,indicator,xmart,TECI_ORSZINC,TECI_ORSZINC,Proportion of children under five years old with diarrhoea receiving oral rehydration salts and Zinc,,,pending_verification
+salts,gho,indicator,legacy,ors,ors,Children aged < 5 years with diarrhoea receiving oral rehydration salts (%),,,pending_verification
+same,gho,indicator,legacy,GOE_Q172,GOE_Q172,Which governs the sharing of digital data between health professionals in other health services in the same country through the use of an EHR,,,pending_verification
+same,gho,indicator,xmart,TB_is_e_dx_prct,TB_is_e_dx_prct,"Estimated proportion of people with TB who are diagnosed by public and private providers, but not notified to the NTP among estimated incident number of TB patients in the same period.Indicator name ​",,,pending_verification
+sample,sdg,series,unsdg,SH_BLD_ECOLI,3.d.2,"Percentage of bloodstream infection due to Escherichia coli resistant to 3rd-generation cephalosporin (e.g., ESBL- E. coli) among patients seeking care and whose blood sample is taken and tested (%)",,,pending_verification
+sample,sdg,series,unsdg,SH_BLD_MRSA,3.d.2,Percentage of bloodstream infection due to methicillin-resistant Staphylococcus aureus (MRSA) among patients seeking care and whose blood sample is taken and tested (%),,,pending_verification
+samples,gho,indicator,xmart,COVID_SC2_NEGATIVE,COVID_SC2_NEGATIVE,Number of SARS-CoV-2 negative samples,,,pending_verification
+samples,gho,indicator,xmart,COVID_SC2_POSITIVE,COVID_SC2_POSITIVE,Number of SARS-CoV-2 positive samples,,,pending_verification
+samples,gho,indicator,xmart,COVID_SC2_PROCESSED,COVID_SC2_PROCESSED,Number of SARS-CoV-2 processed samples,,,pending_verification
+samples,gho,indicator,xmart,TB_dno_dist_km,TB_dno_dist_km,80% of samples referred for mWRD diagnostic testing (excluding on-site testing) were transported within a distance of,,,pending_verification
+sampling,sdg,indicator,unsdg,14.3.1,14.3.1,Average marine acidity (pH) measured at agreed suite of representative sampling stations,,,pending_verification
+sampling,sdg,series,unsdg,ER_OAW_MNACD,14.3.1,Average marine acidity (pH) measured at agreed suite of representative sampling stations,,,pending_verification
+sanitation,gho,indicator,xmart,2022_EV_6.1.2,2022_EV_6.1.2,Have risk assessments been conducted? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+sanitation,gho,indicator,xmart,2022_EV_6.2.2,2022_EV_6.2.2,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+sanitation,gho,indicator,xmart,2022_OH_2.6.2,2022_OH_2.6.2,"[Water, Sanitation and Hygiene (WASH)] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+sanitation,gho,indicator,xmart,SDGODAWS,SDGODAWS,Amount of water and sanitation related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+sanitation,gho,indicator,legacy,SDGODAWS,SDGODAWS,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan (constant 2024 US$ millions),,,pending_verification
+sanitation,gho,indicator,xmart,WAS_ISF,WAS_ISF,Proportion of population using improved sanitation facilities (excluding shared),,,pending_verification
+sanitation,gho,indicator,legacy,WSH_10,WSH_10,"Number of diarrhoea deaths from inadequate water, sanitation and hygiene",,,pending_verification
+sanitation,gho,indicator,legacy,WSH_10_SAN,WSH_10_SAN,Number of diarrhoea deaths from inadequate sanitation,,,pending_verification
+sanitation,gho,indicator,legacy,WSH_2,WSH_2,"Water, sanitation and hygiene attributable deaths ('000) in children under 5 years",,,pending_verification
+sanitation,gho,indicator,legacy,WSH_20,WSH_20,"Attributable fraction of diarrhoea to inadequate water, sanitation and hygiene",,,pending_verification
+sanitation,gho,indicator,legacy,WSH_20_SAN,WSH_20_SAN,Attributable fraction of diarrhoea to inadequate sanitation,,,pending_verification
+sanitation,gho,indicator,legacy,WSH_3,WSH_3,"Water, sanitation and hygiene attributable deaths per 100'000 capita",,,pending_verification
+sanitation,gho,indicator,legacy,WSH_30,WSH_30,"Number of diarrhoea DALYs from inadequate water, sanitation and hygiene",,,pending_verification
+sanitation,gho,indicator,legacy,WSH_30_SAN,WSH_30_SAN,Number of diarrhoea DALYs from inadequate sanitation,,,pending_verification
+sanitation,gho,indicator,legacy,WSH_4,WSH_4,"Water, sanitation and hygiene attributable deaths per 100'000 children under 5 years",,,pending_verification
+sanitation,gho,indicator,legacy,WSH_5,WSH_5,"Water, sanitation and hygiene attributable DALYs ('000)",,,pending_verification
+sanitation,gho,indicator,legacy,WSH_6,WSH_6,"Water, sanitation and hygiene attributable DALYs ('000) in children under 5 years",,,pending_verification
+sanitation,gho,indicator,legacy,WSH_7,WSH_7,"Water, sanitation and hygiene attributable DALYs per 100'000 capita",,,pending_verification
+sanitation,gho,indicator,legacy,WSH_8,WSH_8,"Water, sanitation and hygiene attributable DALYs per 100'000 children under 5 years",,,pending_verification
+sanitation,gho,indicator,xmart,WSH_SANITATION_BASIC,WSH_SANITATION_BASIC,Population using at least basic sanitation services (%) (SDG 6.2.1),,,pending_verification
+sanitation,gho,indicator,legacy,WSH_SANITATION_BASIC,WSH_SANITATION_BASIC,Population using at least basic sanitation services (%),,,pending_verification
+sanitation,gho,indicator,xmart,WSH_SANITATION_SAFELY_MANAGED,WSH_SANITATION_SAFELY_MANAGED,Proportion of population using safely managed sanitation services (%),,,pending_verification

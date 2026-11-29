@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+dac,sdg,series,unsdg,DC_ODA_LDCG,17.2.1,"Net official development assistance (ODA) to LDCs as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+dac,sdg,series,unsdg,DC_ODA_LDCS,17.2.1,"Net official development assistance (ODA) to LDCs from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+dac,sdg,series,unsdg,DC_ODA_LLDC,17.2.1,"Net official development assistance (ODA) to landlocked developing countries from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+dac,sdg,series,unsdg,DC_ODA_LLDCG,17.2.1,"Net official development assistance (ODA) to landlocked developing countries as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+dac,sdg,series,unsdg,DC_ODA_SIDS,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+dac,sdg,series,unsdg,DC_ODA_SIDSG,17.2.1,"Net official development assistance (ODA) to small island states (SIDS) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+dac,sdg,series,unsdg,DC_ODA_TOTG,17.2.1,"Net official development assistance (ODA) as a percentage of OECD-DAC donors' GNI, by donor countries (%)",,,pending_verification
+dac,sdg,series,unsdg,DC_ODA_TOTGGE,17.2.1,"Official development assistance (ODA) as a percentage of OECD-DAC donors' GNI on grant equivalent basis, by donor countries (%)",,,pending_verification
+dac,sdg,series,unsdg,DC_ODA_TOTL,17.2.1,"Net official development assistance (ODA) from OECD-DAC countries, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+dac,sdg,series,unsdg,DC_ODA_TOTLGE,17.2.1,"Official development assistance (ODA) from OECD-DAC countries on grant equivalent basis, by donor countries (millions of constant 2024 United States dollars)",,,pending_verification
+daily,gho,indicator,legacy,FINPROTECTION_IMP_NPRELPL_POP,FINPROTECTION_IMP_NPRELPL_POP,"Population pushed below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+daily,gho,indicator,legacy,FINPROTECTION_IMP_NP_REL_LEVEL_MILLION,FINPROTECTION_IMP_NP_REL_LEVEL_MILLION,"Total population pushed below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (millions, regional, global)",,,pending_verification
+daily,gho,indicator,legacy,FINPROTECTION_IMP_NP_REL_LEVEL_SH,FINPROTECTION_IMP_NP_REL_LEVEL_SH,"Total population pushed below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, regional, global)",,,pending_verification
+daily,gho,indicator,legacy,FINPROTECTION_IMP_PG_RELPL_STD,FINPROTECTION_IMP_PG_RELPL_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of a relative poverty line - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+daily,gho,indicator,legacy,FINPROTECTION_IMP_PRELPL_POP,FINPROTECTION_IMP_PRELPL_POP,"Population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+daily,gho,indicator,legacy,FINPROTECTION_IMP_PREL_LEVEL_MILLION,FINPROTECTION_IMP_PREL_LEVEL_MILLION,"Total population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (millions, regional, global)",,,pending_verification
+daily,gho,indicator,legacy,FINPROTECTION_IMP_PREL_LEVEL_SH,FINPROTECTION_IMP_PREL_LEVEL_SH,"Total population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, regional, global)",,,pending_verification
+daily,gho,indicator,legacy,GDO_q8x2_4,GDO_q8x2_4,Availability of activities of daily living support services in community for dementia,,,pending_verification
+daily,gho,indicator,legacy,GDO_q8x3_4,GDO_q8x3_4,"Accessibility of activities of daily living support services in community for dementia [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+daily,gho,indicator,legacy,GDO_q8x4_4,GDO_q8x4_4,"Majority provider of activities of daily living support services in community for dementia [public, private]",,,pending_verification
+daily,gho,indicator,legacy,GDO_q8x5_4,GDO_q8x5_4,Estimated number of people receiving activities of daily living support services in community for dementia,,,pending_verification
+daily,gho,indicator,legacy,M_Est_cig_daily,M_Est_cig_daily,Estimate of daily cigarette smoking prevalence (%),,,pending_verification
+daily,gho,indicator,legacy,M_Est_cig_daily_crude,M_Est_cig_daily_crude,"Daily cigarette smoking, crude adjusted",,,pending_verification
+daily,gho,indicator,legacy,M_Est_cig_daily_std,M_Est_cig_daily_std,Estimate of daily cigarette smoking prevalence (%) (age-standardized),,,pending_verification
+daily,gho,indicator,legacy,M_Est_smk_daily,M_Est_smk_daily,Estimate of daily tobacco smoking prevalence (%),,,pending_verification
+daily,gho,indicator,legacy,M_Est_smk_daily_std,M_Est_smk_daily_std,Estimate of daily tobacco smoking prevalence (%) (age-standardized),,,pending_verification
+daily,gho,indicator,legacy,M_Est_tob_daily,M_Est_tob_daily,Estimate of daily tobacco use prevalence (%),,,pending_verification
+daily,gho,indicator,legacy,M_Est_tob_daily_crude,M_Est_tob_daily_crude,"Daily tobacco smoking, crude adjusted",,,pending_verification
+daily,gho,indicator,legacy,M_Est_tob_daily_std,M_Est_tob_daily_std,Estimate of daily tobacco use prevalence (%) (age-standardized),,,pending_verification
+daily,gho,indicator,legacy,SA_0000001751,SA_0000001751,"Alcohol, average daily intake in grams among drinkers, three-year average",,,pending_verification
+daily,gho,indicator,legacy,SA_0000001751_ARCHIVED,SA_0000001751_ARCHIVED,"Alcohol, average daily intake in grams among drinkers with 95%CI",,,pending_verification
+daily,gho,indicator,legacy,SA_0000001845,SA_0000001845,"Average daily intake in grams of alcohol, population (15+)",,,pending_verification
+daily,gho,indicator,legacy,TOBACCO_0000000342,TOBACCO_0000000342,Daily users of any smokeless tobacco product (crude rate),,,pending_verification
+daily,gho,indicator,legacy,Yth_daily_cig_smoking,Yth_daily_cig_smoking,Prevalence of daily cigarette smoking among adolescents (%),,,pending_verification
+daily,gho,indicator,legacy,Yth_daily_e-cig,Yth_daily_e-cig,Prevalence of daily e-cigarette use among adolescents (%),,,pending_verification
+daily,gho,indicator,legacy,Yth_daily_smokeless,Yth_daily_smokeless,Prevalence of daily smokeless tobacco use among adolescents (%),,,pending_verification
+daily,gho,indicator,legacy,Yth_daily_tob_smoking,Yth_daily_tob_smoking,Prevalence of daily tobacco smoking among adolescents (%),,,pending_verification
+daily,gho,indicator,legacy,Yth_daily_tob_use,Yth_daily_tob_use,Prevalence of daily tobacco use among adolescents (%),,,pending_verification
+daly,ghe,measure,xmart,daly,daly,Disability-adjusted life years,,,pending_verification
+daly,ghe,selection,xmart,daly,1140,Stroke disability-adjusted life years,ghe_daly,,published
+daly,ghe,measure,xmart,daly_percent,daly_percent,Share of DALY,,,pending_verification
+daly,ghe,measure,xmart,daly_rate,daly_rate,DALY rate,,,pending_verification
+daly,gho,indicator,xmart,CH_DALY,CH_DALY,Disability-adjusted life year (DALY) estimates for 0-4 year olds,,,pending_verification
+daly_percent,ghe,measure,xmart,daly_percent,daly_percent,Share of DALY,,,pending_verification
+daly_rate,ghe,measure,xmart,daly_rate,daly_rate,DALY rate,,,pending_verification
+dalys,gho,indicator,xmart,AD_DALY_TOP20,AD_DALY_TOP20,Adolescent DALYs - top 20 causes (global and regions),,,pending_verification
+dalys,gho,indicator,xmart,AD_DALY_TOP5,AD_DALY_TOP5,Adolescent DALYs ranking - top 5 causes (country),,,pending_verification
+dalys,gho,indicator,legacy,AIR_10,AIR_10,Ambient air pollution attributable DALYs per 100'000 children under 5 years,,,pending_verification
+dalys,gho,indicator,xmart,AIR_15,AIR_15,Household air pollution attributable DALYs,,,pending_verification
+dalys,gho,indicator,legacy,AIR_15,AIR_15,Household air pollution attributable DALYs,,,pending_verification
+dalys,gho,indicator,legacy,AIR_16,AIR_16,Household air pollution attributable DALYs in children under 5 years,,,pending_verification
+dalys,gho,indicator,legacy,AIR_17,AIR_17,Household air pollution attributable DALYs (per 100 000 population),,,pending_verification
+dalys,gho,indicator,legacy,AIR_18,AIR_18,Household air pollution attributable DALYs per 100'000 children under 5 years,,,pending_verification
+dalys,gho,indicator,xmart,AIR_39,AIR_39,"Household air pollution attributable DALYs (per 100 000, age-standardized)",,,pending_verification
+dalys,gho,indicator,legacy,AIR_39,AIR_39,"Household air pollution attributable DALYs (per 100 000, age-standardized)",,,pending_verification
+dalys,gho,indicator,legacy,AIR_43,AIR_43,Ambient air pollution attributable DALYs,,,pending_verification
+dalys,gho,indicator,legacy,AIR_44,AIR_44,DALYs attributable to ambient air pollution (age-standardized),,,pending_verification
+dalys,gho,indicator,xmart,AIR_60,AIR_60,Household and ambient air pollution attributable DALYs,,,pending_verification
+dalys,gho,indicator,legacy,AIR_60,AIR_60,Household and ambient air pollution attributable DALYs,,,pending_verification
+dalys,gho,indicator,legacy,AIR_61,AIR_61,Household and ambient air pollution attributable DALYs (per 100 000 capita),,,pending_verification
+dalys,gho,indicator,xmart,AIR_62,AIR_62,"Household and ambient air pollution attributable DALYs (per 100 000 capita, age-standardized)",,,pending_verification
+dalys,gho,indicator,legacy,AIR_62,AIR_62,"Household and ambient air pollution attributable DALYs (per 100 000 capita, age-standardized)",,,pending_verification
+dalys,gho,indicator,legacy,AIR_63,AIR_63,Household and ambient air pollution attributable DALYs in children under 5 years ('000),,,pending_verification
+dalys,gho,indicator,xmart,AIR_7,AIR_7,Ambient air pollution attributable DALYs,,,pending_verification
+dalys,gho,indicator,legacy,AIR_7,AIR_7,Ambient air pollution attributable DALYs,,,pending_verification

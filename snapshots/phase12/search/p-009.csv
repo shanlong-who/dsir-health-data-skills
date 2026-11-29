@@ -1,0 +1,67 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+pension,gho,indicator,legacy,RSUD_28,RSUD_28,"Government benefits for drug use disorders, subsidy or disability pension",,,pending_verification
+pension,sdg,series,unsdg,SI_COV_PENSN,1.3.1,"[ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",,,pending_verification
+pensionable,sdg,series,unsdg,SI_COV_PENSN,1.3.1,"[ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",,,pending_verification
+people,gho,indicator,xmart,2022_EV_6.1.16,2022_EV_6.1.16,"Have risk assessments been conducted? [Transnational and intercontinental transport and movement of food, goods, live animals and people ]",,,pending_verification
+people,gho,indicator,xmart,2022_EV_6.2.16,2022_EV_6.2.16,"Are there legislation and/or regulation and policies to mitigate risks? [Transnational and intercontinental transport and movement of food, goods, live animals and people ]",,,pending_verification
+people,gho,indicator,xmart,AGE_ABUSE,AGE_ABUSE,Proportion of older people who experienced any type of abuse (SDG 16.1.3),,,pending_verification
+people,gho,indicator,xmart,AGE_ANEMIA,AGE_ANEMIA,Prevalence of anaemia in older people (SDG 2.2.3),,,pending_verification
+people,gho,indicator,xmart,AGE_BACKPAIN,AGE_BACKPAIN,Prevalence of lower back pain in older people,,,pending_verification
+people,gho,indicator,xmart,AGE_CITYFRIEND,AGE_CITYFRIEND,Proportion of older people living in age-friendly cities and communities,,,pending_verification
+people,gho,indicator,xmart,AGE_FALL,AGE_FALL,Incidence rate of falls in older people (per 100 000 population),,,pending_verification
+people,gho,indicator,xmart,AGE_GS_COMPASSESS,AGE_GS_COMPASSESS,Percentage of countries with national policies in place to support comprehensive assessments of the health and social care needs of older people,,,pending_verification
+people,gho,indicator,xmart,AGE_HEARING,AGE_HEARING,Prevalence of hearing impairments in older people,,,pending_verification
+people,gho,indicator,xmart,AGE_HEPB,AGE_HEPB,Incidence rate of acute hepatitis B in older people (per 100 000 population) (SDG 3.3.4),,,pending_verification
+people,gho,indicator,xmart,AGE_INSUFACT,AGE_INSUFACT,Prevalence of insufficient physical activity in older people aged 60 or over,,,pending_verification
+people,gho,indicator,xmart,AGE_LABOUR,AGE_LABOUR,Labour force participation rate by older people (65+ years) (SDG 8.5),,,pending_verification
+people,gho,indicator,xmart,AGE_MORT_ALL,AGE_MORT_ALL,All-cause mortality rate in older people (per 100 000 population),,,pending_verification
+people,gho,indicator,xmart,AGE_MORT_TOP10,AGE_MORT_TOP10,Mortality ranking in older people - top 10 causes (country),,,pending_verification
+people,gho,indicator,xmart,AGE_MORT_TOP20,AGE_MORT_TOP20,Mortality rate in older people - top 20 causes (global and regions),,,pending_verification
+people,gho,indicator,xmart,AGE_OVER60PCTRES,AGE_OVER60PCTRES,Percentage of older people aged 60 or over living in rural and urban areas,,,pending_verification
+people,gho,indicator,xmart,AGE_RESIDELTA,AGE_RESIDELTA,Percentage of older people receiving long-term care at a residential care facility and at home,,,pending_verification
+people,gho,indicator,xmart,AGE_SUICIDE,AGE_SUICIDE,Suicide mortality rate (per 100 000 population) among older people (SDG 3.4.2),,,pending_verification
+people,gho,indicator,xmart,AGE_TB,AGE_TB,Incidence rate of tuberculosis in older people (per 100 000 population) (SDG 3.3.2),,,pending_verification
+people,gho,indicator,xmart,AGE_VISION,AGE_VISION,Prevalence of vision impairments in older people,,,pending_verification
+people,gho,indicator,xmart,ASSISTIVETECH_Q02,ASSISTIVETECH_Q02,Coverage of people in need of assistive technology by legislation,,,pending_verification
+people,gho,indicator,legacy,ASSISTIVETECH_Q02,ASSISTIVETECH_Q02,Coverage of people in need of assistive technology by legislation,,,pending_verification
+people,gho,indicator,legacy,EQ_CONDOMUSE,EQ_CONDOMUSE,People who identify the use of condoms as a way to avoid AIDS (%),,,pending_verification
+people,gho,indicator,legacy,GDO_q10x2_1AVAIL,GDO_q10x2_1AVAIL,Availability of atleast one adult hygiene products for people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q10x2_HOSUE,GDO_q10x2_HOSUE,Availability of atleast one housing adjustment for people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q10x2_TECH,GDO_q10x2_TECH,Availability of atleast one assistive technology for people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q14x2_5,GDO_q14x2_5,Existence of dementia-friendly initiative supporting community places for older people,,,pending_verification
+people,gho,indicator,legacy,GDO_q16x1,GDO_q16x1,Routine monitoring of people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q16x1x1_1,GDO_q16x1x1_1,Data sources used to routinely monitor people with dementia (Clinical records),,,pending_verification
+people,gho,indicator,legacy,GDO_q16x1x1_2,GDO_q16x1x1_2,Data sources used to routinely monitor people with dementia (Household surveys),,,pending_verification
+people,gho,indicator,legacy,GDO_q16x1x1_3,GDO_q16x1x1_3,Data sources used to routinely monitor people with dementia (Administrative data),,,pending_verification
+people,gho,indicator,legacy,GDO_q16x1x1_4,GDO_q16x1x1_4,Data sources used to routinely monitor people with dementia (Facility survey or records),,,pending_verification
+people,gho,indicator,legacy,GDO_q16x1x1_other,GDO_q16x1x1_other,Data sources used to routinely monitor people with dementia (Other),,,pending_verification
+people,gho,indicator,legacy,GDO_q16x1x2_1,GDO_q16x1x2_1,Electronic availability of data sources used to routinely monitor people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q16x1x2_2,GDO_q16x1x2_2,Data used to routinely monitor people with dementia can be disaggregated,,,pending_verification
+people,gho,indicator,legacy,GDO_q16x2_1,GDO_q16x2_1,Availability of routine hospital admissions records for people with dementia for monitoring purposes,,,pending_verification
+people,gho,indicator,legacy,GDO_q16x2_2,GDO_q16x2_2,Availability of routine outpatient visit records for people with dementia for monitoring purposes,,,pending_verification
+people,gho,indicator,legacy,GDO_q16x2_3,GDO_q16x2_3,Availability of routine outpatient intervention and treatment records for people with dementia for monitoring purposes,,,pending_verification
+people,gho,indicator,legacy,GDO_q16x2_4,GDO_q16x2_4,Availability of routine pharmaceutical records for people with dementia for monitoring purposes,,,pending_verification
+people,gho,indicator,legacy,GDO_q16x2_5,GDO_q16x2_5,Availability of routine antipsychotic prescription records for people with dementia for monitoring purposes,,,pending_verification
+people,gho,indicator,legacy,GDO_q19x2,GDO_q19x2,Number of people with dementia involved in research routinely monitored,,,pending_verification
+people,gho,indicator,legacy,GDO_q3x2,GDO_q3x2,Existence of other laws that apply to the rights of people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q3x3a_1,GDO_q3x3a_1,Existence of legislation for supported decision making for people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q3x3a_2,GDO_q3x3a_2,Existence of legislation to file appeals protecting the rights of people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q3x3a_3,GDO_q3x3a_3,Existence of legislation to promote community-based services for people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q3x3a_4,GDO_q3x3a_4,Existence of legislation to promote monitoring of human rights conditions of people with dementia in facilities where they reside,,,pending_verification
+people,gho,indicator,legacy,GDO_q3x3b_1,GDO_q3x3b_1,Existence of legislation to end coercieve practices for people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q3x4_1,GDO_q3x4_1,Existence of legislation for advanced care directives for people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q3x4_2,GDO_q3x4_2,Existence of legislation to end discrimination against people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q3x4_3,GDO_q3x4_3,Existence of legislation to end discrimination against carers of people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q4x2_4,GDO_q4x2_4,Existence of standards/ guidelines/ protocols for other post-diagnostic supports of people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q4x2_5,GDO_q4x2_5,Existence of standards/ guidelines/ protocols for treatment and support of carers and families of people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q4x3x4_1,GDO_q4x3x4_1,"Existence of standards/ guidelines/ protocols for advance care directives, power of attorney or guardianship for people with dementia",,,pending_verification
+people,gho,indicator,legacy,GDO_q4x3x4_2,GDO_q4x3x4_2,Existence of standards/ guidelines/ protocols for palliative and end-of-life care for people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q4x3x4_3,GDO_q4x3x4_3,Existence of standards/ guidelines/ protocols of care in nursing & residential care facilities for people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q4x3x4_4,GDO_q4x3x4_4,Existence of standards/ guidelines/ protocols of care in hospital for people with dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q8x5_2,GDO_q8x5_2,Estimated number of people receiving behaviour and psychological management services in community for dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q8x5_3,GDO_q8x5_3,Estimated number of people receiving psychosocial and rehabilitation services in community for dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q8x5_4,GDO_q8x5_4,Estimated number of people receiving activities of daily living support services in community for dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q8x5_5,GDO_q8x5_5,Estimated number of people receiving palliative and end-of-life care services in community for dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q8x5_6,GDO_q8x5_6,Estimated number of people with dementia receiving social and financial protection for dementia,,,pending_verification
+people,gho,indicator,legacy,GDO_q9x2_4,GDO_q9x2_4,Estimated number of people with dementia living in residential long-term care,,,pending_verification
+people,gho,indicator,legacy,GDO_q9x5_2,GDO_q9x5_2,Estimated number of people with dementia receiving services at outpatient health centre,,,pending_verification

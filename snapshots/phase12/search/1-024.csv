@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+19,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS,Number of COVID-19 cases reported to WHO,,,pending_verification
+19,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_LAST_28DAYS_PER_100K,COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+19,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS,Number of COVID-19 cases reported to WHO,,,pending_verification
+19,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_LAST_7DAYS_PER_100K,COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+19,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS,Number of New COVID-19 cases (in the previous 28 days),,,pending_verification
+19,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,COVID_CASES_CONFIRMED_NEW_PREVIOUS_28DAYS_PER_100K,Number of New COVID-19 cases (in the previous 28 days per 100 000 population),,,pending_verification
+19,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_28DAYS,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_28DAYS,Percentage change in the new COVID-19 cases (in the last 28 days),,,pending_verification
+19,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS,Percentage change in the newly COVID-19 cases (in the last 7 days),,,pending_verification
+19,gho,indicator,xmart,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,COVID_CASES_CONFIRMED_PERCENT_CHANGE_LAST_7DAYS_PER_100K,Percentage change in number of COVID-19 cases last 7 days vs previous 7 days (per 100 000),,,pending_verification
+19,gho,indicator,xmart,COVID_CASES_COUNTRIES_REPORTING,COVID_CASES_COUNTRIES_REPORTING,Number of countries reporting COVID-19 case data to WHO (time series),,,pending_verification
+19,gho,indicator,xmart,COVID_DEATHS_COUNTRIES_REPORTING,COVID_DEATHS_COUNTRIES_REPORTING,Number of countries reporting COVID-19 death data to WHO (time series),,,pending_verification
+19,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE,COVID_DEATHS_CUMULATIVE,Number of COVID-19 deaths reported to WHO (cumulative total),,,pending_verification
+19,gho,indicator,xmart,COVID_DEATHS_CUMULATIVE_PER_100K,COVID_DEATHS_CUMULATIVE_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population (cumulative total),,,pending_verification
+19,gho,indicator,xmart,COVID_DEATHS_NEW,COVID_DEATHS_NEW,Number of COVID-19 deaths reported to WHO,,,pending_verification
+19,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK,COVID_DEATHS_NEW_EPIWEEK,Number of weekly COVID-19 deaths reported to WHO,,,pending_verification
+19,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK_PER_100K,COVID_DEATHS_NEW_EPIWEEK_PER_100K,Weekly COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+19,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_28DAYS,COVID_DEATHS_NEW_LAST_28DAYS,Number of COVID-19 deaths reported to WHO,,,pending_verification
+19,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+19,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_7DAYS,COVID_DEATHS_NEW_LAST_7DAYS,Number of COVID-19 deaths reported to WHO,,,pending_verification
+19,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+19,gho,indicator,xmart,COVID_DEATHS_NEW_PREVIOUS_28DAYS,COVID_DEATHS_NEW_PREVIOUS_28DAYS,Number of New COVID-19 deaths (in the previous 28 days),,,pending_verification
+19,gho,indicator,xmart,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+19,gho,indicator,xmart,COVID_DEATHS_PERCENT_CHANGE_LAST_28DAYS,COVID_DEATHS_PERCENT_CHANGE_LAST_28DAYS,Percentage change in COVID-19 deaths (in the last 28 days),,,pending_verification
+19,gho,indicator,xmart,COVID_DEATHS_PERCENT_CHANGE_LAST_7DAYS,COVID_DEATHS_PERCENT_CHANGE_LAST_7DAYS,Percentage change in COVID-19 deaths (in the last 7 days),,,pending_verification
+19,gho,indicator,xmart,COVID_VACCINE_FIRST_DATE,COVID_VACCINE_FIRST_DATE,Date of first COVID-19 vaccine product introduction,,,pending_verification
+19,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,Persons vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+19,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,Percentage of total population vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+19,gho,indicator,xmart,COVID_VACCINE_PERSONS_FULLY_VACCINATED,COVID_VACCINE_PERSONS_FULLY_VACCINATED,Persons vaccinated with a complete primary series of a COVID-19 vaccine,,,pending_verification
+19,gho,indicator,xmart,COVID_VACCINE_PERSONS_FULLY_VACCINATED_PERCENT,COVID_VACCINE_PERSONS_FULLY_VACCINATED_PERCENT,Percentage of total population vaccinated with a complete primary series of a COVID-19 vaccine,,,pending_verification
+19,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,Persons vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+19,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,Percentage of total population vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+19,gho,indicator,xmart,COVID_VACCINE_TOTAL_VACCINATIONS,COVID_VACCINE_TOTAL_VACCINATIONS,Total COVID-19 vaccine doses administered,,,pending_verification
+19,gho,indicator,xmart,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,Total COVID-19 vaccine doses administered per 100 population,,,pending_verification
+19,gho,indicator,xmart,DEATHADO,DEATHADO,Number of deaths among adolescents (10 to 19 years of age),,,pending_verification
+19,gho,indicator,legacy,DEATHADO,DEATHADO,Number of deaths among adolescents (10 to 19 years of age),,,pending_verification
+19,gho,indicator,legacy,MDG_0000000005_AGE1519,MDG_0000000005_AGE1519,"Contraceptive prevalence, among girls aged 15-19 (%)",,,pending_verification
+19,gho,indicator,legacy,MDG_0000000006_AGE1519,MDG_0000000006_AGE1519,"Unmet need for family planning, among girls aged 15-19 (%)",,,pending_verification
+19,gho,indicator,legacy,MDG_0000000025_AGE1519,MDG_0000000025_AGE1519,"Births attended by skilled health personnel, among girls aged 15-19 (%)",,,pending_verification
+19,gho,indicator,xmart,NCD_BMI_PLUS1C,NCD_BMI_PLUS1C,Prevalence of overweight among adolescents aged 10-19 years (BMI > +1 standard deviations above the median (crude estimate)),,,pending_verification
+19,gho,indicator,xmart,NCD_BMI_PLUS2C,NCD_BMI_PLUS2C,Prevalence of obesity among children and adolescents aged 5 to 19 years,,,pending_verification
+19,gho,indicator,legacy,NCD_CCS_PA_GUIDELINES_5to19,NCD_CCS_PA_GUIDELINES_5to19,Existence of national guidelines for physical activity for children and adolescents aged 5-19,,,pending_verification
+19,gho,indicator,legacy,PRISON_D3_DEATHS_COVID_MRATE,PRISON_D3_DEATHS_COVID_MRATE,In-prison COVID-19 mortality rate (per 100 000 incarcerated persons per year),,,pending_verification
+19,gho,indicator,legacy,PRISON_D4_COVID_TOT,PRISON_D4_COVID_TOT,In-prison COVID-19 diagnosis (number of diagnoses),,,pending_verification
+19,gho,indicator,legacy,SA_0000001410,SA_0000001410,"Abstainers (15-19 years), lifetime (%)",,,pending_verification
+19,gho,indicator,legacy,SA_0000001412,SA_0000001412,"Abstainers (15-19 years), past 12 months (%)",,,pending_verification
+19,gho,indicator,legacy,SA_0000001755,SA_0000001755,"15-19 years old heavy episodic drinkers (population), % with 95%CI",,,pending_verification
+19,gho,indicator,legacy,SA_0000001755_ARCHIVED,SA_0000001755_ARCHIVED,"15-19 years old heavy episodic drinkers (population), % with 95%CI",,,pending_verification
+19,gho,indicator,legacy,SA_0000001756,SA_0000001756,"15-19 years old heavy episodic drinkers (drinkers only), %",,,pending_verification
+19,gho,indicator,legacy,SA_0000001756_ARCHIVED,SA_0000001756_ARCHIVED,"15-19 years old heavy episodic drinkers (drinkers only), %",,,pending_verification
+19,gho,indicator,legacy,SA_0000001757,SA_0000001757,"15-19 years old abstainers, lifetime (%)",,,pending_verification
+19,gho,indicator,legacy,SA_0000001757_ARCHIVED,SA_0000001757_ARCHIVED,"15-19 years old abstainers, lifetime (%)",,,pending_verification
+19,gho,indicator,legacy,SA_0000001758,SA_0000001758,15-19 years old former drinkers (%),,,pending_verification
+19,gho,indicator,legacy,SA_0000001758_ARCHIVED,SA_0000001758_ARCHIVED,15-19 years old former drinkers (%),,,pending_verification
+19,gho,indicator,xmart,SA_0000001759,SA_0000001759,Prevalence of current drinking among 15-19 year old adolescents,,,pending_verification
+19,gho,indicator,legacy,SA_0000001759,SA_0000001759,"15-19 years old, current drinkers (%)",,,pending_verification
+19,gho,indicator,legacy,SA_0000001759_ARCHIVED,SA_0000001759_ARCHIVED,"15-19 years old, current drinkers (%)",,,pending_verification
+19,gho,indicator,legacy,SA_0000001760,SA_0000001760,15-19 years old total alcohol consumption in litres of pure alcohol,,,pending_verification
+19,gho,indicator,legacy,SA_0000001760_ARCHIVED,SA_0000001760_ARCHIVED,15-19 years old total alcohol consumption in litres of pure alcohol,,,pending_verification
+19,gho,indicator,xmart,SA_0000001819,SA_0000001819,Prevalence of heavy episodic drinking among 15-19 year old adolescents (%),,,pending_verification
+19,gho,indicator,legacy,SA_0000001819,SA_0000001819,Heavy episodic drinking (youth 15 -19 years) past 30 days (%),,,pending_verification
+19,gho,indicator,legacy,SA_0000001820,SA_0000001820,"Heavy episodic drinking (youth 15 -19 years), drinkers only, past 30 days (%)",,,pending_verification
+19,gho,indicator,legacy,SA_0000001841,SA_0000001841,"Alcohol, 15-19 years heavy continuous drinkers past year (%)",,,pending_verification
+19,gho,indicator,legacy,SA_0000001842,SA_0000001842,"Alcohol, 15-19 years heavy continuous drinkers, drinkers only, past year (%)",,,pending_verification
+19,gho,indicator,xmart,SG_REG_CENSUS,SG_REG_CENSUS,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100% birth registration and 80% death registration (SDG 17.19.2),,,pending_verification

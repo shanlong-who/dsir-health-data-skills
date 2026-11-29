@@ -1,0 +1,60 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+nlis_nu_ca_003,gho,indicator,legacy,NLIS_NU_CA_003,NLIS_NU_CA_003,NLIS: Early initiation of breastfeeding within 1 hour of birth (%),,,pending_verification
+nlis_nu_ca_041,gho,indicator,legacy,NLIS_NU_CA_041,NLIS_NU_CA_041,NLIS: Children with diarrhoea <5 y receiving oral rehydration therapy (ORT) and continued feeding (%),,,pending_verification
+nlis_nu_ca_046,gho,indicator,xmart,NLIS_NU_CA_046,NLIS_NU_CA_046,GDP per capita (current international $),,,pending_verification
+nlis_nu_ca_049,gho,indicator,legacy,NLIS_NU_CA_049,NLIS_NU_CA_049,NLIS: Children with diarrhoea receiving zinc and ORS (%),,,pending_verification
+nlis_nu_ca_053,gho,indicator,legacy,NLIS_NU_CA_053,NLIS_NU_CA_053,"NLIS: Introduction to solid, semisolid or soft foods in infants 6-8 months (%)",,,pending_verification
+nlis_nu_ca_095,gho,indicator,legacy,NLIS_NU_CA_095,NLIS_NU_CA_095,NLIS: Minimum acceptable diet (MAD) in children 6-23 months (%),,,pending_verification
+nlis_nu_ca_114,gho,indicator,legacy,NLIS_NU_CA_114,NLIS_NU_CA_114,NLIS: Continued breastfeeding at 1 year in infants 12-15 months (%),,,pending_verification
+nlis_nu_ca_115,gho,indicator,legacy,NLIS_NU_CA_115,NLIS_NU_CA_115,NLIS: Continued breastfeeding at 2 years in infants 20-23 months (%),,,pending_verification
+nlis_nu_ca_116,gho,indicator,legacy,NLIS_NU_CA_116,NLIS_NU_CA_116,NLIS: Minimum dietary diversity (MDD) in children 6-23 months (%),,,pending_verification
+nlx,gho,indicator,legacy,LIFE_0000000033,LIFE_0000000033,nLx - person-years lived between ages x and x+n,,,pending_verification
+nmr,gho,indicator,legacy,nmr,nmr,Neonatal mortality rate (deaths per 1000 live births),,,pending_verification
+nmx,gho,indicator,legacy,LIFE_0000000029,LIFE_0000000029,nMx - age-specific death rate between ages x and x+n,,,pending_verification
+no,gho,indicator,xmart,2022_OH_2.7.1,2022_OH_2.7.1,COVID-19 Impact on AMR National Action Plan implementation: No impact,,,pending_verification
+no,gho,indicator,legacy,HCF_NO_ELECTRICITY,HCF_NO_ELECTRICITY,Percentage of health-care facilities with no access to any electricity supply (%),,,pending_verification
+no,gho,indicator,xmart,PHYSICALACTIVITY_ADO_PREV_0DAY,PHYSICALACTIVITY_ADO_PREV_0DAY,"Physical activity among adolescents, no active days in the past week, prevalence (%)",,,pending_verification
+no,gho,indicator,legacy,PHYSICALACTIVITY_ADO_PREV_0DAY,PHYSICALACTIVITY_ADO_PREV_0DAY,"Physical activity among adolescents, no active days in the past week, prevalence (%)",,,pending_verification
+no,gho,indicator,legacy,R_afford_cat,R_afford_cat,"Affordability of cigarettes: category of change in the last 10 years (Yes (less affordable), No (more affordable), No change)",,,pending_verification
+no,gho,indicator,legacy,SA_0000001816,SA_0000001816,Tax incentives for production low/no alcohol content beer,,,pending_verification
+no,sdg,series,unsdg,EN_SCP_ECSYBA,14.2.1,Number of countries using ecosystem-based approaches to managing marine areas (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,ER_BDY_ABT2NP,15.9.1,Countries that established national targets in accordance with Aichi Biodiversity Target 2 of the Strategic Plan for Biodiversity 2011-2020 in their National Biodiversity Strategy and Action Plans (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,ER_BDY_KMGBFT14,15.9.1,Countries that established national targets in accordance with or similar to Kunming-Montreal Global Biodiversity Framework Target 14 in their national biodiversity strategy and action plans (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,ER_BDY_SEEA,15.9.1,"Countries with integrated biodiversity values into national accounting and reporting systems, defined as implementation of the System of Environmental-Economic Accounting (1 = YES; 0 = NO)",,,pending_verification
+no,sdg,series,unsdg,ER_CBD_ABSCLRHS,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported to the Access and Benefit-Sharing Clearing-House (1 = YES; 0 = NO)",,,pending_verification
+no,sdg,series,unsdg,ER_CBD_NAGOYA,15.6.1,Countries that are parties to the Nagoya Protocol (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,ER_CBD_ORSPGRFA,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported through the Online Reporting System on Compliance of the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO)",,,pending_verification
+no,sdg,series,unsdg,ER_CBD_PTYPGRFA,15.6.1,Countries that are contracting Parties to the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,ER_IAS_GLOFUN,15.8.1,"Recipient countries of global funding with access to any funding from global financial mechanisms for projects related to invasive alien species  management (1 = YES, 0 = NO)",,,pending_verification
+no,sdg,series,unsdg,ER_IAS_LEGIS,15.8.1,"Legislation, Regulation, Act related to the prevention of introduction and management of Invasive Alien Species (1 = YES, 0 = NO)",,,pending_verification
+no,sdg,series,unsdg,ER_IAS_NATBUD,15.8.1,"Countries with an allocation from the national budget to manage the threat of invasive alien species (1 = YES, 0 = NO)",,,pending_verification
+no,sdg,series,unsdg,ER_IAS_NBSAP,15.8.1,"National Biodiversity Strategy and Action Plan (NBSAP) targets alignment to Aichi Biodiversity target 9 set out in the Strategic Plan for Biodiversity 2011-2020 (1 = YES, 0 = NO)",,,pending_verification
+no,sdg,series,unsdg,SD_CPA_UPRDP,11.a.1,Countries that have national urban policies or regional development plans that respond to population dynamics; ensure balanced territorial development; and increase local fiscal space (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,SG_CPA_OFDI,17.5.1,"Number of countries with an outward investment promotion scheme which can benefit developing countries, including LDCs (1 = YES, 0 = NO)",,,pending_verification
+no,sdg,series,unsdg,SG_LGL_LNDFEMOD,5.a.2,Degree to which the legal framework (including customary law) guarantees women’s equal rights to land ownership and/or control (1=No evidence to 6=Highest levels of guarantees),,,pending_verification
+no,sdg,series,unsdg,SG_NHR_CMPLNC,16.a.1,"Countries with National Human Rights Institutions in compliance with the Paris Principles (0 = No status; 1 = Status B, partially compliant; 2 = Status A, fully compliant)",,,pending_verification
+no,sdg,series,unsdg,SG_PLN_MSTKSDG_P,17.16.1,"Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals, Provider (1 = YES; 0 = NO)",,,pending_verification
+no,sdg,series,unsdg,SG_PLN_MSTKSDG_R,17.16.1,"Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals, Recipient (1 = YES; 0 = NO)",,,pending_verification
+no,sdg,series,unsdg,SG_REG_BRTH90N,17.19.2,Countries with birth registration data that are at least 90 percent complete (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,SG_REG_CENSUSN,17.19.2,Countries that have conducted at least one population and housing census in the last 10 years (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,SG_REG_DETH75N,17.19.2,Countries with death registration data that are at least 75 percent complete (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,SG_SCP_CNTRY,12.1.1,Countries with sustainable consumption and production (SCP) national action plans or SCP mainstreamed as a priority or target into national policies (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,SG_SCP_POLINS,12.1.1,Countries with policy instrument for sustainable consumption and production (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,SG_SCP_PROCN_HS,12.7.1,Number of countries implementing sustainable public procurement policies and action plans at higher subnational level by level of implementation (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,SG_SCP_PROCN_LS,12.7.1,Number of countries implementing sustainable public procurement policies and action plans at lower subnational level by level of implementation (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,SG_STT_FPOS,17.18.2,Countries with national statistical legislation exists that complies with the Fundamental Principles of Official Statistics (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,SG_STT_NSDSFDDNR,17.18.3,Countries with national statistical plans with funding from donors (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,SG_STT_NSDSFDGVT,17.18.3,Countries with national statistical plans with funding from Government (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,SG_STT_NSDSFDOTHR,17.18.3,Countries with national statistical plans with funding from others (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,SG_STT_NSDSFND,17.18.3,Countries with national statistical plans that are fully funded (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,SG_STT_NSDSIMPL,17.18.3,Countries with national statistical plans that are under implementation (1 = YES; 0 = NO),,,pending_verification
+no,sdg,series,unsdg,VC_VAW_MTUHRAN,16.10.1,"Countries with at least one verified case of killings of human rights defenders, journalists, and trade unionists (1 = YES, 0 = NO)",,,pending_verification
+no,sdg,series,unsdg,VC_VOC_ENFDISN,16.10.1,"Countries with at least one verified case of enforced disappearance of human rights defenders, journalists, and trade unionists (1 = YES, 0 = NO)",,,pending_verification
+noise,gho,indicator,legacy,OCC_13,OCC_13,Occupational noise attributable DALYs ('000),,,pending_verification
+noise,gho,indicator,legacy,OCC_14,OCC_14,Occupational noise attributable DALYs per 100'000 capita,,,pending_verification
+noma,gho,indicator,legacy,ORALHEALTH_NOMA,ORALHEALTH_NOMA,Oral health: Noma recognized as a national public health problem,,,pending_verification
+nomenclature,gho,indicator,legacy,DEVICES13,DEVICES13,Type of nomenclature system,,,pending_verification
+nomenclature,gho,indicator,legacy,DEVICES14,DEVICES14,Use of nomenclature system,,,pending_verification
+nominal,sdg,series,unsdg,ER_FFS_CMPT_CD,12.c.1,Fossil-fuel subsidies (consumption and production) (billions of nominal United States dollars),,,pending_verification
+nominal,sdg,series,unsdg,ER_FFS_CMPT_PC_CD,12.c.1,Fossil-fuel subsidies (consumption and production) per capita (nominal United States dollars),,,pending_verification
+nominal,sdg,series,unsdg,GF_COM_PPPI,17.17.1,"Amount of United States dollars committed to public-private partnerships for infrastructure, million USD nominal",,,pending_verification

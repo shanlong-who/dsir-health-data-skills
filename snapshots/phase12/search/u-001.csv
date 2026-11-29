@@ -1,0 +1,77 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+u5mr,gho,indicator,legacy,u5mr,u5mr,Under-five mortality rate (deaths per 1000 live births),,,pending_verification
+ug,gho,indicator,xmart,SDGPM25,SDGPM25,Annual mean concentrations of fine particulate matter (PM2.5) in urban areas (µg/m3),,,pending_verification
+uhc,gho,indicator,legacy,GOE_Q002,GOE_Q002,strategy refers to the use of ICT to support UHC,,,pending_verification
+uhc,gho,indicator,legacy,GOE_Q004,GOE_Q004,National eHealth strategy refers to objectives of UHC,,,pending_verification
+uhc,gho,indicator,legacy,GOE_Q070,GOE_Q070,Strategy includes objectives as to how telehealth contributes to UHC,,,pending_verification
+uhc,gho,indicator,legacy,HSS_UHCLEGISLATION,HSS_UHCLEGISLATION,Countries that have passed legislation on Universal Health Coverage (UHC),,,pending_verification
+uhc,gho,indicator,xmart,OVERALL_UHC_BILLION,OVERALL_UHC_BILLION,Overall UHC Billion,,,pending_verification
+uhc,gho,indicator,xmart,OVERALL_UHC_BILLION_CONTRIBUTION,OVERALL_UHC_BILLION_CONTRIBUTION,Overall UHC Billion,,,pending_verification
+uhc,gho,indicator,xmart,OVERALL_UHC_BILLION_PERCENT,OVERALL_UHC_BILLION_PERCENT,Overall UHC Billion (Percent),,,pending_verification
+uhc,gho,indicator,legacy,UHC_AVAILABILITY_SCORE,UHC_AVAILABILITY_SCORE,Primary data availability for UHC Service Coverage Index (SDG 3.8.1) (%),,,pending_verification
+uhc,gho,indicator,xmart,UHC_BILLION,UHC_BILLION,Overall UHC billion contribution.,,,pending_verification
+uhc,gho,indicator,xmart,UHC_BILLION_CONTRIBUTION,UHC_BILLION_CONTRIBUTION,Overall UHC billion contribution.,,,pending_verification
+uhc,gho,indicator,xmart,UHC_BILLION_PERCENT,UHC_BILLION_PERCENT,UHC billion (Percent),,,pending_verification
+uhc,gho,indicator,legacy,UHC_DATA_AVAIL_CODE,UHC_DATA_AVAIL_CODE,Data availability for UHC index of essential service coverage (ranking),,,pending_verification
+uhc,gho,indicator,xmart,UHC_INDEX_REPORTED,UHC_INDEX_REPORTED,UHC service coverage index,uhc,,published
+uhc,gho,indicator,legacy,UHC_INDEX_REPORTED,UHC_INDEX_REPORTED,UHC Service Coverage Index (SDG 3.8.1),,,pending_verification
+uhc,gho,indicator,legacy,UHC_SCI_CAPACITY,UHC_SCI_CAPACITY,UHC Service Coverage sub-index on service capacity and access,,,pending_verification
+uhc,gho,indicator,legacy,UHC_SCI_INFECT,UHC_SCI_INFECT,UHC Service Coverage sub-index on infectious diseases,,,pending_verification
+uhc,gho,indicator,legacy,UHC_SCI_NCD,UHC_SCI_NCD,UHC Service Coverage sub-index on noncommunicable diseases,,,pending_verification
+uhc,gho,indicator,xmart,UHC_SCI_RMNCH,UHC_SCI_RMNCH,"UHC SCI components: Reproductive, maternal, newborn and child health (SDG 3.8.1)",,,pending_verification
+uhc,gho,indicator,legacy,UHC_SCI_RMNCH,UHC_SCI_RMNCH,"UHC Service Coverage sub-index on reproductive, maternal, newborn and child health",,,pending_verification
+uhc,sdg,series,unsdg,SH_ACS_UNHC_25,3.8.1,"Universal health coverage (UHC) service coverage index, 2025 methodology",,,pending_verification
+uhc_availability_score,gho,indicator,legacy,UHC_AVAILABILITY_SCORE,UHC_AVAILABILITY_SCORE,Primary data availability for UHC Service Coverage Index (SDG 3.8.1) (%),,,pending_verification
+uhc_billion,gho,indicator,xmart,UHC_BILLION,UHC_BILLION,Overall UHC billion contribution.,,,pending_verification
+uhc_billion_contribution,gho,indicator,xmart,UHC_BILLION_CONTRIBUTION,UHC_BILLION_CONTRIBUTION,Overall UHC billion contribution.,,,pending_verification
+uhc_billion_percent,gho,indicator,xmart,UHC_BILLION_PERCENT,UHC_BILLION_PERCENT,UHC billion (Percent),,,pending_verification
+uhc_data_avail_code,gho,indicator,legacy,UHC_DATA_AVAIL_CODE,UHC_DATA_AVAIL_CODE,Data availability for UHC index of essential service coverage (ranking),,,pending_verification
+uhc_hrhsurgeondensity,gho,indicator,legacy,UHC_HRHSURGEONDENSITY,UHC_HRHSURGEONDENSITY,Surgeons (per 100 000),,,pending_verification
+uhc_ihr,gho,indicator,legacy,UHC_IHR,UHC_IHR,Compliance with international health regulations,,,pending_verification
+uhc_index_actual,gho,indicator,legacy,UHC_INDEX_ACTUAL,UHC_INDEX_ACTUAL,Index of Essential Service Coverage (Actual),,,pending_verification
+uhc_index_reported,gho,indicator,xmart,UHC_INDEX_REPORTED,UHC_INDEX_REPORTED,UHC service coverage index,uhc,,published
+uhc_index_reported,gho,indicator,legacy,UHC_INDEX_REPORTED,UHC_INDEX_REPORTED,UHC Service Coverage Index (SDG 3.8.1),,,pending_verification
+uhc_ncd_fpg,gho,indicator,legacy,UHC_NCD_FPG,UHC_NCD_FPG,Mean fasting plasma glucose,,,pending_verification
+uhc_ncd_nonelevbp,gho,indicator,legacy,UHC_NCD_NONELEVBP,UHC_NCD_NONELEVBP,Prevalence of non-elevated blood pressure (%),,,pending_verification
+uhc_sci_capacity,gho,indicator,legacy,UHC_SCI_CAPACITY,UHC_SCI_CAPACITY,UHC Service Coverage sub-index on service capacity and access,,,pending_verification
+uhc_sci_infect,gho,indicator,legacy,UHC_SCI_INFECT,UHC_SCI_INFECT,UHC Service Coverage sub-index on infectious diseases,,,pending_verification
+uhc_sci_ncd,gho,indicator,legacy,UHC_SCI_NCD,UHC_SCI_NCD,UHC Service Coverage sub-index on noncommunicable diseases,,,pending_verification
+uhc_sci_rmnch,gho,indicator,xmart,UHC_SCI_RMNCH,UHC_SCI_RMNCH,"UHC SCI components: Reproductive, maternal, newborn and child health (SDG 3.8.1)",,,pending_verification
+uhc_sci_rmnch,gho,indicator,legacy,UHC_SCI_RMNCH,UHC_SCI_RMNCH,"UHC Service Coverage sub-index on reproductive, maternal, newborn and child health",,,pending_verification
+uhc_tb_dt,gho,indicator,legacy,UHC_TB_DT,UHC_TB_DT,Tuberculosis detection and treatment,,,pending_verification
+uhc_tobaccono,gho,indicator,legacy,UHC_TOBACCONO,UHC_TOBACCONO,Prevalence of non-use of tobacco,,,pending_verification
+uhctransfats,gho,indicator,legacy,UHCTRANSFATS,UHCTRANSFATS,Best-practice policy implemented for industrially produced trans-fatty acids (TFA) (Y/N),,,pending_verification
+uis,sdg,series,unsdg,SD_XPD_ESED,1.a.2,"Proportion of total government spending on essential services, education [UIS methodology] (%)",,,pending_verification
+ulcer,ghe,cause,xmart,1220,1220,Peptic ulcer disease,,,pending_verification
+ulcer,gho,indicator,legacy,NTD_1,NTD_1,Number of new reported cases of Buruli ulcer,,,pending_verification
+ulcer,gho,indicator,legacy,NTD_BU_CONF,NTD_BU_CONF,"Buruli ulcer: reported confirmed cases of Buruli ulcer, number",,,pending_verification
+ulcer,gho,indicator,legacy,NTD_BU_END,NTD_BU_END,Buruli ulcer: status of endemicity of Buruli ulcer,,,pending_verification
+ulcer,gho,indicator,legacy,NTD_BU_SUSP,NTD_BU_SUSP,"Buruli ulcer: reported suspected cases of Buruli ulcer, number",,,pending_verification
+un,gho,indicator,xmart,AGE_GS_HUMANOPENEND,AGE_GS_HUMANOPENEND,Percentage of countries contributing to the UN-Open ended working group on ageing,,,pending_verification
+un,gho,indicator,xmart,CRC,CRC,Country has ratified the Convention on the Rights of the Child<br>(UN Treaty Body Database),,,pending_verification
+un,gho,indicator,xmart,WCO_UNCOLLABORATION,WCO_UNCOLLABORATION,UN Collaborations,,,pending_verification
+unclos,sdg,series,unsdg,ER_UNCLOS_IMPLE,14.c.1,Score for the implementation of UNCLOS and its two implementing agreements (%),,,pending_verification
+unclos,sdg,series,unsdg,ER_UNCLOS_RATACC,14.c.1,Score for the ratification of and accession to UNCLOS and its two implementing agreements (%),,,pending_verification
+uncorrected,ghe,cause,xmart,1050,1050,Uncorrected refractive errors,,,pending_verification
+under,gho,indicator,legacy,AIR_10,AIR_10,Ambient air pollution attributable DALYs per 100'000 children under 5 years,,,pending_verification
+under,gho,indicator,legacy,AIR_12,AIR_12,Household air pollution attributable deaths in children under 5 years,,,pending_verification
+under,gho,indicator,legacy,AIR_14,AIR_14,Household air pollution attributable deaths per 100'000 children under 5 years,,,pending_verification
+under,gho,indicator,legacy,AIR_16,AIR_16,Household air pollution attributable DALYs in children under 5 years,,,pending_verification
+under,gho,indicator,legacy,AIR_18,AIR_18,Household air pollution attributable DALYs per 100'000 children under 5 years,,,pending_verification
+under,gho,indicator,legacy,AIR_36,AIR_36,Joint effects of air pollution attributable deaths in children under 5 years,,,pending_verification
+under,gho,indicator,legacy,AIR_4,AIR_4,Ambient air pollution attributable deaths in children under 5 years,,,pending_verification
+under,gho,indicator,legacy,AIR_6,AIR_6,Ambient air pollution attributable deaths per 100'000 children under 5 years,,,pending_verification
+under,gho,indicator,legacy,AIR_63,AIR_63,Household and ambient air pollution attributable DALYs in children under 5 years ('000),,,pending_verification
+under,gho,indicator,legacy,AIR_8,AIR_8,Ambient air pollution attributable DALYs in children under 5 years,,,pending_verification
+under,gho,indicator,legacy,CC_5,CC_5,Climate change attributable deaths ('000) in children under 5 years,,,pending_verification
+under,gho,indicator,legacy,CC_6,CC_6,Climate change attributable deaths per 100'000 children under 5 years,,,pending_verification
+under,gho,indicator,legacy,CC_7,CC_7,Climate change attributable DALYs ('000) in children under 5 years,,,pending_verification
+under,gho,indicator,legacy,CC_8,CC_8,Climate change attributable DALYs per 100'000 children under 5 years,,,pending_verification
+under,gho,indicator,xmart,CM_01,CM_01,Number of deaths among children under-five,,,pending_verification
+under,gho,indicator,legacy,CM_01,CM_01,Number of under-five deaths,,,pending_verification
+under,gho,indicator,legacy,LEAD_1,LEAD_1,Percentage of the children under 15 years with blood lead levels above 5ug/dl,,,pending_verification
+under,gho,indicator,legacy,LEAD_10,LEAD_10,Lead attributable DALYs per 100'000 children under 5 years,,,pending_verification
+under,gho,indicator,legacy,LEAD_2,LEAD_2,Percentage of the children under 15 years with blood lead levels above 10ug/dl,,,pending_verification
+under,gho,indicator,legacy,LEAD_9,LEAD_9,Lead attributable DALYs ('000) in children under 5 years,,,pending_verification
+under,gho,indicator,legacy,MALARIA004,MALARIA004,Number of under-five deaths from malaria,,,pending_verification
+under,gho,indicator,legacy,MALARIA_ITN_USE,MALARIA_ITN_USE,Malaria ITN use: Population in malaria-endemic areas who slept under an insecticide-treated bed net (ITN) the previous night (%),,,pending_verification

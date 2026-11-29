@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+waste,gho,indicator,xmart,2022_EV_6.2.3,2022_EV_6.2.3,Are there legislation and/or regulation and policies to mitigate risks? [Management of solid clinical waste from health facilities to be destroyed by incineration. ],,,pending_verification
+waste,gho,indicator,xmart,2022_EV_6.2.6,2022_EV_6.2.6,Are there legislation and/or regulation and policies to mitigate risks? [Discharges from intensive terrestrial animal production (liquid and/or solid waste)],,,pending_verification
+waste,gho,indicator,xmart,2022_EV_6.2.7,2022_EV_6.2.7,Are there legislation and/or regulation and policies to mitigate risks? [Discharges from intensive aquatic animal production (liquid and solid waste)],,,pending_verification
+waste,sdg,indicator,unsdg,11.6.1,11.6.1,"Proportion of municipal solid waste collected and managed in controlled facilities out of total municipal waste generated, by cities",,,pending_verification
+waste,sdg,indicator,unsdg,12.3.1,12.3.1,(a) Food loss index and (b) food waste index,,,pending_verification
+waste,sdg,indicator,unsdg,12.4.1,12.4.1,"Number of parties to international multilateral environmental agreements on hazardous waste, and other chemicals that meet their commitments and obligations in transmitting information as required by each relevant agreement",,,pending_verification
+waste,sdg,indicator,unsdg,12.4.2,12.4.2,"(a) Hazardous waste generated per capita; and (b) proportion of hazardous waste treated, by type of treatment",,,pending_verification
+waste,sdg,series,unsdg,AG_FOOD_WST,12.3.1,Food waste (Tonnes),,,pending_verification
+waste,sdg,series,unsdg,AG_FOOD_WST_PC,12.3.1,Food waste per capita (KG),,,pending_verification
+waste,sdg,series,unsdg,EN_EWT_COLLPCAP,12.4.2,"Electronic waste collected, per capita (KG)",,,pending_verification
+waste,sdg,series,unsdg,EN_EWT_COLLR,12.4.2,Proportion of electronic waste collected (%),,,pending_verification
+waste,sdg,series,unsdg,EN_EWT_COLLV,12.4.2,Electronic waste collected (Tonnes),,,pending_verification
+waste,sdg,series,unsdg,EN_EWT_GENPCAP,12.4.2,"Electronic waste generated, per capita (Kg)",,,pending_verification
+waste,sdg,series,unsdg,EN_EWT_GENV,12.4.2,Electronic waste generated (Tonnes),,,pending_verification
+waste,sdg,series,unsdg,EN_EWT_RCYPCAP,12.5.1,"Electronic waste recycled, per capita (Kg)",,,pending_verification
+waste,sdg,series,unsdg,EN_EWT_RCYR,12.5.1,Proportion of electronic waste recycled (%),,,pending_verification
+waste,sdg,series,unsdg,EN_EWT_RCYV,12.5.1,Electronic waste recycled (Tonnes),,,pending_verification
+waste,sdg,series,unsdg,EN_HAZ_EXP,12.4.2,"Hazardous waste exported, (Tonnes)",,,pending_verification
+waste,sdg,series,unsdg,EN_HAZ_GENGDP,12.4.2,"Hazardous waste generated, per unit of GDP (kilograms per constant 2015 United States dollars)",,,pending_verification
+waste,sdg,series,unsdg,EN_HAZ_GENV,12.4.2,Hazardous waste generated (Tonnes),,,pending_verification
+waste,sdg,series,unsdg,EN_HAZ_IMP,12.4.2,"Hazardous waste imported, (Tonnes)",,,pending_verification
+waste,sdg,series,unsdg,EN_HAZ_PCAP,12.4.2,"Hazardous waste generated, per capita (Kg)",,,pending_verification
+waste,sdg,series,unsdg,EN_HAZ_TREATV,12.4.2,"Hazardous waste treated, by type of treatment (Tonnes)",,,pending_verification
+waste,sdg,series,unsdg,EN_HAZ_TRTDISR,12.4.2,Proportion of hazardous waste treated or disposed (%),,,pending_verification
+waste,sdg,series,unsdg,EN_HAZ_TRTDISV,12.4.2,Hazardous waste treated or disposed (Tonnes),,,pending_verification
+waste,sdg,series,unsdg,EN_MWT_COLLV,12.4.2,Municipal waste collected (Tonnes),,,pending_verification
+waste,sdg,series,unsdg,EN_MWT_EXP,12.4.2,Municipal waste exported (Tonnes),,,pending_verification
+waste,sdg,series,unsdg,EN_MWT_GENV,12.4.2,Municipal waste generated (Tonnes),,,pending_verification
+waste,sdg,series,unsdg,EN_MWT_IMP,12.4.2,Municipal waste imported (Tonnes),,,pending_verification
+waste,sdg,series,unsdg,EN_MWT_RCYR,12.5.1,Proportion of municipal waste recycled (%),,,pending_verification
+waste,sdg,series,unsdg,EN_MWT_RCYV,12.5.1,Municipal waste recycled (Tonnes),,,pending_verification
+waste,sdg,series,unsdg,EN_MWT_TREATR,12.4.2,"Proportion of municipal waste treated, by type of treatment (%)",,,pending_verification
+waste,sdg,series,unsdg,EN_MWT_TREATV,12.4.2,Municipal waste treated by type of treatment (Tonnes),,,pending_verification
+waste,sdg,series,unsdg,EN_REF_WASCOL,11.6.1,"Municipal Solid Waste collection coverage, by cities (%)",,,pending_verification
+waste,sdg,series,unsdg,EN_TWT_GENV,12.4.2,"Total waste generation, by activity (Tonnes)",,,pending_verification
+waste,sdg,series,unsdg,SG_HAZ_CMRBASEL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Basel Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+waste,sdg,series,unsdg,SG_HAZ_CMRMNMT,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Minamata Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+waste,sdg,series,unsdg,SG_HAZ_CMRMNTRL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Montreal Protocol on hazardous waste, and other chemicals (%)",,,pending_verification
+waste,sdg,series,unsdg,SG_HAZ_CMRROTDAM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Rotterdam Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+waste,sdg,series,unsdg,SG_HAZ_CMRSTHOLM,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Stockholm Convention on hazardous waste, and other chemicals (%)",,,pending_verification
+wasted,gho,indicator,legacy,NUTRITION_564,NUTRITION_564,Children aged <5 years wasted for age (%),,,pending_verification
+wasted,gho,indicator,legacy,NUTRITION_WH_3,NUTRITION_WH_3,"Severe wasted prevalence among children under 5 years of age (% weight-for-height <-3 SD), survey-based estimates",,,pending_verification
+wasted,gho,indicator,legacy,NUTSEVWASTINGNUM,NUTSEVWASTINGNUM,"Severe wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+wasted,gho,indicator,legacy,NUTSEVWASTINGPREV,NUTSEVWASTINGPREV,"Severe wasted prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+wasted,gho,indicator,legacy,NUTWASTINGNUM,NUTWASTINGNUM,"Wasted numbers among children under 5 years of age (millions), model-based estimates",,,pending_verification
+wasted,gho,indicator,legacy,NUTWASTINGPREV,NUTWASTINGPREV,"Wasted prevalence among children under 5 years of age (%), model-based estimates",,,pending_verification
+wasted,sdg,series,unsdg,SH_STA_WAST,2.2.2,Proportion of children moderately or severely wasted (%),,,pending_verification
+wasted,sdg,series,unsdg,SH_STA_WASTN,2.2.2,Children moderately or severely wasted (thousands),,,pending_verification
+wastewater,gho,indicator,xmart,2022_EV_6.1.1,2022_EV_6.1.1,"Have risk assessments been conducted? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+wastewater,gho,indicator,xmart,2022_EV_6.1.17,2022_EV_6.1.17,"Have risk assessments been conducted? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+wastewater,gho,indicator,xmart,2022_EV_6.1.2,2022_EV_6.1.2,Have risk assessments been conducted? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+wastewater,gho,indicator,xmart,2022_EV_6.1.8,2022_EV_6.1.8,Have risk assessments been conducted? [Wastewater discharges from manufacturing sites for antimicrobial agents (either as Active Pharmaceutical Ingredient (API) or finished products). ],,,pending_verification
+wastewater,gho,indicator,xmart,2022_EV_6.2.1,2022_EV_6.2.1,"Are there legislation and/or regulation and policies to mitigate risks? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+wastewater,gho,indicator,xmart,2022_EV_6.2.17,2022_EV_6.2.17,"Are there legislation and/or regulation and policies to mitigate risks? [Storm runoff, wastewater treatment plant overflow or failure (in case of severe weather and flooding events)]",,,pending_verification
+wastewater,gho,indicator,xmart,2022_EV_6.2.2,2022_EV_6.2.2,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from health facilities for disposal in the environment (including lack of basic toilets and management of wastewater and sludge collected in sewer networks and from onsite sanitation such as septic tanks).],,,pending_verification
+wastewater,gho,indicator,xmart,2022_EV_6.2.8,2022_EV_6.2.8,Are there legislation and/or regulation and policies to mitigate risks? [Wastewater discharges from manufacturing sites for antimicrobial agents (either as Active Pharmaceutical Ingredient (API) or finished products). ],,,pending_verification
+wastewater,gho,indicator,xmart,COVID_WASTEWATER_SURVEILLANCE,COVID_WASTEWATER_SURVEILLANCE,Publicly available wastewater surveillance output,,,pending_verification
+wastewater,gho,indicator,xmart,WSH_DOMESTIC_WASTE_SAFELY_TREATED,WSH_DOMESTIC_WASTE_SAFELY_TREATED,Proportion of safely treated domestic wastewater flows (%),,,pending_verification
+wastewater,gho,indicator,legacy,WSH_DOMESTIC_WASTE_SAFELY_TREATED,WSH_DOMESTIC_WASTE_SAFELY_TREATED,SDG 6.3.1 Proportion of safely treated domestic wastewater flows (%),,,pending_verification
+wastewater,sdg,indicator,unsdg,6.3.1,6.3.1,Proportion of domestic and industrial wastewater flows safely treated,,,pending_verification
+wastewater,sdg,series,unsdg,EN_WWT_GEN,6.3.1,Total wastewater generated (million m3/year),,,pending_verification
+wastewater,sdg,series,unsdg,EN_WWT_TREAT,6.3.1,Total wastewater treated (million m3/year),,,pending_verification
+wastewater,sdg,series,unsdg,EN_WWT_TREATR,6.3.1,"Proportion of wastewater treated, by activity and location (%)",,,pending_verification
+wastewater,sdg,series,unsdg,EN_WWT_TREATR_SF,6.3.1,"Proportion of wastewater safely treated, by activity and location (%)",,,pending_verification
+wastewater,sdg,series,unsdg,EN_WWT_TREAT_SF,6.3.1,Total wastewater safely treated (million m3/year),,,pending_verification

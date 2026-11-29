@@ -1,0 +1,71 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+retail,gho,indicator,legacy,W11_outside_pack_A,W11_outside_pack_A,Do health warnings appear on each cigarette package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+retail,gho,indicator,legacy,W11_outside_pack_B,W11_outside_pack_B,Do health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+retail,gho,indicator,legacy,W11_outside_pack_C,W11_outside_pack_C,Do health warnings appear on each smokeless tobacco package and any outside packaging and labelling used in the retail sale?,,,pending_verification
+retailers,gho,indicator,legacy,SA_0000001540,SA_0000001540,Restrictions on sales promotion from retailers (sales below cost),,,pending_verification
+retailers,gho,indicator,legacy,SA_0000001540_ARCHIVED,SA_0000001540_ARCHIVED,Restrictions on sales promotion from retailers (sales below cost),,,pending_verification
+retinal,gho,indicator,legacy,NCD_CCS_photocoag,NCD_CCS_photocoag,General availability of retinal photocoagulation in the public health system,,,pending_verification
+retinopathy,gho,indicator,legacy,NCD_CCS_diab_retin,NCD_CCS_diab_retin,General availability of diabetic retinopathy screening in the public health system,,,pending_verification
+retired,gho,indicator,legacy,GHE_DALY_NUMERIC,GHE_DALY_NUMERIC,to be retired,,,pending_verification
+retired,gho,indicator,legacy,GHE_DEATHS_NUMERIC,GHE_DEATHS_NUMERIC,to be retired,,,pending_verification
+retired,gho,indicator,legacy,GHE_YLD_NUMERIC,GHE_YLD_NUMERIC,to be retired,,,pending_verification
+retired,gho,indicator,legacy,GHE_YLL_NUMERIC,GHE_YLL_NUMERIC,to be retired,,,pending_verification
+retired,gho,indicator,legacy,bfearly,bfearly,to be retired,,,pending_verification
+retirement,gho,indicator,xmart,AGE_PENSION,AGE_PENSION,Proportion of persons above retirement age receiving a pension (SDG 1.3.1),,,pending_verification
+retreated,gho,indicator,xmart,TB_drs_dr_h_nr_prct,TB_drs_dr_h_nr_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases (95%CI)",,,pending_verification
+retreated,gho,indicator,xmart,TB_drs_hr_prct,TB_drs_hr_prct,Prevalence of isoniazid-resistant TB among new and retreated pulmonary TB cases (95%CI),,,pending_verification
+retreated,gho,indicator,xmart,TB_drs_mdr_prct,TB_drs_mdr_prct,Prevalence of MDR-TB among new and retreated pulmonary TB cases (95%CI),,,pending_verification
+retreated,gho,indicator,xmart,TB_drs_rr_prct,TB_drs_rr_prct,Prevalence of rifampicin resistance among new and retreated treated pulmonary TB cases (95%CI),,,pending_verification
+retreated,gho,indicator,xmart,TB_hr_rs_num,TB_hr_rs_num,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+retreated,gho,indicator,xmart,TB_hr_rs_prct,TB_hr_rs_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+retreated,gho,indicator,xmart,TB_sb_ret_prct,TB_sb_ret_prct,Percent of retreated TB cases among all notified cases,,,pending_verification
+retreatment,gho,indicator,legacy,TB_ret_oth,TB_ret_oth,Retreatment cases: other,,,pending_verification
+retreatment,gho,indicator,legacy,TB_ret_tad,TB_ret_tad,Retreatment cases: treatment after default (pulmonary smear and/or culture positive),,,pending_verification
+retreatment,gho,indicator,legacy,TB_ret_taf,TB_ret_taf,Retreatment cases: treatment after failure (pulmonary smear and/or culture positive),,,pending_verification
+return,sdg,series,unsdg,FI_FSI_FSERA,10.5.1,Return on assets (%),,,pending_verification
+returned,gho,indicator,legacy,HIV_POSITIVITY,HIV_POSITIVITY,Percentage of HIV-positive results returned to people in the calendar year,,,pending_verification
+rev_curr,gho,indicator,legacy,Rev_curr,Rev_curr,Annual tax revenues - currency,,,pending_verification
+rev_excise,gho,indicator,legacy,Rev_excise,Rev_excise,Annual tax revenues - total excise (specific and ad valorem),,,pending_verification
+rev_govt_total,gho,indicator,legacy,Rev_govt_total,Rev_govt_total,Annual tax revenues - total revenues,,,pending_verification
+rev_imp_other,gho,indicator,legacy,Rev_imp_other,Rev_imp_other,Annual tax revenues - import duties and all other taxes (excluding corporate taxes on tobacco companies),,,pending_verification
+rev_import,gho,indicator,legacy,Rev_import,Rev_import,Tobacco tax revenues - import duties,,,pending_verification
+rev_other,gho,indicator,legacy,Rev_other,Rev_other,Tobacco tax revenues - other,,,pending_verification
+rev_type,gho,indicator,legacy,Rev_type,Rev_type,Annual tax revenues - tobacco products included,,,pending_verification
+rev_vat,gho,indicator,legacy,Rev_VAT,Rev_VAT,Annual tax revenues - value added tax (vat) and other sales taxes,,,pending_verification
+rev_year,gho,indicator,legacy,Rev_year,Rev_year,Annual tax revenues - year,,,pending_verification
+revenue,gho,indicator,legacy,SA_0000001474,SA_0000001474,Alcoholic excise tax revenue as a per cent of government revenue,,,pending_verification
+revenue,gho,indicator,legacy,SA_0000001474_ARCHIVED,SA_0000001474_ARCHIVED,Alcoholic excise tax revenue as a per cent of government revenue,,,pending_verification
+revenue,sdg,indicator,unsdg,15.a.1,15.a.1,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,,,pending_verification
+revenue,sdg,indicator,unsdg,15.b.1,15.b.1,(a) Official development assistance on conservation and sustainable use of biodiversity; and (b) revenue generated and finance mobilized from biodiversity-relevant economic instruments,,,pending_verification
+revenue,sdg,indicator,unsdg,17.1.1,17.1.1,"Total government revenue as a proportion of GDP, by source",,,pending_verification
+revenue,sdg,series,unsdg,GC_TAX_TOTL_GD_ZS,17.13.1,Tax revenue as a proportion of GDP (%),,,pending_verification
+revenue,sdg,series,unsdg,GR_G14_GDP,17.1.1,Total government revenue (budgetary central government) as a proportion of GDP (%),,,pending_verification
+revenue,sdg,series,unsdg,GR_G14_XDC,17.1.1,"Total government revenue, in local currency",,,pending_verification
+revenues,gho,indicator,legacy,Rev_VAT,Rev_VAT,Annual tax revenues - value added tax (vat) and other sales taxes,,,pending_verification
+revenues,gho,indicator,legacy,Rev_curr,Rev_curr,Annual tax revenues - currency,,,pending_verification
+revenues,gho,indicator,legacy,Rev_excise,Rev_excise,Annual tax revenues - total excise (specific and ad valorem),,,pending_verification
+revenues,gho,indicator,legacy,Rev_govt_total,Rev_govt_total,Annual tax revenues - total revenues,,,pending_verification
+revenues,gho,indicator,legacy,Rev_imp_other,Rev_imp_other,Annual tax revenues - import duties and all other taxes (excluding corporate taxes on tobacco companies),,,pending_verification
+revenues,gho,indicator,legacy,Rev_import,Rev_import,Tobacco tax revenues - import duties,,,pending_verification
+revenues,gho,indicator,legacy,Rev_other,Rev_other,Tobacco tax revenues - other,,,pending_verification
+revenues,gho,indicator,legacy,Rev_type,Rev_type,Annual tax revenues - tobacco products included,,,pending_verification
+revenues,gho,indicator,legacy,Rev_year,Rev_year,Annual tax revenues - year,,,pending_verification
+revenues,gho,indicator,legacy,SA_0000001475,SA_0000001475,Annual revenues from alcohol excise tax in millions US$,,,pending_verification
+revenues,gho,indicator,legacy,SA_0000001475_ARCHIVED,SA_0000001475_ARCHIVED,Annual revenues from alcohol excise tax in millions US$,,,pending_verification
+revenues,gho,indicator,legacy,SA_0000001708,SA_0000001708,Designation of alcohol tax revenues to health services,,,pending_verification
+revenues,gho,indicator,legacy,TOBACCO_MPOWER_R_TAXREVENUELATEST,TOBACCO_MPOWER_R_TAXREVENUELATEST,"Tobacco Raise taxes: Annual tax revenues from tobacco products, latest reporting period",,,pending_verification
+revenues,gho,indicator,legacy,TOBACCO_MPOWER_R_TAXREVENUEPREVIOUS,TOBACCO_MPOWER_R_TAXREVENUEPREVIOUS,"Tobacco Raise taxes: Annual tax revenues from tobacco products, previous reporting period",,,pending_verification
+review,gho,indicator,xmart,2022_OH_2.4.b,2022_OH_2.4.b,Does the multisector coordination mechanism review current and previous year data from TrACSS as a way to monitor progress of AMR national action plan implementation?,,,pending_verification
+review,gho,indicator,xmart,MN_54,MN_54,National guideline/policy/law that requires audit and/or review of maternal or perinatal death,,,pending_verification
+reviews,gho,indicator,xmart,MN_61,MN_61,National guideline/policy/law requiring the MPDSR Committee at health facilities or the MoH to develop a response plan on quality improvements based on the analysed death reviews,,,pending_verification
+reviews,gho,indicator,legacy,SIMEX_HEP_AND_RESPONSE_CAP_ASSESS,SIMEX_HEP_AND_RESPONSE_CAP_ASSESS,Functional capability assessment for health emergency preparedness and response using simulation exercises (SimEx) and action reviews,,,pending_verification
+revised,gho,indicator,legacy,SA_0000001698,SA_0000001698,"Adopted written national policy on alcohol, year revised",,,pending_verification
+revised,gho,indicator,legacy,SA_0000001698_ARCHIVED,SA_0000001698_ARCHIVED,"Adopted written national policy on alcohol, year revised",,,pending_verification
+revising,gho,indicator,xmart,2022_OH_2.3.a,2022_OH_2.3.a,"If the national AMR plan has/or is about to expire, is the country in the process of revising the national AMR action plan or developing a new one?",,,pending_verification
+revision,gho,indicator,legacy,MH_26,MH_26,Year the law was enacted (latest revision),,,pending_verification
+revision,gho,indicator,legacy,MH_27,MH_27,Publication year of the policy or plan (latest revision),,,pending_verification
+rh_07,gho,indicator,xmart,RH_07,RH_07,Strategic plan exists for sexual and reproductive health,,,pending_verification
+rh_08,gho,indicator,xmart,RH_08,RH_08,National policies/guidelines on sexual and reproductive health care,,,pending_verification
+rh_11,gho,indicator,xmart,RH_11,RH_11,Continuous professional education system in place for primary health-care clinicians and/or nurses to receive specific training for sexual and reproductive health care,,,pending_verification
+rh_13,gho,indicator,xmart,RH_13,RH_13,National policy/guideline on family planning/contraception,,,pending_verification
+rh_18,gho,indicator,xmart,RH_18,RH_18,"National policies/guidelines on sexually transmitted infections (STIs) diagnoses, treatment and counselling",,,pending_verification

@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+h1n1,gho,indicator,xmart,AH1N12009,AH1N12009,Confirmed detection of Influenza A (H1N1)pdm09 virus in a week.,,,pending_verification
+h3n2,gho,indicator,xmart,AH3,AH3,Confirmed detection of Influenza A (H3N2) virus in a week.,,,pending_verification
+h5n1,gho,indicator,legacy,WHS3_51,WHS3_51,H5N1 influenza - number of reported cases,,,pending_verification
+ha_hivp_hiv,gho,indicator,xmart,HA_HIVP_HIV,HA_HIVP_HIV,Age distribution of population,,,pending_verification
+had,gho,indicator,xmart,GSWCAH08?,GSWCAH08?,Proportion of newborns who had postnatal contact with a health provider within 2 days of delivery,,,pending_verification
+had,gho,indicator,legacy,NCD_CCS_rheumreg,NCD_CCS_rheumreg,Existence of a register of patients who had rheumatic fever and rheumatic heart disease,,,pending_verification
+had,gho,indicator,xmart,TB_fqr_num,TB_fqr_num,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+had,gho,indicator,xmart,TB_fqr_prct,TB_fqr_prct,"Percentage of people with RR-TB, and who had fluoroquinolone susceptibility testing performed, who were resistant to at least one fluoroquinolones (I.e. had pre-XDR-TB)",,,pending_verification
+had,gho,indicator,xmart,TB_hdst_prct,TB_hdst_prct,People diagnosed with bacteriologically confirmed pulmonary TB who had isoniazid susceptibility testing performed,,,pending_verification
+had,gho,indicator,xmart,TB_rdst_num,TB_rdst_num,Testing for drug resistance: Number of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+had,gho,indicator,xmart,TB_rdst_prct,TB_rdst_prct,Testing for drug resistance: Percentage of people diagnosed with bacteriologically confirmed pulmonary TB who had rifampicin susceptibility testing performed,,,pending_verification
+had,gho,indicator,xmart,TB_rr_num,TB_rr_num,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+had,gho,indicator,xmart,TB_rr_prct,TB_rr_prct,"People with bacteriologically confirmed pulmonary TB, and who had rifampicin susceptibility testing performed, who had RR-TB",,,pending_verification
+had,gho,indicator,xmart,TB_xdr_num,TB_xdr_num,"Number of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+had,gho,indicator,xmart,TB_xdr_prct,TB_xdr_prct,"P of people with RR-TB who had susceptibility testing performed for fluoroquinolones and Group A drugs, who had XDR-TB",,,pending_verification
+had,gho,indicator,xmart,UNICEF_PNCMOTHER?,UNICEF_PNCMOTHER?,Proportion of mothers who had postnatal contact with a health provider within 2 days of delivery,,,pending_verification
+had,gho,indicator,xmart,WCAH_U5FHSM,WCAH_U5FHSM,Proportion of children under five years of age who had a fever and who had a finger or heel stick for malaria testing,,,pending_verification
+had,sdg,indicator,unsdg,16.5.1,16.5.1,"Proportion of persons who had at least one contact with a public official and who paid a bribe to a public official, or were asked for a bribe by those public officials, during the previous 12 months",,,pending_verification
+had,sdg,indicator,unsdg,16.5.2,16.5.2,"Proportion of businesses that had at least one contact with a public official and that paid a bribe to a public official, or were asked for a bribe by those public officials during the previous 12 months",,,pending_verification
+haemoglobinopathies,ghe,cause,xmart,813,813,Other haemoglobinopathies and haemolytic anaemias,,,pending_verification
+haemolytic,ghe,cause,xmart,813,813,Other haemoglobinopathies and haemolytic anaemias,,,pending_verification
+haemorrhagic,ghe,cause,xmart,1142,1142,Haemorrhagic stroke,,,pending_verification
+hale,gho,indicator,legacy,WHOSIS_000002,WHOSIS_000002,Healthy life expectancy (HALE) at birth (years),,,pending_verification
+hale,gho,indicator,xmart,WHOSIS_000007,WHOSIS_000007,Healthy life expectancy (HALE) at age 60 (years),,,pending_verification
+hale,gho,indicator,legacy,WHOSIS_000007,WHOSIS_000007,Healthy life expectancy (HALE) at age 60 (years),,,pending_verification
+hand,gho,indicator,legacy,SHS_1,SHS_1,Percentage of children under 15 years exposed to second-hand smoke,,,pending_verification
+hand,gho,indicator,legacy,SHS_10,SHS_10,Second-hand smoke attributable DALYs ('000) in children under 5 years,,,pending_verification
+hand,gho,indicator,legacy,SHS_11,SHS_11,Second-hand smoke attributable DALYs per 100'000 children under 5 years,,,pending_verification
+hand,gho,indicator,legacy,SHS_2,SHS_2,Percentage of women (15+ years) exposed to second-hand smoke,,,pending_verification
+hand,gho,indicator,legacy,SHS_3,SHS_3,Percentage of men (15+ years) exposed to second-hand smoke,,,pending_verification
+hand,gho,indicator,legacy,SHS_4,SHS_4,Second-hand smoke attributable deaths,,,pending_verification
+hand,gho,indicator,legacy,SHS_5,SHS_5,Second-hand smoke attributable DALYs ('000),,,pending_verification
+hand,gho,indicator,legacy,SHS_6,SHS_6,Second-hand smoke attributable deaths per 100'000 capita,,,pending_verification
+hand,gho,indicator,legacy,SHS_7,SHS_7,Second-hand smoke attributable DALYs per 100'000 capita,,,pending_verification
+hand,gho,indicator,legacy,SHS_8,SHS_8,Second-hand smoke attributable deaths ('000) in children under 5 years,,,pending_verification
+hand,gho,indicator,legacy,SHS_9,SHS_9,Second-hand smoke attributable deaths per 100'000 children under 5 years,,,pending_verification
+hand,sdg,indicator,unsdg,6.2.1,6.2.1,Proportion of population using (a) safely managed sanitation services and (b) a hand-washing facility with soap and water,,,pending_verification
+handwashing,gho,indicator,legacy,HWWS_1,HWWS_1,Handwashing with soap after using the toilet (%),,,pending_verification
+handwashing,gho,indicator,legacy,HWWS_2,HWWS_2,Handwashing with soap after cleaning child's stool (%),,,pending_verification
+handwashing,gho,indicator,xmart,WSH_HYGIENE_BASIC,WSH_HYGIENE_BASIC,Proportion of handwashing facility on premises with soap and water (SDG 6.2.1),,,pending_verification
+handwashing,gho,indicator,legacy,WSH_HYGIENE_BASIC,WSH_HYGIENE_BASIC,Population with basic handwashing facilities at home (%),,,pending_verification
+handwashing,sdg,series,unsdg,SE_ACC_HNDWSH,4.a.1,"Proportion of schools with basic handwashing facilities, by education level (%)",,,pending_verification
+handwashing,sdg,series,unsdg,SH_SAN_HNDWSH,6.2.1,"Proportion of population with basic handwashing facilities on premises, by urban/rural (%)",,,pending_verification
+harassed,sdg,indicator,unsdg,10.3.1,10.3.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+harassed,sdg,indicator,unsdg,16.b.1,16.b.1,Proportion of population reporting having personally felt discriminated against or harassed in the previous 12 months on the basis of a ground of discrimination prohibited under international human rights law,,,pending_verification
+harassment,gho,indicator,legacy,WCO_SEAHPRTRAINING,WCO_SEAHPRTRAINING,"Sexual exploitation, abuse and harassment prevention and response training",,,pending_verification
+harassment,gho,indicator,xmart,WCO_SEAHPRTRAINING_GROUPED_PER100,WCO_SEAHPRTRAINING_GROUPED_PER100,"Sexual exploitation, abuse and harassment prevention and response training by groups (%)",,,pending_verification
+harassment,gho,indicator,legacy,WCO_SEAHPRTRAINING_GROUPED_PER100,WCO_SEAHPRTRAINING_GROUPED_PER100,"Sexual exploitation, abuse and harassment prevention and response training by groups (%)",,,pending_verification
+harassment,sdg,indicator,unsdg,11.7.2,11.7.2,"Proportion of persons victim of non-sexual or sexual harassment, by sex, age, disability status and place of occurrence, in the previous 12 months",,,pending_verification
+harassment,sdg,series,unsdg,VC_VOH_SXPH,11.7.2,"Proportion of persons victim of non-sexual or sexual harassment, in the previous 12 months (%)",,,pending_verification
+hardship,gho,indicator,legacy,FINANCIALHARDSHIP_MILLIONOFPOP,FINANCIALHARDSHIP_MILLIONOFPOP,"Financial hardship in health and components (SDG 3.8.2, 2025 definition): population (millions)",,,pending_verification
+hardship,gho,indicator,legacy,FINANCIALHARDSHIP_PROPORTIONOFPOP,FINANCIALHARDSHIP_PROPORTIONOFPOP,"Financial hardship in health and components (SDG 3.8.2, 2025 definition): population (%)",,,pending_verification
+harm,ghe,cause,xmart,1610,1610,Self-harm,,,pending_verification
+harm,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+harm,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+harm,gho,indicator,legacy,RSUD_79,RSUD_79,Harm reduction programmes for IDUs,,,pending_verification
+harm,gho,indicator,legacy,SA_0000001467,SA_0000001467,Perceived trend in alcohol-related harm and consequences,,,pending_verification
+harm,gho,indicator,legacy,SA_0000001705,SA_0000001705,System for monitoring alcohol-related harm,,,pending_verification
+harm,gho,indicator,legacy,SA_0000001761,SA_0000001761,National guidelines for the prevention and reduction of alcohol-related harm in schools,,,pending_verification
+harm,gho,indicator,legacy,SA_0000001761_ARCHIVED,SA_0000001761_ARCHIVED,National guidelines for the prevention and reduction of alcohol-related harm in schools,,,pending_verification
+harm,gho,indicator,legacy,SA_0000001763,SA_0000001763,Workplace representatives nationally involved to prevent and address alcohol-related harm,,,pending_verification
+harm,gho,indicator,legacy,SA_0000001763_ARCHIVED,SA_0000001763_ARCHIVED,Workplace representatives nationally involved to prevent and address alcohol-related harm,,,pending_verification

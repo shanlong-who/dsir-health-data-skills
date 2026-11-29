@@ -1,0 +1,61 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+sold,gho,indicator,legacy,R_Sp_excise_estimate,R_Sp_excise_estimate,Most sold brand of cigarettes - taxes as a % of price - specific excise,,,pending_verification
+sold,gho,indicator,legacy,R_VAT_estimate,R_VAT_estimate,Most sold brand of cigarettes - taxes as a % of price - value added tax,,,pending_verification
+sold,gho,indicator,legacy,R_afford_gdp,R_afford_gdp,Affordability - percentage of GDP per capita required to purchase 2000 cigarettes of the most sold brand,,,pending_verification
+sold,gho,indicator,legacy,R_afford_inflation_adjusted_price_lcu,R_afford_inflation_adjusted_price_lcu,Inflation-adjusted prices for most sold brand of cigarettes: Price in local currency adjusted by year on year changes in average consumer prices in each country,,,pending_verification
+sold,gho,indicator,legacy,R_afford_inflation_adjusted_price_ppp,R_afford_inflation_adjusted_price_ppp,Inflation-adjusted prices for most sold brand of cigarettes: Prices in purchasing power parity adjusted by year on year changes in average consumer prices in the United States of America,,,pending_verification
+sold,gho,indicator,legacy,R_imp_duty_estimate,R_imp_duty_estimate,Most sold brand of cigarettes - taxes as a % of price - import duties,,,pending_verification
+sold,gho,indicator,legacy,R_total_tax_estimate,R_total_tax_estimate,Most sold brand of cigarettes - taxes as a % of price - total tax,,,pending_verification
+sold,gho,indicator,legacy,R_type_variant,R_type_variant,Most sold brand of other tobacco type,,,pending_verification
+sold,gho,indicator,legacy,TAXBEV_MOSTSOLDSPIRIT,TAXBEV_MOSTSOLDSPIRIT,Most sold type of spirit,,,pending_verification
+sold,gho,indicator,legacy,TOBACCO_0000000367,TOBACCO_0000000367,Nicotine replacement therapy - legally sold,,,pending_verification
+sold,gho,indicator,legacy,TOBACCO_0000000369,TOBACCO_0000000369,Bupropion - legally sold,,,pending_verification
+sold,gho,indicator,legacy,TOBACCO_0000000371,TOBACCO_0000000371,Varenicline - legally sold,,,pending_verification
+sold,gho,indicator,legacy,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,Tobacco Raise taxes: Inflation-adjusted prices for most sold brand of cigarettes,,,pending_verification
+solid,gho,indicator,xmart,2022_EV_6.1.10,2022_EV_6.1.10,"Have risk assessments been conducted? [Runoff and solid waste from slaughterhouses (abattoirs), traditional markets and food processing plants.*]",,,pending_verification
+solid,gho,indicator,xmart,2022_EV_6.1.11,2022_EV_6.1.11,Have risk assessments been conducted? [Liquid and solid waste from intensive terrestrial animal production prior to use in agriculture],,,pending_verification
+solid,gho,indicator,xmart,2022_EV_6.1.12,2022_EV_6.1.12,Have risk assessments been conducted? [Liquid and solid waste from intensive aquatic animal production prior to use in agriculture],,,pending_verification
+solid,gho,indicator,xmart,2022_EV_6.1.13,2022_EV_6.1.13,Have risk assessments been conducted? [Human solid waste that may be used for agricultural purposes],,,pending_verification
+solid,gho,indicator,xmart,2022_EV_6.1.3,2022_EV_6.1.3,Have risk assessments been conducted? [Management of solid clinical waste from health facilities to be destroyed by incineration. ],,,pending_verification
+solid,gho,indicator,xmart,2022_EV_6.1.6,2022_EV_6.1.6,Have risk assessments been conducted? [Discharges from intensive terrestrial animal production (liquid and/or solid waste)],,,pending_verification
+solid,gho,indicator,xmart,2022_EV_6.1.7,2022_EV_6.1.7,Have risk assessments been conducted? [Discharges from intensive aquatic animal production (liquid and solid waste)],,,pending_verification
+solid,gho,indicator,xmart,2022_EV_6.2.10,2022_EV_6.2.10,"Are there legislation and/or regulation and policies to mitigate risks? [Runoff and solid waste from slaughterhouses (abattoirs), traditional markets and food processing plants.*]",,,pending_verification
+solid,gho,indicator,xmart,2022_EV_6.2.11,2022_EV_6.2.11,Are there legislation and/or regulation and policies to mitigate risks? [Liquid and solid waste from intensive terrestrial animal production prior to use in agriculture],,,pending_verification
+solid,gho,indicator,xmart,2022_EV_6.2.12,2022_EV_6.2.12,Are there legislation and/or regulation and policies to mitigate risks? [Liquid and solid waste from intensive aquatic animal production prior to use in agriculture],,,pending_verification
+solid,gho,indicator,xmart,2022_EV_6.2.13,2022_EV_6.2.13,Are there legislation and/or regulation and policies to mitigate risks? [Human solid waste that may be used for agricultural purposes],,,pending_verification
+solid,gho,indicator,xmart,2022_EV_6.2.3,2022_EV_6.2.3,Are there legislation and/or regulation and policies to mitigate risks? [Management of solid clinical waste from health facilities to be destroyed by incineration. ],,,pending_verification
+solid,gho,indicator,xmart,2022_EV_6.2.6,2022_EV_6.2.6,Are there legislation and/or regulation and policies to mitigate risks? [Discharges from intensive terrestrial animal production (liquid and/or solid waste)],,,pending_verification
+solid,gho,indicator,xmart,2022_EV_6.2.7,2022_EV_6.2.7,Are there legislation and/or regulation and policies to mitigate risks? [Discharges from intensive aquatic animal production (liquid and solid waste)],,,pending_verification
+solid,gho,indicator,legacy,NLIS_NU_CA_053,NLIS_NU_CA_053,"NLIS: Introduction to solid, semisolid or soft foods in infants 6-8 months (%)",,,pending_verification
+solid,gho,indicator,legacy,NUT_CF_ISSSF,NUT_CF_ISSSF,"Introduction of solid, semi-solid or soft foods 6-8 months",,,pending_verification
+solid,gho,indicator,legacy,WHS5_512,WHS5_512,Population using solid fuels (%),,,pending_verification
+solid,sdg,indicator,unsdg,11.6.1,11.6.1,"Proportion of municipal solid waste collected and managed in controlled facilities out of total municipal waste generated, by cities",,,pending_verification
+solid,sdg,series,unsdg,EN_REF_WASCOL,11.6.1,"Municipal Solid Waste collection coverage, by cities (%)",,,pending_verification
+solium,gho,indicator,legacy,NTD_TSOL1,NTD_TSOL1,Status of endemicity of Taenia solium,,,pending_verification
+some,gho,indicator,legacy,E20_subnational_exists,E20_subnational_exists,"Subnational laws or regulations exist banning some or all types of tobacco advertising, promotion and sponsorship",,,pending_verification
+someone,gho,indicator,legacy,RHR_NPSV,RHR_NPSV,Proportion of women and girls aged 15 years and older who have been subjected to sexual violence by someone other than a partner in their lifetime since age 15 (%),,,pending_verification
+someone,gho,indicator,legacy,RHR_NPSV12M,RHR_NPSV12M,Proportion of women and girls aged 15 years or older who have been subjected to sexual violence by someone other than a partner in the past 12 months (%) – related to SDG 5.2.2,,,pending_verification
+sought,gho,indicator,xmart,TB_ps_sympt_pos_hs_by_facility_pct,TB_ps_sympt_pos_hs_by_facility_pct,The proportion of symptomatic participants who sought care in a public facility/private facility/other,,,pending_verification
+sought,gho,indicator,xmart,WCAH_U5FSC,WCAH_U5FSC,Proportion of children under five years of age with fever for whom advice or treatment was sought,,,pending_verification
+sound,sdg,indicator,unsdg,17.7.1,17.7.1,"Total amount of funding for developing and developed countries to promote the development, transfer, dissemination and diffusion of environmentally sound technologies",,,pending_verification
+sound,sdg,series,unsdg,DC_ENVTECH_EXP,17.7.1,Amount of tracked exported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+sound,sdg,series,unsdg,DC_ENVTECH_IMP,17.7.1,Amount of tracked imported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+sound,sdg,series,unsdg,DC_ENVTECH_INV,17.7.1,"Total investment in Environment Sound Technologies, by sector (current United States dollars)",,,pending_verification
+sound,sdg,series,unsdg,DC_ENVTECH_REXP,17.7.1,Amount of tracked re-exported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+sound,sdg,series,unsdg,DC_ENVTECH_RIMP,17.7.1,Amount of tracked re-imported Environmentally Sound Technologies (current United States dollars),,,pending_verification
+sound,sdg,series,unsdg,DC_ENVTECH_TT,17.7.1,Total trade of tracked Environmentally Sound Technologies (current United States dollars),,,pending_verification
+soundness,sdg,indicator,unsdg,10.5.1,10.5.1,Financial Soundness Indicators,,,pending_verification
+source,gho,indicator,legacy,CARE_SEEK,CARE_SEEK,Care-seeking by type of patient and source of care (%) (see CARE_SOURCE),,,pending_verification
+source,gho,indicator,legacy,CARE_SOURCE,CARE_SOURCE,Care-seeking by type of patient and source of care (%),,,pending_verification
+source,gho,indicator,xmart,TB_budget_source_money,TB_budget_source_money,TB_budget_source_money,,,pending_verification
+source,gho,indicator,xmart,TB_budget_source_prct,TB_budget_source_prct,TB_budget_source_prct,,,pending_verification
+source,sdg,indicator,unsdg,11.4.1,11.4.1,"Total per capita expenditure on the preservation, protection and conservation of all cultural and natural heritage, by source of funding (public, private), type of heritage (cultural, natural) and level of government (national, regional, and local/municipal)",,,pending_verification
+source,sdg,indicator,unsdg,17.1.1,17.1.1,"Total government revenue as a proportion of GDP, by source",,,pending_verification
+source,sdg,indicator,unsdg,17.18.3,17.18.3,"Number of countries with a national statistical plan that is fully funded and under implementation, by source of funding",,,pending_verification
+sourced,gho,indicator,legacy,HEP_GAM_VOLTRON,HEP_GAM_VOLTRON,Hepatitis GAM-sourced indicator,,,pending_verification
+sources,gho,indicator,xmart,ASSISTIVETECH_SOURCESOFAT,ASSISTIVETECH_SOURCESOFAT,Sources of assistive products (%),,,pending_verification
+sources,gho,indicator,legacy,ASSISTIVETECH_SOURCESOFAT,ASSISTIVETECH_SOURCESOFAT,Sources of assistive products (%),,,pending_verification
+sources,gho,indicator,legacy,GDO_q16x1x1_1,GDO_q16x1x1_1,Data sources used to routinely monitor people with dementia (Clinical records),,,pending_verification
+sources,gho,indicator,legacy,GDO_q16x1x1_2,GDO_q16x1x1_2,Data sources used to routinely monitor people with dementia (Household surveys),,,pending_verification
+sources,gho,indicator,legacy,GDO_q16x1x1_3,GDO_q16x1x1_3,Data sources used to routinely monitor people with dementia (Administrative data),,,pending_verification
+sources,gho,indicator,legacy,GDO_q16x1x1_4,GDO_q16x1x1_4,Data sources used to routinely monitor people with dementia (Facility survey or records),,,pending_verification

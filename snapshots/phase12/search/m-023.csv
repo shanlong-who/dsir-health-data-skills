@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+moderate,sdg,series,unsdg,AG_PRD_FIESMSN,2.1.2,Population in moderate or severe food insecurity (thousands of people),,,pending_verification
+moderate,sdg,series,unsdg,ER_H2O_RURP,6.b.1,"Countries with users/communities participating in planning programs in rural drinking-water supply, by level of participation (3 = High; 2 = Moderate; 1 = Low; 0 = NA)",,,pending_verification
+moderate,sdg,series,unsdg,ER_WAT_PART,6.b.1,"Countries with users/communities participating in planning programs in water resources planning and management, by level of participation (3 = High; 2 = Moderate; 1 = Low; 0 = NA)",,,pending_verification
+moderately,sdg,series,unsdg,AG_FPA_HMFP,2.c.1,"Proportion of countries recording abnormally high or moderately high food prices, according to the Indicator of Food Price Anomalies (%)",,,pending_verification
+moderately,sdg,series,unsdg,SH_STA_STNT,2.2.1,Proportion of children moderately or severely stunted (%),,,pending_verification
+moderately,sdg,series,unsdg,SH_STA_STNTN,2.2.1,Children moderately or severely stunted (thousands),,,pending_verification
+moderately,sdg,series,unsdg,SH_STA_WAST,2.2.2,Proportion of children moderately or severely wasted (%),,,pending_verification
+moderately,sdg,series,unsdg,SH_STA_WASTN,2.2.2,Children moderately or severely wasted (thousands),,,pending_verification
+moderately,sdg,series,unsdg,SN_STA_OVWGT,2.2.2,Proportion of children moderately or severely overweight (%),,,pending_verification
+moderately,sdg,series,unsdg,SN_STA_OVWGTN,2.2.2,Children moderately or severely overweight (thousands),,,pending_verification
+modern,gho,indicator,xmart,BC_CPAMM,BC_CPAMM,Contraceptive prevalence - any modern method (among women aged 15-49 years),,,pending_verification
+modern,gho,indicator,xmart,BC_FPSMM,BC_FPSMM,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (SDG 3.7.1),,,pending_verification
+modern,gho,indicator,legacy,FAMILYPLANNINGUNPDUHC,FAMILYPLANNINGUNPDUHC,Women who have their need for family planning satisfied with modern methods (%) - modelled estimates,,,pending_verification
+modern,gho,indicator,xmart,SDGFPALL,SDGFPALL,Proportion of women of reproductive age who have their need for family planning satisfied with modern methods (%),,,pending_verification
+modern,gho,indicator,legacy,SDGFPALL,SDGFPALL,Women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (%),,,pending_verification
+modern,gho,indicator,legacy,cpmo,cpmo,Contraceptive prevalence - modern methods (%),,,pending_verification
+modern,gho,indicator,legacy,cpmt,cpmt,Contraceptive prevalence - modern and traditional methods (%),,,pending_verification
+modern,gho,indicator,legacy,fps,fps,Demand for family planning satisfied - modern and traditional methods (%),,,pending_verification
+modern,gho,indicator,legacy,fpsmo,fpsmo,Demand for family planning satisfied - modern methods (%),,,pending_verification
+modern,sdg,indicator,unsdg,3.7.1,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods,,,pending_verification
+modern,sdg,series,unsdg,SH_FPL_MTMM,3.7.1,Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (% of women aged 15-49 years),,,pending_verification
+modification,gho,indicator,legacy,GDO_q14x2_3,GDO_q14x2_3,Existence of dementia-friendly initiative for assistance with home modification,,,pending_verification
+modsev,gho,indicator,xmart,TB_fao_foodinsecur_modsev_prct,TB_fao_foodinsecur_modsev_prct,TB_fao_foodinsecur_modsev_prct,,,pending_verification
+moh,gho,indicator,xmart,MN_61,MN_61,National guideline/policy/law requiring the MPDSR Committee at health facilities or the MoH to develop a response plan on quality improvements based on the analysed death reviews,,,pending_verification
+moh,gho,indicator,legacy,ORALHEALTH_NCD_STAFF,ORALHEALTH_NCD_STAFF,Presence of dedicated staff for oral health working on NCDs at the MoH,,,pending_verification
+molecular,gho,indicator,xmart,TB_wrd_test_performed_num,TB_wrd_test_performed_num,Total number of diagnostic tests performed using molecular WHO-recommended rapid diagnostics,,,pending_verification
+molecular,gho,indicator,xmart,TB_wrd_test_pos_num,TB_wrd_test_pos_num,positive results among the diagnostic tests performed using molecular WHO-recommended rapid diagnostic,,,pending_verification
+molecular,gho,indicator,xmart,TB_wrd_test_pos_prct,TB_wrd_test_pos_prct,Percentage of positive results among diagnostic tests performed using molecular WHO recommended rapid diagnostic tests,,,pending_verification
+money,gho,indicator,xmart,TB_budget_gap_money,TB_budget_gap_money,TB_budget_gap_money,,,pending_verification
+money,gho,indicator,xmart,TB_budget_source_money,TB_budget_source_money,TB_budget_source_money,,,pending_verification
+money,gho,indicator,xmart,TB_fund_rcvd_exp_money,TB_fund_rcvd_exp_money,TB_fund_rcvd_exp_money,,,pending_verification
+money,gho,indicator,xmart,TB_fund_rcvd_money,TB_fund_rcvd_money,TB_fund_rcvd_money,,,pending_verification
+money,sdg,indicator,unsdg,8.10.2,8.10.2,Proportion of adults (15 years and older) with an account at a bank or other financial institution or with a mobile-money-service provider,,,pending_verification
+money,sdg,series,unsdg,FB_BNK_ACCSS,8.10.2,"Proportion of adults (15 years and older) with an account at a financial institution or mobile-money-service provider, by sex (% of adults aged 15 years and older)",,,pending_verification
+money,sdg,series,unsdg,FB_BNK_ACCSS_ILF,8.10.2,Proportion of adults (15 years and older) active in labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),,,pending_verification
+money,sdg,series,unsdg,FB_BNK_ACCSS_OLF,8.10.2,Proportion of adults (15 years and older) out of labor force with an account at a financial institution or mobile-money-service provider (% of adults aged 15 years and older),,,pending_verification
+money,sdg,series,unsdg,FM_LBL_BMNY_IR_ZS,17.13.1,Broad money to total reserves ratio,,,pending_verification
+money,sdg,series,unsdg,FM_LBL_BMNY_ZG,17.13.1,Annual broad money growth (%),,,pending_verification
+monitor,gho,indicator,xmart,2022_OH_2.4.b,2022_OH_2.4.b,Does the multisector coordination mechanism review current and previous year data from TrACSS as a way to monitor progress of AMR national action plan implementation?,,,pending_verification
+monitor,gho,indicator,legacy,GDO_q16x1x1_1,GDO_q16x1x1_1,Data sources used to routinely monitor people with dementia (Clinical records),,,pending_verification
+monitor,gho,indicator,legacy,GDO_q16x1x1_2,GDO_q16x1x1_2,Data sources used to routinely monitor people with dementia (Household surveys),,,pending_verification
+monitor,gho,indicator,legacy,GDO_q16x1x1_3,GDO_q16x1x1_3,Data sources used to routinely monitor people with dementia (Administrative data),,,pending_verification
+monitor,gho,indicator,legacy,GDO_q16x1x1_4,GDO_q16x1x1_4,Data sources used to routinely monitor people with dementia (Facility survey or records),,,pending_verification
+monitor,gho,indicator,legacy,GDO_q16x1x1_other,GDO_q16x1x1_other,Data sources used to routinely monitor people with dementia (Other),,,pending_verification
+monitor,gho,indicator,legacy,GDO_q16x1x2_1,GDO_q16x1x2_1,Electronic availability of data sources used to routinely monitor people with dementia,,,pending_verification
+monitor,gho,indicator,legacy,GDO_q16x1x2_2,GDO_q16x1x2_2,Data used to routinely monitor people with dementia can be disaggregated,,,pending_verification
+monitor,gho,indicator,legacy,TOBACCO_MPOWER_M1_PREVALENCE,TOBACCO_MPOWER_M1_PREVALENCE,"Tobacco Monitor: population-based national surveys, tobacco use and smoking, prevalence",,,pending_verification
+monitor,gho,indicator,legacy,TOBACCO_MPOWER_M1_TOBACCOUSESMOKING,TOBACCO_MPOWER_M1_TOBACCOUSESMOKING,"Tobacco Monitor: population-based national surveys, tobacco use and smoking",,,pending_verification
+monitor,gho,indicator,legacy,TOBACCO_MPOWER_M2_PREVALENCE,TOBACCO_MPOWER_M2_PREVALENCE,"Tobacco Monitor: population-based national surveys, smokeless tobacco or e-cigarettes, prevalence",,,pending_verification
+monitor,gho,indicator,legacy,TOBACCO_MPOWER_M2_SMOKELESSECIGARETTES,TOBACCO_MPOWER_M2_SMOKELESSECIGARETTES,"Tobacco Monitor: population-based national surveys, smokeless tobacco or e-cigarettes",,,pending_verification
+monitor,gho,indicator,legacy,TOBACCO_MPOWER_M3_PREVALENCE,TOBACCO_MPOWER_M3_PREVALENCE,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking, prevalence",,,pending_verification
+monitor,gho,indicator,legacy,TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL,TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking",,,pending_verification
+monitor,gho,indicator,legacy,TOBACCO_MPOWER_M4_PREVALENCE,TOBACCO_MPOWER_M4_PREVALENCE,"Tobacco Monitor: school-based national surveys, smokeless tobacco or e-cigarettes, prevalence",,,pending_verification
+monitor,gho,indicator,legacy,TOBACCO_MPOWER_M4_SMOKELESSECIGARETTESSCHOOL,TOBACCO_MPOWER_M4_SMOKELESSECIGARETTESSCHOOL,"Tobacco Monitor: school-based national surveys, smokeless tobacco or e-cigarettes",,,pending_verification
+monitor,gho,indicator,legacy,TOBACCO_MPOWER_OVERVIEW,TOBACCO_MPOWER_OVERVIEW,"Tobacco MPOWER overview: Monitor, Protect people, Offer help, Warn of dangers, Enforce bans, Raise taxes",,,pending_verification
+monitor,gho,indicator,xmart,uwgt5,uwgt5,Underweight prevalence in children aged < 5 years (%) (Health inequality monitor),,,pending_verification
+monitor,sdg,indicator,unsdg,12.b.1,12.b.1,Implementation of standard accounting tools to monitor the economic and environmental aspects of tourism sustainability,,,pending_verification
+monitor,sdg,indicator,unsdg,5.1.1,5.1.1,"Whether or not legal frameworks are in place to promote, enforce and monitor equality and non‑discrimination on the basis of sex",,,pending_verification
+monitor,sdg,series,unsdg,SG_LGL_GENEQEMP,5.1.1,"Legal frameworks that promote, enforce and monitor gender equality (percentage of achievement, 0 - 100) -- Area 3: employment and economic benefits",,,pending_verification
+monitor,sdg,series,unsdg,SG_LGL_GENEQLFP,5.1.1,"Legal frameworks that promote, enforce and monitor gender equality (percentage of achievement, 0 - 100) -- Area 1: overarching legal frameworks and public life",,,pending_verification
+monitor,sdg,series,unsdg,SG_LGL_GENEQMAR,5.1.1,"Legal frameworks that promote, enforce and monitor gender equality (percentage of achievement, 0 - 100) -- Area 4: marriage and family",,,pending_verification

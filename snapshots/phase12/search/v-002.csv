@@ -1,0 +1,68 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+value,gho,indicator,legacy,R_VAT_estimate,R_VAT_estimate,Most sold brand of cigarettes - taxes as a % of price - value added tax,,,pending_verification
+value,gho,indicator,legacy,Rev_VAT,Rev_VAT,Annual tax revenues - value added tax (vat) and other sales taxes,,,pending_verification
+value,gho,indicator,legacy,SA_0000001551,SA_0000001551,Value-added tax (VAT) on alcohol (%),,,pending_verification
+value,gho,indicator,legacy,SA_0000001551_ARCHIVED,SA_0000001551_ARCHIVED,Value-added tax (VAT) on alcohol (%),,,pending_verification
+value,gho,indicator,legacy,TAXBEV_VATSALES,TAXBEV_VATSALES,Value-added/sales tax on beverages (%),,,pending_verification
+value,sdg,indicator,unsdg,16.4.1,16.4.1,Total value of inward and outward illicit financial flows (in current United States dollars),,,pending_verification
+value,sdg,indicator,unsdg,17.19.1,17.19.1,Dollar value of all resources made available to strengthen statistical capacity in developing countries,,,pending_verification
+value,sdg,indicator,unsdg,17.9.1,17.9.1,Dollar value of official development assistance committed to developing countries,,,pending_verification
+value,sdg,indicator,unsdg,9.2.1,9.2.1,Manufacturing value added as a proportion of GDP and per capita,,,pending_verification
+value,sdg,indicator,unsdg,9.3.1,9.3.1,"Proportion of small-scale industries in total industry value added, based on (a) international classification and (b) national classifications",,,pending_verification
+value,sdg,indicator,unsdg,9.4.1,9.4.1,CO2 emission per unit of value added,,,pending_verification
+value,sdg,indicator,unsdg,9.b.1,9.b.1,Proportion of medium and high-tech industry value added in total value added,,,pending_verification
+value,sdg,series,unsdg,AG_LND_FOVH,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of farm output value per hectare (%),,,pending_verification
+value,sdg,series,unsdg,AG_PRD_AGVAS,2.a.1,Agriculture value added share of GDP (%),,,pending_verification
+value,sdg,series,unsdg,DI_ILL_IN,16.4.1,Total value of inward illicit financial flows,,,pending_verification
+value,sdg,series,unsdg,DI_ILL_OUT,16.4.1,Total value of outward illicit financial flows,,,pending_verification
+value,sdg,series,unsdg,EN_ATM_CO2MVA,9.4.1,Carbon dioxide emissions from manufacturing industries per unit of manufacturing value added (kilogrammes of CO2 per constant 2020 United States dollars),,,pending_verification
+value,sdg,series,unsdg,NV_IND_MANF,9.2.1,Manufacturing value added (constant 2020 United States dollars) as a proportion of GDP (%),,,pending_verification
+value,sdg,series,unsdg,NV_IND_MANFPC,9.2.1,Manufacturing value added per capita (constant 2020 United States dollars),,,pending_verification
+value,sdg,series,unsdg,NV_IND_MANF_CD,9.2.1,Manufacturing value added (current United States dollars) as a proportion of GDP (%),,,pending_verification
+value,sdg,series,unsdg,NV_IND_SSIS,9.3.1,Proportion of small-scale manufacturing industries in total manufacturing value added based on international classification (%),,,pending_verification
+value,sdg,series,unsdg,NV_IND_SSIS_NC,9.3.1,Proportion of small-scale industries in total industry value added based on national classification (%),,,pending_verification
+value,sdg,series,unsdg,NV_IND_TECH,9.b.1,Proportion of medium and high-tech manufacturing value added in total value added (%),,,pending_verification
+value,sdg,series,unsdg,SG_STT_CAPTY,17.19.1,Dollar value of all resources made available to strengthen statistical capacity in developing countries (current United States dollars),,,pending_verification
+values,sdg,series,unsdg,ER_BDY_SEEA,15.9.1,"Countries with integrated biodiversity values into national accounting and reporting systems, defined as implementation of the System of Environmental-Economic Accounting (1 = YES; 0 = NO)",,,pending_verification
+varenicline,gho,indicator,legacy,O_Varen_ins,O_Varen_ins,Varenicline - cost covered,,,pending_verification
+varenicline,gho,indicator,legacy,O_Varen_sold,O_Varen_sold,Varenicline - legally sold,,,pending_verification
+varenicline,gho,indicator,legacy,O_Varen_where,O_Varen_where,Varenicline - place available,,,pending_verification
+varenicline,gho,indicator,legacy,TOBACCO_0000000371,TOBACCO_0000000371,Varenicline - legally sold,,,pending_verification
+varenicline,gho,indicator,legacy,TOBACCO_0000000372,TOBACCO_0000000372,Varenicline - place available,,,pending_verification
+variant,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_CUMULATIVE,COVID_VARIANT_COUNTRIES_CUMULATIVE,Number of countries where SARS-CoV-2 variant is found (Cumulative),,,pending_verification
+variant,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_LAST_28DAYS,COVID_VARIANT_COUNTRIES_LAST_28DAYS,Number of countries where SARS-CoV-2 variant is found (Last 28 days),,,pending_verification
+variant,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_PER_WEEK,COVID_VARIANT_COUNTRIES_PER_WEEK,Number of countries where SARS-CoV-2 variant is found (Per Week),,,pending_verification
+variant,gho,indicator,xmart,COVID_VARIANT_PREVALENCE,COVID_VARIANT_PREVALENCE,"Prevalence of SARS-CoV-2, by variant",,,pending_verification
+variant,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_CHANGE,COVID_VARIANT_PREVALENCE_CHANGE,Percentage change in SARS-CoV-2 variant prevalence (%),,,pending_verification
+variant,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_CHANGE_LAST_28DAYS,COVID_VARIANT_PREVALENCE_CHANGE_LAST_28DAYS,Percentage change in SARS-CoV-2 variant prevalence (%) (Last 28 days),,,pending_verification
+variant,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_LAST_28DAYS,COVID_VARIANT_PREVALENCE_LAST_28DAYS,"Prevalence of SARS-CoV-2, by variant (Last 28 days)",,,pending_verification
+variant,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_PREVIOUS_28DAYS,COVID_VARIANT_PREVALENCE_PREVIOUS_28DAYS,"Prevalence of SARS-CoV-2, by variant (Previous 28 days)",,,pending_verification
+variant,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_CUMULATIVE,COVID_VARIANT_SEQUENCES_CUMULATIVE,"Number of sequences of the SARS-CoV-2, by variant (Cumulative)",,,pending_verification
+variant,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_LAST_28DAYS,COVID_VARIANT_SEQUENCES_LAST_28DAYS,"Number of sequences of the SARS-CoV-2, by variant (Last 28 days)",,,pending_verification
+variant,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_PER_WEEK,COVID_VARIANT_SEQUENCES_PER_WEEK,"Number of sequences of the SARS-CoV-2, by variant (Per Week)",,,pending_verification
+variation,sdg,series,unsdg,AG_LND_H2OAVAIL,2.4.1,Proportion of agricultural land area that has achieved an acceptable or desirable level of variation in water availability (%),,,pending_verification
+various,gho,indicator,legacy,GOE_Q203,GOE_Q203,Lack of integration between various health services,,,pending_verification
+vat,gho,indicator,legacy,R_excise_retail_price_base,R_excise_retail_price_base,Tax structure: Retail price used as base of ad valorem component in ad valorem or mixed excise regime (or retail price exclusive of VAT),,,pending_verification
+vat,gho,indicator,legacy,Rev_VAT,Rev_VAT,Annual tax revenues - value added tax (vat) and other sales taxes,,,pending_verification
+vat,gho,indicator,legacy,SA_0000001551,SA_0000001551,Value-added tax (VAT) on alcohol (%),,,pending_verification
+vat,gho,indicator,legacy,SA_0000001551_ARCHIVED,SA_0000001551_ARCHIVED,Value-added tax (VAT) on alcohol (%),,,pending_verification
+vat,gho,indicator,legacy,TAXBEV_VATSPECIAL_LOHI,TAXBEV_VATSPECIAL_LOHI,Special VAT is lower or higher than standard VAT,,,pending_verification
+vat,gho,indicator,legacy,TAXBEV_VATSPECIAL_YN,TAXBEV_VATSPECIAL_YN,Special VAT (or sales tax) rate on non-alcoholic beverages (different from the standard VAT rate),,,pending_verification
+vaw,gho,indicator,xmart,VAW_clinicalguideline,VAW_clinicalguideline,Existence of clinical guidelines or protocols to guide health sector response to VAW,,,pending_verification
+vaw,gho,indicator,xmart,VAW_inhealthpolicy,VAW_inhealthpolicy,Existence of a national health sector plan or policy that includes VAW as a strategic priority,,,pending_verification
+vaw_clinicalguideline,gho,indicator,xmart,VAW_clinicalguideline,VAW_clinicalguideline,Existence of clinical guidelines or protocols to guide health sector response to VAW,,,pending_verification
+vaw_inhealthpolicy,gho,indicator,xmart,VAW_inhealthpolicy,VAW_inhealthpolicy,Existence of a national health sector plan or policy that includes VAW as a strategic priority,,,pending_verification
+vbcg,gho,indicator,legacy,vbcg,vbcg,"Archived, see health inequality website",,,pending_verification
+vc_arm_sztrace,sdg,series,unsdg,VC_ARM_SZTRACE,16.4.2,"Proportion of seized, found or surrendered arms whose illicit origin or context has been traced or established by a competent authority in line with international instruments",,,pending_verification
+vc_dsr_affct,sdg,series,unsdg,VC_DSR_AFFCT,1.5.1,Number of people affected by disaster (number),,,pending_verification
+vc_dsr_affct,sdg,series,unsdg,VC_DSR_AFFCT,11.5.1,Number of people affected by disaster (number),,,pending_verification
+vc_dsr_affct,sdg,series,unsdg,VC_DSR_AFFCT,13.1.1,Number of people affected by disaster (number),,,pending_verification
+vc_dsr_aglh,sdg,series,unsdg,VC_DSR_AGLH,1.5.2,Direct agriculture loss attributed to disasters (current United States dollars),,,pending_verification
+vc_dsr_aglh,sdg,series,unsdg,VC_DSR_AGLH,11.5.2,Direct agriculture loss attributed to disasters (current United States dollars),,,pending_verification
+vc_dsr_bsdn,sdg,series,unsdg,VC_DSR_BSDN,11.5.3,Number of disruptions to basic services attributed to disasters (number),,,pending_verification
+vc_dsr_cdan,sdg,series,unsdg,VC_DSR_CDAN,11.5.3,Number of damaged critical infrastructure attributed to disasters (number),,,pending_verification
+vc_dsr_cdyn,sdg,series,unsdg,VC_DSR_CDYN,11.5.3,Number of other destroyed or damaged critical infrastructure units and facilities attributed to disasters (number),,,pending_verification
+vc_dsr_chln,sdg,series,unsdg,VC_DSR_CHLN,1.5.2,Direct economic loss to cultural heritage damaged or destroyed attributed to disasters (millions of current United States dollars),,,pending_verification
+vc_dsr_chln,sdg,series,unsdg,VC_DSR_CHLN,11.5.2,Direct economic loss to cultural heritage damaged or destroyed attributed to disasters (millions of current United States dollars),,,pending_verification
+vc_dsr_ciln,sdg,series,unsdg,VC_DSR_CILN,1.5.2,Direct economic loss resulting from damaged or destroyed critical infrastructure attributed to disasters (current United States dollars),,,pending_verification
+vc_dsr_ciln,sdg,series,unsdg,VC_DSR_CILN,11.5.2,Direct economic loss resulting from damaged or destroyed critical infrastructure attributed to disasters (current United States dollars),,,pending_verification

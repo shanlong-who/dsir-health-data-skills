@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+capacity,sdg,series,unsdg,EG_EGY_RNEW,7.b.1,Installed renewable electricity-generating capacity (watts per capita),,,pending_verification
+capacity,sdg,series,unsdg,EG_EGY_RNEW,12.a.1,Installed renewable electricity-generating capacity (watts per capita),,,pending_verification
+capacity,sdg,series,unsdg,SG_STT_CAPTY,17.19.1,Dollar value of all resources made available to strengthen statistical capacity in developing countries (current United States dollars),,,pending_verification
+capacity,sdg,series,unsdg,SH_IHR_CAPS,3.d.1,"International Health Regulations (IHR) capacity, by type of IHR capacity (%)",,,pending_verification
+capita,gho,indicator,legacy,AIR_13,AIR_13,Household air pollution attributable deaths per 100'000 capita,,,pending_verification
+capita,gho,indicator,legacy,AIR_61,AIR_61,Household and ambient air pollution attributable DALYs (per 100 000 capita),,,pending_verification
+capita,gho,indicator,xmart,AIR_62,AIR_62,"Household and ambient air pollution attributable DALYs (per 100 000 capita, age-standardized)",,,pending_verification
+capita,gho,indicator,legacy,AIR_62,AIR_62,"Household and ambient air pollution attributable DALYs (per 100 000 capita, age-standardized)",,,pending_verification
+capita,gho,indicator,legacy,CC_3,CC_3,Climate change attributable deaths per 100'000 capita,,,pending_verification
+capita,gho,indicator,legacy,CC_4,CC_4,Climate change attributable DALYs per 100'000 capita,,,pending_verification
+capita,gho,indicator,legacy,FINPROTECTION_IMP_NPRELPL_POP,FINPROTECTION_IMP_NPRELPL_POP,"Population pushed below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+capita,gho,indicator,legacy,FINPROTECTION_IMP_NP_REL_LEVEL_MILLION,FINPROTECTION_IMP_NP_REL_LEVEL_MILLION,"Total population pushed below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (millions, regional, global)",,,pending_verification
+capita,gho,indicator,legacy,FINPROTECTION_IMP_NP_REL_LEVEL_SH,FINPROTECTION_IMP_NP_REL_LEVEL_SH,"Total population pushed below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, regional, global)",,,pending_verification
+capita,gho,indicator,legacy,FINPROTECTION_IMP_PG_RELPL_STD,FINPROTECTION_IMP_PG_RELPL_STD,"Increase in poverty gap due to household health expenditures, expressed as a proportion of a relative poverty line - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+capita,gho,indicator,legacy,FINPROTECTION_IMP_PRELPL_POP,FINPROTECTION_IMP_PRELPL_POP,"Population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, national, rural, urban)",,,pending_verification
+capita,gho,indicator,legacy,FINPROTECTION_IMP_PREL_LEVEL_MILLION,FINPROTECTION_IMP_PREL_LEVEL_MILLION,"Total population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (millions, regional, global)",,,pending_verification
+capita,gho,indicator,legacy,FINPROTECTION_IMP_PREL_LEVEL_SH,FINPROTECTION_IMP_PREL_LEVEL_SH,"Total population pushed further below a relative poverty line by household health expenditures - 60% of median daily per capita consumption or income (%, regional, global)",,,pending_verification
+capita,gho,indicator,legacy,GHED_CHE_pc_PPP_SHA2011,GHED_CHE_pc_PPP_SHA2011,Current health expenditure (CHE) per capita in PPP int$,,,pending_verification
+capita,gho,indicator,legacy,GHED_CHE_pc_US_SHA2011,GHED_CHE_pc_US_SHA2011,Current health expenditure (CHE) per capita in US$,,,pending_verification
+capita,gho,indicator,legacy,GHED_EXT_pc_PPP_SHA2011,GHED_EXT_pc_PPP_SHA2011,External health expenditure (EXT) per capita in PPP int$,,,pending_verification
+capita,gho,indicator,legacy,GHED_EXT_pc_US_SHA2011,GHED_EXT_pc_US_SHA2011,External health expenditure (EXT) per capita in US$,,,pending_verification
+capita,gho,indicator,legacy,GHED_GGHE-D_pc_PPP_SHA2011,GHED_GGHE-D_pc_PPP_SHA2011,Domestic general government health expenditure (GGHE-D) per capita in PPP int$,,,pending_verification
+capita,gho,indicator,legacy,GHED_GGHE-D_pc_US_SHA2011,GHED_GGHE-D_pc_US_SHA2011,Domestic general government health expenditure (GGHE-D) per capita in US$,,,pending_verification
+capita,gho,indicator,legacy,GHED_OOP_pc_PPP_SHA2011,GHED_OOP_pc_PPP_SHA2011,Out-of-pocket expenditure (OOP) per capita in PPP int$,,,pending_verification
+capita,gho,indicator,legacy,GHED_OOP_pc_US_SHA2011,GHED_OOP_pc_US_SHA2011,Out-of-pocket expenditure (OOP) per capita in US$,,,pending_verification
+capita,gho,indicator,legacy,GHED_PVT-D_pc_PPP_SHA2011,GHED_PVT-D_pc_PPP_SHA2011,Domestic private health expenditure (PVT-D) per capita in PPP int$,,,pending_verification
+capita,gho,indicator,legacy,GHED_PVT-D_pc_US_SHA2011,GHED_PVT-D_pc_US_SHA2011,Domestic private health expenditure (PVT-D) per capita in US$,,,pending_verification
+capita,gho,indicator,xmart,HE_FP_PPP,HE_FP_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+capita,gho,indicator,xmart,HE_MATERNAL_PPP,HE_MATERNAL_PPP,"Health expenditures on Maternal Conditions,in constant (2020) international $ (PPP) per capita",,,pending_verification
+capita,gho,indicator,xmart,HE_RH_PPP,HE_RH_PPP,"Health expenditures on Reproductive Health,in constant (2020) international $ (PPP) per capita",,,pending_verification
+capita,gho,indicator,xmart,HE_UNDER5_PPP,HE_UNDER5_PPP,"Health expenditures on the less than five-year-old population (<5-y),in constant (2020) international $ (PPP) per capita",,,pending_verification
+capita,gho,indicator,legacy,LEAD_7,LEAD_7,Lead attributable deaths per 100'000 capita,,,pending_verification
+capita,gho,indicator,legacy,LEAD_8,LEAD_8,Lead attributable DALYs per 100'000 capita,,,pending_verification
+capita,gho,indicator,xmart,NLIS_NU_CA_046,NLIS_NU_CA_046,GDP per capita (current international $),,,pending_verification
+capita,gho,indicator,legacy,OCC_11,OCC_11,Occupational carcinogens attributable deaths per 100'000 capita,,,pending_verification
+capita,gho,indicator,legacy,OCC_12,OCC_12,Occupational carcinogens attributable DALYs per 100'000 capita,,,pending_verification
+capita,gho,indicator,legacy,OCC_14,OCC_14,Occupational noise attributable DALYs per 100'000 capita,,,pending_verification
+capita,gho,indicator,legacy,OCC_17,OCC_17,Occupational ergonomic stressors attributable deaths per 100'000 capita,,,pending_verification
+capita,gho,indicator,legacy,OCC_18,OCC_18,Occupational ergonomic stressors attributable DALYs per 100'000 capita,,,pending_verification
+capita,gho,indicator,legacy,OCC_21,OCC_21,Occupational injuries attributable deaths per 100'000 capita,,,pending_verification
+capita,gho,indicator,legacy,OCC_22,OCC_22,Occupational injuries attributable DALYs per 100'000 capita,,,pending_verification
+capita,gho,indicator,legacy,OCC_3,OCC_3,Occupational risk factors attributable deaths per 100'000 capita,,,pending_verification
+capita,gho,indicator,legacy,OCC_4,OCC_4,Occupational risk factors attributable DALYs per 100'000 capita,,,pending_verification
+capita,gho,indicator,legacy,OCC_7,OCC_7,Occupational airborne particulates attributable deaths per 100'000 capita,,,pending_verification
+capita,gho,indicator,legacy,OCC_8,OCC_8,Occupational airborne particulates attributable DALYs per 100'000 capita,,,pending_verification
+capita,gho,indicator,legacy,ORALHEALTH_DENOMINATOR_CHEPPP,ORALHEALTH_DENOMINATOR_CHEPPP,Per capita current health expenditure in PPP (oral health),,,pending_verification
+capita,gho,indicator,legacy,ORALHEALTH_DENTALHEALTHCARE_EXP_PERCAP,ORALHEALTH_DENTALHEALTHCARE_EXP_PERCAP,Per capita expenditure on dental healthcare (US$),,,pending_verification
+capita,gho,indicator,legacy,ORALHEALTH_SUGAR_AVAILABILITY,ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),,,pending_verification
+capita,gho,indicator,legacy,RS_576,RS_576,Gross national income per capita (Atlas method),,,pending_verification
+capita,gho,indicator,legacy,R_afford_gdp,R_afford_gdp,Affordability - percentage of GDP per capita required to purchase 2000 cigarettes of the most sold brand,,,pending_verification
+capita,gho,indicator,legacy,SA_0000001400,SA_0000001400,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), by beverage type",,,pending_verification
+capita,gho,indicator,legacy,SA_0000001400_ARCHIVED,SA_0000001400_ARCHIVED,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol)",,,pending_verification
+capita,gho,indicator,legacy,SA_0000001401,SA_0000001401,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+capita,gho,indicator,legacy,SA_0000001401_ARCHIVED,SA_0000001401_ARCHIVED,"Alcohol, recorded per capita (15+) consumption (in litres of pure alcohol), three-year average",,,pending_verification
+capita,gho,indicator,legacy,SA_0000001402,SA_0000001402,"Alcohol, estimate of five-year change in recorded per capita (15+) consumption 2006-2010",,,pending_verification
+capita,gho,indicator,legacy,SA_0000001402_ARCHIVED,SA_0000001402_ARCHIVED,"Alcohol, estimate of five-year change in recorded per capita (15+) consumption 2006-2010",,,pending_verification
+capita,gho,indicator,legacy,SA_0000001403,SA_0000001403,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol)",,,pending_verification
+capita,gho,indicator,legacy,SA_0000001403_ARCHIVED,SA_0000001403_ARCHIVED,"Alcohol, total (recorded 3 year average + unrecorded) per capita (15+) consumption (in litres of pure alcohol)",,,pending_verification
+capita,gho,indicator,legacy,SA_0000001404,SA_0000001404,"Alcohol, drinkers only per capita (15+) consumption in litres of pure alcohol, three-year average",,,pending_verification
+capita,gho,indicator,legacy,SA_0000001404_ARCHIVED,SA_0000001404_ARCHIVED,"Alcohol, drinkers only per capita (15+)consumption in litres of pure alcohol",,,pending_verification
+capita,gho,indicator,legacy,SA_0000001406,SA_0000001406,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol)",,,pending_verification
+capita,gho,indicator,legacy,SA_0000001406_ARCHIVED,SA_0000001406_ARCHIVED,"Alcohol, unrecorded per capita (15+) consumption (in litres of pure alcohol)",,,pending_verification

@@ -1,0 +1,32 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+duty,gho,indicator,legacy,R_admin_duty_free_banned,R_admin_duty_free_banned,Tobacco tax administration: Sales of duty (or excise) free cigarettes banned,,,pending_verification
+duty,gho,indicator,legacy,R_admin_duty_free_limited,R_admin_duty_free_limited,Tax administration: Bans or limits on duty free imports by travellers,,,pending_verification
+duty,gho,indicator,legacy,SA_0000001547,SA_0000001547,Excise duty (average) per hectolitre in Euros,,,pending_verification
+duty,gho,indicator,legacy,SA_0000001547_ARCHIVED,SA_0000001547_ARCHIVED,Excise duty (average) per hectolitre in Euros,,,pending_verification
+duty,gho,indicator,legacy,SA_0000001549,SA_0000001549,Duty paid or excise stamp on alcohol container,,,pending_verification
+duty,gho,indicator,legacy,SA_0000001549_ARCHIVED,SA_0000001549_ARCHIVED,Duty paid or excise stamp on alcohol container,,,pending_verification
+duty,gho,indicator,legacy,W12_imports_dutyfree_A,W12_imports_dutyfree_A,Health warnings on cigarette packaging law applys to products whether manufactured domestically imported AND for duty-free sale,,,pending_verification
+duty,gho,indicator,legacy,W12_imports_dutyfree_B,W12_imports_dutyfree_B,Health warnings on other smoked tobacco packaging law applys to products whether manufactured domestically imported AND for duty-free sale,,,pending_verification
+duty,gho,indicator,legacy,W12_imports_dutyfree_C,W12_imports_dutyfree_C,Health warnings on smokeless tobacco packaging law applys to products whether manufactured domestically imported AND for duty-free sale,,,pending_verification
+dwellings,gho,indicator,legacy,RADON_Q501,RADON_Q501,Existence of national reference level for dwellings and buildings with high public occupancy,,,pending_verification
+dwellings,gho,indicator,legacy,RADON_Q501_1,RADON_Q501_1,Reference level for dwellings (Bq/m3),,,pending_verification
+dwellings,gho,indicator,legacy,RADON_Q703,RADON_Q703,Financial support provided for mitigation (existing dwellings),,,pending_verification
+dwellings,sdg,series,unsdg,VC_DSR_PDAN,1.5.1,Number of people whose damaged dwellings were attributed to disasters (number),,,pending_verification
+dwellings,sdg,series,unsdg,VC_DSR_PDAN,11.5.1,Number of people whose damaged dwellings were attributed to disasters (number),,,pending_verification
+dwellings,sdg,series,unsdg,VC_DSR_PDAN,13.1.1,Number of people whose damaged dwellings were attributed to disasters (number),,,pending_verification
+dwellings,sdg,series,unsdg,VC_DSR_PDYN,1.5.1,Number of people whose destroyed dwellings were attributed to disasters (number),,,pending_verification
+dwellings,sdg,series,unsdg,VC_DSR_PDYN,11.5.1,Number of people whose destroyed dwellings were attributed to disasters (number),,,pending_verification
+dwellings,sdg,series,unsdg,VC_DSR_PDYN,13.1.1,Number of people whose destroyed dwellings were attributed to disasters (number),,,pending_verification
+dx,gho,indicator,xmart,TB_dno_pop_os_dx_1h_prct,TB_dno_pop_os_dx_1h_prct,% pop within 1 hour travel time from HF on-site dx,,,pending_verification
+dying,gho,indicator,legacy,CHILDMORT5TO14,CHILDMORT5TO14,Mortality rate for 5-14 year-olds (probability of dying per 1000 children aged 5-14 years),,,pending_verification
+dying,gho,indicator,xmart,HIV_0000000006,HIV_0000000006,Number of people dying from HIV-related causes,,,pending_verification
+dying,gho,indicator,legacy,HIV_0000000006,HIV_0000000006,Number of people dying from HIV-related causes,,,pending_verification
+dying,gho,indicator,legacy,LIFE_0000000030,LIFE_0000000030,nqx - probability of dying between ages x and x+n,,,pending_verification
+dying,gho,indicator,legacy,LIFE_0000000032,LIFE_0000000032,ndx - number of people dying between ages x and x+n,,,pending_verification
+dying,gho,indicator,legacy,MDG_0000000001,MDG_0000000001,Infant mortality rate (probability of dying between birth and age 1 per 1000 live births),,,pending_verification
+dying,gho,indicator,legacy,MDG_0000000007,MDG_0000000007,Under-five mortality rate (probability of dying by age 5 per 1000 live births),,,pending_verification
+dying,gho,indicator,legacy,NCDMORT3070,NCDMORT3070,"Probability (%) of dying between age 30 and exact age 70 from any of cardiovascular disease, cancer, diabetes, or chronic respiratory disease",,,pending_verification
+dying,gho,indicator,legacy,WHOSIS_000004,WHOSIS_000004,Adult mortality rate (probability of dying between 15 and 60 years per 1000 population),,,pending_verification
+dynamics,sdg,indicator,unsdg,11.a.1,11.a.1,Number of countries that have national urban policies or regional development plans that (a) respond to population dynamics; (b) ensure balanced territorial development; and (c) increase local fiscal space,,,pending_verification
+dynamics,sdg,series,unsdg,SD_CPA_UPRDP,11.a.1,Countries that have national urban policies or regional development plans that respond to population dynamics; ensure balanced territorial development; and increase local fiscal space (1 = YES; 0 = NO),,,pending_verification
+dysthymia,ghe,cause,xmart,832,832,Dysthymia,,,pending_verification

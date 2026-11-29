@@ -1,0 +1,395 @@
+{
+  "dsir_version": "0.15.0",
+  "workflow_run": "46223168017",
+  "source_rows": 3725,
+  "excluded_rows": 1000,
+  "export_rows": 2725,
+  "sources": [
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:05:58Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=1&areaCode=104&areaCode=108&areaCode=11&areaCode=116&areaCode=12&areaCode=120&areaCode=13",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:05:59Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=132&areaCode=14&areaCode=140&areaCode=142&areaCode=143&areaCode=144&areaCode=145&areaCode=148",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:05:57Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=15&areaCode=150&areaCode=151&areaCode=154&areaCode=155&areaCode=156&areaCode=17&areaCode=170",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:05:57Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=174&areaCode=175&areaCode=178&areaCode=18&areaCode=180&areaCode=188&areaCode=19&areaCode=199",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:06:04Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=2&areaCode=202&areaCode=204&areaCode=21&areaCode=214&areaCode=218&areaCode=222&areaCode=226",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:06:04Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=231&areaCode=232&areaCode=24&areaCode=254&areaCode=262&areaCode=266&areaCode=268&areaCode=270",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:06:07Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=288&areaCode=29&areaCode=30&areaCode=31&areaCode=32&areaCode=320&areaCode=324&areaCode=328",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:06:05Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=332&areaCode=34&areaCode=340&areaCode=35&areaCode=356&areaCode=360&areaCode=364&areaCode=368",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:06:10Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=384&areaCode=39&areaCode=398&areaCode=4&areaCode=404&areaCode=408&areaCode=410&areaCode=417",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:06:10Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=418&areaCode=419&areaCode=430&areaCode=432&areaCode=450&areaCode=454&areaCode=458&areaCode=466",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:06:11Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=478&areaCode=484&areaCode=5&areaCode=50&areaCode=504&areaCode=508&areaCode=51&areaCode=512",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:06:15Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=513&areaCode=514&areaCode=515&areaCode=516&areaCode=524&areaCode=53&areaCode=54&areaCode=543",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:06:17Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=548&areaCode=558&areaCode=562&areaCode=566&areaCode=57&areaCode=586&areaCode=591&areaCode=598",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:06:16Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=600&areaCode=604&areaCode=608&areaCode=61&areaCode=62&areaCode=624&areaCode=626&areaCode=64",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:06:18Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=646&areaCode=678&areaCode=68&areaCode=682&areaCode=686&areaCode=694&areaCode=704&areaCode=706",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:06:20Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=710&areaCode=716&areaCode=72&areaCode=722&areaCode=728&areaCode=729&areaCode=740&areaCode=747",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:06:19Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=748&areaCode=753&areaCode=76&areaCode=760&areaCode=762&areaCode=764&areaCode=768&areaCode=784",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:06:23Z",
+      "retrieval_status": "live",
+      "record_count": 200,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=792&areaCode=795&areaCode=800&areaCode=818&areaCode=834&areaCode=84&areaCode=854&areaCode=860",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 200
+      }
+    },
+    {
+      "component": "observations",
+      "backend": "unsdg",
+      "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+      "retrieved_at": "2026-11-29T04:06:24Z",
+      "retrieval_status": "live",
+      "record_count": 125,
+      "api_version": "V5",
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=400&areaCode=862&areaCode=887&areaCode=894&areaCode=9&areaCode=90",
+        "pages_received": 1,
+        "expected_pages": 1,
+        "expected_rows": 125
+      }
+    }
+  ],
+  "independent_sample": {
+    "rows": 25,
+    "sources": [
+      {
+        "component": "observations",
+        "backend": "unsdg",
+        "endpoint": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data",
+        "retrieved_at": "2026-11-29T04:06:27Z",
+        "retrieval_status": "live",
+        "record_count": 25,
+        "api_version": "V5",
+        "source_release": null,
+        "cache_hit": false,
+        "status": "success",
+        "complete": true,
+        "query": {
+          "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=500&areaCode=704",
+          "pages_received": 1,
+          "expected_pages": 1,
+          "expected_rows": 25
+        }
+      }
+    ]
+  },
+  "geo_url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/3.3.3/GeoAreas"
+}

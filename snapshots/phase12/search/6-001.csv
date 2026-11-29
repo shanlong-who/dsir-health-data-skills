@@ -1,0 +1,73 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+6.1.1,sdg,indicator,unsdg,6.1.1,6.1.1,Proportion of population using safely managed drinking water services,,,pending_verification
+6.1.1,sdg,series,unsdg,SH_H2O_SAFE,6.1.1,"Proportion of population using safely managed drinking water services, by urban/rural (%)",,,pending_verification
+6.2.1,sdg,indicator,unsdg,6.2.1,6.2.1,Proportion of population using (a) safely managed sanitation services and (b) a hand-washing facility with soap and water,,,pending_verification
+6.2.1,sdg,series,unsdg,SH_SAN_DEFECT,6.2.1,"Proportion of population practicing open defecation, by urban/rural (%)",,,pending_verification
+6.2.1,sdg,series,unsdg,SH_SAN_HNDWSH,6.2.1,"Proportion of population with basic handwashing facilities on premises, by urban/rural (%)",,,pending_verification
+6.2.1,sdg,series,unsdg,SH_SAN_SAFE,6.2.1,"Proportion of population using safely managed sanitation services, by urban/rural (%)",,,pending_verification
+6.3.1,sdg,indicator,unsdg,6.3.1,6.3.1,Proportion of domestic and industrial wastewater flows safely treated,,,pending_verification
+6.3.1,sdg,series,unsdg,EN_WWT_GEN,6.3.1,Total wastewater generated (million m3/year),,,pending_verification
+6.3.1,sdg,series,unsdg,EN_WWT_TREAT,6.3.1,Total wastewater treated (million m3/year),,,pending_verification
+6.3.1,sdg,series,unsdg,EN_WWT_TREATR,6.3.1,"Proportion of wastewater treated, by activity and location (%)",,,pending_verification
+6.3.1,sdg,series,unsdg,EN_WWT_TREATR_SF,6.3.1,"Proportion of wastewater safely treated, by activity and location (%)",,,pending_verification
+6.3.1,sdg,series,unsdg,EN_WWT_TREAT_SF,6.3.1,Total wastewater safely treated (million m3/year),,,pending_verification
+6.3.1,sdg,series,unsdg,EN_WWT_WWDS,6.3.1,Proportion of safely treated domestic wastewater flows (%),,,pending_verification
+6.3.2,sdg,indicator,unsdg,6.3.2,6.3.2,Proportion of bodies of water with good ambient water quality,,,pending_verification
+6.3.2,sdg,series,unsdg,EN_H2O_GRAMBQ,6.3.2,Proportion of groundwater bodies with good ambient water quality (%),,,pending_verification
+6.3.2,sdg,series,unsdg,EN_H2O_OPAMBQ,6.3.2,Proportion of open water bodies with good ambient water quality (%),,,pending_verification
+6.3.2,sdg,series,unsdg,EN_H2O_RVAMBQ,6.3.2,Proportion of river water bodies with good ambient water quality (%),,,pending_verification
+6.3.2,sdg,series,unsdg,EN_H2O_WBAMBQ,6.3.2,Proportion of bodies of water with good ambient water quality (%),,,pending_verification
+6.4.1,sdg,indicator,unsdg,6.4.1,6.4.1,Change in water-use efficiency over time,,,pending_verification
+6.4.1,sdg,series,unsdg,ER_H2O_WUEYST,6.4.1,Water Use Efficiency (United States dollars per cubic meter),,,pending_verification
+6.4.2,sdg,indicator,unsdg,6.4.2,6.4.2,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources,,,pending_verification
+6.4.2,sdg,series,unsdg,ER_H2O_STRESS,6.4.2,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources (%),,,pending_verification
+6.5.1,sdg,indicator,unsdg,6.5.1,6.5.1,Degree of integrated water resources management,,,pending_verification
+6.5.1,sdg,series,unsdg,ER_H2O_IWRMD,6.5.1,Degree of integrated water resources management implementation (%),,,pending_verification
+6.5.1,sdg,series,unsdg,ER_H2O_IWRMD_EE,6.5.1,"Degree of integrated water resources management implementation, enabling environment (%)",,,pending_verification
+6.5.1,sdg,series,unsdg,ER_H2O_IWRMD_FI,6.5.1,"Degree of integrated water resources management implementation, financing (%)",,,pending_verification
+6.5.1,sdg,series,unsdg,ER_H2O_IWRMD_IP,6.5.1,"Degree of integrated water resources management implementation, institutions and participation (%)",,,pending_verification
+6.5.1,sdg,series,unsdg,ER_H2O_IWRMD_MI,6.5.1,"Degree of integrated water resources management implementation, management instruments (%)",,,pending_verification
+6.5.1,sdg,series,unsdg,ER_H2O_IWRMP,6.5.1,Proportion of countries by IWRM implementation category (%),,,pending_verification
+6.5.2,sdg,indicator,unsdg,6.5.2,6.5.2,Proportion of transboundary basin area with an operational arrangement for water cooperation,,,pending_verification
+6.5.2,sdg,series,unsdg,EG_TBA_H2CO,6.5.2,Proportion of transboundary basins (river and lake basins and aquifers) with an operational arrangement for water cooperation (%),,,pending_verification
+6.5.2,sdg,series,unsdg,EG_TBA_H2COAQ,6.5.2,Proportion of transboundary aquifers with an operational arrangement for water cooperation (%),,,pending_verification
+6.5.2,sdg,series,unsdg,EG_TBA_H2CORL,6.5.2,Proportion of transboundary river and lake basins with an operational arrangement for water cooperation (%),,,pending_verification
+6.6.1,sdg,indicator,unsdg,6.6.1,6.6.1,Change in the extent of water-related ecosystems over time,,,pending_verification
+6.6.1,sdg,series,unsdg,EN_LKRV_PWAC,6.6.1,Lakes and rivers permanent water area change (%),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_LKRV_PWAN,6.6.1,Lakes and rivers permanent water area (square kilometres),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_LKRV_PWAP,6.6.1,Lakes and rivers permanent water area (% of total land area),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_LKRV_SWAC,6.6.1,Lakes and rivers seasonal water area change (%),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_LKRV_SWAN,6.6.1,Lakes and rivers seasonal water area (square kilometres),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_LKRV_SWAP,6.6.1,Lakes and rivers seasonal water area (% of total land area),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_LKW_QLTRB,6.6.1,Lake water quality turbidity (%),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_LKW_QLTRST,6.6.1,Lake water quality trophic state (%),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_RSRV_MNWAC,6.6.1,Reservoir minimum water area change (%),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_RSRV_MNWAN,6.6.1,Reservoir minimum water area (square kilometres),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_RSRV_MNWAP,6.6.1,Reservoir minimum water area (% of total land area),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_RSRV_MXWAN,6.6.1,Reservoir maximum water area (square kilometres),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_RSRV_MXWAP,6.6.1,Reservoir maximum water area (% of total land area),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_RVR_MNRVFLC,6.6.1,Change in minimum river flow (%),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_RVR_MNRVFLN,6.6.1,River flow minimum (m3/s),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_RVR_MXRVFLC,6.6.1,Change in maximum river flow (%),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_RVR_MXRVFLN,6.6.1,River flow maximum (m3/s),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_WBE_HMWTL,6.6.1,Extent of human made wetlands (square kilometres),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_WBE_INWTL,6.6.1,Extent of inland wetlands (square kilometres),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_WBE_MANGC,6.6.1,Mangrove total area change (%),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_WBE_MANGN,6.6.1,Mangrove area (square kilometres),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_WBE_NDQTGRW,6.6.1,Nationally derived quantity of groundwater (millions of cubic metres per annum),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_WBE_WTLN,6.6.1,Wetlands area (square kilometres),,,pending_verification
+6.6.1,sdg,series,unsdg,EN_WBE_WTLP,6.6.1,Wetlands area (% of total land area),,,pending_verification
+6.a.1,sdg,indicator,unsdg,6.a.1,6.a.1,Amount of water- and sanitation-related official development assistance that is part of a government-coordinated spending plan,,,pending_verification
+6.a.1,sdg,series,unsdg,DC_TOF_WASHL,6.a.1,"Total official development assistance (gross disbursement) for water supply and sanitation, by recipient countries (millions of constant 2024 United States dollars)",,,pending_verification
+6.b.1,sdg,indicator,unsdg,6.b.1,6.b.1,Proportion of local administrative units with established and operational policies and procedures for participation of local communities in water and sanitation management,,,pending_verification
+6.b.1,sdg,series,unsdg,ER_H2O_PARTIC,6.b.1,Proportion of countries with high level of users/communities participating in planning programs in rural drinking-water supply (%),,,pending_verification
+6.b.1,sdg,series,unsdg,ER_H2O_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in rural drinking-water supply, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+6.b.1,sdg,series,unsdg,ER_H2O_PROCED,6.b.1,Proportion of countries with clearly defined procedures in law or policy for participation by service users/communities in planning program in rural drinking-water supply (%),,,pending_verification
+6.b.1,sdg,series,unsdg,ER_H2O_RURP,6.b.1,"Countries with users/communities participating in planning programs in rural drinking-water supply, by level of participation (3 = High; 2 = Moderate; 1 = Low; 0 = NA)",,,pending_verification
+6.b.1,sdg,series,unsdg,ER_WAT_PART,6.b.1,"Countries with users/communities participating in planning programs in water resources planning and management, by level of participation (3 = High; 2 = Moderate; 1 = Low; 0 = NA)",,,pending_verification
+6.b.1,sdg,series,unsdg,ER_WAT_PARTIC,6.b.1,Proportion of countries with high level of users/communities participating in planning programs in water resources planning and management (%),,,pending_verification
+6.b.1,sdg,series,unsdg,ER_WAT_PRDU,6.b.1,"Countries with procedures in law or policy for participation by service users/communities in planning program in water resources planning and management, by level of definition in procedures (10 = Clearly defined; 5 = Not clearly defined ; 0 = NA)",,,pending_verification
+6.b.1,sdg,series,unsdg,ER_WAT_PROCED,6.b.1,Proportion of countries with clearly defined procedures in law or policy for participation by service users/communities in planning program in water resources planning and management (%),,,pending_verification
+60,ghe,cause,xmart,60,60,Chlamydia,,,pending_verification
+60,gho,indicator,xmart,AGE_INSUFACT,AGE_INSUFACT,Prevalence of insufficient physical activity in older people aged 60 or over,,,pending_verification
+60,gho,indicator,xmart,AGE_OVER60,AGE_OVER60,Number of persons aged over 60 years or over (thousands),,,pending_verification

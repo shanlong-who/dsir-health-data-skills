@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+generic,gho,indicator,legacy,GDO_q10x1x1,GDO_q10x1x1,Availability of generic anti-dementia medication,,,pending_verification
+generic,gho,indicator,legacy,MDG_0000000010,MDG_0000000010,Median availability of selected generic medicines (%) - Public,,,pending_verification
+generic,gho,indicator,legacy,MDG_0000000011,MDG_0000000011,Median consumer price ratio of selected generic medicines - Public,,,pending_verification
+generic,gho,indicator,legacy,WHS6_101,WHS6_101,Median availability of selected generic medicines (%) - Private,,,pending_verification
+generic,gho,indicator,legacy,WHS6_116,WHS6_116,Median consumer price ratio of selected generic medicines - Private,,,pending_verification
+genes,gho,indicator,xmart,2022_EV_6.3,2022_EV_6.3,Is there a system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or antimicrobial resistance genes (ARGs) in water quality,,,pending_verification
+genetic,sdg,indicator,unsdg,2.5.1,2.5.1,Number of (a) plant and (b) animal genetic resources for food and agriculture secured in either medium- or long-term conservation facilities,,,pending_verification
+genetic,sdg,series,unsdg,ER_CBD_ORSPGRFA,15.6.1,"Countries that have legislative, administrative and policy framework or measures reported through the Online Reporting System on Compliance of the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO)",,,pending_verification
+genetic,sdg,series,unsdg,ER_CBD_PTYPGRFA,15.6.1,Countries that are contracting Parties to the International Treaty on Plant Genetic Resources for Food and Agriculture (PGRFA) (1 = YES; 0 = NO),,,pending_verification
+genetic,sdg,series,unsdg,ER_CBD_SMTA,15.6.1,Total reported number of Standard Material Transfer Agreements (SMTAs) transferring plant genetic resources for food and agriculture to the country (number),,,pending_verification
+genetic,sdg,series,unsdg,ER_GRF_ANIMRCNTN,2.5.1,Number of local breeds for which sufficient genetic resources are stored for reconstitution,,,pending_verification
+genetic,sdg,series,unsdg,ER_GRF_ANIMRCNTN_TRB,2.5.1,Number of transboundary breeds for which sufficient genetic resources are stored for reconstitution,,,pending_verification
+genetic,sdg,series,unsdg,ER_GRF_PLNTSTOR,2.5.1,Plant genetic resources accessions stored ex situ (number),,,pending_verification
+genital,ghe,cause,xmart,85,85,Genital herpes,,,pending_verification
+genital,gho,indicator,xmart,SH_STA_FGMS,SH_STA_FGMS,Proportion of women and girls aged 15-49 who have undergone female genital mutilation/cutting (SDG 5.3.2),,,pending_verification
+genital,gho,indicator,legacy,SH_STA_FGMS,SH_STA_FGMS,Proportion of girls and women aged 15-49 years who have undergone female genital mutilation/cutting (FMG/C) (%),,,pending_verification
+genital,sdg,indicator,unsdg,5.3.2,5.3.2,"Proportion of girls and women aged 15-49 years who have undergone female genital mutilation, by age",,,pending_verification
+genital,sdg,series,unsdg,SH_STA_FGMS,5.3.2,"Proportion of girls and women aged 15-49 years who have undergone female genital mutilation, by age (%)",,,pending_verification
+genitourinary,ghe,cause,xmart,1260,1260,Genitourinary diseases,,,pending_verification
+geographic,gho,indicator,xmart,2022_OH_2.3.f,2022_OH_2.3.f,"Are relevant data disaggregated by sex, geographic location, income, etc.?",,,pending_verification
+geographic,gho,indicator,xmart,TB_dno_hf_prct,TB_dno_hf_prct,Geographic coverage of health facilities and diagnostic testing,,,pending_verification
+geographic,sdg,indicator,unsdg,1.1.1,1.1.1,"Proportion of the population living below the international poverty line by sex, age, employment status and geographic location (urban/rural)",,,pending_verification
+geographical,gho,indicator,legacy,POP_PERCEIVED_BARRIERS_CARE_DHS,POP_PERCEIVED_BARRIERS_CARE_DHS,"Percentage of population reporting perceived barriers to care (geographical, sociocultural, financial) [DHS]",,,pending_verification
+geographical,gho,indicator,legacy,POP_PERCEIVED_BARRIERS_CARE_EUROSTAT,POP_PERCEIVED_BARRIERS_CARE_EUROSTAT,"Percentage of population reporting perceived barriers to care (geographical, sociocultural, financial) [Eurostat]",,,pending_verification
+geriatric,gho,indicator,xmart,AGE_GS_CAPBUILGERIC,AGE_GS_CAPBUILGERIC,Percentage of countries with capacity-building plans to strengthen the geriatric and gerontology workforce,,,pending_verification
+geriatric,gho,indicator,xmart,AGE_GS_NATIONGUIDEGERIC,AGE_GS_NATIONGUIDEGERIC,Percentage of countries with national guidelines for organizing geriatric care and training,,,pending_verification
+geriatric,gho,indicator,legacy,GDO_q9x1_4,GDO_q9x1_4,"Geriatric-specific hospital beds (per 10,000 population)",,,pending_verification
+geriatricians,gho,indicator,legacy,GDO_q6x1_3,GDO_q6x1_3,"Number of geriatricians or psychogeriatricians (per 100,000)",,,pending_verification
+geriatrics,gho,indicator,xmart,AGE_GS_COMFRAMGERIATRIC,AGE_GS_COMFRAMGERIATRIC,Percentage of countries with national competency frameworks for geriatrics care workers,,,pending_verification
+gerontology,gho,indicator,xmart,AGE_GS_CAPBUILGERIC,AGE_GS_CAPBUILGERIC,Percentage of countries with capacity-building plans to strengthen the geriatric and gerontology workforce,,,pending_verification
+gf_com_pppi,sdg,series,unsdg,GF_COM_PPPI,17.17.1,"Amount of United States dollars committed to public-private partnerships for infrastructure, million USD nominal",,,pending_verification
+gf_com_pppi_kd,sdg,series,unsdg,GF_COM_PPPI_KD,17.17.1,"Amount of United States dollars committed to public-private partnerships for infrastructure, million USD real",,,pending_verification
+gf_frn_fdi,sdg,series,unsdg,GF_FRN_FDI,17.3.1,Foreign direct investment (FDI) inflows (millions of United States dollars),,,pending_verification
+gf_xpd_gbpc,sdg,series,unsdg,GF_XPD_GBPC,16.6.1,Primary government expenditures as a proportion of original approved budget (%),,,pending_verification
+gge,gho,indicator,xmart,GHED_GGHE-DGGE_SHA2011,GHED_GGHE-DGGE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of general government expenditure (GGE) (%),,,pending_verification
+gge,gho,indicator,legacy,GHED_GGHE-DGGE_SHA2011,GHED_GGHE-DGGE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of general government expenditure (GGE) (%),,,pending_verification
+gghe,gho,indicator,legacy,GHED_GGHE-DCHE_SHA2011,GHED_GGHE-DCHE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of current health expenditure (CHE) (%),,,pending_verification
+gghe,gho,indicator,legacy,GHED_GGHE-DGDP_SHA2011,GHED_GGHE-DGDP_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of gross domestic product (GDP) (%),,,pending_verification
+gghe,gho,indicator,xmart,GHED_GGHE-DGGE_SHA2011,GHED_GGHE-DGGE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of general government expenditure (GGE) (%),,,pending_verification
+gghe,gho,indicator,legacy,GHED_GGHE-DGGE_SHA2011,GHED_GGHE-DGGE_SHA2011,Domestic general government health expenditure (GGHE-D) as percentage of general government expenditure (GGE) (%),,,pending_verification
+gghe,gho,indicator,legacy,GHED_GGHE-D_pc_PPP_SHA2011,GHED_GGHE-D_pc_PPP_SHA2011,Domestic general government health expenditure (GGHE-D) per capita in PPP int$,,,pending_verification
+gghe,gho,indicator,legacy,GHED_GGHE-D_pc_US_SHA2011,GHED_GGHE-D_pc_US_SHA2011,Domestic general government health expenditure (GGHE-D) per capita in US$,,,pending_verification
+ghe/death_estimates,ghe,selection,xmart,death_rate,GHE/death_estimates,Death rate,ghe_extended,,published
+ghe/death_estimates,ghe,selection,xmart,deaths,GHE/death_estimates,Deaths,ghe_extended,,published
+ghe_daly_numeric,gho,indicator,legacy,GHE_DALY_NUMERIC,GHE_DALY_NUMERIC,to be retired,,,pending_verification
+ghe_dalynum,gho,indicator,legacy,GHE_DALYNUM,GHE_DALYNUM,Disability-adjusted life years (DALYs),,,pending_verification
+ghe_dalyrate,gho,indicator,legacy,GHE_DALYRATE,GHE_DALYRATE,Disability-adjusted life years (DALYs) (per 100 000 population),,,pending_verification
+ghe_deaths_numeric,gho,indicator,legacy,GHE_DEATHS_NUMERIC,GHE_DEATHS_NUMERIC,to be retired,,,pending_verification
+ghe_yld_numeric,gho,indicator,legacy,GHE_YLD_NUMERIC,GHE_YLD_NUMERIC,to be retired,,,pending_verification
+ghe_yldnum,gho,indicator,legacy,GHE_YLDNUM,GHE_YLDNUM,Years of healthy life lost due to disability (YLDs),,,pending_verification
+ghe_yldrate,gho,indicator,legacy,GHE_YLDRATE,GHE_YLDRATE,Years of healthy life lost due to disability (YLDs) (per 100 000 population),,,pending_verification
+ghe_yll_numeric,gho,indicator,legacy,GHE_YLL_NUMERIC,GHE_YLL_NUMERIC,to be retired,,,pending_verification
+ghe_yllnum,gho,indicator,legacy,GHE_YLLNUM,GHE_YLLNUM,Years of life lost from mortality (YLLs),,,pending_verification
+ghe_yllrate,gho,indicator,legacy,GHE_YLLRATE,GHE_YLLRATE,Years of life lost from mortality (YLLs) (per 100 000 population),,,pending_verification
+ghed_che_pc_ppp_sha2011,gho,indicator,legacy,GHED_CHE_pc_PPP_SHA2011,GHED_CHE_pc_PPP_SHA2011,Current health expenditure (CHE) per capita in PPP int$,,,pending_verification
+ghed_che_pc_us_sha2011,gho,indicator,legacy,GHED_CHE_pc_US_SHA2011,GHED_CHE_pc_US_SHA2011,Current health expenditure (CHE) per capita in US$,,,pending_verification
+ghed_chegdp_sha2011,gho,indicator,legacy,GHED_CHEGDP_SHA2011,GHED_CHEGDP_SHA2011,Current health expenditure (CHE) as percentage of gross domestic product (GDP) (%),,,pending_verification
+ghed_ext_pc_ppp_sha2011,gho,indicator,legacy,GHED_EXT_pc_PPP_SHA2011,GHED_EXT_pc_PPP_SHA2011,External health expenditure (EXT) per capita in PPP int$,,,pending_verification
+ghed_ext_pc_us_sha2011,gho,indicator,legacy,GHED_EXT_pc_US_SHA2011,GHED_EXT_pc_US_SHA2011,External health expenditure (EXT) per capita in US$,,,pending_verification
+ghed_extche_sha2011,gho,indicator,legacy,GHED_EXTCHE_SHA2011,GHED_EXTCHE_SHA2011,External health expenditure (EXT) as percentage of current health expenditure (CHE) (%),,,pending_verification
+ghed_gghe-d_pc_ppp_sha2011,gho,indicator,legacy,GHED_GGHE-D_pc_PPP_SHA2011,GHED_GGHE-D_pc_PPP_SHA2011,Domestic general government health expenditure (GGHE-D) per capita in PPP int$,,,pending_verification
+ghed_gghe-d_pc_us_sha2011,gho,indicator,xmart,GHED_GGHE-D_pc_US_SHA2011,GHED_GGHE-D_pc_US_SHA2011,Domestic General Government Health Expenditure (including RMNCAH),,,pending_verification
+ghed_gghe-d_pc_us_sha2011,gho,indicator,legacy,GHED_GGHE-D_pc_US_SHA2011,GHED_GGHE-D_pc_US_SHA2011,Domestic general government health expenditure (GGHE-D) per capita in US$,,,pending_verification

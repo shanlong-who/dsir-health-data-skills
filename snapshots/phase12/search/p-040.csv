@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+positions,sdg,indicator,unsdg,5.5.2,5.5.2,Proportion of women in managerial positions,,,pending_verification
+positions,sdg,series,unsdg,IC_GEN_MGTL,5.5.2,Proportion of women in managerial positions - 13th ICLS (%),,,pending_verification
+positions,sdg,series,unsdg,IC_GEN_MGTL_19ICLS,5.5.2,Proportion of women in managerial positions - 19th ICLS (%),,,pending_verification
+positions,sdg,series,unsdg,IC_GEN_MGTN,5.5.2,Proportion of women in senior and middle management positions - 13th ICLS (%),,,pending_verification
+positions,sdg,series,unsdg,IC_GEN_MGTN_19ICLS,5.5.2,Proportion of women in senior and middle management positions - 19th ICLS (%),,,pending_verification
+positions,sdg,series,unsdg,SG_DMK_JDC,16.7.1,Proportions of positions in the judiciary compared to national distributions (ratio),,,pending_verification
+positions,sdg,series,unsdg,SG_DMK_JDC_CNS,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Constitutional Court (ratio)",,,pending_verification
+positions,sdg,series,unsdg,SG_DMK_JDC_HGR,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Higher Courts (ratio)",,,pending_verification
+positions,sdg,series,unsdg,SG_DMK_JDC_LWR,16.7.1,"Proportions of positions in the judiciary compared to national distributions, Lower Courts (ratio)",,,pending_verification
+positions,sdg,series,unsdg,SG_DMK_PSRVC,16.7.1,Proportions of positions in the public service compared to national distributions (ratio),,,pending_verification
+positive,gho,indicator,xmart,2022_OH_2.7.2,2022_OH_2.7.2,COVID-19 Impact on AMR National Action Plan implementation: Positive impact,,,pending_verification
+positive,gho,indicator,xmart,COVID_SC2_POSITIVE,COVID_SC2_POSITIVE,Number of SARS-CoV-2 positive samples,,,pending_verification
+positive,gho,indicator,legacy,HEPATITIS_HBV_TESTPOSITIVE_ANC_PERCENT,HEPATITIS_HBV_TESTPOSITIVE_ANC_PERCENT,"Pregnant women attending antenatal care, tested positive for HBsAg (percent)",,,pending_verification
+positive,gho,indicator,legacy,HIV_POSITIVITY,HIV_POSITIVITY,Percentage of HIV-positive results returned to people in the calendar year,,,pending_verification
+positive,gho,indicator,xmart,INF_PER_POS,INF_PER_POS,Influenza percent positivity in a week (Influenza positive proportion per 100 specimen tested cases),,,pending_verification
+positive,gho,indicator,xmart,MALARIA_MICR_POS,MALARIA_MICR_POS,Number of malaria positive cases by microscopy,,,pending_verification
+positive,gho,indicator,legacy,MALARIA_MICR_POS,MALARIA_MICR_POS,Number of malaria positive cases by microscopy,,,pending_verification
+positive,gho,indicator,xmart,MALARIA_RDT_POS,MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),,,pending_verification
+positive,gho,indicator,legacy,MALARIA_RDT_POS,MALARIA_RDT_POS,Number of malaria positive cases by rapid diagnostic test (RDT),,,pending_verification
+positive,gho,indicator,legacy,MDG_0000000018,MDG_0000000018,Deaths due to tuberculosis among HIV-positive people (per 100 000 population),,,pending_verification
+positive,gho,indicator,legacy,MDG_0000000030,MDG_0000000030,Smear-positive tuberculosis case-detection rate (%),,,pending_verification
+positive,gho,indicator,legacy,MDG_0000000031,MDG_0000000031,Smear-positive tuberculosis treatment-success rate (%),,,pending_verification
+positive,gho,indicator,legacy,PercposANC,PercposANC,"Antenatal care attendees who were positive for syphilis (%), reported",,,pending_verification
+positive,gho,indicator,legacy,PerctreatedANC,PerctreatedANC,"Antenatal care attendees positive for syphilis who received treatment (%), reported",,,pending_verification
+positive,gho,indicator,legacy,TB_c_tbhiv_tsr,TB_c_tbhiv_tsr,Tuberculosis treatment success rate: HIV-positive TB cases (%),,,pending_verification
+positive,gho,indicator,xmart,TB_e_inc_tbhiv_100k,TB_e_inc_tbhiv_100k,HIV-positive TB incidence,,,pending_verification
+positive,gho,indicator,legacy,TB_e_inc_tbhiv_100k,TB_e_inc_tbhiv_100k,Incidence of tuberculosis (per 100 000 population) (HIV-positive cases),,,pending_verification
+positive,gho,indicator,xmart,TB_e_inc_tbhiv_num,TB_e_inc_tbhiv_num,HIV-positive TB incidence,,,pending_verification
+positive,gho,indicator,legacy,TB_e_inc_tbhiv_num,TB_e_inc_tbhiv_num,"Number of incident tuberculosis cases, (HIV-positive cases)",,,pending_verification
+positive,gho,indicator,legacy,TB_hiv_art_pct,TB_hiv_art_pct,HIV-positive TB patients on ART (antiretroviral therapy) (%),,,pending_verification
+positive,gho,indicator,xmart,TB_hiv_art_prct,TB_hiv_art_prct,"Percentage of HIV-positive TB patients started or continued on ART during the reporting period, among new and recurrent TB patients recorded as HIV-positive during the reporting period.",,,pending_verification
+positive,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+positive,gho,indicator,legacy,TB_hiv_cpt_pct,TB_hiv_cpt_pct,HIV-positive TB patients on CPT (co-trimoxazole preventive therapy) (%),,,pending_verification
+positive,gho,indicator,xmart,TB_hivtest_hivpos_prct,TB_hivtest_hivpos_prct,"Percentage of people diagnosed with a new episode of TB whose HIV status was documented, among them percentage of people who were HIV-positive.",,,pending_verification
+positive,gho,indicator,legacy,TB_hivtest_pos_pct,TB_hivtest_pos_pct,Tested TB patients HIV-positive (%),,,pending_verification
+positive,gho,indicator,legacy,TB_new_sp,TB_new_sp,"New cases: Pulmonary, smear-positive",,,pending_verification
+positive,gho,indicator,xmart,TB_ppm_prevtx_prct,TB_ppm_prevtx_prct,"Percentage of household contacts (or all close contacts) of a positive TB case who were started on TB preventive treatment, out of those eligible",,,pending_verification
+positive,gho,indicator,xmart,TB_ps_hs_sympt_pos_noaction_pct,TB_ps_hs_sympt_pos_noaction_pct,Proportion of symptom-screen positive survey participants who did not seek care,,,pending_verification
+positive,gho,indicator,legacy,TB_ps_prev_bc_100k_byagegroup_sp,TB_ps_prev_bc_100k_byagegroup_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by age group",,,pending_verification
+positive,gho,indicator,legacy,TB_ps_prev_bc_100k_bysex_sp,TB_ps_prev_bc_100k_bysex_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by sex.",,,pending_verification
+positive,gho,indicator,legacy,TB_ps_prev_bc_100k_sp,TB_ps_prev_bc_100k_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+positive,gho,indicator,xmart,TB_ps_prev_sp_100k,TB_ps_prev_sp_100k,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear-positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+positive,gho,indicator,legacy,TB_ret_tad,TB_ret_tad,Retreatment cases: treatment after default (pulmonary smear and/or culture positive),,,pending_verification
+positive,gho,indicator,legacy,TB_ret_taf,TB_ret_taf,Retreatment cases: treatment after failure (pulmonary smear and/or culture positive),,,pending_verification
+positive,gho,indicator,xmart,TB_wrd_test_pos_num,TB_wrd_test_pos_num,positive results among the diagnostic tests performed using molecular WHO-recommended rapid diagnostic,,,pending_verification
+positive,gho,indicator,xmart,TB_wrd_test_pos_prct,TB_wrd_test_pos_prct,Percentage of positive results among diagnostic tests performed using molecular WHO recommended rapid diagnostic tests,,,pending_verification
+positive,sdg,indicator,unsdg,3.8.2,3.8.2,Proportion of population with positive out-of-pocket household expenditures on health exceeding 40 per cent of household discretionary budget,,,pending_verification
+positive,sdg,series,unsdg,SH_OOP_XPD_EARNNET40,3.8.2,"Proportion of the population with positive out-of-pocket household expenditure on health exceeding 40% of household discretionary budget, by location, quintile, type of household and characteristics of the head of household (%)",,,pending_verification
+positivity,gho,indicator,xmart,COVID_SC2_TPR,COVID_SC2_TPR,SARS-CoV-2 test positivity rate,,,pending_verification
+positivity,gho,indicator,xmart,COVID_TPR_LAST_UPDATE,COVID_TPR_LAST_UPDATE,Date of last update of SARS-CoV-2 test positivity rate,,,pending_verification
+positivity,gho,indicator,xmart,INF_PER_POS,INF_PER_POS,Influenza percent positivity in a week (Influenza positive proportion per 100 specimen tested cases),,,pending_verification
+positron,gho,indicator,legacy,DEVICES10,DEVICES10,Total density per million population: Positron Emission tomography,,,pending_verification
+possible,gho,indicator,legacy,GOE_Q134,GOE_Q134,Not possible to gain a health sciences degree entirely through eLearning,,,pending_verification
+possible,gho,indicator,xmart,MN_48,MN_48,National policy/guideline for treatment of young infants (0-59 days) with possible serious bacterial infection at primary health care facility when referral is not feasible,,,pending_verification
+post,gho,indicator,xmart,ABORTION_POSTCARE,ABORTION_POSTCARE,National guidelines for post-abortion care<br>(WHO Global Abortion Policies Database),,,pending_verification
+post,gho,indicator,legacy,GDO_q4x2_4,GDO_q4x2_4,Existence of standards/ guidelines/ protocols for other post-diagnostic supports of people with dementia,,,pending_verification
+post,gho,indicator,xmart,GS_POSTRAPECARE,GS_POSTRAPECARE,Availability of post-rape care in accordance with the recommendations of WHO guidelines,,,pending_verification
+post,gho,indicator,legacy,HEALTH_FACILITIES_POST_RAPE_CARE,HEALTH_FACILITIES_POST_RAPE_CARE,Proportion of health facilities that provide comprehensive post-rape care as per WHO guidelines,,,pending_verification
+post,sdg,series,unsdg,SH_LGR_ACSRHEC4,5.6.2,"(S.1.C.4) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 4: Post-Abortion Care (%)",,,pending_verification
+postgraduate,gho,indicator,legacy,RSUD_770,RSUD_770,Postgraduate training programme in prevention,,,pending_verification
+postgraduate,gho,indicator,legacy,RSUD_800,RSUD_800,Postgraduate training programme in treatment,,,pending_verification

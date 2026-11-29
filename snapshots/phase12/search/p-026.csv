@@ -1,0 +1,62 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+please,gho,indicator,xmart,2022_OH_2.9.1f,2022_OH_2.9.1f,[Food Safety] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+please,gho,indicator,xmart,2022_OH_2.9.1g,2022_OH_2.9.1g,[Environment] Please indicate extent of involvement of the following sector in raising awareness and understanding of AMR,,,pending_verification
+plhiv,gho,indicator,xmart,TB_hiv_reg_tpt_num,TB_hiv_reg_tpt_num,Provision of TPT to PLHIV,,,pending_verification
+plhiv,gho,indicator,xmart,TB_prevtx_hiv_prct,TB_prevtx_hiv_prct,TPT coverage among PLHIV newly started on ART,,,pending_verification
+plus,gho,indicator,legacy,NCDMORTPERCENT,NCDMORTPERCENT,Percentage of total deaths due to NCDs overall and percentage of total deaths due to 7 main categories (5 different NCD categories plus 2 non-NCD categories which together total all deaths),,,pending_verification
+plus,sdg,indicator,unsdg,2.a.2,2.a.2,Total official flows (official development assistance plus other official flows) to the agriculture sector,,,pending_verification
+plus,sdg,indicator,unsdg,9.a.1,9.a.1,Total official international support (official development assistance plus other official flows) to infrastructure,,,pending_verification
+pm,gho,indicator,legacy,AIR_3_1,AIR_3_1,Percent of urban inhabitants living in cities covered by PM measurements,,,pending_verification
+pm10,sdg,indicator,unsdg,11.6.2,11.6.2,Annual mean levels of fine particulate matter (e.g. PM2.5 and PM10) in cities (population weighted),,,pending_verification
+pm2,gho,indicator,xmart,SDGPM25,SDGPM25,Annual mean concentrations of fine particulate matter (PM2.5) in urban areas (µg/m3),,,pending_verification
+pm2,gho,indicator,legacy,SDGPM25,SDGPM25,Concentrations of fine particulate matter (PM2.5),,,pending_verification
+pm2,sdg,indicator,unsdg,11.6.2,11.6.2,Annual mean levels of fine particulate matter (e.g. PM2.5 and PM10) in cities (population weighted),,,pending_verification
+pmtct,gho,indicator,legacy,WHS4_99,WHS4_99,Antiretroviral therapy coverage among HIV-infected pregnant women for PMTCT (%),,,pending_verification
+pncall,gho,indicator,legacy,pncall,pncall,Postnatal care visit within two days of birth (in the x years preceding the survey) (%),,,pending_verification
+pncall3,gho,indicator,legacy,pncall3,pncall3,Postnatal care visit within two days of birth (in the three years preceding the survey) (%),,,pending_verification
+pncall5,gho,indicator,legacy,pncall5,pncall5,Postnatal care visit within two days of birth (in the five years preceding the survey) (%),,,pending_verification
+pnchome,gho,indicator,legacy,pnchome,pnchome,Postnatal care visit within two days of birth - born outside a health facility (in the x years preceding the survey) (%),,,pending_verification
+pnchome3,gho,indicator,legacy,pnchome3,pnchome3,Postnatal care visit within two days of birth - born outside a health facility (in the three years preceding the survey) (%),,,pending_verification
+pnchome5,gho,indicator,legacy,pnchome5,pnchome5,Postnatal care visit within two days of birth - born outside a health facility (in the five years preceding the survey) (%),,,pending_verification
+pneumococcal,gho,indicator,xmart,PCV3,PCV3,Pneumococcal conjugate 3rd dose (PCV3) immunization coverage among 1 year olds (%),pcv3,pcv3,published
+pneumococcal,gho,indicator,legacy,PCV3,PCV3,Pneumococcal conjugate second or third-dose vaccines (PCVc) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+pneumococcal,sdg,series,unsdg,SH_ACS_PCV3,3.b.1,Proportion of the target population who received a 3rd dose of pneumococcal conjugate (PCV3) vaccine (%),,,pending_verification
+pneumonia,gho,indicator,xmart,CH_09,CH_09,National policy/guideline on the management of pneumonia for children age 2-59 months,,,pending_verification
+pneumonia,gho,indicator,xmart,CH_14,CH_14,National policy/guideline on the management of pneumonia for children age 5-9 years,,,pending_verification
+pneumonia,gho,indicator,legacy,WHS2_165,WHS2_165,Distribution of causes of death among children aged <5 years (%) - Pneumonia,,,pending_verification
+pneumonia,gho,indicator,xmart,carep,carep,"Children aged < 5 years with pneumonia symptoms taken to a health facility (%) (by wealth quintile, age group, sex, educational level, resistence- area type)",,,pending_verification
+pneumonia,gho,indicator,legacy,carep,carep,Children aged < 5 years with pneumonia symptoms taken to a health facility (%),,,pending_verification
+poached,sdg,indicator,unsdg,15.7.1,15.7.1,Proportion of traded wildlife that was poached or illicitly trafficked,,,pending_verification
+poached,sdg,indicator,unsdg,15.c.1,15.c.1,Proportion of traded wildlife that was poached or illicitly trafficked,,,pending_verification
+poached,sdg,series,unsdg,ER_WLD_TRPOACH,15.7.1,Proportion of traded wildlife that was poached or illicitly trafficked,,,pending_verification
+poached,sdg,series,unsdg,ER_WLD_TRPOACH,15.c.1,Proportion of traded wildlife that was poached or illicitly trafficked,,,pending_verification
+pocket,gho,indicator,legacy,FINPROTECTION_CATA_CTPFHU_40_HH,FINPROTECTION_CATA_CTPFHU_40_HH,"Households with out-of-pocket payments greater than 40% of capacity to pay for health care (food, housing and utilities approach - developed by WHO/Europe) (%, national)",,,pending_verification
+pocket,gho,indicator,legacy,FINPROTECTION_IMPOV_ESTIMATE_AVAILABLE,FINPROTECTION_IMPOV_ESTIMATE_AVAILABLE,Availability of estimates on impoverishment due to out-of-pocket health expenditures,,,pending_verification
+pocket,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,FINPROTECTION_IMP_BNLFHU_FURIMP_HH,"Households impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+pocket,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_P_HH,FINPROTECTION_IMP_BNLFHU_P_HH,"Households further impoverished by out-of-pocket payments (relative poverty line reflecting basic needs: food, housing, utilities - developed by WHO/Europe) (%, national)",,,pending_verification
+pocket,gho,indicator,legacy,FINPROTECTION_IMP_BNLFHU_TOT_HH,FINPROTECTION_IMP_BNLFHU_TOT_HH,"Households pushed below or further below a relative poverty line (reflecting basic needs: food, housing, utilities - developed by WHO/Europe) by out-of-pocket payments (%, national)",,,pending_verification
+pocket,gho,indicator,xmart,GHED_OOPSCHE_SHA2011,GHED_OOPSCHE_SHA2011,Out-of-pocket expenditure as percentage of current health expenditure (CHE) (%),,,pending_verification
+pocket,gho,indicator,legacy,GHED_OOPSCHE_SHA2011,GHED_OOPSCHE_SHA2011,Out-of-pocket expenditure as percentage of current health expenditure (CHE) (%),,,pending_verification
+pocket,gho,indicator,legacy,GHED_OOP_pc_PPP_SHA2011,GHED_OOP_pc_PPP_SHA2011,Out-of-pocket expenditure (OOP) per capita in PPP int$,,,pending_verification
+pocket,gho,indicator,legacy,GHED_OOP_pc_US_SHA2011,GHED_OOP_pc_US_SHA2011,Out-of-pocket expenditure (OOP) per capita in US$,,,pending_verification
+pocket,gho,indicator,legacy,NHAOOPSTHE,NHAOOPSTHE,Out-of-Pocket expenditure on health as percentage of total health expenditure??,,,pending_verification
+pocket,gho,indicator,legacy,SDGOOP,SDGOOP,Out-of-pocket expenditure as a percentage of total expenditure on health,,,pending_verification
+pocket,gho,indicator,legacy,WHS7_139,WHS7_139,Out-of-pocket expenditure as a percentage of private expenditure on health,,,pending_verification
+pocket,gho,indicator,legacy,WHS7_150,WHS7_150,Out-of-pocket expenditure as a percentage of total expenditure on health,,,pending_verification
+pocket,sdg,indicator,unsdg,3.8.2,3.8.2,Proportion of population with positive out-of-pocket household expenditures on health exceeding 40 per cent of household discretionary budget,,,pending_verification
+pocket,sdg,series,unsdg,SH_OOP_XPD_EARNNET40,3.8.2,"Proportion of the population with positive out-of-pocket household expenditure on health exceeding 40% of household discretionary budget, by location, quintile, type of household and characteristics of the head of household (%)",,,pending_verification
+poes,gho,indicator,legacy,IHRSPAR2_C11,IHRSPAR2_C11,Points of entry (PoEs) and border health,,,pending_verification
+point,gho,indicator,xmart,2022_OH_2.3.c,2022_OH_2.3.c,Is there a focal point or specific working group responsible for the monitoring and evaluation of the implementation of the national AMR action plan?,,,pending_verification
+point,gho,indicator,xmart,AGE_GS_FOCALPOINT,AGE_GS_FOCALPOINT,Percentage of countries with a focal point on ageing and health in the Ministry of Health,,,pending_verification
+point,gho,indicator,legacy,CCH_SURVEY_MOH_FOCALPOINT,CCH_SURVEY_MOH_FOCALPOINT,Designation of a focal point responsible for health and climate change within the Ministry of Health,,,pending_verification
+point,gho,indicator,xmart,CC_22_a,CC_22_a,Family planning provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+point,gho,indicator,xmart,CC_22_b,CC_22_b,Antenatal care provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+point,gho,indicator,xmart,CC_22_c,CC_22_c,Childbirth (normal delivery) provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+point,gho,indicator,xmart,CC_22_f,CC_22_f,Postnatal care for women provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+point,gho,indicator,xmart,CC_22_g,CC_22_g,Testing and treatment for sexually transmitted infections provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+point,gho,indicator,xmart,CC_22_i,CC_22_i,Screening for cervical cancer provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+point,gho,indicator,xmart,CC_23_b,CC_23_b,Postnatal care for newborns provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+point,gho,indicator,xmart,CC_23_c,CC_23_c,Care for sick newborns provided free of charge at point of care in public sector,,,pending_verification
+point,gho,indicator,legacy,E6_compliance,E6_compliance,Compliance of ban on advertising at point of sale,,,pending_verification
+point,gho,indicator,legacy,E6_pt_of_sale,E6_pt_of_sale,Ban on advertising: Point of sale,,,pending_verification
+point,gho,indicator,legacy,E6a_pt_of_sale,E6a_pt_of_sale,Ban on advertising at point of sale,,,pending_verification

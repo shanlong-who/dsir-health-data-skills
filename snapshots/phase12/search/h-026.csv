@@ -1,0 +1,74 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+how,gho,indicator,legacy,W16_number_hw_B,W16_number_hw_B,How many health warnings are approved by the law for other smoked tobacco packaging?,,,pending_verification
+how,gho,indicator,legacy,W16_number_hw_C,W16_number_hw_C,How many health warnings are approved by the law for smokeless tobacco packaging?,,,pending_verification
+hpop,gho,indicator,xmart,HPOP_HEALTHIER,HPOP_HEALTHIER,Overall HPOP Population healthier,,,pending_verification
+hpop,gho,indicator,xmart,HPOP_HEALTHIER_CONTRIBUTION,HPOP_HEALTHIER_CONTRIBUTION,Overall HPOP Population healthier,,,pending_verification
+hpop_healthier,gho,indicator,xmart,HPOP_HEALTHIER,HPOP_HEALTHIER,Overall HPOP Population healthier,,,pending_verification
+hpop_healthier_contribution,gho,indicator,xmart,HPOP_HEALTHIER_CONTRIBUTION,HPOP_HEALTHIER_CONTRIBUTION,Overall HPOP Population healthier,,,pending_verification
+hpop_healthier_percent,gho,indicator,xmart,HPOP_HEALTHIER_PERCENT,HPOP_HEALTHIER_PERCENT,Population healthier (Percent),,,pending_verification
+hpv,gho,indicator,xmart,CC_25_h,CC_25_h,User fee exemptions for HPV vaccination for adolescents,,,pending_verification
+hpv,gho,indicator,legacy,NCD_CCS_hpv,NCD_CCS_hpv,Existence of national HPV vaccination programme,,,pending_verification
+hpv,gho,indicator,legacy,PRISON_B11_VACPREV_HPV,PRISON_B11_VACPREV_HPV,In-prison vaccination for HPV,,,pending_verification
+hpv,gho,indicator,xmart,RH_24_a,RH_24_a,National policy/guideline on cervical cancer prevention and control recommends provision of HPV vaccination program,,,pending_verification
+hpv,gho,indicator,xmart,SDGHPVRECEIVED,SDGHPVRECEIVED,Percentage of 15 years old girls received the recommended doses of HPV vaccine,,,pending_verification
+hpv,gho,indicator,legacy,SDGHPVRECEIVED,SDGHPVRECEIVED,HPV immunization coverage estimates among primary target cohort (9-14 years old girls) (%),,,pending_verification
+hpv,sdg,series,unsdg,SH_ACS_HPV,3.b.1,Proportion of the target population who received the final dose of human papillomavirus (HPV) vaccine (%),,,pending_verification
+hpv,sdg,series,unsdg,SH_LGR_ACSRHEC13,5.6.2,"(S.4.C.13) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 13: HPV Vaccine (%)",,,pending_verification
+hpv,sdg,series,unsdg,SH_LGR_ACSRHES4,5.6.2,"(S.4) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Section 4: HIV and HPV (%)",,,pending_verification
+hr,gho,indicator,xmart,TB_drs_dr_h_nr_prct,TB_drs_dr_h_nr_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases (95%CI)",,,pending_verification
+hr,gho,indicator,xmart,TB_hr_rs_num,TB_hr_rs_num,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+hr,gho,indicator,xmart,TB_hr_rs_prct,TB_hr_rs_prct,"Prevalence of Hr-TB (rifampicin-susceptible, isoniazid-resistant) among new and retreated pulmonary TB cases",,,pending_verification
+hrh_01,gho,indicator,legacy,HRH_01,HRH_01,Number of nursing personnel,,,pending_verification
+hrh_02,gho,indicator,legacy,HRH_02,HRH_02,Number of physicians,,,pending_verification
+hrh_03,gho,indicator,legacy,HRH_03,HRH_03,Number of midwifery personnel,,,pending_verification
+hrh_04,gho,indicator,legacy,HRH_04,HRH_04,Number of pharmacists,,,pending_verification
+hrh_05,gho,indicator,legacy,HRH_05,HRH_05,Number of pharmaceutical technicians/assistants,,,pending_verification
+hrh_06,gho,indicator,legacy,HRH_06,HRH_06,Number of community health workers,,,pending_verification
+hrh_07,gho,indicator,legacy,HRH_07,HRH_07,Number of traditional birth attendants,,,pending_verification
+hrh_08,gho,indicator,legacy,HRH_08,HRH_08,Number of radiographers,,,pending_verification
+hrh_09,gho,indicator,legacy,HRH_09,HRH_09,Number of other health workers,,,pending_verification
+hrh_10,gho,indicator,legacy,HRH_10,HRH_10,Number of dental technicians/assistants,,,pending_verification
+hrh_11,gho,indicator,legacy,HRH_11,HRH_11,Number of health management & support workers,,,pending_verification
+hrh_12,gho,indicator,legacy,HRH_12,HRH_12,Number of environment and public health workers,,,pending_verification
+hrh_13,gho,indicator,legacy,HRH_13,HRH_13,Number of laboratory scientists,,,pending_verification
+hrh_14,gho,indicator,legacy,HRH_14,HRH_14,Number of laboratory technicians/assistants,,,pending_verification
+hrh_15,gho,indicator,legacy,HRH_15,HRH_15,Number of dentists,,,pending_verification
+hrh_16,gho,indicator,legacy,HRH_16,HRH_16,Number of traditional medicine practitioners,,,pending_verification
+hrh_17,gho,indicator,legacy,HRH_17,HRH_17,Number of medical assistants,,,pending_verification
+hrh_18,gho,indicator,legacy,HRH_18,HRH_18,Number of personal care workers,,,pending_verification
+hrh_19,gho,indicator,legacy,HRH_19,HRH_19,Number of pharmaceutical personnel,,,pending_verification
+hrh_20,gho,indicator,legacy,HRH_20,HRH_20,Number of laboratory health workers,,,pending_verification
+hrh_21,gho,indicator,legacy,HRH_21,HRH_21,Number of dentistry personnel,,,pending_verification
+hrh_22,gho,indicator,legacy,HRH_22,HRH_22,Number of community and traditional health workers,,,pending_verification
+hrh_23,gho,indicator,legacy,HRH_23,HRH_23,Number of other health workers,,,pending_verification
+hrh_24,gho,indicator,legacy,HRH_24,HRH_24,Number of nursing and midwifery personnel,,,pending_verification
+hrh_25,gho,indicator,legacy,HRH_25,HRH_25,Pharmaceutical personnel density (per 1000 population),,,pending_verification
+hrh_26,gho,indicator,legacy,HRH_26,HRH_26,Physicians density (per 1000 population),,,pending_verification
+hrh_27,gho,indicator,legacy,HRH_27,HRH_27,Laboratory health workers density (per 1000 population),,,pending_verification
+hrh_28,gho,indicator,legacy,HRH_28,HRH_28,Dentistry personnel density (per 1000 population),,,pending_verification
+hrh_29,gho,indicator,legacy,HRH_29,HRH_29,Community and traditional health workers density (per 1000 population),,,pending_verification
+hrh_30,gho,indicator,legacy,HRH_30,HRH_30,Other health workers density (per 1000 population),,,pending_verification
+hrh_31,gho,indicator,legacy,HRH_31,HRH_31,Environmental and public health workers density (per 1000 population),,,pending_verification
+hrh_32,gho,indicator,legacy,HRH_32,HRH_32,Health management & support workers density (per 1000 population),,,pending_verification
+hrh_33,gho,indicator,legacy,HRH_33,HRH_33,Nursing and midwifery personnel density (per 1000 population),,,pending_verification
+hrh_40,gho,indicator,legacy,HRH_40,HRH_40,Biomedical engineers density (per 10 000 population),,,pending_verification
+hrh_41,gho,indicator,legacy,HRH_41,HRH_41,Number of licensed qualified surgeons actively working,,,pending_verification
+hrh_42,gho,indicator,legacy,HRH_42,HRH_42,Number of licensed qualified obstetricians actively working,,,pending_verification
+hrh_43,gho,indicator,legacy,HRH_43,HRH_43,Number of licensed qualified anaesthesiologists actively working,,,pending_verification
+hrh_44,gho,indicator,legacy,HRH_44,HRH_44,Number of biomedical engineers,,,pending_verification
+hrh_45,gho,indicator,legacy,HRH_45,HRH_45,Biomedical technicians density (per 10 000 population),,,pending_verification
+hrh_46,gho,indicator,legacy,HRH_46,HRH_46,Number of biomedical technicians,,,pending_verification
+hss_comprehensivehealthpolicy,gho,indicator,legacy,HSS_COMPREHENSIVEHEALTHPOLICY,HSS_COMPREHENSIVEHEALTHPOLICY,Countries that have a comprehensive national health sector policy/ strategy/ plan with goals and targets updated within the last 5 years,,,pending_verification
+hss_monitorprogress,gho,indicator,legacy,HSS_MONITORPROGRESS,HSS_MONITORPROGRESS,Countries that have monitored the progress of their national health policy/strategy/plan regularly,,,pending_verification
+hss_uhclegislation,gho,indicator,legacy,HSS_UHCLEGISLATION,HSS_UHCLEGISLATION,Countries that have passed legislation on Universal Health Coverage (UHC),,,pending_verification
+hta,gho,indicator,legacy,DEVICES25,DEVICES25,"National Health Technology Assessment (HTA) unit including the assessment of medical devices, and diagnostics",,,pending_verification
+human,gho,indicator,xmart,2017_HH_6.2,2017_HH_6.2,Training and professional education on AMR in the human health sector,,,pending_verification
+human,gho,indicator,xmart,2017_HH_7.1,2017_HH_7.1,National monitoring system for consumption and rational use of antimicrobials in human health,,,pending_verification
+human,gho,indicator,xmart,2018_HH_8.1,2018_HH_8.1,Infection Prevention and Control (IPC) in human health care,,,pending_verification
+human,gho,indicator,xmart,2018_HH_9.1,2018_HH_9.1,Optimizing antimicrobial use in human health,,,pending_verification
+human,gho,indicator,xmart,2019_OH_5.4.1,2019_OH_5.4.1,"Country has laws or regulations on prescription and sale of antimicrobials, for human use.",,,pending_verification
+human,gho,indicator,xmart,2022_EV_6.1.1,2022_EV_6.1.1,"Have risk assessments been conducted? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+human,gho,indicator,xmart,2022_EV_6.1.13,2022_EV_6.1.13,Have risk assessments been conducted? [Human solid waste that may be used for agricultural purposes],,,pending_verification
+human,gho,indicator,xmart,2022_EV_6.1.4,2022_EV_6.1.4,"Have risk assessments been conducted? [Disposal of medicines, antimicrobial agents (unused, left-over product and also product containers) for human use]",,,pending_verification
+human,gho,indicator,xmart,2022_EV_6.2.1,2022_EV_6.2.1,"Are there legislation and/or regulation and policies to mitigate risks? [Human sewage treatment quality (including lack of basic toilets, and management of wastewater and sludge collected in sewer networks and onsite facilities such as septic tanks). ]",,,pending_verification
+human,gho,indicator,xmart,2022_EV_6.2.13,2022_EV_6.2.13,Are there legislation and/or regulation and policies to mitigate risks? [Human solid waste that may be used for agricultural purposes],,,pending_verification

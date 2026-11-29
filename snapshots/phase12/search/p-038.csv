@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+population,sdg,indicator,unsdg,3.b.1,3.b.1,Proportion of the target population covered by all vaccines included in their national programme,,,pending_verification
+population,sdg,indicator,unsdg,5.a.1,5.a.1,"(a) Proportion of total agricultural population with ownership or secure rights over agricultural land, by sex; and (b) share of women among owners or rights-bearers of agricultural land, by type of tenure",,,pending_verification
+population,sdg,indicator,unsdg,6.1.1,6.1.1,Proportion of population using safely managed drinking water services,,,pending_verification
+population,sdg,indicator,unsdg,6.2.1,6.2.1,Proportion of population using (a) safely managed sanitation services and (b) a hand-washing facility with soap and water,,,pending_verification
+population,sdg,indicator,unsdg,7.1.1,7.1.1,Proportion of population with access to electricity,,,pending_verification
+population,sdg,indicator,unsdg,7.1.2,7.1.2,Proportion of population with primary reliance on clean fuels and technology,,,pending_verification
+population,sdg,indicator,unsdg,9.1.1,9.1.1,Proportion of the rural population who live within 2 km of an all-season road,,,pending_verification
+population,sdg,indicator,unsdg,9.c.1,9.c.1,"Proportion of population covered by a mobile network, by technology",,,pending_verification
+population,sdg,series,unsdg,AG_PRD_FIESMS,2.1.2,Prevalence of moderate or severe food insecurity in the population (%),,,pending_verification
+population,sdg,series,unsdg,AG_PRD_FIESMSN,2.1.2,Population in moderate or severe food insecurity (thousands of people),,,pending_verification
+population,sdg,series,unsdg,AG_PRD_FIESS,2.1.2,Prevalence of severe food insecurity in the population (%),,,pending_verification
+population,sdg,series,unsdg,AG_PRD_FIESSN,2.1.2,Population in severe food insecurity (thousands of people),,,pending_verification
+population,sdg,series,unsdg,EG_ACS_ELEC,7.1.1,"Proportion of population with access to electricity, by urban/rural (%)",,,pending_verification
+population,sdg,series,unsdg,EG_EGY_CLEAN,7.1.2,Proportion of population with primary reliance on clean fuels and technology (%),,,pending_verification
+population,sdg,series,unsdg,EN_ACS_URB_OPENSP,11.7.1,Average share of urban population with convenient access to open public spaces (%),,,pending_verification
+population,sdg,series,unsdg,EN_ATM_PM25,11.6.2,"Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",,,pending_verification
+population,sdg,series,unsdg,EN_LND_CNSPOP,11.3.1,Ratio of land consumption rate to population growth rate,,,pending_verification
+population,sdg,series,unsdg,EN_LND_INDQTHSNG,11.1.1,Proportion of urban population living in inadequate housing (%),,,pending_verification
+population,sdg,series,unsdg,EN_LND_SLUM,11.1.1,Proportion of urban population living in slums (%),,,pending_verification
+population,sdg,series,unsdg,GB_POP_SCIERD,9.5.2,"Researchers (in full-time equivalent) per million inhabitants (per 1,000,000 population)",,,pending_verification
+population,sdg,series,unsdg,IT_MOB_2GNTWK,9.c.1,Proportion of population covered by at least a 2G mobile network (%),,,pending_verification
+population,sdg,series,unsdg,IT_MOB_3GNTWK,9.c.1,Proportion of population covered by at least a 3G mobile network (%),,,pending_verification
+population,sdg,series,unsdg,IT_MOB_4GNTWK,9.c.1,Proportion of population covered by at least a 4G mobile network (%),,,pending_verification
+population,sdg,series,unsdg,IT_MOB_5GNTWK,9.c.1,Proportion of population covered by at least a 5G mobile network (%),,,pending_verification
+population,sdg,series,unsdg,IU_DMK_ICRS,16.7.2,Proportion of population who believe decision-making is inclusive and responsive (%),,,pending_verification
+population,sdg,series,unsdg,IU_DMK_INCL,16.7.2,Proportion of population who believe decision-making is inclusive (%),,,pending_verification
+population,sdg,series,unsdg,IU_DMK_RESP,16.7.2,Proportion of population who believe decision-making is responsive (%),,,pending_verification
+population,sdg,series,unsdg,SD_CPA_UPRDP,11.a.1,Countries that have national urban policies or regional development plans that respond to population dynamics; ensure balanced territorial development; and increase local fiscal space (1 = YES; 0 = NO),,,pending_verification
+population,sdg,series,unsdg,SD_MDP_MUHC,1.2.2,Proportion of population living in multidimensional poverty (%),,,pending_verification
+population,sdg,series,unsdg,SG_DMK_PARLMP_LC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+population,sdg,series,unsdg,SG_DMK_PARLMP_UC,16.7.1,"Ratio for female members of parliaments (Ratio of the proportion of women in parliament in the proportion of women in the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+population,sdg,series,unsdg,SG_DMK_PARLYTHR_LC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+population,sdg,series,unsdg,SG_DMK_PARLYTHR_UC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+population,sdg,series,unsdg,SG_REG_CENSUS,17.19.2,Proportion of countries that have conducted at least one population and housing census in the last 10 years (%),,,pending_verification
+population,sdg,series,unsdg,SG_REG_CENSUSN,17.19.2,Countries that have conducted at least one population and housing census in the last 10 years (1 = YES; 0 = NO),,,pending_verification
+population,sdg,series,unsdg,SH_AAP_ASMORT,3.9.1,"Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)",,,pending_verification
+population,sdg,series,unsdg,SH_ACS_DTP3,3.b.1,Proportion of the target population who received 3 doses of diphtheria-tetanus-pertussis (DTP3) vaccine (%),,,pending_verification
+population,sdg,series,unsdg,SH_ACS_HPV,3.b.1,Proportion of the target population who received the final dose of human papillomavirus (HPV) vaccine (%),,,pending_verification
+population,sdg,series,unsdg,SH_ACS_MCV2,3.b.1,Proportion of the target population who received measles-containing-vaccine second-dose (MCV2) (%),,,pending_verification
+population,sdg,series,unsdg,SH_ACS_PCV3,3.b.1,Proportion of the target population who received a 3rd dose of pneumococcal conjugate (PCV3) vaccine (%),,,pending_verification
+population,sdg,series,unsdg,SH_H2O_SAFE,6.1.1,"Proportion of population using safely managed drinking water services, by urban/rural (%)",,,pending_verification
+population,sdg,series,unsdg,SH_HAP_ASMORT,3.9.1,"Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)",,,pending_verification
+population,sdg,series,unsdg,SH_HIV_INCD,3.3.1,"Number of new HIV infections per 1,000 uninfected population, by sex and age (per 1,000 uninfected population)",,,pending_verification
+population,sdg,series,unsdg,SH_MED_DEN,3.c.1,"Health worker density, by type of occupation (per 10,000 population)",,,pending_verification
+population,sdg,series,unsdg,SH_OOP_XPD_EARNNET40,3.8.2,"Proportion of the population with positive out-of-pocket household expenditure on health exceeding 40% of household discretionary budget, by location, quintile, type of household and characteristics of the head of household (%)",,,pending_verification
+population,sdg,series,unsdg,SH_SAN_DEFECT,6.2.1,"Proportion of population practicing open defecation, by urban/rural (%)",,,pending_verification
+population,sdg,series,unsdg,SH_SAN_HNDWSH,6.2.1,"Proportion of population with basic handwashing facilities on premises, by urban/rural (%)",,,pending_verification
+population,sdg,series,unsdg,SH_SAN_SAFE,6.2.1,"Proportion of population using safely managed sanitation services, by urban/rural (%)",,,pending_verification
+population,sdg,series,unsdg,SH_STA_ASAIRP,3.9.1,"Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)",,,pending_verification
+population,sdg,series,unsdg,SH_STA_MALR,3.3.3,"Malaria incidence per 1,000 population at risk (per 1,000 population)",sdg_malaria,sdg_malaria,published
+population,sdg,series,unsdg,SH_STA_POISN,3.9.3,"Mortality rate attributed to unintentional poisonings, by sex (deaths per 100,000 population)",,,pending_verification
+population,sdg,series,unsdg,SH_STA_SCIDE,3.4.2,"Suicide mortality rate, by sex (deaths per 100,000 population)",,,pending_verification
+population,sdg,series,unsdg,SH_STA_TRAF,3.6.1,"Death rate due to road traffic injuries, by sex (per 100,000 population)",road,,published
+population,sdg,series,unsdg,SH_STA_WASHARI,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene from diarrhoea, intestinal nematode infections, malnutrition and acute respiratory infections (deaths per 100,000 population)",,,pending_verification
+population,sdg,series,unsdg,SH_TBS_INCD,3.3.2,"Tuberculosis incidence (per 100,000 population)",sdg_tb,,published
+population,sdg,series,unsdg,SI_COV_BENFTS,1.3.1,"[ILO] Proportion of population covered by at least one social protection benefit, by sex (%)",,,pending_verification
+population,sdg,series,unsdg,SI_COV_DISAB,1.3.1,"[ILO] Proportion of population with severe disabilities receiving disability cash benefit, by sex (%)",,,pending_verification
+population,sdg,series,unsdg,SI_COV_LMKT,1.3.1,[World Bank] Proportion of population covered by labour market programs (%),,,pending_verification
+population,sdg,series,unsdg,SI_COV_PENSN,1.3.1,"[ILO] Proportion of population above statutory pensionable age receiving a pension, by sex (%)",,,pending_verification
+population,sdg,series,unsdg,SI_COV_POOR,1.3.1,"[ILO] Proportion of poor population receiving social assistance cash benefit, by sex (%)",,,pending_verification
+population,sdg,series,unsdg,SI_COV_SOCAST,1.3.1,[World Bank] Proportion of population covered by social assistance programs (%),,,pending_verification
+population,sdg,series,unsdg,SI_COV_SOCINS,1.3.1,[World Bank] Proportion of population covered by social insurance programs (%),,,pending_verification
+population,sdg,series,unsdg,SI_COV_VULN,1.3.1,"[ILO] Proportion of vulnerable population receiving social assistance cash benefit, by sex (%)",,,pending_verification

@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+sustainable,sdg,series,unsdg,SG_PLN_MSTKSDG_R,17.16.1,"Number of countries reporting progress in multi-stakeholder development effectiveness monitoring frameworks that support the achievement of the sustainable development goals, Recipient (1 = YES; 0 = NO)",,,pending_verification
+sustainable,sdg,series,unsdg,SG_SCP_CNTRY,12.1.1,Countries with sustainable consumption and production (SCP) national action plans or SCP mainstreamed as a priority or target into national policies (1 = YES; 0 = NO),,,pending_verification
+sustainable,sdg,series,unsdg,SG_SCP_POLINS,12.1.1,Countries with policy instrument for sustainable consumption and production (1 = YES; 0 = NO),,,pending_verification
+sustainable,sdg,series,unsdg,SG_SCP_PROCN,12.7.1,Number of countries implementing sustainable public procurement policies and action plans,,,pending_verification
+sustainable,sdg,series,unsdg,SG_SCP_PROCN_HS,12.7.1,Number of countries implementing sustainable public procurement policies and action plans at higher subnational level by level of implementation (1 = YES; 0 = NO),,,pending_verification
+sustainable,sdg,series,unsdg,SG_SCP_PROCN_LS,12.7.1,Number of countries implementing sustainable public procurement policies and action plans at lower subnational level by level of implementation (1 = YES; 0 = NO),,,pending_verification
+sustainable,sdg,series,unsdg,SG_SCP_TOTLN,12.1.1,"Number of policies, instruments and mechanism in place for sustainable consumption and production (Number)",,,pending_verification
+sustainable,sdg,series,unsdg,SH_HLF_EMED,3.b.3,Proportion of health facilities that have a core set of relevant essential medicines available and affordable on a sustainable basis (%),,,pending_verification
+sw_condomuse_percent,gho,indicator,legacy,SW_CONDOMUSE_PERCENT,SW_CONDOMUSE_PERCENT,Sex workers: Condom use (percent),,,pending_verification
+sw_pse_num,gho,indicator,xmart,SW_PSE_NUM,SW_PSE_NUM,Sex workers: Population size estimate (number),,,pending_verification
+sw_pse_num,gho,indicator,legacy,SW_PSE_NUM,SW_PSE_NUM,Sex workers: Population size estimate (number),,,pending_verification
+sw_syphilisprev_percent,gho,indicator,legacy,SW_SYPHILISPREV_PERCENT,SW_SYPHILISPREV_PERCENT,Sex workers: Syphilis prevalence (percent),,,pending_verification
+sweetened,gho,indicator,legacy,NCD_CCS_SSBTAX,NCD_CCS_SSBTAX,Existence of tax on sugar-sweetened beverages,,,pending_verification
+symptom,gho,indicator,xmart,TB_ps_hs_sympt_pos_noaction_pct,TB_ps_hs_sympt_pos_noaction_pct,Proportion of symptom-screen positive survey participants who did not seek care,,,pending_verification
+symptom,gho,indicator,xmart,TB_ps_nsympt_tb_pct,TB_ps_nsympt_tb_pct,Percentage of people who were symptom-screen negative among prevalent TB patients,,,pending_verification
+symptomatic,gho,indicator,xmart,TB_ps_sympt_pos_hs_by_facility_pct,TB_ps_sympt_pos_hs_by_facility_pct,The proportion of symptomatic participants who sought care in a public facility/private facility/other,,,pending_verification
+symptoms,gho,indicator,xmart,MERS_CASES_CUM_SYM,MERS_CASES_CUM_SYM,MERS Cases by symptoms (Cumulative),,,pending_verification
+symptoms,gho,indicator,xmart,TB_ps_sympt_pos_pct,TB_ps_sympt_pos_pct,Proportion of survey participants aged ≥15 years with symptoms suggestive of pulmonary TB,,,pending_verification
+symptoms,gho,indicator,xmart,WHS4_106,WHS4_106,Care-seeking for children with symptoms of acute respiratory infection (%),,,pending_verification
+symptoms,gho,indicator,legacy,WHS4_106,WHS4_106,Care-seeking for children with symptoms of acute respiratory infection (%),,,pending_verification
+symptoms,gho,indicator,legacy,WHS4_108,WHS4_108,Children aged <5 years with ARI symptoms who took antibiotic treatment (%),,,pending_verification
+symptoms,gho,indicator,xmart,carep,carep,"Children aged < 5 years with pneumonia symptoms taken to a health facility (%) (by wealth quintile, age group, sex, educational level, resistence- area type)",,,pending_verification
+symptoms,gho,indicator,legacy,carep,carep,Children aged < 5 years with pneumonia symptoms taken to a health facility (%),,,pending_verification
+syndome,gho,indicator,legacy,SA_0000001776,SA_0000001776,Data collection on Foetal Alcohol Syndome,,,pending_verification
+syndome,gho,indicator,legacy,SA_0000001776_ARCHIVED,SA_0000001776_ARCHIVED,Data collection on Foetal Alcohol Syndome,,,pending_verification
+syndrome,ghe,cause,xmart,1430,1430,Down syndrome,,,pending_verification
+syndrome,ghe,cause,xmart,1505,1505,Sudden infant death syndrome,,,pending_verification
+syndrome,ghe,cause,xmart,900,900,Autism and Asperger syndrome,,,pending_verification
+syndrome,ghe,cause,xmart,911,911,Attention deficit/hyperactivity syndrome,,,pending_verification
+syndrome,gho,indicator,legacy,WHS3_55,WHS3_55,Congenital Rubella Syndrome - number of reported cases,,,pending_verification
+syphilis,ghe,cause,xmart,50,50,Syphilis,,,pending_verification
+syphilis,gho,indicator,legacy,CaseCS,CaseCS,"Congenital syphilis number of cases, reported",,,pending_verification
+syphilis,gho,indicator,legacy,MSM_SYPHILISPREV_PERCENT,MSM_SYPHILISPREV_PERCENT,Men who have sex with men: Syphilis prevalence (percent),,,pending_verification
+syphilis,gho,indicator,legacy,PercposANC,PercposANC,"Antenatal care attendees who were positive for syphilis (%), reported",,,pending_verification
+syphilis,gho,indicator,legacy,PercposMSM,PercposMSM,Men who have sex with men (MSM) with active syphilis (%),,,pending_verification
+syphilis,gho,indicator,legacy,PercposSW,PercposSW,Sex workers with active syphilis (%),,,pending_verification
+syphilis,gho,indicator,xmart,PerctestedANC,PerctestedANC,Proportion of women accessing antenatal care services who were tested for syphilis,,,pending_verification
+syphilis,gho,indicator,legacy,PerctestedANC,PerctestedANC,"Women accessing antenatal care (ANC) services who were tested for syphilis (%), reported",,,pending_verification
+syphilis,gho,indicator,legacy,PerctreatedANC,PerctreatedANC,"Antenatal care attendees positive for syphilis who received treatment (%), reported",,,pending_verification
+syphilis,gho,indicator,legacy,RateCS,RateCS,"Congenital syphilis rate per 100 000 live births, reported",,,pending_verification
+syphilis,gho,indicator,legacy,STI_SYPHILIS_CASES_NUM,STI_SYPHILIS_CASES_NUM,Reported cases of syphilis (number),,,pending_verification
+syphilis,gho,indicator,legacy,STI_SYPHILIS_INCIDENCE_PER1000,STI_SYPHILIS_INCIDENCE_PER1000,Incident rate of active syphilis (per 1000),,,pending_verification
+syphilis,gho,indicator,legacy,STI_SYPHILIS_INCIDENTCASES,STI_SYPHILIS_INCIDENTCASES,Incident cases of active syphilis in 15-49 year olds (in thousands),,,pending_verification
+syphilis,gho,indicator,legacy,STI_SYPHILIS_PREVALENCE_PER100,STI_SYPHILIS_PREVALENCE_PER100,Prevalence of active syphilis in 15-49 year olds (%),,,pending_verification
+syphilis,gho,indicator,legacy,STI_SYPHILIS_PREVALENTCASES,STI_SYPHILIS_PREVALENTCASES,Prevalent cases of active syphilis (in thousands),,,pending_verification
+syphilis,gho,indicator,legacy,SW_SYPHILISPREV_PERCENT,SW_SYPHILISPREV_PERCENT,Sex workers: Syphilis prevalence (percent),,,pending_verification
+syphilis,gho,indicator,legacy,TG_SYPHILISPREV_PERCENT,TG_SYPHILISPREV_PERCENT,Transgender: Syphilis prevalence (percent),,,pending_verification
+syrup,gho,indicator,xmart,MN_IRTSYR,MN_IRTSYR,Proportion of women with a live birth who received iron tablets or syrup during antenatal care,,,pending_verification
+system,ghe,cause,xmart,751,751,Brain and nervous system cancers,,,pending_verification
+system,gho,indicator,xmart,2017_HH_7.1,2017_HH_7.1,National monitoring system for consumption and rational use of antimicrobials in human health,,,pending_verification
+system,gho,indicator,xmart,2017_HH_7.4,2017_HH_7.4,National surveillance system for antimicrobial resistance (AMR) in humans,,,pending_verification
+system,gho,indicator,xmart,2019_FA_7.5c,2019_FA_7.5c,National surveillance system for antimicrobial resistance (AMR) in food (animal and plant origin),,,pending_verification
+system,gho,indicator,xmart,2019_FA_7.7b,2019_FA_7.7b,National AMR Laboratory network in animal health and food safety sectors - Level of the standardization and harmonization of procedures among laboratories included in the AMR surveillance system,,,pending_verification
+system,gho,indicator,xmart,2019_FA_7.7c,2019_FA_7.7c,National AMR Laboratory network in animal health and food safety sectors - Relevance of diagnostic techniques used by laboratories included in the AMR surveillance system,,,pending_verification
+system,gho,indicator,xmart,2019_FA_7.7d,2019_FA_7.7d,National AMR Laboratory network in animal health and food safety sectors - Technical level of data management of the laboratory network in the AMR surveillance system,,,pending_verification
+system,gho,indicator,xmart,2022_AH_4.5a,2022_AH_4.5a,National monitoring system for antimicrobials intended to be used in animals (terrestrial and aquatic) (sales/use),,,pending_verification
+system,gho,indicator,xmart,2022_AH_4.7,2022_AH_4.7,National surveillance system for antimicrobial resistance (AMR) in live terrestrial animals,,,pending_verification
+system,gho,indicator,xmart,2022_AH_4.8,2022_AH_4.8,National surveillance system for antimicrobial resistance (AMR) in live aquatic animals,,,pending_verification
+system,gho,indicator,xmart,2022_EV_6.3,2022_EV_6.3,Is there a system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or antimicrobial resistance genes (ARGs) in water quality,,,pending_verification
+system,gho,indicator,xmart,2022_EV_6.3.a,2022_EV_6.3.a,[Water used in agriculture] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+system,gho,indicator,xmart,2022_EV_6.3.b,2022_EV_6.3.b,[Water used in aquaculture ] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+system,gho,indicator,xmart,2022_EV_6.3.c,2022_EV_6.3.c,[Drinking water] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification
+system,gho,indicator,xmart,2022_EV_6.3.d,2022_EV_6.3.d,[Recreational waters] Water system for regular monitoring (passive surveillance) of antimicrobial compounds and their metabolites (or residues) and resistant bacteria or (ARGs) in water quality?,,,pending_verification

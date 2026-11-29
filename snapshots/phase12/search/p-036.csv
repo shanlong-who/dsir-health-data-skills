@@ -1,0 +1,63 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+population,gho,indicator,legacy,SDGROADAGE,SDGROADAGE,Age-standardized road traffic mortality (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,SDGSHP,SDGSHP,Skilled health professionals density (per 10 000 population),,,pending_verification
+population,gho,indicator,xmart,SDGSUICIDE,SDGSUICIDE,Suicide mortality rate (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,SDGSUICIDE,SDGSUICIDE,Crude suicide rates (per 100 000 population),,,pending_verification
+population,gho,indicator,xmart,SDGWSHBOD,SDGWSHBOD,Mortality rate attributed to exposure to unsafe WASH services (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,SDGWSHBOD,SDGWSHBOD,Mortality rate attributed to exposure to unsafe WASH services (per 100 000 population) (SDG 3.9.2),,,pending_verification
+population,gho,indicator,xmart,SG_REG_CENSUS,SG_REG_CENSUS,Proportion of countries that (a) have conducted at least one population and housing census in the last 10 years; and (b) have achieved 100% birth registration and 80% death registration (SDG 17.19.2),,,pending_verification
+population,gho,indicator,legacy,SG_REG_CENSUS,SG_REG_CENSUS,Proportion of countries that have conducted at least one population and housing census in the last 10 years (%),,,pending_verification
+population,gho,indicator,legacy,SG_REG_CENSUSN,SG_REG_CENSUSN,Number of countries that have conducted at least one population and housing census in the last 10 years,,,pending_verification
+population,gho,indicator,xmart,SI_POV_DAY1,SI_POV_DAY1,Proportion of population below the international poverty line (SDG 1.1.1 ),,,pending_verification
+population,gho,indicator,legacy,SI_POV_DAY1,SI_POV_DAY1,Proportion of population below the international poverty line of US$1.90 per day (%),,,pending_verification
+population,gho,indicator,legacy,SI_POV_EMP1,SI_POV_EMP1,Employed population below the international poverty line of US$1.90 per day (the working poor) (%),,,pending_verification
+population,gho,indicator,xmart,SW_PSE_NUM,SW_PSE_NUM,Sex workers: Population size estimate (number),,,pending_verification
+population,gho,indicator,legacy,SW_PSE_NUM,SW_PSE_NUM,Sex workers: Population size estimate (number),,,pending_verification
+population,gho,indicator,xmart,TB_all_100k,TB_all_100k,"Total number of people notified with TB disease per 100,000 population",,,pending_verification
+population,gho,indicator,legacy,TB_c_lab_cul_5m,TB_c_lab_cul_5m,Laboratories providing tuberculosis diagnostic services using culture (per 5 million population),,,pending_verification
+population,gho,indicator,legacy,TB_c_lab_dst_5m,TB_c_lab_dst_5m,Laboratories providing drug susceptibility testing (DST) (per 5 million population),,,pending_verification
+population,gho,indicator,legacy,TB_c_lab_sm_100k,TB_c_lab_sm_100k,Laboratories providing tuberculosis diagnostic services using sputum smear microscopy (per 100 000 population),,,pending_verification
+population,gho,indicator,xmart,TB_dno_test_100k,TB_dno_test_100k,Tests per 100k population,,,pending_verification
+population,gho,indicator,xmart,TB_e_inc_100k,TB_e_inc_100k,Estimated number of incident tuberculosis cases per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,TB_e_inc_agesex_100k,TB_e_inc_agesex_100k,TB incidence rate by age and sex per 100 000 population,,,pending_verification
+population,gho,indicator,legacy,TB_e_inc_tbhiv_100k,TB_e_inc_tbhiv_100k,Incidence of tuberculosis (per 100 000 population) (HIV-positive cases),,,pending_verification
+population,gho,indicator,xmart,TB_e_mort_agesex_100k,TB_e_mort_agesex_100k,TB mortality rate by age and sex per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,TB_e_pop_num,TB_e_pop_num,Population number by age and sex,,,pending_verification
+population,gho,indicator,xmart,TB_e_rr_100k,TB_e_rr_100k,Estimated rifampicin-resistant TB incidence rate per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,TB_ilo_socprotbenef_prct,TB_ilo_socprotbenef_prct,Population covered by at least one social protection benefit,,,pending_verification
+population,gho,indicator,xmart,TB_is_e_inc_100k,TB_is_e_inc_100k,The estimated number of new and recurrent TB cases arising in a given year per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,TB_newrel_100k,TB_newrel_100k,People diagnosed with a new episode of TB per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,TB_newrel_agesex_100k,TB_newrel_agesex_100k,People diagnosed with a new episode of TB by age and sex per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,TB_ps_prev_agegrp_casetype_100k,TB_ps_prev_agegrp_casetype_100k,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by sex and casetype",,,pending_verification
+population,gho,indicator,xmart,TB_ps_prev_bc_100k,TB_ps_prev_bc_100k,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population",,,pending_verification
+population,gho,indicator,legacy,TB_ps_prev_bc_100k,TB_ps_prev_bc_100k,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population",,,pending_verification
+population,gho,indicator,legacy,TB_ps_prev_bc_100k_byagegroup,TB_ps_prev_bc_100k_byagegroup,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by age group",,,pending_verification
+population,gho,indicator,legacy,TB_ps_prev_bc_100k_byagegroup_sp,TB_ps_prev_bc_100k_byagegroup_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by age group",,,pending_verification
+population,gho,indicator,legacy,TB_ps_prev_bc_100k_bysex,TB_ps_prev_bc_100k_bysex,"Prevalence of bacteriologically-confirmed pulmonary TB among those aged ≥15 years, per 100,000 population by sex.",,,pending_verification
+population,gho,indicator,legacy,TB_ps_prev_bc_100k_bysex_sp,TB_ps_prev_bc_100k_bysex_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population by sex.",,,pending_verification
+population,gho,indicator,legacy,TB_ps_prev_bc_100k_sp,TB_ps_prev_bc_100k_sp,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+population,gho,indicator,xmart,TB_ps_prev_sp_100k,TB_ps_prev_sp_100k,"Prevalence of bacteriologically-confirmed pulmonary TB who are smear-positive among those aged ≥15 years, per 100,000 population",,,pending_verification
+population,gho,indicator,xmart,TB_sdg_pop_slum_prct,TB_sdg_pop_slum_prct,Percentage of urban population living in slums,,,pending_verification
+population,gho,indicator,xmart,TB_sdg_pov_int_prct,TB_sdg_pov_int_prct,Percentage of population living below international poverty line,,,pending_verification
+population,gho,indicator,xmart,TB_wb_clean_fuel_prct,TB_wb_clean_fuel_prct,Percentage of population with access to clean fuels and technologies for cooking,,,pending_verification
+population,gho,indicator,xmart,TB_wb_pov_heacount_nat_prct,TB_wb_pov_heacount_nat_prct,Poverty headcount ratio national: Percentage of population living below the national poverty line.,,,pending_verification
+population,gho,indicator,xmart,TG_PSE_NUM,TG_PSE_NUM,Transgender: Population size estimate (number),,,pending_verification
+population,gho,indicator,legacy,TG_PSE_NUM,TG_PSE_NUM,Transgender: Population size estimate (number),,,pending_verification
+population,gho,indicator,legacy,TOBACCO_MPOWER_M1_PREVALENCE,TOBACCO_MPOWER_M1_PREVALENCE,"Tobacco Monitor: population-based national surveys, tobacco use and smoking, prevalence",,,pending_verification
+population,gho,indicator,legacy,TOBACCO_MPOWER_M1_TOBACCOUSESMOKING,TOBACCO_MPOWER_M1_TOBACCOUSESMOKING,"Tobacco Monitor: population-based national surveys, tobacco use and smoking",,,pending_verification
+population,gho,indicator,legacy,TOBACCO_MPOWER_M2_PREVALENCE,TOBACCO_MPOWER_M2_PREVALENCE,"Tobacco Monitor: population-based national surveys, smokeless tobacco or e-cigarettes, prevalence",,,pending_verification
+population,gho,indicator,legacy,TOBACCO_MPOWER_M2_SMOKELESSECIGARETTES,TOBACCO_MPOWER_M2_SMOKELESSECIGARETTES,"Tobacco Monitor: population-based national surveys, smokeless tobacco or e-cigarettes",,,pending_verification
+population,gho,indicator,legacy,TOTENV_2,TOTENV_2,Age-standardized deaths attributable to the environment (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,TOTENV_4,TOTENV_4,Age-standardized DALYs attributable to the environment (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,TRAD_MED_HWF_DENSITY,TRAD_MED_HWF_DENSITY,"Traditional, Complementary, and Integrative Medicine Healthworkforce Density (per 10,000 population)",,,pending_verification
+population,gho,indicator,legacy,URBAN_POP_SLUM,URBAN_POP_SLUM,"Proportion of urban population living in slums, informal settlements or inadequate housing",,,pending_verification
+population,gho,indicator,xmart,VIOLENCE_HOMICIDERATE,VIOLENCE_HOMICIDERATE,Mortality rate due to homicide (per 100 000 population),,,pending_verification
+population,gho,indicator,legacy,VIOLENCE_HOMICIDERATE,VIOLENCE_HOMICIDERATE,Estimates of rates of homicides per 100 000 population,,,pending_verification
+population,gho,indicator,xmart,WAS_ISF,WAS_ISF,Proportion of population using improved sanitation facilities (excluding shared),,,pending_verification
+population,gho,indicator,xmart,WAS_IWS,WAS_IWS,Proportion of population using improved water supplies,,,pending_verification
+population,gho,indicator,legacy,WHOSIS_000004,WHOSIS_000004,Adult mortality rate (probability of dying between 15 and 60 years per 1000 population),,,pending_verification
+population,gho,indicator,legacy,WHS10_3,WHS10_3,Number of national population surveys - child anthropometry,,,pending_verification
+population,gho,indicator,legacy,WHS10_4,WHS10_4,Number of national population surveys - child mortality,,,pending_verification
+population,gho,indicator,legacy,WHS10_5,WHS10_5,Number of national population surveys - maternal mortality,,,pending_verification
+population,gho,indicator,legacy,WHS10_6,WHS10_6,Number of national population surveys - HIV prevalence,,,pending_verification
+population,gho,indicator,legacy,WHS10_7,WHS10_7,Number of national population surveys - adult health,,,pending_verification

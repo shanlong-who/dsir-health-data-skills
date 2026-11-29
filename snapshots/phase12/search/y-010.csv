@@ -1,0 +1,68 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+yields,gho,indicator,legacy,W21_emissions_B,W21_emissions_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+yields,gho,indicator,legacy,W21_emissions_quant_A,W21_emissions_quant_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+yields,gho,indicator,legacy,W21_emissions_quant_B,W21_emissions_quant_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+yields,gho,indicator,legacy,W21_emissions_quant_C,W21_emissions_quant_C,Smokeless tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,,,pending_verification
+yld,ghe,measure,xmart,yld,yld,Years lived with disability,,,pending_verification
+yld,ghe,measure,xmart,yld_percent,yld_percent,Share of YLD,,,pending_verification
+yld,ghe,measure,xmart,yld_rate,yld_rate,YLD rate,,,pending_verification
+yld,gho,indicator,xmart,AGE_YLD,AGE_YLD,Years of healthy life lost due to disability (YLD),,,pending_verification
+yld_percent,ghe,measure,xmart,yld_percent,yld_percent,Share of YLD,,,pending_verification
+yld_rate,ghe,measure,xmart,yld_rate,yld_rate,YLD rate,,,pending_verification
+ylds,gho,indicator,legacy,GHE_YLDNUM,GHE_YLDNUM,Years of healthy life lost due to disability (YLDs),,,pending_verification
+ylds,gho,indicator,legacy,GHE_YLDRATE,GHE_YLDRATE,Years of healthy life lost due to disability (YLDs) (per 100 000 population),,,pending_verification
+ylds,gho,indicator,legacy,LEPTO_YLD,LEPTO_YLD,Years of healthy life lost to disability (YLDs) due to leptospirosis,,,pending_verification
+ylds,gho,indicator,legacy,LEPTO_YLD100K,LEPTO_YLD100K,Years of healthy life lost to disability (YLDs) (per 100 000 population) due to leptospirosis,,,pending_verification
+yll,ghe,measure,xmart,yll,yll,Years of life lost,,,pending_verification
+yll,ghe,measure,xmart,yll_rate,yll_rate,YLL rate,,,pending_verification
+yll,gho,indicator,legacy,SA_0000001740,SA_0000001740,Alcohol-attributable Years of Life Lost (YLL) score,,,pending_verification
+yll,gho,indicator,legacy,SA_0000001740_ARCHIVED,SA_0000001740_ARCHIVED,Alcohol-attributable Years of Life Lost (YLL) score,,,pending_verification
+yll_rate,ghe,measure,xmart,yll_rate,yll_rate,YLL rate,,,pending_verification
+ylls,gho,indicator,legacy,AIR_45,AIR_45,Ambient air pollution attributable YLLs,,,pending_verification
+ylls,gho,indicator,legacy,AIR_46,AIR_46,YLLs attributable to ambient air pollution (age-standardized),,,pending_verification
+ylls,gho,indicator,legacy,GHE_YLLNUM,GHE_YLLNUM,Years of life lost from mortality (YLLs),,,pending_verification
+ylls,gho,indicator,legacy,GHE_YLLRATE,GHE_YLLRATE,Years of life lost from mortality (YLLs) (per 100 000 population),,,pending_verification
+ylls,gho,indicator,legacy,LEPTO_YLL,LEPTO_YLL,Years of life lost (YLLs) due to leptospirosis,,,pending_verification
+ylls,gho,indicator,legacy,LEPTO_YLL100K,LEPTO_YLL100K,Years of life lost (YLLs) (per 100 000 population) due to leptospirosis,,,pending_verification
+you,gho,indicator,xmart,2022_AH_4.5b,2022_AH_4.5b,Do you submit AMU data to the OIE Database on Antimicrobial agents,,,pending_verification
+you,gho,indicator,xmart,2022_OH_2.3.e,2022_OH_2.3.e,"Do you have adequate technical capacity, resources and established systems in the country to collect data across all relevant sectors?",,,pending_verification
+young,gho,indicator,xmart,MN_48,MN_48,National policy/guideline for treatment of young infants (0-59 days) with possible serious bacterial infection at primary health care facility when referral is not feasible,,,pending_verification
+young,gho,indicator,legacy,SA_0000001713,SA_0000001713,Interventions/projects actively involving young people and civil society,,,pending_verification
+young,gho,indicator,legacy,SA_0000001725,SA_0000001725,National alcohol policy specifically involves young people activities,,,pending_verification
+young,gho,indicator,legacy,SA_0000001725_ARCHIVED,SA_0000001725_ARCHIVED,National alcohol policy specifically involves young people activities,,,pending_verification
+young,gho,indicator,xmart,VC_VAW_SXVLN,VC_VAW_SXVLN,Proportion of young women and men aged 18-29 who experienced sexual violence by age 18 (SDG 16.2.3),,,pending_verification
+young,gho,indicator,xmart,WCAH_YNIEET,WCAH_YNIEET,"Proportion of young people aged 15-24 years not in education, employment or training",,,pending_verification
+young,sdg,indicator,unsdg,16.2.3,16.2.3,Proportion of young women and men aged 18-29 years who experienced sexual violence by age 18,,,pending_verification
+young,sdg,indicator,unsdg,4.1.1,4.1.1,"Proportion of children and young people (a) in grades 2/3; (b) at the end of primary; and (c) at the end of lower secondary achieving at least a minimum proficiency level in (i) reading and (ii) mathematics, by sex",,,pending_verification
+young,sdg,series,unsdg,SE_TOT_PRFL,4.1.1,Proportion of children and young people achieving a minimum proficiency level in reading and mathematics (%),,,pending_verification
+young,sdg,series,unsdg,SG_DMK_PARLYTHR_LC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Lower Chamber or Unicameral",,,pending_verification
+young,sdg,series,unsdg,SG_DMK_PARLYTHR_UC,16.7.1,"Ratio of young members in parliament (Ratio of the proportion of young members in parliament in the proportion of the national population with the age of eligibility as a lower bound boundary), Upper Chamber",,,pending_verification
+younger,gho,indicator,legacy,SA_0000001782,SA_0000001782,"15-years old first drink at 13 years or younger, (%)",,,pending_verification
+younger,gho,indicator,legacy,SA_0000001782_ARCHIVED,SA_0000001782_ARCHIVED,"15-years old first drink at 13 years or younger, (%)",,,pending_verification
+your,gho,indicator,xmart,2022_OH_2.6,2022_OH_2.6,"Is your country’s national planning on AMR integrated with other existing action plans or, strategies?",,,pending_verification
+your,gho,indicator,xmart,2022_OH_2.6.1,2022_OH_2.6.1,"[One Health Strategy or One Health mechanism] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+your,gho,indicator,xmart,2022_OH_2.6.2,2022_OH_2.6.2,"[Water, Sanitation and Hygiene (WASH)] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+your,gho,indicator,xmart,2022_OH_2.6.3,2022_OH_2.6.3,"[National health sector plan] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+your,gho,indicator,xmart,2022_OH_2.6.4,2022_OH_2.6.4,"[National action plan on health security] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+your,gho,indicator,xmart,2022_OH_2.6.5,2022_OH_2.6.5,"[Climate change and environmental planning] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+your,gho,indicator,xmart,2022_OH_2.6.6,2022_OH_2.6.6,"[National development plans; United Nations Sustainable Development Coorporation Framework (UNSDCF)] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+your,gho,indicator,xmart,2022_OH_2.6.7,2022_OH_2.6.7,"[National Food Safety strategy and policies] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+your,gho,indicator,xmart,2022_OH_2.6.8,2022_OH_2.6.8,"[National Agriculture development plans and policies ] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+youth,gho,indicator,xmart,2022_OH_2.10,2022_OH_2.10,Youth education and AMR,,,pending_verification
+youth,gho,indicator,xmart,CC_LR,CC_LR,"Youth literacy rate, population 15-24 years (%)",,,pending_verification
+youth,gho,indicator,legacy,E18_csr_anti_tobacco_media,E18_csr_anti_tobacco_media,"Ban on tobacco companies funding or making contributions (including in-kind contributions) to smoking prevention media campaigns, including those directed at youth",,,pending_verification
+youth,gho,indicator,legacy,M_def_1_prev_youth,M_def_1_prev_youth,Youth indicator 1 rate,,,pending_verification
+youth,gho,indicator,legacy,M_def_1_text_youth,M_def_1_text_youth,Youth indicator 1 definition,,,pending_verification
+youth,gho,indicator,legacy,M_def_2_prev_youth,M_def_2_prev_youth,Youth indicator 2 rate,,,pending_verification
+youth,gho,indicator,legacy,M_def_2_text_youth,M_def_2_text_youth,Youth indicator 2 definition,,,pending_verification
+youth,gho,indicator,legacy,M_smkless_age_range_youth,M_smkless_age_range_youth,Youth survey age range - smokeless,,,pending_verification
+youth,gho,indicator,legacy,M_smkless_def_text_youth,M_smkless_def_text_youth,Youth smokeless tobacco use indicator definition,,,pending_verification
+youth,gho,indicator,legacy,M_smkless_prev_youth,M_smkless_prev_youth,Youth smokeless tobacco use indicator rate,,,pending_verification
+youth,gho,indicator,legacy,M_smkless_survey_title_youth,M_smkless_survey_title_youth,Name of survey of youth - smokeless,,,pending_verification
+youth,gho,indicator,legacy,M_smkless_svy_national_youth,M_smkless_svy_national_youth,Representativeness of survey of youth - smokeless,,,pending_verification
+youth,gho,indicator,legacy,M_smkless_svy_yr_youth,M_smkless_svy_yr_youth,Year of survey of youth - smokeless,,,pending_verification
+youth,gho,indicator,legacy,M_survey_title_youth,M_survey_title_youth,Name of survey of youth,,,pending_verification
+youth,gho,indicator,legacy,M_svy_age_youth,M_svy_age_youth,Youth survey age range,,,pending_verification
+youth,gho,indicator,legacy,M_svy_national_youth,M_svy_national_youth,Representativeness of youth survey,,,pending_verification
+youth,gho,indicator,legacy,M_svy_yr_youth,M_svy_yr_youth,Year of survey of youth,,,pending_verification
+youth,gho,indicator,legacy,SA_0000001538,SA_0000001538,Restrictions on sponsorship of youth events,,,pending_verification

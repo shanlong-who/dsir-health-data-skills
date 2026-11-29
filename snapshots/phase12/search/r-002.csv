@@ -1,0 +1,81 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+rabies,gho,indicator,legacy,NTD_RAB2,NTD_RAB2,Reported number of human rabies deaths,,,pending_verification
+radiation,gho,indicator,legacy,IHRSPAR2_C15,IHRSPAR2_C15,Radiation emergencies,,,pending_verification
+radiation,gho,indicator,legacy,IHRSPAR_CAPACITY13,IHRSPAR_CAPACITY13,Radiation Emergencies,,,pending_verification
+radiation,gho,indicator,legacy,UV_1,UV_1,UV radiation,,,pending_verification
+radiation,gho,indicator,legacy,UV_2,UV_2,UV radiation attributable deaths,,,pending_verification
+radiation,gho,indicator,legacy,UV_3,UV_3,UV radiation attributable DALYs ('000),,,pending_verification
+radiation,gho,indicator,legacy,UV_4,UV_4,UV radiation attributable deaths per 100'000 capita,,,pending_verification
+radiation,gho,indicator,legacy,UV_5,UV_5,UV radiation attributable DALYs per 100'000 capita,,,pending_verification
+radio,gho,indicator,legacy,Camp_tv_radio,Camp_tv_radio,Campaign aired on television and/or radio,,,pending_verification
+radio,gho,indicator,legacy,E1_compliance,E1_compliance,Compliance of ban on advertising on national TV and radio,,,pending_verification
+radio,gho,indicator,legacy,E1_nat_tv_radio,E1_nat_tv_radio,Ban on advertising: National TV and radio,,,pending_verification
+radio,gho,indicator,legacy,E2_intl_tv_radio,E2_intl_tv_radio,"Ban on advertising: International TV and radio (broadcast from abroad, including satellite)",,,pending_verification
+radio,gho,indicator,legacy,E_compl_e1,E_compl_e1,Compliance with ban on advertising on national television and radio (score),,,pending_verification
+radio,gho,indicator,legacy,SA_0000001509,SA_0000001509,Advertising restrictions on national radio,,,pending_verification
+radio,gho,indicator,legacy,SA_0000001509_ARCHIVED,SA_0000001509_ARCHIVED,Advertising restrictions on national radio,,,pending_verification
+radio,gho,indicator,legacy,SA_0000001510,SA_0000001510,Advertising restrictions on local radio,,,pending_verification
+radio,gho,indicator,legacy,SA_0000001510_ARCHIVED,SA_0000001510_ARCHIVED,Advertising restrictions on local radio,,,pending_verification
+radiographers,gho,indicator,legacy,HRH_08,HRH_08,Number of radiographers,,,pending_verification
+radiological,gho,indicator,xmart,TB_ps_cxr_abn_pct,TB_ps_cxr_abn_pct,Proportion of survey participants aged ≥15 years with radiological abnormalities from field reading,,,pending_verification
+radionuclear,gho,indicator,legacy,IHR13,IHR13,Radionuclear,,,pending_verification
+radiotherapy,gho,indicator,legacy,DEVICES22,DEVICES22,Total density per million population: Radiotherapy units,,,pending_verification
+radiotherapy,gho,indicator,legacy,NCD_CCS_radio,NCD_CCS_radio,General availability of radiotherapy in the public sector,,,pending_verification
+radiotherapy,gho,indicator,legacy,WHS6_100,WHS6_100,Radiotherapy units (per 1 000 000 population),,,pending_verification
+radon,gho,indicator,legacy,RADON_Q201,RADON_Q201,Existence of any national radon activity,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q202,RADON_Q202,Existence of any subnational radon activity,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q301,RADON_Q301,Existence of national radon survey(s),,,pending_verification
+radon,gho,indicator,legacy,RADON_Q302,RADON_Q302,National radon concentration levels,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q303,RADON_Q303,Existence of national radon database,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q304,RADON_Q304,Data in national radon database,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q305,RADON_Q305,Existence of national radon map,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q401,RADON_Q401,Existence of national radon action plan,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q401_1,RADON_Q401_1,Existence of national radon action plan - Years covered,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q402,RADON_Q402,Existence of national radon regulations,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q403,RADON_Q403,Radon in building regulations for new buildings,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q404,RADON_Q404,Radon in building regulations for existing buildings i.e. renovation/remodeling/major alteration,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q405,RADON_Q405,Radon in national drinking-water regulations,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q601,RADON_Q601,Existence of official protocols for radon measurements,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q602,RADON_Q602,Radon concentration measurements for new buildings,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q603,RADON_Q603,Radon concentration measurements for existing buildings,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q604,RADON_Q604,Authorization/accreditation required for official radon measurement providers,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q605,RADON_Q605,Authorization/accreditation required for official radon measurement providers,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q707,RADON_Q707,Inclusion of radon education for building professionals,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q801,RADON_Q801,Existence of national radon risk communication strategy,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q802,RADON_Q802,Inclusion of radon measurements in property transactions,,,pending_verification
+radon,gho,indicator,legacy,RADON_Q803,RADON_Q803,Inclusion of radon in national cancer control strategy,,,pending_verification
+radon_q201,gho,indicator,legacy,RADON_Q201,RADON_Q201,Existence of any national radon activity,,,pending_verification
+radon_q202,gho,indicator,legacy,RADON_Q202,RADON_Q202,Existence of any subnational radon activity,,,pending_verification
+radon_q301,gho,indicator,legacy,RADON_Q301,RADON_Q301,Existence of national radon survey(s),,,pending_verification
+radon_q302,gho,indicator,legacy,RADON_Q302,RADON_Q302,National radon concentration levels,,,pending_verification
+radon_q303,gho,indicator,legacy,RADON_Q303,RADON_Q303,Existence of national radon database,,,pending_verification
+radon_q304,gho,indicator,legacy,RADON_Q304,RADON_Q304,Data in national radon database,,,pending_verification
+radon_q305,gho,indicator,legacy,RADON_Q305,RADON_Q305,Existence of national radon map,,,pending_verification
+radon_q401,gho,indicator,legacy,RADON_Q401,RADON_Q401,Existence of national radon action plan,,,pending_verification
+radon_q401_1,gho,indicator,legacy,RADON_Q401_1,RADON_Q401_1,Existence of national radon action plan - Years covered,,,pending_verification
+radon_q402,gho,indicator,legacy,RADON_Q402,RADON_Q402,Existence of national radon regulations,,,pending_verification
+radon_q403,gho,indicator,legacy,RADON_Q403,RADON_Q403,Radon in building regulations for new buildings,,,pending_verification
+radon_q404,gho,indicator,legacy,RADON_Q404,RADON_Q404,Radon in building regulations for existing buildings i.e. renovation/remodeling/major alteration,,,pending_verification
+radon_q405,gho,indicator,legacy,RADON_Q405,RADON_Q405,Radon in national drinking-water regulations,,,pending_verification
+radon_q501,gho,indicator,legacy,RADON_Q501,RADON_Q501,Existence of national reference level for dwellings and buildings with high public occupancy,,,pending_verification
+radon_q501_1,gho,indicator,legacy,RADON_Q501_1,RADON_Q501_1,Reference level for dwellings (Bq/m3),,,pending_verification
+radon_q502,gho,indicator,legacy,RADON_Q502,RADON_Q502,Existence of national reference level for buildings with high public occupancy,,,pending_verification
+radon_q502_1,gho,indicator,legacy,RADON_Q502_1,RADON_Q502_1,Reference level for buildings with high public occupancy (Bq/m3),,,pending_verification
+radon_q503,gho,indicator,legacy,RADON_Q503,RADON_Q503,Existence of national reference level for workplaces,,,pending_verification
+radon_q503_1,gho,indicator,legacy,RADON_Q503_1,RADON_Q503_1,Reference level for workplaces (Bq/m3),,,pending_verification
+radon_q601,gho,indicator,legacy,RADON_Q601,RADON_Q601,Existence of official protocols for radon measurements,,,pending_verification
+radon_q602,gho,indicator,legacy,RADON_Q602,RADON_Q602,Radon concentration measurements for new buildings,,,pending_verification
+radon_q603,gho,indicator,legacy,RADON_Q603,RADON_Q603,Radon concentration measurements for existing buildings,,,pending_verification
+radon_q604,gho,indicator,legacy,RADON_Q604,RADON_Q604,Authorization/accreditation required for official radon measurement providers,,,pending_verification
+radon_q605,gho,indicator,legacy,RADON_Q605,RADON_Q605,Authorization/accreditation required for official radon measurement providers,,,pending_verification
+radon_q701,gho,indicator,legacy,RADON_Q701,RADON_Q701,Mandatory preventive measures (new buildings),,,pending_verification
+radon_q702,gho,indicator,legacy,RADON_Q702,RADON_Q702,Mandatory mitigation measures if legal value is exceeded (existing buildings),,,pending_verification
+radon_q703,gho,indicator,legacy,RADON_Q703,RADON_Q703,Financial support provided for mitigation (existing dwellings),,,pending_verification
+radon_q704,gho,indicator,legacy,RADON_Q704,RADON_Q704,Authorization/accreditation required for prevention/mitigation service providers,,,pending_verification
+radon_q705,gho,indicator,legacy,RADON_Q705,RADON_Q705,Official standards/guidelines for prevention/mitigation,,,pending_verification
+radon_q706,gho,indicator,legacy,RADON_Q706,RADON_Q706,Existence of training/education on prevention/mitigation,,,pending_verification
+radon_q707,gho,indicator,legacy,RADON_Q707,RADON_Q707,Inclusion of radon education for building professionals,,,pending_verification
+radon_q801,gho,indicator,legacy,RADON_Q801,RADON_Q801,Existence of national radon risk communication strategy,,,pending_verification
+radon_q802,gho,indicator,legacy,RADON_Q802,RADON_Q802,Inclusion of radon measurements in property transactions,,,pending_verification
+radon_q803,gho,indicator,legacy,RADON_Q803,RADON_Q803,Inclusion of radon in national cancer control strategy,,,pending_verification
+raise,gho,indicator,legacy,TOBACCO_MPOWER_OVERVIEW,TOBACCO_MPOWER_OVERVIEW,"Tobacco MPOWER overview: Monitor, Protect people, Offer help, Warn of dangers, Enforce bans, Raise taxes",,,pending_verification

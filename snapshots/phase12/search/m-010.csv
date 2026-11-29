@@ -1,0 +1,73 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+may,gho,indicator,xmart,2022_EV_6.1.13,2022_EV_6.1.13,Have risk assessments been conducted? [Human solid waste that may be used for agricultural purposes],,,pending_verification
+may,gho,indicator,xmart,2022_EV_6.2.13,2022_EV_6.2.13,Are there legislation and/or regulation and policies to mitigate risks? [Human solid waste that may be used for agricultural purposes],,,pending_verification
+mcv1,gho,indicator,legacy,WHS8_110,WHS8_110,Measles-containing-vaccine first-dose (MCV1) immunization coverage among 1-year-olds (%) (WUENIC),,,pending_verification
+mcv2,gho,indicator,xmart,MCV2,MCV2,Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%),mcv2,,published
+mcv2,gho,indicator,legacy,MCV2,MCV2,Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%) (WUENIC),,,pending_verification
+mcv2,sdg,series,unsdg,SH_ACS_MCV2,3.b.1,Proportion of the target population who received measles-containing-vaccine second-dose (MCV2) (%),,,pending_verification
+mdd,gho,indicator,legacy,NLIS_NU_CA_116,NLIS_NU_CA_116,NLIS: Minimum dietary diversity (MDD) in children 6-23 months (%),,,pending_verification
+mdg_0000000001,gho,indicator,xmart,MDG_0000000001,MDG_0000000001,Infant mortality rate (per 1000 live births),,,pending_verification
+mdg_0000000001,gho,indicator,legacy,MDG_0000000001,MDG_0000000001,Infant mortality rate (probability of dying between birth and age 1 per 1000 live births),,,pending_verification
+mdg_0000000003,gho,indicator,xmart,MDG_0000000003,MDG_0000000003,Adolescent birth rate (per 1000 women),,,pending_verification
+mdg_0000000003,gho,indicator,legacy,MDG_0000000003,MDG_0000000003,Adolescent birth rate (per 1000 women),,,pending_verification
+mdg_0000000005,gho,indicator,legacy,MDG_0000000005,MDG_0000000005,Contraceptive prevalence (%),,,pending_verification
+mdg_0000000005_age1519,gho,indicator,legacy,MDG_0000000005_AGE1519,MDG_0000000005_AGE1519,"Contraceptive prevalence, among girls aged 15-19 (%)",,,pending_verification
+mdg_0000000006_age1519,gho,indicator,legacy,MDG_0000000006_AGE1519,MDG_0000000006_AGE1519,"Unmet need for family planning, among girls aged 15-19 (%)",,,pending_verification
+mdg_0000000007,gho,indicator,xmart,MDG_0000000007,MDG_0000000007,Under-five mortality rate (per 1000 live births),,,pending_verification
+mdg_0000000007,gho,indicator,legacy,MDG_0000000007,MDG_0000000007,Under-five mortality rate (probability of dying by age 5 per 1000 live births),,,pending_verification
+mdg_0000000010,gho,indicator,legacy,MDG_0000000010,MDG_0000000010,Median availability of selected generic medicines (%) - Public,,,pending_verification
+mdg_0000000011,gho,indicator,legacy,MDG_0000000011,MDG_0000000011,Median consumer price ratio of selected generic medicines - Public,,,pending_verification
+mdg_0000000013,gho,indicator,legacy,MDG_0000000013,MDG_0000000013,Children aged <5 years sleeping under insecticide-treated nets (%),,,pending_verification
+mdg_0000000014,gho,indicator,legacy,MDG_0000000014,MDG_0000000014,Children aged <5 years with fever who received treatment with any antimalarial (%),,,pending_verification
+mdg_0000000015,gho,indicator,legacy,MDG_0000000015,MDG_0000000015,Prevalence of condom use by adults during higher-risk sex (15-49) (%),,,pending_verification
+mdg_0000000016,gho,indicator,legacy,MDG_0000000016,MDG_0000000016,Deaths due to malaria (per 100 000 population),,,pending_verification
+mdg_0000000017,gho,indicator,xmart,MDG_0000000017,MDG_0000000017,Estimated TB mortality rates in HIV-negative people (per 100 000 population),,,pending_verification
+mdg_0000000017,gho,indicator,legacy,MDG_0000000017,MDG_0000000017,Deaths due to tuberculosis among HIV-negative people (per 100 000 population),,,pending_verification
+mdg_0000000018,gho,indicator,legacy,MDG_0000000018,MDG_0000000018,Deaths due to tuberculosis among HIV-positive people (per 100 000 population),,,pending_verification
+mdg_0000000019,gho,indicator,legacy,MDG_0000000019,MDG_0000000019,Prevalence of HIV among adults aged >=15 years (per 100 000 population),,,pending_verification
+mdg_0000000020,gho,indicator,xmart,MDG_0000000020,MDG_0000000020,Tuberculosis incidence (per 100 000 population),tb,,published
+mdg_0000000020,gho,indicator,legacy,MDG_0000000020,MDG_0000000020,Incidence of tuberculosis (per 100 000 population per year),,,pending_verification
+mdg_0000000021,gho,indicator,legacy,MDG_0000000021,MDG_0000000021,Population aged 15-24 years with comprehensive correct knowledge of HIV/AIDS (%),,,pending_verification
+mdg_0000000022,gho,indicator,legacy,MDG_0000000022,MDG_0000000022,Tuberculosis detection rate under DOTS (%),,,pending_verification
+mdg_0000000023,gho,indicator,legacy,MDG_0000000023,MDG_0000000023,Prevalence of tuberculosis (per 100 000 population),,,pending_verification
+mdg_0000000024,gho,indicator,legacy,MDG_0000000024,MDG_0000000024,Tuberculosis treatment success under DOTS (%),,,pending_verification
+mdg_0000000025,gho,indicator,xmart,MDG_0000000025,MDG_0000000025,Proportion of births attended by skilled health personnel (%),,,pending_verification
+mdg_0000000025,gho,indicator,legacy,MDG_0000000025,MDG_0000000025,Births attended by skilled health personnel (%),,,pending_verification
+mdg_0000000025_age1519,gho,indicator,legacy,MDG_0000000025_AGE1519,MDG_0000000025_AGE1519,"Births attended by skilled health personnel, among girls aged 15-19 (%)",,,pending_verification
+mdg_0000000026,gho,indicator,xmart,MDG_0000000026,MDG_0000000026,Maternal mortality ratio (per 100 000 live births),,,pending_verification
+mdg_0000000026,gho,indicator,legacy,MDG_0000000026,MDG_0000000026,Maternal mortality ratio (per 100 000 live births),,,pending_verification
+mdg_0000000027,gho,indicator,legacy,MDG_0000000027,MDG_0000000027,Children aged <5 years stunted (%),,,pending_verification
+mdg_0000000029,gho,indicator,xmart,MDG_0000000029,MDG_0000000029,Prevalence of HIV among adults aged 15 to 49 (%),,,pending_verification
+mdg_0000000029,gho,indicator,legacy,MDG_0000000029,MDG_0000000029,Prevalence of HIV among adults aged 15 to 49 (%),,,pending_verification
+mdg_0000000030,gho,indicator,legacy,MDG_0000000030,MDG_0000000030,Smear-positive tuberculosis case-detection rate (%),,,pending_verification
+mdg_0000000031,gho,indicator,legacy,MDG_0000000031,MDG_0000000031,Smear-positive tuberculosis treatment-success rate (%),,,pending_verification
+mdg_0000000032,gho,indicator,legacy,MDG_0000000032,MDG_0000000032,Maternal mortality ratio (per 100 000 live births) - Country reported estimates,,,pending_verification
+mdg_0000000033,gho,indicator,legacy,MDG_0000000033,MDG_0000000033,Antiretroviral therapy coverage among people with HIV infection eligible for ART according to 2010 guidelines (%),,,pending_verification
+mdg_0000000034,gho,indicator,legacy,MDG_0000000034,MDG_0000000034,"Antiretroviral therapy coverage among people with advanced HIV infection (%), WHO 2006 guidelines",,,pending_verification
+mdr,gho,indicator,legacy,PRISON_D4_MDRTB_DIAG_TOT,PRISON_D4_MDRTB_DIAG_TOT,In-prison MDR-TB diagnosis (number of diagnoses),,,pending_verification
+mdr,gho,indicator,legacy,TB_c_dst_rlt_new_pct,TB_c_dst_rlt_new_pct,New cases tested for RR-/MDR-TB (%),,,pending_verification
+mdr,gho,indicator,legacy,TB_c_dst_rlt_ret_pct,TB_c_dst_rlt_ret_pct,Previously treated cases tested for RR-/MDR-TB (%),,,pending_verification
+mdr,gho,indicator,legacy,TB_c_mdr_tx,TB_c_mdr_tx,Cases started on MDR-TB treatment,,,pending_verification
+mdr,gho,indicator,legacy,TB_conf_mdr_tx_pct,TB_conf_mdr_tx_pct,Confirmed cases of MDR-TB started treatment for MDR-TB (%),,,pending_verification
+mdr,gho,indicator,xmart,TB_drs_mdr_prct,TB_drs_mdr_prct,Prevalence of MDR-TB among new and retreated pulmonary TB cases (95%CI),,,pending_verification
+mdr,gho,indicator,xmart,TB_drs_risk_factors_or,TB_drs_risk_factors_or,"Risk factors associated with RR/MDR-TB, including treatment history, age, HIV status and sex",,,pending_verification
+mdr,gho,indicator,legacy,TB_e_mdr_num,TB_e_mdr_num,Estimated MDR-TB cases among notified pulmonary TB cases,,,pending_verification
+mdr,gho,indicator,legacy,TB_mdr,TB_mdr,Confirmed cases of MDR-TB,,,pending_verification
+mdr,gho,indicator,xmart,TB_mdr_num,TB_mdr_num,TB_mdr_num,,,pending_verification
+mdr,gho,indicator,xmart,TB_mdr_prct,TB_mdr_prct,TB_mdr_prct,,,pending_verification
+mdr,gho,indicator,legacy,TB_rr_mdr,TB_rr_mdr,Confirmed cases of RR-/MDR-TB,,,pending_verification
+meal,gho,indicator,xmart,CANUT_MMF,CANUT_MMF,Proportion of children 6-23 months of age who received a minimum meal frequency,,,pending_verification
+meal,gho,indicator,legacy,NUT_CF_MMF,NUT_CF_MMF,Minimum Meal Frequency 6-23 months,,,pending_verification
+mean,gho,indicator,xmart,AGE_OBESITY,AGE_OBESITY,Mean Body Mass Index,,,pending_verification
+mean,gho,indicator,legacy,BP_05,BP_05,Mean systolic blood pressure (crude estimate),,,pending_verification
+mean,gho,indicator,legacy,BP_06,BP_06,Mean systolic blood pressure (age-standardized estimate),,,pending_verification
+mean,gho,indicator,legacy,HEMOGLOBINLEVEL_CHILDREN_MEAN,HEMOGLOBINLEVEL_CHILDREN_MEAN,Mean hemoglobin level of children aged 6-59 months,,,pending_verification
+mean,gho,indicator,legacy,HEMOGLOBINLEVEL_NONPREGNANT_MEAN,HEMOGLOBINLEVEL_NONPREGNANT_MEAN,Mean hemoglobin level of non-pregnant women (aged 15-49 years),,,pending_verification
+mean,gho,indicator,legacy,HEMOGLOBINLEVEL_PREGNANT_MEAN,HEMOGLOBINLEVEL_PREGNANT_MEAN,Mean hemoglobin level of pregnant women (aged 15-49 years),,,pending_verification
+mean,gho,indicator,legacy,HEMOGLOBINLEVEL_REPRODUCTIVEAGE_MEAN,HEMOGLOBINLEVEL_REPRODUCTIVEAGE_MEAN,Mean hemoglobin level of women of reproductive age (aged 15-49 years),,,pending_verification
+mean,gho,indicator,legacy,NCD_BMI_MEAN,NCD_BMI_MEAN,Mean BMI (kg/m²) (age-standardized estimate),,,pending_verification
+mean,gho,indicator,legacy,NCD_BMI_MEANC,NCD_BMI_MEANC,Mean BMI (kg/m&#xb2;) (crude estimate),,,pending_verification
+mean,gho,indicator,legacy,NCD_CHOL_MEANHDL_A,NCD_CHOL_MEANHDL_A,"Mean HDL cholesterol, age-standardized",,,pending_verification
+mean,gho,indicator,legacy,NCD_CHOL_MEANHDL_C,NCD_CHOL_MEANHDL_C,"Mean HDL cholesterol, crude",,,pending_verification
+mean,gho,indicator,legacy,NCD_CHOL_MEANNONHDL_A,NCD_CHOL_MEANNONHDL_A,"Mean Non-HDL cholesterol, age-standardized",,,pending_verification
+mean,gho,indicator,legacy,NCD_CHOL_MEANNONHDL_C,NCD_CHOL_MEANNONHDL_C,"Mean Non-HDL cholesterol, crude",,,pending_verification

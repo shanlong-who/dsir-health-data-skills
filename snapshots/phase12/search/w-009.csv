@@ -1,0 +1,65 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+website,gho,indicator,legacy,vzdpt,vzdpt,"Archived, see health inequality website",,,pending_verification
+week,gho,indicator,xmart,AH1N12009,AH1N12009,Confirmed detection of Influenza A (H1N1)pdm09 virus in a week.,,,pending_verification
+week,gho,indicator,xmart,AH3,AH3,Confirmed detection of Influenza A (H3N2) virus in a week.,,,pending_verification
+week,gho,indicator,xmart,ALL_INF,ALL_INF,Confirmed total influenza virus detection in a week regarless of influenza types,,,pending_verification
+week,gho,indicator,xmart,ALL_INF_B,ALL_INF_B,Confirmed detection of Influenza B virus in a week,,,pending_verification
+week,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_PER_WEEK,COVID_VARIANT_COUNTRIES_PER_WEEK,Number of countries where SARS-CoV-2 variant is found (Per Week),,,pending_verification
+week,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_PER_WEEK,COVID_VARIANT_SEQUENCES_PER_WEEK,"Number of sequences of the SARS-CoV-2, by variant (Per Week)",,,pending_verification
+week,gho,indicator,xmart,INF_PER_POS,INF_PER_POS,Influenza percent positivity in a week (Influenza positive proportion per 100 specimen tested cases),,,pending_verification
+week,gho,indicator,xmart,PHYSICALACTIVITY_ADO_DAY,PHYSICALACTIVITY_ADO_DAY,"Physical activity among adolescents, mean active days per week",,,pending_verification
+week,gho,indicator,legacy,PHYSICALACTIVITY_ADO_DAY,PHYSICALACTIVITY_ADO_DAY,"Physical activity among adolescents, mean active days per week",,,pending_verification
+week,gho,indicator,xmart,PHYSICALACTIVITY_ADO_PREV_0DAY,PHYSICALACTIVITY_ADO_PREV_0DAY,"Physical activity among adolescents, no active days in the past week, prevalence (%)",,,pending_verification
+week,gho,indicator,legacy,PHYSICALACTIVITY_ADO_PREV_0DAY,PHYSICALACTIVITY_ADO_PREV_0DAY,"Physical activity among adolescents, no active days in the past week, prevalence (%)",,,pending_verification
+week,gho,indicator,xmart,PHYSICALACTIVITY_ADO_PREV_7DAY,PHYSICALACTIVITY_ADO_PREV_7DAY,"Physical activity among adolescents, active on all 7 days of the past week, prevalence (%)",,,pending_verification
+week,gho,indicator,legacy,PHYSICALACTIVITY_ADO_PREV_7DAY,PHYSICALACTIVITY_ADO_PREV_7DAY,"Physical activity among adolescents, active on all 7 days of the past week, prevalence (%)",,,pending_verification
+week,gho,indicator,legacy,PRISON_F1_EXERCISE_TOT,PRISON_F1_EXERCISE_TOT,In-prison people who regularly exercise for a minimum of 150 minutes/week (number of prisoners),,,pending_verification
+week,gho,indicator,legacy,SA_0000001784,SA_0000001784,"15-years old, any alcoholic beverage consumed at least once a week, (%)",,,pending_verification
+week,gho,indicator,legacy,SA_0000001784_ARCHIVED,SA_0000001784_ARCHIVED,"15-years old, any alcoholic beverage consumed at least once a week, (%)",,,pending_verification
+week,gho,indicator,xmart,SPEC_PROCESSED_INF,SPEC_PROCESSED_INF,Number of specimens tested for influenza detection in a week.,,,pending_verification
+weekly,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_EPIWEEK,COVID_CASES_CONFIRMED_NEW_EPIWEEK,Number of weekly COVID-19 cases reported to WHO,,,pending_verification
+weekly,gho,indicator,xmart,COVID_CASES_CONFIRMED_NEW_EPIWEEK_PER_100K,COVID_CASES_CONFIRMED_NEW_EPIWEEK_PER_100K,Weekly COVID-19 cases reported to WHO per 100 000 population,,,pending_verification
+weekly,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK,COVID_DEATHS_NEW_EPIWEEK,Number of weekly COVID-19 deaths reported to WHO,,,pending_verification
+weekly,gho,indicator,xmart,COVID_DEATHS_NEW_EPIWEEK_PER_100K,COVID_DEATHS_NEW_EPIWEEK_PER_100K,Weekly COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+weeks,gho,indicator,xmart,TB_pcs_delay_prct,TB_pcs_delay_prct,Percentage of TB patients with diagnostic delay over 4 weeks,,,pending_verification
+weigh,gho,indicator,xmart,LBW_PREVALENCE,LBW_PREVALENCE,Low birthweight (% newborns who weigh <2.5kg),,,pending_verification
+weighing,gho,indicator,xmart,MN_42,MN_42,"National policy/guidelines that recommends Kangaroo Mother Care for clinically stable newborns weighing 2000 g or less at birth, in health facilities",,,pending_verification
+weight,gho,indicator,legacy,LBW_NUMBER,LBW_NUMBER,Low birth weight number (in thousands),,,pending_verification
+weight,gho,indicator,legacy,LBW_PREVALENCE,LBW_PREVALENCE,Low birth weight prevalence (%),,,pending_verification
+weight,gho,indicator,legacy,NUTOVERWEIGHTPREV,NUTOVERWEIGHTPREV,"Overweight prevalence among children under 5 years of age (% weight-for-height >+2 SD), model-based estimates",,,pending_verification
+weight,gho,indicator,legacy,NUTRITION_ANT_WHZ_NE2,NUTRITION_ANT_WHZ_NE2,"Overweight prevalence among children under 5 years of age (% weight-for-height >+2 SD), survey-based estimates",,,pending_verification
+weight,gho,indicator,xmart,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+weight,gho,indicator,legacy,NUTRITION_WA_2,NUTRITION_WA_2,"Underweight prevalence among children under 5 years of age (% weight-for-age <-2 SD), survey-based estimates",,,pending_verification
+weight,gho,indicator,legacy,NUTRITION_WH_2,NUTRITION_WH_2,"Wasting prevalence among children under 5 years of age (% weight-for-height <-2 SD), survey-based estimates",,,pending_verification
+weight,gho,indicator,legacy,NUTRITION_WH_2_NUM,NUTRITION_WH_2_NUM,"Wasting among children under 5 years of age (weight-for-height <-2 SD), number (in thousands), survey-based estimates",,,pending_verification
+weight,gho,indicator,legacy,NUTRITION_WH_3,NUTRITION_WH_3,"Severe wasted prevalence among children under 5 years of age (% weight-for-height <-3 SD), survey-based estimates",,,pending_verification
+weight,gho,indicator,legacy,WHOSIS_000005,WHOSIS_000005,Low-birth-weight newborns (%),,,pending_verification
+weight,sdg,indicator,unsdg,2.2.2,2.2.2,"Prevalence of malnutrition (weight for height >+2 or <-2 standard deviation from the median of the WHO Child Growth Standards) among children under 5 years of age, by type (wasting and overweight)",,,pending_verification
+weighted,sdg,indicator,unsdg,11.6.2,11.6.2,Annual mean levels of fine particulate matter (e.g. PM2.5 and PM10) in cities (population weighted),,,pending_verification
+weighted,sdg,indicator,unsdg,17.10.1,17.10.1,Worldwide weighted tariff-average,,,pending_verification
+weighted,sdg,indicator,unsdg,17.12.1,17.12.1,"Weighted average tariffs faced by developing countries, least developed countries and small island developing States",,,pending_verification
+weighted,sdg,series,unsdg,EN_ATM_PM25,11.6.2,"Annual mean levels of fine particulate matter (population-weighted), by location (micrograms per cubic meter)",,,pending_verification
+weighted,sdg,series,unsdg,FI_FSI_FSKRTC,10.5.1,Regulatory Tier 1 capital to risk-weighted assets (%),,,pending_verification
+weighted,sdg,series,unsdg,SD_MDP_ANDIHH,1.2.2,Average share of weighted deprivations of total households (intensity) (%),,,pending_verification
+weighted,sdg,series,unsdg,TM_TAX_WMFN,17.10.1,"Worldwide weighted tariff-average, most-favoured-nation status, by type of product (%)",,,pending_verification
+weighted,sdg,series,unsdg,TM_TAX_WMPS,17.10.1,"Worldwide weighted tariff-average, preferential status, by type of product (%)",,,pending_verification
+welfare,gho,indicator,xmart,CC_29,CC_29,Country has a child rights/child welfare/child protection act/law,,,pending_verification
+well,gho,indicator,xmart,AD_07,AD_07,Strategic plan exists for adolescent health and well-being,,,pending_verification
+well,gho,indicator,xmart,AD_15,AD_15,At least one designated full-time person for the national adolescent health/well-being programme,,,pending_verification
+well,gho,indicator,xmart,AD_16,AD_16,Regular government budget allocation to support the national adolescent health/well-being programme,,,pending_verification
+well,gho,indicator,xmart,CC_24_a,CC_24_a,User fee exemptions for well child visits and growth monitoring for children,,,pending_verification
+well,gho,indicator,legacy,SA_0000001766,SA_0000001766,Legal obligation for schools to interact with parents regarding education and well-being,,,pending_verification
+well,gho,indicator,legacy,SA_0000001766_ARCHIVED,SA_0000001766_ARCHIVED,Legal obligation for schools to interact with parents regarding education and well-being,,,pending_verification
+well,gho,indicator,xmart,SE_DEV_ONTRK,SE_DEV_ONTRK,"​Proportion of children aged 24 to 59 months who are developmentally on track in health, learning and psychosocial well-being, by sex. (SDG 4.2.1)",,,pending_verification
+well,sdg,indicator,unsdg,4.2.1,4.2.1,"Proportion of children aged 24-59 months who are developmentally on track in health, learning and psychosocial well-being, by sex",,,pending_verification
+well,sdg,series,unsdg,SE_DEV_ONTRKWB,4.2.1,"Percentage of children aged 24-59 months of age who are developmentally on track in health, learning and psychosocial well-being (% of children aged 24-59 months)",,,pending_verification
+were,gho,indicator,legacy,Camp_news,Camp_news,Earned media/public relations were used to promote the campaign,,,pending_verification
+were,gho,indicator,legacy,HEPATITIS_HBV_TREATMENT_ANC_PERCENT,HEPATITIS_HBV_TREATMENT_ANC_PERCENT,Eligible women attending antenatal care who were treated for HBV,,,pending_verification
+were,gho,indicator,legacy,HIV_0000000027,HIV_0000000027,"HIV tests performed where results were received by a person (testing volume), reported number",,,pending_verification
+were,gho,indicator,legacy,HIV_0000000028,HIV_0000000028,"HIV tests performed where results were received by a person (testing volume), estimated number per 1000 population",,,pending_verification
+were,gho,indicator,legacy,HIV_0000000029,HIV_0000000029,"HIV tests performed where results were received by a person (testing volume), reporting period",,,pending_verification
+were,gho,indicator,xmart,NCD_CCS_CERVICALCANCERPGMCVG,NCD_CCS_CERVICALCANCERPGMCVG,Proportion of women aged 20-49 who report they were screened for cervical cancer,,,pending_verification
+were,gho,indicator,legacy,PercposANC,PercposANC,"Antenatal care attendees who were positive for syphilis (%), reported",,,pending_verification
+were,gho,indicator,xmart,PerctestedANC,PerctestedANC,Proportion of women accessing antenatal care services who were tested for syphilis,,,pending_verification
+were,gho,indicator,legacy,PerctestedANC,PerctestedANC,"Women accessing antenatal care (ANC) services who were tested for syphilis (%), reported",,,pending_verification
+were,gho,indicator,legacy,SP_DYN_MRBF15,SP_DYN_MRBF15,Proportion of women aged 20-24 years who were married or in a union by age 15 (%),,,pending_verification

@@ -1,0 +1,72 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+rate,sdg,series,unsdg,SE_ADT_EDUCTRN,4.3.1,"Participation rate in formal and non-formal education and training, by sex (%)",,,pending_verification
+rate,sdg,series,unsdg,SE_ADT_LITR,4.6.1,Youth/adult literacy rate (%),,,pending_verification
+rate,sdg,series,unsdg,SE_AGP_CPRA,4.5.1,"Adjusted gender parity index for completion rate, by location, wealth quintile and education level",,,pending_verification
+rate,sdg,series,unsdg,SE_ALP_CPLR,4.5.1,"Adjusted location parity index for completion rate, by sex, wealth quintile and education level",,,pending_verification
+rate,sdg,series,unsdg,SE_AWP_CPRA,4.5.1,"Adjusted wealth parity index for completion rate, by sex, location and education level",,,pending_verification
+rate,sdg,series,unsdg,SE_GPI_PART,4.5.1,Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),,,pending_verification
+rate,sdg,series,unsdg,SE_GPI_PTNPRE,4.5.1,"Adjusted gender parity index for participation rate in organized learning (one year before the official primary entry age), (ratio)",,,pending_verification
+rate,sdg,series,unsdg,SE_PRE_PARTN,4.2.2,"Participation rate in organized learning (one year before the official primary entry age), by sex (%)",,,pending_verification
+rate,sdg,series,unsdg,SE_TOT_CPLR,4.1.2,"Completion rate, by sex, location, wealth quintile and education level (%)",,,pending_verification
+rate,sdg,series,unsdg,SH_AAP_ASMORT,3.9.1,"Age-standardized mortality rate attributed to ambient air pollution (deaths per 100,000 population)",,,pending_verification
+rate,sdg,series,unsdg,SH_DTH_NCOM,3.4.1,"Mortality rate attributed to cardiovascular disease, cancer, diabetes or chronic respiratory disease (probability)",,,pending_verification
+rate,sdg,series,unsdg,SH_DYN_IMRT,3.2.1,"Infant mortality rate (deaths per 1,000 live births)",child,,published
+rate,sdg,series,unsdg,SH_DYN_MORT,3.2.1,"Under-five mortality rate, by sex (deaths per 1,000 live births)",child,,published
+rate,sdg,series,unsdg,SH_DYN_NMRT,3.2.2,"Neonatal mortality rate (deaths per 1,000 live births)",neonatal,,published
+rate,sdg,series,unsdg,SH_HAP_ASMORT,3.9.1,"Age-standardized mortality rate attributed to household air pollution (deaths per 100,000 population)",,,pending_verification
+rate,sdg,series,unsdg,SH_STA_ASAIRP,3.9.1,"Age-standardized mortality rate attributed to household and ambient air pollution (deaths per 100,000 population)",,,pending_verification
+rate,sdg,series,unsdg,SH_STA_POISN,3.9.3,"Mortality rate attributed to unintentional poisonings, by sex (deaths per 100,000 population)",,,pending_verification
+rate,sdg,series,unsdg,SH_STA_SCIDE,3.4.2,"Suicide mortality rate, by sex (deaths per 100,000 population)",,,pending_verification
+rate,sdg,series,unsdg,SH_STA_TRAF,3.6.1,"Death rate due to road traffic injuries, by sex (per 100,000 population)",road,,published
+rate,sdg,series,unsdg,SH_STA_TRAFN,3.6.1,Number of deaths rate due to road traffic injuries,road,,published
+rate,sdg,series,unsdg,SH_STA_WASHARI,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene from diarrhoea, intestinal nematode infections, malnutrition and acute respiratory infections (deaths per 100,000 population)",,,pending_verification
+rate,sdg,series,unsdg,SL_EMP_PCAP,8.2.1,Annual growth rate of real GDP per employed person (%),,,pending_verification
+rate,sdg,series,unsdg,SL_TLF_UEM,8.5.2,"Unemployment rate, by sex and age - 13th ICLS (%)",,,pending_verification
+rate,sdg,series,unsdg,SL_TLF_UEMDIS,8.5.2,"Unemployment rate, by sex and disability - 13th ICLS (%)",,,pending_verification
+rate,sdg,series,unsdg,SL_TLF_UEMDIS_19ICLS,8.5.2,"Unemployment rate, by sex and disability - 19th ICLS (%)",,,pending_verification
+rate,sdg,series,unsdg,SL_TLF_UEM_19ICLS,8.5.2,"Unemployment rate, by sex and age - 19th ICLS (%)",,,pending_verification
+rate,sdg,series,unsdg,SP_DYN_ADKL,3.7.2,"Adolescent birth rate (per 1,000 women aged 15-19 and 10-14 years)",sdg_adolescent_births,sdg_adolescent_births,published
+rate,sdg,series,unsdg,VC_DTH_TOTPT,16.1.2,"Conflict-related total death rate, by sex, age and cause of death (%)",,,pending_verification
+rate,sdg,series,unsdg,VC_PRR_PHYV,16.3.1,"Police reporting rate for physical assault in the previous 12 months, by sex (%)",,,pending_verification
+rate,sdg,series,unsdg,VC_PRR_PHY_VIO,16.3.1,"Police reporting rate for physical violence in the previous 12 months, by sex (%)",,,pending_verification
+rate,sdg,series,unsdg,VC_PRR_PSYCHV,16.3.1,"Police reporting rate for psychological violence in the previous 12 months, by sex (%)",,,pending_verification
+rate,sdg,series,unsdg,VC_PRR_ROBB,16.3.1,"Police reporting rate for robbery in the previous 12 months, by sex (%)",,,pending_verification
+rate,sdg,series,unsdg,VC_PRR_SEXV,16.3.1,"Police reporting rate for sexual assault in the previous 12 months, by sex (%)",,,pending_verification
+rate,sdg,series,unsdg,VC_PRR_SEX_VIO,16.3.1,"Police reporting rate for sexual violence in the previous 12 months, by sex (%)",,,pending_verification
+ratecs,gho,indicator,legacy,RateCS,RateCS,"Congenital syphilis rate per 100 000 live births, reported",,,pending_verification
+rates,gho,indicator,xmart,MDG_0000000017,MDG_0000000017,Estimated TB mortality rates in HIV-negative people (per 100 000 population),,,pending_verification
+rates,gho,indicator,legacy,MH_12,MH_12,Age-standardized suicide rates (per 100 000 population),,,pending_verification
+rates,gho,indicator,legacy,RSUD_3,RSUD_3,"Age-standardized death rates, alcohol and drug use disorders, per 100 000",,,pending_verification
+rates,gho,indicator,legacy,R_Price_lowest_cost_usd,R_Price_lowest_cost_usd,Cheapest brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+rates,gho,indicator,legacy,R_Price_mp_estimate_usd,R_Price_mp_estimate_usd,Most sold brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+rates,gho,indicator,legacy,R_Price_premium_usd,R_Price_premium_usd,Premium brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+rates,gho,indicator,legacy,SA_0000001437,SA_0000001437,"Age-standardized death rates, alcohol use disorders, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001438,SA_0000001438,"Age-standardized death rates, breast cancer, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001439,SA_0000001439,"Age-standardized death rates, colon and rectum cancers, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001440,SA_0000001440,"Age-standardized death rates, diabetes mellitus, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001441,SA_0000001441,"Age-standardized death rates, drownings, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001442,SA_0000001442,"Age-standardized death rates, falls, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001443,SA_0000001443,"Age-standardized death rates, fires, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001444,SA_0000001444,"Age-standardized death rates, ischaemic heart disease, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001445,SA_0000001445,"Age-standardized death rates, liver cancer, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001446,SA_0000001446,"Age-standardized death rates, liver cirrhosis, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001448,SA_0000001448,"Age-standardized death rates, mouth and oropharynx cancer, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001449,SA_0000001449,"Age-standardized death rates, oesophagus cancer, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001450,SA_0000001450,"Age-standardized death rates, poisoning, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001451,SA_0000001451,"Age-standardized death rates, prematurity and low birth rate, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001452,SA_0000001452,"Age-standardized death rates, road traffic accidents, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001453,SA_0000001453,"Age-standardized death rates, self-inflicted injury, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001454,SA_0000001454,"Age-standardized death rates, other unintentional injuries, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001455,SA_0000001455,"Age-standardized death rates, violence, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001456,SA_0000001456,"Age-standardized death rates (15+ years), alcoholic liver disease, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001457,SA_0000001457,"Liver cirrhosis, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001457_AA,SA_0000001457_AA,"Liver cirrhosis, alcohol-attributable, age-standardized death rates, per 100,000 population",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001457_ARCHIVED,SA_0000001457_ARCHIVED,"Liver cirrhosis, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001458,SA_0000001458,"Age-standardized death rates (15+ years), poisoning, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001459,SA_0000001459,"Road traffic crash deaths, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001459_AA,SA_0000001459_AA,"Road traffic crash deaths, alcohol-attributable, age-standardized death rates, per 100,000 population",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001459_ARCHIVED,SA_0000001459_ARCHIVED,"Road traffic crash deaths, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001460,SA_0000001460,"Age-standardized death rates (15+ years), violence, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001690,SA_0000001690,"Age-standardized death rates, cerebrovascular disease, per 100,000",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001807,SA_0000001807,"Cancer, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+rates,gho,indicator,legacy,SA_0000001807_AA,SA_0000001807_AA,"Cancer, alcohol-attributable, age-standardized death rates, per 100,000 population",,,pending_verification

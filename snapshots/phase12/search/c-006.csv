@@ -1,0 +1,64 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+care,gho,indicator,xmart,AGE_GS_LTCPOLICY,AGE_GS_LTCPOLICY,Percentage of countries that have a long-term care policy / plan / strategy / framework (stand-alone or integrated within an ageing and health plan),,,pending_verification
+care,gho,indicator,xmart,AGE_GS_NATIONGUIDEGERIC,AGE_GS_NATIONGUIDEGERIC,Percentage of countries with national guidelines for organizing geriatric care and training,,,pending_verification
+care,gho,indicator,xmart,AGE_GS_PALLIATIVE,AGE_GS_PALLIATIVE,"Percentage of countries with policy, legislation, strategy, or programme to support the integration of palliative care services into the structure and financing of national healthcare systems at all levels of care",,,pending_verification
+care,gho,indicator,xmart,AGE_GS_RESOURCES_ICOPE,AGE_GS_RESOURCES_ICOPE,Availability of resources (human and finance) to implement actions on integration care for older persons,,,pending_verification
+care,gho,indicator,xmart,AGE_GS_RESOURCES_LTC,AGE_GS_RESOURCES_LTC,Availability of resources (human and finance) to implement actions on long-term care for older persons,,,pending_verification
+care,gho,indicator,xmart,AGE_LTCWORK,AGE_LTCWORK,Formal long-term care workers in institutions per 100 population aged 65 years old and over,,,pending_verification
+care,gho,indicator,xmart,AGE_LTCWORKHOME,AGE_LTCWORKHOME,Formal long-term care workers at home per 100 population aged 65 years old and over,,,pending_verification
+care,gho,indicator,xmart,AGE_RESIDELTA,AGE_RESIDELTA,Percentage of older people receiving long-term care at a residential care facility and at home,,,pending_verification
+care,gho,indicator,legacy,ANC_ATLEAST1VISIT_PERCENT,ANC_ATLEAST1VISIT_PERCENT,Antenatal care coverage - at least one visit (percent),,,pending_verification
+care,gho,indicator,legacy,CARE_SEEK,CARE_SEEK,Care-seeking by type of patient and source of care (%) (see CARE_SOURCE),,,pending_verification
+care,gho,indicator,legacy,CARE_SOURCE,CARE_SOURCE,Care-seeking by type of patient and source of care (%),,,pending_verification
+care,gho,indicator,xmart,CC_18,CC_18,National policy/guideline to improve quality of care that includes or is specific to any SRMNCAH services,,,pending_verification
+care,gho,indicator,xmart,CC_20_a,CC_20_a,National quality of care standards and protocols for delivery of services in health facilities developed for sexual and reproductive health,,,pending_verification
+care,gho,indicator,xmart,CC_20_b,CC_20_b,National quality of care standards and protocols for delivery of services in health facilities developed for maternal health,,,pending_verification
+care,gho,indicator,xmart,CC_20_c,CC_20_c,National quality of care standards and protocols for delivery of services in health facilities developed for newborn health,,,pending_verification
+care,gho,indicator,xmart,CC_20_d,CC_20_d,National quality of care standards and protocols for delivery of services in health facilities developed for child health,,,pending_verification
+care,gho,indicator,xmart,CC_20_e,CC_20_e,National quality of care standards and protocols for delivery of services in health facilities developed for adolescent health,,,pending_verification
+care,gho,indicator,xmart,CC_22_a,CC_22_a,Family planning provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+care,gho,indicator,xmart,CC_22_b,CC_22_b,Antenatal care provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+care,gho,indicator,xmart,CC_22_c,CC_22_c,Childbirth (normal delivery) provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+care,gho,indicator,xmart,CC_22_f,CC_22_f,Postnatal care for women provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+care,gho,indicator,xmart,CC_22_g,CC_22_g,Testing and treatment for sexually transmitted infections provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+care,gho,indicator,xmart,CC_22_i,CC_22_i,Screening for cervical cancer provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+care,gho,indicator,xmart,CC_23_b,CC_23_b,Postnatal care for newborns provided free of charge at point of care in public sector for women of reproductive age (15-49),,,pending_verification
+care,gho,indicator,xmart,CC_23_c,CC_23_c,Care for sick newborns provided free of charge at point of care in public sector,,,pending_verification
+care,gho,indicator,xmart,CC_24_c,CC_24_c,User fee exemptions for sick child outpatient care,,,pending_verification
+care,gho,indicator,xmart,CC_24_d,CC_24_d,User fee exemptions for paediatric inpatient care,,,pending_verification
+care,gho,indicator,xmart,CC_25_a,CC_25_a,User fee exemptions for outpatient care visits for adolescents,,,pending_verification
+care,gho,indicator,xmart,CC_25_b,CC_25_b,User fee exemptions for inpatient care visits for adolescents,,,pending_verification
+care,gho,indicator,xmart,CC_27,CC_27,National law guarantees universal access to primary health care,,,pending_verification
+care,gho,indicator,legacy,FINPROTECTION_CATA_CTPFHU_40_HH,FINPROTECTION_CATA_CTPFHU_40_HH,"Households with out-of-pocket payments greater than 40% of capacity to pay for health care (food, housing and utilities approach - developed by WHO/Europe) (%, national)",,,pending_verification
+care,gho,indicator,legacy,FULL_EQUAL_ACCESS_SRHC,FULL_EQUAL_ACCESS_SRHC,"Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education (%)",,,pending_verification
+care,gho,indicator,legacy,GDO_q12x2_3,GDO_q12x2_3,Existence of respite care for dementia carers,,,pending_verification
+care,gho,indicator,legacy,GDO_q12x2x1x1_3,GDO_q12x2x1x1_3,"Accessibility of respite care for dementia carers [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+care,gho,indicator,legacy,GDO_q12x2x1x1_3NGO,GDO_q12x2x1x1_3NGO,Majority provider of respite care for dementia carers (NGO),,,pending_verification
+care,gho,indicator,legacy,GDO_q12x2x1x1_3PRV,GDO_q12x2x1x1_3PRV,Majority provider of respite care for dementia carers (Private sector),,,pending_verification
+care,gho,indicator,legacy,GDO_q12x2x1x1_3PUB,GDO_q12x2x1x1_3PUB,Majority provider of respite care for dementia carers (Public sector),,,pending_verification
+care,gho,indicator,legacy,GDO_q12x2x3x3,GDO_q12x2x3x3,Estimated number of dementia carers receiving respite care,,,pending_verification
+care,gho,indicator,legacy,GDO_q2x5_3,GDO_q2x5_3,"Inclusion of dementia diagnosis, care and support as a specific action of the dementia plan",,,pending_verification
+care,gho,indicator,legacy,GDO_q3x4_1,GDO_q3x4_1,Existence of legislation for advanced care directives for people with dementia,,,pending_verification
+care,gho,indicator,legacy,GDO_q4x3x4_1,GDO_q4x3x4_1,"Existence of standards/ guidelines/ protocols for advance care directives, power of attorney or guardianship for people with dementia",,,pending_verification
+care,gho,indicator,legacy,GDO_q4x3x4_2,GDO_q4x3x4_2,Existence of standards/ guidelines/ protocols for palliative and end-of-life care for people with dementia,,,pending_verification
+care,gho,indicator,legacy,GDO_q4x3x4_3,GDO_q4x3x4_3,Existence of standards/ guidelines/ protocols of care in nursing & residential care facilities for people with dementia,,,pending_verification
+care,gho,indicator,legacy,GDO_q4x3x4_4,GDO_q4x3x4_4,Existence of standards/ guidelines/ protocols of care in hospital for people with dementia,,,pending_verification
+care,gho,indicator,legacy,GDO_q5x1,GDO_q5x1,Availability of mechanisms to coordinate dementia care across sectors,,,pending_verification
+care,gho,indicator,legacy,GDO_q5x1x1_1,GDO_q5x1x1_1,Identification of different sectors in dementia care coordination (Health),,,pending_verification
+care,gho,indicator,legacy,GDO_q5x1x1_2,GDO_q5x1x1_2,Identification of different sectors in dementia care coordination (Social),,,pending_verification
+care,gho,indicator,legacy,GDO_q5x1x1_3,GDO_q5x1x1_3,Identification of different sectors in dementia care coordination (Education),,,pending_verification
+care,gho,indicator,legacy,GDO_q5x1x1_4,GDO_q5x1x1_4,Identification of different sectors in dementia care coordination (Employment),,,pending_verification
+care,gho,indicator,legacy,GDO_q5x1x1_5,GDO_q5x1x1_5,Identification of different sectors in dementia care coordination (Justice),,,pending_verification
+care,gho,indicator,legacy,GDO_q5x1x1_6,GDO_q5x1x1_6,Identification of different sectors in dementia care coordination (Housing),,,pending_verification
+care,gho,indicator,legacy,GDO_q5x1x1_7,GDO_q5x1x1_7,Identification of different sectors in dementia care coordination (Civil society),,,pending_verification
+care,gho,indicator,legacy,GDO_q5x1x1_8,GDO_q5x1x1_8,Identification of different sectors in dementia care coordination (Private sector),,,pending_verification
+care,gho,indicator,legacy,GDO_q5x1x1_other,GDO_q5x1x1_other,Identification of different sectors in dementia care coordination (Other),,,pending_verification
+care,gho,indicator,legacy,GDO_q5x1x2,GDO_q5x1x2,Implementation level [national/subnational] of dementia care coordination,,,pending_verification
+care,gho,indicator,legacy,GDO_q5x1x3,GDO_q5x1x3,Presence of formal agreement/joint plan for dementia care coordination,,,pending_verification
+care,gho,indicator,legacy,GDO_q5x2,GDO_q5x2,Availability of dementia care coordination standards/ guidelines/ protocols,,,pending_verification
+care,gho,indicator,legacy,GDO_q8x1,GDO_q8x1,Existence of community-based health or social care services for dementia,,,pending_verification
+care,gho,indicator,legacy,GDO_q8x2_5,GDO_q8x2_5,Availability of palliative and end-of-life care services in community for dementia,,,pending_verification
+care,gho,indicator,legacy,GDO_q8x3_5,GDO_q8x3_5,"Accessibility of palliative and end-of-life care services in community for dementia [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+care,gho,indicator,legacy,GDO_q8x4_5,GDO_q8x4_5,"Majority provider of palliative and end-of-life care services in community for dementia [public, private]",,,pending_verification
+care,gho,indicator,legacy,GDO_q8x5_5,GDO_q8x5_5,Estimated number of people receiving palliative and end-of-life care services in community for dementia,,,pending_verification
+care,gho,indicator,legacy,GDO_q9_1,GDO_q9_1,Dementia care facilities [hospitals],,,pending_verification

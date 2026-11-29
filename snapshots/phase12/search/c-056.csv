@@ -1,0 +1,60 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+covid_deaths_new_last_28days,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_28DAYS,COVID_DEATHS_NEW_LAST_28DAYS,Number of COVID-19 deaths reported to WHO,,,pending_verification
+covid_deaths_new_last_28days_per_100k,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,COVID_DEATHS_NEW_LAST_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+covid_deaths_new_last_7days,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_7DAYS,COVID_DEATHS_NEW_LAST_7DAYS,Number of COVID-19 deaths reported to WHO,,,pending_verification
+covid_deaths_new_last_7days_per_100k,gho,indicator,xmart,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,COVID_DEATHS_NEW_LAST_7DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+covid_deaths_new_previous_28days,gho,indicator,xmart,COVID_DEATHS_NEW_PREVIOUS_28DAYS,COVID_DEATHS_NEW_PREVIOUS_28DAYS,Number of New COVID-19 deaths (in the previous 28 days),,,pending_verification
+covid_deaths_new_previous_28days_per_100k,gho,indicator,xmart,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,COVID_DEATHS_NEW_PREVIOUS_28DAYS_PER_100K,Reported COVID-19 deaths reported to WHO per 100 000 population,,,pending_verification
+covid_deaths_percent_change_last_28days,gho,indicator,xmart,COVID_DEATHS_PERCENT_CHANGE_LAST_28DAYS,COVID_DEATHS_PERCENT_CHANGE_LAST_28DAYS,Percentage change in COVID-19 deaths (in the last 28 days),,,pending_verification
+covid_deaths_percent_change_last_7days,gho,indicator,xmart,COVID_DEATHS_PERCENT_CHANGE_LAST_7DAYS,COVID_DEATHS_PERCENT_CHANGE_LAST_7DAYS,Percentage change in COVID-19 deaths (in the last 7 days),,,pending_verification
+covid_hosp_last_28days,gho,indicator,xmart,COVID_HOSP_LAST_28DAYS,COVID_HOSP_LAST_28DAYS,Number of hospitalizations due to SARS-CoV-2 in last 28 days,,,pending_verification
+covid_icu_last_28days,gho,indicator,xmart,COVID_ICU_LAST_28DAYS,COVID_ICU_LAST_28DAYS,Number of ICU admissions due to SARS-CoV-2 in last 28 days,,,pending_verification
+covid_new_hosp,gho,indicator,xmart,COVID_NEW_HOSP,COVID_NEW_HOSP,Number of new hospitalizations due to SARS-CoV-2,,,pending_verification
+covid_new_icu,gho,indicator,xmart,COVID_NEW_ICU,COVID_NEW_ICU,Number of new ICU admissions due to SARS-CoV-3,,,pending_verification
+covid_sc2_negative,gho,indicator,xmart,COVID_SC2_NEGATIVE,COVID_SC2_NEGATIVE,Number of SARS-CoV-2 negative samples,,,pending_verification
+covid_sc2_positive,gho,indicator,xmart,COVID_SC2_POSITIVE,COVID_SC2_POSITIVE,Number of SARS-CoV-2 positive samples,,,pending_verification
+covid_sc2_processed,gho,indicator,xmart,COVID_SC2_PROCESSED,COVID_SC2_PROCESSED,Number of SARS-CoV-2 processed samples,,,pending_verification
+covid_sc2_tpr,gho,indicator,xmart,COVID_SC2_TPR,COVID_SC2_TPR,SARS-CoV-2 test positivity rate,,,pending_verification
+covid_tpr_last_update,gho,indicator,xmart,COVID_TPR_LAST_UPDATE,COVID_TPR_LAST_UPDATE,Date of last update of SARS-CoV-2 test positivity rate,,,pending_verification
+covid_vaccine_first_date,gho,indicator,xmart,COVID_VACCINE_FIRST_DATE,COVID_VACCINE_FIRST_DATE,Date of first COVID-19 vaccine product introduction,,,pending_verification
+covid_vaccine_persons_booster_add_dose,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE,Persons vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+covid_vaccine_persons_booster_add_dose_percent,gho,indicator,xmart,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,COVID_VACCINE_PERSONS_BOOSTER_ADD_DOSE_PERCENT,Percentage of total population vaccinated with at least one booster dose of a COVID-19 vaccine,,,pending_verification
+covid_vaccine_persons_fully_vaccinated,gho,indicator,xmart,COVID_VACCINE_PERSONS_FULLY_VACCINATED,COVID_VACCINE_PERSONS_FULLY_VACCINATED,Persons vaccinated with a complete primary series of a COVID-19 vaccine,,,pending_verification
+covid_vaccine_persons_fully_vaccinated_percent,gho,indicator,xmart,COVID_VACCINE_PERSONS_FULLY_VACCINATED_PERCENT,COVID_VACCINE_PERSONS_FULLY_VACCINATED_PERCENT,Percentage of total population vaccinated with a complete primary series of a COVID-19 vaccine,,,pending_verification
+covid_vaccine_persons_vaccinated_1plus_dose,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE,Persons vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+covid_vaccine_persons_vaccinated_1plus_dose_percent,gho,indicator,xmart,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,COVID_VACCINE_PERSONS_VACCINATED_1PLUS_DOSE_PERCENT,Percentage of total population vaccinated with at least one dose of a COVID-19 vaccine,,,pending_verification
+covid_vaccine_total_vaccinations,gho,indicator,xmart,COVID_VACCINE_TOTAL_VACCINATIONS,COVID_VACCINE_TOTAL_VACCINATIONS,Total COVID-19 vaccine doses administered,,,pending_verification
+covid_vaccine_total_vaccinations_per_100k,gho,indicator,xmart,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,COVID_VACCINE_TOTAL_VACCINATIONS_PER_100K,Total COVID-19 vaccine doses administered per 100 population,,,pending_verification
+covid_variant_countries_cumulative,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_CUMULATIVE,COVID_VARIANT_COUNTRIES_CUMULATIVE,Number of countries where SARS-CoV-2 variant is found (Cumulative),,,pending_verification
+covid_variant_countries_last_28days,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_LAST_28DAYS,COVID_VARIANT_COUNTRIES_LAST_28DAYS,Number of countries where SARS-CoV-2 variant is found (Last 28 days),,,pending_verification
+covid_variant_countries_per_week,gho,indicator,xmart,COVID_VARIANT_COUNTRIES_PER_WEEK,COVID_VARIANT_COUNTRIES_PER_WEEK,Number of countries where SARS-CoV-2 variant is found (Per Week),,,pending_verification
+covid_variant_prevalence,gho,indicator,xmart,COVID_VARIANT_PREVALENCE,COVID_VARIANT_PREVALENCE,"Prevalence of SARS-CoV-2, by variant",,,pending_verification
+covid_variant_prevalence_change,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_CHANGE,COVID_VARIANT_PREVALENCE_CHANGE,Percentage change in SARS-CoV-2 variant prevalence (%),,,pending_verification
+covid_variant_prevalence_change_last_28days,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_CHANGE_LAST_28DAYS,COVID_VARIANT_PREVALENCE_CHANGE_LAST_28DAYS,Percentage change in SARS-CoV-2 variant prevalence (%) (Last 28 days),,,pending_verification
+covid_variant_prevalence_last_28days,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_LAST_28DAYS,COVID_VARIANT_PREVALENCE_LAST_28DAYS,"Prevalence of SARS-CoV-2, by variant (Last 28 days)",,,pending_verification
+covid_variant_prevalence_previous_28days,gho,indicator,xmart,COVID_VARIANT_PREVALENCE_PREVIOUS_28DAYS,COVID_VARIANT_PREVALENCE_PREVIOUS_28DAYS,"Prevalence of SARS-CoV-2, by variant (Previous 28 days)",,,pending_verification
+covid_variant_sequences_cumulative,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_CUMULATIVE,COVID_VARIANT_SEQUENCES_CUMULATIVE,"Number of sequences of the SARS-CoV-2, by variant (Cumulative)",,,pending_verification
+covid_variant_sequences_last_28days,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_LAST_28DAYS,COVID_VARIANT_SEQUENCES_LAST_28DAYS,"Number of sequences of the SARS-CoV-2, by variant (Last 28 days)",,,pending_verification
+covid_variant_sequences_per_week,gho,indicator,xmart,COVID_VARIANT_SEQUENCES_PER_WEEK,COVID_VARIANT_SEQUENCES_PER_WEEK,"Number of sequences of the SARS-CoV-2, by variant (Per Week)",,,pending_verification
+covid_wastewater_surveillance,gho,indicator,xmart,COVID_WASTEWATER_SURVEILLANCE,COVID_WASTEWATER_SURVEILLANCE,Publicly available wastewater surveillance output,,,pending_verification
+cpcp,gho,indicator,legacy,WCO_CORESTAFFCPCP_NUM,WCO_CORESTAFFCPCP_NUM,Number of WCO staff considered as core by the CPCP initiative,,,pending_verification
+cpcp,gho,indicator,legacy,WCO_CORESTAFFCPCP_PER100,WCO_CORESTAFFCPCP_PER100,Number of WCO staff considered as core by the CPCP initiative (%),,,pending_verification
+cpmo,gho,indicator,legacy,cpmo,cpmo,Contraceptive prevalence - modern methods (%),,,pending_verification
+cpmowho,gho,indicator,legacy,cpmowho,cpmowho,"Archived, see health inequality website",,,pending_verification
+cpmt,gho,indicator,legacy,cpmt,cpmt,Contraceptive prevalence - modern and traditional methods (%),,,pending_verification
+cpt,gho,indicator,legacy,TB_hiv_cpt_pct,TB_hiv_cpt_pct,HIV-positive TB patients on CPT (co-trimoxazole preventive therapy) (%),,,pending_verification
+crash,gho,indicator,legacy,SA_0000001459,SA_0000001459,"Road traffic crash deaths, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+crash,gho,indicator,legacy,SA_0000001459_AA,SA_0000001459_AA,"Road traffic crash deaths, alcohol-attributable, age-standardized death rates, per 100,000 population",,,pending_verification
+crash,gho,indicator,legacy,SA_0000001459_ARCHIVED,SA_0000001459_ARCHIVED,"Road traffic crash deaths, age-standardized death rates (15+), per 100,000 population",,,pending_verification
+crash,gho,indicator,legacy,SA_0000001742,SA_0000001742,"Alcohol-attributable fractions (15+), road traffic crash deaths (%)",,,pending_verification
+crash,gho,indicator,legacy,SA_0000001742_ARCHIVED,SA_0000001742_ARCHIVED,"Alcohol-attributable fractions (15+), road traffic crash deaths (%)",,,pending_verification
+crash,gho,indicator,legacy,SA_0000001826,SA_0000001826,"Regional prevalence, AAFs (15+), road traffic crash deaths (%)",,,pending_verification
+crashes,gho,indicator,legacy,SA_0000001470,SA_0000001470,"Alcohol-related road traffic crashes, per 100,000 population",,,pending_verification
+crashes,gho,indicator,legacy,SA_0000001470_ARCHIVED,SA_0000001470_ARCHIVED,"Alcohol-related road traffic crashes, per 100,000 population",,,pending_verification
+crashes,gho,indicator,legacy,SA_0000001471,SA_0000001471,Alcohol-related road traffic crashes (% of all traffic crashes),,,pending_verification
+crashes,gho,indicator,legacy,SA_0000001471_ARCHIVED,SA_0000001471_ARCHIVED,Alcohol-related road traffic crashes (% of all traffic crashes),,,pending_verification
+crashes,gho,indicator,legacy,SA_0000001696,SA_0000001696,Alcohol-related road traffic crashes with fatalities (% of all road traffic crashes with fatalities),,,pending_verification
+crashes,gho,indicator,legacy,SA_0000001696_ARCHIVED,SA_0000001696_ARCHIVED,Alcohol-related road traffic crashes with fatalities (% of all road traffic crashes with fatalities),,,pending_verification
+crashes,gho,indicator,legacy,SA_0000001788,SA_0000001788,"Alcohol-related road traffic crashes with fatalities, per 100,000 population",,,pending_verification
+crashes,gho,indicator,legacy,SA_0000001788_ARCHIVED,SA_0000001788_ARCHIVED,"Alcohol-related road traffic crashes with fatalities, per 100,000 population",,,pending_verification
+crc,gho,indicator,xmart,CRC,CRC,Country has ratified the Convention on the Rights of the Child<br>(UN Treaty Body Database),,,pending_verification

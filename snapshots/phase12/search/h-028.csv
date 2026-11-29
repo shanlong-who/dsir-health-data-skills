@@ -1,0 +1,60 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+hwf_0011,gho,indicator,legacy,HWF_0011,HWF_0011,Dentists (number),,,pending_verification
+hwf_0012,gho,indicator,legacy,HWF_0012,HWF_0012,Dental Assistants and Therapists (number),,,pending_verification
+hwf_0013,gho,indicator,legacy,HWF_0013,HWF_0013,Dental Prosthetic Technicians (number),,,pending_verification
+hwf_0014,gho,indicator,xmart,HWF_0014,HWF_0014,Density of pharmaceutical personnel (per 10 000 population),,,pending_verification
+hwf_0014,gho,indicator,legacy,HWF_0014,HWF_0014,"Pharmacists (per 10,000)",,,pending_verification
+hwf_0015,gho,indicator,legacy,HWF_0015,HWF_0015,Pharmacists (number),,,pending_verification
+hwf_0016,gho,indicator,legacy,HWF_0016,HWF_0016,Pharmaceutical Technicians and Assistants (number),,,pending_verification
+hwf_0017,gho,indicator,legacy,HWF_0017,HWF_0017,Environmental and Occupational Health and Hygiene Professionals (number),,,pending_verification
+hwf_0018,gho,indicator,legacy,HWF_0018,HWF_0018,Environmental and Occupational Health Inspectors and Associates (number),,,pending_verification
+hwf_0019,gho,indicator,legacy,HWF_0019,HWF_0019,Medical and Pathology Laboratory scientists (number),,,pending_verification
+hwf_0020,gho,indicator,legacy,HWF_0020,HWF_0020,Medical and Pathology Laboratory Technicians (number),,,pending_verification
+hwf_0021,gho,indicator,legacy,HWF_0021,HWF_0021,Physiotherapists (number),,,pending_verification
+hwf_0022,gho,indicator,legacy,HWF_0022,HWF_0022,Physiotherapy Technicians and Assistants (number),,,pending_verification
+hwf_0023,gho,indicator,legacy,HWF_0023,HWF_0023,Traditional and Complementary Medicine Professionals (number),,,pending_verification
+hwf_0024,gho,indicator,legacy,HWF_0024,HWF_0024,Community Health Workers (number),,,pending_verification
+hwf_0025,gho,indicator,legacy,HWF_0025,HWF_0025,Medical doctors (%),,,pending_verification
+hwf_0026,gho,indicator,legacy,HWF_0026,HWF_0026,Nursing personnel (%),,,pending_verification
+hwws_1,gho,indicator,legacy,HWWS_1,HWWS_1,Handwashing with soap after using the toilet (%),,,pending_verification
+hwws_2,gho,indicator,legacy,HWWS_2,HWWS_2,Handwashing with soap after cleaning child's stool (%),,,pending_verification
+hybrid,sdg,indicator,unsdg,7.a.1,7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems",,,pending_verification
+hybrid,sdg,series,unsdg,EG_IFF_RANDN,7.a.1,"International financial flows to developing countries in support of clean energy research and development and renewable energy production, including in hybrid systems (millions of constant 2023 United States dollars)",,,pending_verification
+hydrochlorothiazide,gho,indicator,legacy,NCD_CCS_LIS_HYDRO_COMBO,NCD_CCS_LIS_HYDRO_COMBO,General availability of Fixed dose combination avail (lisinopril + hydrochlorothiazide) in the public health sector,,,pending_verification
+hydrochlorothiazide,gho,indicator,legacy,NCD_CCS_TEL_HYDRO_COMBO,NCD_CCS_TEL_HYDRO_COMBO,General availability of Fixed dose combination avail (telmisartan + hydrochlorothiazide) in the public health sector,,,pending_verification
+hydrophila,gho,indicator,xmart,2022_AH_4.8.1.c,2022_AH_4.8.1.c,AMR surveillance is routinely undertaken in live aquatic animals for the following categories: Commensal isolates (e.g. non-pathogenic Aeromonas hydrophila),,,pending_verification
+hygiene,gho,indicator,xmart,2019_FA_8.3,2019_FA_8.3,Good manufacturing and hygiene practices to reduce the development and transmission of AMR in food processing,,,pending_verification
+hygiene,gho,indicator,xmart,2022_OH_2.6.2,2022_OH_2.6.2,"[Water, Sanitation and Hygiene (WASH)] Is your country’s national planning on AMR integrated with other existing action plans or, strategies",,,pending_verification
+hygiene,gho,indicator,legacy,GDO_q10x2_1AVAIL,GDO_q10x2_1AVAIL,Availability of atleast one adult hygiene products for people with dementia,,,pending_verification
+hygiene,gho,indicator,legacy,HWF_0017,HWF_0017,Environmental and Occupational Health and Hygiene Professionals (number),,,pending_verification
+hygiene,gho,indicator,legacy,WSH_10,WSH_10,"Number of diarrhoea deaths from inadequate water, sanitation and hygiene",,,pending_verification
+hygiene,gho,indicator,legacy,WSH_10_HYG,WSH_10_HYG,Number of diarrhoea deaths from inadequate hygiene,,,pending_verification
+hygiene,gho,indicator,legacy,WSH_2,WSH_2,"Water, sanitation and hygiene attributable deaths ('000) in children under 5 years",,,pending_verification
+hygiene,gho,indicator,legacy,WSH_20,WSH_20,"Attributable fraction of diarrhoea to inadequate water, sanitation and hygiene",,,pending_verification
+hygiene,gho,indicator,legacy,WSH_20_HYG,WSH_20_HYG,Attributable fraction of diarrhoea to inadequate hygiene,,,pending_verification
+hygiene,gho,indicator,legacy,WSH_3,WSH_3,"Water, sanitation and hygiene attributable deaths per 100'000 capita",,,pending_verification
+hygiene,gho,indicator,legacy,WSH_30,WSH_30,"Number of diarrhoea DALYs from inadequate water, sanitation and hygiene",,,pending_verification
+hygiene,gho,indicator,legacy,WSH_30_HYG,WSH_30_HYG,Number of diarrhoea DALYs from inadequate hygiene,,,pending_verification
+hygiene,gho,indicator,legacy,WSH_4,WSH_4,"Water, sanitation and hygiene attributable deaths per 100'000 children under 5 years",,,pending_verification
+hygiene,gho,indicator,legacy,WSH_5,WSH_5,"Water, sanitation and hygiene attributable DALYs ('000)",,,pending_verification
+hygiene,gho,indicator,legacy,WSH_6,WSH_6,"Water, sanitation and hygiene attributable DALYs ('000) in children under 5 years",,,pending_verification
+hygiene,gho,indicator,legacy,WSH_7,WSH_7,"Water, sanitation and hygiene attributable DALYs per 100'000 capita",,,pending_verification
+hygiene,gho,indicator,legacy,WSH_8,WSH_8,"Water, sanitation and hygiene attributable DALYs per 100'000 children under 5 years",,,pending_verification
+hygiene,sdg,indicator,unsdg,3.9.2,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (exposure to unsafe Water, Sanitation and Hygiene for All (WASH) services)",,,pending_verification
+hygiene,sdg,series,unsdg,SH_STA_WASHARI,3.9.2,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene from diarrhoea, intestinal nematode infections, malnutrition and acute respiratory infections (deaths per 100,000 population)",,,pending_verification
+hyperactivity,ghe,cause,xmart,911,911,Attention deficit/hyperactivity syndrome,,,pending_verification
+hyperplasia,ghe,cause,xmart,1280,1280,Benign prostatic hyperplasia,,,pending_verification
+hypertension,gho,indicator,legacy,NCD_CCS_BP_SVY,NCD_CCS_BP_SVY,"Has conducted a recent, national adult risk factor survey covering raised blood pressure/hypertension",,,pending_verification
+hypertension,gho,indicator,legacy,NCD_CCS_BP_TARGET,NCD_CCS_BP_TARGET,Existence of a national target on blood pressure / hypertension,,,pending_verification
+hypertension,gho,indicator,legacy,NCD_HYP_CONTROL_A,NCD_HYP_CONTROL_A,"Hypertension effective treatment coverage (controlled hypertension )among adults aged 30-79, age-standardized (%)",,,pending_verification
+hypertension,gho,indicator,legacy,NCD_HYP_CONTROL_C,NCD_HYP_CONTROL_C,"Hypertension: effective treatment coverage (controlled hypertension) among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+hypertension,gho,indicator,legacy,NCD_HYP_DIAGNOSIS_A,NCD_HYP_DIAGNOSIS_A,"Hypertension: diagnosis coverage among adults aged 30-79 with hypertension, age-standardized (%)",,,pending_verification
+hypertension,gho,indicator,legacy,NCD_HYP_DIAGNOSIS_C,NCD_HYP_DIAGNOSIS_C,"Hypertension: diagnosis coverage among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+hypertension,gho,indicator,xmart,NCD_HYP_PREVALENCE_A,NCD_HYP_PREVALENCE_A,Age-standardized prevalence of hypertension among adults aged 30 to 79 years (%),,,pending_verification
+hypertension,gho,indicator,legacy,NCD_HYP_PREVALENCE_A,NCD_HYP_PREVALENCE_A,"Hypertension among adults aged 30-79 years, prevalence, age-standardized",,,pending_verification
+hypertension,gho,indicator,legacy,NCD_HYP_PREVALENCE_C,NCD_HYP_PREVALENCE_C,"Hypertension among adults aged 30-79 years, prevalence, crude",,,pending_verification
+hypertension,gho,indicator,legacy,NCD_HYP_TREATMENT_A,NCD_HYP_TREATMENT_A,"Hypertension treatment coverage among adults aged 30-79 with hypertension, age-standardized (%)",,,pending_verification
+hypertension,gho,indicator,legacy,NCD_HYP_TREATMENT_C,NCD_HYP_TREATMENT_C,"Hypertension treatment coverage among adults aged 30-79 with hypertension, crude (%)",,,pending_verification
+hypertensive,ghe,cause,xmart,1120,1120,Hypertensive heart disease,,,pending_verification
+hypothecated,gho,indicator,legacy,RSUD_290,RSUD_290,Hypothecated taxes to be spent on prevention and treatment for substance use disorders,,,pending_verification
+hz,gho,indicator,legacy,EMFPOWERFREQUENCY,EMFPOWERFREQUENCY,Power frequency (Hz),,,pending_verification

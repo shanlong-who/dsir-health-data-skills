@@ -1,0 +1,70 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+traffic,sdg,series,unsdg,SH_STA_TRAFN,3.6.1,Number of deaths rate due to road traffic injuries,road,,published
+trafficked,sdg,indicator,unsdg,15.7.1,15.7.1,Proportion of traded wildlife that was poached or illicitly trafficked,,,pending_verification
+trafficked,sdg,indicator,unsdg,15.c.1,15.c.1,Proportion of traded wildlife that was poached or illicitly trafficked,,,pending_verification
+trafficked,sdg,series,unsdg,ER_WLD_TRPOACH,15.7.1,Proportion of traded wildlife that was poached or illicitly trafficked,,,pending_verification
+trafficked,sdg,series,unsdg,ER_WLD_TRPOACH,15.c.1,Proportion of traded wildlife that was poached or illicitly trafficked,,,pending_verification
+trafficking,sdg,indicator,unsdg,16.2.2,16.2.2,"Number of victims of human trafficking per 100,000 population, by sex, age and form of exploitation",,,pending_verification
+trafficking,sdg,series,unsdg,VC_HTF_DETV,16.2.2,"Detected victims of human trafficking, by age and sex (number)",,,pending_verification
+trafficking,sdg,series,unsdg,VC_HTF_DETVFL,16.2.2,"Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (number)",,,pending_verification
+trafficking,sdg,series,unsdg,VC_HTF_DETVFLR,16.2.2,"Detected victims of human trafficking for forced labour, servitude and slavery, by age and sex (per 100,000 population)",,,pending_verification
+trafficking,sdg,series,unsdg,VC_HTF_DETVOG,16.2.2,"Detected victims of human trafficking for removal of organ, by age and sex (number)",,,pending_verification
+trafficking,sdg,series,unsdg,VC_HTF_DETVOGR,16.2.2,"Detected victims of human trafficking for removal of organ, by age and sex (per 100,000 population)",,,pending_verification
+trafficking,sdg,series,unsdg,VC_HTF_DETVOP,16.2.2,"Detected victims of human trafficking for other purposes, by age and sex (number)",,,pending_verification
+trafficking,sdg,series,unsdg,VC_HTF_DETVOPR,16.2.2,"Detected victims of human trafficking for other purposes, by age and sex (per 100,000 population)",,,pending_verification
+trafficking,sdg,series,unsdg,VC_HTF_DETVR,16.2.2,"Detected victims of human trafficking, by age and sex (per 100,000 population)",,,pending_verification
+trafficking,sdg,series,unsdg,VC_HTF_DETVSX,16.2.2,"Detected victims of human trafficking for sexual exploitation, by age and sex (number)",,,pending_verification
+trafficking,sdg,series,unsdg,VC_HTF_DETVSXR,16.2.2,"Detected victims of human trafficking for sexual exploitation, by age and sex (per 100,000 population)",,,pending_verification
+training,gho,indicator,xmart,2017_AH_6.3,2017_AH_6.3,Training and professional education on AMR in the veterinary sector,,,pending_verification
+training,gho,indicator,xmart,2017_HH_6.2,2017_HH_6.2,Training and professional education on AMR in the human health sector,,,pending_verification
+training,gho,indicator,xmart,2018_FA_6.4,2018_FA_6.4,"Training and professional education on AMR provided to the agriculture (animal and plant), food production, food safety and the environment sectors",,,pending_verification
+training,gho,indicator,xmart,2022_AH_4.2,2022_AH_4.2,Training and professional education on AMR in the aquatic animal health sector,,,pending_verification
+training,gho,indicator,xmart,AD_17,AD_17,Continuous professional education system in place for primary health-care clinicians and/or nurses to receive specific training for adolescent health,,,pending_verification
+training,gho,indicator,xmart,AGE_GS_NATIONGUIDEGERIC,AGE_GS_NATIONGUIDEGERIC,Percentage of countries with national guidelines for organizing geriatric care and training,,,pending_verification
+training,gho,indicator,xmart,ASSISTIVETECH_Q07,ASSISTIVETECH_Q07,Availability of education/training for assistive technology,,,pending_verification
+training,gho,indicator,legacy,ASSISTIVETECH_Q07,ASSISTIVETECH_Q07,Availability of education/training for assistive technology,,,pending_verification
+training,gho,indicator,legacy,GDO_q12x2x1x1_1,GDO_q12x2x1x1_1,"Accessibility of dementia carer training and education [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+training,gho,indicator,legacy,GDO_q12x2x1x1_1NGO,GDO_q12x2x1x1_1NGO,Majority provider of dementia carer training and education (NGO),,,pending_verification
+training,gho,indicator,legacy,GDO_q12x2x1x1_1PRV,GDO_q12x2x1x1_1PRV,Majority provider of dementia carer training and education (Private sector),,,pending_verification
+training,gho,indicator,legacy,GDO_q12x2x1x1_1PUB,GDO_q12x2x1x1_1PUB,Majority provider of dementia carer training and education (Public sector),,,pending_verification
+training,gho,indicator,legacy,GDO_q12x2x1x3,GDO_q12x2x1x3,Estimated number of dementia carers receiving training and education,,,pending_verification
+training,gho,indicator,legacy,GDO_q15x1,GDO_q15x1,Inclusion of dementia training and education for non-health workers,,,pending_verification
+training,gho,indicator,legacy,GDO_q15x2_1,GDO_q15x2_1,Existence of dementia training for volunteers,,,pending_verification
+training,gho,indicator,legacy,GDO_q15x2_2,GDO_q15x2_2,Existence of dementia training for police and fire services,,,pending_verification
+training,gho,indicator,legacy,GDO_q15x2_3,GDO_q15x2_3,Existence of dementia training for first responders,,,pending_verification
+training,gho,indicator,legacy,GDO_q15x2_4,GDO_q15x2_4,Existence of dementia training for legal professionals,,,pending_verification
+training,gho,indicator,legacy,GDO_q15x2_5,GDO_q15x2_5,Existence of dementia training for community workers,,,pending_verification
+training,gho,indicator,legacy,GDO_q15x2_6,GDO_q15x2_6,Existence of dementia training for school children,,,pending_verification
+training,gho,indicator,legacy,GDO_q15x2_7,GDO_q15x2_7,Existence of dementia training for financial service staff,,,pending_verification
+training,gho,indicator,legacy,GDO_q15x2_8,GDO_q15x2_8,Existence of dementia training for retail and hospitality staff,,,pending_verification
+training,gho,indicator,legacy,GDO_q2x5_4,GDO_q2x5_4,Inclusion of dementia workforce training as a specific action of the dementia plan,,,pending_verification
+training,gho,indicator,legacy,GDO_q6x2_1,GDO_q6x2_1,Inclusion of basic dementia competencies in training of physicians,,,pending_verification
+training,gho,indicator,legacy,GDO_q6x2_2,GDO_q6x2_2,Inclusion of basic dementia competencies in training of specialists,,,pending_verification
+training,gho,indicator,legacy,GDO_q6x2_3,GDO_q6x2_3,Inclusion of basic dementia competencies in training of nurses,,,pending_verification
+training,gho,indicator,legacy,GDO_q6x2_4,GDO_q6x2_4,Inclusion of basic dementia competencies in training of pharmaceutical personnel,,,pending_verification
+training,gho,indicator,legacy,GDO_q6x2_5,GDO_q6x2_5,Inclusion of basic dementia competencies in training of social workers,,,pending_verification
+training,gho,indicator,legacy,GDO_q6x2_6,GDO_q6x2_6,Inclusion of basic dementia competencies in training of personal support workers,,,pending_verification
+training,gho,indicator,legacy,GOE_Q018,GOE_Q018,Tertiary institutions provide students of health sciences with training on eHealth,,,pending_verification
+training,gho,indicator,legacy,GOE_Q022,GOE_Q022,Institutions offer in-service training to health professionals on ICT for health,,,pending_verification
+training,gho,indicator,legacy,GOE_Q118,GOE_Q118,eLearning used for in-service training of health professionals,,,pending_verification
+training,gho,indicator,legacy,GOE_Q122,GOE_Q122,eLearning programmes for in-service training of health professionals have been evaluated,,,pending_verification
+training,gho,indicator,legacy,RADON_Q706,RADON_Q706,Existence of training/education on prevention/mitigation,,,pending_verification
+training,gho,indicator,xmart,RH_11,RH_11,Continuous professional education system in place for primary health-care clinicians and/or nurses to receive specific training for sexual and reproductive health care,,,pending_verification
+training,gho,indicator,legacy,RSUD_770,RSUD_770,Postgraduate training programme in prevention,,,pending_verification
+training,gho,indicator,legacy,RSUD_800,RSUD_800,Postgraduate training programme in treatment,,,pending_verification
+training,gho,indicator,legacy,SA_0000001652,SA_0000001652,"Interventions, projects, training",,,pending_verification
+training,gho,indicator,legacy,SA_0000001703,SA_0000001703,Server training on a regular basis,,,pending_verification
+training,gho,indicator,legacy,SA_0000001714,SA_0000001714,Training in screening and brief interventions for alcohol problems,,,pending_verification
+training,gho,indicator,legacy,SA_0000001764,SA_0000001764,Server training,,,pending_verification
+training,gho,indicator,legacy,SA_0000001764_ARCHIVED,SA_0000001764_ARCHIVED,Server training,,,pending_verification
+training,gho,indicator,legacy,SUNBEDREG_TRAINING,SUNBEDREG_TRAINING,Training requirements,,,pending_verification
+training,gho,indicator,xmart,WCAH_YNIEET,WCAH_YNIEET,"Proportion of young people aged 15-24 years not in education, employment or training",,,pending_verification
+training,gho,indicator,xmart,WCO_SEAHPRTRAINING,WCO_SEAHPRTRAINING,SEAH PR Training,,,pending_verification
+training,gho,indicator,legacy,WCO_SEAHPRTRAINING,WCO_SEAHPRTRAINING,"Sexual exploitation, abuse and harassment prevention and response training",,,pending_verification
+training,gho,indicator,xmart,WCO_SEAHPRTRAINING_GROUPED_PER100,WCO_SEAHPRTRAINING_GROUPED_PER100,"Sexual exploitation, abuse and harassment prevention and response training by groups (%)",,,pending_verification
+training,gho,indicator,legacy,WCO_SEAHPRTRAINING_GROUPED_PER100,WCO_SEAHPRTRAINING_GROUPED_PER100,"Sexual exploitation, abuse and harassment prevention and response training by groups (%)",,,pending_verification
+training,sdg,indicator,unsdg,4.3.1,4.3.1,"Participation rate of youth and adults in formal and non-formal education and training in the previous 12 months, by sex",,,pending_verification
+training,sdg,indicator,unsdg,8.6.1,8.6.1,"Proportion of youth (aged 15-24 years) not in education, employment or training",,,pending_verification
+training,sdg,series,unsdg,SE_ADT_EDUCTRN,4.3.1,"Participation rate in formal and non-formal education and training, by sex (%)",,,pending_verification
+training,sdg,series,unsdg,SE_GPI_PART,4.5.1,Adjusted gender parity index for participation rate in formal and non-formal education and training (ratio),,,pending_verification
+training,sdg,series,unsdg,SL_TLF_NEET,8.6.1,"Proportion of youth not in education, employment or training, by sex and age - 13th ICLS (%)",,,pending_verification

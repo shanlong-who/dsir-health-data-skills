@@ -1,0 +1,55 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+costs,gho,indicator,legacy,TB_cc_prct_Q5,TB_cc_prct_Q5,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB among Q5 (highest) income or expenditure quantile.,,,pending_verification
+costs,gho,indicator,xmart,TB_pcs_cc_prct,TB_pcs_cc_prct,Percentage of TB-affected households facing costs >20% of household income or expenditure due to TB,,,pending_verification
+costs,gho,indicator,xmart,TB_pcs_cost_category_prct,TB_pcs_cost_category_prct,Total cost by cost categories (including Direct medical costs for TB care of care expressed as percentage of total cost Direct non-medica costs of care seeking and TB treatment expressed as percentage of total cost Indirect costs of care seeking and TB treatment expressed as percentage of total costs),,,pending_verification
+costs,gho,indicator,xmart,TB_pcs_risk_factors_or,TB_pcs_risk_factors_or,Risk factors associated with facing costs >20% of household income or expenditure due to TB,,,pending_verification
+costs,sdg,indicator,unsdg,10.c.1,10.c.1,Remittance costs as a proportion of the amount remitted,,,pending_verification
+costs,sdg,series,unsdg,SI_RMT_COST,10.c.1,Average remittance costs of sending $200 to a receiving country as a proportion of the amount remitted (%),,,pending_verification
+costs,sdg,series,unsdg,SI_RMT_COST_BC,10.c.1,Average remittance costs of sending $200 in a corridor as a proportion of the amount remitted (%),,,pending_verification
+costs,sdg,series,unsdg,SI_RMT_COST_SC,10.c.1,SmaRT average remittance costs of sending $200 in a corridor as a proportion of the amount remitted (%),,,pending_verification
+costs,sdg,series,unsdg,SI_RMT_COST_SND,10.c.1,Average remittance costs of sending $200 for a sending country as a proportion of the amount remitted (%),,,pending_verification
+costs,sdg,series,unsdg,SL_EMP_RCOST_MO,10.7.1,Migrant recruitment costs (number of months of earnings),,,pending_verification
+cough,ghe,cause,xmart,130,130,Whooping cough,,,pending_verification
+counselling,gho,indicator,xmart,AD_20_summary,AD_20_summary,"Absence of a legal age limit for unmarried adolescents to provide consent for all the following adolescent health services without parental or legal guardian consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+counselling,gho,indicator,xmart,AD_21_summary,AD_21_summary,"Absence of a legal age limit for married adolescents to provide consent for all the following adolescent health services without spousal consent: contraceptive services except sterilization, emergency contraception, HIV testing and counselling services, HIV care and treatment, harm reduction interventions for injecting drug users, and mental health services.",,,pending_verification
+counselling,gho,indicator,legacy,HIV_0000000007,HIV_0000000007,"Testing and counselling facilities, reported number",,,pending_verification
+counselling,gho,indicator,legacy,HIV_0000000008,HIV_0000000008,"Testing and counselling facilities, estimated number per 100 000 adult population",,,pending_verification
+counselling,gho,indicator,legacy,HIV_0000000025,HIV_0000000025,"Testing and counselling facilities, reporting period",,,pending_verification
+counselling,gho,indicator,legacy,NCD_CCS_DRUG_THERAPY_TARGET,NCD_CCS_DRUG_THERAPY_TARGET,Existence of a national target on drug therapy and counselling,,,pending_verification
+counselling,gho,indicator,xmart,RH_18,RH_18,"National policies/guidelines on sexually transmitted infections (STIs) diagnoses, treatment and counselling",,,pending_verification
+counselling,gho,indicator,legacy,RSUD_620,RSUD_620,"HIV, Hepatitis counselling and treatment availability in specialized facilities and services",,,pending_verification
+counselling,gho,indicator,legacy,SA_0000001655,SA_0000001655,Counselling,,,pending_verification
+counselling,gho,indicator,legacy,SA_0000001715,SA_0000001715,Counselling to children in families with alcohol problems,,,pending_verification
+counselling,gho,indicator,legacy,SA_0000001716,SA_0000001716,Counselling to pregnant women with alcohol problems,,,pending_verification
+counselling,gho,indicator,legacy,SA_0000001717,SA_0000001717,Prevention/counselling at workplaces for those with alcohol problems,,,pending_verification
+counselling,gho,indicator,legacy,SA_0000001762,SA_0000001762,National guidelines for alcohol problem prevention and counselling at workplaces,,,pending_verification
+counselling,gho,indicator,legacy,SA_0000001762_ARCHIVED,SA_0000001762_ARCHIVED,National guidelines for alcohol problem prevention and counselling at workplaces,,,pending_verification
+counselling,sdg,series,unsdg,SH_LGR_ACSRHEC10,5.6.2,"(S.4.C.10) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 10: HIV Counselling and Test Services",,,pending_verification
+count,gho,indicator,legacy,PRISON_A1_CAPACITY,PRISON_A1_CAPACITY,Official prison capacity (count),,,pending_verification
+count,sdg,series,unsdg,EN_MAR_PLASDD,14.1.1,Floating plastic debris density (count per km2),,,pending_verification
+countries,gho,indicator,xmart,AGE_ABUSEPREVENT,AGE_ABUSEPREVENT,Proportion of countries implementing different types of programmes on a larger scale to prevent elder abuse,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_AGEISM,AGE_GS_AGEISM,"Percentage of countries with policy, legislation, strategy, or programme to support combatting ageism",,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_ANTIDISC,AGE_GS_ANTIDISC,Percentage of countries with national legislation and enforcement strategies against age-based discrimination,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_ASSISTDEV,AGE_GS_ASSISTDEV,Percentage of countries with legislation / regulations that provide older adults with access to assistive devices from the WHO Priority Assistive Products List,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_CAPBUILGERIC,AGE_GS_CAPBUILGERIC,Percentage of countries with capacity-building plans to strengthen the geriatric and gerontology workforce,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_COMFRAMGERIATRIC,AGE_GS_COMFRAMGERIATRIC,Percentage of countries with national competency frameworks for geriatrics care workers,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_COMPASSESS,AGE_GS_COMPASSESS,Percentage of countries with national policies in place to support comprehensive assessments of the health and social care needs of older people,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_FOCALPOINT,AGE_GS_FOCALPOINT,Percentage of countries with a focal point on ageing and health in the Ministry of Health,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_FORUM,AGE_GS_FORUM,Percentage of countries with a national multi-stakeholder forum or committee on ageing and health,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_FREEASSISTIVE,AGE_GS_FREEASSISTIVE,Percentage of countries that provide assistive devices and technologies free of charge in the public sector for older persons,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_FREEPHARM,AGE_GS_FREEPHARM,Percentage of countries that provide pharmaceutical products and/or other medical supplies free of charge in the public sector for older persons,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_FRIENDCITY,AGE_GS_FRIENDCITY,Percentage of countries that have a national programme to support activities in line with the WHO Global Network for Age-friendly Cities and Communities,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_HUMANLEGAL,AGE_GS_HUMANLEGAL,"Percentage of countries with specific legal, administrative, or other effective remedies (anti-discrimination body; national human rights institution) to older persons who have been subject to discrimination",,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_HUMANMECHANI,AGE_GS_HUMANMECHANI,Percentage of countries with human rights mechanisms dedicated to the promotion and protection of the rights of older persons,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_HUMANOPENEND,AGE_GS_HUMANOPENEND,Percentage of countries contributing to the UN-Open ended working group on ageing,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_INCOMEGEN,AGE_GS_INCOMEGEN,Percentage of countries that implemented actions to support income generation activities for older persons,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_INDDATA,AGE_GS_INDDATA,"Percentage of countries with cross-sectional, nationally representative, publicly available and anonymous individual level data on older persons and their health status and needs collected since 2010",,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_LTCPOLICY,AGE_GS_LTCPOLICY,Percentage of countries that have a long-term care policy / plan / strategy / framework (stand-alone or integrated within an ageing and health plan),,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_NATIONGUIDEGERIC,AGE_GS_NATIONGUIDEGERIC,Percentage of countries with national guidelines for organizing geriatric care and training,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_NATPLAN,AGE_GS_NATPLAN,"Percentage of countries with national plans, policies or strategies on ageing and health",,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_ONLINETRANCARE,AGE_GS_ONLINETRANCARE,Percentage of countries with programmes (in-person or online) available for caregivers of older persons,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_OUTPATIENT,AGE_GS_OUTPATIENT,Percentage of countries that provide out-patient-service free of charge in the public sector for older persons,,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_PALLIATIVE,AGE_GS_PALLIATIVE,"Percentage of countries with policy, legislation, strategy, or programme to support the integration of palliative care services into the structure and financing of national healthcare systems at all levels of care",,,pending_verification
+countries,gho,indicator,xmart,AGE_GS_SURVEYDATA,AGE_GS_SURVEYDATA,"Percentage of countries with longitudinal, nationally representative surveys (cohort or panel) on older persons and their health status and needs available in the public domain",,,pending_verification
+countries,gho,indicator,legacy,AMR_GI_001,AMR_GI_001,Status of countries enrolled in GLASS,,,pending_verification
+countries,gho,indicator,xmart,COVID_CASES_COUNTRIES_REPORTING,COVID_CASES_COUNTRIES_REPORTING,Number of countries reporting COVID-19 case data to WHO (time series),,,pending_verification

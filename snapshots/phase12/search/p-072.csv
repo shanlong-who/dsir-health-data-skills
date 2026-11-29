@@ -1,0 +1,59 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+protection,gho,indicator,legacy,GDO_q12x2_5,GDO_q12x2_5,Existence of financial benefits/social protection for dementia carers,,,pending_verification
+protection,gho,indicator,legacy,GDO_q12x2x1x1_5,GDO_q12x2x1x1_5,"Accessibility of financial benefits/social protection for dementia carers [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+protection,gho,indicator,legacy,GDO_q12x2x1x1_5NGO,GDO_q12x2x1x1_5NGO,Majority provider of information on financial benefits/social protection for dementia carers (NGO),,,pending_verification
+protection,gho,indicator,legacy,GDO_q12x2x1x1_5PRV,GDO_q12x2x1x1_5PRV,Majority provider of information on financial benefits/social protection for dementia carers (Private sector),,,pending_verification
+protection,gho,indicator,legacy,GDO_q12x2x1x1_5PUB,GDO_q12x2x1x1_5PUB,Majority provider of information on financial benefits/social protection for dementia carers (Public sector),,,pending_verification
+protection,gho,indicator,legacy,GDO_q12x2x5x3,GDO_q12x2x5x3,Estimated number of dementia carers receiving financial benefits/social protection,,,pending_verification
+protection,gho,indicator,legacy,GDO_q8x2_6,GDO_q8x2_6,Availability of social and financial protection for dementia,,,pending_verification
+protection,gho,indicator,legacy,GDO_q8x3_6,GDO_q8x3_6,"Accessibility of social and financial protection for dementia [Capital/capital and main cities/capital, main cities, rural areas]",,,pending_verification
+protection,gho,indicator,legacy,GDO_q8x4_6,GDO_q8x4_6,"Majority provider of social and financial protection for dementia [public, private]",,,pending_verification
+protection,gho,indicator,legacy,GDO_q8x5_6,GDO_q8x5_6,Estimated number of people with dementia receiving social and financial protection for dementia,,,pending_verification
+protection,gho,indicator,xmart,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+protection,gho,indicator,legacy,MALARIA_ITN_COVERAGE,MALARIA_ITN_COVERAGE,"Population with access to an insecticide-treated bed net (ITN) for malaria protection (%), modelled",,,pending_verification
+protection,gho,indicator,legacy,POP_COVERED_SOCIAL_PROT_BENEFIT,POP_COVERED_SOCIAL_PROT_BENEFIT,Proportion of population covered by at least one social protection benefit,,,pending_verification
+protection,gho,indicator,xmart,TB_ilo_socprotbenef_prct,TB_ilo_socprotbenef_prct,Population covered by at least one social protection benefit,,,pending_verification
+protection,gho,indicator,xmart,TB_ilo_socprotectpoor_prct,TB_ilo_socprotectpoor_prct,Proportion of poor persons covered by social protection systms,,,pending_verification
+protection,gho,indicator,legacy,VIOLENCE_EXTENTIMP_CHILDPROTECTION,VIOLENCE_EXTENTIMP_CHILDPROTECTION,Extent of implementation of child protection services,,,pending_verification
+protection,sdg,indicator,unsdg,1.3.1,1.3.1,"Proportion of population covered by social protection floors/systems, by sex, distinguishing children, unemployed persons, older persons, persons with disabilities, pregnant women, newborns, work-injury victims and the poor and the vulnerable",,,pending_verification
+protection,sdg,indicator,unsdg,1.a.2,1.a.2,"Proportion of total government spending on essential services (education, health and social protection)",,,pending_verification
+protection,sdg,indicator,unsdg,11.4.1,11.4.1,"Total per capita expenditure on the preservation, protection and conservation of all cultural and natural heritage, by source of funding (public, private), type of heritage (cultural, natural) and level of government (national, regional, and local/municipal)",,,pending_verification
+protection,sdg,series,unsdg,SG_XPD_PROT,1.a.2,"Proportion of total government spending on essential services, social protection (%)",,,pending_verification
+protection,sdg,series,unsdg,SI_COV_BENFTS,1.3.1,"[ILO] Proportion of population covered by at least one social protection benefit, by sex (%)",,,pending_verification
+protects,sdg,indicator,unsdg,14.b.1,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries,,,pending_verification
+protects,sdg,series,unsdg,ER_REG_SSFRAR,14.b.1,Degree of application of a legal/regulatory/policy/institutional framework which recognizes and protects access rights for small-scale fisheries (level of implementation: 1 lowest to 5 highest),,,pending_verification
+protein,ghe,cause,xmart,550,550,Protein-energy malnutrition,,,pending_verification
+protocol,gho,indicator,legacy,PRISON_B16_SUICIDERISK,PRISON_B16_SUICIDERISK,In-prison standardized protocol for suicide,,,pending_verification
+protocol,sdg,series,unsdg,ER_CBD_NAGOYA,15.6.1,Countries that are parties to the Nagoya Protocol (1 = YES; 0 = NO),,,pending_verification
+protocol,sdg,series,unsdg,SG_HAZ_CMRMNTRL,12.4.1,"Parties meeting their commitments and obligations in transmitting information as required by Montreal Protocol on hazardous waste, and other chemicals (%)",,,pending_verification
+protocols,gho,indicator,xmart,ASSISTIVETECH_Q09,ASSISTIVETECH_Q09,Existence of regulations/standards/guidelines/protocols on assistive technology,,,pending_verification
+protocols,gho,indicator,legacy,ASSISTIVETECH_Q09,ASSISTIVETECH_Q09,Existence of regulations/standards/guidelines/protocols on assistive technology,,,pending_verification
+protocols,gho,indicator,xmart,CC_20_a,CC_20_a,National quality of care standards and protocols for delivery of services in health facilities developed for sexual and reproductive health,,,pending_verification
+protocols,gho,indicator,xmart,CC_20_b,CC_20_b,National quality of care standards and protocols for delivery of services in health facilities developed for maternal health,,,pending_verification
+protocols,gho,indicator,xmart,CC_20_c,CC_20_c,National quality of care standards and protocols for delivery of services in health facilities developed for newborn health,,,pending_verification
+protocols,gho,indicator,xmart,CC_20_d,CC_20_d,National quality of care standards and protocols for delivery of services in health facilities developed for child health,,,pending_verification
+protocols,gho,indicator,xmart,CC_20_e,CC_20_e,National quality of care standards and protocols for delivery of services in health facilities developed for adolescent health,,,pending_verification
+protocols,gho,indicator,legacy,GDO_q4x1,GDO_q4x1,Existence of dementia standards/ guidelines/ protocols,,,pending_verification
+protocols,gho,indicator,legacy,GDO_q4x1x1_SQ001,GDO_q4x1x1_SQ001,Implementation level of dementia standards/ guidelines/ protocols (National),,,pending_verification
+protocols,gho,indicator,legacy,GDO_q4x1x1_SQ002,GDO_q4x1x1_SQ002,Implementation level of dementia standards/ guidelines/ protocols (Sub-national),,,pending_verification
+protocols,gho,indicator,legacy,GDO_q4x1x2,GDO_q4x1x2,Existence of approved government dementia standards/ guidelines/ protocols,,,pending_verification
+protocols,gho,indicator,legacy,GDO_q4x2_1,GDO_q4x2_1,Existence of standards/ guidelines/ protocols for prevention and risk reduction of dementia,,,pending_verification
+protocols,gho,indicator,legacy,GDO_q4x2_2,GDO_q4x2_2,Existence of standards/ guidelines/ protocols for diagnosis of dementia,,,pending_verification
+protocols,gho,indicator,legacy,GDO_q4x2_3,GDO_q4x2_3,Existence of standards/ guidelines/ protocols for management of dementia,,,pending_verification
+protocols,gho,indicator,legacy,GDO_q4x2_4,GDO_q4x2_4,Existence of standards/ guidelines/ protocols for other post-diagnostic supports of people with dementia,,,pending_verification
+protocols,gho,indicator,legacy,GDO_q4x2_5,GDO_q4x2_5,Existence of standards/ guidelines/ protocols for treatment and support of carers and families of people with dementia,,,pending_verification
+protocols,gho,indicator,legacy,GDO_q4x3x4_1,GDO_q4x3x4_1,"Existence of standards/ guidelines/ protocols for advance care directives, power of attorney or guardianship for people with dementia",,,pending_verification
+protocols,gho,indicator,legacy,GDO_q4x3x4_2,GDO_q4x3x4_2,Existence of standards/ guidelines/ protocols for palliative and end-of-life care for people with dementia,,,pending_verification
+protocols,gho,indicator,legacy,GDO_q4x3x4_3,GDO_q4x3x4_3,Existence of standards/ guidelines/ protocols of care in nursing & residential care facilities for people with dementia,,,pending_verification
+protocols,gho,indicator,legacy,GDO_q4x3x4_4,GDO_q4x3x4_4,Existence of standards/ guidelines/ protocols of care in hospital for people with dementia,,,pending_verification
+protocols,gho,indicator,legacy,GDO_q5x2,GDO_q5x2,Availability of dementia care coordination standards/ guidelines/ protocols,,,pending_verification
+protocols,gho,indicator,legacy,NCD_CCS_ALC_MGMT_GUIDE,NCD_CCS_ALC_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of alcohol use disorders,,,pending_verification
+protocols,gho,indicator,legacy,NCD_CCS_CANCER_GUIDE,NCD_CCS_CANCER_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of cancer,,,pending_verification
+protocols,gho,indicator,legacy,NCD_CCS_CRD_GUIDE,NCD_CCS_CRD_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of chronic respiratory diseases,,,pending_verification
+protocols,gho,indicator,legacy,NCD_CCS_CVD_GUIDE,NCD_CCS_CVD_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of cardiovascular diseases,,,pending_verification
+protocols,gho,indicator,legacy,NCD_CCS_DIAB_GUIDE,NCD_CCS_DIAB_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of diabetes,,,pending_verification
+protocols,gho,indicator,legacy,NCD_CCS_NCDGuide,NCD_CCS_NCDGuide,Existence of evidence-based national guidelines/protocols/standards for the management of major NCDs through a primary care approach,,,pending_verification
+protocols,gho,indicator,legacy,NCD_CCS_OBES_MGMT_GUIDE,NCD_CCS_OBES_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of overweight/obesity,,,pending_verification
+protocols,gho,indicator,legacy,NCD_CCS_PA_MGMT_GUIDE,NCD_CCS_PA_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of physical inactivity,,,pending_verification
+protocols,gho,indicator,legacy,NCD_CCS_TOB_MGMT_GUIDE,NCD_CCS_TOB_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of tobacco dependence,,,pending_verification
+protocols,gho,indicator,legacy,RADON_Q601,RADON_Q601,Existence of official protocols for radon measurements,,,pending_verification

@@ -1,0 +1,70 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+previous,sdg,series,unsdg,VC_PRR_SEX_VIO,16.3.1,"Police reporting rate for sexual violence in the previous 12 months, by sex (%)",,,pending_verification
+previous,sdg,series,unsdg,VC_VAW_MARR,5.2.1,"Proportion of ever-partnered women and girls subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months, by age (%)",,,pending_verification
+previous,sdg,series,unsdg,VC_VAW_NONMARR,5.2.2,Proportion of women and girls aged 15 years and older subjected to sexual violence by persons other than an intimate partner in the previous 12 months (%),,,pending_verification
+previous,sdg,series,unsdg,VC_VOH_SXPH,11.7.2,"Proportion of persons victim of non-sexual or sexual harassment, in the previous 12 months (%)",,,pending_verification
+previous,sdg,series,unsdg,VC_VOV_PHYL,16.1.3,"Proportion of population subjected to physical violence in the previous 12 months, by sex (%)",,,pending_verification
+previous,sdg,series,unsdg,VC_VOV_PHY_ASLT,16.1.3,"Proportion of population subjected to physical assault in the previous 12 months, by sex (%)",,,pending_verification
+previous,sdg,series,unsdg,VC_VOV_PSYCHL,16.1.3,"Proportion of population subjected to psychological violence in the previous 12 months, by sex (%)",,,pending_verification
+previous,sdg,series,unsdg,VC_VOV_ROBB,16.1.3,"Proportion of population subjected to robbery in the previous 12 months, by sex (%)",,,pending_verification
+previous,sdg,series,unsdg,VC_VOV_SEXL,16.1.3,"Proportion of population subjected to sexual violence in the previous 12 months, by sex (%)",,,pending_verification
+previous,sdg,series,unsdg,VC_VOV_SEX_ASLT,16.1.3,"Proportion of population subjected to sexual assault in the previous 12 months, by sex (%)",,,pending_verification
+previously,gho,indicator,legacy,TB_c_dst_rlt_ret_pct,TB_c_dst_rlt_ret_pct,Previously treated cases tested for RR-/MDR-TB (%),,,pending_verification
+previously,gho,indicator,legacy,TB_c_ret_tsr,TB_c_ret_tsr,Tuberculosis treatment success rate: previously treated TB cases (%),,,pending_verification
+previously,gho,indicator,legacy,TB_ret_nrel,TB_ret_nrel,"Previously treated cases, excluding relapse",,,pending_verification
+prevtx,gho,indicator,xmart,TB_ppm_prevtx_num,TB_ppm_prevtx_num,TB_ppm_prevtx_num,,,pending_verification
+price,gho,indicator,legacy,MDG_0000000011,MDG_0000000011,Median consumer price ratio of selected generic medicines - Public,,,pending_verification
+price,gho,indicator,legacy,NCD_CCS_PRICE_SUBS,NCD_CCS_PRICE_SUBS,Existence of price subsidies for healthy foods,,,pending_verification
+price,gho,indicator,legacy,R_Ad_val,R_Ad_val,Taxes as a % of price: ad valorem excise,,,pending_verification
+price,gho,indicator,legacy,R_Ad_val_average,R_Ad_val_average,Average - taxes as a % of cigarette price - ad valorem excise,,,pending_verification
+price,gho,indicator,legacy,R_Ad_val_estimate,R_Ad_val_estimate,Most sold brand of cigarettes - taxes as a % of price - ad valorem excise,,,pending_verification
+price,gho,indicator,legacy,R_Imp_duty,R_Imp_duty,Taxes as a % of price: import duties,,,pending_verification
+price,gho,indicator,legacy,R_Other_average,R_Other_average,Average - taxes as a % of cigarette price - other taxes,,,pending_verification
+price,gho,indicator,legacy,R_Other_estimate,R_Other_estimate,Most sold brand of cigarettes - taxes as a % of price - other taxes,,,pending_verification
+price,gho,indicator,legacy,R_Price_lowest_cost_estimate,R_Price_lowest_cost_estimate,Cheapest brand of cigarettes - price in currency reported,,,pending_verification
+price,gho,indicator,legacy,R_Price_lowest_cost_ppp,R_Price_lowest_cost_ppp,Cheapest brand of cigarettes - price in PPP$,,,pending_verification
+price,gho,indicator,legacy,R_Price_lowest_cost_usd,R_Price_lowest_cost_usd,Cheapest brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+price,gho,indicator,legacy,R_Price_mp_estimate,R_Price_mp_estimate,Most sold brand of cigarettes - price in currency reported,,,pending_verification
+price,gho,indicator,legacy,R_Price_mp_estimate_ppp,R_Price_mp_estimate_ppp,Most sold brand of cigarettes - price in PPP$,,,pending_verification
+price,gho,indicator,legacy,R_Price_mp_estimate_usd,R_Price_mp_estimate_usd,Most sold brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+price,gho,indicator,legacy,R_Price_premium_estimate,R_Price_premium_estimate,Premium brand of cigarettes - price in currency reported,,,pending_verification
+price,gho,indicator,legacy,R_Price_premium_ppp,R_Price_premium_ppp,Premium brand of cigarettes - price in international dollars,,,pending_verification
+price,gho,indicator,legacy,R_Price_premium_usd,R_Price_premium_usd,Premium brand of cigarettes - price in US$ at official exchange rates,,,pending_verification
+price,gho,indicator,legacy,R_Sp_excise,R_Sp_excise,Taxes as a % of price: specific excise,,,pending_verification
+price,gho,indicator,legacy,R_Sp_excise_average,R_Sp_excise_average,Average - taxes as a % of cigarette price - specific excise,,,pending_verification
+price,gho,indicator,legacy,R_Sp_excise_estimate,R_Sp_excise_estimate,Most sold brand of cigarettes - taxes as a % of price - specific excise,,,pending_verification
+price,gho,indicator,legacy,R_Total_tax,R_Total_tax,Taxes as a % of price: total tax,,,pending_verification
+price,gho,indicator,legacy,R_VAT,R_VAT,Taxes as a % of price: value added tax,,,pending_verification
+price,gho,indicator,legacy,R_VAT_average,R_VAT_average,Average - taxes as a % of cigarette price - value added tax,,,pending_verification
+price,gho,indicator,legacy,R_VAT_estimate,R_VAT_estimate,Most sold brand of cigarettes - taxes as a % of price - value added tax,,,pending_verification
+price,gho,indicator,legacy,R_afford_inflation_adjusted_price_lcu,R_afford_inflation_adjusted_price_lcu,Inflation-adjusted prices for most sold brand of cigarettes: Price in local currency adjusted by year on year changes in average consumer prices in each country,,,pending_verification
+price,gho,indicator,legacy,R_afford_price_dispersion,R_afford_price_dispersion,Tobacco tax structure: Price dispersion: Share of cheapest brand price in premium brand price (%) (the higher the % the smaller the gap),,,pending_verification
+price,gho,indicator,legacy,R_afford_price_gap_decreased,R_afford_price_gap_decreased,Tobacco tax structure: Price gap decreased over the last two years (cheapest brand of cigarettes versus the premium brand),,,pending_verification
+price,gho,indicator,legacy,R_excise_proportion,R_excise_proportion,Tax structure: Excise tax proportion of price,,,pending_verification
+price,gho,indicator,legacy,R_excise_retail_price_base,R_excise_retail_price_base,Tax structure: Retail price used as base of ad valorem component in ad valorem or mixed excise regime (or retail price exclusive of VAT),,,pending_verification
+price,gho,indicator,legacy,R_imp_duty_average,R_imp_duty_average,Average - taxes as a % of cigarette price - import duties,,,pending_verification
+price,gho,indicator,legacy,R_imp_duty_estimate,R_imp_duty_estimate,Most sold brand of cigarettes - taxes as a % of price - import duties,,,pending_verification
+price,gho,indicator,legacy,R_min_price_policy,R_min_price_policy,Tobacco tax structure: A minimum price policy is implemented,,,pending_verification
+price,gho,indicator,legacy,R_tax_other,R_tax_other,Taxes as a % of price: other taxes,,,pending_verification
+price,gho,indicator,legacy,R_total_tax_average,R_total_tax_average,Average - taxes as a % of cigarette price - total tax,,,pending_verification
+price,gho,indicator,legacy,R_total_tax_estimate,R_total_tax_estimate,Most sold brand of cigarettes - taxes as a % of price - total tax,,,pending_verification
+price,gho,indicator,legacy,SA_0000001546,SA_0000001546,Excise tax as a per cent of the retail price of alcoholic beverages,,,pending_verification
+price,gho,indicator,legacy,SA_0000001546_ARCHIVED,SA_0000001546_ARCHIVED,Excise tax as a per cent of the retail price of alcoholic beverages,,,pending_verification
+price,gho,indicator,legacy,SA_0000001548,SA_0000001548,Excise tax as a per cent of the total retail price for 1 litre of pure alcohol,,,pending_verification
+price,gho,indicator,legacy,SA_0000001548_ARCHIVED,SA_0000001548_ARCHIVED,Excise tax as a per cent of the total retail price for 1 litre of pure alcohol,,,pending_verification
+price,gho,indicator,legacy,SA_0000001730,SA_0000001730,Price measures,,,pending_verification
+price,gho,indicator,legacy,SA_0000001730_ARCHIVED,SA_0000001730_ARCHIVED,Price measures,,,pending_verification
+price,gho,indicator,legacy,SA_0000001829,SA_0000001829,Average price 500 mls Beer in US$,,,pending_verification
+price,gho,indicator,legacy,SA_0000001830,SA_0000001830,Average price 750 mls Wine in US$,,,pending_verification
+price,gho,indicator,legacy,SA_0000001831,SA_0000001831,Average price 500 mls Spirits in US$,,,pending_verification
+price,gho,indicator,legacy,TAXBEV_PRICE,TAXBEV_PRICE,Beverage price,,,pending_verification
+price,gho,indicator,legacy,TOBACCO_MPOWER_R_PRICE,TOBACCO_MPOWER_R_PRICE,Tobacco Raise taxes: Retail price for tobacco and nicotine products,,,pending_verification
+price,gho,indicator,legacy,TOB_R_PRICE,TOB_R_PRICE,Retail price for tobacco and nicotine products,,,pending_verification
+price,gho,indicator,legacy,WHS6_116,WHS6_116,Median consumer price ratio of selected generic medicines - Private,,,pending_verification
+price,sdg,indicator,unsdg,2.c.1,2.c.1,Indicator of food price anomalies,,,pending_verification
+price,sdg,series,unsdg,AG_FPA_CFPI,2.c.1,"Indicator of Food Price Anomalies (IFPA), by Consumer Food Price Index",,,pending_verification
+price,sdg,series,unsdg,AG_FPA_COMM,2.c.1,"Indicator of Food Price Anomalies (IFPA), by type of product",,,pending_verification
+price,sdg,series,unsdg,AG_FPA_HMFP,2.c.1,"Proportion of countries recording abnormally high or moderately high food prices, according to the Indicator of Food Price Anomalies (%)",,,pending_verification
+prices,gho,indicator,legacy,R_afford_inflation_adjusted_price_lcu,R_afford_inflation_adjusted_price_lcu,Inflation-adjusted prices for most sold brand of cigarettes: Price in local currency adjusted by year on year changes in average consumer prices in each country,,,pending_verification
+prices,gho,indicator,legacy,R_afford_inflation_adjusted_price_ppp,R_afford_inflation_adjusted_price_ppp,Inflation-adjusted prices for most sold brand of cigarettes: Prices in purchasing power parity adjusted by year on year changes in average consumer prices in the United States of America,,,pending_verification
+prices,gho,indicator,legacy,SA_0000001523,SA_0000001523,"Prices for alcoholic beverages (average, US$)",,,pending_verification

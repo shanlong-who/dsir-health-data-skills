@@ -1,0 +1,66 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+hiv,gho,indicator,legacy,HIV_ARTCOVERAGE,HIV_ARTCOVERAGE,Estimated antiretroviral therapy coverage among people living with HIV (%),,,pending_verification
+hiv,gho,indicator,legacy,HIV_POSITIVITY,HIV_POSITIVITY,Percentage of HIV-positive results returned to people in the calendar year,,,pending_verification
+hiv,gho,indicator,legacy,HIV_STATUSKNOWNART,HIV_STATUSKNOWNART,Percentage of people living with HIV who know their status receiving antiretroviral therapy,,,pending_verification
+hiv,gho,indicator,legacy,HIV_STATUSKNOWNHIV,HIV_STATUSKNOWNHIV,Percentage of people living with HIV who know their HIV status,,,pending_verification
+hiv,gho,indicator,legacy,HIV_VIRALLOADSUPPRESSED,HIV_VIRALLOADSUPPRESSED,Percentage of people living with HIV who have suppressed viral loads,,,pending_verification
+hiv,gho,indicator,legacy,HIV_VIRALLOADSUPPRESSEDART,HIV_VIRALLOADSUPPRESSEDART,Percentage of people living with HIV receiving treatment who have suppressed viral loads,,,pending_verification
+hiv,gho,indicator,xmart,MDG_0000000017,MDG_0000000017,Estimated TB mortality rates in HIV-negative people (per 100 000 population),,,pending_verification
+hiv,gho,indicator,legacy,MDG_0000000017,MDG_0000000017,Deaths due to tuberculosis among HIV-negative people (per 100 000 population),,,pending_verification
+hiv,gho,indicator,legacy,MDG_0000000018,MDG_0000000018,Deaths due to tuberculosis among HIV-positive people (per 100 000 population),,,pending_verification
+hiv,gho,indicator,legacy,MDG_0000000019,MDG_0000000019,Prevalence of HIV among adults aged >=15 years (per 100 000 population),,,pending_verification
+hiv,gho,indicator,legacy,MDG_0000000021,MDG_0000000021,Population aged 15-24 years with comprehensive correct knowledge of HIV/AIDS (%),,,pending_verification
+hiv,gho,indicator,xmart,MDG_0000000029,MDG_0000000029,Prevalence of HIV among adults aged 15 to 49 (%),,,pending_verification
+hiv,gho,indicator,legacy,MDG_0000000029,MDG_0000000029,Prevalence of HIV among adults aged 15 to 49 (%),,,pending_verification
+hiv,gho,indicator,legacy,MDG_0000000033,MDG_0000000033,Antiretroviral therapy coverage among people with HIV infection eligible for ART according to 2010 guidelines (%),,,pending_verification
+hiv,gho,indicator,legacy,MDG_0000000034,MDG_0000000034,"Antiretroviral therapy coverage among people with advanced HIV infection (%), WHO 2006 guidelines",,,pending_verification
+hiv,gho,indicator,xmart,MN_ARV_PMTCT,MN_ARV_PMTCT,Estimated pregnant women living with HIV who received antiretroviral medicine for preventing mother-to-child transmission (%),,,pending_verification
+hiv,gho,indicator,legacy,PRISON_D4_HIV_DIAG_TOT,PRISON_D4_HIV_DIAG_TOT,In-prison HIV diagnosis (number of diagnoses),,,pending_verification
+hiv,gho,indicator,legacy,RSUD_41,RSUD_41,Specialized treatment services for drug use disoders and HIV/AIDS,,,pending_verification
+hiv,gho,indicator,legacy,RSUD_620,RSUD_620,"HIV, Hepatitis counselling and treatment availability in specialized facilities and services",,,pending_verification
+hiv,gho,indicator,xmart,SDGHIV,SDGHIV,New HIV infections (per 1000 uninfected population),,,pending_verification
+hiv,gho,indicator,legacy,SDGHIV,SDGHIV,New HIV infections (per 1000 uninfected population),,,pending_verification
+hiv,gho,indicator,legacy,SDGHIV1524,SDGHIV1524,New HIV infections among adults 15-24 years old (per 1000 uninfected population),,,pending_verification
+hiv,gho,indicator,legacy,TB_c_tbhiv_tsr,TB_c_tbhiv_tsr,Tuberculosis treatment success rate: HIV-positive TB cases (%),,,pending_verification
+hiv,gho,indicator,xmart,TB_drs_risk_factors_or,TB_drs_risk_factors_or,"Risk factors associated with RR/MDR-TB, including treatment history, age, HIV status and sex",,,pending_verification
+hiv,gho,indicator,xmart,TB_e_inc_tbhiv_100k,TB_e_inc_tbhiv_100k,HIV-positive TB incidence,,,pending_verification
+hiv,gho,indicator,legacy,TB_e_inc_tbhiv_100k,TB_e_inc_tbhiv_100k,Incidence of tuberculosis (per 100 000 population) (HIV-positive cases),,,pending_verification
+hiv,gho,indicator,xmart,TB_e_inc_tbhiv_num,TB_e_inc_tbhiv_num,HIV-positive TB incidence,,,pending_verification
+hiv,gho,indicator,legacy,TB_e_inc_tbhiv_num,TB_e_inc_tbhiv_num,"Number of incident tuberculosis cases, (HIV-positive cases)",,,pending_verification
+hiv,gho,indicator,xmart,TB_e_mort_100k,TB_e_mort_100k,HIV-negative TB mortality,,,pending_verification
+hiv,gho,indicator,xmart,TB_e_mort_agesex_num,TB_e_mort_agesex_num,Number of TB deaths by age and sex excluding TB/HIV deaths,,,pending_verification
+hiv,gho,indicator,legacy,TB_e_mort_exc_tbhiv_num,TB_e_mort_exc_tbhiv_num,"Number of deaths due to tuberculosis, excluding HIV",,,pending_verification
+hiv,gho,indicator,xmart,TB_e_mort_num,TB_e_mort_num,HIV-negative TB mortality,,,pending_verification
+hiv,gho,indicator,xmart,TB_e_tbhiv_prct,TB_e_tbhiv_prct,Estimated HIV percentage among new and relapse TB,,,pending_verification
+hiv,gho,indicator,xmart,TB_hiv_all_tpt_completed_prct,TB_hiv_all_tpt_completed_prct,Percentage of people living with HIV who completed TB preventive treatment,,,pending_verification
+hiv,gho,indicator,legacy,TB_hiv_art_pct,TB_hiv_art_pct,HIV-positive TB patients on ART (antiretroviral therapy) (%),,,pending_verification
+hiv,gho,indicator,xmart,TB_hiv_art_prct,TB_hiv_art_prct,"Percentage of HIV-positive TB patients started or continued on ART during the reporting period, among new and recurrent TB patients recorded as HIV-positive during the reporting period.",,,pending_verification
+hiv,gho,indicator,xmart,TB_hiv_cascade,TB_hiv_cascade,"Number of people diagnosed with new episode of TB, Among them, number of people whose HIV status was documented, among them number of people who were HIV-positive, among them number of people who started or continued ART",,,pending_verification
+hiv,gho,indicator,legacy,TB_hiv_cpt_pct,TB_hiv_cpt_pct,HIV-positive TB patients on CPT (co-trimoxazole preventive therapy) (%),,,pending_verification
+hiv,gho,indicator,xmart,TB_hivtest_hivpos_prct,TB_hivtest_hivpos_prct,"Percentage of people diagnosed with a new episode of TB whose HIV status was documented, among them percentage of people who were HIV-positive.",,,pending_verification
+hiv,gho,indicator,legacy,TB_hivtest_pct,TB_hivtest_pct,TB patients with known HIV status (%),,,pending_verification
+hiv,gho,indicator,legacy,TB_hivtest_pos_pct,TB_hivtest_pos_pct,Tested TB patients HIV-positive (%),,,pending_verification
+hiv,gho,indicator,xmart,TB_is_risk_factors_or,TB_is_risk_factors_or,"Risk factors associated with under-reporting, including age, HIV status, sex, site of disease, bacteriological confirmation and type of provider",,,pending_verification
+hiv,gho,indicator,xmart,TB_outcome_tbhiv_prct,TB_outcome_tbhiv_prct,Percentage of TB/HIV patients in each of the following categories: cured; treatment completed; treatment failed; lost to follow-up; died; not evaluated,,,pending_verification
+hiv,gho,indicator,xmart,TB_plhiv_all_screen_prct,TB_plhiv_all_screen_prct,Percentage of people living with HIV who were screened for TB,,,pending_verification
+hiv,gho,indicator,xmart,WCAH_HIVU14,WCAH_HIVU14,Number of new HIV infections among 0-14 year olds,,,pending_verification
+hiv,gho,indicator,xmart,WCAH_HIVU14LVG,WCAH_HIVU14LVG,Number of 0-14 year olds living with HIV,,,pending_verification
+hiv,gho,indicator,xmart,WCAH_NNIHIV,WCAH_NNIHIV,Number of new HIV infections among adolescents aged 10-19 years,,,pending_verification
+hiv,gho,indicator,xmart,WCAH_NOPHIV,WCAH_NOPHIV,Number of adolescents aged 10-19 years living with HIV,,,pending_verification
+hiv,gho,indicator,legacy,WHS10_6,WHS10_6,Number of national population surveys - HIV prevalence,,,pending_verification
+hiv,gho,indicator,legacy,WHS2_138,WHS2_138,Deaths due to HIV/AIDS (per 100 000 population),,,pending_verification
+hiv,gho,indicator,legacy,WHS2_170,WHS2_170,Distribution of causes of death among children aged <5 years (%) - HIV/AIDS,,,pending_verification
+hiv,gho,indicator,legacy,WHS4_99,WHS4_99,Antiretroviral therapy coverage among HIV-infected pregnant women for PMTCT (%),,,pending_verification
+hiv,sdg,indicator,unsdg,3.3.1,3.3.1,"Number of new HIV infections per 1,000 uninfected population, by sex, age and key populations",,,pending_verification
+hiv,sdg,series,unsdg,SH_HIV_INCD,3.3.1,"Number of new HIV infections per 1,000 uninfected population, by sex and age (per 1,000 uninfected population)",,,pending_verification
+hiv,sdg,series,unsdg,SH_LGR_ACSRHEC10,5.6.2,"(S.4.C.10) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 10: HIV Counselling and Test Services",,,pending_verification
+hiv,sdg,series,unsdg,SH_LGR_ACSRHEC11,5.6.2,"(S.4.C.11) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 11: HIV Treatment and Care Services (%)",,,pending_verification
+hiv,sdg,series,unsdg,SH_LGR_ACSRHEC12,5.6.2,"(S.4.C.12) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Component 12: HIV Confidentiality (%)",,,pending_verification
+hiv,sdg,series,unsdg,SH_LGR_ACSRHES4,5.6.2,"(S.4) Extent to which countries have laws and regulations that guarantee full and equal access to women and men aged 15 years and older to sexual and reproductive health care, information and education: Section 4: HIV and HPV (%)",,,pending_verification
+hiv_0000000001,gho,indicator,xmart,HIV_0000000001,HIV_0000000001,Estimated number of people (all ages) living with HIV,,,pending_verification
+hiv_0000000001,gho,indicator,legacy,HIV_0000000001,HIV_0000000001,Estimated number of people (all ages) living with HIV,,,pending_verification
+hiv_0000000006,gho,indicator,xmart,HIV_0000000006,HIV_0000000006,Number of people dying from HIV-related causes,,,pending_verification
+hiv_0000000006,gho,indicator,legacy,HIV_0000000006,HIV_0000000006,Number of people dying from HIV-related causes,,,pending_verification
+hiv_0000000007,gho,indicator,legacy,HIV_0000000007,HIV_0000000007,"Testing and counselling facilities, reported number",,,pending_verification
+hiv_0000000008,gho,indicator,legacy,HIV_0000000008,HIV_0000000008,"Testing and counselling facilities, estimated number per 100 000 adult population",,,pending_verification
+hiv_0000000009,gho,indicator,legacy,HIV_0000000009,HIV_0000000009,Reported number of people receiving antiretroviral therapy,,,pending_verification

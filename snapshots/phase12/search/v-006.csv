@@ -1,0 +1,73 @@
+key,source,kind,backend,code,parent,name,dataset,attempt,status
+violent,gho,indicator,xmart,WCAH_VD_PAPP,WCAH_VD_PAPP,Proportion of children 1-14 years old who experience any violent discipline (psychological aggression and/or physical punishment),,,pending_verification
+viral,ghe,cause,xmart,1334,1334,Viral skin diseases,,,pending_verification
+viral,gho,indicator,legacy,HIV_VIRALLOADSUPPRESSED,HIV_VIRALLOADSUPPRESSED,Percentage of people living with HIV who have suppressed viral loads,,,pending_verification
+viral,gho,indicator,legacy,HIV_VIRALLOADSUPPRESSEDART,HIV_VIRALLOADSUPPRESSEDART,Percentage of people living with HIV receiving treatment who have suppressed viral loads,,,pending_verification
+virus,gho,indicator,xmart,AH1N12009,AH1N12009,Confirmed detection of Influenza A (H1N1)pdm09 virus in a week.,,,pending_verification
+virus,gho,indicator,xmart,AH3,AH3,Confirmed detection of Influenza A (H3N2) virus in a week.,,,pending_verification
+virus,gho,indicator,xmart,ALL_INF,ALL_INF,Confirmed total influenza virus detection in a week regarless of influenza types,,,pending_verification
+virus,gho,indicator,xmart,ALL_INF_B,ALL_INF_B,Confirmed detection of Influenza B virus in a week,,,pending_verification
+virus,gho,indicator,xmart,ANOTSUBTYPED,ANOTSUBTYPED,"Influenza A virus detected, but subtype not yet determined.",,,pending_verification
+visceral,ghe,cause,xmart,261,261,Visceral leishmaniasis,,,pending_verification
+visceral,gho,indicator,legacy,NTD_LEISHVEND,NTD_LEISHVEND,Status of endemicity of visceral leishmaniasis,,,pending_verification
+visceral,gho,indicator,legacy,NTD_LEISHVNUM,NTD_LEISHVNUM,Number of cases of visceral leishmaniasis reported,,,pending_verification
+visceral,gho,indicator,legacy,NTD_LEISHVNUM_IM,NTD_LEISHVNUM_IM,Number of imported cases of visceral leishmaniasis reported,,,pending_verification
+vision,ghe,cause,xmart,1070,1070,Other vision loss,,,pending_verification
+vision,gho,indicator,xmart,AGE_VISION,AGE_VISION,Prevalence of vision impairments in older people,,,pending_verification
+vision,gho,indicator,legacy,NCD_SENSORYFUNCTION_VISION_EREC,NCD_SENSORYFUNCTION_VISION_EREC,Vision and eyecare: Effective refractive error coverage (eREC) (%),,,pending_verification
+visit,gho,indicator,legacy,ANC_ATLEAST1VISIT_PERCENT,ANC_ATLEAST1VISIT_PERCENT,Antenatal care coverage - at least one visit (percent),,,pending_verification
+visit,gho,indicator,legacy,GDO_q16x2_2,GDO_q16x2_2,Availability of routine outpatient visit records for people with dementia for monitoring purposes,,,pending_verification
+visit,gho,indicator,legacy,WHS4_111,WHS4_111,Antenatal care coverage - at least one visit (%),,,pending_verification
+visit,gho,indicator,legacy,WHS4_111_AGE1519,WHS4_111_AGE1519,"Antenatal care coverage - at least one visit, among girls aged 15-19 (%)",,,pending_verification
+visit,gho,indicator,legacy,anc15,anc15,Antenatal care coverage - at least one visit (in the five years preceding the survey) (%),,,pending_verification
+visit,gho,indicator,legacy,pncall,pncall,Postnatal care visit within two days of birth (in the x years preceding the survey) (%),,,pending_verification
+visit,gho,indicator,legacy,pncall3,pncall3,Postnatal care visit within two days of birth (in the three years preceding the survey) (%),,,pending_verification
+visit,gho,indicator,legacy,pncall5,pncall5,Postnatal care visit within two days of birth (in the five years preceding the survey) (%),,,pending_verification
+visit,gho,indicator,legacy,pnchome,pnchome,Postnatal care visit within two days of birth - born outside a health facility (in the x years preceding the survey) (%),,,pending_verification
+visit,gho,indicator,legacy,pnchome3,pnchome3,Postnatal care visit within two days of birth - born outside a health facility (in the three years preceding the survey) (%),,,pending_verification
+visit,gho,indicator,legacy,pnchome5,pnchome5,Postnatal care visit within two days of birth - born outside a health facility (in the five years preceding the survey) (%),,,pending_verification
+visiting,gho,indicator,legacy,VIOLENCE_EXTENTIMP_CHILDHOMEVISIT,VIOLENCE_EXTENTIMP_CHILDHOMEVISIT,Child maltreatment: Extent of implementation of home-visiting programmes,,,pending_verification
+visits,gho,indicator,xmart,CC_24_a,CC_24_a,User fee exemptions for well child visits and growth monitoring for children,,,pending_verification
+visits,gho,indicator,xmart,CC_25_a,CC_25_a,User fee exemptions for outpatient care visits for adolescents,,,pending_verification
+visits,gho,indicator,xmart,CC_25_b,CC_25_b,User fee exemptions for inpatient care visits for adolescents,,,pending_verification
+visits,gho,indicator,legacy,MH_20,MH_20,"Outpatient visits (per 100,000)",,,pending_verification
+visits,gho,indicator,xmart,WHS4_154,WHS4_154,Antenatal care coverage - at least four visits (%),,,pending_verification
+visits,gho,indicator,legacy,WHS4_154,WHS4_154,Antenatal care coverage - at least four visits (%),,,pending_verification
+visits,gho,indicator,legacy,anc4,anc4,Antenatal care coverage - at least four visits (in the two or three years preceding the survey) (%),,,pending_verification
+visits,gho,indicator,legacy,anc45,anc45,Antenatal care coverage - at least four visits (in the five years preceding the survey) (%),,,pending_verification
+visual,gho,indicator,legacy,E14b_movies_anti_tob_ads,E14b_movies_anti_tob_ads,"Requirement to present prescribed anti-tobacco ads before, during or after the broadcasting or showing of any visual entertainment media product that depicts tobacco products, use or images",,,pending_verification
+visual,gho,indicator,legacy,E19_movies_anti_tob_ads,E19_movies_anti_tob_ads,"Required anti-tobacco ads for any visual entertainment media product that depicts tobacco products, use or images",,,pending_verification
+vita,gho,indicator,legacy,vita,vita,Children aged 6-59 months who received vitamin A supplementation (%),,,pending_verification
+vital,gho,indicator,xmart,TB_sb,TB_sb,Standards and benchmarks for TB and vital registration system surveillance,,,pending_verification
+vital,gho,indicator,legacy,TB_sb,TB_sb,Standards and benchmarks for TB and vital registration system surveillance,,,pending_verification
+vital,gho,indicator,xmart,TB_sb_vrs_prct,TB_sb_vrs_prct,Vital registration data (provided by) CRVS,,,pending_verification
+vitamin,ghe,cause,xmart,570,570,Vitamin A deficiency,,,pending_verification
+vitamin,gho,indicator,xmart,CANUT_TDC_VitA,CANUT_TDC_VitA,Proportion of 6 to 59 month-olds receiving two doses of vitamin A,,,pending_verification
+vitamin,gho,indicator,legacy,WHS4_124,WHS4_124,Children aged 6-59 months who received vitamin A supplementation (%),,,pending_verification
+vitamin,gho,indicator,legacy,vita,vita,Children aged 6-59 months who received vitamin A supplementation (%),,,pending_verification
+vitro,gho,indicator,xmart,2022_HH_3.4.8,2022_HH_3.4.8,Country has developed a national list of essential in-vitro diagnostics that includes all essential AMR diagnostics,,,pending_verification
+vivax,gho,indicator,xmart,MALARIA_PV_INDIG,MALARIA_PV_INDIG,Number of indigenous P. vivax malaria cases,,,pending_verification
+vivax,gho,indicator,legacy,MALARIA_PV_INDIG,MALARIA_PV_INDIG,Number of indigenous P. vivax malaria cases,,,pending_verification
+vmsl,gho,indicator,legacy,vmsl,vmsl,"Archived, see health inequality website",,,pending_verification
+voltron,gho,indicator,legacy,HEP_EMTCT_VOLTRON,HEP_EMTCT_VOLTRON,Hepatitis EMTCT voltron indicator,,,pending_verification
+voltron,gho,indicator,legacy,HEP_OVERVIEW_VOLTRON,HEP_OVERVIEW_VOLTRON,Hepatitis overview voltron indicator,,,pending_verification
+voltron,gho,indicator,xmart,HEP_PREVENTION_VOLTRON,HEP_PREVENTION_VOLTRON,"Hepatitis, Prevention voltron",,,pending_verification
+voltron,gho,indicator,legacy,NUTRITION_VOLTRON,NUTRITION_VOLTRON,Chimera voltron indicator to show summary table,,,pending_verification
+voltron,gho,indicator,xmart,TPR_OVERVIEW_TABLE,TPR_OVERVIEW_TABLE,TPR Overview Voltron,,,pending_verification
+volume,gho,indicator,legacy,HIV_0000000027,HIV_0000000027,"HIV tests performed where results were received by a person (testing volume), reported number",,,pending_verification
+volume,gho,indicator,legacy,HIV_0000000028,HIV_0000000028,"HIV tests performed where results were received by a person (testing volume), estimated number per 1000 population",,,pending_verification
+volume,gho,indicator,legacy,HIV_0000000029,HIV_0000000029,"HIV tests performed where results were received by a person (testing volume), reporting period",,,pending_verification
+volume,gho,indicator,legacy,TAXBEV_ABV,TAXBEV_ABV,"Alcohol content in beverage in percent of volume, (alcohol by volume) (ABV %)",,,pending_verification
+volume,gho,indicator,legacy,TAXBEV_AFFORD_GDP,TAXBEV_AFFORD_GDP,GDP per capita to purchase a volume of beverage (%),,,pending_verification
+volume,sdg,indicator,unsdg,17.3.2,17.3.2,Volume of remittances (in United States dollars) as a proportion of total GDP,,,pending_verification
+volume,sdg,indicator,unsdg,2.3.1,2.3.1,Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size,,,pending_verification
+volume,sdg,indicator,unsdg,4.b.1,4.b.1,Volume of official development assistance flows for scholarships,,,pending_verification
+volume,sdg,series,unsdg,BX_TRF_PWKR,17.3.2,Volume of remittances (in United States dollars) as a proportion of total GDP (%),,,pending_verification
+volume,sdg,series,unsdg,IS_RDP_FRGVOL,9.1.2,"Freight volume, by mode of transport (tonne kilometres)",,,pending_verification
+volume,sdg,series,unsdg,IS_RDP_PFVOL,9.1.2,"Passenger volume (passenger kilometres), by mode of transport",,,pending_verification
+volumes,sdg,indicator,unsdg,9.1.2,9.1.2,"Passenger and freight volumes, by mode of transport",,,pending_verification
+voluntary,gho,indicator,legacy,RSUD_210,RSUD_210,Voluntary treatment for people with alcohol use disorders in the criminal justice system,,,pending_verification
+voluntary,gho,indicator,legacy,RSUD_220,RSUD_220,Voluntary treatment for people with drug use disorders in the criminal justice system,,,pending_verification
+volunteer,gho,indicator,legacy,GDO_q11x2x3,GDO_q11x2x3,Dementia nongovernmental organization staff primarily salaried/volunteer,,,pending_verification
+volunteers,gho,indicator,legacy,GDO_q15x2_1,GDO_q15x2_1,Existence of dementia training for volunteers,,,pending_verification
+voting,sdg,indicator,unsdg,10.6.1,10.6.1,Proportion of members and voting rights of developing countries in international organizations,,,pending_verification
