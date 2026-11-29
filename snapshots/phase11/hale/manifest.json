@@ -1,0 +1,1185 @@
+{
+  "release": "0.11.0",
+  "dataset": "hale",
+  "product": "WHO Global Health Observatory",
+  "indicator": "WHOSIS_000002",
+  "backend": "xmart",
+  "scope": "global_country_area",
+  "geography": "geography.csv",
+  "retrieved_from": "2026-11-29T03:46:29Z",
+  "retrieved_through": "2026-11-29T03:46:29Z",
+  "area_count": 185,
+  "row_count": 12210,
+  "key_dimensions": [
+    "sex"
+  ],
+  "coverage_by_stratum": [
+    {
+      "series_code": "WHOSIS_000002",
+      "sex": "SEX_BTSX",
+      "areas": 185,
+      "first_year": 2000,
+      "last_year": 2021,
+      "rows": 4070,
+      "valid_estimates": 4070
+    },
+    {
+      "series_code": "WHOSIS_000002",
+      "sex": "SEX_FMLE",
+      "areas": 185,
+      "first_year": 2000,
+      "last_year": 2021,
+      "rows": 4070,
+      "valid_estimates": 4070
+    },
+    {
+      "series_code": "WHOSIS_000002",
+      "sex": "SEX_MLE",
+      "areas": 185,
+      "first_year": 2000,
+      "last_year": 2021,
+      "rows": 4070,
+      "valid_estimates": 4070
+    }
+  ],
+  "series": [
+    {
+      "code": "WHOSIS_000002",
+      "name": "Healthy life expectancy at birth",
+      "unit": "Years",
+      "source_unit": "AMOUNT_N",
+      "denominator": null,
+      "dimensions": {
+        "sex": [
+          "SEX_BTSX",
+          "SEX_FMLE",
+          "SEX_MLE"
+        ]
+      },
+      "first_year": 2000,
+      "last_year": 2021,
+      "areas": 185,
+      "rows": 12210,
+      "value_missing": 0,
+      "lower_missing": 20,
+      "upper_missing": 20
+    }
+  ],
+  "areas": {
+    "AFG": {
+      "path": "hale/areas/AFG.csv",
+      "sha256": "96be59cd237fbcd25ade8312d03f5366ca06d580e81565176e4bd51ad4f4783f",
+      "bytes": 4911,
+      "rows": 66
+    },
+    "AGO": {
+      "path": "hale/areas/AGO.csv",
+      "sha256": "a405f60bad1f5240e99bda5e6f8b1fd6141a0e251e50270bc2921f4505b72c07",
+      "bytes": 4908,
+      "rows": 66
+    },
+    "ALB": {
+      "path": "hale/areas/ALB.csv",
+      "sha256": "b34315c4b03c955cee7e9caefe81ac766ae5cc53db53b925d5f03f246fa7f3fb",
+      "bytes": 4913,
+      "rows": 66
+    },
+    "ARE": {
+      "path": "hale/areas/ARE.csv",
+      "sha256": "c1c1d873fd0fe14a8c45ae376be797452cbc91303d0b3fe4b749f711ab4e6145",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "ARG": {
+      "path": "hale/areas/ARG.csv",
+      "sha256": "e80356e1140dedbdddab77c6d02426fa3eeaf5e2c5ee7b388847e8f0db0e07e4",
+      "bytes": 4895,
+      "rows": 66
+    },
+    "ARM": {
+      "path": "hale/areas/ARM.csv",
+      "sha256": "8aa83cee86e0e8d0d3e8ce45eda7a192142b667c449636a0ebbebfd095754127",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "ATG": {
+      "path": "hale/areas/ATG.csv",
+      "sha256": "04aa64456039c34631461b6ce53550eeebdb41c5e02e71f6783dd4da0d9586bc",
+      "bytes": 4756,
+      "rows": 66
+    },
+    "AUS": {
+      "path": "hale/areas/AUS.csv",
+      "sha256": "ecffa1891ffe7e60efa60a286278f7b457ff0c5072254e50458c2ff23bd6c74e",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "AUT": {
+      "path": "hale/areas/AUT.csv",
+      "sha256": "a92f60c96aeee6585da463a8370bcc6f84e0ccb07dbf09b75922d164e461f481",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "AZE": {
+      "path": "hale/areas/AZE.csv",
+      "sha256": "a0b5d6c09dd4c679768e437aca16bd1b29582156f87554dac1d9f4d01401abb3",
+      "bytes": 4913,
+      "rows": 66
+    },
+    "BDI": {
+      "path": "hale/areas/BDI.csv",
+      "sha256": "67d61f6ee09d1ff6203d6583536377fa469e1d8420c31a86d21b6ce13b47a4f9",
+      "bytes": 4913,
+      "rows": 66
+    },
+    "BEL": {
+      "path": "hale/areas/BEL.csv",
+      "sha256": "373eb94cf91321702b8de06ff3fc3c521de2fde81ff1add5e094f836eca38489",
+      "bytes": 4895,
+      "rows": 66
+    },
+    "BEN": {
+      "path": "hale/areas/BEN.csv",
+      "sha256": "0211d7326b3d29d8f03024948d7e0f6587e6409c3cba4c854378e8a8d8edcc37",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "BFA": {
+      "path": "hale/areas/BFA.csv",
+      "sha256": "35b546e3f68deadd5ca6870080af37f2410fad1af1f13dece05d4fc28b9edaef",
+      "bytes": 4920,
+      "rows": 66
+    },
+    "BGD": {
+      "path": "hale/areas/BGD.csv",
+      "sha256": "9579bc792458963e0c3772408a8e0c5a0787aeeb6022e850e109551cf0f2c200",
+      "bytes": 4908,
+      "rows": 66
+    },
+    "BGR": {
+      "path": "hale/areas/BGR.csv",
+      "sha256": "4c5f32ae686dce2bbac3d318a508ebf98e1c4cece139942beb9b3e9328f446fa",
+      "bytes": 4913,
+      "rows": 66
+    },
+    "BHR": {
+      "path": "hale/areas/BHR.csv",
+      "sha256": "07a430517b2dc2779df1f92c9221d4e463f529d562fba4d57f0fb1f594e18658",
+      "bytes": 4896,
+      "rows": 66
+    },
+    "BHS": {
+      "path": "hale/areas/BHS.csv",
+      "sha256": "159f9ff5a72165ffcb3b21cb11472fd3f4fc42add760616bd2e4d7fa4efd22fd",
+      "bytes": 4907,
+      "rows": 66
+    },
+    "BIH": {
+      "path": "hale/areas/BIH.csv",
+      "sha256": "cc3f857f86ecb6a56ca447a0edc6278d64a99fe3a866b6fbe3ba0d0ff5994fce",
+      "bytes": 4896,
+      "rows": 66
+    },
+    "BLR": {
+      "path": "hale/areas/BLR.csv",
+      "sha256": "0cdb3014d88a6a6b75083de632e9ef57b952ef29506adcbc5d3acba7bde0c5bf",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "BLZ": {
+      "path": "hale/areas/BLZ.csv",
+      "sha256": "2040ecc2e4318b63ba7dd1c55be02df8882963e784177c138656d1a6eb3c75d5",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "BOL": {
+      "path": "hale/areas/BOL.csv",
+      "sha256": "cb24bd08cfa9b206d1f7ce35e49ae610630f927bf0ca7f9446cf1db10a49d00a",
+      "bytes": 4910,
+      "rows": 66
+    },
+    "BRA": {
+      "path": "hale/areas/BRA.csv",
+      "sha256": "8cb273edc846f89cefb8cb9ca510a6fefff37301f493c2559baf2c51b53bb82f",
+      "bytes": 4899,
+      "rows": 66
+    },
+    "BRB": {
+      "path": "hale/areas/BRB.csv",
+      "sha256": "7dd5d74867360a1cc35c72e21b06143682bbd09a9e503c689d84241d27346538",
+      "bytes": 4914,
+      "rows": 66
+    },
+    "BRN": {
+      "path": "hale/areas/BRN.csv",
+      "sha256": "513aedd493b8523c53cacafe20de001ab5cd5895c57adc70dc941b1ab30c9501",
+      "bytes": 4907,
+      "rows": 66
+    },
+    "BTN": {
+      "path": "hale/areas/BTN.csv",
+      "sha256": "78181c290829dc8ee65185d58234e571e65748e0c63b3a851de07fd21124439b",
+      "bytes": 4906,
+      "rows": 66
+    },
+    "BWA": {
+      "path": "hale/areas/BWA.csv",
+      "sha256": "e47d81b4b703aa91c3966310946b0e5c5633cd6b391f2e718426ed212e684ad7",
+      "bytes": 4898,
+      "rows": 66
+    },
+    "CAF": {
+      "path": "hale/areas/CAF.csv",
+      "sha256": "8657f34544778ccf1c06cde43666fbe7c74d317b256e7c6b0910f90289ccede3",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "CAN": {
+      "path": "hale/areas/CAN.csv",
+      "sha256": "0fee7d290bdab900e5c5a25badc0fce37ac225806a8aab0eb39309901aa8d64f",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "CHE": {
+      "path": "hale/areas/CHE.csv",
+      "sha256": "0ec154acf8474e4576de6aae3d11d8223388a9f329a4f486d686b05222cda8c2",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "CHL": {
+      "path": "hale/areas/CHL.csv",
+      "sha256": "5eeb0f749a8af0af63167561f2ff79145ed3a41de9aa940db2b1a630a18a91c0",
+      "bytes": 4914,
+      "rows": 66
+    },
+    "CHN": {
+      "path": "hale/areas/CHN.csv",
+      "sha256": "959d1fa93b2ea0cc01ed4a2972d33b80e16e9935dc1fcd6cd0f994eefb49bb4d",
+      "bytes": 4895,
+      "rows": 66
+    },
+    "CIV": {
+      "path": "hale/areas/CIV.csv",
+      "sha256": "3decca4fa2e41f8fbe01e27e84132d99d831fad210fff73def05e641d42316c4",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "CMR": {
+      "path": "hale/areas/CMR.csv",
+      "sha256": "07ea4e24f1bd75d9625a3b0796ac1caeee221a420bfa7e667ec0c11aa661b825",
+      "bytes": 4918,
+      "rows": 66
+    },
+    "COD": {
+      "path": "hale/areas/COD.csv",
+      "sha256": "4184c2ea0b06f1749fc51de2b63f214faebd79b57294b4ab75cdf42919148f3c",
+      "bytes": 4908,
+      "rows": 66
+    },
+    "COG": {
+      "path": "hale/areas/COG.csv",
+      "sha256": "ec2fde46f96537795fe26a0d84bef850e20cdd541bd14996cd5cbd577b23ea01",
+      "bytes": 4916,
+      "rows": 66
+    },
+    "COL": {
+      "path": "hale/areas/COL.csv",
+      "sha256": "fb5f17a5444ae20367a0641fd5e18e6d18d7669bc87b59f471bdf5ad9fa47cb2",
+      "bytes": 4911,
+      "rows": 66
+    },
+    "COM": {
+      "path": "hale/areas/COM.csv",
+      "sha256": "cf22fe783fd8f782674c4f1d0f82ca57965755925372ae3617b255c5d67819a8",
+      "bytes": 4894,
+      "rows": 66
+    },
+    "CPV": {
+      "path": "hale/areas/CPV.csv",
+      "sha256": "9f019a923ad87d5bb93bf5d4c8f45ed185ddb31dcf03affcaac9116316819b49",
+      "bytes": 4922,
+      "rows": 66
+    },
+    "CRI": {
+      "path": "hale/areas/CRI.csv",
+      "sha256": "5c1a4513fd180aa2bebc09d08f3a369807e7ede79deb6baf9a653785c584a065",
+      "bytes": 4910,
+      "rows": 66
+    },
+    "CUB": {
+      "path": "hale/areas/CUB.csv",
+      "sha256": "8a55e2760a550e9432eba38c9253478cbcaf44faea2dadf2617389222af7624c",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "CYP": {
+      "path": "hale/areas/CYP.csv",
+      "sha256": "383741bf4ef1742e27ddec874e1612dd2b0405bd78b89f0d58d2f0d275e0ae7c",
+      "bytes": 4892,
+      "rows": 66
+    },
+    "CZE": {
+      "path": "hale/areas/CZE.csv",
+      "sha256": "096314026b1410ee4b6e5cdaed2293cc3029f08e9b23d81d6001d1bf984ed744",
+      "bytes": 4907,
+      "rows": 66
+    },
+    "DEU": {
+      "path": "hale/areas/DEU.csv",
+      "sha256": "c401471269a1eca224d83db14f6bf78fc0bf838e746bcd9d2c4ff23e6236c023",
+      "bytes": 4896,
+      "rows": 66
+    },
+    "DJI": {
+      "path": "hale/areas/DJI.csv",
+      "sha256": "7d3a2e69108a30cb1366d982e75d449d33e440cdc387f82cf4c7733df5131443",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "DNK": {
+      "path": "hale/areas/DNK.csv",
+      "sha256": "9a6b674c9a2e65f664d8943e68b90ef6bb20b8ee867995f0341d0bb7edc45b56",
+      "bytes": 4915,
+      "rows": 66
+    },
+    "DOM": {
+      "path": "hale/areas/DOM.csv",
+      "sha256": "5bea046017889851cc0bb95aeaa19ae90745bed38ab534ac964877bcfec25e29",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "DZA": {
+      "path": "hale/areas/DZA.csv",
+      "sha256": "651f5e7128c934bc8b00c437c9e00013e3b4888100ea9b04e021aa483e6c143a",
+      "bytes": 4928,
+      "rows": 66
+    },
+    "ECU": {
+      "path": "hale/areas/ECU.csv",
+      "sha256": "624cb04e3a70a78dd167a516b74a3d72b1f882c203c66ed2613e881cd5eaf1f6",
+      "bytes": 4898,
+      "rows": 66
+    },
+    "EGY": {
+      "path": "hale/areas/EGY.csv",
+      "sha256": "9707940546502fc4a22d32086895b3158e320ce313199245929db97d5ca903b4",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "ERI": {
+      "path": "hale/areas/ERI.csv",
+      "sha256": "278c550a83104fe7267f2d57a175671e9c05322cfb85272fbc838375a726bec8",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "ESP": {
+      "path": "hale/areas/ESP.csv",
+      "sha256": "987678e7831c0e89665e19fb2db767cb7340099f73544e575913718d215223a5",
+      "bytes": 4898,
+      "rows": 66
+    },
+    "EST": {
+      "path": "hale/areas/EST.csv",
+      "sha256": "e5ce29f8aeca1660f74928eb1c6e54a725d4df238f1088b6f9e20fabbd9567bb",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "ETH": {
+      "path": "hale/areas/ETH.csv",
+      "sha256": "dbbcdc4381bcdce0cdc64c822d1bcea8304160a27ba3b36b406132b90e05c876",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "FIN": {
+      "path": "hale/areas/FIN.csv",
+      "sha256": "d96ccfca0f80f3c392bb09d4a2eb225ae2be2c4d3f40570942e75aca9fd65e98",
+      "bytes": 4912,
+      "rows": 66
+    },
+    "FJI": {
+      "path": "hale/areas/FJI.csv",
+      "sha256": "222df04dd7185b2f57f4a8895fa3aeb35b752cdb3e5413a3aa6e5597d7eabc9f",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "FRA": {
+      "path": "hale/areas/FRA.csv",
+      "sha256": "185dd986b7141164682481196b295409bbf8f912ef01f32ebf1c3c4ff945e6fb",
+      "bytes": 4894,
+      "rows": 66
+    },
+    "FSM": {
+      "path": "hale/areas/FSM.csv",
+      "sha256": "613b60d233fc3fca76351566ea6c059ffb754a68fb2077c7b5cb5b791d0aa89d",
+      "bytes": 4898,
+      "rows": 66
+    },
+    "GAB": {
+      "path": "hale/areas/GAB.csv",
+      "sha256": "1515cd2431f0190fca9b1da60034662e020049c6fc5d9b6f8aa0d71304946e7f",
+      "bytes": 4906,
+      "rows": 66
+    },
+    "GBR": {
+      "path": "hale/areas/GBR.csv",
+      "sha256": "11356116ab55e3000bbe6ca52d7334da978623c452dd4f946a75908c624f882f",
+      "bytes": 4894,
+      "rows": 66
+    },
+    "GEO": {
+      "path": "hale/areas/GEO.csv",
+      "sha256": "3c4b65024187f2ab970b3b56ae6bd62689de54ad19fca6e2760897382b59d2c6",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "GHA": {
+      "path": "hale/areas/GHA.csv",
+      "sha256": "283aa5bcc11e30abd98fa5c5aace3f171dfc2a35a8529c5fdf6f2d01a1f2e436",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "GIN": {
+      "path": "hale/areas/GIN.csv",
+      "sha256": "2f03b344478ae4398192b8dc1daffe376c4a35a4ee22871a141fe76cde95947e",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "GMB": {
+      "path": "hale/areas/GMB.csv",
+      "sha256": "cddfb99203315cedac9da0190713e4b5a4fae3daa4177b5bb9fe374609797336",
+      "bytes": 4899,
+      "rows": 66
+    },
+    "GNB": {
+      "path": "hale/areas/GNB.csv",
+      "sha256": "5ccd476b8e2db7e7efe27996cffff3f10ae59e7a2f2bcd3a5297bc39e444a675",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "GNQ": {
+      "path": "hale/areas/GNQ.csv",
+      "sha256": "3879d204512a62e21ac6e2e84c905a78a6712737d1b10ab4e458efb124b06059",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "GRC": {
+      "path": "hale/areas/GRC.csv",
+      "sha256": "cd2572701f030fdea7428b37d6a32afef8095eb88defcc29c6811e07d3780537",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "GRD": {
+      "path": "hale/areas/GRD.csv",
+      "sha256": "6d386c752191939e19128864c791efa70f62524fadb27c72a2f3bc2867c7a1c0",
+      "bytes": 4910,
+      "rows": 66
+    },
+    "GTM": {
+      "path": "hale/areas/GTM.csv",
+      "sha256": "2fcf69345230d867e33997319acc058695e1487f6d229a38c866139384409613",
+      "bytes": 4897,
+      "rows": 66
+    },
+    "GUY": {
+      "path": "hale/areas/GUY.csv",
+      "sha256": "f7dd1ed9bcf138e2521551d21cd12ef9f0323c5bafb9ba799b2f703c95f9d948",
+      "bytes": 4892,
+      "rows": 66
+    },
+    "HND": {
+      "path": "hale/areas/HND.csv",
+      "sha256": "b4809353fb932b5d379cb151126b1bc0dc59c2b1aca656ad104ed827485a4017",
+      "bytes": 4906,
+      "rows": 66
+    },
+    "HRV": {
+      "path": "hale/areas/HRV.csv",
+      "sha256": "43fc19f3774dd56330f9b2419a706783da481ab0e2a2d5eeae9e961c2e80eb49",
+      "bytes": 4921,
+      "rows": 66
+    },
+    "HTI": {
+      "path": "hale/areas/HTI.csv",
+      "sha256": "8147d829936bf79a2622cb34037ce739e538f12d92ab7e76331d17ec0c6e03d6",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "HUN": {
+      "path": "hale/areas/HUN.csv",
+      "sha256": "2101681c3e72f457dccb905c9e074f9d9ad780fc60872ed958c3bfa0516ab85f",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "IDN": {
+      "path": "hale/areas/IDN.csv",
+      "sha256": "4a1e0b45ab840ba836915601008052369da776b82bf2e8af5061dd9682d45833",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "IND": {
+      "path": "hale/areas/IND.csv",
+      "sha256": "bf3374ee0a336833ca92fc1e43a7644a586eb14e9690c1544af3021c3a1c37c8",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "IRL": {
+      "path": "hale/areas/IRL.csv",
+      "sha256": "7e5661eda93f2da164d67b0309f6c75aaa6684dd639746c2125d25f51839ff28",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "IRN": {
+      "path": "hale/areas/IRN.csv",
+      "sha256": "97ae21017331c1bac142e0bde557a5c127765be0356c708e93b055ea701a8770",
+      "bytes": 4906,
+      "rows": 66
+    },
+    "IRQ": {
+      "path": "hale/areas/IRQ.csv",
+      "sha256": "9184562081194d10402e626b23cf936761057c8015b5c734653723376a3913c6",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "ISL": {
+      "path": "hale/areas/ISL.csv",
+      "sha256": "deaf55ee286fac4caee794d9f6aad167985a2aecbfb7d91115279a5ae5127545",
+      "bytes": 4750,
+      "rows": 66
+    },
+    "ISR": {
+      "path": "hale/areas/ISR.csv",
+      "sha256": "2eab31e382e2e4c16984059afb9f7f8891afacd7c136a87ee81a430b3ebb2619",
+      "bytes": 4908,
+      "rows": 66
+    },
+    "ITA": {
+      "path": "hale/areas/ITA.csv",
+      "sha256": "4357cf9de577042a0605f0a8804bc7694ec7910f723e0b47d3801bceb8aebf47",
+      "bytes": 4914,
+      "rows": 66
+    },
+    "JAM": {
+      "path": "hale/areas/JAM.csv",
+      "sha256": "38a252edab4449ca4604efeb0704720033e83637f58776abe3f802e03e90fd42",
+      "bytes": 4899,
+      "rows": 66
+    },
+    "JOR": {
+      "path": "hale/areas/JOR.csv",
+      "sha256": "6a94f315eebc2dbbf21d2c60c344a4252b98f383f57efce5218567c4d118e6f0",
+      "bytes": 4918,
+      "rows": 66
+    },
+    "JPN": {
+      "path": "hale/areas/JPN.csv",
+      "sha256": "585f4c5848a74dc55b64d0d0e46b89e3337e6d2a197935245c645962d30419fa",
+      "bytes": 4914,
+      "rows": 66
+    },
+    "KAZ": {
+      "path": "hale/areas/KAZ.csv",
+      "sha256": "7eeb51e70491c86868175af5e54594ddc587c5606587ed718cd376da0ab85c35",
+      "bytes": 4896,
+      "rows": 66
+    },
+    "KEN": {
+      "path": "hale/areas/KEN.csv",
+      "sha256": "3d5f8be1a590765f3bfd1ac5b2949e106d6a3fbc5250b94e58ace306ce379d05",
+      "bytes": 4915,
+      "rows": 66
+    },
+    "KGZ": {
+      "path": "hale/areas/KGZ.csv",
+      "sha256": "14a7fcc38b43611243712a5c1ca2923ba0bab45a02595f32c7665696803762c5",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "KHM": {
+      "path": "hale/areas/KHM.csv",
+      "sha256": "e4dc4d43b0a719b975481b10060d1df32930fa26228b6ab409f0cbc3ece7c976",
+      "bytes": 4912,
+      "rows": 66
+    },
+    "KIR": {
+      "path": "hale/areas/KIR.csv",
+      "sha256": "e4bb7fe68563b52d815c5f59b80432d22d35f6ed0c774791f38fa95a517d7975",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "KOR": {
+      "path": "hale/areas/KOR.csv",
+      "sha256": "d71c54a1a732dd58ef74787e3e5597ecde105c468559f18a32b9ab099a6c54e1",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "KWT": {
+      "path": "hale/areas/KWT.csv",
+      "sha256": "470ae890913010dd14cffa4ee2354c92716b0d3d09962ce9de8f5be4dc1a22cd",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "LAO": {
+      "path": "hale/areas/LAO.csv",
+      "sha256": "b7a1cb15aa58e45dbd8cb64281d96833f4a00f9f6bcd475eb4c735d196948bab",
+      "bytes": 4924,
+      "rows": 66
+    },
+    "LBN": {
+      "path": "hale/areas/LBN.csv",
+      "sha256": "15f609bde7db816ee2e5396d983ad85d29fc31c33ff6ffe3bb672c3afe188c8a",
+      "bytes": 4910,
+      "rows": 66
+    },
+    "LBR": {
+      "path": "hale/areas/LBR.csv",
+      "sha256": "e87e85f96af5c63b2ac7f407f428d49e011da2e0d8abc0c2fa703c281b2e7ea3",
+      "bytes": 4925,
+      "rows": 66
+    },
+    "LBY": {
+      "path": "hale/areas/LBY.csv",
+      "sha256": "91c6cac9919aa882719e1e95e9f14e85cb196aa5ccad8e1601f6024e2c13dc0e",
+      "bytes": 4925,
+      "rows": 66
+    },
+    "LCA": {
+      "path": "hale/areas/LCA.csv",
+      "sha256": "48f6f68a055c7f5f3a39f77f8fc9d0ef7c48579acf1b377bb4990aaf3258b4a4",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "LKA": {
+      "path": "hale/areas/LKA.csv",
+      "sha256": "f5dc81e2bc43947fcfdef37824f104bcd22c36ecca800162123f789913292fb7",
+      "bytes": 4908,
+      "rows": 66
+    },
+    "LSO": {
+      "path": "hale/areas/LSO.csv",
+      "sha256": "4b6ca396629dda5c6818a3cadbabebb3eb9c589c677dc440b5569d5c0d1bf197",
+      "bytes": 4913,
+      "rows": 66
+    },
+    "LTU": {
+      "path": "hale/areas/LTU.csv",
+      "sha256": "ea180a63bbe182c522a95ad09bc9d69167b549aee34a99883ca8cfdb7b72ff26",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "LUX": {
+      "path": "hale/areas/LUX.csv",
+      "sha256": "4e3820086cc32aa97611eaed27643155f831ea0ce500e2f8185c87db2e5bb825",
+      "bytes": 4784,
+      "rows": 66
+    },
+    "LVA": {
+      "path": "hale/areas/LVA.csv",
+      "sha256": "8a2debb7a55008a8787fda504d171e2f850e1f350f1bdae25a1dbac73d27938f",
+      "bytes": 4893,
+      "rows": 66
+    },
+    "MAR": {
+      "path": "hale/areas/MAR.csv",
+      "sha256": "d16561ba967a76c5555cff3341f6a9b2d12195fc027a124f7ce2827554c8e674",
+      "bytes": 4898,
+      "rows": 66
+    },
+    "MDA": {
+      "path": "hale/areas/MDA.csv",
+      "sha256": "44c838504aa9c1486d46124f98f3151d65fc82ac3bd3be820772afb2e7e24b35",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "MDG": {
+      "path": "hale/areas/MDG.csv",
+      "sha256": "5e4b3df2aee434e5b77da33fad86a9f3e5b57ce8fad24e2f5c177067dad6e7c7",
+      "bytes": 4916,
+      "rows": 66
+    },
+    "MDV": {
+      "path": "hale/areas/MDV.csv",
+      "sha256": "8fa254df8a39086c02c890e06149aaa395f14e1d5aa750e62ff3ac94c80c8de9",
+      "bytes": 4908,
+      "rows": 66
+    },
+    "MEX": {
+      "path": "hale/areas/MEX.csv",
+      "sha256": "a415ccc0a6651150842d4e447b348a0c695174c95874c232a0ef6a8baa5d01ec",
+      "bytes": 4898,
+      "rows": 66
+    },
+    "MKD": {
+      "path": "hale/areas/MKD.csv",
+      "sha256": "52054b294a1ca66e9f308e024e01a72c7bba4f5337cf3794b97a25ed9193ee64",
+      "bytes": 4907,
+      "rows": 66
+    },
+    "MLI": {
+      "path": "hale/areas/MLI.csv",
+      "sha256": "b101fa7e40a449f380c99cc646e66d0c0a3f6a0febf1c8beac502166664bfaeb",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "MLT": {
+      "path": "hale/areas/MLT.csv",
+      "sha256": "042e3ed2de9fc215cd33539a73a80dca0fc183a210171d1e3ef48b81033179da",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "MMR": {
+      "path": "hale/areas/MMR.csv",
+      "sha256": "2f61c60d6b6c6cb0c02c5abad3ae4af6bec3ca2bc5ef40661c49e80cc92f99d4",
+      "bytes": 4912,
+      "rows": 66
+    },
+    "MNE": {
+      "path": "hale/areas/MNE.csv",
+      "sha256": "c90d6aca5a0f8ab086e2e29d75007f655426bade05c5ed78b01ef36032e7db1f",
+      "bytes": 4916,
+      "rows": 66
+    },
+    "MNG": {
+      "path": "hale/areas/MNG.csv",
+      "sha256": "9169542ba77efed51d71c6bd8dd43be21f45ecf946d9cf788d8b5d2053586ac8",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "MOZ": {
+      "path": "hale/areas/MOZ.csv",
+      "sha256": "0cebdcbc5d65b15c9234ad44a895d35e88054a5448269336f2ad15d384e0c5de",
+      "bytes": 4895,
+      "rows": 66
+    },
+    "MRT": {
+      "path": "hale/areas/MRT.csv",
+      "sha256": "2f89fdc5ee9b4aaaaf16205af8bb1efb6afc27af601122869f94e0f936d17c6e",
+      "bytes": 4918,
+      "rows": 66
+    },
+    "MUS": {
+      "path": "hale/areas/MUS.csv",
+      "sha256": "b82de9257f5f352e907693c6ff53c74350c3ccbdaaf942ed3357c7e0a050c96c",
+      "bytes": 4917,
+      "rows": 66
+    },
+    "MWI": {
+      "path": "hale/areas/MWI.csv",
+      "sha256": "6033c62740059d507be5efab62e8be39a6772d045aa0f249b38e3a97350c6c23",
+      "bytes": 4896,
+      "rows": 66
+    },
+    "MYS": {
+      "path": "hale/areas/MYS.csv",
+      "sha256": "44a2435ff2d45182afc449d050e30aa0ad6fc4b4f57522ca14a9b8134dbda743",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "NAM": {
+      "path": "hale/areas/NAM.csv",
+      "sha256": "6902ed38bb0a0087f51ee3db55843aa078924d1deece067597d962f371cfa5b8",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "NER": {
+      "path": "hale/areas/NER.csv",
+      "sha256": "999ca1d08338ccbedea30b0e11d3d592df29ba03d3ce592f2e65c24afafc2629",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "NGA": {
+      "path": "hale/areas/NGA.csv",
+      "sha256": "d807a9e1abfdcfebc45386206c6850c5a821ec25c3c1ef6ba4e7e81f41e7c888",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "NIC": {
+      "path": "hale/areas/NIC.csv",
+      "sha256": "685be770f067962c3c140c590cfb41697dc56f2abac5c515c7636fef93cd27b1",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "NLD": {
+      "path": "hale/areas/NLD.csv",
+      "sha256": "8c93e9dd6b5671dfb7ce91a49dc754d42c3598430c1c1bf14574f9d80bda5773",
+      "bytes": 4911,
+      "rows": 66
+    },
+    "NOR": {
+      "path": "hale/areas/NOR.csv",
+      "sha256": "6b595cba3b0dba2a66982b0dbd9da386fd3e5a1d793b37910908ac817c8c9b33",
+      "bytes": 4912,
+      "rows": 66
+    },
+    "NPL": {
+      "path": "hale/areas/NPL.csv",
+      "sha256": "ded307e063a1911858c90e7ee1ff2df3bea6c684714d9c28d2302455c90d34f6",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "NZL": {
+      "path": "hale/areas/NZL.csv",
+      "sha256": "140d97303839bc6084f14d438f7284055b88dd7bcccc81ffed9340745c1c48c5",
+      "bytes": 4917,
+      "rows": 66
+    },
+    "OMN": {
+      "path": "hale/areas/OMN.csv",
+      "sha256": "a9c0b84caae0ba9864ac6a8df900a54bc9a0d8e15f9b865a722c34fac187b6eb",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "PAK": {
+      "path": "hale/areas/PAK.csv",
+      "sha256": "a9254419cbf7d8dd4e62945a258b708a604d91a4a70075f92d2ab63de78ae688",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "PAN": {
+      "path": "hale/areas/PAN.csv",
+      "sha256": "bb271515053b71d94fe1c79dd001aede390f4f7466f8c60f2ed531d2df50ad93",
+      "bytes": 4898,
+      "rows": 66
+    },
+    "PER": {
+      "path": "hale/areas/PER.csv",
+      "sha256": "523fd4b8954a79038f2ffb1d101976201b351bfda47c6fcf017ddad025143ed8",
+      "bytes": 4896,
+      "rows": 66
+    },
+    "PHL": {
+      "path": "hale/areas/PHL.csv",
+      "sha256": "0ec1c047b6c7e4aeb6ff8dd915e75ce619aa3dd0ab24c4447e1dad7e16d7f2a7",
+      "bytes": 4913,
+      "rows": 66
+    },
+    "PNG": {
+      "path": "hale/areas/PNG.csv",
+      "sha256": "606a56786b14cd458cb537872f3fe11ffa9765b482b5c9517df281cc052b3de6",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "POL": {
+      "path": "hale/areas/POL.csv",
+      "sha256": "c84b26223fad62ea0edd3d65d94fc3db3d84ff43a7df7e0fcdf891b7910e2f6b",
+      "bytes": 4910,
+      "rows": 66
+    },
+    "PRI": {
+      "path": "hale/areas/PRI.csv",
+      "sha256": "ee8626a3f41ba0b70b9f3fbac83915336bfc69d5dfae0f0fe1d781af4b67d5fd",
+      "bytes": 4899,
+      "rows": 66
+    },
+    "PRK": {
+      "path": "hale/areas/PRK.csv",
+      "sha256": "ee0e43239a87c062a53920525e4c311753c0d5b0e7cf14a2c71f950172f72689",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "PRT": {
+      "path": "hale/areas/PRT.csv",
+      "sha256": "d0c8eaee24684a564e7589df68dce813064122fd6725839ff6c346d26043bcbd",
+      "bytes": 4917,
+      "rows": 66
+    },
+    "PRY": {
+      "path": "hale/areas/PRY.csv",
+      "sha256": "a8ff240c2050ec4d5cfbcc8dbfad626c9094f17fa30b1a85b2914fa58a22027b",
+      "bytes": 4893,
+      "rows": 66
+    },
+    "PSE": {
+      "path": "hale/areas/PSE.csv",
+      "sha256": "ee3fb5eceeaab82805626a83ea5fbe5a52d244fd3bc0369da50c9f9be568bd3e",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "QAT": {
+      "path": "hale/areas/QAT.csv",
+      "sha256": "f3b6a6c2d9c879f7d7d779ad89d666b4f0df9466e85d92ce923d7fc8c1fd5871",
+      "bytes": 4895,
+      "rows": 66
+    },
+    "ROU": {
+      "path": "hale/areas/ROU.csv",
+      "sha256": "765f714867f8879fbc6f0d09fb52012b2d34669c3b49183879bbf9e6e72388cd",
+      "bytes": 4895,
+      "rows": 66
+    },
+    "RUS": {
+      "path": "hale/areas/RUS.csv",
+      "sha256": "b27527ea4076b081f7b8c0f4f9735c3c01221c432b1961e164727d5588ee8ce0",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "RWA": {
+      "path": "hale/areas/RWA.csv",
+      "sha256": "da4985d3efa7bc3beef1d3f7db54b3b47afb61ad2e7fdb0ad741c098094a8ed5",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "SAU": {
+      "path": "hale/areas/SAU.csv",
+      "sha256": "ada2fb6717f665dc257d830e9d30e4ec702b75083a30dedce15b90badb55a518",
+      "bytes": 4907,
+      "rows": 66
+    },
+    "SDN": {
+      "path": "hale/areas/SDN.csv",
+      "sha256": "b57bba6ba2ce90938d76d34021a6c728cd3dab7ebb6cfe3c608a03655518274e",
+      "bytes": 4900,
+      "rows": 66
+    },
+    "SEN": {
+      "path": "hale/areas/SEN.csv",
+      "sha256": "20c5328c1cdd423a664189a38d22143dde92fba5827300aa1d0e8abd205294b8",
+      "bytes": 4898,
+      "rows": 66
+    },
+    "SGP": {
+      "path": "hale/areas/SGP.csv",
+      "sha256": "51aff0e90f46306fd523c9dc744ca576426da54ee6b8dca34265ec4962fd72ed",
+      "bytes": 4915,
+      "rows": 66
+    },
+    "SLB": {
+      "path": "hale/areas/SLB.csv",
+      "sha256": "46704048c76cfa8c142a4c5d0e162d2642f2e27198b06ea73a38a212eca2755c",
+      "bytes": 4906,
+      "rows": 66
+    },
+    "SLE": {
+      "path": "hale/areas/SLE.csv",
+      "sha256": "473e50f0458da6e7d8936c645f737b55c76fa2d3a9dcfd687a3b53b7da9fa686",
+      "bytes": 4910,
+      "rows": 66
+    },
+    "SLV": {
+      "path": "hale/areas/SLV.csv",
+      "sha256": "17a4126ebb4c39f77cfe306eb7c374e874a72f80edad5b70d40776ed4d2ea8d0",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "SOM": {
+      "path": "hale/areas/SOM.csv",
+      "sha256": "ca25de9cc431923f0ac03327c0fdbb18754b990bc8c771c8b7a52c317a7213c5",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "SRB": {
+      "path": "hale/areas/SRB.csv",
+      "sha256": "062d2054b2a753dc817b35b0e8dcee624a72960dc30bdfe85e30c7be48aa2627",
+      "bytes": 4908,
+      "rows": 66
+    },
+    "SSD": {
+      "path": "hale/areas/SSD.csv",
+      "sha256": "4b710a9bc7c6db51b42c64b3d7e5c0de442769689c6a1ad3cddafca7b733479b",
+      "bytes": 4897,
+      "rows": 66
+    },
+    "STP": {
+      "path": "hale/areas/STP.csv",
+      "sha256": "812c1b4f4e9a4a2895e6eddf7a95f72e92637db0531c7a822ba9d3d1ddd15718",
+      "bytes": 4894,
+      "rows": 66
+    },
+    "SUR": {
+      "path": "hale/areas/SUR.csv",
+      "sha256": "fe2bbd8885e6c18a122d6d7bbc3f926f6b8dde2df737b1b85122800d16781994",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "SVK": {
+      "path": "hale/areas/SVK.csv",
+      "sha256": "53fbe10e9a4b43b1cbcbd8ea9b235edb2312d11eb415460af0389e76ac626c9e",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "SVN": {
+      "path": "hale/areas/SVN.csv",
+      "sha256": "ece3223ab07b1b96a2875bddf6b70293473e5c809f0db02665ae906fb4266825",
+      "bytes": 4907,
+      "rows": 66
+    },
+    "SWE": {
+      "path": "hale/areas/SWE.csv",
+      "sha256": "c59e4826c4f7fba32a43dfe80334f2436d66905a65b0324b2f8b33969c17d55e",
+      "bytes": 4915,
+      "rows": 66
+    },
+    "SWZ": {
+      "path": "hale/areas/SWZ.csv",
+      "sha256": "f2fd7ddc9ab92d4bf50bfff99b81610b0ab2704f24930421633dd363ee79ff0b",
+      "bytes": 4890,
+      "rows": 66
+    },
+    "SYC": {
+      "path": "hale/areas/SYC.csv",
+      "sha256": "6d3256b4c0c52b661929f77e33077479d86cc0637a2c0593387b39f456cb44f5",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "SYR": {
+      "path": "hale/areas/SYR.csv",
+      "sha256": "76ddb274d925a21db8f01feb9abc0d812bb8353d502fa6fca341970ea18e3f1b",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "TCD": {
+      "path": "hale/areas/TCD.csv",
+      "sha256": "0f561808cf4a0c6637b258a88c6f72a9718dea499dd39ca3fca5186a6cd130d1",
+      "bytes": 4899,
+      "rows": 66
+    },
+    "TGO": {
+      "path": "hale/areas/TGO.csv",
+      "sha256": "d097f18e3b56bda26c323f6e11b3a0c03e1439418f1efcbfdd4e23d7dbf0a93a",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "THA": {
+      "path": "hale/areas/THA.csv",
+      "sha256": "8b74644d342666319db075bb2ccd468585224df21ef4937deec8d7e103bb9dbb",
+      "bytes": 4914,
+      "rows": 66
+    },
+    "TJK": {
+      "path": "hale/areas/TJK.csv",
+      "sha256": "b59fbb1fa8c12dabb75a6c243ca07acf601b6716f10ed0224ba312a9a8b43613",
+      "bytes": 4907,
+      "rows": 66
+    },
+    "TKM": {
+      "path": "hale/areas/TKM.csv",
+      "sha256": "5f51d9ac642a130b09562503417232260822f75775463f57886d03c419b60299",
+      "bytes": 4904,
+      "rows": 66
+    },
+    "TLS": {
+      "path": "hale/areas/TLS.csv",
+      "sha256": "1e6c766f7d3aa4bad0aba7c65fc1fc9e0b4241a0644cac82d000df27b6d255ea",
+      "bytes": 4895,
+      "rows": 66
+    },
+    "TON": {
+      "path": "hale/areas/TON.csv",
+      "sha256": "b5af009874df95b8d24e41e5048fcf1973acfef3a6dee10c78e8077df70c7dec",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "TTO": {
+      "path": "hale/areas/TTO.csv",
+      "sha256": "506a881de42448d0bafe13af50bbcc37018658b51a7df1b27014b67c0a5b9569",
+      "bytes": 4910,
+      "rows": 66
+    },
+    "TUN": {
+      "path": "hale/areas/TUN.csv",
+      "sha256": "011cc93c26e14973ad13456293222dd72c80ff9f22f9a355227afb9008c56044",
+      "bytes": 4912,
+      "rows": 66
+    },
+    "TUR": {
+      "path": "hale/areas/TUR.csv",
+      "sha256": "b7f21a3c7867c07ea42fc239aa292ef61c0cb03239f4eaaf04bf47895418558b",
+      "bytes": 4891,
+      "rows": 66
+    },
+    "TZA": {
+      "path": "hale/areas/TZA.csv",
+      "sha256": "a141c3fcc7b9288de5b8cee25ba1611c98af56529beca878019cb21ac6f6fba5",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "UGA": {
+      "path": "hale/areas/UGA.csv",
+      "sha256": "59bdfaf1e1ded95d3d8a2ca54bfabf06ccca33ffee39ae9296e62252ae878349",
+      "bytes": 4913,
+      "rows": 66
+    },
+    "UKR": {
+      "path": "hale/areas/UKR.csv",
+      "sha256": "319da8be45342a03bae4591f862bce66208b52f0a8fcc675fc030116cb6f8398",
+      "bytes": 4898,
+      "rows": 66
+    },
+    "URY": {
+      "path": "hale/areas/URY.csv",
+      "sha256": "f42f2fc05b329bbeaf9991df2047b1216bb1864a63facaba4a70a15d12b91b4f",
+      "bytes": 4897,
+      "rows": 66
+    },
+    "USA": {
+      "path": "hale/areas/USA.csv",
+      "sha256": "5b82f235caae7982da5a2413eb382554c617b0533630acfd9e92a88204cde81a",
+      "bytes": 4903,
+      "rows": 66
+    },
+    "UZB": {
+      "path": "hale/areas/UZB.csv",
+      "sha256": "880d2a7b4140506f6dcccca60bbc9340663747eb651374a62f7ff7b9a82877d7",
+      "bytes": 4905,
+      "rows": 66
+    },
+    "VCT": {
+      "path": "hale/areas/VCT.csv",
+      "sha256": "d49c759f79625e1ef84557cc89023b89593ddb1d203f96899dfb81b7ccb67e03",
+      "bytes": 4899,
+      "rows": 66
+    },
+    "VEN": {
+      "path": "hale/areas/VEN.csv",
+      "sha256": "80d3794b6a45d70a2c8061a4ecdcdc2028675e2a027d6b95cd11b078ad4ffe2f",
+      "bytes": 4891,
+      "rows": 66
+    },
+    "VNM": {
+      "path": "hale/areas/VNM.csv",
+      "sha256": "37cdd33352935ef62d24f8729f595e589702ca5e0d1994dbef2699b7220d7189",
+      "bytes": 4901,
+      "rows": 66
+    },
+    "VUT": {
+      "path": "hale/areas/VUT.csv",
+      "sha256": "60c4435ac8499b5f63a762f888c7c801adc896fbdf0e2dea017eb25aab783143",
+      "bytes": 4908,
+      "rows": 66
+    },
+    "WSM": {
+      "path": "hale/areas/WSM.csv",
+      "sha256": "9ddd9c0d0ec84fa1b6a03852605eacaceeb2a34841d43761fee6d1734931f949",
+      "bytes": 4897,
+      "rows": 66
+    },
+    "YEM": {
+      "path": "hale/areas/YEM.csv",
+      "sha256": "a93a95d4def10861bb3068de9f10568a3561c46d798ac670433a05ac1254fc5a",
+      "bytes": 4910,
+      "rows": 66
+    },
+    "ZAF": {
+      "path": "hale/areas/ZAF.csv",
+      "sha256": "3fed80c013708bd3c85e2f0aa9510020b7897273860494fab36ed40f13d97f80",
+      "bytes": 4909,
+      "rows": 66
+    },
+    "ZMB": {
+      "path": "hale/areas/ZMB.csv",
+      "sha256": "ee56cef46612c77a5158c20708075c4f264cd610f10f88ffb0ff7b18734e5048",
+      "bytes": 4902,
+      "rows": 66
+    },
+    "ZWE": {
+      "path": "hale/areas/ZWE.csv",
+      "sha256": "179fb42c9edc3c028787531c79ae425405a454bef15dd544e75f1cf75b33a3dd",
+      "bytes": 4902,
+      "rows": 66
+    }
+  },
+  "provenance": {
+    "path": "hale/provenance.json",
+    "sha256": "62ae4dc12248962b33104169dbbd36b0324e07370eef1b81306fed3685719f92",
+    "bytes": 1504
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "dsir_version": "0.15.0",
+  "workflow_run": "46221634628",
+  "source_rows": 12936,
+  "excluded_rows": 726,
+  "export_rows": 12210,
+  "sources": [
+    {
+      "component": "response",
+      "backend": "xmart",
+      "endpoint": "https://xmart-api-public.who.int/DATA_/RELAY_WHS",
+      "retrieved_at": "2026-11-29T03:46:29Z",
+      "retrieval_status": "live",
+      "record_count": 12936,
+      "api_version": null,
+      "source_release": null,
+      "cache_hit": false,
+      "status": "success",
+      "complete": true,
+      "query": {
+        "filter": "(IND_ID eq 'C64284DWHOSIS_000002')",
+        "select": null,
+        "group": null,
+        "order": "Sys_PK"
+      }
+    }
+  ],
+  "independent_sample": {
+    "rows": 66,
+    "sources": [
+      {
+        "component": "response",
+        "backend": "xmart",
+        "endpoint": "https://xmart-api-public.who.int/DATA_/RELAY_WHS",
+        "retrieved_at": "2026-11-29T03:46:33Z",
+        "retrieval_status": "live",
+        "record_count": 66,
+        "api_version": null,
+        "source_release": null,
+        "cache_hit": false,
+        "status": "success",
+        "complete": true,
+        "query": {
+          "filter": "(IND_ID eq 'C64284DWHOSIS_000002') and (DIM_GEO_CODE_TYPE in ('COUNTRY','NATIONAL LIBERATION MOVEMENT','ORGANIZED, UNINCORPORATED TERRITORY','TERRITORY')) and (DIM_GEO_CODE_M49 eq '704')",
+          "select": null,
+          "group": null,
+          "order": "Sys_PK"
+        }
+      }
+    ]
+  },
+  "geo_url": null
+}
