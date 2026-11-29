@@ -41,7 +41,7 @@ normalize <- function(input,r) {
   if(r$backend[1]=="unsdg") {
     x$area_code <- roster$area_code[match(as.integer(x$location),as.integer(roster$source_geo_code))]
     aggregates <- c(1,2,5,9,11,13,14,15,17,18,19,21,29,30,34,35,39,53,54,57,61,62,142,143,145,
-                    150,151,154,155,199,202,419,432,513,543,722,747,753)
+                    150,151,154,155,199,202,419,432,513,514,515,543,722,747,753)
     unassigned <- unique(as.integer(x$location[is.na(x$area_code)]))
     if(!all(unassigned %in% aggregates)) stop("Unclassified SDG geographies: ",paste(setdiff(unassigned,aggregates),collapse=", "))
     stopifnot(all(x$id==r$indicator[1]),all(x$series %in% r$series))
