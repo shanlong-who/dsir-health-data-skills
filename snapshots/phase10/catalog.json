@@ -1,0 +1,646 @@
+{
+  "schema_version": "1.0",
+  "release": "0.10.0",
+  "scope": "global_country_area",
+  "snapshot_date": "2026-11-29",
+  "relative_to": "Directory containing catalog.json at the same Git commit",
+  "geography": {
+    "path": "geography.csv",
+    "sha256": "0497f01e4c5805299ce2884506a4c26ec0e5e0b91ceb510ebf6e7fb4f3602829",
+    "bytes": 10717
+  },
+  "datasets": {
+    "tb": {
+      "indicator": "MDG_0000000020",
+      "product": "WHO Global Health Observatory",
+      "series": [
+        {
+          "code": "MDG_0000000020",
+          "name": "Tuberculosis incidence",
+          "unit": "Cases per 100000 population",
+          "denominator": "Population",
+          "first_year": 2000,
+          "last_year": 2024,
+          "areas": 197,
+          "rows": 4902
+        }
+      ],
+      "manifest": {
+        "path": "tb/manifest.json",
+        "sha256": "8ce083fb7ce96ab3c0018118ee31bf5982500415d429914bb2714da2ed960d2d",
+        "bytes": 35511
+      }
+    },
+    "dtp3": {
+      "indicator": "WHS4_100",
+      "product": "WHO Global Health Observatory (WHO/UNICEF WUENIC)",
+      "series": [
+        {
+          "code": "WHS4_100",
+          "name": "DTP3 immunization coverage",
+          "unit": "Percent of one-year-olds",
+          "denominator": "One-year-old children",
+          "first_year": 2000,
+          "last_year": 2024,
+          "areas": 194,
+          "rows": 4831
+        }
+      ],
+      "manifest": {
+        "path": "dtp3/manifest.json",
+        "sha256": "d5646d8fa7d747d9b4992ee33d7dbdcba8029e7b2cdc93b5f4ee10c68782c5b9",
+        "bytes": 35394
+      }
+    },
+    "sba": {
+      "indicator": "3.1.2",
+      "product": "United Nations Global SDG Indicators Database",
+      "series": [
+        {
+          "code": "SH_STA_BRTC",
+          "name": "Skilled birth attendance",
+          "unit": "Percent of live births",
+          "denominator": "Live births",
+          "first_year": 2000,
+          "last_year": 2024,
+          "areas": 193,
+          "rows": 2597
+        }
+      ],
+      "manifest": {
+        "path": "sba/manifest.json",
+        "sha256": "40963e6a4eaed74c6e1b0e4f0547fc36aca0b7df7191aed0f15f066d8cf2e4db",
+        "bytes": 34834
+      }
+    },
+    "ghe": {
+      "indicator": "0",
+      "product": "WHO Global Health Estimates",
+      "series": [
+        {
+          "code": "deaths",
+          "name": "All-cause deaths by sex",
+          "unit": "Deaths",
+          "denominator": null,
+          "first_year": 2000,
+          "last_year": 2023,
+          "areas": 183,
+          "rows": 13176
+        }
+      ],
+      "manifest": {
+        "path": "ghe/manifest.json",
+        "sha256": "aaceeaef60b3007876ed231c39eea10c9a59119efbff3488f8150f1637b1ef70",
+        "bytes": 33319
+      }
+    },
+    "road": {
+      "indicator": "3.6.1",
+      "product": "United Nations Global SDG Indicators Database",
+      "series": [
+        {
+          "code": "SH_STA_TRAF",
+          "name": "Road traffic injury death rate",
+          "unit": "Deaths per 100000 population",
+          "denominator": "Population",
+          "first_year": 2021,
+          "last_year": 2021,
+          "areas": 195,
+          "rows": 195
+        },
+        {
+          "code": "SH_STA_TRAFN",
+          "name": "Road traffic injury deaths",
+          "unit": "Deaths",
+          "denominator": null,
+          "first_year": 2021,
+          "last_year": 2021,
+          "areas": 195,
+          "rows": 195
+        }
+      ],
+      "manifest": {
+        "path": "road/manifest.json",
+        "sha256": "d89eacba603e7f9f475e421c7467a826ab0122b35c3918b3716856b6f2427f15",
+        "bytes": 35431
+      }
+    },
+    "uhc": {
+      "indicator": "UHC_INDEX_REPORTED",
+      "product": "WHO Global Health Observatory",
+      "series": [
+        {
+          "code": "UHC_INDEX_REPORTED",
+          "name": "UHC service coverage index",
+          "unit": "Index (0-100)",
+          "denominator": null,
+          "source_unit": "INDEX_N",
+          "dimensions": {},
+          "first_year": 2000,
+          "last_year": 2023,
+          "areas": 195,
+          "rows": 4680,
+          "valid_estimates": 4680,
+          "missing_bounds": 4680
+        }
+      ],
+      "manifest": {
+        "path": "uhc/manifest.json",
+        "sha256": "05a1c5304d05a3bb8031d1fc25555ecc15f78bc20e4e08b88ea5d7ae69b40fb5",
+        "bytes": 35500
+      }
+    },
+    "child": {
+      "indicator": "3.2.1",
+      "product": "United Nations Global SDG Indicators Database",
+      "series": [
+        {
+          "code": "SH_DYN_IMRT",
+          "name": "Infant mortality rate",
+          "unit": "Deaths per 1000 live births",
+          "denominator": "Live births",
+          "source_unit": "PER_1000_LIVE_BIRTHS",
+          "dimensions": {
+            "age": [
+              "<1Y"
+            ],
+            "sex": [
+              "BOTHSEX",
+              "FEMALE",
+              "MALE"
+            ],
+            "dim_reporting_type": [
+              "G"
+            ]
+          },
+          "first_year": 2000,
+          "last_year": 2024,
+          "areas": 200,
+          "rows": 15000,
+          "valid_estimates": 15000,
+          "missing_bounds": 0
+        },
+        {
+          "code": "SH_DYN_IMRTN",
+          "name": "Infant deaths",
+          "unit": "Deaths",
+          "denominator": null,
+          "source_unit": "NUMBER",
+          "dimensions": {
+            "age": [
+              "<1Y"
+            ],
+            "sex": [
+              "BOTHSEX",
+              "FEMALE",
+              "MALE"
+            ],
+            "dim_reporting_type": [
+              "G"
+            ]
+          },
+          "first_year": 2000,
+          "last_year": 2024,
+          "areas": 200,
+          "rows": 15000,
+          "valid_estimates": 15000,
+          "missing_bounds": 0
+        },
+        {
+          "code": "SH_DYN_MORT",
+          "name": "Under-five mortality rate",
+          "unit": "Deaths per 1000 live births",
+          "denominator": "Live births",
+          "source_unit": "PER_1000_LIVE_BIRTHS",
+          "dimensions": {
+            "age": [
+              "<5Y"
+            ],
+            "sex": [
+              "BOTHSEX",
+              "FEMALE",
+              "MALE"
+            ],
+            "dim_reporting_type": [
+              "G"
+            ]
+          },
+          "first_year": 2000,
+          "last_year": 2024,
+          "areas": 200,
+          "rows": 15000,
+          "valid_estimates": 15000,
+          "missing_bounds": 0
+        },
+        {
+          "code": "SH_DYN_MORTN",
+          "name": "Under-five deaths",
+          "unit": "Deaths",
+          "denominator": null,
+          "source_unit": "NUMBER",
+          "dimensions": {
+            "age": [
+              "<5Y"
+            ],
+            "sex": [
+              "BOTHSEX",
+              "FEMALE",
+              "MALE"
+            ],
+            "dim_reporting_type": [
+              "G"
+            ]
+          },
+          "first_year": 2000,
+          "last_year": 2024,
+          "areas": 200,
+          "rows": 15000,
+          "valid_estimates": 15000,
+          "missing_bounds": 0
+        }
+      ],
+      "manifest": {
+        "path": "child/manifest.json",
+        "sha256": "e46b70845bad51c95ec3c0490b3eb99d91c52a8ebdb399b441c281063398770c",
+        "bytes": 42050
+      }
+    },
+    "ghe_extended": {
+      "indicator": "GHE/death_estimates",
+      "product": "WHO Global Health Estimates",
+      "series": [
+        {
+          "code": "deaths",
+          "name": "Deaths",
+          "unit": "Deaths",
+          "denominator": null,
+          "source_unit": "deaths",
+          "dimensions": {
+            "age": [
+              "TOTAL",
+              "Y40T44"
+            ],
+            "sex": [
+              "FEMALE",
+              "MALE",
+              "TOTAL"
+            ],
+            "cause_code": [
+              "0",
+              "1140"
+            ]
+          },
+          "first_year": 2000,
+          "last_year": 2023,
+          "areas": 183,
+          "rows": 52704,
+          "valid_estimates": 52704,
+          "missing_bounds": 0
+        },
+        {
+          "code": "death_rate",
+          "name": "Death rate",
+          "unit": "Deaths per 100000 population",
+          "denominator": "Population in the selected age stratum",
+          "source_unit": "per 100,000 population",
+          "dimensions": {
+            "age": [
+              "TOTAL",
+              "Y40T44"
+            ],
+            "sex": [
+              "FEMALE",
+              "MALE",
+              "TOTAL"
+            ],
+            "cause_code": [
+              "0",
+              "1140"
+            ]
+          },
+          "first_year": 2000,
+          "last_year": 2023,
+          "areas": 183,
+          "rows": 52704,
+          "valid_estimates": 52704,
+          "missing_bounds": 52704
+        }
+      ],
+      "manifest": {
+        "path": "ghe_extended/manifest.json",
+        "sha256": "5c5db7e554a65e1ad443188db636c590f90e3fa29c4173695785bfb9e5e0aa85",
+        "bytes": 41971
+      }
+    },
+    "mcv2": {
+      "indicator": "MCV2",
+      "product": "WHO Global Health Observatory",
+      "series": [
+        {
+          "code": "MCV2",
+          "name": "Second-dose measles vaccine coverage",
+          "unit": "Percent",
+          "source_unit": "RATE_PER_100_N",
+          "denominator": "Children at nationally recommended age",
+          "dimensions": {},
+          "first_year": 2000,
+          "last_year": 2024,
+          "areas": 194,
+          "rows": 4831,
+          "value_missing": 0,
+          "lower_missing": 4831,
+          "upper_missing": 4831
+        }
+      ],
+      "manifest": {
+        "path": "mcv2/manifest.json",
+        "sha256": "e27ced552802ca5caa05ea44299cae5e52f6b5ec7f081c4e776c53e188ed1d1e",
+        "bytes": 35530
+      }
+    },
+    "neonatal": {
+      "indicator": "3.2.2",
+      "product": "United Nations Global SDG Indicators Database",
+      "series": [
+        {
+          "code": "SH_DYN_NMRT",
+          "name": "Neonatal mortality rate",
+          "unit": "Deaths per 1000 live births",
+          "source_unit": "PER_1000_LIVE_BIRTHS",
+          "denominator": "Live births",
+          "dimensions": {
+            "age": [
+              "<1M"
+            ],
+            "sex": [
+              "BOTHSEX"
+            ],
+            "dim_reporting_type": [
+              "G"
+            ],
+            "dim_location": [
+              "ALLAREA"
+            ]
+          },
+          "first_year": 2000,
+          "last_year": 2024,
+          "areas": 200,
+          "rows": 5000,
+          "value_missing": 0,
+          "lower_missing": 0,
+          "upper_missing": 0
+        },
+        {
+          "code": "SH_DYN_NMRTN",
+          "name": "Neonatal deaths",
+          "unit": "Deaths",
+          "source_unit": "NUMBER",
+          "denominator": null,
+          "dimensions": {
+            "age": [
+              "<1M"
+            ],
+            "sex": [
+              "BOTHSEX"
+            ],
+            "dim_reporting_type": [
+              "G"
+            ],
+            "dim_location": []
+          },
+          "first_year": 2000,
+          "last_year": 2024,
+          "areas": 200,
+          "rows": 5000,
+          "value_missing": 0,
+          "lower_missing": 0,
+          "upper_missing": 0
+        }
+      ],
+      "manifest": {
+        "path": "neonatal/manifest.json",
+        "sha256": "522f1bed4c1dceea91abe8e6d7e1cbb6eaa0800fa9f604881ba4c81bafd28513",
+        "bytes": 38822
+      }
+    },
+    "ghe_ihd": {
+      "indicator": "1130",
+      "product": "WHO Global Health Estimates",
+      "series": [
+        {
+          "code": "deaths",
+          "name": "Ischaemic heart disease deaths",
+          "unit": "Deaths",
+          "source_unit": "deaths",
+          "denominator": null,
+          "dimensions": {
+            "age": [
+              "TOTAL"
+            ],
+            "sex": [
+              "FEMALE",
+              "MALE",
+              "TOTAL"
+            ],
+            "cause_code": [
+              "1130"
+            ]
+          },
+          "first_year": 2000,
+          "last_year": 2023,
+          "areas": 183,
+          "rows": 13176,
+          "value_missing": 0,
+          "lower_missing": 0,
+          "upper_missing": 0
+        },
+        {
+          "code": "death_rate",
+          "name": "Ischaemic heart disease crude death rate",
+          "unit": "Deaths per 100000 population",
+          "source_unit": "per 100,000 population",
+          "denominator": "Population",
+          "dimensions": {
+            "age": [
+              "TOTAL"
+            ],
+            "sex": [
+              "FEMALE",
+              "MALE",
+              "TOTAL"
+            ],
+            "cause_code": [
+              "1130"
+            ]
+          },
+          "first_year": 2000,
+          "last_year": 2023,
+          "areas": 183,
+          "rows": 13176,
+          "value_missing": 0,
+          "lower_missing": 13176,
+          "upper_missing": 13176
+        }
+      ],
+      "manifest": {
+        "path": "ghe_ihd/manifest.json",
+        "sha256": "1017f4ad1cd177655328808dc77afae94a42be2c9699a409215899d37254dfa8",
+        "bytes": 36660
+      }
+    },
+    "life_expectancy": {
+      "indicator": "WHOSIS_000001",
+      "product": "WHO Global Health Observatory",
+      "series": [
+        {
+          "code": "WHOSIS_000001",
+          "name": "Life expectancy at birth",
+          "unit": "Years",
+          "source_unit": "AMOUNT_N",
+          "denominator": null,
+          "dimensions": {
+            "sex": [
+              "SEX_BTSX",
+              "SEX_FMLE",
+              "SEX_MLE"
+            ]
+          },
+          "first_year": 2000,
+          "last_year": 2021,
+          "areas": 185,
+          "rows": 12210,
+          "value_missing": 0,
+          "lower_missing": 20,
+          "upper_missing": 20
+        }
+      ],
+      "manifest": {
+        "path": "life_expectancy/manifest.json",
+        "sha256": "25d2b2348aadcf5474bd99c22157bd6106c15ec79b0e666bd26a680295ab8dab",
+        "bytes": 36648
+      }
+    },
+    "maternal": {
+      "indicator": "3.1.1",
+      "product": "United Nations Global SDG Indicators Database",
+      "series": [
+        {
+          "code": "SH_STA_MORT",
+          "name": "Maternal mortality ratio",
+          "unit": "Deaths per 100000 live births",
+          "source_unit": "PER_100000_LIVE_BIRTHS",
+          "denominator": "Live births",
+          "dimensions": {
+            "sex": [
+              "FEMALE"
+            ],
+            "dim_reporting_type": [
+              "G"
+            ]
+          },
+          "first_year": 2000,
+          "last_year": 2023,
+          "areas": 195,
+          "rows": 4680,
+          "value_missing": 0,
+          "lower_missing": 0,
+          "upper_missing": 0
+        }
+      ],
+      "manifest": {
+        "path": "maternal/manifest.json",
+        "sha256": "1b970e9fb6ca10f7ba90dbe22d0ef405b5cadf6a07398aa898a4bfabd2574f4a",
+        "bytes": 36883
+      }
+    },
+    "ghe_daly": {
+      "indicator": "1140",
+      "product": "WHO Global Health Estimates",
+      "series": [
+        {
+          "code": "daly",
+          "name": "Stroke disability-adjusted life years",
+          "unit": "Years of healthy life lost",
+          "source_unit": "years",
+          "denominator": null,
+          "dimensions": {
+            "age": [
+              "TOTAL"
+            ],
+            "sex": [
+              "FEMALE",
+              "MALE",
+              "TOTAL"
+            ],
+            "cause_code": [
+              "1140"
+            ]
+          },
+          "first_year": 2000,
+          "last_year": 2023,
+          "areas": 183,
+          "rows": 13176,
+          "value_missing": 0,
+          "lower_missing": 0,
+          "upper_missing": 0
+        }
+      ],
+      "manifest": {
+        "path": "ghe_daly/manifest.json",
+        "sha256": "2b753d2a267c8ec5084cafd2fa81c7d2450f3d77ea6ee0bd35fc2329a7f6c626",
+        "bytes": 35218
+      }
+    }
+  },
+  "baseline": {
+    "release": "0.8.0",
+    "data_commit": "b1c61e8901e9bb1d2bd4e20136b1804fc63b5ca0",
+    "parent_release": "0.9.0",
+    "carried_datasets": [
+      "tb",
+      "dtp3",
+      "sba",
+      "ghe",
+      "road",
+      "uhc",
+      "child",
+      "ghe_extended",
+      "mcv2",
+      "neonatal",
+      "ghe_ihd"
+    ]
+  },
+  "index": {
+    "published": {
+      "path": "index/published-series.csv",
+      "sha256": "adaee31b2a650b7c30d11492250403e3962e79c7b560892a0beaa7b38b42fa40",
+      "bytes": 3743
+    },
+    "gho": {
+      "path": "index/gho-indicators.csv",
+      "sha256": "95a548fafe869fd3015fe534dbd94f7ca05620145327e351f3776b60ed5ac2b8",
+      "bytes": 510112
+    },
+    "sdg": {
+      "path": "index/sdg-series.csv",
+      "sha256": "ce39e29311c0cda6925fe5b3064746f467af51c9d673ee09ef775cb0d64eff5d",
+      "bytes": 128299
+    },
+    "ghe_causes": {
+      "path": "index/ghe-causes.csv",
+      "sha256": "ca708e8355fd3f90a95599fab91106403fb70206219c77a6f9159a9c573d0fdf",
+      "bytes": 16831
+    },
+    "ghe_measures": {
+      "path": "index/ghe-measures.csv",
+      "sha256": "61d1509c1b9f48af084785be9a388bb64ca037a2f0a77427dcd7fbc234bd986d",
+      "bytes": 1057
+    },
+    "discovery": {
+      "gho_and_ghe_audit_date": "2026-11-24",
+      "sdg_retrieved_at": "2026-11-27T02:16:27Z",
+      "pending": "Discovery entries require availability checks. GHE causes and measures do not imply a full cross-product."
+    }
+  },
+  "workflow_run": "46220916954"
+}
