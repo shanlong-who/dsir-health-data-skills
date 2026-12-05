@@ -1,6 +1,14 @@
 # Publishing and reproducibility
 
-## Current local test candidate: 24 October 2026
+## DSIR Global Health Data submission candidate
+
+The [29 November 2026 release record](https://shanlong-who.github.io/dsir-health-data-skills/global-health-data-releases.html) identifies package 0.12.2, the retrieval skill tested in plugin 0.12.1, and data snapshot 0.12.0. The recorded submission status is awaiting maintainer confirmation.
+
+To reproduce a lookup, start with the [fixed Phase 12 catalog](https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/catalog.json) or its [search index](https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/search/index.json). Resolve paths against the catalog directory at the pinned commit. The dataset manifest identifies the area CSV and records its provenance. The [snapshot publication run](https://github.com/shanlong-who/dsir-health-data-skills/actions/runs/46223168017) and [regression run](https://github.com/shanlong-who/dsir-health-data-skills/actions/runs/46223877978) document the data checks.
+
+The build and validation instructions below apply to the earlier standalone API plugins.
+
+## Historical local test candidates — 24 October 2026
 
 Two additional, independent candidates are available in source: SDG
 `0.1.1-test.2` (source boundaries and presentation) and GHE `0.1.0-test.2`
