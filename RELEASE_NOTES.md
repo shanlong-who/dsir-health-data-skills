@@ -1,4 +1,14 @@
-# GHO Phase 1 repair — unreleased, 23 October 2026
+# Release notes
+
+## DSIR Global Health Data 0.12.2 — public submission candidate
+
+The [candidate record](https://shanlong-who.github.io/dsir-health-data-skills/global-health-data-releases.html) dated 29 November 2026 lists submission as awaiting maintainer confirmation. Version 0.12.2 updates the listing, includes the original DSIR cat icon and adds links to privacy, support and software terms. It uses the retrieval skill tested in plugin 0.12.1 and the fixed Phase 12 data snapshot 0.12.0.
+
+The snapshot contains 20 datasets, 324,451 rows and 3,798 country or area CSV files. The first Phase 12 batch adds GHO xMart PCV3 coverage, UN SDG 3.3.3 malaria incidence and UN SDG 3.7.2 adolescent birth rates by age group. See the [fixed catalog](https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/catalog.json) for published data and the [search index](https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/search/index.json) for directory coverage.
+
+## Historical standalone releases
+
+### GHO Phase 1 repair — unreleased, 23 October 2026
 
 The current source defaults to legacy, matching released DSIR 0.11.0 when its
 session option is unset. Select xMart explicitly with `--backend xmart`; no
@@ -25,7 +35,7 @@ baseline; no release ZIP, installed plugin or SDG implementation was changed.
 Historical pinned DSIR hashes and release evidence retain their original scope.
 The [Phase 2 assessment](PHASE2.md) contains recommendations only.
 
-# GHO listing and privacy update — 7 October 2026
+### GHO listing and privacy update — 7 October 2026
 
 Pre-release `v2026.10.07.1` contains GHO plugin 0.1.3. The subtitle is now
 `Find and download WHO GHO data` (30 characters), the category is `Data & Analytics`,
@@ -38,7 +48,7 @@ No API behavior, output contract or SDG files changed. The 0.1.2 assets and prio
 release remain intact. This listing update does not resolve the pending complete
 live retrieval or independent live parity checks documented below.
 
-# GHO xMart maintenance candidate — 7 October 2026
+### GHO xMart maintenance candidate — 7 October 2026
 
 Candidate collection: `v2026.10.07`. GHO plugin 0.1.2; GHO skill 0.1.1.
 Author and maintainer: Shanlong Ding (`shanlong-who`).
