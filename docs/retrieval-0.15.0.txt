@@ -1,0 +1,138 @@
+# Retrieve the 14 source-only entries with R
+
+These examples query public services. No data are downloaded when the skill is installed.
+Use the CRAN build of DSIR 1.0.0 with release support or a compatible version.
+Load the package once. Use only public inputs. Check dsir_metadata(x) for successful, complete retrieval before interpretation.
+Viet Nam is the example. Replace VNM with the ISO3 code for WHO queries or 704 with the UN M49 code for SDG queries.
+Estimates can change. Check the edition, year, units, uncertainty limits and strata in the returned records.
+
+```r
+library(DSIR)
+```
+
+## tb | WHO programme TB incidence
+
+Source https://github.com/GTB-TME/gtbreport2026
+
+```r
+x <- gho_data("MDG_0000000020", spatial_type = "country", area = "VNM", backend = "release", release = "gtb-2026", clean = FALSE)
+dsir_metadata(x)
+```
+
+## sba | Skilled birth attendance
+
+Source https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.1.2&pageSize=5000
+
+```r
+x <- sdg_data("3.1.2", area = "704", page_size = 400L, keep_dimensions = TRUE, keep_metadata = TRUE)
+dsir_metadata(x)
+```
+
+## ghe | All-cause deaths by sex
+
+Source https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates
+
+```r
+x <- ghe_data(area = "VNM", year = 2023L, sex = c("TOTAL", "FEMALE", "MALE"), age = "TOTAL", cause = 0L, measure = "deaths", clean = FALSE)
+dsir_metadata(x)
+```
+
+## road | Road traffic deaths and rates
+
+Source https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.6.1&pageSize=5000
+
+```r
+x <- sdg_data("3.6.1", area = "704", page_size = 400L, keep_dimensions = TRUE, keep_metadata = TRUE)
+dsir_metadata(x)
+```
+
+## child | Infant and under-five deaths and rates
+
+Source https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.2.1&pageSize=5000
+
+```r
+x <- sdg_data("3.2.1", area = "704", page_size = 400L, keep_dimensions = TRUE, keep_metadata = TRUE)
+dsir_metadata(x)
+```
+
+## ghe_extended | All-cause and stroke mortality by age and sex
+
+Source https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates
+
+```r
+x <- ghe_data(area = "VNM", year = 2023L, sex = c("TOTAL", "FEMALE", "MALE"), age = c("TOTAL", "Y40T44"), cause = c(0L, 1140L), measure = c("deaths", "death_rate"), clean = FALSE)
+dsir_metadata(x)
+```
+
+## neonatal | Neonatal deaths and rates
+
+Source https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.2.2&pageSize=5000
+
+```r
+x <- sdg_data("3.2.2", area = "704", page_size = 400L, keep_dimensions = TRUE, keep_metadata = TRUE)
+dsir_metadata(x)
+```
+
+## ghe_ihd | Ischaemic heart disease deaths and rates
+
+Source https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates
+
+```r
+x <- ghe_data(area = "VNM", year = 2023L, sex = c("TOTAL", "FEMALE", "MALE"), age = "TOTAL", cause = 1130L, measure = c("deaths", "death_rate"), clean = FALSE)
+dsir_metadata(x)
+```
+
+## maternal | Maternal mortality ratio
+
+Source https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.1.1&pageSize=5000
+
+```r
+x <- sdg_data("3.1.1", area = "704", page_size = 400L, keep_dimensions = TRUE, keep_metadata = TRUE)
+dsir_metadata(x)
+```
+
+## ghe_daly | Stroke disability-adjusted life years
+
+Source https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates
+
+```r
+x <- ghe_data(area = "VNM", year = 2023L, sex = c("TOTAL", "FEMALE", "MALE"), age = "TOTAL", cause = 1140L, measure = "daly", clean = FALSE)
+dsir_metadata(x)
+```
+
+## sdg_tb | UN SDG TB incidence
+
+Source https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.2&pageSize=5000
+
+```r
+x <- sdg_data("3.3.2", area = "704", page_size = 400L, keep_dimensions = TRUE, keep_metadata = TRUE)
+dsir_metadata(x)
+```
+
+## ghe_diabetes | Diabetes deaths and rates
+
+Source https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates
+
+```r
+x <- ghe_data(area = "VNM", year = 2023L, sex = c("TOTAL", "FEMALE", "MALE"), age = "TOTAL", cause = 800L, measure = c("deaths", "death_rate"), clean = FALSE)
+dsir_metadata(x)
+```
+
+## sdg_malaria | Malaria incidence
+
+Source https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.3.3&pageSize=5000
+
+```r
+x <- sdg_data("3.3.3", area = "704", page_size = 400L, keep_dimensions = TRUE, keep_metadata = TRUE)
+dsir_metadata(x)
+```
+
+## sdg_adolescent_births | Adolescent birth rate
+
+Source https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/Indicator/Data?indicator=3.7.2&pageSize=5000
+
+```r
+x <- sdg_data("3.7.2", area = "704", page_size = 400L, keep_dimensions = TRUE, keep_metadata = TRUE)
+dsir_metadata(x)
+```
+

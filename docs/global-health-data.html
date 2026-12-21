@@ -2,18 +2,94 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Search public health indicator catalogs and download verified country and area snapshots with source details.">
-  <title>DSIR Global Health Data</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Download public CSV files, verify AI answers against a country record, and read the same data in R.">
+  <title>Quick start · DSIR Global Health Data</title>
+  <link rel="icon" type="image/png" sizes="48x48" href="dsir-favicon.png">
+  <link rel="stylesheet" href="global-health.css">
+  <link rel="alternate" hreflang="zh-Hans" href="zh/global-health-data.html">
 </head>
-<body><main>
-  <nav aria-label="Project"><a href="index.html">DSIR Health Data Skills</a></nav>
-  <h1>DSIR Global Health Data</h1>
-  <p>Search the WHO Global Health Observatory, the UN SDG Global Database, and WHO Global Health Estimates. Download original CSV files for verified country and area series, with dates, units, uncertainty bounds when reported, and links to the source records.</p>
-  <p>Shanlong Ding maintains the plugin and publishes dated snapshots built with the DSIR R package. Published observations cover selected series, countries and areas, years, and population groups. The catalog identifies the availability of each series.</p>
-  <p><a href="global-health-data-releases.html">0.12.2 submission candidate and release notes</a> · <a href="privacy-global-health-data.html">Privacy policy</a> · <a href="terms-global-health-data.html">Software and data terms</a></p>
-  <h2 id="support">Support</h2>
-  <p>Use <a href="https://github.com/shanlong-who/dsir-health-data-skills/issues">GitHub Issues</a> for questions and bug reports. Include the relevant data source, series code, and snapshot date where you can. Issues are public. Keep personal information and credentials out of your report.</p>
-</main></body>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="dsir-cat.png" alt="" width="48" height="48">DSIR</a>
+    <nav aria-label="Global health data">
+      <a href="global-health-files.html">Data files</a>
+      <a aria-current="page" href="global-health-data.html">Quick start</a>
+      <a href="global-health-data-releases.html">Releases</a>
+      <a class="language" href="zh/global-health-data.html" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <article class="prose">
+    <p class="tag">DSIR Global Health Data</p>
+    <h1>Quick start</h1>
+    <p class="lead">Query the included data in chat or check an archived file in a spreadsheet and R.</p>
+    <nav class="actions" aria-label="Quick start topics">
+      <a href="#install">Install</a><a href="#example">Archive example</a><a href="#r">R</a><a href="#support">Support</a>
+    </nav>
+    <section id="install">
+      <h2>Use DSIR Global Health Data 0.15.0</h2>
+      <p><img src="dsir-badge.png" width="96" height="96" alt="DSIR hexagonal badge with a sleeping cat"></p>
+      <p>The directory has 20 entries. Six include data for life expectancy, healthy life expectancy, UHC service coverage, PCV3, DTP3 and MCV2. They contain 41,083 records in total. The other 14 entries give official sources and R examples. Running an example contacts the provider and can return a newer edition.</p>
+      <h3>ChatGPT</h3>
+      <p><a class="button" href="https://chatgpt.com/plugins/plugins_6b0bb06d452c819187bf98e776560a22">Open in ChatGPT ↗</a></p>
+      <p>Add the plugin and select DSIR Global Health Data in a new chat. Check for version 0.15.0. The six included datasets need no separate upload.</p>
+      <h3>Microsoft 365 Copilot · Claude</h3>
+      <p>Both packages are undergoing separate installation tests. Available features depend on account and organization settings.</p>
+      <h3>Try it with a missing year and a recorded zero</h3>
+      <blockquote>Use only the bundled data. Compare second-dose measles vaccination (MCV2) in Lao PDR in 2015, 2017 and 2024. Cite the edition and export the original matching rows. Leave missing years out of the export.</blockquote>
+      <p>In the WUENIC 2025 revision, 2015 has no record, 2017 is 0% and 2024 is 54%. <a href="global-health-data-releases.html#compare">Compare source editions →</a></p>
+    </section>
+    <section id="example">
+      <p class="tag">Archive 0.12.0 · Separate CSV example</p>
+      <h2>What was malaria incidence in Viet Nam in 2024?</h2>
+      <ol>
+        <li>Open the <a href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/sdg_malaria/areas/VNM.csv">Viet Nam CSV</a>. Save it as <code>VNM.csv</code> if your browser shows plain text.</li>
+        <li>Filter <code>series_code</code> to <code>SH_STA_MALR</code> and <code>year</code> to <code>2024</code>. Read <code>audit_unit</code> alongside the estimate.</li>
+        <li>In a chat that can read files, attach this public CSV and ask the question below. No plugin is needed.</li>
+      </ol>
+      <blockquote>Using only the attached CSV, report malaria incidence in Viet Nam in 2024. Include the series code, unit, denominator and both reported limits. Identify the row you used.</blockquote>
+      <p><strong>Check your answer.</strong> The estimate is 0.00321 cases per 1,000 people at risk. The file gives 0.00321 for both limits. Keep those values as reported. Applying this rate to the entire national population could give a misleading count.</p>
+      <p>Record the source as UN SDG 3.3.3, series SH_STA_MALR, Viet Nam, 2024, DSIR snapshot 0.12.0. The <a href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/sdg_malaria/manifest.json">manifest</a> records the acquisition time and file checksum. The <a href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/sdg_malaria/provenance.json">source record</a> documents the request.</p>
+      <p><a href="global-health-files.html">Find another country or indicator →</a></p>
+    </section>
+    <section id="r">
+      <h2>Read the same fixed file in R</h2>
+      <p>Run the example with internet access. The checks stop if the requested row is missing or has an unexpected value.</p>
+      <pre><code>root &lt;- paste0(
+  "https://raw.githubusercontent.com/",
+  "shanlong-who/dsir-health-data-skills/",
+  "d13110b597a6343614c61da83573e38ba1e60da9/",
+  "snapshots/phase12/"
+)
+vnm &lt;- read.csv(paste0(root, "sdg_malaria/areas/VNM.csv"))
+result &lt;- subset(vnm, area_code == "VNM" &amp;
+  year == 2024 &amp; series_code == "SH_STA_MALR")
+stopifnot(nrow(result) == 1L, result$estimate == 0.00321)
+print(result)</code></pre>
+      <p>For a new request, use the <a href="https://shanlong-who.github.io/DSIR/">DSIR R package</a>. Consult the <a href="https://shanlong-who.github.io/DSIR/articles/ghe-xmart.html">provider and release guide</a> before comparing a fresh result with a fixed snapshot.</p>
+    </section>
+    <section id="support">
+      <h2>Support</h2>
+      <p>Report a problem in <a href="https://github.com/shanlong-who/dsir-health-data-skills/issues">GitHub Issues</a>. Include the snapshot version, source, series, country or area, year and any filters. Issues are public. Share only the minimum public information needed to reproduce the problem.</p>
+      <p><a href="global-health-data-releases.html">Version history</a> · <a href="terms-global-health-data.html">Data reuse terms</a></p>
+    </section>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p>DSIR Global Health Data · Maintained by Shanlong Ding</p>
+    <nav aria-label="More information">
+      <a href="global-health-data.html#support">Support</a>
+      <a href="privacy-global-health-data.html">Privacy</a>
+      <a href="terms-global-health-data.html">Terms</a>
+      <a href="https://github.com/shanlong-who/dsir-health-data-skills">GitHub</a>
+      <a href="https://shanlong-who.github.io/DSIR/">DSIR for R</a>
+    </nav>
+  </div>
+</footer>
+</body>
 </html>

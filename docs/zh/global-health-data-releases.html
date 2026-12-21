@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="了解技能 0.15.0 的内置数据和历史快照 0.12.0 的区别。">
+  <title>版本说明 · DSIR 全球卫生数据</title>
+  <link rel="icon" type="image/png" sizes="48x48" href="../dsir-favicon.png">
+  <link rel="stylesheet" href="../global-health.css">
+  <link rel="alternate" hreflang="en" href="../global-health-data-releases.html">
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="../dsir-cat.png" alt="" width="48" height="48">DSIR</a>
+    <nav aria-label="全球卫生数据">
+      <a href="global-health-files.html">数据文件</a>
+      <a href="global-health-data.html">快速入门</a>
+      <a aria-current="page" href="global-health-data-releases.html">版本说明</a>
+      <a class="language" href="../global-health-data-releases.html" lang="en" hreflang="en">English</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <article class="prose">
+    <p class="tag">DSIR 全球卫生数据</p>
+    <h1>版本说明</h1>
+    <p class="lead">插件版本标识软件，快照版本标识数据。报告数值时，请注明所用快照和原始数据提供方。</p>
+    <section>
+      <p class="tag">当前版本 · 2026 年 12 月 21 日</p>
+      <h2>0.15.0 · DSIR Global Health Data</h2>
+      <p>ChatGPT 插件 0.15.0 已发布，取代 0.12.2。使用 R 包 DSIR 1.0.0 整理的数据涵盖 20 个入口。其中 6 个内置 41,083 行记录，其余 14 个提供官方来源和 R 获取方法。</p>
+      <p><a href="global-health-data.html#install">安装与使用</a> · <a href="../sources-0.15.0.txt">数据来源和使用条款（英文）</a> · <a href="../retrieval-0.15.0.txt">14 个 R 示例</a></p>
+    </section>
+    <section>
+      <p class="tag">公开数据 · 2026 年 11 月 29 日</p>
+      <h2>0.12.0 · 固定快照</h2>
+      <p><a href="global-health-files.html">公开 CSV 文件</a>覆盖 20 个数据集，共 3,798 个文件、324,451 行记录。当时的 R 包 DSIR 0.15.0 于 11 月 24 日至 29 日获取这些数据，涵盖 PCV3 接种率、疟疾发病率和分年龄组的青少年生育率等指标。</p>
+      <p>部分记录会在不同数据集中重复出现。例如，全年龄组全死因死亡人数同时收录在扩展死亡数据集里，汇总时只能计入一次。各来源覆盖的年份、年龄组和性别分组可能不同。</p>
+      <p>搜索索引涵盖 WHO 全球卫生观察站（GHO）的两种数据接口、联合国可持续发展目标（SDG）的指标与序列，以及 WHO 全球卫生估计（GHE）的死因和测量指标。目录中的条目可能尚待核实。报告数值前请查看数据清单和实际 CSV 文件。读取不完整时，无法据此判断是否有观测记录。</p>
+      <p><a href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/catalog.json">固定数据目录</a> · <a href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/search/index.json">搜索索引</a> · <a href="https://github.com/shanlong-who/dsir-health-data-skills/actions/runs/46223168017">发布运行记录</a> · <a href="https://github.com/shanlong-who/dsir-health-data-skills/actions/runs/46223877978">回归测试记录</a></p>
+    </section>
+    <section id="compare">
+      <h2>0.13.0 · 技能内置数据的来源快照</h2>
+      <p>技能仅内置该快照的六个数据集。DTP3 和 MCV2 采用 WHO 和 UNICEF 的 WUENIC 2025 修订版。本站历史 CSV 文件仍保留 0.12.0 当时的版本。</p>
+      <h3>为什么同一年的估计值会不同？</h3>
+      <p>以老挝第二剂含麻疹成分疫苗（MCV2）接种率为例，不同来源或不同版次的历史估计值可能存在差异。早期文件记录的零值应当保留，另一来源没有记录的年份则应留空。</p>
+      <table aria-label="老挝 MCV2 接种率在两个数据版本中的差异">
+        <thead><tr><th scope="col">年份</th><th scope="col">GHO xMart<br>0.12.0</th><th scope="col">WUENIC 2025<br>0.13.0</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">2015</th><td>0%</td><td>无记录</td></tr>
+          <tr><th scope="row">2022</th><td>57%</td><td>49%</td></tr>
+          <tr><th scope="row">2023</th><td>69%</td><td>59%</td></tr>
+          <tr><th scope="row">2024</th><td>66%</td><td>54%</td></tr>
+          <tr><th scope="row">2025</th><td>超出年份范围</td><td>58%</td></tr>
+        </tbody>
+      </table>
+      <p>你可以对照 <a href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/mcv2/areas/LAO.csv">GHO 固定 CSV</a> 和 <a href="https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/UNICEF,IMMUNISATION,1.0/LAO.IM_MCV2.?format=csv&amp;startPeriod=2015&amp;endPeriod=2025">UNICEF 数据序列</a>。UNICEF 接口返回的数据可能更新，使用前请核对版本。</p>
+    </section>
+    <section>
+      <h2>早期独立工具</h2>
+      <p><a href="../legacy-gho.html">10 月的 GHO 页面</a>、<a href="../candidates.html">独立插件候选版</a>和<a href="https://github.com/shanlong-who/dsir-health-data-skills/releases">历史下载页</a>均提供英文说明，其中的安装步骤仅适用于相应版本。</p>
+    </section>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p>DSIR 全球卫生数据 · 由 Shanlong Ding 维护</p>
+    <nav aria-label="更多信息">
+      <a href="global-health-data.html#support">帮助</a>
+      <a href="privacy-global-health-data.html">隐私政策</a>
+      <a href="terms-global-health-data.html">使用条款</a>
+      <a href="https://github.com/shanlong-who/dsir-health-data-skills">GitHub</a>
+      <a href="https://shanlong-who.github.io/DSIR/">DSIR R 包</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

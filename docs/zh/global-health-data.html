@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="下载公开 CSV 文件，核对 AI 的回答，并在 R 中读取同一份数据。">
+  <title>快速入门 · DSIR 全球卫生数据</title>
+  <link rel="icon" type="image/png" sizes="48x48" href="../dsir-favicon.png">
+  <link rel="stylesheet" href="../global-health.css">
+  <link rel="alternate" hreflang="en" href="../global-health-data.html">
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="../dsir-cat.png" alt="" width="48" height="48">DSIR</a>
+    <nav aria-label="全球卫生数据">
+      <a href="global-health-files.html">数据文件</a>
+      <a aria-current="page" href="global-health-data.html">快速入门</a>
+      <a href="global-health-data-releases.html">版本说明</a>
+      <a class="language" href="../global-health-data.html" lang="en" hreflang="en">English</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <article class="prose">
+    <p class="tag">DSIR 全球卫生数据</p>
+    <h1>快速入门</h1>
+    <p class="lead">在对话中查询内置数据，或用电子表格和 R 核对历史文件。</p>
+    <nav class="actions" aria-label="本页内容">
+      <a href="#install">安装与使用</a><a href="#example">历史文件示例</a><a href="#r">R</a><a href="#support">获取帮助</a>
+    </nav>
+    <section id="install">
+      <h2>使用 DSIR 全球卫生数据 0.15.0</h2>
+      <p><img src="../dsir-badge.png" width="96" height="96" alt="DSIR 六边形睡猫徽标"></p>
+      <p>目录保留 20 个入口。预期寿命、健康预期寿命、全民健康覆盖服务指数、PCV3、DTP3 和 MCV2 共 6 张表内置 41,083 行数据。其余 14 个入口提供官方来源和 R 示例。运行示例会连接数据提供方，可能返回更新的版次。</p>
+      <h3>ChatGPT</h3>
+      <p><a class="button" href="https://chatgpt.com/plugins/plugins_6b0bb06d452c819187bf98e776560a22">在 ChatGPT 中打开 ↗</a></p>
+      <p>添加插件后，在新对话中选择 DSIR Global Health Data。确认版本为 0.15.0。使用内置数据无需另外上传文件。</p>
+      <h3>Microsoft 365 Copilot · Claude</h3>
+      <p>两个平台的安装包正在分别验证。可用功能取决于账户和组织设置。</p>
+      <h3>试一试：无记录与零值</h3>
+      <blockquote>请只用内置数据，比较老挝 2015、2017 和 2024 年第二剂含麻疹成分疫苗（MCV2）接种率。注明来源版次，导出匹配的原始记录，缺失年份不要补零。</blockquote>
+      <p>WUENIC 2025 修订版中，2015 年没有记录，2017 年为 0%，2024 年为 54%。 <a href="global-health-data-releases.html#compare">比较不同来源 →</a></p>
+    </section>
+    <section id="example">
+      <p class="tag">历史快照 0.12.0 · 使用单独的 CSV</p>
+      <h2>2024 年越南的疟疾发病率是多少？</h2>
+      <ol>
+        <li>打开<a href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/sdg_malaria/areas/VNM.csv">越南数据文件</a>。如果浏览器显示纯文本，请将它另存为 <code>VNM.csv</code>。</li>
+        <li>筛选 <code>series_code</code> 为 <code>SH_STA_MALR</code>、<code>year</code> 为 <code>2024</code> 的记录。查看估计值时，注意 <code>audit_unit</code> 列的单位。</li>
+        <li>在支持文件读取的 AI 对话中附上这份公开 CSV，输入下面的问题。这一步不需要插件。</li>
+      </ol>
+      <blockquote>请仅根据所附 CSV 文件，说明 2024 年越南的疟疾发病率。请给出序列代码、单位、分母、上下限，并指出你使用的是哪一行记录。</blockquote>
+      <p><strong>核对结果。</strong>每 1,000 名疟疾风险人群中，新发病例数估计为 0.00321 例。文件中的上下限均为 0.00321，应保留原值。如果直接用全国总人口推算病例数，结果可能失真。</p>
+      <p>引用时请注明联合国可持续发展目标指标 3.3.3、序列 SH_STA_MALR、越南、2024 年以及 DSIR 快照 0.12.0。<a href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/sdg_malaria/manifest.json">数据清单</a>列出了获取时间和文件校验值，<a href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/sdg_malaria/provenance.json">来源记录</a>保留了查询信息。</p>
+      <p><a href="global-health-files.html">换一个国家或指标 →</a></p>
+    </section>
+    <section id="r">
+      <h2>用 R 读取同一份固定数据</h2>
+      <p>联网运行下面的示例。如果没有找到唯一的目标记录，或数值与预期不符，代码会停止运行。</p>
+      <pre><code>root &lt;- paste0(
+  "https://raw.githubusercontent.com/",
+  "shanlong-who/dsir-health-data-skills/",
+  "d13110b597a6343614c61da83573e38ba1e60da9/",
+  "snapshots/phase12/"
+)
+vnm &lt;- read.csv(paste0(root, "sdg_malaria/areas/VNM.csv"))
+result &lt;- subset(vnm, area_code == "VNM" &amp;
+  year == 2024 &amp; series_code == "SH_STA_MALR")
+stopifnot(nrow(result) == 1L, result$estimate == 0.00321)
+print(result)</code></pre>
+      <p>如需重新查询，可使用 <a href="https://shanlong-who.github.io/DSIR/">DSIR R 包</a>。比较新结果与固定快照之前，先阅读<a href="https://shanlong-who.github.io/DSIR/articles/ghe-xmart.html">数据来源和版本选择指南（英文）</a>。</p>
+    </section>
+    <section id="support">
+      <h2>获取帮助</h2>
+      <p>可通过 <a href="https://github.com/shanlong-who/dsir-health-data-skills/issues">GitHub Issues</a> 反馈问题。请注明快照版本、来源、序列、国家或地区、年份和筛选条件。反馈内容公开可见，仅提供复现问题所需的最少公开信息。</p>
+      <p><a href="global-health-data-releases.html">版本说明</a> · <a href="terms-global-health-data.html">数据使用条款</a></p>
+    </section>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p>DSIR 全球卫生数据 · 由 Shanlong Ding 维护</p>
+    <nav aria-label="更多信息">
+      <a href="global-health-data.html#support">帮助</a>
+      <a href="privacy-global-health-data.html">隐私政策</a>
+      <a href="terms-global-health-data.html">使用条款</a>
+      <a href="https://github.com/shanlong-who/dsir-health-data-skills">GitHub</a>
+      <a href="https://shanlong-who.github.io/DSIR/">DSIR R 包</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

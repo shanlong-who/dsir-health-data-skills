@@ -2,20 +2,79 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="DSIR Global Health Data release notes and the fixed Phase 12 data snapshot.">
-  <title>Release Notes | DSIR Global Health Data</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Compare skill 0.15.0 and its included data with the 0.12.0 CSV archive.">
+  <title>Releases · DSIR Global Health Data</title>
+  <link rel="icon" type="image/png" sizes="48x48" href="dsir-favicon.png">
+  <link rel="stylesheet" href="global-health.css">
+  <link rel="alternate" hreflang="zh-Hans" href="zh/global-health-data-releases.html">
 </head>
-<body><main>
-  <nav aria-label="Project"><a href="global-health-data.html">DSIR Global Health Data</a></nav>
-  <h1>Release Notes</h1>
-  <h2>0.12.2 public submission candidate</h2>
-  <p class="meta">Prepared 29 November 2026 · Awaiting maintainer confirmation before submission</p>
-  <p>The candidate uses the skill tested in Phase 12 plugin version 0.12.1 and the fixed Phase 12 data snapshot version 0.12.0. This package update adds the DSIR Global Health Data listing, the original DSIR cat icon, and links for privacy, support and software terms.</p>
-  <h2>Phase 12 data snapshot 0.12.0</h2>
-  <p>The searchable catalog covers both GHO backends, UN SDG indicators and series, and GHE causes and measures. It identifies published data, pending verification, verified queries with no observations, and retrieval failures. Verified observations are available in 20 datasets with 324,451 rows and 3,798 country or area CSV files.</p>
-  <p>The first Phase 12 batch adds GHO xMart PCV3 vaccine coverage, UN SDG 3.3.3 malaria incidence, and UN SDG 3.7.2 adolescent birth rates with age groups retained.</p>
-  <p><a href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/catalog.json">Fixed data catalog</a> · <a href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/search/index.json">Search index</a> · <a href="https://github.com/shanlong-who/dsir-health-data-skills/actions/runs/46223168017">Publication run</a> · <a href="https://github.com/shanlong-who/dsir-health-data-skills/actions/runs/46223877978">Regression run</a></p>
-</main></body>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="dsir-cat.png" alt="" width="48" height="48">DSIR</a>
+    <nav aria-label="Global health data">
+      <a href="global-health-files.html">Data files</a>
+      <a href="global-health-data.html">Quick start</a>
+      <a aria-current="page" href="global-health-data-releases.html">Releases</a>
+      <a class="language" href="zh/global-health-data-releases.html" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <article class="prose">
+    <p class="tag">DSIR Global Health Data</p>
+    <h1>Releases</h1>
+    <p class="lead">A plugin version identifies the software. A snapshot version identifies the data. Cite the snapshot and the original provider when you report a value.</p>
+    <section>
+      <p class="tag">Current release · 21 December 2026</p>
+      <h2>0.15.0 · DSIR Global Health Data</h2>
+      <p>ChatGPT plugin 0.15.0 replaces 0.12.2. Prepared with the DSIR 1.0.0 R package, the catalog includes 20 entries. Six contain 41,083 records in total. The other 14 include source links and R examples.</p>
+      <p><a href="global-health-data.html#install">Installation guide</a> · <a href="sources-0.15.0.txt">Sources and reuse</a> · <a href="retrieval-0.15.0.txt">14 R examples</a></p>
+    </section>
+    <section>
+      <p class="tag">Public data · 29 November 2026</p>
+      <h2>0.12.0 · Fixed snapshot</h2>
+      <p>The <a href="global-health-files.html">public CSV collection</a> contains 20 datasets, 3,798 files and 324,451 stored rows. Version 0.15.0 of the DSIR R package retrieved the source data on 24–29 November. The snapshot includes PCV3, malaria incidence and adolescent birth rates by age.</p>
+      <p>Some rows overlap. For example, all-age, all-cause death counts also appear in the extended mortality dataset. Use one copy when aggregating. Years, age groups and sex categories vary by source.</p>
+      <p>The search index includes both GHO backends, UN SDG indicators and series, and WHO GHE causes and measures. A directory entry may be awaiting verification. Check the manifest and actual CSV before reporting a value. An incomplete retrieval cannot establish that no observations exist.</p>
+      <p><a href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/catalog.json">Fixed data catalog</a> · <a href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/search/index.json">Search index</a> · <a href="https://github.com/shanlong-who/dsir-health-data-skills/actions/runs/46223168017">Publication run</a> · <a href="https://github.com/shanlong-who/dsir-health-data-skills/actions/runs/46223877978">Regression run</a></p>
+    </section>
+    <section id="compare">
+      <h2>0.13.0 · Source snapshot for the included data</h2>
+      <p>The skill includes six datasets from this snapshot. DTP3 and MCV2 use the WHO/UNICEF WUENIC 2025 revision. The CSV archive preserves the earlier 0.12.0 editions.</p>
+      <h3>Why a historical value can change</h3>
+      <p>MCV2 coverage in Lao PDR differs across the two sources. The zero in the earlier file is a recorded value. A missing row in the other source cannot be filled with that zero.</p>
+      <table aria-label="Lao PDR second-dose measles vaccine coverage by source">
+        <thead><tr><th scope="col">Year</th><th scope="col">GHO xMart<br>0.12.0</th><th scope="col">WUENIC 2025<br>0.13.0</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">2015</th><td>0%</td><td>No row</td></tr>
+          <tr><th scope="row">2022</th><td>57%</td><td>49%</td></tr>
+          <tr><th scope="row">2023</th><td>69%</td><td>59%</td></tr>
+          <tr><th scope="row">2024</th><td>66%</td><td>54%</td></tr>
+          <tr><th scope="row">2025</th><td>Outside range</td><td>58%</td></tr>
+        </tbody>
+      </table>
+      <p>Compare the <a href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/mcv2/areas/LAO.csv">fixed GHO CSV</a> with the <a href="https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/UNICEF,IMMUNISATION,1.0/LAO.IM_MCV2.?format=csv&amp;startPeriod=2015&amp;endPeriod=2025">UNICEF series</a>. The UNICEF API may change. Check the edition before using the comparison.</p>
+    </section>
+    <section>
+      <h2>Earlier standalone tools</h2>
+      <p>The <a href="legacy-gho.html">October GHO page</a>, <a href="candidates.html">standalone candidates</a> and <a href="https://github.com/shanlong-who/dsir-health-data-skills/releases">older downloads</a> describe earlier products. Their installation steps apply only to those versions.</p>
+    </section>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <p>DSIR Global Health Data · Maintained by Shanlong Ding</p>
+    <nav aria-label="More information">
+      <a href="global-health-data.html#support">Support</a>
+      <a href="privacy-global-health-data.html">Privacy</a>
+      <a href="terms-global-health-data.html">Terms</a>
+      <a href="https://github.com/shanlong-who/dsir-health-data-skills">GitHub</a>
+      <a href="https://shanlong-who.github.io/DSIR/">DSIR for R</a>
+    </nav>
+  </div>
+</footer>
+</body>
 </html>

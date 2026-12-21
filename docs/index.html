@@ -2,21 +2,80 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="DSIR GHO Health Data Skill: find WHO public health indicators and export source-backed data.">
-  <title>DSIR GHO Health Data Skill</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore 20 global health datasets. Open country CSV files, check source details and try a question with AI.">
+  <title>DSIR Global Health Data</title>
+  <link rel="icon" type="image/png" sizes="48x48" href="dsir-favicon.png">
+  <link rel="stylesheet" href="global-health.css">
+  <link rel="alternate" hreflang="zh-Hans" href="zh/index.html">
 </head>
-<body><main>
-  <h1>DSIR GHO Health Data Skill</h1>
-  <p><a href="global-health-data.html">DSIR Global Health Data</a> brings together the WHO GHO, UN SDG and WHO GHE catalogs and verified data snapshots.</p>
-  <p>Find WHO Global Health Observatory indicators, filter public observations by location, year and named dimensions, and export CSV and JSON with source details.</p>
-  <p>Maintained by Shanlong Ding. This is an independently maintained data tool, not an official WHO or OpenAI service. It provides public health statistics, not clinical advice.</p>
-  <h2>October 2026 GHO maintenance candidate</h2>
-  <p>Plugin 0.1.3 uses the GHO skill 0.1.1, aligned to DSIR 0.11.0 public xMart. Offline tests and common-input parity passed. Complete live retrieval and independent live parity remain unverified after WHO requests redirected to its sorry page on 7 October 2026. Requests that fail are reported as failures; no observations are invented.</p>
-  <p>The plugin requires Python 3.10+ and permitted HTTPS access in the host runtime. It has no maintainer-hosted backend.</p>
-  <p><a href="privacy.html">Privacy policy</a> · <a href="https://github.com/shanlong-who/dsir-health-data-skills">Source repository</a> · <a href="https://github.com/shanlong-who/dsir-health-data-skills/releases">Downloads and release notes</a></p>
-  <h2>Support</h2>
-  <p>Report questions or problems through <a href="https://github.com/shanlong-who/dsir-health-data-skills/issues">GitHub Issues</a>. Issues are public: do not include patient information, private files, passwords or access tokens.</p>
-</main></body>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="dsir-cat.png" alt="" width="48" height="48">DSIR</a>
+    <nav aria-label="Global health data">
+      <a href="global-health-files.html">Data files</a>
+      <a href="global-health-data.html">Quick start</a>
+      <a href="global-health-data-releases.html">Releases</a>
+      <a class="language" href="zh/index.html" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <section class="hero">
+    <div>
+      <p class="tag">ChatGPT plugin 0.15.0 · 21 December 2026</p>
+      <h1>DSIR Global<br> Health Data</h1>
+      <p class="lead">Explore 20 global health datasets. Read six directly in chat and get official sources and R code for the other 14.</p>
+      <p class="actions"><a class="button" href="https://chatgpt.com/plugins/plugins_6b0bb06d452c819187bf98e776560a22">Open in ChatGPT <span aria-hidden="true">↗</span></a>
+        <a href="global-health-data.html#install">Installation guide</a></p>
+    </div>
+    <figure>
+      <figcaption><span class="tag">Archive 0.12.0 · Viet Nam · UN SDG 3.3.3</span>
+        <strong>Malaria incidence</strong>Cases per 1,000 people at risk</figcaption>
+      <img class="plot" src="malaria-vnm.svg" width="480" height="224" alt="Malaria incidence in Viet Nam fell from 3.54218 in 2000 to 0.00321 in 2024. The vertical axis is logarithmic.">
+      <div class="caption"><span>Log scale · 2000–2024</span>
+        <a href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/sdg_malaria/areas/VNM.csv">Open CSV <span aria-hidden="true">↗</span></a></div>
+    </figure>
+  </section>
+  <section class="routes" aria-label="Ways to use the data">
+    <article>
+      <p class="tag">01 / Explore</p>
+      <h2>Open a country file</h2>
+      <p>Choose a dataset and a place. Open a CSV in a spreadsheet. No plugin or R setup needed.</p>
+      <a href="global-health-files.html">Browse country files →</a>
+    </article>
+    <article>
+      <p class="tag">02 / Verify</p>
+      <h2>Check an AI answer</h2>
+      <p>Ask about the Philippines or Viet Nam. Compare the answer with the source row and its reported limits.</p>
+      <a href="global-health-data.html#example">Try a worked example →</a>
+    </article>
+    <article>
+      <p class="tag">03 / Reproduce</p>
+      <h2>Work in R</h2>
+      <p>Read the same fixed file in R or use the DSIR package to request another source edition.</p>
+      <a href="global-health-data.html#r">See the R example →</a>
+    </article>
+  </section>
+  <aside class="notice">
+    <h2>Which version am I using?</h2>
+    <p>Skill 0.15.0 includes 41,083 records from snapshot 0.13.0. The country archive preserves 3,798 CSVs with 324,451 rows from snapshot 0.12.0. Cite the source and edition you used.</p>
+    <a href="global-health-data-releases.html">Compare versions →</a>
+  </aside>
+</main>
+<footer>
+  <div class="wrap">
+    <p>DSIR Global Health Data · Maintained by Shanlong Ding</p>
+    <nav aria-label="More information">
+      <a href="global-health-data.html#support">Support</a>
+      <a href="privacy-global-health-data.html">Privacy</a>
+      <a href="terms-global-health-data.html">Terms</a>
+      <a href="https://github.com/shanlong-who/dsir-health-data-skills">GitHub</a>
+      <a href="https://shanlong-who.github.io/DSIR/">DSIR for R</a>
+    </nav>
+  </div>
+</footer>
+</body>
 </html>
