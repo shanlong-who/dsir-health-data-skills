@@ -31,28 +31,29 @@
       <a href="#install">安装与使用</a><a href="#example">历史文件示例</a><a href="#r">R</a><a href="#support">获取帮助</a>
     </nav>
     <section id="install">
-      <h2>使用 DSIR 全球卫生数据 0.15.0</h2>
+      <h2>使用 DSIR 全球卫生数据 0.15.1</h2>
       <p><img src="../dsir-cat.png" width="96" height="96" alt="DSIR 熟睡的橘猫"></p>
       <p>目录保留 20 个入口。预期寿命、健康预期寿命、全民健康覆盖服务指数、PCV3、DTP3 和 MCV2 共 6 张表内置 41,083 行数据。其余 14 个入口提供官方来源和 R 示例。运行示例会连接数据提供方，可能返回更新的版次。</p>
       <h3>ChatGPT</h3>
       <p class="actions"><a class="button" href="https://chatgpt.com/plugins/plugins_6b0bb06d452c819187bf98e776560a22">在 ChatGPT 中打开 ↗</a></p>
-      <p>添加插件后，在新对话中选择 DSIR Global Health Data。确认版本为 0.15.0。使用内置数据无需另外上传文件。</p>
-      <h3 id="downloads">下载安装包 · 0.15.0</h3>
+      <p>添加插件后，在新对话中选择 DSIR Global Health Data。确认版本为 0.15.1。使用内置数据无需另外上传文件。</p>
+      <h3 id="downloads">下载安装包 · 0.15.1</h3>
       <p class="actions">
-        <a class="button" download href="../downloads/0.15.0/dsir-global-health-data-copilot-0.15.0.zip">Microsoft 365 Copilot ↓ ZIP</a>
-        <a class="button" download href="../downloads/0.15.0/dsir-global-health-data-claude-0.15.0.zip">Claude ↓ ZIP</a>
+        <a class="button" download href="../downloads/0.15.1/dsir-global-health-data-copilot-0.15.1.zip">Microsoft 365 Copilot ↓ ZIP</a>
+        <a class="button" download href="../downloads/0.15.1/dsir-global-health-data-claude-0.15.1.zip">Claude ↓ ZIP</a>
       </p>
-      <p>两个安装包各约 1.3 MB。下载对应平台的 ZIP，保留压缩格式。 <a href="../downloads/0.15.0/SHA256SUMS.txt">核对 SHA-256 校验值</a></p>
+      <p>两个安装包各约 0.81 MB。下载对应平台的 ZIP，保留压缩格式。 <a href="../downloads/0.15.1/SHA256SUMS.txt">核对 SHA-256 校验值</a></p>
       <ul>
-        <li><strong>Microsoft 365 Copilot</strong> · 打开「插件」→「添加」→「上传」，选择 Copilot ZIP，确认上传后点击「试用」。</li>
-        <li><strong>Claude</strong> · 打开「插件」→「添加」→「上传插件」，选择 Claude ZIP，上传后点击「在对话中试用」。</li>
+        <li><strong>Microsoft 365 Copilot</strong> · 打开「插件」→「添加」→「上传」，选择 Copilot ZIP，确认上传后点击「试用」。如果出现两个同名技能，请打开刚添加的那一个。</li>
+        <li><strong>Claude</strong> · 打开「插件」→「添加」→「上传插件」，选择 Claude ZIP，如提示替换旧版，核对名称后确认，再点击「在对话中试用」。</li>
       </ul>
       <p>在对话框中确认已选中 <code>dsir-global-health-data</code>。如果没有上传入口，请检查账户权限和组织设置。</p>
-      <p>两款技能均已于 2026 年 12 月 21 日在各一个账户上实测。导出多国数据时，建议明确要求“将所有国家的记录合并到同一份 CSV”，再逐一核对国家代码和行数。</p>
+      <p>请让技能读取 <code>release.json</code> 中的 <code>package_version</code>，应返回 <strong>0.15.1</strong>。2026 年 12 月 21 日我们在两个平台各用一个账户实测，均在对话中返回了相同的老挝和菲律宾 14 行记录。导出多国数据时，建议明确要求“将所有国家的记录合并到同一份 CSV”，再逐一核对国家代码和行数。</p>
       <h3 id="chat-files">Gemini、智谱清言（GLM）和 DeepSeek · 文件方式</h3>
       <p>这是手动上传的文本资料，未在这三个平台的商店上架。示例包含老挝和菲律宾的 16 行数据。完整 ZIP 内含 196 个国家和地区的独立文本，覆盖六个指标系列，合计 41,083 行。各地区可用的指标和年份不同。</p>
       <p class="actions"><a class="button" download href="../downloads/0.15.0/example-labelled.txt">下载两国示例 ↓ TXT</a>
         <a download href="../downloads/0.15.0/dsir-labelled-records-0.15.0.zip">下载全部地区文件 ↓ ZIP</a></p>
+      <p>手动上传资料保留 0.15.0 版，使用与 0.15.1 技能相同的快照。<a href="../downloads/0.15.0/SHA256SUMS.txt">核对资料校验值</a></p>
       <p>在新对话中上传示例 TXT，再使用下方问题。查询其他地区时，先解压 ZIP，通过 codes.csv 查找地区代码，再上传 areas 文件夹中对应的 TXT。其余 14 个数据集的 R 获取方法见 retrieval.txt。</p>
       <blockquote>只使用附件。先抄出每条匹配的完整原始记录，再按同一行的地区、年份、估计值和单位回答。老挝 MCV2 2015、2017、2018 和 2024 年的接种率各是多少？哪些年份无记录？菲律宾最新的 UHC 服务覆盖指数是多少？</blockquote>
       <p>核对答案时，2015 年应无记录，随后三个指定年份分别为 0%、63% 和 54%。菲律宾为 2023 年 69 分（0–100）。三个平台各用一个账户验证了标注字段的示例。请始终与原始行核对，尤其不要混用相邻年份。</p>

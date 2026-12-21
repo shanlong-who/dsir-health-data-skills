@@ -31,28 +31,29 @@
       <a href="#install">Install</a><a href="#example">Archive example</a><a href="#r">R</a><a href="#support">Support</a>
     </nav>
     <section id="install">
-      <h2>Use DSIR Global Health Data 0.15.0</h2>
+      <h2>Use DSIR Global Health Data 0.15.1</h2>
       <p><img src="dsir-cat.png" width="96" height="96" alt="DSIR sleeping orange cat"></p>
       <p>The directory has 20 entries. Six include data for life expectancy, healthy life expectancy, UHC service coverage, PCV3, DTP3 and MCV2. They contain 41,083 records in total. The other 14 entries give official sources and R examples. Running an example contacts the provider and can return a newer edition.</p>
       <h3>ChatGPT</h3>
       <p class="actions"><a class="button" href="https://chatgpt.com/plugins/plugins_6b0bb06d452c819187bf98e776560a22">Open in ChatGPT ↗</a></p>
-      <p>Add the plugin and select DSIR Global Health Data in a new chat. Check for version 0.15.0. The six included datasets need no separate upload.</p>
-      <h3 id="downloads">Skill downloads · 0.15.0</h3>
+      <p>Add the plugin and select DSIR Global Health Data in a new chat. Check for version 0.15.1. The six included datasets need no separate upload.</p>
+      <h3 id="downloads">Skill downloads · 0.15.1</h3>
       <p class="actions">
-        <a class="button" download href="downloads/0.15.0/dsir-global-health-data-copilot-0.15.0.zip">Microsoft 365 Copilot ↓ ZIP</a>
-        <a class="button" download href="downloads/0.15.0/dsir-global-health-data-claude-0.15.0.zip">Claude ↓ ZIP</a>
+        <a class="button" download href="downloads/0.15.1/dsir-global-health-data-copilot-0.15.1.zip">Microsoft 365 Copilot ↓ ZIP</a>
+        <a class="button" download href="downloads/0.15.1/dsir-global-health-data-claude-0.15.1.zip">Claude ↓ ZIP</a>
       </p>
-      <p>Each ZIP is about 1.3 MB. Download the file for your platform and keep it zipped. <a href="downloads/0.15.0/SHA256SUMS.txt">SHA-256 checksums</a></p>
+      <p>Each ZIP is about 0.81 MB. Download the file for your platform and keep it zipped. <a href="downloads/0.15.1/SHA256SUMS.txt">SHA-256 checksums</a></p>
       <ul>
-        <li><strong>Microsoft 365 Copilot</strong> · Open Plugins → Add → Upload. Select the Copilot ZIP, confirm the upload and choose Try.</li>
-        <li><strong>Claude</strong> · Open Plugins → Add → Upload plugin. Choose the Claude ZIP, upload it and select Try in chat.</li>
+        <li><strong>Microsoft 365 Copilot</strong> · Open Plugins → Add → Upload. Select the Copilot ZIP, confirm the upload and choose Try. If you see two skills with the same name, open the one you just added.</li>
+        <li><strong>Claude</strong> · Open Plugins → Add → Upload plugin. Choose the Claude ZIP, confirm replacement if prompted and select Try in chat.</li>
       </ul>
       <p>In the chat box, check that you selected <code>dsir-global-health-data</code> before asking a question. Upload access depends on account and organization settings.</p>
-      <p>We tested each skill on one account on 21 December 2026. For a multi-country export, ask for “all countries together in one CSV” and check the country codes and row counts.</p>
+      <p>Ask the skill to read <code>package_version</code> in <code>release.json</code>. Expect <strong>0.15.1</strong>. On 21 December 2026 we tested one account per platform. Both returned the same 14 rows for Lao PDR and the Philippines in the chat. For a multi-country export, ask for “all countries together in one CSV” and check the country codes and row counts.</p>
       <h3 id="chat-files">Gemini, GLM (ChatGLM) and DeepSeek · File upload</h3>
       <p>These are plain text files for manual upload. They have no store listing on these platforms. The example contains 16 rows for Lao PDR and the Philippines. The full ZIP contains individual files for 196 countries and areas with 41,083 records across six series. Coverage varies.</p>
       <p class="actions"><a class="button" download href="downloads/0.15.0/example-labelled.txt">Two-country example ↓ TXT</a>
         <a download href="downloads/0.15.0/dsir-labelled-records-0.15.0.zip">All area files ↓ ZIP</a></p>
+      <p>These manual uploads retain version 0.15.0 and use the same snapshot as skill 0.15.1. <a href="downloads/0.15.0/SHA256SUMS.txt">Check file hashes</a></p>
       <p>Attach the example TXT to a new chat and try the question below. For another area, unzip the archive, look up the area code in codes.csv and attach the matching TXT from areas. See retrieval.txt for R queries for the other 14 entries.</p>
       <blockquote>Use only the attachment. Quote each matching row first, then read the area, year, estimate and unit from the same line. Report Lao PDR MCV2 in 2015, 2017, 2018 and 2024, identify missing years and report the latest Philippine UHC service coverage index.</blockquote>
       <p>Check the example against the original rows. There is no 2015 record. The other three values are 0%, 63% and 54%, respectively. The Philippine index is 69 out of 100 in 2023. We tested this labelled example on one account per service. Always check adjacent years for mix-ups.</p>

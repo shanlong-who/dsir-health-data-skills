@@ -1,0 +1,29 @@
+# Sources and reuse
+
+Shanlong Ding compiled these country and area extracts using DSIR. Source data retain their original terms.
+The MIT license applies to the software. We acknowledge the countries and areas that supplied the underlying data.
+Processing selected indicators, places, time periods and fields, standardized keys and reshaped the results as CSV.
+Source values and missing fields were preserved. No endorsement by WHO, UNICEF or the United Nations is implied.
+
+## WHO indicators
+
+The four WHO indicator pages below specify [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The [WHO dataset terms](https://data.who.int/about/data/terms-and-conditions) include mandatory additional dispute resolution provisions, attribution, limits on use and third-party exclusions. Retain these links with the data.
+
+- World Health Organization 2026 data.who.int, UHC service coverage index [Indicator]. https://data.who.int/indicators/i/3805B1E/9A706FD (Accessed on 21 December 2026). WHO xMart identifier 9A706FDUHC_INDEX_REPORTED.
+- World Health Organization 2026 data.who.int, Life expectancy at birth [Indicator]. https://data.who.int/indicators/i/A21CFC2/90E2E48 (Accessed on 21 December 2026). WHO xMart identifier 90E2E48WHOSIS_000001.
+- World Health Organization 2026 data.who.int, Healthy life expectancy at birth [Indicator]. https://data.who.int/indicators/i/48D9B0C/C64284D (Accessed on 21 December 2026). WHO xMart identifier C64284DWHOSIS_000002.
+- World Health Organization 2026 data.who.int, Third-dose pneumococcal conjugate vaccine coverage [Indicator]. https://data.who.int/indicators/i/4B4DAF2/D45F91C (Accessed on 21 December 2026). WHO xMart identifier D45F91CPCV3.
+
+## WHO and UNICEF immunization estimates
+
+WHO and UNICEF, Estimates of National Immunization Coverage (WUENIC), 2025 revision. DTP3 and MCV2, retrieved on 21 December 2026.
+UNICEF Data Warehouse, IMMUNISATION 1.0, IM_DTP3 and IM_MCV2.
+Original query https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/UNICEF,IMMUNISATION,1.0/.IM_MCV2+IM_DTP3.?format=csv
+[Immunization data](https://data.unicef.org/topic/child-health/immunization/) and [UNICEF open data policy](https://data.unicef.org/open-data/).
+[Creative Commons Attribution 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/).
+
+## Other sources
+
+The other 14 entries contain source pointers and instructions only. Follow the terms at the original provider before reuse.
+[WHO data terms](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions) and [UNSD API catalogue](https://unstats.un.org/unsd/api/).
