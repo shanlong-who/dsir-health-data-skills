@@ -35,10 +35,20 @@
       <p><img src="dsir-badge.png" width="96" height="96" alt="DSIR hexagonal badge with a sleeping cat"></p>
       <p>The directory has 20 entries. Six include data for life expectancy, healthy life expectancy, UHC service coverage, PCV3, DTP3 and MCV2. They contain 41,083 records in total. The other 14 entries give official sources and R examples. Running an example contacts the provider and can return a newer edition.</p>
       <h3>ChatGPT</h3>
-      <p><a class="button" href="https://chatgpt.com/plugins/plugins_6b0bb06d452c819187bf98e776560a22">Open in ChatGPT ↗</a></p>
+      <p class="actions"><a class="button" href="https://chatgpt.com/plugins/plugins_6b0bb06d452c819187bf98e776560a22">Open in ChatGPT ↗</a></p>
       <p>Add the plugin and select DSIR Global Health Data in a new chat. Check for version 0.15.0. The six included datasets need no separate upload.</p>
-      <h3>Microsoft 365 Copilot · Claude</h3>
-      <p>Both packages are undergoing separate installation tests. Available features depend on account and organization settings.</p>
+      <h3 id="downloads">Skill downloads · 0.15.0</h3>
+      <p class="actions">
+        <a class="button" download href="downloads/0.15.0/dsir-global-health-data-copilot-0.15.0.zip">Microsoft 365 Copilot ↓ ZIP</a>
+        <a class="button" download href="downloads/0.15.0/dsir-global-health-data-claude-0.15.0.zip">Claude ↓ ZIP</a>
+      </p>
+      <p>Each ZIP is about 1.3 MB. Download the file for your platform and keep it zipped. <a href="downloads/0.15.0/SHA256SUMS.txt">SHA-256 checksums</a></p>
+      <ul>
+        <li><strong>Microsoft 365 Copilot</strong> · Open Plugins → Add → Upload. Select the Copilot ZIP, confirm the upload and choose Try.</li>
+        <li><strong>Claude</strong> · Open Plugins → Add → Upload plugin. Choose the Claude ZIP, upload it and select Try in chat.</li>
+      </ul>
+      <p>In the chat box, check that you selected <code>dsir-global-health-data</code> before asking a question. Upload access depends on account and organization settings.</p>
+      <p>We tested each skill on one account on 21 December 2026. For a multi-country export, ask for “all countries together in one CSV” and check the country codes and row counts.</p>
       <h3>Try it with a missing year and a recorded zero</h3>
       <blockquote>Use only the bundled data. Compare second-dose measles vaccination (MCV2) in Lao PDR in 2015, 2017 and 2024. Cite the edition and export the original matching rows. Leave missing years out of the export.</blockquote>
       <p>In the WUENIC 2025 revision, 2015 has no record, 2017 is 0% and 2024 is 54%. <a href="global-health-data-releases.html#compare">Compare source editions →</a></p>
