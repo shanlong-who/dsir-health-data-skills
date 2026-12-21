@@ -49,7 +49,14 @@
       </ul>
       <p>In the chat box, check that you selected <code>dsir-global-health-data</code> before asking a question. Upload access depends on account and organization settings.</p>
       <p>We tested each skill on one account on 21 December 2026. For a multi-country export, ask for “all countries together in one CSV” and check the country codes and row counts.</p>
-      <h3>Try it with a missing year and a recorded zero</h3>
+      <h3 id="chat-files">Gemini, GLM (ChatGLM) and DeepSeek · File upload</h3>
+      <p>These are plain text files for manual upload. They have no store listing on these platforms. The example contains 16 rows for Lao PDR and the Philippines. The full ZIP contains individual files for 196 countries and areas with 41,083 records across six series. Coverage varies.</p>
+      <p class="actions"><a class="button" download href="downloads/0.15.0/example-labelled.txt">Two-country example ↓ TXT</a>
+        <a download href="downloads/0.15.0/dsir-labelled-records-0.15.0.zip">All area files ↓ ZIP</a></p>
+      <p>Attach the example TXT to a new chat and try the question below. For another area, unzip the archive, look up the area code in codes.csv and attach the matching TXT from areas. See retrieval.txt for R queries for the other 14 entries.</p>
+      <blockquote>Use only the attachment. Quote each matching row first, then read the area, year, estimate and unit from the same line. Report Lao PDR MCV2 in 2015, 2017, 2018 and 2024, identify missing years and report the latest Philippine UHC service coverage index.</blockquote>
+      <p>Check the example against the original rows. There is no 2015 record. The other three values are 0%, 63% and 54%, respectively. The Philippine index is 69 out of 100 in 2023. We tested this labelled example on one account per service. Always check adjacent years for mix-ups.</p>
+      <h3 id="skill-example">Try it with a missing year and a recorded zero</h3>
       <blockquote>Use only the bundled data. Compare second-dose measles vaccination (MCV2) in Lao PDR in 2015, 2017 and 2024. Cite the edition and export the original matching rows. Leave missing years out of the export.</blockquote>
       <p>In the WUENIC 2025 revision, 2015 has no record, 2017 is 0% and 2024 is 54%. <a href="global-health-data-releases.html#compare">Compare source editions →</a></p>
     </section>

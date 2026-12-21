@@ -1,0 +1,55 @@
+DSIR Global Health Data | 0.15.0 | snapshot 0.13.0 | DSIR R package 1.0.0 | 2026-12-21
+Public aggregate data. Use only the rows below. Preserve sex, bounds, units, edition and blanks. Never substitute zero for absence. Do not infer the reason for a zero.
+SEX_BTSX = both sexes combined, SEX_FMLE = female, SEX_MLE = male. UHC is an index. Life expectancy and HALE are years at birth.
+The 14 source-only entries have no observations here. For other datasets and R examples use the separate retrieval.txt file.
+Each record is a separate line. Match area_code, dataset_id and year on the same line. An empty field has no supplied value.
+DTP3 and MCV2 edition: WHO and UNICEF WUENIC 2025 revision.
+
+BEGIN RECORDS
+dataset_id=mcv2 | area_code=LAO | year=2017 | series_code=MCV2 | audit_unit=Percent | estimate=0 | low= | high= | sex=
+dataset_id=mcv2 | area_code=LAO | year=2018 | series_code=MCV2 | audit_unit=Percent | estimate=63 | low= | high= | sex=
+dataset_id=mcv2 | area_code=LAO | year=2019 | series_code=MCV2 | audit_unit=Percent | estimate=50 | low= | high= | sex=
+dataset_id=mcv2 | area_code=LAO | year=2020 | series_code=MCV2 | audit_unit=Percent | estimate=52 | low= | high= | sex=
+dataset_id=mcv2 | area_code=LAO | year=2021 | series_code=MCV2 | audit_unit=Percent | estimate=52 | low= | high= | sex=
+dataset_id=mcv2 | area_code=LAO | year=2022 | series_code=MCV2 | audit_unit=Percent | estimate=49 | low= | high= | sex=
+dataset_id=mcv2 | area_code=LAO | year=2023 | series_code=MCV2 | audit_unit=Percent | estimate=59 | low= | high= | sex=
+dataset_id=mcv2 | area_code=LAO | year=2024 | series_code=MCV2 | audit_unit=Percent | estimate=54 | low= | high= | sex=
+dataset_id=mcv2 | area_code=LAO | year=2025 | series_code=MCV2 | audit_unit=Percent | estimate=58 | low= | high= | sex=
+dataset_id=hale | area_code=PHL | year=2021 | series_code=WHOSIS_000002 | audit_unit=Years | estimate=58.76780317 | low=58.12674217 | high=59.55463999 | sex=SEX_BTSX
+dataset_id=hale | area_code=PHL | year=2021 | series_code=WHOSIS_000002 | audit_unit=Years | estimate=60.7510874 | low=60.01942246 | high=61.4931252 | sex=SEX_FMLE
+dataset_id=hale | area_code=PHL | year=2021 | series_code=WHOSIS_000002 | audit_unit=Years | estimate=57.06010639 | low=56.44018422 | high=57.79516511 | sex=SEX_MLE
+dataset_id=uhc | area_code=PHL | year=2020 | series_code=UHC_INDEX_REPORTED | audit_unit=Index (0-100) | estimate=69 | low= | high= | sex=
+dataset_id=uhc | area_code=PHL | year=2021 | series_code=UHC_INDEX_REPORTED | audit_unit=Index (0-100) | estimate=68 | low= | high= | sex=
+dataset_id=uhc | area_code=PHL | year=2022 | series_code=UHC_INDEX_REPORTED | audit_unit=Index (0-100) | estimate=69 | low= | high= | sex=
+dataset_id=uhc | area_code=PHL | year=2023 | series_code=UHC_INDEX_REPORTED | audit_unit=Index (0-100) | estimate=69 | low= | high= | sex=
+END RECORDS
+
+# Sources and reuse
+
+Shanlong Ding compiled these country and area extracts using DSIR. Source data retain their original terms.
+The MIT license applies to the software. We acknowledge the countries and areas that supplied the underlying data.
+Processing selected indicators, places, time periods and fields, standardized keys and reshaped the results as CSV.
+Source values and missing fields were preserved. No endorsement by WHO, UNICEF or the United Nations is implied.
+
+## WHO indicators
+
+The four WHO indicator pages below specify [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The [WHO dataset terms](https://data.who.int/about/data/terms-and-conditions) include mandatory additional dispute resolution provisions, attribution, limits on use and third-party exclusions. Retain these links with the data.
+
+- World Health Organization 2026 data.who.int, UHC service coverage index [Indicator]. https://data.who.int/indicators/i/3805B1E/9A706FD (Accessed on 21 December 2026). WHO xMart identifier 9A706FDUHC_INDEX_REPORTED.
+- World Health Organization 2026 data.who.int, Life expectancy at birth [Indicator]. https://data.who.int/indicators/i/A21CFC2/90E2E48 (Accessed on 21 December 2026). WHO xMart identifier 90E2E48WHOSIS_000001.
+- World Health Organization 2026 data.who.int, Healthy life expectancy at birth [Indicator]. https://data.who.int/indicators/i/48D9B0C/C64284D (Accessed on 21 December 2026). WHO xMart identifier C64284DWHOSIS_000002.
+- World Health Organization 2026 data.who.int, Third-dose pneumococcal conjugate vaccine coverage [Indicator]. https://data.who.int/indicators/i/4B4DAF2/D45F91C (Accessed on 21 December 2026). WHO xMart identifier D45F91CPCV3.
+
+## WHO and UNICEF immunization estimates
+
+WHO and UNICEF, Estimates of National Immunization Coverage (WUENIC), 2025 revision. DTP3 and MCV2, retrieved on 21 December 2026.
+UNICEF Data Warehouse, IMMUNISATION 1.0, IM_DTP3 and IM_MCV2.
+Original query https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/UNICEF,IMMUNISATION,1.0/.IM_MCV2+IM_DTP3.?format=csv
+[Immunization data](https://data.unicef.org/topic/child-health/immunization/) and [UNICEF open data policy](https://data.unicef.org/open-data/).
+[Creative Commons Attribution 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/).
+
+## Other sources
+
+The other 14 entries contain source pointers and instructions only. Follow the terms at the original provider before reuse.
+[WHO data terms](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions) and [UNSD API catalogue](https://unstats.un.org/unsd/api/).

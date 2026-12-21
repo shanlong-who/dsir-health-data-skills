@@ -49,7 +49,14 @@
       </ul>
       <p>在对话框中确认已选中 <code>dsir-global-health-data</code>。如果没有上传入口，请检查账户权限和组织设置。</p>
       <p>两款技能均已于 2026 年 12 月 21 日在各一个账户上实测。导出多国数据时，建议明确要求“将所有国家的记录合并到同一份 CSV”，再逐一核对国家代码和行数。</p>
-      <h3>试一试：无记录与零值</h3>
+      <h3 id="chat-files">Gemini、智谱清言（GLM）和 DeepSeek · 文件方式</h3>
+      <p>这是手动上传的文本资料，未在这三个平台的商店上架。示例包含老挝和菲律宾的 16 行数据。完整 ZIP 内含 196 个国家和地区的独立文本，覆盖六个指标系列，合计 41,083 行。各地区可用的指标和年份不同。</p>
+      <p class="actions"><a class="button" download href="../downloads/0.15.0/example-labelled.txt">下载两国示例 ↓ TXT</a>
+        <a download href="../downloads/0.15.0/dsir-labelled-records-0.15.0.zip">下载全部地区文件 ↓ ZIP</a></p>
+      <p>在新对话中上传示例 TXT，再使用下方问题。查询其他地区时，先解压 ZIP，通过 codes.csv 查找地区代码，再上传 areas 文件夹中对应的 TXT。其余 14 个数据集的 R 获取方法见 retrieval.txt。</p>
+      <blockquote>只使用附件。先抄出每条匹配的完整原始记录，再按同一行的地区、年份、估计值和单位回答。老挝 MCV2 2015、2017、2018 和 2024 年的接种率各是多少？哪些年份无记录？菲律宾最新的 UHC 服务覆盖指数是多少？</blockquote>
+      <p>核对答案时，2015 年应无记录，随后三个指定年份分别为 0%、63% 和 54%。菲律宾为 2023 年 69 分（0–100）。三个平台各用一个账户验证了标注字段的示例。请始终与原始行核对，尤其不要混用相邻年份。</p>
+      <h3 id="skill-example">试一试：无记录与零值</h3>
       <blockquote>请只用内置数据，比较老挝 2015、2017 和 2024 年第二剂含麻疹成分疫苗（MCV2）接种率。注明来源版次，导出匹配的原始记录，缺失年份不要补零。</blockquote>
       <p>WUENIC 2025 修订版中，2015 年没有记录，2017 年为 0%，2024 年为 54%。 <a href="global-health-data-releases.html#compare">比较不同来源 →</a></p>
     </section>
